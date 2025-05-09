@@ -14,8 +14,8 @@
       "name": "gemini",
       "path": "gemini",
       "metadataPath": "gemini/meta.json",
-      "totalFileCount": 1427015,
-      "totalReadingTimeMinutes": 13157549
+      "totalFileCount": 1427014,
+      "totalReadingTimeMinutes": 13157544
     },
     {
       "name": "misc",
@@ -27,7 +27,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 2017113,
-  "totalReadingTimeMinutes": 15235043,
-  "lastUpdated": "2025-05-09T10:22:55.647962+00:00"
+  "totalFileCount": 2017112,
+  "totalReadingTimeMinutes": 15235038,
+  "lastUpdated": "2025-05-09T12:54:42.818018+00:00"
 }
