@@ -1,0 +1,102 @@
+# Tragedi Higroskopis Profesor Quentin
+
+Profesor Albinus Quentin memiliki kondisi yang oleh komunitas medis (yang sebagian besar terdiri dari tiga dokter paruh baya yang lebih sering berdebat tentang resep sup buntut daripada diagnosis) disebut sebagai *Anhidrosis Absoluta Philosophica*. Secara awam, ini berarti Profesor Quentin tidak bisa berkeringat. Sama sekali. Bahkan tidak setetes pun, meski ia baru saja berlari mengejar bus kota yang terkenal dengan ketidakpeduliannya terhadap jadwal atau keberadaan penumpang potensial, atau terjebak dalam lift bersama tim pemandu sorak yang sedang berlatih yel-yel tentang manfaat serat gandum utuh.
+
+Ini mungkin terdengar seperti berkah di iklim tropis Lembah Lembap, sebuah kota yang namanya dipilih oleh komite pendiri yang jelas-jelas memiliki selera humor yang agak basah atau hanya kehabisan ide setelah menolak "Dataran Berembun" dan "Teluk Berkabut Permanen". Kelembapan di Lembah Lembap begitu legendaris hingga burung-burung harus belajar berenang gaya dada untuk melintasi udara pagi, dan peta kota dicetak pada bahan spons agar tidak larut sebelum sampai ke tangan turis. Namun, bagi Profesor Quentin, ketidakmampuan berkeringat adalah kutukan. Tubuhnya seringkali kepanasan hingga ia merasa seperti kentang panggang yang lupa dikeluarkan dari oven. Solusinya selama ini melibatkan kipas angin bertenaga industri, mandi air es setiap dua jam, dan menghindari topik pembicaraan yang memicu semangat seperti politik pajak daerah atau kualitas roti tawar supermarket lokal.
+
+Sebagai seorang ahli biokimia dengan spesialisasi dalam interaksi molekuler cairan tubuh (sebuah bidang yang ia pilih lebih karena namanya terdengar mengesankan di pesta makan malam daripada minat mendalam), Profesor Quentin memutuskan untuk mengatasi masalahnya sendiri. Bertahun-tahun ia habiskan di laboratorium rumahnya – yang sebenarnya adalah gudang belakang yang disulap dengan menambahkan beberapa tabung reaksi, sebuah mikroskop yang sering disangka hiasan meja oleh tukang pos, dan bau samar bahan kimia pembersih yang bersaing dengan aroma lumut abadi dari dinding – untuk meracik sebuah serum. Tujuannya: menginduksi keringat. Sebuah tujuan yang mulia, jika sedikit lembap.
+
+## Debut Serum Deras
+
+Setelah serangkaian percobaan yang melibatkan ekstrak kaktus gurun, air mata buaya (yang ternyata sangat sulit didapatkan dan melibatkan negosiasi alot dengan seekor reptil pensiunan sirkus), dan sejumput lada hitam (karena, menurut catatannya, "sepertinya ide bagus saat itu"), Profesor Quentin akhirnya berhasil. Serum Keringat Alfa-7, begitu ia menamakannya dengan kemegahan yang tidak sesuai dengan botol bekas selai kacang tempat ia menyimpannya, tampak menjanjikan.
+
+Masalahnya adalah subjek uji coba. Hewan laboratorium konvensional (tikus, kelinci) sudah berkeringat dengan normalnya. Menemukan sukarelawan manusia dengan *Anhidrosis Absoluta Philosophica* sama sulitnya dengan mencari kejujuran di kantor pajak. Setelah berminggu-minggu menempelkan pamflet tulisan tangan di tiang listrik ("Dicari: Individu Tidak Berkeringat, Kompensasi Berupa Teh Hangat dan Simpati") tanpa hasil, Profesor mengambil keputusan drastis. Ia akan menjadi kelinci percobaannya sendiri.
+
+Dengan tangan sedikit gemetar (lebih karena antisipasi daripada suhu ruangan yang sudah mencapai tingkat "sauna ringan"), Profesor menyuntikkan Serum Alfa-7 ke lengannya. Selama beberapa menit pertama, tidak terjadi apa-apa. Ia mulai merasa kecewa, membayangkan kegagalan lain untuk ditambahkan ke daftar panjangnya yang juga mencakup upaya menciptakan selai berpendar dalam gelap dan melatih seekor siput untuk mengantarkan surat.
+
+Lalu, itu dimulai. Sensasi geli di keningnya. Bukan, bukan geli. Lembap. Setetes cairan bening menuruni pelipisnya. Lalu satu lagi. Dan lagi. Dalam lima menit, Profesor Quentin berkeringat seperti air terjun mini. Dalam sepuluh menit, ia seperti berada di tengah hujan badai tropis pribadi. Lantai laboratoriumnya mulai tergenang. Kertas catatan ilmiahnya melunak menjadi bubur. Mikroskopnya mulai tampak seperti baru keluar dari kolam renang.
+
+"Berhasil!" serunya, meskipun suaranya sedikit teredam oleh tirai air yang mengalir dari wajahnya. "Aku berkeringat! Aku benar-benar berkeringat!" Kegembiraannya hanya bertahan sekitar tiga menit, sampai ia menyadari bahwa keran keringatnya tidak menunjukkan tanda-tanda akan berhenti. Atau bahkan melambat.
+
+## Invasi Warna-Warni Berbulu
+
+Rumah Profesor Quentin dengan cepat berubah menjadi ekosistem baru yang basah dan asin. Ia harus berjalan membungkuk untuk menghindari stalaktit keringat yang mulai terbentuk di langit-langit. Karpetnya mengeluarkan suara *squish* yang menyedihkan setiap kali diinjak. Koleksi buku langkanya tentang jamur lendir kini mengembangkan jamur lendir sungguhan. Ironis, pikirnya, sambil mengelap dahinya dengan handuk ketiga dalam satu jam itu.
+
+Namun, banjir keringat hanyalah awal dari masalahnya. Pada hari ketiga pasca-penyuntikan, sesuatu yang baru muncul. Sesuatu yang kecil, berbulu, dan berwarna neon yang sangat tidak sopan. Ulat bulu. Bukan sembarang ulat bulu, tapi spesies yang belum pernah ia lihat sebelumnya. Warnanya hijau limau terang dengan garis-garis magenta menyala, dan mereka tampak sangat tertarik pada genangan keringat di lantai.
+
+Awalnya hanya beberapa ekor, merayap malu-malu di sudut ruangan. Profesor, yang terlalu sibuk mencoba mengeringkan kaus kakinya dengan pengering rambut (yang kemudian korslet karena kelembapan), tidak terlalu memperhatikan. Namun, jumlah mereka bertambah secara eksponensial. Dalam sehari, lantai laboratoriumnya tampak seperti diskotik serangga psikedelik. Mereka bergerak dalam kelompok-kelompok kecil, menggerogoti residu garam dari keringat yang menguap dengan semangat yang mengkhawatirkan.
+
+Profesor, setelah melakukan observasi singkat di antara sesi menguras sepatunya, menamai mereka *Caterpillarum Quentinus*, sebuah nama yang menggabungkan ego ilmiah dengan kepanikan yang mulai merayapinya. Ulat-ulat ini tampaknya hanya tertarik pada produk sampingan tubuhnya. Mereka mengabaikan remah-remah biskuit, daun selada yang ia tawarkan sebagai percobaan, bahkan tumpahan teh manis. Hanya keringatnya yang mereka inginkan. Keringat Profesor Quentin, yang kini diproduksi dalam jumlah industri, adalah satu-satunya menu di restoran ulat bulu eksklusif ini.
+
+Di tengah kekacauan basah ini, Profesor Quentin mulai mencatat pengamatannya dalam buku catatan tahan air yang baru dibelinya. Ia menulis tentang pola makan ulat, kecepatan pertumbuhan mereka yang luar biasa (dari telur hingga ukuran jempol orang dewasa hanya dalam beberapa jam), dan preferensi warna mereka yang mencolok. Kadang-kadang, saat sedang mencatat, ia akan melirik ke sudut mejanya. Di sana, di bawah cahaya lampu meja yang hampir selalu menyala karena ia pelupa, tergeletak harta karun kecilnya: koleksi perangko langka dari negara Zvornikstan yang terkenal eksentrik. Salah satu perangko favoritnya menampilkan gambar kupu-kupu dengan warna hijau limau dan magenta yang anehnya mirip dengan ulat-ulat yang kini merayap di sepatunya. Ia menganggapnya kebetulan yang menggelikan, sebuah ironi kecil di tengah bencana pribadinya. Narasi Profesor (yang mulai ia tulis dalam bentuk memoar prematur berjudul "Hidupku yang Lembap dan Berbulu") terus menekankan betapa serum itu adalah satu-satunya penyebab masalah ini, sebuah produk sampingan tak terduga dari kejeniusannya yang salah arah.
+
+## Keluhan dari Seberang Pagar
+
+Masalah Profesor Quentin segera meluas melampaui batas propertinya. Tetangganya, Ibu Rumiati, adalah seorang pensiunan pesenam ritmik yang kini mendedikasikan hidupnya untuk menjaga kesempurnaan halaman rumputnya. Setiap helai rumput diukur, dipangkas, dan mungkin diberi nama secara individual. Taman bunganya adalah simfoni warna yang terkoordinasi dengan presisi militer. Ibu Rumiati memiliki mata elang untuk setiap ketidaksempurnaan dan toleransi nol untuk segala bentuk kekacauan hortikultura.
+
+Suatu pagi, saat sedang melakukan peregangan *arabesque* di depan petunia ungunya, Ibu Rumiati melihat sesuatu yang membuatnya membeku di tengah gerakan. Seekor ulat bulu neon hijau limau sedang merayap santai di atas kelopak bunga kesayangannya. Lalu ia melihat satu lagi. Dan satu lagi. Dalam sekejap, visi kesempurnaan tamannya ternoda oleh invasi warna-warni yang meresahkan.
+
+"Profesor Quentin!" suaranya melengking melintasi pagar tanaman yang dipangkas rapi, nadanya setajam gunting rumputnya. "Apakah Anda sadar bahwa fauna psikedelik Anda telah melakukan pelanggaran batas wilayah?"
+
+Profesor, yang sedang mencoba membangun bendungan darurat dari bantal sofa di pintu depan rumahnya, hanya bisa mengintip dari balik tirai keringatnya. "Maaf, Ibu Rumiati? Fauna apa?"
+
+"Ulat! Ulat norak ini! Mereka merusak komposisi warna taman saya! Hijau limau dan magenta? Benar-benar tidak serasi dengan skema warna pastel saya!" Ibu Rumiati melakukan gerakan melempar pita imajiner dengan kesal.
+
+Konflik pun dimulai. Ibu Rumiati mengeluh setiap hari, kadang dua kali sehari. Keluhannya menjadi semakin dramatis, seringkali melibatkan metafora senam ritmik ("Ulat-ulat Anda bergerak tanpa keanggunan, Profesor! Seperti bola yang dilempar keluar batas!") dan ancaman terselubung ("Jika ekosistem pribadi Anda terus meluber, saya mungkin terpaksa melakukan manuver pembersihan yang... *definitif*.")
+
+Profesor mencoba menjelaskan situasinya, tentang serum, anhidrosis, dan sifat higroskopis dari masalahnya. Penjelasannya, yang penuh dengan jargon biokimia dan permintaan maaf yang basah kuyup, hanya membuat Ibu Rumiati semakin curiga. "Serum? Omong kosong! Anda jelas-jelas sedang membudidayakan hama eksotis untuk tujuan yang hanya Anda sendiri yang tahu, Profesor! Mungkin untuk membuat syal?"
+
+Putus asa, Profesor bahkan mencoba melaporkan invasi *Caterpillarum Quentinus* ke Dinas Pertamanan dan Hama Kota Lembah Lembap. Pengalamannya adalah sebuah studi kasus dalam absurditas birokrasi. Ia menghabiskan satu jam menjelaskan situasinya kepada petugas bernama Pak Djarot, yang lebih tertarik pada apakah ulat-ulat tersebut telah mengisi Formulir Imigrasi Serangga Antar-Halaman (FI-SAH) 7B.
+
+"Tapi, Pak Djarot," Profesor memohon, sambil menyeka keringat dari gagang telepon, "mereka bukan imigran! Mereka... muncul begitu saja!"
+
+"Semua harus sesuai prosedur, Pak Profesor," jawab Pak Djarot dengan nada bosan. "Apakah mereka memiliki paspor? Atau setidaknya surat keterangan domisili dari tanaman inang sebelumnya? Tanpa dokumen, kami tidak bisa memproses keluhan Anda. Mungkin coba hubungi Departemen Fenomena Tak Terjelaskan? Mereka ada di lantai tiga, tapi liftnya sedang diperbaiki karena... kelembapan." Profesor menyerah. Bantuan resmi tidak akan datang.
+
+## Eskalasi dan Eksperimen Aneh
+
+Situasi di rumah Profesor Quentin semakin memburuk. Keringatnya mulai menunjukkan sifat-sifat baru yang membingungkan. Kadang-kadang berbau samar seperti lavender panggang, di lain waktu sedikit beraroma roti jahe basi. Suatu malam, ia terbangun dan mendapati genangan di samping tempat tidurnya berkilauan lembut dalam gelap, memberikan kamarnya suasana klub malam bawah air yang muram.
+
+Ulat-ulat bulu itu juga tidak tinggal diam. Mereka mulai menunjukkan tanda-tanda kecerdasan kolektif yang meresahkan. Profesor pernah memergoki sekelompok ulat membentuk pola spiral yang rumit di dinding kamar mandinya. Di lain waktu, ia bersumpah melihat mereka mencoba mengeja kata "GARAM" di lantai dapur menggunakan tubuh mereka sendiri, meskipun ia mengakui kemungkinan itu hanya halusinasi akibat dehidrasi ironis yang dialaminya di tengah banjir.
+
+Dalam kepanikannya, Profesor kembali ke laboratoriumnya (yang kini lebih mirip rawa dalam ruangan). Ia mencoba berbagai penangkal. Penyerap kelembapan super yang dibelinya secara online hanya bertahan lima menit sebelum jenuh dan berubah menjadi gumpalan agar-agar raksasa. Pakaian hazmat darurat yang dibuatnya dari taplak meja plastik dan selotip ternyata lebih efektif memerangkap keringat di dalam daripada melindunginya.
+
+Ia kemudian mencoba membuat antiserum, sebuah Serum Keringat Omega-9, dengan harapan bisa menetralkan efek Alfa-7. Hasilnya adalah bencana kecil. Serum Omega-9 tidak menghentikan keringatnya, malah membuatnya menjadi sangat lengket, seperti lem wallpaper. Profesor menghabiskan satu sore terjebak di kursinya sendiri. Lebih buruk lagi, serum yang tercecer tampaknya memberi efek aneh pada beberapa ulat bulu, membuat mereka bisa melompat rendah dan mengeluarkan suara *bip* lembut, menambah elemen horor komedi pada situasinya. Fokus narasi Profesor dalam catatannya tetap pada kegagalan serum Omega-9, menyalahkan ketidakstabilan molekulernya, tanpa menghubungkannya dengan detail lain di sekitarnya.
+
+Sementara itu, Ibu Rumiati semakin tidak sabar. Ancaman "manuver pembersihan definitif" mulai terdengar lebih sering. Suatu hari, Profesor melihatnya sedang mengukur halaman belakang rumahnya sambil berbicara di telepon dengan seseorang bernama "Paman Joko Peniup Api". Situasinya mencapai titik kritis.
+
+## Momen Eureka di Tengah Genangan
+
+Malam itu, Profesor Quentin duduk di dapurnya, dikelilingi genangan keringat yang berkilauan samar dan permadani hidup dari *Caterpillarum Quentinus*. Bau lavender panggang bercampur dengan aroma samar kaus kaki basah memenuhi udara. Ia merasa putus asa. Di luar, ia bisa mendengar suara Ibu Rumiati berlatih teriakan perang senam ritmik. Paman Joko Peniup Api dijadwalkan datang besok pagi.
+
+Dengan lesu, ia meraih buku catatan tahan airnya, mencoba mencari inspirasi di antara halaman-halaman yang lembap. Pandangannya jatuh pada catatan tentang komposisi kimia keringatnya yang baru, lalu beralih ke analisis perilaku makan ulat bulu. Tidak ada yang masuk akal. Serum Alfa-7 seharusnya hanya memicu kelenjar keringat, bukan menciptakan pabrik feromon serangga atau efek bioluminesen.
+
+Tiba-tiba, matanya tertuju pada sesuatu di seberang ruangan. Lampu mejanya di sudut laboratorium (yang pintunya terbuka, membiarkan ulat merembes masuk) masih menyala, seperti biasa. Di bawah cahayanya, sesuatu berkilauan – bukan keringat, tapi secarik kertas kecil berwarna-warni. Perangko kupu-kupu Zvornikstan. Hijau limau dan magenta.
+
+Sebuah ingatan samar muncul di benaknya. Beberapa minggu lalu, sebelum penyuntikan Alfa-7, ia sedang terburu-buru memindahkan beberapa peralatan. Sebuah botol kecil berisi prototipe awal serum Alfa-7 – bukan formula akhir, tapi salah satu versi eksperimental – terjatuh dan isinya sedikit tercecer. Tepat di atas koleksi perangko Zvornikstan miliknya. Ia ingat mengelapnya dengan cepat, berpikir tidak ada salahnya, dan segera melupakannya di tengah kesibukan penelitiannya.
+
+Sebuah hipotesis gila tapi anehnya logis mulai terbentuk di benaknya yang basah kuyup. Bagaimana jika bukan serum Alfa-7 *itu sendiri* yang menjadi masalah? Bagaimana jika serum itu, yang pada dasarnya adalah campuran kimia kompleks, bereaksi dengan sesuatu yang lain? Sesuatu dari perangko itu? Zvornikstan terkenal dengan penggunaan tinta dan lem perangko yang tidak konvensional, seringkali mengandung senyawa organik langka atau bahkan sedikit mutagenik (sesuai rumor filateli).
+
+Bagaimana jika kontaminasi tak sengaja itu – reaksi antara prototipe serum dan residu kimia dari perangko Zvornikstan di bawah panas konstan lampu meja – menciptakan senyawa baru? Senyawa yang, ketika masuk ke aliran darahnya bersama serum Alfa-7 final, tidak hanya memicu keringat berlebih, tetapi juga mengubah komposisi garam dalam keringat itu menjadi feromon sintetik yang sangat kuat? Feromon yang secara spesifik menarik dan mempercepat siklus hidup spesies ulat bulu lokal yang biasanya tidak berbahaya dan jarang terlihat, mengubahnya menjadi *Caterpillarum Quentinus* yang invasif dan berwarna neon?
+
+Itu menjelaskan segalanya! Warna ulat yang cocok dengan kupu-kupu perangko. Ketertarikan mereka yang spesifik pada keringatnya. Kegagalan serum Omega-9 (karena hanya menargetkan pemicu keringat, bukan feromonnya). Bahkan mungkin bau aneh dan kilauan samar itu adalah produk sampingan dari reaksi kimia eksotis ini. Narator internal Profesor (dan narasi yang ia bangun selama ini) telah salah besar. Fokusnya pada serum sebagai satu-satunya biang keladi telah membutakannya dari penyebab sebenarnya: kecelakaan kecil yang melibatkan hobinya dan kelalaiannya mematikan lampu.
+
+## Solusi Aromatik yang Meragukan
+
+Pengetahuan adalah kekuatan, bahkan jika pengetahuan itu berbau agak aneh. Profesor Quentin kini tahu masalah sebenarnya bukan menghentikan keringat – itu mungkin sudah permanen – tapi menetralisir feromon penarik ulat bulu.
+
+Dengan semangat baru (dan sedikit panik karena jam terus berdetak menuju kedatangan Paman Joko), Profesor mulai bekerja. Ia membutuhkan penangkal aroma, sesuatu yang akan menutupi atau membatalkan daya tarik feromon lavender-jahe-berkilau-asin miliknya. Ia mulai mencampur berbagai bahan rumah tangga dengan kecepatan seorang ahli kimia gila. Ekstrak bawang putih, cuka apel, saus ikan basi, dan akhirnya, komponen kunci: rendaman kaus kaki olahraga yang telah ia gunakan selama seminggu tanpa dicuci (sebuah pengorbanan demi ilmu pengetahuan) dan beberapa kuntum brokoli rebus yang mulai membusuk di lemari es.
+
+Hasilnya adalah cairan keruh berwarna kecoklatan dengan aroma yang bisa melumpuhkan seekor yak dari jarak lima puluh meter. Profesor menyebutnya "Eau de Non-Attraction". Dengan menggunakan botol semprot bekas pembersih jendela, ia mulai menyemprotkan penangkalnya ke seluruh rumah, dimulai dari perbatasan propertinya.
+
+Efeknya instan. Ulat-ulat bulu yang paling dekat dengan semprotan berhenti bergerak, antena mereka berkedut ngeri. Kemudian, seolah-olah menerima perintah telepati kolektif, mereka berbalik arah dan mulai bergerak menjauh dari rumah Profesor dengan kecepatan yang mengesankan untuk makhluk tanpa kaki yang jelas. Dalam satu jam, eksodus massal sedang berlangsung. *Caterpillarum Quentinus* meninggalkan wilayah Profesor Quentin, merayap kembali ke semak-semak lembap tempat nenek moyang mereka yang kurang berwarna mungkin berasal, atau mungkin mencari korban feromon sintetik lainnya (meskipun kemungkinannya kecil).
+
+Ketika Ibu Rumiati muncul keesokan paginya bersama Paman Joko (seorang pria kekar yang membawa sesuatu yang tampak seperti penyembur api yang dimodifikasi dari pengering daun), mereka disambut oleh halaman yang bersih dari ulat neon. Namun, mereka juga disambut oleh aroma yang begitu menusuk hidung hingga Paman Joko menjatuhkan penyembur apinya dan Ibu Rumiati melakukan gerakan *plié* spontan karena kaget.
+
+"Profesor!" seru Ibu Rumiati, menutup hidungnya dengan sapu tangan berenda. "Bau apa ini? Apakah Anda mencoba mengasapi tikus mondok dengan keju busuk?"
+
+Profesor Quentin hanya tersenyum lebar, berdiri di depan pintunya yang masih sedikit basah, aroma Eau de Non-Attraction menguar di sekelilingnya seperti aura yang mengerikan. "Hanya sedikit pembersihan musim semi, Ibu Rumiati. Sedikit pembersihan musim semi."
+
+Profesor Albinus Quentin tidak pernah benar-benar berhenti berkeringat secara berlebihan, meskipun intensitasnya sedikit berkurang seiring waktu. Rumahnya kini memiliki aroma permanen yang merupakan campuran antara ruang ganti atlet yang terlupakan dan tempat sampah kompos yang terlalu matang. *Caterpillarum Quentinus* menjadi legenda urban di Lembah Lembap, kadang-kadang terlihat sekilas di malam hari seperti lampu disko yang tersesat. Profesor menyimpan satu perangko kupu-kupu Zvornikstan yang ternoda serum di laci mejanya, sebagai pengingat bahwa terkadang, solusi untuk masalah besar terletak pada kecelakaan kecil yang berbau busuk. Dan bahwa memiliki hobi yang eksotis bisa memiliki konsekuensi yang sangat, sangat lembap.
+
+---
+**Illustration:** "An absurdly sweaty, middle-aged professor (Albinus Quentin) wearing makeshift protective gear made of plastic tablecloths and duct tape, standing ankle-deep in glowing sweat puddles inside a chaotic kitchen-turned-lab. He's frantically spraying a disgusting brown liquid from a window cleaner bottle. All around him, hundreds of bright neon green and magenta fuzzy caterpillars are fleeing in panic. Outside the window, a horrified elderly woman in a rhythmic gymnastics pose (Ibu Rumiati) and a burly man holding a leaf-blower-flamethrower hybrid (Paman Joko) stare in disgusted disbelief. The style is colorful, slightly cartoonish, capturing the Douglas Adams-esque humor and absurdity."

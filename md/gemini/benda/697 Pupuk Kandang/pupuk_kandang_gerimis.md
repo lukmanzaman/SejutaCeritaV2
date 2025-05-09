@@ -1,0 +1,104 @@
+# Misteri Kelembaban Aromatik Selektif
+
+Desa Suka Menumpuk bukanlah tempat yang terdaftar di banyak peta modern. Bukan karena lokasinya terpencil atau sengaja disembunyikan oleh konspirasi pemerintah yang melibatkan reptilian penyamar – meskipun beberapa warganya meyakini teori kedua – melainkan lebih karena para pembuat peta cenderung kehilangan konsentrasi akibat aroma yang, terus terang saja, cukup menusuk hidung. Aroma ini, campuran kompleks antara tanah basah, fermentasi dedaunan, dan esensi utama yang tak terhindarkan dari produk pencernaan ruminansia, adalah napas dan jiwa desa tersebut. Sumber utamanya adalah tumpukan-tumpukan megah pupuk kandang yang tersebar di berbagai penjuru, dengan mahakarya terbesar berada di halaman belakang rumah Pak Blangkon.
+
+Pak Blangkon, seorang pria paruh baya yang kepalanya selalu dihiasi blangkon yang warnanya entah bagaimana bisa berubah sesuai kadar kelembaban dan, menurut klaimnya sendiri, "mood spiritual" pupuk koleksinya, bukanlah sekadar petani. Ia adalah seorang kurator, seorang maestro kompos, seorang filsuf kotoran sapi. Baginya, setiap tumpukan pupuk adalah sebuah simfoni olfaktori, sebuah proyek alkimia yang mengubah limbah sederhana menjadi emas hitam agrikultur. Ia memberi nama pada tumpukan-tumpukan terbaiknya: "Aroma Senja di Kandang Juara", "Bisikan Kesuburan Abadi", dan yang paling baru dan ambisius, "Mahakarya Nusantara VII", sebuah monumen coklat kehitaman setinggi pinggang orang dewasa yang sedang dalam proses pematangan optimal.
+
+Tetangganya, Nyonya Pujiastuti, memiliki pandangan yang berbeda secara diametral. Ketua RT yang menjabat seumur hidup (karena tidak ada orang lain yang cukup peduli atau cukup neurotik untuk mencalonkan diri), Nyonya Pujiastuti adalah benteng keteraturan di tengah lautan aroma yang tak terduga. Baginya, pupuk Pak Blangkon adalah anomali, pelanggaran estetika, dan ancaman konstan terhadap kebersihan udara dan ketenangan pikirannya. Keluhan resminya kepada dewan desa (yang terdiri dari Pak Blangkon sendiri, bendahara yang selalu tertidur, dan seekor kucing liar yang sering mampir) sudah menjadi legenda lokal. Ia didampingi oleh Baron Von Grumbles, seekor chihuahua dengan tatapan mata penuh kecemasan eksistensial yang hanya mampu menggonggong pada frekuensi yang hanya bisa didengar oleh kelelawar dan alat pendeteksi gempa bumi yang sangat sensitif.
+
+Kehidupan di Desa Suka Menumpuk berjalan dalam ritme yang bisa diprediksi: pagi hari diisi aroma kopi dan pupuk segar, siang hari diisi dengungan lalat yang puas dan keluhan Nyonya Pujiastuti, sore hari diisi aroma pupuk yang mulai matang dan dengkuran bendahara desa. Sampai suatu sore yang ganjil, ketika langit memutuskan untuk menangis.
+
+## Gerimis yang Memilih Kasih
+
+Bukan badai dahsyat, bukan pula hujan deras yang membersihkan. Hanya gerimis. Rintik-rintik halus yang turun dengan kelembutan kapas, jenis cuaca yang biasanya membuat orang menarik selimut lebih erat atau merenungkan makna puisi Chairil Anwar sambil menyeruput teh hangat. Namun, gerimis kali ini berbeda. Aneh. Mencurigakan.
+
+Pak Blangkon sedang melakukan ritual sorenya: menyenandungkan lagu dangdut koplo lawas untuk "Mahakarya Nusantara VII" – sebuah teknik fermentasi rahasia yang ia yakini memberikan semangat dan vitalitas pada mikroorganisme di dalamnya – ketika ia pertama kali menyadarinya. Air jatuh dari langit, ya, tapi hanya di satu area spesifik. Tepat di atas mahakaryanya. Seperti sorotan lampu panggung surgawi yang hanya menerangi tumpukan pupuknya.
+
+Ia mendongak, mengerutkan kening. Langit kelabu merata. Tidak ada awan aneh, tidak ada pesawat tanpa awak yang iseng, tidak ada malaikat usil dengan selang air. Ia melangkah mundur beberapa meter. Kering. Ia melangkah maju lagi. Basah. Blangkon di kepalanya mulai berubah warna, dari coklat tanah yang tenang menjadi hijau lumut lembab.
+
+Di seberang pagar bambu yang reyot, Nyonya Pujiastuti sedang menyapu terasnya dengan energi kompulsif, berusaha menghilangkan debu imajiner yang mungkin berani hinggap. Ia merasakan keanehan itu bukan dari kebasahan, tapi justru dari ketiadaannya. Halaman rumputnya, pot-pot bunganya yang tertata rapi, bahkan patung taman flamingo pink kesayangannya, semuanya kering kerontang. Namun, ia bisa melihat dengan jelas, di halaman tetangganya, tumpukan kotoran sapi terkutuk itu berkilauan basah di bawah gerimis yang sangat, sangat pilih kasih.
+
+"Ini tidak benar!" pekiknya, lebih kepada alam semesta daripada kepada siapa pun secara khusus. Baron Von Grumbles, merasakan kegelisahan majikannya, mulai mengeluarkan serangkaian gonggongan ultrasonik yang membuat beberapa serangga di radius lima meter mengalami disorientasi sesaat. "Ini melanggar hukum fisika! Melanggar peraturan RT nomor 5 tentang Distribusi Kelembaban yang Adil!"
+
+Sementara itu, beberapa rumah dari sana, Dr. Ardiansyah Wirjawan – atau Dr. Ardi, sebagaimana ia lebih suka dipanggil, meskipun gelar doktornya berasal dari kursus korespondensi online tentang "Prinsip-prinsip Termodinamika Terapan pada Pembuatan Roti Bakar" – merasakan getaran antisipasi ilmiah. Sebagai ahli meteorologi amatir desa (jabatan yang ia ciptakan sendiri), fenomena ini adalah jackpot. Ia segera mengeluarkan buku catatan anti-airnya, payung transparannya yang dilengkapi sensor kelembaban internal rakitan sendiri, dan termometer digital yang biasanya ia gunakan untuk mengukur suhu adonan roti.
+
+"Fenomenal!" gumamnya, matanya berbinar di balik kacamata tebal. "Presipitasi terfokus! Ini bisa merevolusi pemahaman kita tentang interaksi atmosferik tingkat mikro... atau mungkin hanya sprinkler rusak. Tapi kemungkinan pertama jauh lebih menarik!" Ia mulai mencatat data dengan kecepatan seorang stenografer yang kecanduan kafein: koordinat GPS tumpukan pupuk, tingkat kelembaban relatif tepat di atasnya (98%), tingkat kelembaban satu meter di sebelahnya (45%), suhu udara, kecepatan angin (hampir nol), dan warna blangkon Pak Blangkon (hijau lembab, kode warna #6B8E23 menurut perkiraannya).
+
+Gerimis itu berlangsung sekitar lima belas menit, dan selama itu, hanya "Mahakarya Nusantara VII" yang mendapatkan kehormatan dibasahi. Begitu rintik terakhir jatuh, seolah-olah keran langit ditutup tepat di atas targetnya, meninggalkan sisa desa dalam keadaan kering dan sedikit bingung. Pak Blangkon menatap pupuknya dengan campuran kebanggaan dan kebingungan. Nyonya Pujiastuti gemetar karena marah dan frustrasi. Dr. Ardi sudah mulai merumuskan hipotesis pertamanya yang melibatkan medan bio-elektro-fermentasi. Dan Baron Von Grumbles... mungkin sedang mempertimbangkan eksistensinya dalam frekuensi tinggi. Misteri Kelembaban Aromatik Selektif telah resmi dimulai.
+
+## Perspektif Pupuk, Paranoid, dan Pseudo-Sains
+
+Hari-hari berikutnya menjadi kanvas bagi teori-teori yang semakin liar dan tindakan-tindakan yang semakin absurd, semua dipicu oleh gerimis sore yang tak kunjung jera memilih targetnya. Setiap kali awan kelabu berkumpul dan rintik halus mulai turun, pola yang sama berulang: "Mahakarya Nusantara VII" basah kuyup, sementara seluruh Desa Suka Menumpuk lainnya tetap kering.
+
+**Sudut Pandang Pak Blangkon: Komunikasi Kosmik atau Kembung Kronis?**
+
+Pak Blangkon, pada awalnya, merasa tersanjung. Ia menafsirkan gerimis selektif ini sebagai bentuk pengakuan tertinggi dari alam semesta atas keunggulan pupuknya. "Lihat?" katanya pada ayam-ayamnya yang tampak tidak peduli, "Bahkan langit pun tahu mana pupuk terbaik di desa ini! Mahakarya Nusantara VII sedang diberkati!"
+
+Ia mulai memperlakukan gerimis itu sebagai entitas sadar. Ia mencoba berkomunikasi dengannya, melambai-lambaikan tangannya ke arah awan, dan tentu saja, menyanyikan lagu-lagu dangdut koplo dengan volume yang lebih keras dan penghayatan yang lebih mendalam. Ia yakin lagu favoritnya, "Goyang Dombret di Atas Kompos", memiliki frekuensi getaran yang selaras dengan energi kelembaban kosmik. Blangkonnya kini lebih sering berwarna hijau lembab atau bahkan biru laut saat gerimis sangat deras (secara lokal).
+
+Namun, seiring berjalannya waktu, kekhawatiran mulai merayap. Pupuk yang terlalu basah bisa mengalami fermentasi anaerobik yang tidak diinginkan, menghasilkan aroma yang lebih mirip telur busuk daripada tanah subur. "Jangan terlalu banyak minum, Nak," bisiknya pada tumpukan pupuk itu suatu sore, sambil menepuk-nepuk permukaannya yang lembab. "Nanti kamu kembung. Kualitasmu bisa turun. Padahal Kontes Pupuk Tahunan sudah dekat!" Obsesinya bergeser dari kebanggaan menjadi kecemasan paternalistik terhadap kondisi pencernaan mahakaryanya. Ia bahkan mulai mempertimbangkan untuk membuatkan payung raksasa dari terpal bekas dan bambu.
+
+**Sudut Pandang Nyonya Pujiastuti: Konspirasi Kotoran dan Krisis Kebersihan**
+
+Bagi Nyonya Pujiastuti, setiap gerimis selektif adalah serangan pribadi. Ia yakin seratus persen bahwa Pak Blangkon berada di balik semua ini. Bagaimana caranya, ia tidak tahu pasti. Mungkin semacam mesin cuaca rahasia yang disembunyikan di gudang alat taninya? Atau mungkin ia telah melakukan perjanjian gelap dengan dukun hujan lokal? Yang pasti, tujuannya jelas: membuatnya gila dengan aroma pupuk basah yang menyengat dan merusak tatanan alam semesta yang rapi.
+
+"Ini adalah agresi teritorial!" serunya dalam rapat RT darurat kedua (yang kini dihadiri empat orang, termasuk seorang pengantar paket yang kebetulan lewat dan merasa wajib mampir karena ada suguhan kue). "Pak Blangkon secara sengaja memanipulasi pola cuaca untuk mengganggu kedamaian dan kebersihan lingkungan saya! Ini pelanggaran HAM... Hak Asasi Mencium Udara Bersih!"
+
+Ia mulai mengambil tindakan defensif. Pertama, ia memasang pagar pembatas darurat di sepanjang perbatasan halamannya, terbuat dari kombinasi tirai kamar mandi motif ikan lumba-lumba, lembaran seng berkarat, dan beberapa payung rusak. Tentu saja, pagar itu tidak berpengaruh apa-apa terhadap gerimis yang datang dari atas. Kemudian, ia mulai menyalahkan Baron Von Grumbles. "Mungkin gonggonganmu itu, Baron! Frekuensinya terlalu tinggi! Mengacaukan ion-ion di atmosfer!" Anjing kecil itu hanya menatapnya dengan pandangan sedih, mungkin bertanya-tanya mengapa ia selalu menjadi kambing hitam sonik. Keputusasaan Nyonya Pujiastuti tumbuh seiring dengan setiap tetes hujan yang salah sasaran.
+
+**Sudut Pandang Dr. Ardi: Di Ambang Terobosan Ilmiah (atau Korsleting)**
+
+Dr. Ardi berada dalam elemennya. Fenomena ini adalah bahan bakar bagi mesin intelektualnya (yang, jujur saja, seringkali berjalan dengan uap imajinasi daripada data keras). Buku catatannya kini penuh dengan grafik, persamaan rumit (yang sebagian besar ia karang sendiri), dan sketsa-sketsa perangkat aneh.
+
+Hipotesis utamanya berkisar pada konsep "Medan Resonansi Bio-Fermentasi". Ia berteori bahwa proses penguraian organik yang intens dalam "Mahakarya Nusantara VII", diperkuat oleh frekuensi spesifik dari lagu dangdut Pak Blangkon, menciptakan medan energi unik yang menarik molekul air bermuatan dari awan gerimis terdekat. "Ini seperti magnet hidrologis!" jelasnya dengan antusias kepada siapa saja yang mau (atau terpaksa) mendengarkan. "Pupuk itu secara aktif 'memanggil' hujan!"
+
+Untuk membuktikan teorinya, ia mulai membangun sebuah perangkat di garasinya. Menggunakan bagian-bagian dari pemanggang roti tua, beberapa antena TV bekas, sebuah kumparan tembaga dari radio rusak, dan banyak sekali selotip, ia menciptakan apa yang disebutnya "Detektor dan Netralisator Medan Bio-Fermentasi" (DNMBF). Alat itu lebih mirip instalasi seni surealis daripada instrumen ilmiah, mengeluarkan bunyi mendesis yang konstan dan bau ozon yang samar saat dinyalakan. Ia yakin DNMBF dapat mengukur medan energi tersebut dan, jika diatur dengan benar, bahkan menetralkannya, mengembalikan distribusi gerimis ke keadaan normal yang membosankan. Ia tidak sabar menunggu gerimis berikutnya untuk menguji mahakaryanya.
+
+Desa Suka Menumpuk kini terbagi menjadi tiga kubu: kubu pemuja pupuk yang khawatir akan kelembaban berlebih, kubu paranoid anti-kotoran yang siap berperang demi udara bersih, dan kubu ilmuwan gila yang bersemangat di ambang penemuan (atau ledakan kecil). Gerimis, sang protagonis bisu dalam drama ini, terus turun dengan ketidakpedulian yang selektif, tidak menyadari kekacauan yang ditimbulkannya di bawah sana.
+
+## Klimaks Kelembaban dan Pencerahan Sprinkler
+
+Hari itu tiba. Awan kelabu menggantung lebih rendah dari biasanya, berat dengan janji kelembaban. Udara terasa kental, sarat dengan antisipasi dan aroma pupuk yang tak terhindarkan. Ketika tetes pertama jatuh, semua mata tertuju pada "Mahakarya Nusantara VII". Dan kali ini, gerimis itu melampaui dirinya sendiri.
+
+Bukan lagi sekadar membasahi seluruh tumpukan. Tidak. Kali ini, hujan itu turun dengan presisi laser, membentuk satu lingkaran kecil air yang berkilauan tepat di tengah-tengah puncak mahakarya pupuk Pak Blangkon. Seperti Tuhan sedang menyorot titik tertentu dengan kaca pembesar surgawi. Itu adalah pertunjukan keanehan meteorologis yang paling spektakuler sejauh ini.
+
+Pak Blangkon, melihat fokus intens pada jantung pupuknya, dilanda kepanikan murni. Ini bukan lagi berkah, ini intervensi berlebihan! "Tidak! Terlalu fokus! Nanti dia masuk angin di bagian tengahnya saja!" serunya. Dalam upaya putus asa untuk menenangkan atau mungkin membubarkan konsentrasi kelembaban ini, ia melakukan satu-satunya hal yang ia tahu: ia menyanyikan "Goyang Dombret di Atas Kompos" dengan kekuatan paru-paru penuh, nadanya sedikit fals karena panik, berharap getaran soniknya bisa menyebarkan perhatian gerimis itu secara lebih merata. Blangkonnya berkedip-kedip antara biru tua dan ungu gelap, sebuah indikator stres tingkat tinggi.
+
+Di seberang pagar, Nyonya Pujiastuti mencapai titik puncaknya. Kesabarannya, yang sudah setipis kertas tisu basah, akhirnya robek. "Cukup sudah!" raungnya. "Jika alam semesta tidak bisa adil, maka aku yang akan menegakkan keadilan distributif!" Ia menyeret selang air tamannya, memasangnya ke keran dengan gerakan kasar, dan mengarahkannya ke pupuk Pak Blangkon. "Rasakan ini, wahai Monumen Kejorokan! Aku akan memberimu kelembaban yang sesungguhnya, bukan gerimis manja pilih kasihmu itu!" Air menyembur dari ujung selang dengan tekanan yang cukup kuat.
+
+Sementara itu, Dr. Ardi melihat ini sebagai momen kebenaran. Dengan tangan gemetar karena semangat ilmiah (dan mungkin sedikit arus listrik liar dari alatnya), ia menyeret DNMBF buatannya ke halaman depan. "Sekarang! Kita akan ukur medan itu dan menetralkannya!" teriaknya, lebih pada dirinya sendiri daripada siapa pun. Ia memutar kenop besar bertuliskan "INTENSITAS NETRALISASI" (yang sebenarnya terhubung ke elemen pemanas pemanggang roti) ke posisi maksimal. Alat itu mulai mendesis lebih keras, mengeluarkan percikan api kecil, dan menyebarkan bau roti gosong yang bersaing sengit dengan aroma pupuk basah.
+
+Kekacauan mencapai puncaknya. Pak Blangkon bernyanyi sumbang, Nyonya Pujiastuti menyiram dengan membabi buta, Dr. Ardi bersiap untuk merevolusi (atau membakar) ilmu pengetahuan. Baron Von Grumbles berputar-putar dalam lingkaran kecil, mungkin mencoba menghasilkan medan gaya ultrasonik pelindung.
+
+Dan kemudian, terjadi sesuatu yang tidak terduga, namun sangat biasa.
+
+Selang air Nyonya Pujiastuti, yang ia ayunkan dengan liar, secara tidak sengaja menyemprot ke arah pagar pembatas halaman tetangga sebelah – rumah Pak Suryo, seorang akuntan yang sangat pendiam dan sering bepergian, yang keberadaannya nyaris tak terlihat di desa itu. Semprotan air itu mengenai sesuatu yang tersembunyi di balik semak bugenvil yang lebat: sebuah kepala *sprinkler* taman otomatis.
+
+Kepala *sprinkler* itu, yang tampaknya sudah agak rusak dan sedikit macet, tersentak oleh hantaman air. Alih-alih kembali ke posisi semula, ia berputar sedikit dan mulai menyemprotkan air halus ke arah yang sama sekali berbeda: tepat ke arah Dr. Ardi dan alat DNMBF-nya.
+
+"Eureka!" pekik Dr. Ardi, sesaat sebelum ia basah kuyup dan alatnya mengeluarkan bunyi *zzzaapp!* keras diikuti kepulan asap hitam, memicu sekring di seluruh rumahnya dan membuat separuh desa mengalami kedipan listrik sesaat.
+
+Dalam kebingungan pasca-korsleting itu, Nyonya Pujiastuti menghentikan semprotannya. Pak Blangkon berhenti bernyanyi. Gerimis selektif di atas pupuknya juga tiba-tiba berhenti. Semua orang menatap *sprinkler* yang kini dengan riang menyirami Dr. Ardi yang basah dan terbatuk-batuk.
+
+Dan tiba-tiba, semuanya menjadi jelas. Sangat jelas. Tersembunyi di depan mata selama ini.
+
+Kepala *sprinkler* Pak Suryo yang rusak. Itu penyebabnya. Kemungkinan besar, ia disetel untuk menyala sebentar setiap sore. Karena macet pada sudut yang aneh, dan mungkin karena tekanan air di desa sedikit menurun saat gerimis mulai (karena orang-orang mulai menggunakan air atau mungkin hanya kebetulan belaka), *sprinkler* itu hanya mengeluarkan semprotan air yang sangat halus. Angin sepoi-sepoi yang selalu datang bersama gerimis sore kebetulan bertiup dari arah yang tepat, membawa kabut air halus itu melintasi pagar dan mendarat dengan sempurna di atas tumpukan pupuk Pak Blangkon. Itu bukan gerimis selektif dari langit; itu adalah irigasi otomatis yang salah arah dan sangat spesifik.
+
+Lagu dangdut Pak Blangkon? Tidak ada hubungannya. Medan bio-fermentasi Dr. Ardi? Fantasi berbasis roti bakar. Gonggongan ultrasonik Baron Von Grumbles? Hanya anjing yang stres. Konspirasi Pak Blangkon? Hanya paranoia Nyonya Pujiastuti.
+
+Penyebabnya adalah prosaik, mekanis, dan sedikit membosankan: pipa ledeng yang buruk.
+
+## Aroma Normalitas (Yang Relatif)
+
+Ada keheningan yang canggung, hanya dipecahkan oleh suara mendesis terakhir dari DNMBF yang sekarat dan suara *sprinkler* yang terus menyirami Dr. Ardi. Nyonya Pujiastuti menurunkan selangnya perlahan, wajahnya campuran antara malu dan lega yang aneh. Pak Blangkon menatap *sprinkler* itu, lalu ke pupuknya, lalu ke langit yang kini mulai cerah. Kekecewaan halus terlihat di matanya – pupuknya tidak se-kosmik yang ia kira – tetapi juga kelegaan bahwa ia tidak perlu lagi khawatir tentang "Mahakarya Nusantara VII" yang kembung. Blangkonnya perlahan kembali ke warna coklat tanah yang netral.
+
+Dr. Ardi, setelah berhasil mematikan *sprinkler* itu (dengan sedikit bantuan tendangan dari Nyonya Pujiastuti), berdiri meneteskan air, memandangi alatnya yang berasap. "Hmm," gumamnya, "Data baru ini menunjukkan kemungkinan adanya interaksi kuantum antara tekanan hidrolik suboptimal dan sudut dispersi *sprinkler* yang tidak terkalibrasi... Mungkin *sprinkler* itu sendiri memiliki semacam kesadaran rudimenter..." Obsesinya hanya berganti target.
+
+Pak Suryo, sang akuntan, kembali dari perjalanan bisnisnya seminggu kemudian dan memperbaiki *sprinkler* itu tanpa banyak komentar, tampaknya tidak menyadari drama meteorologis skala kecil yang telah dipicunya. Gerimis sore berikutnya turun secara merata di seluruh Desa Suka Menumpuk, membasahi halaman Nyonya Pujiastuti, jalanan desa, dan tentu saja, "Mahakarya Nusantara VII" – tetapi tidak lebih dari bagian desa lainnya.
+
+Normalitas, atau setidaknya versi Desa Suka Menumpuk dari normalitas, telah kembali. Pak Blangkon kembali fokus mempersiapkan pupuknya untuk Kontes Pupuk Tahunan, kini dengan nyanyian dangdut yang sedikit kurang bersemangat kosmik. Nyonya Pujiastuti menemukan target baru untuk keluhannya: layangan anak-anak yang terbang terlalu rendah di atas tamannya. Dr. Ardi mulai merancang "Detektor Kesadaran Sprinkler". Baron Von Grumbles kembali menggonggong dalam keheningan ultrasoniknya, mungkin merenungkan sifat realitas yang absurd dan seringkali mengecewakan.
+
+Desa Suka Menumpuk terus berputar dalam ritme kehidupannya yang unik, di mana aroma pupuk kandang adalah konstanta, gerimis kini hanya sekadar gerimis, dan misteri terbesar berikutnya mungkin hanya soal siapa yang mengambil kue terakhir di rapat RT. Keajaiban mungkin tidak datang dari langit, tetapi dari kerusakan pipa ledeng yang tepat waktu. Dan dalam skala kosmik hal-hal aneh, mungkin itu sudah cukup ajaib.
+
+---
+**Illustration:** "An absurd scene in a village: In the foreground, a middle-aged Indonesian man wearing a color-changing blangkon hat (now a neutral brown) looks slightly disappointed at a large, steaming pile of manure. Nearby, a neurotic woman in a house dress awkwardly holds a garden hose, looking embarrassed. A small chihuahua at her feet looks confused. In the background, slightly obscured by bushes, a malfunctioning lawn sprinkler belonging to a neighbour is clearly visible, spraying a fine mist directly towards the manure pile before it was presumably fixed. Another man in a damp, slightly smoking lab coat stares intently at the sprinkler, holding the charred remains of a toaster-like contraption. The sky is clearing, sunlight breaking through grey clouds, suggesting the strange localized rain has ended."

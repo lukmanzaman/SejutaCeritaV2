@@ -1,0 +1,70 @@
+# Balada Asin dan Fermentasi di Gang Sempit
+
+Di sudut kota yang namanya sudah agak pudar dari peta resmi, terselip sebuah gang bernama Gang Sempit Harapan Pupus. Bukan karena penduduknya pesimis kronis, tapi lebih karena harapan untuk menemukan alamat di gang ini seringkali pupus di tengah jalan akibat penomoran rumah yang lebih menyerupai pola acak ketimbang sistematis. Di gang inilah bermukim dua jiwa unik, Pak Sugondo, seorang pensiunan ahli cuaca yang kini mengabdikan hidupnya pada ikan asin, dan Bu Retno, tetangganya yang meyakini potensi terpendam dalam sebongkah tempe. Kisah mereka adalah tentang asinnya kehidupan dan manisnya fermentasi harapan yang absurd.
+
+## Bab I: Pak Sugondo dan Migrasi Jambal Roti Antar Genteng
+
+Pak Sugondo, pria berperut maju dengan kacamata tebal yang sering melorot ke ujung hidung, memiliki teori. Bukan teori relativitas atau konspirasi pendaratan di bulan palsu, melainkan teori Migrasi Musiman Ikan Asin Jambal Roti. Menurut catatannya yang ditulis rapi dalam buku bersampul kulit imitasi motif kulit buaya (yang ironisnya dibelinya saat diskon besar-besaran di toko perlengkapan kantor), ikan asin jenis ini, setelah melalui proses pengasinan dan penjemuran yang tepat, akan mengembangkan semacam insting navigasi purba. Insting ini, menurut Pak Sugondo, mendorong mereka untuk melakukan perjalanan singkat namun signifikan, biasanya dari jemuran di halaman belakang menuju... yah, ini bagian yang masih diteliti Pak Sugondo.
+
+Pagi itu, seperti pagi-pagi lainnya, Pak Sugondo memulai ritualnya. Dengan khidmat, ia mengeluarkan seekor Ikan Asin Jambal Roti pilihan dari stoples kaca besar berlabel "Subjek Penelitian JR-07". Ikan asin itu tampak kering, kaku, dan sangat asin—persis seperti deskripsi standar ikan asin pada umumnya. Namun di mata Pak Sugondo, JR-07 memiliki aura petualang. "Hari ini, Nak," bisik Pak Sugondo pada ikan asin itu, "cuaca mendukung. Angin barat daya bertiup stabil 3 knot per jam, kelembaban udara 68%, potensi hujan lokal di sore hari kurang dari 15%. Kondisi ideal untuk fase awal migrasi."
+
+Ia kemudian memasang sebuah pita kertas kecil berwarna merah pada ekor JR-07, yang telah diberi nomor seri dan tanggal. Ini adalah bagian dari "Program Pelacakan Migrasi Ikan Asin" (PPMIA) swadaya miliknya. Setelah itu, dengan hati-hati, ia meletakkan JR-07 di atas para-para bambu di halaman belakang rumahnya, tepat di bawah sinar matahari pagi yang malu-malu.
+
+"Terbanglah, Nak! Temukan takdirmu!" seru Pak Sugondo dengan nada dramatis, seolah melepas elang pemburu ke alam liar, bukan sepotong ikan mati yang diawetkan dengan garam. Ia lalu masuk ke dalam rumah, duduk di depan meja kerjanya yang penuh dengan peta angin, tabel pasang surut (meskipun Gang Sempit Harapan Pupus berjarak puluhan kilometer dari laut terdekat), dan tumpukan buku meteorologi usang. Ia mulai mencatat: "Pukul 07:15 - Subjek JR-07 dilepas di titik koordinat Alpha (para-para bambu). Kondisi subjek: stabil, tampak bersemangat (berdasarkan tingkat kekeringan optimal)."
+
+Tentu saja, "migrasi" yang dimaksud Pak Sugondo seringkali berakhir dengan JR-07 ditemukan tersangkut di talang air rumah Bu Retno, mendarat darurat di pot kaktus Pak RT, atau, dalam satu kasus yang membingungkan, menempel di antena parabola milik Haji Sobirin yang sedang menayangkan siaran langsung pertandingan "Star Battles: Episode IX - Kebangkitan Skywalker". Pak Sugondo selalu punya penjelasan ilmiah versinya sendiri untuk setiap penemuan ini. "Interferensi medan magnetik lokal," gumamnya saat menemukan JR-06 di dalam sepatu bot tetangga. "Anomali gravitasi mikro akibat komposisi genteng," jelasnya saat JR-05 mendarat di atap pos ronda. Ia tak pernah mempertimbangkan faktor seperti angin kencang yang sesekali berhembus aneh di gang sempit itu, atau kucing belang tiga bernama Meongski yang terkenal jahil dan memiliki ketertarikan aneh pada benda-benda beraroma kuat.
+
+## Bab II: Bu Retno dan Filsafat Fermentasi Tempe
+
+Di seberang rumah Pak Sugondo, Bu Retno sedang khusyuk bermeditasi di depan sebongkah tempe segar yang baru dibelinya dari langganan. Bu Retno, wanita ramah dengan senyum yang bisa meredakan tangis bayi atau kemarahan petugas penagih utang, adalah seorang praktisi "Tempeologi"—sebuah aliran kepercayaan pribadi yang meyakini bahwa tempe, melalui proses fermentasinya, menyerap dan memancarkan energi emosional lingkungan sekitarnya.
+
+"Oh, Tempe Agung," gumam Bu Retno sambil mengelus lembut permukaan tempe yang mulai ditumbuhi jamur Rhizopus oligosporus putih halus. "Hari ini, aku merasakan sedikit kegelisahan. Apakah ini pertanda bahwa persediaan gula di warung sebelah akan habis lagi? Atau hanya karena aku lupa di mana menaruh kunci gudang?"
+
+Menurut Bu Retno, pola pertumbuhan jamur pada tempe bukanlah sekadar proses biologis. Itu adalah bahasa. Bintik hitam yang muncul acak? Itu adalah ekspresi keraguan kosmik. Serabut putih yang tumbuh tebal dan merata? Tanda keharmonisan rumah tangga. Jika tempe terasa sedikit lebih hangat dari biasanya? Itu artinya ia sedang "bahagia" atau mungkin menyerap terlalu banyak energi positif dari sinetron Turki yang ditonton Bu Retno semalam.
+
+Bu Retno bahkan membuka praktik konsultasi kecil-kecilan bernama "Terapi Sentuhan Tempe". Para tetangga yang putus asa dengan masalah hidup—mulai dari jodoh yang tak kunjung datang hingga tagihan listrik yang membengkak—akan datang membawa masalah mereka (dan kadang sebongkah tempe sebagai media). Bu Retno akan meletakkan tangan di atas tempe tersebut, memejamkan mata, dan "membaca" getaran serta pola fermentasinya.
+
+"Hmm," kata Bu Retno pada Marni, seorang gadis muda yang galau karena pacarnya tak kunjung melamar. Bu Retno menatap intens tempe yang dibawa Marni. "Tempe ini menunjukkan pola 'Kedelai Ragu Merajut Benang'. Artinya, ada keraguan dalam hubunganmu, tapi benang jamur putih ini masih kuat. Saranku, coba masak tempe ini jadi orek tempe pedas manis. Pedasnya untuk memicu semangat, manisnya untuk menjaga harapan. Sajikan saat makan malam romantis." Ajaibnya, beberapa saran Bu Retno, meskipun terdengar aneh, kadang berhasil—lebih karena efek plasebo atau kebetulan belaka, tapi cukup untuk menjaga reputasinya sebagai "Pawang Tempe" di Gang Sempit Harapan Pupus.
+
+Hari itu, tempe pribadi Bu Retno menunjukkan pola yang tidak biasa. Ada semacam guratan melingkar konsentris di tengahnya, menyerupai target panahan mini. "Aneh," gumam Bu Retno. "Pola 'Pusaran Takdir Kedelai'. Ini biasanya muncul sebelum peristiwa besar terjadi di gang ini. Terakhir kali muncul tepat sebelum lomba makan kerupuk 17 Agustusan tahun lalu berakhir ricuh karena Pak RT tidak sengaja menelan kerupuk beserta talinya." Bu Retno merasakan firasat. Sesuatu yang signifikan, melibatkan asin dan fermentasi, akan segera terjadi.
+
+## Bab III: Insiden di Persimpangan Takdir (dan Atap Rumah)
+
+Sore harinya, angin bertiup sedikit lebih kencang dari prediksi Pak Sugondo. Di atas para-para bambu, JR-07, Ikan Asin Jambal Roti yang kering dan ringan itu, mulai bergetar. Sebuah hembusan angin yang cukup kuat datang menyapu halaman belakang Pak Sugondo. JR-07 terangkat, melayang sejenak seperti layang-layang putus, lalu terbawa angin melintasi pagar pembatas.
+
+Pak Sugondo, yang sedang asyik menggambar diagram alir potensi jalur migrasi JR-07 berdasarkan posisi rasi bintang (yang tentu saja tidak terlihat di siang hari), tidak menyadari kepergian subjek penelitiannya. Ia terlalu fokus mencoba menghubungkan pola bintang Orion dengan kemungkinan lokasi pendaratan ikan asin di sekitar tiang listrik ujung gang.
+
+Sementara itu, Bu Retno sedang melakukan ritual sorenya: menyiram tanaman lidah mertua sambil bersenandung pelan lagu dangdut lawas. Tiba-tiba, sebuah benda pipih, kering, dan beraroma khas mendarat dengan bunyi "pluk" lembut tepat di atas kepalanya, menyangkut di sanggulnya yang kokoh. Bu Retno terkejut, tangannya reflek menggapai kepalanya.
+
+"Astaga! Hujan ikan asin?" serunya, lebih bingung daripada panik. Ia mencabut benda itu dari sanggulnya dan menatapnya. Pita merah bernomor JR-07 berkibar-kibar kecil. "Oh, ini pasti ulah Pak Gondo lagi," desahnya sambil tersenyum geli. Ia sudah terbiasa dengan "fenomena alam" ikan asin terbang di sekitar rumah tetangganya itu.
+
+Namun, sebelum Bu Retno sempat memanggil Pak Sugondo, sesuatu yang lain terjadi. Meongski, si kucing belang tiga oportunis, yang sedari tadi mengintai dari atas tembok, melihat JR-07 sebagai camilan sore yang tak terduga. Dengan lompatan gesit, Meongski mendarat di halaman Bu Retno, tepat di dekat kaki Bu Retno yang masih memegang ikan asin itu.
+
+"Pus! Hus! Jangan!" seru Bu Retno. Tapi Meongski lebih cepat. Ia menyambar JR-07 dari tangan Bu Retno dan kabur secepat kilat, melompati pagar, dan menghilang di antara pot-pot tanaman.
+
+Tepat pada saat itu, Pak Sugondo keluar rumah dengan membawa teropong bintang (yang digunakannya untuk mencari ikan asin, bukan benda langit). "Bu Retno! Apakah Anda melihat subjek JR-07? Menurut perhitungan saya, dia seharusnya mendarat di sekitar zona... eh..." Pak Sugondo menghentikan kalimatnya saat melihat ekspresi Bu Retno yang setengah geli, setengah kesal.
+
+"Terbang lagi, Pak?" tanya Bu Retno datar. "Kali ini 'migrasi'-nya disponsori oleh Meongski. Dibawa kabur ke arah sana," tunjuknya ke arah Meongski menghilang.
+
+Pak Sugondo menghela napas panjang. "Variabel tak terduga," gumamnya sambil mencatat di buku kecilnya. "Faktor eksternal: Felis Catus lokal dengan motivasi kuliner. Perlu penyesuaian model prediktif."
+
+## Bab IV: Festival Asin dan Fermentasi yang Tak Terlupakan
+
+Kejadian ikan asin yang dicuri Meongski menjadi percakapan hangat di Gang Sempit Harapan Pupus. Entah bagaimana, ide tercetus untuk mengadakan sebuah festival kecil-kecilan: "Festival Harmoni Asin dan Fermentasi". Tujuannya? Merayakan keunikan Pak Sugondo dan Bu Retno, sekaligus mencoba mendamaikan "dua kekuatan alam" yang mereka wakili. Pak RT, yang selalu antusias dengan kegiatan yang melibatkan makanan gratis, langsung setuju.
+
+Persiapan dimulai. Pak Sugondo ditugaskan untuk mendemonstrasikan "peluncuran terkontrol" ikan asin jenis teri medan (yang dianggapnya lebih aerodinamis untuk jarak pendek), lengkap dengan penjelasan ilmiah versinya tentang pengaruh tekanan udara pada lintasan terbang ikan asin. Bu Retno diminta mengadakan sesi "Meditasi Tempe Massal", di mana warga diajak merasakan "getaran positif kedelai" sambil memegang tempe hangat.
+
+Puncak acara adalah "Lomba Kreasi Masakan Ikan Asin dan Tempe". Peraturannya sederhana: hidangan harus menggunakan kedua bahan utama tersebut. Dari sinilah kekacauan bermula. Muncul kreasi-kreasi ajaib seperti "Es Krim Rasa Tempe Mendoan dengan Taburan Bubuk Ikan Asin Gabus", "Sushi Gulung Ikan Peda dan Tempe Bacem", hingga "Puding Karamel Saus Sambal Terasi Ikan Asin". Para juri, yang terdiri dari Pak RT, Haji Sobirin, dan seorang penjual jamu keliling yang kebetulan lewat, tampak pucat pasi setelah mencicipi hidangan ketiga.
+
+Demonstrasi Pak Sugondo juga tidak berjalan mulus. Ikan teri medan yang diluncurkannya dengan ketapel buatan sendiri malah mendarat di mangkuk es campur milik istri Pak RT, menyebabkan kehebohan kecil. Sementara itu, sesi Meditasi Tempe Massal Bu Retno terganggu oleh suara keras dari pengeras suara penjual tahu bulat yang mangkal di ujung gang ("Tahu~ Bulat~ Digoreng Dadakan~ Lima Ratusan~ Gurih-gurih Enyoy~"), yang getarannya menurut Bu Retno "mengganggu aliran energi fermentasi".
+
+Di tengah keriuhan festival, Meongski muncul kembali. Kali ini, ia tidak mencuri ikan asin. Ia datang membawa sesuatu di mulutnya: bukan JR-07, melainkan sebuah dompet kulit usang. Dompet itu dijatuhkannya tepat di kaki Pak RT. Ternyata dompet itu milik seorang turis asing yang kehilangan dompetnya seminggu lalu saat nekat mencoba mencari alamat di Gang Sempit Harapan Pupus. Penemuan dompet ini mengalihkan perhatian semua orang dari kekacauan festival. Pak RT menjadi pahlawan lokal (lagi), dan Meongski mendapat hadiah seekor ikan pindang besar.
+
+Pak Sugondo dan Bu Retno saling pandang di tengah keramaian yang kini merayakan penemuan dompet. Pak Sugondo mengangkat bahu. "Sepertinya model prediktif migrasi saya perlu memasukkan faktor altruisme kucing," katanya datar.
+
+Bu Retno tersenyum sambil melihat tempe di tangannya yang kini menunjukkan pola baru: seperti bekas cakaran kecil yang samar. "Dan tempe ini bilang... terkadang, kejutan terbaik datang dari tempat yang paling tidak terduga. Mungkin bukan dari ikan asin terbang atau tempe berbisik, tapi dari seekor kucing pencuri yang baik hati."
+
+Malam itu, Gang Sempit Harapan Pupus kembali tenang. Aroma samar ikan asin dan tempe goreng sisa festival masih tercium di udara. Pak Sugondo kembali ke mejanya, mulai merancang ulang model migrasi ikan asinnya dengan memasukkan "koefisien Meongski". Bu Retno menyimpan sisa tempe meditasinya, yakin bahwa pola cakaran itu adalah pertanda era baru "keharmonisan antar spesies" di gang mereka. Kehidupan di Gang Sempit Harapan Pupus terus berjalan dengan logika absurdnya sendiri, di mana ikan asin bisa terbang (dengan sedikit bantuan angin dan imajinasi), dan tempe bisa menyimpan rahasia alam semesta (jika Anda bertanya pada orang yang tepat). Dan entah kenapa, itu semua terasa... normal.
+
+---
+**Illustration:** "A whimsical scene in a narrow Indonesian alleyway named 'Gang Sempit Harapan Pupus'. In the foreground, a slightly plump man (Pak Sugondo) with thick glasses peers through a star-gazing telescope aimed horizontally towards a neighbor's roof, looking for a dried salted fish (Ikan Asin JR-07) marked with a tiny red ribbon. Nearby, a smiling woman (Bu Retno) holds a block of tempeh that has a faint, swirling pattern on its white surface, looking at it intently. A mischievous calico cat (Meongski) is seen slinking away in the background, holding the same dried fish in its mouth."

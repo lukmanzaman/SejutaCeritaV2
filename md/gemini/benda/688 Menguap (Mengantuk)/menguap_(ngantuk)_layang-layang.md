@@ -1,0 +1,106 @@
+# Urusan Udara Ringan dan Mata Berat
+
+## Selamat Datang (atau Terserahlah) di Ngantukpuro
+
+Ngantukpuro bukanlah kota yang dirancang untuk orang-orang yang bersemangat pagi. Sejujurnya, Ngantukpuro nyaris tidak dirancang sama sekali. Legenda urban—yang kebenarannya mungkin setipis kertas formulir keluhan warga yang menumpuk di balai kota—menyebutkan bahwa cetak biru asli kota ini hilang karena arsiteknya tertidur di atasnya saat makan siang, dan para pekerja konstruksi, yang juga mengantuk berat, memutuskan untuk membangun berdasarkan noda saus tomat dan remah roti yang tertinggal. Hasilnya adalah sebuah kota dengan tata ruang yang membingungkan, bangunan-bangunan yang miring pada sudut-sudut ganjil (sering disebut "Gaya Arsitektur Lelah"), dan jaringan jalan yang lebih mirip tumpahan mi instan daripada sistem transportasi.
+
+Masalah utama Ngantukpuro, yang mungkin sudah bisa Anda tebak dari namanya dan deskripsi arsitekturnya, adalah kantuk kolektif yang kronis. Bukan sekadar rasa ingin tidur siang biasa. Ini adalah fenomena epidemiologis yang membuat produktivitas kota merosot ke level yang bahkan bisa membuat kungkang terlihat hiperaktif. Alarm weker di Ngantukpuro dianggap sebagai alat penyiksaan abad pertengahan. Kafe-kafe hanya menyajikan kopi tanpa kafein varian "ekstra lemah lembut". Jam kota besar di alun-alun secara konsisten terlambat tiga jam dua puluh menit, bukan karena rusak, tapi karena petugas pengatur jamnya selalu ketiduran saat sesi penyesuaian mingguan.
+
+Dan di tengah episentrum kelesuan ini, berdiri sebuah lembaga dengan nama yang luar biasa megah dan, seperti kebanyakan hal di Ngantukpuro, agak tidak relevan: Departemen Urusan Udara Ringan dan Fenomena Atmosfer Dangkal (DUURAFAD). Kepala departemen ini adalah seorang pria bernama Bronto Kasmanto. Pak Bronto adalah perwujudan sempurna dari semangat Ngantukpuro: seorang birokrat paruh baya dengan kantung mata yang bisa menampung bekal makan siang, yang semangat hidupnya tampaknya terkuras setiap kali ia harus menandatangani dokumen lebih dari satu halaman. Obsesinya bukan pada udara ringan atau fenomena atmosfer, tapi pada formulir, stempel, dan prosedur operasional standar yang serumit instruksi perakitan perabotan Swedia yang diterjemahkan bolak-balik melalui lima bahasa berbeda.
+
+Saat ini, Pak Bronto sedang menghadapi tantangan terbesar dalam karirnya (setidaknya, menurut memo internal yang ia kirimkan kepada dirinya sendiri setiap pagi): penyelenggaraan "Festival Layang-Layang Tahunan Anti-Gravitasi (Semu) Ngantukpuro ke-47". Festival ini, seperti namanya yang canggung, adalah salah satu dari sedikit tradisi kota yang bertahan, terutama karena melibatkan aktivitas yang bisa dilakukan sambil setengah tertidur. Namun, bagi Pak Bronto, ini adalah mimpi buruk birokrasi. Formulir pendaftaran, izin ketinggian terbang, regulasi warna benang, standar keamanan anti-terjerat burung dara yang sedang tidur siang—semuanya membutuhkan perhatiannya yang terbagi antara tugas dan keinginan tak tertahankan untuk merebahkan kepala di atas tumpukan kertas karbon rangkap tiga.
+
+Pagi itu, kantor DUURAFAD yang remang-remang (lampu neonnya sering berkedip seirama dengkuran halus Pak Bronto) kedatangan tamu. Seorang wanita muda dengan rambut dikuncir dua yang tampak sedikit terlalu berenergi untuk standar Ngantukpuro—meskipun "sedikit terlalu berenergi" di sini berarti ia mampu berdiri tegak tanpa bersandar pada dinding selama lebih dari lima menit. Namanya Agnes Puspita Rini. Di tangannya tergenggam sesuatu yang menyerupai ikan kembung perak raksasa yang kempes, terbuat dari bahan terpal bekas spanduk iklan obat tidur. Ini adalah layang-layangnya.
+
+## Formulir, Ikan Kembung, dan Teori Konspirasi Selai Kacang
+
+"Selamat... *huuaaahmm*... pagi," sapa Pak Bronto, berusaha keras menahan kuap yang mengancam merobek rahangnya. Ia menatap layang-layang Agnes dengan ekspresi campuran antara kebingungan dan keletihan. "Ada keperluan apa, Nona...?" Ia melirik kertas catatan di mejanya, mencari nama tamu yang seharusnya sudah dijadwalkan, tapi hanya menemukan coretan abstrak yang ia buat saat setengah tertidur kemarin sore.
+
+"Agnes Puspita Rini, Pak," jawab Agnes dengan suara yang ceria, kontras dengan atmosfer ruangan yang lebih cocok untuk hibernasi beruang. "Saya mau mendaftar untuk Festival Layang-Layang!"
+
+Pak Bronto menghela napas panjang, suara yang mirip ban kempes perlahan. "Ah, ya. Festival. Tentu saja." Ia mulai merogoh laci mejanya, mengeluarkan setumpuk formulir yang tebalnya bisa menyaingi novel epik fantasi. "Silakan isi Formulir Pendaftaran Peserta (FPP-LK/47), Lampiran Spesifikasi Layang-Layang (LSL-rev.8B), Surat Pernyataan Tidak Akan Mengganggu Pola Migrasi Kelelawar Ngantuk (SPTMKN), dan jangan lupa tiga lembar pasfoto terbaru ukuran 4x6 dengan latar belakang warna... sebentar..." Ia memeriksa buku peraturan setebal batu bata. "...warna 'Biru Langit Sebelum Hujan Gerimis di Hari Selasa'. Dan materai, tentu saja. Tiga buah. Satu untuk setiap formulir utama."
+
+Agnes mengerjap. "Tapi, Pak, ini kan cuma festival layang-layang?"
+
+"Nona Rini," kata Pak Bronto dengan nada lelah yang dipaksakan terdengar tegas, "Urusan Udara Ringan adalah urusan serius. Terutama di Ngantukpuro. Gravitasi di sini cenderung lebih... persuasif. Kita tidak bisa sembarangan membiarkan objek terbang tanpa dokumentasi yang memadai. Bagaimana jika layang-layang Anda, misalnya, secara tidak sengaja menghipnotis populasi siput kebun untuk melakukan tarian massal? Belum ada formulirnya untuk itu!"
+
+Agnes memandang layang-layang ikan kembungnya, lalu kembali ke Pak Bronto. "Saya cukup yakin layangan saya tidak akan menghipnotis siput, Pak. Tapi saya punya teori lain tentang kenapa semua orang di kota ini selalu mengantuk."
+
+Pak Bronto mengangkat alisnya sedikit, sebuah usaha yang tampak menghabiskan banyak energi. "Oh ya? Teori apa? Apakah sudah Anda ajukan melalui Formulir Usulan Teori Konspirasi Warga (FUTKW-03)?"
+
+"Belum, tapi dengarkan ini," kata Agnes, mendekat ke meja Pak Bronto dengan gaya konspirator. "Ini pasti ada hubungannya dengan frekuensi radio aneh yang dipancarkan oleh pabrik selai kacang di pinggir kota! Saya yakin mereka diam-diam menyiarkan gelombang subsonik penidur massal!"
+
+Pak Bronto menatapnya kosong sejenak, lalu perlahan menggeleng. "Nona Rini, teori Anda sangat... imajinatif. Tapi pabrik selai kacang itu sudah tutup lima tahun lalu. Sekarang jadi gudang penyimpanan bantal bekas." Ia kembali menyodorkan tumpukan formulir. "Isi saja ini. Dan pastikan spesifikasi benang layang-layang Anda sesuai dengan standar SNI-Ngantukpuro 778/KUAP/2023."
+
+Agnes mendesah, mengambil formulir-formulir itu. Saat ia mengisi bagian spesifikasi benang, ia menulis dengan agak ragu: "Benang jahit katun, warna pelangi pudar, hasil daur ulang dari selimut bulu angsa warisan Nenek Buyut yang terkenal karena *tidak pernah bisa tidur*." Ia sengaja menulis bagian terakhir itu dengan huruf miring, berharap ada sedikit ironi yang bisa menembus lapisan birokrasi Pak Bronto. Tentu saja, tidak. Pak Bronto hanya meliriknya sekilas, lalu mengangguk pelan, lebih karena gerakan otomatis daripada pemahaman. Detail kecil ini, benang dari selimut nenek buyut yang insomnia, tenggelam dalam lautan kertas dan kelelahan administratif.
+
+## Profesor Zzz dan Hipotesis Awan Membosankan
+
+Sementara Agnes berjibaku dengan formulir dan Pak Bronto kembali berjuang melawan gravitasi kelopak matanya, di sudut lain Ngantukpuro, seorang ilmuwan eksentrik sedang mempersiapkan eksperimen terbarunya. Profesor Al Ghozali, atau lebih dikenal sebagai Profesor Zzz karena kebiasaannya tertidur di tengah presentasi ilmiahnya sendiri, adalah satu-satunya akademisi di kota yang secara aktif (jika kata 'aktif' bisa diterapkan pada seseorang yang rata-rata bergerak dua meter per jam) meneliti fenomena kantuk massal.
+
+Profesor Zzz memiliki laboratorium darurat di bekas toko kaset yang menjual rekaman suara hujan dan dengkuran paus. Laboratoriumnya penuh dengan peralatan aneh: elektroda yang ditempelkan pada pot kaktus, mesin pembuat teh chamomile otomatis yang sering salah menyeduh air cucian piring, dan sebuah papan tulis besar yang dipenuhi persamaan-persamaan rumit yang tampaknya selalu berujung pada simbol Zzzzz.
+
+Hari itu, Profesor Zzz memiliki hipotesis baru yang brilian (setidaknya menurut standar kantuknya). "Eureka!" serunya pelan, nyaris tak terdengar di antara suara mesin teh yang menggelegak. "Saya menemukannya! Penyebab kantuk ini bukanlah frekuensi radio atau konspirasi selai kacang!" Ia menunjuk ke luar jendela, ke arah gumpalan awan putih yang mengapung malas di langit Ngantukpuro. "Itu dia! Awan-awan itu! Terlalu... *membosankan*!"
+
+Menurut teori terbaru Profesor Zzz, pola awan kumulus dan stratus di atas Ngantukpuro memiliki tingkat kompleksitas visual yang sangat rendah, menyebabkan otak penduduk secara kolektif merasa jenuh dan memutuskan untuk tidur saja. "Pola repetitif yang monoton! Kurangnya variasi bentuk awan yang dramatis! Ini adalah resep sempurna untuk narkolepsi atmosferik!" gumamnya sambil mencatat di buku jurnalnya yang halamannya banyak ternoda bekas iler.
+
+Untuk menguji teorinya, Profesor Zzz merancang sebuah eksperimen. Ia akan melepaskan serangkaian balon cuaca yang diisi dengan gas helium dan... confetti warna-warni. "Kita akan menciptakan 'awan buatan' yang lebih menarik secara visual! Penuh kilauan! Penuh kejutan!" rencananya. Ia juga memutuskan untuk menambahkan muatan tambahan pada balon-balon itu: pemutar MP3 mini yang memainkan musik disko tahun 70-an dengan volume rendah, "Untuk menstimulasi korteks visual *dan* auditori secara bersamaan!"
+
+Profesor Zzz berencana meluncurkan balon-balon eksperimentalnya bertepatan dengan Festival Layang-Layang. "Momen yang sempurna! Atmosfer akan penuh dengan aktivitas udara. Data saya akan lebih kaya!" serunya, sebelum akhirnya tertidur pulas di kursinya, dengan satu balon confetti masih tergenggam di tangannya. Fokus semua orang, termasuk narasi ini, tampaknya tertuju pada kegilaan Profesor Zzz dan potensi kekacauan dari balon disko-nya.
+
+## Kompetisi Dimulai: Kuapan, Diskualifikasi, dan Ikan Kembung Terbang
+
+Hari Festival Layang-Layang tiba dengan cuaca yang, seperti biasa di Ngantukpuro, agak mendung dan cenderung membuat orang ingin kembali ke tempat tidur. Lapangan luas di pinggir kota, yang biasanya digunakan sebagai tempat parkir truk pengangkut kasur, telah diubah menjadi arena kompetisi. Bendera-bendera berwarna pastel berkibar lesu. Sebuah panggung kecil didirikan untuk Pak Bronto memberikan sambutan (yang diperkirakan akan berlangsung selama tiga jam dan mengandung setidaknya empat puluh tujuh kuapan).
+
+Para peserta mulai berdatangan, menyeret layang-layang mereka dengan langkah gontai. Ada layang-layang berbentuk bantal, selimut, bahkan ada yang berbentuk teko teh raksasa. Agnes tiba dengan layang-layang ikan kembungnya yang kini tampak sedikit lebih menggembung setelah ia tiup dengan pompa kaki. Ia tampak gugup, bukan hanya karena kompetisi, tapi juga karena ia melihat Profesor Zzz di kejauhan, bersiap meluncurkan balon-balon anehnya.
+
+Fitur paling mencolok dari festival tahun ini adalah penerapan teknologi terbaru DUURAFAD: Alat Deteksi Kuapan Otomatis, atau ADKO. Benda ini berupa tiang-tiang logam setinggi pinggang yang ditempatkan di seluruh area kompetisi, masing-masing dilengkapi dengan mikrofon sensitif dan sensor inframerah yang (katanya) bisa mendeteksi perubahan suhu dan komposisi udara saat seseorang menguap. Setiap peserta diwajibkan memakai gelang identifikasi yang terhubung ke sistem ADKO. Jika seorang peserta terdeteksi menguap lebih dari tiga kali dalam satu jam (batas toleransi yang ditetapkan setelah perdebatan panjang di komite festival), alarm akan berbunyi nyaring (suaranya mirip klakson kapal feri yang sedang sedih) dan peserta tersebut otomatis didiskualifikasi.
+
+Kompetisi dimulai dengan pidato Pak Bronto yang, sesuai prediksi, panjang, membosankan, dan diselingi banyak kuapan (yang untungnya tidak dihitung karena ia adalah pejabat). Begitu layang-layang mulai mengudara, drama ADKO pun dimulai.
+
+"BEEP! BOOP! WOOOONGGG!" Suara alarm pertama memecah kesunyian relatif. Seorang pria tua yang menerbangkan layang-layang berbentuk domba terkulai lemas. "Peserta nomor 17, Pak Sanusi, terdeteksi menguap untuk keempat kalinya! Diskualifikasi!" umumkan suara dari pengeras suara, yang nadanya juga terdengar mengantuk. Pak Sanusi hanya mengangkat bahu, menggulung benangnya, dan berjalan menuju tenda tidur siang darurat.
+
+Kejadian serupa terus berulang. Para peserta berusaha keras menahan kuap. Ada yang menutup mulut rapat-rapat hingga wajahnya memerah, ada yang mencoba menyamarkan kuap menjadi batuk atau teriakan semangat palsu ("Ayo terbang tinggi, layanganku! *Hooaaaargh!*"), tapi ADKO yang (secara mengejutkan) cukup akurat terus memakan korban. Suasana kompetisi lebih mirip ujian ketahanan menahan kantuk daripada festival layang-layang yang ceria. Fokus semua orang tertuju pada layar skor ADKO dan siapa yang akan menjadi korban berikutnya. Ini adalah pengalihan perhatian yang sempurna.
+
+Di tengah kekacauan sunyi itu, layang-layang ikan kembung Agnes mulai naik. Awalnya terbangnya agak goyah, seperti ikan sungguhan yang mabuk laut. Agnes berkonsentrasi penuh, menarik dan mengulur benang warisan nenek buyutnya yang berwarna pelangi pudar. Benang itu terasa aneh di tangannya, sedikit bergetar dengan frekuensi yang ganjil, hampir seperti senar gitar yang dipetik sangat pelan. Ia mengabaikannya, mengira itu hanya efek angin atau tangannya yang gemetar karena menahan kantuk (dan sedikit gugup).
+
+## Kebangkitan Massal yang Tidak Ada dalam Prosedur
+
+Layang-layang ikan kembung itu terus naik, lebih tinggi dari layang-layang lainnya. Bentuknya yang aneh entah bagaimana menangkap angin dengan cara yang unik. Dan benang itu... benang katun dari selimut bulu angsa nenek buyut yang insomnia... terus bergetar. Getaran halus itu merambat naik, beresonansi dengan partikel-partikel udara Ngantukpuro yang biasanya lesu.
+
+Tiba-tiba, sesuatu yang aneh terjadi. Dimulai dari area terdekat dengan Agnes. Seorang anak kecil yang tadi terkantuk-kantuk di pangkuan ibunya, tiba-tiba duduk tegak, matanya terbuka lebar. "Ibu! Lihat! Ada kupu-kupu!" serunya, menunjuk ke arah yang sama sekali tidak ada kupu-kupu. Ibunya, yang biasanya membutuhkan tiga cangkir kopi decaf hanya untuk membuka satu mata, mengerjap. Lalu mengerjap lagi. Rasa kantuk pekat yang selalu menyelimutinya seperti kabut tebal, perlahan mulai menipis.
+
+Efek itu menyebar. Seperti gelombang yang tak terlihat. Orang-orang di sekitar arena festival mulai merasakan hal yang sama. Kelopak mata yang tadinya terasa seberat karung beras, kini terasa ringan. Pikiran yang biasanya berkabut, kini menjadi jernih. Dengungan rendah yang konstan di latar belakang kehidupan Ngantukpuro—yang ternyata berasal dari kombinasi suara AC gedung-gedung miring, dengkuran kolektif, dan mungkin sedikit sisa frekuensi dari pabrik biskuit vanila di sebelah kota yang selalu beroperasi 24 jam—seolah-olah ternetralisir oleh getaran aneh dari benang layang-layang Agnes. Benang dari selimut seseorang yang *tidak pernah bisa tidur* itu, entah bagaimana, memancarkan frekuensi anti-kantuk. Detail kecil yang terkubur dalam formulir LSL-rev.8B kini menjadi pusat perhatian alam semesta Ngantukpuro.
+
+Dalam beberapa menit, seluruh lapangan festival terjaga. Benar-benar terjaga. Untuk pertama kalinya dalam ingatan kolektif mereka.
+
+Reaksinya beragam dan kacau. Ada yang langsung panik karena tidak tahu harus berbuat apa dengan energi sebanyak ini. Ada yang mulai berlari-lari kecil di tempat. Ada yang tiba-tiba sadar betapa berantakannya rambut mereka selama berminggu-minggu dan mulai merapikannya dengan panik. Para peserta festival yang tersisa, kini sepenuhnya terjaga, mulai menerbangkan layang-layang mereka dengan semangat kompetitif yang baru ditemukan, menyebabkan beberapa tabrakan di udara.
+
+ADKO menjadi gila. Tidak ada lagi kuapan yang terdeteksi. Alat itu mulai mengeluarkan bunyi bip-bip bingung, seolah mempertanyakan tujuan keberadaannya di dunia yang tiba-tiba begitu terjaga ini.
+
+Profesor Zzz, yang baru saja akan meluncurkan balon confetti disko pertamanya, tiba-tiba terbangun dengan kaget. Melihat semua orang terjaga dan berenergi, ia langsung menyimpulkan bahwa eksperimennya (yang bahkan belum dimulai) telah berhasil melampaui ekspektasi terliarnya. "Berhasil! Teori awan membosankan terbukti salah! Ini pasti efek resonansi partikel confetti pra-peluncuran!" serunya, segera mencatat kesimpulan keliru itu di jurnalnya.
+
+Di atas panggung, Pak Bronto Kasmanto adalah orang terakhir yang merasakan efeknya. Ia sedang di tengah kuapan ke-38 dalam pidatonya ketika gelombang kesadaran menghantamnya. Matanya terbuka lebar. Ia menatap kerumunan yang kini riuh dan aktif. Ia melihat layang-layang beterbangan dengan gesit. Ia mendengar tawa—suara yang langka di Ngantukpuro. Ia panik. Ini tidak ada dalam buku panduan. Tidak ada formulir untuk "Kebangkitan Massal Spontan Akibat Benang Layang-Layang Aneh".
+
+"Hentikan! Hentikan semua ini!" teriaknya ke mikrofon, suaranya kini terdengar nyaring dan sedikit histeris. "Ini... ini tidak sesuai prosedur! Di mana... di mana formulir izin untuk tidak mengantuk?!"
+
+## Epilog: Diskualifikasi Karena Terlalu Efektif
+
+Kekacauan yang terjaga berlangsung selama beberapa jam. Orang-orang Ngantukpuro, yang tidak terbiasa dengan energi, melakukan hal-hal aneh: membersihkan selokan yang tersumbat selama bertahun-tahun, memulai klub debat spontan tentang rasa biskuit vanila terbaik, mencoba memperbaiki kemiringan bangunan dengan mendorongnya beramai-ramai.
+
+Akhirnya, Pak Bronto, setelah berkonsultasi panik dengan buku peraturan setebal bantal dan tidak menemukan apa-apa, mengambil keputusan eksekutif. Ia berjalan menghampiri Agnes, yang masih berdiri bingung sambil memegang benang layang-layangnya yang kini terbang paling tinggi dan paling stabil.
+
+"Nona Agnes Puspita Rini," kata Pak Bronto dengan nada resmi yang dibuat-buat, mencoba menyembunyikan kepanikannya. "Setelah penyelidikan mendalam oleh Departemen Urusan Udara Ringan dan Fenomena Atmosfer Dangkal..." (penyelidikannya hanya berupa ia mondar-mandir sambil bergumam "tidak prosedural" selama sepuluh menit) "...kami menemukan bahwa layang-layang Anda... atau lebih tepatnya, benang Anda... telah menyebabkan gangguan signifikan terhadap Keseimbangan Kantuk Alamiah Kota Ngantukpuro."
+
+Agnes mengerjap. "Gangguan? Tapi semua orang jadi bangun, Pak!"
+
+"Justru itu masalahnya!" bentak Pak Bronto. "Ini melanggar Pasal 17 Ayat 3b Peraturan Festival tentang 'Larangan Penggunaan Material Layang-Layang yang Memiliki Efek Fisiologis Tak Terduga pada Populasi Umum'! Dengan berat hati... *huuuaahmm*..." (kebiasaan lama susah hilang) "...saya harus mendiskualifikasi Anda."
+
+Agnes tercengang. "Didiskualifikasi karena membuat semua orang bangun?"
+
+"Tepat!" kata Pak Bronto, merasa sedikit lebih baik karena akhirnya menemukan pasal yang bisa ia gunakan, meskipun agak dipaksakan. "Efektivitas layang-layang Anda terlalu tinggi. Ini tidak adil bagi peserta lain yang hanya ingin... yah, menerbangkan layang-layang sambil sedikit mengantuk, seperti biasa."
+
+Dan begitulah, Agnes Puspita Rini, pemilik layang-layang ikan kembung dan benang anti-kantuk warisan nenek buyut insomnia, didiskualifikasi dari festival karena secara tidak sengaja menyembuhkan penyakit kronis kotanya. Profesor Zzz mendapatkan dana penelitian tambahan berdasarkan klaim palsunya. Dan Ngantukpuro? Kota itu tidak pernah benar-benar kembali seperti semula. Efek benang ajaib itu perlahan memudar setelah layang-layang Agnes diturunkan dan benangnya disita sebagai "barang bukti" (dan kemudian hilang di tumpukan arsip Pak Bronto). Namun, ingatan akan hari ketika semua orang terjaga itu tetap ada, meninggalkan penduduk Ngantukpuro dalam kondisi baru yang membingungkan: sedikit lebih terjaga dari sebelumnya, tapi tidak yakin apa yang harus dilakukan dengan kesadaran ekstra itu. Mereka masih sering menguap, tentu saja, tapi sekarang dengan sedikit rasa nostalgia akan hari ketika sebuah ikan kembung terbang dan benang pelangi pudar mengubah segalanya, setidaknya untuk sementara.
+
+---
+**Illustration:** "A surreal, slightly tilted cityscape labeled 'Ngantukpuro'. In the foreground, a nervous young woman (Agnes) struggles to control a giant, deflated-looking silver inflatable fish kite. The kite string, visibly made of faded rainbow-colored yarn, glows faintly. In the background, a stout, sleepy-looking bureaucrat (Pak Bronto) wearing an official sash stands amidst chaotic townsfolk who are suddenly wide awake, looking confusedly energetic, some trying to push a leaning building upright. Nearby, an eccentric scientist (Prof. Zzz) with wild hair is about to launch weather balloons decorated with disco balls and confetti, looking triumphant despite having done nothing. Absurd, humorous, slightly chaotic scene, Douglas Adams-esque visual style."

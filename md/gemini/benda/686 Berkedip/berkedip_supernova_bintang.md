@@ -1,0 +1,90 @@
+# Epik Kedipan Sang Akuntan Depok
+
+Agung Purnomo, seorang pria paruh baya yang hidupnya sama serunya dengan mengamati cat tembok mengering di hari mendung, memiliki satu kebiasaan yang agak tidak biasa. Bukan, bukan mengoleksi tutup botol soda impor atau berbicara dengan kaktus peliharaannya (walaupun dia pernah mempertimbangkan yang terakhir saat tenggat pajak mendekat). Agung Purnomo berkedip. Tentu saja semua orang berkedip, itu bagian dari paket standar menjadi makhluk hidup berbasis karbon dengan bola mata. Namun, kedipan Agung berbeda. Kedipannya memiliki *semangat*, sebuah *penekanan* yang membuat bulu matanya tampak seperti dua penari kabuki mini yang sedang melakukan gerakan final dengan sangat, sangat serius. Kedipannya kuat, tegas, dan seringkali diakhiri dengan suara "plok!" lirih yang hanya bisa didengar oleh anjing tetangga yang sensitif atau alat pendengar super canggih.
+
+Penyebab kedipan dramatis ini adalah kombinasi dari mata kering kronis, warisan genetik dari paman buyutnya yang konon bisa menghipnotis ayam hanya dengan tatapan intens, dan stres akut yang berasal dari pekerjaannya sebagai akuntan junior di firma "Untung Terus Walau Rugi", sebuah nama yang lebih optimis daripada realistis. Setiap kali melihat tumpukan faktur atau mendengar kata "rekonsiliasi", kelopak mata Agung akan memberontak, menutup dengan kekuatan yang cukup untuk membuat lalat buah yang kebetulan lewat mengalami gegar otak ringan. Belakangan ini, untuk mengatasi kekeringan matanya yang semakin parah, Agung mulai menggunakan tetes mata baru bermerek "MataLega Super Plus", yang iklannya menjanjikan "pandangan sejernih kristal dan kenyamanan selembut awan kapas," meskipun efek sampingnya termasuk kemungkinan melihat warna ungu neon pada objek berwarna krem dan, tentu saja, memperparah kedipan dramatisnya.
+
+Di sudut galaksi yang sangat jauh, di sebuah pos pengamatan yang lebih mirip tumpukan kontainer pengiriman bekas daripada pusat sains mutakhir, Profesor Zargoth Piffle sedang mengalami hari yang buruk. Profesor Zargoth adalah seorang Plixian, ras yang penampilannya sering disalahartikan sebagai persilangan ambisius antara brokoli ungu yang terlalu matang dan rak kacamata yang kelebihan muatan. Sebagai astrofisikawan terkemuka (setidaknya di antara tiga Plixian yang memilih karir tersebut), Zargoth menghabiskan hari-harinya mengamati fenomena kosmik yang membosankan melalui teleskop yang sering mogok dan menampilkan pesan eror dalam bahasa yang bahkan Universal Translator kesulitan menerjemahkannya ("Kesalahan Sistem: Pangolin sedang menari tango di sirkuit logika. Coba lagi nanti?").
+
+Hari itu, Zargoth sedang mengamati bintang Xylos-Gamma 9, sebuah bintang raksasa merah yang terkenal karena perilakunya yang stabil dan membosankan seperti menonton siaran ulang pertandingan catur antar siput. Namun, beberapa minggu terakhir, sesuatu yang aneh terjadi. Sensor Zargoth mendeteksi fluktuasi energi minor yang aneh, lonjakan kecil yang muncul dan menghilang tanpa pola yang jelas. Awalnya dia mengabaikannya, menganggapnya sebagai gangguan dari stasiun radio bajak laut terdekat yang sering memutar lagu-lagu cinta dari era disko Rigelian. Tapi fluktuasi itu terus berlanjut, semakin kuat, dan—ini bagian yang paling membingungkan—tampaknya berkorelasi dengan… sesuatu yang sangat, sangat jauh. Sesuatu di sebuah planet biru-hijau terpencil di Sektor ZZ9 Plural Z Alpha, sebuah planet yang oleh penduduk lokalnya disebut "Bumi".
+
+Setelah berhari-hari melakukan komputasi silang yang rumit, memfilter data sampah dari triliunan sumber (termasuk resep kue kosmik dan rating kepuasan pelanggan layanan pembersih nebula), Zargoth menemukan korelasi yang paling tidak masuk akal sepanjang karirnya: lonjakan energi di Xylos-Gamma 9 tampak sinkron dengan aktivitas bio-elektrik spesifik dari satu individu di planet Bumi. Tepatnya, aktivitas yang terdeteksi setiap kali individu ini—seorang akuntan bernama Agung Purnomo di kota bernama Depok—melakukan kedipan mata yang sangat kuat.
+
+"Tidak mungkin," gumam Zargoth pada dirinya sendiri, sambil membersihkan salah satu dari tujuh pasang kacamatanya dengan ujung tentakelnya. "Ini absurd. Ini… ini melanggar setidaknya empat belas hukum fisika fundamental dan tiga peraturan keselamatan kerja antariksawan!"
+
+## Birokrasi Kosmik dan Secangkir Kopi Hangus
+
+Profesor Zargoth, dengan semangat penemuan ilmiah (atau mungkin hanya keputusasaan karena kehabisan kopi Plixian), segera membawa temuannya ke atasannya, Brenda Kwok. Brenda adalah Kepala Pos Pengamatan Sektor 7G, Sub-sektor Beta-Gamma-Noodle, seorang wanita manusia (dipindahkan ke pos terpencil ini setelah insiden yang melibatkan flamingo robotik dan duta besar Betelgeusian) yang memandang alam semesta bukan sebagai keajaiban tak terbatas, tetapi sebagai serangkaian formulir yang harus diisi dengan benar dan anggaran yang harus dipatuhi secara ketat.
+
+"Profesor Piffle," kata Brenda tanpa mengangkat wajah dari layar datapadnya, yang menampilkan grafik penurunan anggaran untuk pembelian stapler anti-gravitasi. "Saya harap ini penting. Mesin kopi di lantai tiga mengeluarkan sesuatu yang rasanya seperti air bekas cucian kaos kaki dan semangat kerja saya sedang berada di titik terendah sepanjang kuartal fiskal ini."
+
+Zargoth, sedikit terintimidasi oleh aura efisiensi dingin Brenda (dan bau kopi hangus yang samar-samar tercium darinya), meletakkan tumpukan grafik dan data di mejanya. "Puan Kwok, ini penemuan monumental! Saya menemukan… korelasi! Antara fluktuasi energi pra-supernova di Xylos-Gamma 9 dan… ehm… refleks okular spesifik dari seorang Terran!"
+
+Brenda akhirnya mengangkat wajah, alisnya terangkat sebelah. "Refleks okular? Maksud Anda… berkedip?"
+
+"Tepat sekali!" seru Zargoth, tentakelnya bergetar karena antusiasme. "Setiap kali individu ini berkedip—dengan gaya yang sangat khas, saya tambahkan—ada lonjakan energi terukur di dekat bintang itu! Ini belum pernah terjadi sebelumnya! Implikasinya…"
+
+Brenda memotongnya dengan lambaian tangan yang lelah. "Profesor, dengan segala hormat pada dedikasi Anda pada hal-hal yang berkelap-kelip di angkasa, korelasi tidak sama dengan kausalitas. Mungkin saja bintang itu sedang mengalami fase gas pra-ledakan yang kebetulan sinkron dengan jadwal rapat dewan galaksi, atau mungkin sensor Anda menangkap sinyal dari pemanggang roti terbaru di Proxima Centauri. Apakah Anda sudah mengisi Formulir B-76 subsection Delta tentang Laporan Fenomena Kosmik Tak Terjelaskan dengan Potensi Rendah?"
+
+"Tapi ini bukan potensi rendah!" protes Zargoth. "Fluktuasinya semakin kuat! Dan individunya baru saja mulai menggunakan… semacam larutan topikal okular baru! Mungkin itu katalisnya!"
+
+Brenda menghela napas panjang, suara yang menyiratkan penderitaan eksistensial yang hanya bisa dipahami oleh birokrat tingkat menengah di seluruh galaksi. "Larutan topikal okular? Tetes mata? Profesor, apakah Anda menyarankan bahwa sebuah bintang raksasa merah di ambang kehancuran dipengaruhi oleh pilihan obat bebas seorang akuntan di planet terbelakang?"
+
+"Secara ilmiah, kemungkinannya memang kecil," Zargoth mengakui, sedikit mengempis. "Tapi datanya tidak berbohong! Garis ini," dia menunjuk grafik yang rumit, "menunjukkan aktivitas kedipan subjek. Dan garis ini," dia menunjuk grafik lain yang hampir identik, "adalah emisi tachyon dari Xylos-Gamma 9. Mereka cocok! Seperti dua potong puzzle jigsaw kosmik yang seharusnya tidak pernah bertemu!"
+
+"Puzzle atau bukan," kata Brenda tegas, "tanpa Formulir B-76 subsection Delta yang diisi lengkap, ditandatangani rangkap tiga, dan diverifikasi oleh Departemen Korelasi Absurd dan Kebetulan Statistik Antargalaksi, ini hanyalah… data menarik yang tidak bisa ditindaklanjuti. Sekarang, jika Anda permisi, saya harus mengirim memo tentang penggunaan kertas toilet daur ulang yang benar."
+
+Zargoth meninggalkan kantor Brenda dengan perasaan campur aduk antara frustrasi ilmiah dan keinginan kuat untuk menukar karirnya dengan sesuatu yang lebih sederhana, seperti menjadi penguji kualitas bantal di planet tidur abadi.
+
+## Kedipan yang Mengguncang Semesta (Secara Harfiah)
+
+Sementara Zargoth bergulat dengan birokrasi kosmik, Agung Purnomo sedang menghadapi krisisnya sendiri: audit mendadak dari kantor pajak. Tumpukan dokumen setinggi Gunung Bromo (versi miniatur, tentu saja) menjulang di mejanya. Angka-angka menari-nari di depan matanya seperti kunang-kunang gila. Kepalanya pusing, matanya perih, dan sensasi kekeringan itu kembali dengan kekuatan penuh.
+
+"Harus pakai MataLega lagi," gumamnya sambil merogoh laci mejanya. Botol kecil berwarna biru cerah itu terasa sejuk di tangannya. Sesuai instruksi ("teteskan 1-2 tetes pada setiap mata sesuai kebutuhan, jangan melebihi 4 kali sehari kecuali jika Anda ingin melihat naga menari polka"), Agung mendongakkan kepalanya dan dengan hati-hati meneteskan cairan itu ke matanya.
+
+Sensasi dingin yang menyegarkan langsung terasa, diikuti oleh… sesuatu yang lain. Efek "Super Plus" dari MataLega kali ini terasa… *lebih super*. Kelopak matanya terasa berat, seolah diberi pemberat mini. Dan kemudian, dorongan untuk berkedip datang. Bukan kedipan biasa. Ini adalah *Ibu dari Segala Kedipan*.
+
+Agung Purnomo menutup matanya dengan kekuatan seorang pandai besi yang sedang menempa pedang legendaris. Otot-otot di sekitar matanya menegang. Dunia luar lenyap dalam sekejap kegelapan total yang diiringi suara "PLOK!!!" paling keras yang pernah dihasilkan oleh kelopak matanya. Selama sepersekian detik, Agung merasa seolah-olah seluruh alam semesta berputar di sekitar kedipannya.
+
+Di Pos Pengamatan Sektor 7G, Sub-sektor Beta-Gamma-Noodle, alarm berbunyi nyaring. Lampu merah berkedip-kedip, memandikan koridor steril dalam cahaya yang tidak menyenangkan. Di ruang kontrol utama, layar yang menampilkan Xylos-Gamma 9 tiba-tiba berubah menjadi putih menyilaukan.
+
+"Status! Laporkan!" teriak Brenda Kwok, menumpahkan kopi hangusnya (yang entah bagaimana berhasil dia dapatkan lagi) ke atas Formulir Pengaduan Fasilitas Kopi.
+
+Seorang teknisi berjubah biru pucat, yang namanya Glar, berteriak panik, "Xylos-Gamma 9, Puan! Dia… dia meledak! Supernova! Skala penuh!"
+
+Profesor Zargoth Piffle menerobos kerumunan teknisi yang panik, tujuh pasang kacamatanya sedikit miring. Dia menunjuk layar data bio-metrik dari Bumi yang masih terpampang di salah satu monitor samping. "Lihat! Aku sudah bilang! Tepat saat ledakan terjadi! Subjek Agung Purnomo melakukan kedipan kataklismik! Kedipan itulah penyebabnya!"
+
+Di tengah kekacauan, tak seorang pun memperhatikan Klarff, petugas kebersihan dari spesies Grungloid (makhluk pendek, hijau lumut, dengan kecintaan berlebihan pada minuman bersoda ungu bernama Grungle-juice), yang diam-diam menyelinap menjauh dari panel kontrol utama Xylos-Gamma 9. Di tangannya ada lap kotor, dan di panel itu, di dekat tombol bertuliskan "Stabilisator Medan Stellar - JANGAN DISENTUH KECUALI ANDA TAHU APA YANG ANDA LAKUKAN", tampak noda ungu lengket yang mencurigakan. Beberapa saat sebelumnya, saat mencoba membersihkan tumpahan donat alien, Klarff secara tidak sengaja menyenggol tombol darurat sambil memegang kaleng Grungle-juice-nya yang bocor. Percikan cairan korosif itu menyebabkan hubungan pendek, mengirimkan perintah 'Ledakkan Sekarang, Tanya Nanti' ke sistem keamanan bintang, yang kebetulan bertepatan sempurna dengan momen Agung Purnomo menggunakan tetes mata supernya dan berkedip sekuat tenaga. Tapi siapa yang akan percaya cerita serumit itu ketika ada penjelasan yang jauh lebih sederhana dan absurd: seorang akuntan di Depok menghancurkan sebuah bintang dengan kedipan mata?
+
+## Investigasi Absurd dan Teh Melati
+
+Brenda Kwok, meskipun awalnya skeptis, kini dihadapkan pada supernova yang tidak terjadwal dan penjelasan paling gila yang pernah dia dengar. Namun, dalam dunia birokrasi, penjelasan gila seringkali lebih mudah diproses daripada mengakui kesalahan sistem atau kelalaian staf (terutama jika staf itu adalah petugas kebersihan bergaji minimum).
+
+"Baiklah, Profesor," kata Brenda, mencoba mengembalikan nada profesionalnya sambil diam-diam menyeka noda kopi dari formulirnya. "Tampaknya… teori Anda memiliki… *korelasi* yang kuat dengan kejadian ini. Saya perintahkan Anda untuk melakukan investigasi lebih lanjut terhadap subjek Terran ini. Cari tahu mekanisme pastinya. Dan yang terpenting," matanya menyipit, "cari tahu apakah kita bisa menagih planetnya atas kerusakan properti kosmik dan gangguan ketertiban umum antargalaksi."
+
+Maka dimulailah fase paling aneh dalam karir Profesor Zargoth: menguntit seorang akuntan Bumi dari jarak beberapa ribu tahun cahaya. Menggunakan probe pengintai mini yang disamarkan (dengan buruk) sebagai burung merpati logam dengan mata merah menyala, Zargoth mulai mengamati kehidupan sehari-hari Agung Purnomo.
+
+Hasilnya adalah serangkaian kesalahpahaman yang semakin memperkuat teori kedipan Zargoth (setidaknya di benaknya). Ketika Agung mengucek matanya setelah berjam-jam menatap layar komputer, Zargoth mencatatnya sebagai "upaya menahan dorongan kedipan destruktif". Ketika Agung minum teh melati di sore hari untuk menenangkan diri, Zargoth menganalisisnya sebagai "ritual penyerapan energi floral untuk memperkuat kedipan berikutnya". Kunjungan Agung ke dokter mata dicatat sebagai "konsultasi dengan teknisi biologis lokal untuk kalibrasi senjata okular".
+
+Zargoth bahkan mencoba berkomunikasi, mengirimkan pesan subliminal melalui siaran televisi lokal yang disisipi gambar-gambar nebula dan rumus fisika kuantum yang rumit saat jeda iklan sabun cuci. Agung hanya menganggapnya sebagai efek samping baru dari MataLega Super Plus atau tanda bahwa dia benar-benar butuh liburan.
+
+Sementara itu, Agung Purnomo, sama sekali tidak menyadari status barunya sebagai tersangka utama dalam kasus supernova antargalaksi, mulai merasa sedikit lebih baik. Audit pajaknya berjalan lancar (relatif), dan dia memutuskan untuk beralih kembali ke merek tetes mata lamanya yang lebih lembut, "MataAdem Biasa Aja". Kedipan dramatisnya berkurang secara signifikan, kembali ke tingkat normal yang membosankan.
+
+Di Pos Pengamatan, Zargoth melihat penurunan aktivitas kedipan ini dengan penuh kemenangan. "Lihat, Puan Kwok!" serunya pada Brenda, menyodorkan grafik baru. "Setelah 'intervensi halus' saya"—dia merujuk pada pesan subliminal dan probe merpati logamnya—"subjek telah mengurangi aktivitas kedipan berbahayanya! Krisis telah dihindari berkat sains!"
+
+Brenda hanya menggumam, lebih sibuk menyusun draf proposal untuk "Pajak Kedipan Antargalaksi Berbasis Risiko" yang akan dia presentasikan pada pertemuan dewan berikutnya.
+
+## Debu Bintang dan Kebenaran yang Licin
+
+Klarff si petugas kebersihan tidak pernah mengatakan apa-apa tentang insiden Grungle-juice. Prospek mengisi Formulir Pengakuan Kesalahan Operasional (Formulir K-404-Oops) dan menghadapi kemarahan Brenda Kwok jauh lebih menakutkan daripada membiarkan seluruh galaksi percaya bahwa kedipan mata bisa meledakkan bintang. Dia hanya memastikan untuk membersihkan panel kontrol Xylos-Gamma 9 dengan sangat hati-hati setelahnya, dan beralih minum jus Blorgon biru yang tidak terlalu korosif. Kadang-kadang, ketika mendengar Profesor Zargoth berceramah tentang "fisika okular trans-dimensi", Klarff hanya akan tersenyum kecil di balik lap pembersihnya.
+
+Supernova Xylos-Gamma 9, seperti kebanyakan supernova, meninggalkan awan gas dan debu yang indah dan luas. Para astronom di seluruh galaksi mengagumi Nebula Kedipan (nama tidak resmi yang dengan cepat menyebar), tidak menyadari asal usulnya yang absurd. Jika dilihat dari sudut yang tepat, dengan sedikit imajinasi dan mungkin setelah minum terlalu banyak Grungle-juice, nebula itu memang tampak samar-samar seperti bola mata raksasa yang sedang mengedip dengan jengkel.
+
+Profesor Zargoth Piffle menerima penghargaan minor ("Sertifikat Pengamatan Fenomena Luar Biasa Absurd") atas 'penemuannya' dan menghabiskan sisa karirnya mencoba menemukan korelasi antara bersin dan pembentukan lubang hitam, atau cegukan dan pergeseran medan magnet galaksi. Dia tidak pernah berhasil, tetapi itu tidak menghentikannya untuk terus mengisi Formulir B-76.
+
+Brenda Kwok berhasil meloloskan proposal Pajak Kedipan, meskipun implementasinya terbukti menjadi mimpi buruk logistik yang melibatkan pemasangan sensor kedipan di setiap makhluk hidup berindra penglihatan di galaksi, sebuah proyek yang dengan cepat ditinggalkan setelah protes massal dari spesies yang memiliki lebih dari seribu mata.
+
+Dan Agung Purnomo? Dia terus menjalani hidupnya yang tenang di Depok. Dia tidak pernah tahu bahwa selama beberapa minggu, kedipan matanya telah menjadi subjek perdebatan sengit di sudut jauh alam semesta. Dia tidak pernah tahu bahwa merek tetes matanya hampir (secara tidak langsung dan sangat rumit) menyebabkan krisis diplomatik antargalaksi. Dia hanya tahu bahwa matanya terasa lebih nyaman sekarang, dan angka-angka di laporan keuangannya akhirnya mulai masuk akal lagi. Terkadang, saat menatap langit malam yang cerah, dia merasa ada sesuatu yang aneh, seolah-olah salah satu bintang berkedip kembali padanya. Tapi dia hanya menganggapnya sebagai efek samping dari kurang tidur atau mungkin sedikit kelelahan mata. Dia hanya berkedip—kedipan biasa, normal, tanpa suara 'plok'—dan kembali fokus pada pekerjaannya. Alam semesta, dengan segala keanehannya, terus berputar.
+
+---
+**Illustration:** "An extremely flustered, anthropomorphic purple artichoke alien wearing seven pairs of crooked glasses (Professor Zargoth Piffle) frantically pointing at a complex star chart showing a direct correlation line between a diagram of a human eye blinking forcefully and an exploding star labeled 'Xylos-Gamma 9'. In the background, a bored-looking human woman in a uniform (Brenda Kwok) ignores him, focused on filling out triplicate forms. Nearby, a small, green, mossy alien janitor (Klarff) nonchalantly mops the floor near a sparking control panel stained with purple goo from a spilled can labeled 'Grungle-juice'. Absurd, slightly chaotic sci-fi office setting. Style: humorous, detailed cartoon."

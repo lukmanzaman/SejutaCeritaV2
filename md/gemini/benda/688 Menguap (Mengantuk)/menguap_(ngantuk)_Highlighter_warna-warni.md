@@ -1,0 +1,92 @@
+# Epidemi Kelopak Mata Berat di Astakona
+
+## Prolog: Seni Menguap dan Spektrum Neon
+
+Glumun Perenggut bukanlah pria yang mudah terkesan. Dunia, dalam pengalamannya yang cukup luas (setidaknya sejauh koridor Departemen Ketidakjelasan Umum yang berkarpet motif amuba membentang), cenderung menyajikan variasi monoton dari hal-hal yang kurang lebih dapat diprediksi: formulir dalam rangkap tiga, teh celup yang sudah kedaluwarsa setidaknya enam bulan, dan dengkuran samar Pak Blencong Kriyep-Kriyep dari balik kubikelnya setiap pukul 14:17 tepat. Namun, ada satu hal yang mampu membangkitkan percik gairah dalam jiwa Glumun yang terbungkus rapi dalam kemeja flanel abu-abu: highlighter.
+
+Bukan sembarang highlighter, tentu saja. Glumun adalah seorang kolektor, seorang *connoisseur*, seorang maestro garis neon. Koleksinya, yang tertata rapi di laci mejanya seperti batalion tentara berwarna cerah, mencakup segala spektrum yang bisa dibayangkan oleh pikiran manusia yang tidak terlalu sibuk memikirkan, katakanlah, makna keberadaan atau jadwal kereta komuter. Ada *Kuning Mentari Terbit di Atas Pabrik Sosis*, *Biru Lautan Pasifik Setelah Tumpahan Minyak*, *Merah Muda Flamingo Tersipu Malu*, *Oranye Senja di Planet Mars (Menurut Brosur Wisata)*, dan tentu saja, mahakarya koleksinya, sebuah artefak langka yang didapatnya dari obral barang bekas petugas sensus antargalaksi (atau begitulah klaim penjualnya yang bergigi emas dan mengenakan topi fedora terbuat dari aluminium foil): *Ungu Lembayung Kosmik*. Warnanya begitu dalam, begitu misterius, sehingga kadang Glumun merasa bisa melihat nebula berputar di dalam goresannya jika ia menatap cukup lama, atau mungkin itu hanya efek dari kurang tidur kronisnya.
+
+Ah, ya, tidur. Konsep yang bagi Glumun terasa sama asingnya dengan konsep efisiensi birokrasi. Ia adalah penderita insomnia parah yang dikombinasikan dengan narkolepsi ringan, suatu kondisi medis langka yang oleh dokternya (Dr. Pusing Kepala, nama yang sungguh meyakinkan) didiagnosis sebagai "Sindrom Kewaspadaan yang Lelah". Akibatnya, Glumun menghabiskan sebagian besar jam bangunnya dalam kondisi setengah terjaga, dunia tampak bagaikan lukisan cat air yang sedikit luntur, dan menguap adalah refleks alaminya seperti bernapas atau memeriksa tanggal kedaluwarsa biskuit di pantry kantor. Kuapnya bukan sekadar tarikan napas dalam; itu adalah sebuah peristiwa, sebuah opera rahang yang meregang hingga batasnya, seringkali diiringi bunyi "hoooaaarrgghhmm" yang bisa membuat burung dara di jendela terlonjak kaget.
+
+Pada suatu Selasa pagi yang biasa-biasa saja (artinya, mendung dan berbau seperti kaus kaki basah), sesuatu yang luar biasa (atau setidaknya, luar biasa aneh) mulai terjadi di kota Astakona. Dimulai dari seorang penjual lotre di sudut jalan yang menguap begitu lebar hingga topi fedoranya terlepas, lalu disusul oleh seorang polwan yang sedang mengatur lalu lintas, yang kuapnya menyebabkan kemacetan sepanjang tiga blok karena para pengemudi ikut tertular dan merasa perlu meregangkan rahang mereka secara serempak. Dalam beberapa jam, Astakona dilanda apa yang kemudian dikenal sebagai "Wabah Menguap Massal".
+
+## Wabah Menganga dan Teori Konspirasi Setengah Sadar
+
+Berita tentang wabah menyebar lebih cepat daripada gosip terbaru tentang skandal perselingkuhan walikota dengan patung perunggu pendiri kota (yang, sejujurnya, tidak terlalu mengejutkan mengingat kepribadian patung yang dianggap lebih menarik daripada walikota). Stasiun TV lokal, Kanal Berita Astakona (KBA), yang biasanya sibuk melaporkan kucing hilang atau festival lobak tahunan, kini penuh dengan liputan langsung dari berbagai sudut kota yang menampilkan warga menguap tanpa henti.
+
+"Pemirsa," ujar pembawa berita, Ratih Terkembang, dengan mata setengah terpejam dan sedikit air mata di sudutnya (entah karena sedih atau karena baru saja menahan kuap raksasa), "Situasi di Astakona semakin... *hooaahhmm*... memprihatinkan. Para ahli masih bingung. Beberapa menduga ini disebabkan oleh kebocoran gas tawa jenis baru yang efeknya tertunda dan... *yaaawn*... kurang lucu. Yang lain menyalahkan siaran maraton opera sabun terbaru, 'Cinta di Kebun Binatang Mini', yang plotnya memang terkenal... *nggghhh*... membuat mengantuk."
+
+Teori konspirasi bermunculan seperti jamur di musim hujan (atau seperti formulir baru di Departemen Ketidakjelasan Umum). Ada yang percaya ini ulah alien dari konstelasi Bantal yang mencoba menidurkan populasi bumi sebelum invasi. Ada yang menyalahkan perusahaan kasur pesaing yang meluncurkan kampanye pemasaran gerilya yang terlalu efektif. Bahkan ada kelompok kecil yang bersikeras bahwa ini adalah efek samping dari makan tahu gejrot yang difermentasi dengan spora jamur kantuk langka dari Himalaya.
+
+Di tengah kekacauan ini, Glumun Perenggut tetap relatif tenang. Baginya, menguap massal ini tidak terlalu berbeda dari rapat staf mingguan. Ia terus melanjutkan pekerjaannya: menyoroti bagian-bagian penting (atau yang tampak penting di bawah cahaya lampu neon kantor yang redup) dari tumpukan dokumen setinggi Gunung Krakatau. Hari itu, ia memilih *Hijau Stabilo Pucat Pasca Rebusan Brokoli* untuk laporan evaluasi efisiensi penggunaan klip kertas, dan *Jingga Terakota Saat Matahari Terbenam di Atas Tumpukan Batu Bata* untuk memo internal tentang kebijakan penggunaan stapler.
+
+Namun, ia mulai memperhatikan sesuatu yang ganjil. Setiap kali ia menguap – sebuah peristiwa yang terjadi kira-kira setiap tujuh menit – orang-orang di sekitarnya tampak ikut menguap lebih keras, lebih lama. Ketika ia secara tidak sengaja menggoreskan highlighter *Biru Elektrik Kejut Ringan* di dekat memo tentang jadwal piket kebersihan toilet, petugas kebersihan yang kebetulan lewat langsung terhuyung dan menguap begitu hebat hingga kepalanya hampir masuk ke dalam ember pel.
+
+"Aneh," gumam Glumun pada dirinya sendiri, sambil meraih highlighter *Ungu Lembayung Kosmik* kesayangannya. Ia perlu menandai bagian terpenting dari dokumen berjudul "Prosedur Standar Operasional Pengarsipan Dokumen Mengenai Prosedur Standar Operasional". "Mungkinkah...?"
+
+Pikirannya, yang sudah berkabut karena kantuk bawaan, mulai merajut benang-benang spekulasi yang absurd. Mungkinkah kuapnya memiliki semacam... resonansi? Apakah highlighternya, terutama yang ungu itu, berfungsi sebagai amplifier energi kantuk? Ia menggelengkan kepala. Itu konyol. Pasti hanya kebetulan. Atau mungkin ia hanya perlu secangkir kopi lagi, meskipun kopi kantor terasa seperti air bekas cucian ban truk.
+
+## Komite Penanggulangan Kantuk Nasional dan Kebijaksanaan Penjepit Jemuran
+
+Kepanikan di Astakona mencapai tingkat yang mengkhawatirkan ketika seorang pilot pesawat komersial dilaporkan menguap saat pendaratan, menyebabkan pesawat memantul tiga kali di landasan pacu sebelum akhirnya berhenti dengan selamat di taman bunga bandara. Pemerintah, yang awalnya menganggap wabah ini sebagai lelucon atau alasan kolektif untuk bermalas-malasan, akhirnya merasa perlu bertindak.
+
+Maka dibentuklah Komite Penanggulangan Kantuk Nasional (KPKN), sebuah badan ad hoc yang anggotanya dipilih berdasarkan kriteria yang sangat ilmiah: siapa saja yang kebetulan masih cukup terjaga untuk menghadiri rapat pertama. Dipimpin oleh seorang pensiunan jenderal bintang tiga yang terkenal karena kemampuannya tertidur dalam posisi berdiri dengan mata terbuka (Jenderal Ngantuk Purnomo), KPKN segera mengeluarkan serangkaian peraturan yang... yah, unik.
+
+Peraturan pertama adalah mewajibkan semua warga memakai penjepit jemuran kayu di hidung mereka. Logikanya, menurut Jenderal Ngantuk (dalam sebuah konferensi pers yang diselingi oleh setidaknya lima belas kuap), adalah bahwa sensasi terjepit akan membuat orang tetap waspada. Hasilnya adalah kota yang dipenuhi orang-orang berjalan dengan hidung merah dan ekspresi kesakitan samar, yang justru membuat mereka terlihat lebih lelah dan sengsara.
+
+Peraturan kedua adalah pelarangan total terhadap semua jenis musik lembut, buku-buku tebal tanpa gambar, dan siaran dokumenter tentang kehidupan lumut kerak. Digantikan oleh pemutaran paksa musik mars militer dengan tempo cepat di seluruh penjuru kota melalui pengeras suara publik. Efeknya lebih buruk; warga kini tidak hanya mengantuk, tetapi juga sakit kepala dan mudah tersinggung.
+
+Di tengah hiruk-pikuk peraturan aneh ini, perhatian entah bagaimana tertuju pada Glumun Perenggut. Bukan karena ia dianggap sebagai sumber wabah (meskipun beberapa rekannya di kantor mulai menatapnya curiga setiap kali ia membuka mulut untuk menguap), tetapi karena sebuah laporan internal yang bocor (kemungkinan besar karena petugas arsip yang menanganinya tertidur di atas mesin fotokopi) menyebutkan bahwa Glumun adalah satu-satunya pegawai negeri di seluruh Astakona yang tingkat produktivitasnya (yang memang sudah rendah sejak awal) tidak menurun secara signifikan akibat wabah. Bahkan, ada klaim bahwa ia tampak *lebih* fokus saat menyoroti dokumennya.
+
+Seorang anggota KPKN yang ambisius, Dr. Terjaga Banget (ironisnya, ia memiliki kantung mata permanen seukuran kantong teh celup bekas), mengemukakan teori bahwa mungkin ada sesuatu dalam rutinitas Glumun – khususnya obsesinya pada highlighter – yang memberikan semacam kekebalan atau bahkan penangkal terhadap wabah menguap. Teori ini, tentu saja, sama sekali tidak berdasar, tetapi dalam kepanikan dan kebingungan, ide paling absurd pun bisa terdengar masuk akal, terutama jika diucapkan dengan nada meyakinkan oleh seseorang dengan gelar doktor (meskipun gelarnya ternyata di bidang Filologi Puisi Parsi Abad ke-12).
+
+Glumun tiba-tiba mendapati dirinya dipanggil untuk menghadap KPKN. Ruang rapat komite terletak di lantai basement gedung balai kota yang lembap dan berbau kapur barus. Jenderal Ngantuk duduk di ujung meja, kepalanya sesekali terkulai sebelum tersentak bangun lagi. Dr. Terjaga Banget menatap Glumun dengan intensitas yang membuatnya tidak nyaman, seolah Glumun adalah spesimen langka serangga pengantuk.
+
+"Saudara Glumun," kata Dr. Terjaga, suaranya serak karena kurang tidur (atau mungkin karena terlalu banyak berteriak tentang teori highlighter-nya). "Kami... *hoooahhh*... maaf... kami mendapat laporan bahwa Anda... memiliki... koleksi highlighter yang... *yaaaawn*... ekstensif."
+
+Glumun, yang sedang berjuang keras untuk tidak tertidur di kursi rapat yang surprisingly nyaman, hanya mengangguk pelan.
+
+"Dan Anda menggunakannya... secara teratur?" tanya Dr. Terjaga lagi, mencondongkan tubuhnya ke depan.
+
+"Setiap hari," jawab Glumun. "Untuk menyoroti... hal-hal. Dokumen. Memo. Daftar belanjaan sesekali."
+
+"Aha!" seru Dr. Terjaga, hampir melompat dari kursinya. "Apakah Anda memperhatikan... efek tertentu? Mungkin... penurunan keinginan untuk menguap setelah menggunakan warna tertentu?"
+
+Glumun mengerutkan kening. Ia memang punya teori sendiri tentang highlighternya, tapi itu terlalu konyol untuk diungkapkan. "Yah," katanya ragu-ragu, "Saya selalu merasa sedikit lebih... terjaga... saat menggunakan... *Ungu Lembayung Kosmik*."
+
+Mata Dr. Terjaga membelalak. Jenderal Ngantuk, yang tampak hampir terlelap, tiba-tiba duduk tegak. "Ungu?" tanya sang Jenderal, suaranya serak. "Seperti... warna terong?"
+
+"Lebih... kosmik," koreksi Glumun.
+
+"Kosmik!" pekik Dr. Terjaga. "Itu dia! Pasti ada hubungannya! Frekuensi getaran spektral dari pigmen ungu kosmik itu! Mungkin menetralisir... gelombang kantuk yang menyelimuti kota!" Ia mulai berjalan mondar-mandir, tampak sangat bersemangat, sesekali menabrak tiang penyangga ruangan.
+
+Glumun hanya bisa menatap kosong. Ia cukup yakin highlighternya tidak memiliki frekuensi getaran spektral. Itu hanya plastik dan tinta neon. Tapi siapa dia untuk membantah seorang doktor dan jenderal yang tampak sangat yakin? Mungkin ia memang memegang kunci untuk mengakhiri kegilaan ini. Atau mungkin mereka semua hanya sangat, sangat lelah.
+
+## Momen Ungu dan Resolusi yang Mengambang
+
+KPKN, didorong oleh 'penemuan' Dr. Terjaga, segera mengambil tindakan drastis. Mereka memerintahkan penyitaan sementara seluruh koleksi highlighter Glumun Perenggut untuk 'penelitian intensif'. Glumun merasa sedikit kehilangan, seolah sebagian jiwanya ikut dibawa pergi bersama kotak plastiknya. Namun, ia juga merasa sedikit lega. Beban menjadi harapan terakhir kota Astakona terasa agak berat di pundaknya yang sudah pegal karena terlalu banyak membungkuk di atas meja.
+
+Tim peneliti KPKN (yang terdiri dari Dr. Terjaga dan dua asisten mahasiswa magang yang tampak lebih tertarik pada mesin kopi gratis) mulai melakukan serangkaian eksperimen yang sangat ilmiah. Mereka menyorotkan berbagai warna highlighter ke arah relawan yang sedang menguap (sukarelawan mudah didapat; cukup berdiri di jalanan Astakona selama lima menit). Mereka mencoba mengekstraksi 'esensi ungu kosmik' dengan merebus highlighter dalam air destilasi. Mereka bahkan mencoba membuat 'perisai anti-menguap' dengan melapisi helm sepeda motor menggunakan selotip ungu. Hasilnya, bisa ditebak, nihil. Orang-orang tetap menguap. Helm ungu hanya membuat pemakainya terlihat konyol.
+
+Sementara itu, wabah mencapai puncaknya. Pada hari Kamis pukul 15:00, terjadi peristiwa yang kemudian dikenal sebagai "Sinkopasi Menganga Akbar". Hampir seluruh penduduk Astakona, seolah diberi isyarat tak terlihat, menguap secara serempak dalam sebuah kuap kolosal yang getarannya dilaporkan terdeteksi oleh seismograf di kota tetangga. Setelah kuap raksasa itu, keheningan yang aneh menyelimuti kota. Semua orang – di jalanan, di kantor, di rumah, bahkan presenter KBA di tengah siaran langsung – tertidur pulas di tempat mereka berada.
+
+Glumun Perenggut, entah bagaimana, adalah salah satu dari sedikit orang yang masih terjaga, meskipun hanya nyaris. Ia sedang berada di ruang arsip, mencoba mencari dokumen lama tentang sejarah penggunaan penjepit kertas di departemen (sebuah tugas yang diberikan Pak Blencong sebelum beliau sendiri terlelap di atas keyboard-nya), ketika Sinkopasi Menganga Akbar terjadi. Gelombang kantuk yang dahsyat menghantamnya, tetapi refleks bertahun-tahun melawan rasa lelah membuatnya tetap berdiri, berpegangan pada rak arsip yang berdebu.
+
+Dalam keadaan setengah sadar, matanya tertuju pada sebuah dokumen yang terjatuh dari rak. Itu adalah cetak biru tua yang sudah menguning, berjudul "Rencana Induk Sistem Ventilasi Bawah Tanah Kota Astakona - Edisi 1972 (SANGAT RAHASIA - JANGAN DISOROT!)". Entah didorong oleh insting purba seorang arsiparis atau sekadar delusi akibat kurang tidur, Glumun merasakan dorongan kuat untuk melakukan sesuatu. Ia merogoh sakunya dan menemukan satu-satunya highlighter yang tidak disita KPKN – sebuah sampel gratis *Ungu Lembayung Kosmik* berukuran mini yang selalu dibawanya untuk keadaan darurat.
+
+Dengan tangan gemetar, Glumun membuka tutup highlighter itu. Cahaya ungunya tampak bersinar redup di ruang arsip yang temaram. Ia menatap cetak biru itu, pada bagian yang menunjukkan jaringan pipa rumit di bawah alun-alun kota. Lalu, dengan gerakan yang terasa seperti dipandu oleh kekuatan tak terlihat (atau mungkin hanya otot yang kejang karena lelah), ia menggoreskan garis ungu tebal tepat di atas simbol yang menandai 'Katup Pelepasan Udara Utama'.
+
+Tidak ada ledakan. Tidak ada cahaya surgawi. Hanya bunyi "klik" samar dari highlighter saat ia menutupnya kembali. Glumun menguap sekali lagi, kali ini kuap yang terasa melegakan, dalam, dan memuaskan. Lalu, ia bersandar pada rak arsip dan akhirnya tertidur.
+
+Ketika Glumun terbangun beberapa jam kemudian, matahari sudah terbenam. Suara dengkuran lembut Pak Blencong dari kubikel sebelah menandakan bahwa dunia, atau setidaknya Departemen Ketidakjelasan Umum, telah kembali terjaga. Ia mendengar suara samar kehidupan dari luar jendela – klakson mobil, obrolan orang, bahkan musik mars militer yang menyebalkan dari pengeras suara publik sudah berhenti.
+
+Wabah Menguap Massal telah berakhir, sama misteriusnya seperti saat dimulai.
+
+Apakah goresan ungu Glumun pada cetak biru sistem ventilasi yang melakukannya? Apakah ia secara tidak sengaja membuka katup yang melepaskan semacam gas anti-kantuk yang tersembunyi di bawah kota? Ataukah itu hanya kebetulan belaka? Mungkin wabah itu disebabkan oleh siklus reproduksi jamur udara langka yang akhirnya berakhir? Atau mungkin alien dari konstelasi Bantal memutuskan bahwa invasi tidak sepadan dengan usaha setelah melihat betapa membosankannya birokrasi di Bumi?
+
+Tidak ada yang tahu pasti. KPKN dibubarkan dengan alasan "misi telah tercapai secara spontan". Dr. Terjaga Banget menulis buku laris tentang teorinya mengenai frekuensi ungu kosmik, meskipun tidak ada bukti ilmiah yang mendukungnya. Jenderal Ngantuk Purnomo kembali ke masa pensiunnya yang tenang, menghabiskan hari-harinya dengan tertidur di kursi goyangnya.
+
+Glumun Perenggut mendapatkan kembali koleksi highlighternya, meskipun *Ungu Lembayung Kosmik* sekarang terasa sedikit berbeda, seolah menyimpan rahasia yang tak terucapkan. Ia tidak pernah dipuji sebagai pahlawan, tetapi juga tidak disalahkan atas apa pun. Ia kembali ke rutinitasnya, menyoroti dokumen, menguap sesekali (meskipun kuapnya terasa sedikit kurang epik sekarang), dan bertanya-tanya apakah ada nebula yang benar-benar berputar di dalam goresan ungu itu. Kota Astakona kembali normal, atau setidaknya, kembali ke tingkat keanehan standarnya, di mana wabah menguap massal hanyalah satu lagi catatan kaki yang aneh dalam arsip sejarahnya yang sudah cukup membingungkan. Dan Glumun, sang arsiparis yang lelah, terus menandai dunia dengan spektrum neonnya, satu garis absurd pada satu waktu.
+
+---
+**Illustration:** "A dimly lit, cluttered archive room. In the center, a tired-looking man in a grey flannel shirt (Glumun Perenggut) is slumped against a dusty metal shelf, fast asleep. In his hand, he loosely holds a small, almost glowing cosmic purple highlighter. On the floor near him lies an old, yellowed blueprint titled 'ASTAKONA SUBTERRANEAN VENTILATION SYSTEM MASTER PLAN - 1972 (TOP SECRET - DO NOT HIGHLIGHT!)'. A thick, vibrant purple highlighter streak is drawn across a section of the blueprint depicting pipes under the town square. The overall atmosphere is absurdly mundane yet hints at a recently resolved bizarre crisis. Include a slightly bewildered-looking dust bunny observing the scene."

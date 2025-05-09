@@ -1,0 +1,72 @@
+# Memoar Herbivora Menuju Stratosfer
+
+## Aspirasi Sub-orbital Seekor Mamalia Berbelalai
+
+Barnaby si Tapir bukanlah tapir biasa. Tentu, dia memiliki belalai prahensil yang menggemaskan, pola hitam-putih yang membingungkan predator (dan kadang-kadang dirinya sendiri saat bercermin di genangan air setelah hujan), serta kecintaan mendalam pada dedaunan muda yang renyah. Namun, di balik eksterior tapirid-nya yang standar, bersemayam jiwa seorang wirausahawan antarplanet. Harapannya, yang ia anggap sangat rasional dan dapat dicapai dalam tiga sampai lima tahun fiskal, adalah membuka kedai kopi pertama di Bulan. Namanya sudah dipatenkan di benaknya: "Kafe Tapir: Seduhan Nikmat Tanpa Gravitasi".
+
+"Joko," kata Barnaby suatu Selasa pagi yang lembap, sambil mengunyah pucuk kersen dengan gaya seorang CEO yang sedang mempertimbangkan merger strategis, "Aku sedang memikirkan logistik pengiriman biji kopi liberika ke stasiun Tranquility Base. Menurutmu, lebih efisien menggunakan roket kargo sekali pakai atau sistem katapel elektromagnetik raksasa?"
+
+Joko si Bekantan, tetangga sebelah Barnaby yang menghabiskan sebagian besar waktunya merenungkan ketidakadilan distribusi buah nangka di alam semesta, mendengus. Hidungnya yang besar dan menjuntai bergetar sedikit. "Barnaby," jawabnya dengan nada lelah yang biasanya hanya dimiliki oleh pegawai pajak di akhir bulan April, "Masalah utamamu bukanlah logistik pengiriman. Masalah utamamu adalah kau seekor tapir. Di kebun binatang. Di Bumi."
+
+"Detail teknis!" sergah Barnaby riang, mengibaskan telinganya. "Itu semua bisa diatasi dengan proposal bisnis yang solid dan investor yang tepat. Aku yakin jeruji ini hanyalah metafora untuk tantangan birokrasi yang akan kuhadapi nanti."
+
+Sementara Barnaby merencanakan menu spesial bulanannya (termasuk "Latte Lubang Hitam" dengan ekstra dark chocolate), di kantor administrasi Kebun Binatang Sumber Makmur Sejahtera Sentosa (nama yang dipilih oleh komite yang terdiri dari tiga orang yang tidak pernah setuju tentang apa pun kecuali panjangnya nama), Pak Teguh sedang menghadapi krisis eksistensialnya sendiri. Pak Teguh adalah Kepala Sub-Bagian Koordinasi Pakan Herbivora Non-Ruminansia Sektor Tiga, sebuah jabatan yang memberinya meja sedikit lebih besar dari yang lain dan tanggung jawab untuk memastikan tidak ada tapir yang mencoba memesan pizza lewat aplikasi antar-makanan.
+
+Di mejanya tergeletak sebuah memo internal yang baru saja tiba melalui sistem tabung pneumatik kebun binatang yang terkenal sering salah alamat (memo itu seharusnya untuk bagian reptil, membahas keluhan seekor komodo tentang kualitas sinyal Wi-Fi). Memo itu, yang ditulis dengan jargon birokrasi yang begitu padat hingga hampir bisa digunakan sebagai pemberat kertas, berbicara tentang "Optimalisasi Aspirasi Fauna Menuju Sinergi Ekosistem Terpadu 4.0".
+
+"Aspirasi fauna?" gumam Pak Teguh, menggaruk kepalanya yang mulai menipis. "Formulir mana yang harus kuisi untuk ini? Apakah ini masuk kategori Kesejahteraan Hewan (Formulir KH-113/b) atau Pengembangan Potensi Spesies (Formulir PPS-Alpha-9)? Atau mungkin ini terkait insiden minggu lalu ketika seekor pelikan mencoba menukar ikannya dengan topi pengunjung?" Ia meraih tumpukan formulir setebal kamus dan mulai mencari dengan putus asa.
+
+Di sudut lain kebun binatang, dekat kandang flamingo yang anggun namun (menurut satu orang) sangat mencurigakan, Bu Wati berdiri tegak. Payung ungunya yang selalu terlipat rapi terselip di ketiaknya seperti tongkat komando rahasia. Bu Wati adalah pengunjung tetap, bukan karena kecintaannya pada fauna, melainkan karena keyakinannya yang teguh bahwa Kebun Binatang Sumber Makmur Sejahtera Sentosa adalah pusat operasi rahasia jaringan intelijen flamingo global. Hari ini, perhatiannya tertuju pada kandang tapir.
+
+"Lihat, Sumi," bisiknya pada tas jinjingnya yang berisi bekal roti lapis keju dan teropong kecil. "Tapir itu. Dia menggunakan mangkuk airnya sebagai antena parabola. Dia pasti sedang berkomunikasi dengan markas besar mereka di Segitiga Bermuda! Dan perhatikan caranya mengunyah daun itu... kode! Itu pasti kode!" Tas jinjingnya tidak menjawab, karena memang begitulah sifat alami tas jinjing.
+
+## Penggalangan Dana dan Formulir yang Salah Tempat
+
+Barnaby menyadari bahwa mimpi besar membutuhkan modal besar. Karena aksesnya ke pasar saham agak terbatas oleh fakta bahwa ia tidak memiliki jari untuk menekan tombol 'beli' pada aplikasi trading (dan juga tidak punya ponsel), ia memutuskan untuk memulai dari yang kecil. Dengan bantuan seekor monyet kapusin bernama Cilok, yang memiliki reputasi sebagai pialang pasar gelap paling licik di sektor primata, Barnaby memulai operasi "Barter Daun Demi Roket".
+
+Strateginya sederhana: Barnaby akan menggunakan pesonanya (dan belalainya yang bisa meraih jauh) untuk menawarkan daun-daun paling lezat dari jatah makannya kepada pengunjung yang tampak berduit, sebagai ganti "investasi awal" berupa benda-benda kecil berkilau, makanan ringan manusia yang tidak sehat, atau apa pun yang menurut Cilok memiliki nilai tukar yang baik di pasar antar-kandang. Cilok bertindak sebagai perantara, menggunakan kelincahannya untuk mengambil barang dan mengirimkannya ke tempat penyimpanan rahasia Barnaby (di bawah tumpukan jerami yang sangat biasa).
+
+Dalam waktu singkat, Barnaby berhasil mengumpulkan koleksi yang mengesankan: tiga tutup botol soda edisi terbatas, sebungkus keripik kentang rasa barbekyu (setengah kosong), sebuah kacamata hitam sebelah, jepit rambut berkelip, dan yang paling membanggakan, sebuah bros berbentuk nanas yang berkilauan. "Ini awal yang baik, Joko!" seru Barnaby. "Dengan kurs saat ini, bros nanas ini setidaknya bisa membiayai desain awal modul pendaratan!"
+
+Joko hanya bisa menggelengkan kepalanya. "Barnaby, itu mungkin hanya kaca murah. Dan keripik itu akan menarik semut."
+
+Kabar tentang "aktivitas ekonomi tidak resmi" ini akhirnya sampai ke telinga Pak Teguh, bukan melalui laporan resmi, tetapi melalui keluhan seorang pengunjung yang kehilangan jepit rambut berkelipnya dan menyalahkan "tapir kapitalis". Pak Teguh panik. Pertukaran barang antar-spesies tanpa izin jelas melanggar Regulasi Interaksi Fauna Pasal 17 Ayat 4b (sub-seksi ii), yang secara spesifik melarang barter dedaunan untuk pernak-pernik berkilau kecuali jika formulir B-7K ("Permohonan Transaksi Lintas Spesies Non-Esensial") telah disetujui oleh tiga departemen berbeda dan ditandatangani dengan tinta warna nila pada hari Rabu ketiga setiap bulan ganjil.
+
+"Ini bencana!" seru Pak Teguh pada potret Direktur Kebun Binatang yang tergantung miring di dinding kantornya. "Bagaimana saya bisa melaporkan ini? Tidak ada formulir untuk 'penggalangan dana ilegal oleh tapir ambisius'! Mungkin saya bisa mengkategorikannya sebagai 'penyimpangan perilaku makan' (Formulir PBM-Omega-3)?"
+
+Sementara itu, Bu Wati, dari pos pengamatannya yang strategis di dekat warung es teh, mencatat dengan cermat di buku notes kecilnya. *“10:35 - Tapir terlibat transaksi mencurigakan dengan primata agen ganda. Diduga serah terima mikrofilm tersembunyi dalam keripik kentang. Flamingo tampak pura-pura tidur, jelas mengawasi.”* Payung ungunya berdiri tegak di sampingnya, seperti antena yang siap menerima transmisi rahasia.
+
+Tiba-tiba, sistem interkom kebun binatang berderak hidup. Suara monoton yang datar mengumumkan, "Perhatian kepada seluruh pengunjung. Telah ditemukan sebuah kaos kaki kiri bermotif bebek di dekat kandang beruang madu. Pemilik diharapkan segera melapor ke Bagian Barang Hilang dan Harapan Pupus. Juga, diskon 10% untuk pembelian es krim rasa durian di atas Rp 50.000,-." Pengumuman itu tidak membantu situasi Pak Teguh sama sekali.
+
+## Insiden Hari Apresiasi dan Prosedur #42-Gamma
+
+Hari Apresiasi Herbivora Sedunia di Kebun Binatang Sumber Makmur Sejahtera Sentosa biasanya merupakan acara yang agak suram. Tahun ini tidak terkecuali. Ada beberapa balon yang sudah agak kempis, spanduk bertuliskan "Selamat Hari H! (Herbivora Maksudnya)", dan seorang badut sewaan yang tampak lebih takut pada kambing gunung daripada anak-anak kecil. Bagi Barnaby, ini adalah kesempatan emas. Keramaian, pengawasan yang sedikit longgar, dan tingkat kewaspadaan Pak Teguh yang mungkin teralihkan oleh formulir evaluasi acara (Formulir EA-Theta-7).
+
+Rencananya, yang disusun dengan bantuan Cilok (yang dibayar dengan dua tutup botol soda dan janji saham preferen di Kafe Tapir), cukup berani: menggunakan kombinasi gangguan dan sebuah alat sederhana untuk melonggarkan salah satu palang kandangnya yang sudah sedikit berkarat. Alat itu? Secara kebetulan yang luar biasa, adalah gagang logam dari sebuah payung ungu yang entah bagaimana caranya jatuh ke dekat kandang tapir beberapa menit sebelumnya, tepat ketika Bu Wati sedang terganggu oleh seekor tupai yang ia yakini sebagai kurir flamingo.
+
+Saat badut mencoba membuat hewan balon berbentuk wortel raksasa (yang lebih mirip sosis bengkak), Barnaby mulai beraksi. Ia menggunakan belalainya yang cekatan untuk meraih gagang payung itu dan mulai mengungkit palang yang berkarat. Joko hanya bisa menonton dengan campuran ngeri dan kekaguman yang enggan.
+
+Tentu saja, rencananya tidak berjalan mulus. Palang itu memang longgar, tetapi bukannya terbuka, ia malah patah dengan bunyi keras dan jatuh menimpa pipa air utama yang kebetulan melintas tepat di bawah kandang tapir. Air menyembur ke mana-mana, menciptakan kekacauan instan. Pengunjung menjerit (beberapa karena kaget, beberapa karena senang melihat sesuatu yang menarik akhirnya terjadi). Badut terpeleset dan jatuh ke tumpukan kompos. Flamingo-flamingo tampak tidak terpengaruh, yang bagi Bu Wati adalah bukti keterlibatan mereka.
+
+Pak Teguh, yang sedang mencoba memutuskan apakah insiden balon kempes harus dilaporkan pada Formulir Insiden Dekorasi Minor (FIDM-epsilon) atau Formulir Kegagalan Atmosfer Perayaan (FKAP-zeta), hampir terkena serangan jantung. "Kode Merah! Kode Merah Muda! Eh, maksud saya, Situasi Tak Terduga Melibatkan Tapir dan Infrastruktur Air!" teriaknya ke walkie-talkie. "Aktifkan Prosedur #42-Gamma!"
+
+Tidak ada yang tahu persis apa isi Prosedur #42-Gamma, termasuk Pak Teguh. Ia hanya ingat itu melibatkan banyak lari-lari panik dan mengisi formulir darurat (Formulir KD-Sigma-12) setelah semuanya selesai. Ia pun berlari menuju kandang tapir, sambil meneriakkan instruksi yang membingungkan pada petugas keamanan yang juga tampak bingung.
+
+Sistem interkom memilih momen ini untuk mengumumkan: "Tes mikrofon. Satu dua tiga. Cek sound. Apakah suara saya terdengar terlalu datar? Mohon berikan masukan melalui kotak saran di dekat pintu keluar. Terima kasih."
+
+## Laporan Kejadian dan Payung Penyelamat Dunia (Versi Bu Wati)
+
+Pada akhirnya, "pelarian" Barnaby tidak membawanya lebih dekat ke Bulan, tetapi secara tidak sengaja mencapai sesuatu yang jauh lebih berguna dalam konteks kebun binatang: semburan air dari pipa yang pecah berhasil membersihkan lumut membandel di dinding kandang beruang kutub dan, yang lebih penting, tekanan air yang tiba-tiba itu entah bagaimana memperbaiki katup bocor di sistem irigasi taman anggrek yang sudah menjadi keluhan utama Kepala Bagian Hortikultura selama enam bulan (dan subjek dari setidaknya empat belas formulir berbeda yang diajukan Pak Teguh, yang semuanya hilang dalam sistem tabung pneumatik).
+
+Barnaby, basah kuyup tapi tidak patah semangat, berdiri di tengah genangan air di kandangnya yang sekarang sedikit lebih luas (karena palang yang hilang). Ia menganggap genangan itu sebagai "simulasi pendaratan darurat di lautan metana Titan, sebuah latihan yang sangat berguna."
+
+Pak Teguh, setelah kepanikannya mereda dan menyadari bahwa tidak ada hewan (atau pengunjung, kecuali harga diri si badut) yang terluka parah, duduk di mejanya menghadapi tugas paling menakutkan: menulis laporan kejadian. Setelah berjam-jam menatap formulir KD-Sigma-12, ia akhirnya menghasilkan sebuah mahakarya birokrasi yang absurd. Laporannya menyimpulkan bahwa "subjek (Tapirus indicus, ID# B-774) menunjukkan inisiatif proaktif dalam identifikasi dan resolusi masalah infrastruktur yang belum terselesaikan," dan merekomendasikan "peninjauan potensi subjek untuk partisipasi dalam program pemeliharaan fasilitas internal, menunggu persetujuan formulir evaluasi kompetensi antar-spesies (Formulir EKAS-Gamma-Prime)."
+
+Sementara itu, Bu Wati sedang memberikan kesaksian resmi (atau setidaknya, se-resmi yang bisa didapatkan dari seseorang yang berbicara dengan tas jinjingnya) kepada seorang petugas keamanan yang tampak sangat lelah. "Itu semua ulah flamingo!" tegasnya, menunjuk dengan payung ungunya yang sekarang sedikit bengkok di bagian gagangnya (bukti kepahlawanannya, menurutnya). "Mereka menggunakan tapir itu sebagai pion! Mereka mencoba menyabotase pasokan air untuk menciptakan kekacauan, tapi untungnya, payung saya ini—pusaka keluarga yang diberkati oleh seorang dukun Mongolia—berhasil menyerap energi negatif mereka dan menggagalkan rencana jahat mereka! Saya melihatnya dengan mata kepala saya sendiri!" Petugas itu hanya mengangguk pelan dan menulis "Pengunjung melaporkan insiden terkait unggas air dan payung" di catatannya.
+
+Kembali di kandangnya, Barnaby menatap langit senja. "Lihat, Joko?" katanya, penuh optimisme. "Manajemen mulai memperhatikan potensiku. Rekomendasi untuk 'partisipasi dalam program pemeliharaan fasilitas internal' ini jelas merupakan langkah pertama menuju negosiasi kontrak peluncuran Kafe Tapir!"
+
+Joko si Bekantan hanya bisa mendengus panjang, suara yang membawa beban skeptisisme seluruh alam semesta. Di kejauhan, sistem interkom mengumumkan bahwa kebun binatang akan segera tutup dan mengingatkan pengunjung untuk tidak meninggalkan anak-anak, barang bawaan, atau ambisi antarplanet mereka.
+
+---
+**Illustration:** "An absurdly optimistic tapir named Barnaby wearing a tiny, makeshift tinfoil space helmet, standing proudly in his slightly flooded zoo enclosure next to a broken metal bar from his cage and a sputtering, broken water pipe. In the background, a flustered zoo official in uniform (Pak Teguh) is frantically trying to fill out multiple forms at once. Nearby, an eccentric old lady (Bu Wati) triumphantly holds up a bent purple umbrella, pointing accusingly towards some nonchalant flamingos in the distance. A pessimistic proboscis monkey (Joko) watches the scene with weary resignation from the next enclosure. The style should be whimsical, slightly chaotic, and reminiscent of humorous book illustrations."

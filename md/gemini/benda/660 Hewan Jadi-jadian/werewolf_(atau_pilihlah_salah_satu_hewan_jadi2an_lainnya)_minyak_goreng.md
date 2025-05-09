@@ -1,0 +1,102 @@
+# Nasib Malang Seekor Tapir Penggila Jelantah
+
+Gugun Gendhil menjalani hidup yang, terus terang saja, datar. Bukan datar seperti panekuk yang sempurna, tetapi lebih seperti ban sepeda yang sudah dua minggu kempes dan teronggok di pojok garasi berdebu, dilupakan oleh alam semesta kecuali oleh laba-laba oportunis. Pekerjaannya di Biro Klasifikasi Bentuk Awan (BKBA) Cabang Astakona adalah puncak kedataran itu. Tugas utamanya melibatkan kontemplasi mendalam terhadap gumpalan uap air di angkasa dan memberinya kode alfanumerik yang rumit berdasarkan kemiripannya dengan objek sehari-hari. Hari itu, misalnya, dia sedang bergulat dengan formulir F-77B/Kumo-Sirrus untuk awan yang tampak mencurigakan seperti sikat gigi bekas milik raksasa dengan masalah kebersihan mulut.
+
+Kehidupan Gugun yang terstruktur rapi—bangun, sarapan roti tawar tanpa selai (selai terlalu banyak variabel), bekerja mengklasifikasi awan, makan siang nasi kotak dengan lauk yang selalu sama (ayam goreng tepung yang teksturnya menyerupai kardus basah), kembali mengklasifikasi awan, pulang, nonton acara realitas tentang kompetisi merajut paling ekstrem, tidur—mendadak terguncang, terpelintir, dan terbalik seperti kaus kaki setelah dicuci dengan mesin yang terlalu bersemangat. Penyebabnya? Sebuah insiden di Kebun Binatang Mini Edukatif "Fauna Ceria Walau Terbatas Dana" dan sebotol minyak goreng merek "Cap Tapir Terbang" edisi kolektor dengan aroma melati samar.
+
+## Insiden di Kandang yang Agak Bau
+
+Semua berawal dari kupon diskon 50% tiket masuk kebun binatang mini tersebut, yang Gugun temukan terselip di antara brosur penawaran kredit panci presto dan pamflet seminar motivasi "Menemukan Macan Tutul Dalam Diri Anda (Secara Metaforis, Tentu Saja)". Merasa perlu sedikit variasi dalam rutinitasnya (variasi dalam batas aman, tentunya), Gugun memutuskan untuk berkunjung pada hari Minggu yang terik. Dan karena kebetulan ada promo beli satu gratis satu untuk minyak goreng "Cap Tapir Terbang" di minimarket sebelah kebun binatang, Gugun pun membelinya, meski dia jarang sekali memasak. Botol itu, dengan label bergambar tapir bersayap yang tampak optimis secara tidak realistis, kini terayun-ayun di dalam tas kresek tipis di tangannya.
+
+Di depan kandang tapir—yang lebih mirip kubangan lumpur dengan pagar seadanya—Gugun terpeleset kulit pisang yang dibuang sembarangan (sebuah klise yang memalukan, bahkan untuk standar hidup Gugun). Dalam sepersekian detik yang terasa seperti keabadian yang canggung, dia kehilangan keseimbangan, tas kreseknya robek, dan botol "Cap Tapir Terbang" melayang indah sebelum mendarat dengan bunyi *plop* lembut di tengah kandang. Tapir satu-satunya di sana, seekor jantan bernama Kliwon yang terkenal apatis, mendadak menunjukkan minat. Ia mendekati botol itu, mengendusnya dengan curiga, lalu—entah karena penasaran atau salah mengira itu camilan baru—menggigit tutup botolnya hingga terbuka. Minyak berwarna keemasan dengan aroma melati samar tumpah sebagian.
+
+Gugun, yang panik karena potensi denda merusak properti kebun binatang (yaitu, minyak goreng edisi kolektor yang kini mengotori habitat tapir), mencoba meraih botol itu dari luar pagar. Saat itulah Kliwon, mungkin merasa terganggu acara mencicipinya, atau mungkin hanya karena refleks tapir yang sulit diprediksi, mendengus dan menyemprotkan sedikit air liur bercampur minyak ke arah Gugun. Sebagian kecil cairan itu mengenai luka kecil di jari Gugun akibat tergores pagar saat mencoba meraih botol tadi. Gugun hanya mengibaskannya, bergumam tentang kebersihan, dan bergegas pergi, melupakan insiden itu secepat dia melupakan nama-nama awan yang baru saja dia klasifikasikan kemarin. Dia tidak menyadari bahwa sebotol minyak goreng "Cap Tapir Terbang" edisi kolektor itu mengandung, selain minyak kelapa sawit pilihan dan aroma melati sintetis, jejak renik *Likuifaktum Tapirus Curiosus*, sebuah elemen transmutatif minor yang tidak sengaja terkontaminasi saat proses pembotolan karena seorang karyawan pabrik bernama Dodo iseng mencelupkan jimat tapir keberuntungannya ke dalam salah satu tangki. Jimat itu, tentu saja, dibeli dari dukun online yang meragukan.
+
+## Transformasi yang Licin dan Memalukan
+
+Gejala pertama muncul beberapa hari kemudian. Saat sedang mempresentasikan temuannya tentang awan kumulus yang bentuknya persis seperti mangkuk bakso setengah penuh kepada atasannya, Pak Purnomo (seorang pria yang antusiasmenya terhadap awan hanya bisa disaingi oleh kecintaannya pada perangko bergambar jamur), Gugun tiba-tiba merasakan sensasi aneh di hidungnya. Hidungnya terasa gatal, memanjang, dan sangat ingin mengendus-endus udara dengan gaya yang tidak profesional. Dia juga merasakan dorongan tak tertahankan untuk berguling-guling di lantai kantor yang baru dipel dengan cairan pembersih beraroma pinus. Dengan susah payah, dia menahan diri, menyelesaikan presentasi dengan suara sengau dan posisi tubuh yang kaku, lalu segera berlari ke toilet.
+
+Di depan cermin toilet BKBA yang retak di sudutnya, Gugun menatap ngeri pantulan dirinya. Hidungnya memang tampak sedikit lebih panjang dan fleksibel dari biasanya. Lebih mengkhawatirkan lagi, kulit di sekitar mulutnya terasa kasar dan beberapa helai rambut kaku mulai tumbuh di dagunya. Kepanikan mulai menjalari Gugun seperti lumut di dinding kamar mandi yang lembap.
+
+Malam itu, mimpi buruknya menjadi kenyataan. Aroma semerbak gorengan dari warung Bu Rumi Rondang di lantai bawah apartemennya—biasanya hanya aroma latar yang menandakan waktu makan malam—kali ini memicu sesuatu yang primal dalam dirinya. Ruangan mulai terasa menyusut, pakaiannya terasa mengikat. Dalam hitungan menit yang kacau dan dipenuhi bunyi sobekan kain serta geraman rendah yang lebih mirip suara mesin cuci rusak, Gugun Gendhil bertransformasi. Bukan menjadi monster mengerikan bergigi taring, tapi menjadi… tapir. Tapir yang agak kebesaran, mengenakan sisa-sisa piyama kotak-kotaknya yang robek, dan matanya berkilat bukan karena haus darah, tapi karena hasrat membara terhadap… minyak goreng.
+
+Gugun-Tapir, dengan insting yang baru ditemukannya, segera mengendus-endus sumber aroma lezat itu. Dia terhuyung-huyung keluar dari apartemennya, menuruni tangga darurat dengan keanggunan seekor gajah di toko porselen, dan menuju ke belakang warung Bu Rumi. Di sana, diterangi cahaya remang lampu jalan, berdiri sebuah drum biru besar berisi harta karun paling berharga di alam semesta versinya saat ini: minyak jelantah bekas menggoreng bakwan, tempe, dan tahu isi Bu Rumi.
+
+## Perburuan Jelantah dan Kesaksian yang Meragukan
+
+Bu Rumi Rondang adalah seorang wanita tangguh yang telah menggoreng lebih banyak makanan dalam hidupnya daripada jumlah awan yang pernah diklasifikasikan Gugun. Malam itu, ketika mendengar suara berisik di belakang warungnya, dia keluar membawa wajan andalannya, siap menghadapi pencuri atau kucing liar yang berani mengganggu drum jelantahnya (yang dia jual kembali ke pengepul dengan harga lumayan).
+
+Apa yang dilihatnya membuatnya mengucek mata. Sosok besar, gelap, berbentuk aneh sedang mencoba membuka paksa tutup drum minyaknya. "Hei! Siapa di sana?" teriak Bu Rumi.
+
+Sosok itu menoleh. Dalam cahaya remang, Bu Rumi melihat moncong panjang, telinga kecil, dan tubuh gempal yang ditutupi sesuatu yang tampak seperti… piyama robek? Makhluk itu mengeluarkan suara dengusan panik, lalu tersandung kakinya sendiri dan jatuh berguling-guling sebelum akhirnya berhasil kabur ke dalam kegelapan malam, meninggalkan jejak kaki aneh dan aroma samar minyak goreng bercampur kepanikan.
+
+Keesokan harinya, Bu Rumi menceritakan kejadian itu kepada tetangga lain dengan penuh semangat. "Saya yakin sekali! Itu pasti gajah kerdil impor ilegal! Pakai piyama pula! Mungkin dia kabur dari sirkus gelap atau koleksi pribadi pejabat korup! Mencoba mencuri resep rahasia minyak jelantah saya!" Teorinya semakin liar setiap kali dia menceritakannya, menambahkan detail seperti gajah itu bisa berbahasa isyarat atau memiliki tato jangkar di belalainya. Tak seorang pun percaya sepenuhnya, tetapi cerita Bu Rumi menjadi gosip terhangat di kompleks Apartemen Menara Senggol, mengalihkan perhatian dari masalah utama Gugun. Kesaksian Bu Rumi, yang penuh warna namun sama sekali tidak akurat, secara tidak sengaja memberikan Gugun perlindungan—tak seorang pun akan curiga bahwa tetangga mereka yang pendiam dan membosankan adalah 'gajah kerdil' misterius itu.
+
+Sementara itu, Gugun harus menghadapi kenyataan barunya. Transformasi terjadi semakin sering, dipicu oleh hal-hal sepele: iklan minyak goreng di televisi, bau tumisan dari dapur tetangga, bahkan melihat gambar kentang goreng di menu restoran. Dia mulai hidup dalam ketakutan konstan, menghindari lorong minyak goreng di supermarket seperti wabah dan mengembangkan alergi mendadak terhadap acara masak-memasak. Pekerjaannya di BKBA menjadi ladang ranjau; rapat tentang awan Cumulonimbus Incus (yang bagian atasnya rata seperti wajan) hampir memicu transformasi penuh di depan seluruh divisi.
+
+## Konsultasi dengan Sang Profesor Eksentrik
+
+Putus asa, Gugun mencari bantuan. Setelah riset online yang canggung (kata kunci: "tiba-tiba jadi tapir", "alergi minyak goreng akut", "cara berhenti ngidam jelantah"), dia menemukan situs web Profesor Koko Kribo, seorang ilmuwan independen (baca: pengangguran dengan gelar PhD fisika partikel dan minat sampingan pada mistisisme urban) yang mengklaim sebagai ahli "Fenomena Transmutatif Temporer dan Anomali Metabolisme Terkait Kuliner".
+
+Kantor Profesor Koko terletak di sebuah ruko sempit di Jalan Belimbing Sungsang, terjepit di antara toko reparasi jam antik dan warung soto yang selalu ramai. Ruangan itu penuh dengan papan tulis berisi persamaan rumit yang melibatkan simbol pi, gambar tapir kartun, dan rumus kimia minyak goreng. Profesor Koko sendiri—seorang pria kecil dengan rambut kribo yang menentang gravitasi dan kacamata setebal dasar botol soda—mendengarkan cerita Gugun dengan penuh perhatian, sesekali menyela dengan pertanyaan seperti, "Apakah transformasi disertai keinginan untuk makan semut?" atau "Pernahkah Anda mempertimbangkan efek kuantum dari ikatan rangkap asam lemak tak jenuh ganda pada medan bio-elektrik Anda?"
+
+"Ini jelas kasus klasik Likantropi Tapirius Induksi Minyak Goreng Artifisial," simpul Profesor Koko dengan yakin setelah Gugun selesai bercerita. "Pemicunya bukan bulan purnama, tentu saja, itu terlalu klise. Pemicunya adalah fluktuasi harga minyak goreng di pasar berjangka atau paparan langsung pada senyawa volatil aldehida dari proses pemanasan lipid."
+
+Profesor Koko menjelaskan teorinya yang melibatkan resonansi simpatetik antara struktur molekul Gugun dan tapir, yang diperantarai oleh nanobots purba yang tidak sengaja ada dalam minyak "Cap Tapir Terbang" (teori jimat Dodo rupanya terlalu sederhana baginya). Solusinya? "Untuk sementara," kata Profesor Koko sambil mengaduk cairan hijau berlendir di dalam gelas kimia, "Anda bisa mencoba menetralkan medan likantropik dengan mengoleskan diri Anda dengan margarin rasa pandan. Polaritasnya berlawanan. Tapi ini hanya plester, bukan obat."
+
+Kemudian, Profesor Koko memberikan Gugun sebuah botol kecil berisi cairan bening dan sangat kental. "Ini adalah Minyak Zaitun Perasan Pertama dari Pohon Zaitun Terakhir di Atlantis. Sangat langka. Saya mendapatkannya dari seorang kolektor di pasar gelap artefak mitologis. Jangan diminum, jangan dioleskan. Simpan saja. Mungkin suatu hari nanti berguna. Atau tidak. Sifat kuantum memang begitu, tidak bisa diprediksi." Botol kecil berisi minyak misterius itu terasa hangat di tangan Gugun. Dia menyimpannya di saku, tidak yakin apakah Profesor Koko jenius atau hanya orang aneh dengan akses ke minyak zaitun yang sangat mahal (atau mungkin hanya minyak sayur biasa dalam botol mewah).
+
+## Birokrasi dan Festival Gorengan yang Menentukan
+
+Kehidupan Gugun terus berputar di antara menghindari pemicu transformasi, mengolesi diri dengan margarin pandan (yang membuatnya berbau seperti kue bolu gagal), dan sesekali menyerah pada hasrat tapirnya untuk mengintai drum jelantah Bu Rumi. Masalah baru muncul ketika dia secara tidak sengaja menarik perhatian Badan Regulasi Minyak Goreng Alternatif (BRIMIGA). Ini terjadi setelah salah satu transformasinya di lorong supermarket, di mana dia secara tidak sengaja merobohkan piramida kaleng minyak jagung diskon. Seorang petugas BRIMIGA yang kebetulan sedang melakukan inspeksi mendadak (mencari pelanggaran label komposisi) melihat kekacauan itu dan, entah bagaimana, menyimpulkan bahwa ini adalah kasus "Pembuangan Limbah Organik Berbentuk Tapir Secara Ilegal".
+
+Gugun kini harus berurusan dengan surat-menyurat resmi dari BRIMIGA, formulir P-13K (Permohonan Klarifikasi Insiden Tapiriform), dan ancaman denda karena "Kontaminasi Area Komersial dengan Materi Biologis Non-Standar". Birokrasi BRIMIGA, dengan segala kerumitan dan ketidakjelasannya, hampir sama membingungkannya dengan kutukan tapir itu sendiri. Ini menjadi pengalih perhatian yang efektif; Gugun begitu sibuk mencoba memahami formulir BRIMIGA sehingga dia hampir lupa tentang masalah utamanya.
+
+Puncaknya terjadi saat Festival Gorengan Tahunan Astakona. Sebuah acara megah yang didedikasikan untuk segala sesuatu yang digoreng, mulai dari pisang goreng klasik hingga inovasi kuliner seperti "Es Krim Goreng Rasa Durian" dan "Brokoli Goreng Celup Cokelat". Aroma minyak panas yang membumbung dari puluhan stan adalah siksaan sekaligus panggilan sirene bagi Gugun. Dia mencoba menghindarinya, mengunci diri di apartemen dengan penyumbat telinga dan masker wajah beraroma margarin pandan, tetapi takdir (atau lebih tepatnya, iklan radio yang sangat keras dari tetangga sebelah yang mempromosikan festival) punya rencana lain.
+
+Dorongan itu datang begitu kuat, tak tertahankan. Sebelum dia menyadarinya, Gugun sudah berada di tengah keramaian festival, piyamanya mulai terasa ketat, hidungnya memanjang. "Tidak, tidak, jangan sekarang!" bisiknya panik. Tapi terlambat.
+
+*POOF!* (Disertai sedikit suara robekan kain).
+
+Di tengah kerumunan pengunjung festival yang riang, kini berdiri seekor tapir gempal, tampak bingung, mengenakan sisa-sisa kemeja kantor Gugun. Anehnya, tidak ada kepanikan massal. Orang-orang hanya menatap sejenak, lalu kembali menikmati gorengan mereka.
+
+"Wah, maskot festival tahun ini realistis banget ya!" seru seorang wanita sambil menggigit bakwan udang.
+"Lihat, dia pakai dasi! Detailnya keren!" timpal suaminya.
+"Itu bagian dari pertunjukan, kan? Mungkin dia akan juggling pakai tahu isi?" tanya seorang anak kecil.
+
+Gugun-Tapir, alih-alih menimbulkan teror, justru dianggap sebagai atraksi tambahan. Namun, perhatiannya segera tertuju pada stan "Ratu Jelantah" milik Bu Rumi, yang memamerkan koleksi minyak jelantah terbaiknya (untuk tujuan demonstrasi daur ulang, katanya). Tepat di sebelahnya, Profesor Koko Kribo sedang memberikan ceramah dadakan tentang "Fisika Kuantum di Balik Kerenyahan Sempurna".
+
+Saat Gugun-Tapir mendekati stan Bu Rumi dengan tatapan penuh kerinduan pada seember kecil jelantah berwarna cokelat keemasan, kekacauan kecil pun dimulai. Bu Rumi, melihat 'maskot' itu mendekati hartanya, langsung mengangkat wajannya. "Jangan macam-macam kau, Gajah Kerdil Berdasi!"
+
+Profesor Koko, melihat tapir sungguhan (atau setidaknya, sesuatu yang sangat mirip tapir), matanya berbinar. "Fascinating! Medan likantropiknya berinteraksi dengan partikel alfa dari minyak panas! Aku harus mencatat ini!"
+
+Di tengah kebingungan itu, seorang petugas BRIMIGA yang sama yang pernah menuduh Gugun muncul, membawa formulir baru. "Aha! Tertangkap basah! Pelanggaran Pasal 7 Ayat 3b: Penggunaan Materi Biologis Non-Standar dalam Event Publik Tanpa Izin!"
+
+Gugun-Tapir terjebak. Di satu sisi Bu Rumi dengan wajannya, di sisi lain petugas BRIMIGA dengan formulirnya, dan di sekelilingnya kerumunan yang mengira ini semua hiburan. Dalam kepanikannya, tangannya (atau lebih tepatnya, kakinya yang kikuk) merogoh saku sisa kemejanya dan menyenggol botol kecil dari Profesor Koko. Botol Minyak Zaitun Atlantis itu jatuh ke tanah, tidak pecah, tapi tutupnya terbuka.
+
+Cairan bening kental itu mengalir keluar, tidak banyak, hanya beberapa tetes. Tapi begitu menyentuh tanah yang agak berminyak karena tumpahan gorengan, terjadi sesuatu yang aneh. Minyak itu tidak meresap, tapi malah mulai bersinar lembut dan mengeluarkan dengungan rendah.
+
+Tiba-tiba, dari arah belakang kerumunan, terdengar suara dengusan keras yang familiar. Kliwon, tapir dari Kebun Binatang Mini "Fauna Ceria Walau Terbatas Dana", muncul. Entah bagaimana dia berhasil kabur (mungkin bosan dengan apatisnya atau tertarik aroma festival), dan kini dia berlari lurus ke arah botol minyak zaitun yang bersinar itu, mengabaikan semua gorengan di sekitarnya.
+
+Kliwon mencapai botol itu, mengendusnya, lalu menjilat beberapa tetes minyak Atlantis yang tersisa. Sesaat hening. Lalu, Kliwon bergidik hebat. Bulunya berdiri. Dan kemudian... dia mulai menyusut. Bukan menyusut biasa, tapi menyusut dan berubah bentuk. Dalam beberapa detik, di tempat Kliwon berdiri, kini berdiri seorang pria paruh baya yang tampak bingung, mengenakan seragam petugas pajak yang agak kusut.
+
+"Astaga," gumam pria itu, melihat sekeliling. "Saya pasti ketiduran lagi di kandang saat menyamar. Dan kenapa saya ngidam minyak zaitun?"
+
+Semua orang terdiam. Profesor Koko menjatuhkan catatannya. Bu Rumi menurunkan wajannya. Petugas BRIMIGA tampak lebih bingung dari sebelumnya.
+
+Gugun-Tapir menatap pria yang dulunya Kliwon itu, lalu menatap dirinya sendiri. Sebuah kesadaran absurd mulai menyingsing. Mungkin bukan gigitan Kliwon atau minyak "Cap Tapir Terbang" yang jadi masalah utama. Mungkin kutukan itu... bisa ditukar?
+
+## Resolusi yang Berminyak dan Tidak Pasti
+
+Ternyata, Minyak Zaitun Atlantis itu bukan obat, melainkan semacam 'Agen Transferensi Entitas Lintas Spesies'. Dengan menjilatnya, Kliwon (yang sebenarnya adalah petugas pajak bernama Pak Sudarmin yang sedang menyamar untuk menyelidiki dugaan penggelapan pajak di kebun binatang, dan punya kebiasaan aneh tidur di kandang hewan saat stres) secara tidak sengaja mengambil alih 'kutukan tapir' dari Gugun. Sebagai gantinya, Gugun kini merasakan dorongan aneh untuk memeriksa laporan keuangan dan mengaudit pengeluaran kecil.
+
+Transformasi tapirnya berhenti seketika. Namun, dia sekarang memiliki pengetahuan mendalam tentang peraturan pajak penghasilan pasal 21 dan keinginan kuat untuk merapikan struk belanja.
+
+Pak Sudarmin, sebaliknya, kini memiliki masalah baru. Setiap kali dia melihat formulir pajak atau mencium bau kertas karbon, dia merasakan dorongan tak tertahankan untuk mencari kubangan lumpur dan makan daun-daunan.
+
+Festival Gorengan berakhir dengan kebingungan massal, laporan BRIMIGA yang semakin rumit, dan Bu Rumi yang memutuskan minyak jelantahnya terlalu berharga untuk dipamerkan di depan umum lagi. Profesor Koko Kribo memenangkan penghargaan "Inovasi Ilmiah Paling Membingungkan" dari panitia festival.
+
+Gugun Gendhil kembali ke kehidupannya yang relatif datar di BKBA, meskipun kini dia dikenal sebagai orang yang paling paham seluk-beluk pajak di seluruh biro. Dia tidak lagi ngidam jelantah, tapi sesekali tertangkap basah sedang mengaudit pengeluaran kantin kantor dengan tatapan tajam. Dia menyimpan botol kosong Minyak Zaitun Atlantis sebagai pengingat akan petualangannya yang licin dan absurd. Terkadang, saat melihat awan yang bentuknya mirip tapir, dia hanya tersenyum tipis, lalu kembali bekerja mengklasifikasikan awan berbentuk sikat gigi raksasa. Hidup mungkin masih agak datar, tapi setidaknya tidak lagi berminyak dengan cara yang salah.
+
+---
+**Illustration:** "A slightly overweight tapir wearing the tattered remains of a plaid pajama shirt and a torn office tie, looking longingly at a large blue drum labeled 'JELANTAH BU RUMI' behind a brightly lit Indonesian street food stall at night. The tapir is awkwardly trying to pry open the drum lid. In the background, a stout woman (Bu Rumi) is emerging from the stall door, wielding a frying pan like a weapon, her face a mixture of anger and confusion. The scene is illuminated by a single flickering street lamp and the glow from the food stall, capturing a sense of comedic absurdity and greasy desire. Style: Whimsical, slightly cartoonish, reminiscent of quirky British humor illustrations."

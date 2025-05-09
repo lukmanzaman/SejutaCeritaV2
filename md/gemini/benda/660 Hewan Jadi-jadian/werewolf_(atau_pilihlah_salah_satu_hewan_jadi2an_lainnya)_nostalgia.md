@@ -1,0 +1,82 @@
+# Balada Kadal Instan di Bawah Sorot Stadion
+
+Pak Ujo adalah seorang pria yang hidup di masa lalu, meskipun secara teknis ia menempati masa kini di sebuah unit rumah sederhana di Kompleks Perumahan Griya Harmoni Semu. Pensiunan petugas arsip ini menemukan kenyamanan bukan pada kemajuan teknologi atau hiruk pikuk berita terkini, melainkan pada debu halus yang melapisi koleksi kaset pitanya dan aroma samar plastik sampul album lawas. Baginya, puncak peradaban manusia tercapai sekitar tahun 1987, dan sejak saat itu, segalanya tampak menurun—terutama kualitas musik pop dan ketahanan karet gelang pada celana kolor.
+
+Kehidupan Pak Ujo berjalan dalam ritme yang dapat diprediksi: bangun pagi, menyeduh kopi tubruk yang ampasnya bisa digunakan sebagai bahan bangunan skala kecil, menyiram tanaman bonsai kesayangannya (yang ironisnya diberi nama "Godzilla"), lalu menghabiskan sisa hari mendengarkan tembang kenangan sambil sesekali menggerutu tentang tetangga yang memarkir motornya terlalu dekat dengan pot bunga gerbangnya. Semuanya teratur, tenang, dan agak membosankan—persis seperti yang ia sukai. Sampai Kuncoro pindah ke rumah sebelah.
+
+## Tetangga Baru dan Aroma Misterius
+
+Kuncoro adalah antitesis dari keriuhan. Pria kurus berwajah pucat ini tampak seperti seseorang yang menghabiskan sebagian besar hidupnya mencoba untuk tidak terlihat. Ia jarang keluar rumah, dan ketika keluar, gerak-geriknya kikuk seolah-olah baru belajar menggunakan anggota tubuhnya sendiri. Satu-satunya interaksi signifikan Pak Ujo dengannya adalah anggukan canggung di pagi hari dan permintaan tolong Kuncoro untuk meminjam pembuka kaleng—yang kemudian dikembalikannya dalam kondisi sedikit bengkok dan berbau samar seperti... sesuatu yang sulit dijelaskan. Mungkin campuran antara deterjen dan ikan asin.
+
+Keanehan sesungguhnya dimulai pada suatu malam Selasa. Bukan sembarang malam Selasa, tapi malam Selasa yang diterangi oleh cahaya buatan yang luar biasa terang. Stadion "Glora Cita-Cita Bangsa", sebuah monumen ambisius yang kini lebih sering menjadi tuan rumah lomba makan kerupuk tingkat RT daripada pertandingan sepak bola internasional, memiliki masalah dengan salah satu lampu sorot raksasanya. Lampu itu macet dalam posisi menyala, mengarah tepat ke sebagian wilayah Griya Harmoni Semu, menciptakan ilusi bulan purnama permanen yang membingungkan burung hantu lokal dan membuat tagihan listrik kompleks membengkak secara misterius.
+
+Malam itu, di bawah cahaya artifisial yang menyilaukan, Pak Ujo sedang mencoba tidur sambil mendengarkan album kompilasi "Slow Rock 80-an Pilihan" melalui walkman-nya ketika sebuah aroma menyelinap masuk melalui ventilasi udara. Aroma yang kuat, gurih, pedas, dan sangat spesifik: Mi Instan Rasa Rendang. Bukan sembarang mi instan, tapi merk tertentu yang bungkusnya berwarna merah menyala dengan gambar daging rendang yang tampak lebih menggoda daripada kenyataannya. Aroma itu begitu pekat, seolah-olah seseorang sedang merebus seratus bungkus mi sekaligus di halaman belakang.
+
+Bersamaan dengan aroma itu, terdengar suara gaduh dari rumah Kuncoro. Bukan suara musik keras atau pertengkaran, melainkan suara seperti perabotan diseret, dinding digaruk, dan sesuatu yang besar bergerak dengan canggung di ruang sempit. Pak Ujo, yang biasanya tidak peduli urusan tetangga kecuali menyangkut batas tanah atau volume televisi, merasa sedikit terganggu. Namun, kantuk yang dibuai oleh suara serak penyanyi rock melankolis akhirnya menang, dan ia tertidur dengan imajinasi samar tentang Kuncoro yang mungkin sedang merakit lemari IKEA dalam keadaan mabuk mi instan.
+
+## Jejak Kaki Reptilian dan Sisik Berkilauan
+
+Keesokan paginya, halaman rumah Kuncoro tampak seperti medan pertempuran miniatur. Tanaman hias tercabut, pot terbalik, dan ada jejak-jejak aneh di tanah lembap—terlalu besar untuk kucing, terlalu aneh untuk anjing. Bentuknya seperti campuran antara telapak kaki manusia yang sangat besar dan cakar reptil. Pak Ujo mengamatinya dari balik tirai jendela dapurnya sambil mengunyah roti tawar dengan selai nostalgia (rasa srikaya cap Nona Manis dari tahun 1989).
+
+Kuncoro sendiri tampak lebih pucat dan lesu dari biasanya ketika ia keluar untuk mengambil koran (yang anehnya selalu datang terlambat tiga hari dan berisi berita dari kota lain). Ketika Pak Ujo memberanikan diri bertanya tentang keributan semalam, Kuncoro hanya bergumam sesuatu tentang "reaksi alergi terhadap MSG di bawah pencahayaan intensitas tinggi" dan "sedikit renovasi interior spontan". Penjelasan yang begitu absurd sehingga Pak Ujo hampir mempercayainya. Hampir.
+
+Malam berikutnya, skenario serupa terulang. Cahaya stadion yang menyebalkan, aroma mi instan rendang yang menusuk hidung, dan suara gaduh yang lebih keras dari rumah Kuncoro. Kali ini terdengar seperti seseorang mencoba membuka pintu kulkas dengan linggis, diikuti oleh suara serak yang aneh—seperti kucing terjepit dicampur dengan suara gesekan amplas kasar.
+
+Didorong oleh perpaduan antara rasa ingin tahu yang tak tertahankan dan kekhawatiran samar bahwa tetangganya mungkin terlibat dalam kultus pemujaan mi instan yang melibatkan perusakan properti, Pak Ujo memutuskan untuk melakukan penyelidikan kecil-kecilan keesokan paginya. Ia berpura-pura sedang mencari kucingnya yang hilang (padahal ia tidak punya kucing, hanya bonsai Godzilla) dan menyelinap ke dekat halaman Kuncoro.
+
+Temuannya semakin membingungkan. Selain jejak kaki reptilian yang lebih jelas, ia menemukan sobekan bungkus mi instan rasa rendang merk spesifik itu tersangkut di pagar. Dan yang paling aneh, beberapa keping sisik kecil berwarna hijau kecoklatan berkilauan di bawah sinar matahari pagi. Sisik itu keras, dingin, dan jelas bukan berasal dari ikan atau ular biasa yang mungkin tersesat ke kompleks perumahan.
+
+Pak Ujo memungut satu sisik dengan hati-hati menggunakan saputangan (yang juga berasal dari era 80-an, bermotif geometris warna-warni). Ia menatap benda kecil itu, lalu ke rumah Kuncoro yang sunyi, lalu ke arah stadion di kejauhan. Sebuah hipotesis yang sangat tidak masuk akal mulai terbentuk di benaknya, begitu absurd sehingga ia langsung mencoba mengenyahkannya. Namun, hipotesis itu menolak pergi, seperti lagu pop norak yang terus terngiang di kepala.
+
+## Sedikit Tentang Stadion Glora Cita-Cita Bangsa
+
+Stadion Glora Cita-Cita Bangsa, sejujurnya, adalah sebuah anomali arsitektur dan perencanaan kota. Dibangun pada era ketika optimisme nasional sedang tinggi-tingginya dan anggaran tampaknya bisa melar seperti karet, stadion ini dirancang untuk menampung penonton lebih banyak daripada populasi gabungan tiga kecamatan terdekat. Lengkap dengan lapangan rumput sintetis impor (yang ternyata lebih cocok untuk beternak jamur daripada bermain bola), kursi penonton individual (yang sebagian besar sudah retak atau hilang), dan sistem pencahayaan canggih (yang kini hanya satu lampu sorotnya yang berfungsi, itupun macet).
+
+Selama bertahun-tahun, stadion ini telah menjadi tuan rumah berbagai acara yang semakin jauh dari tujuan awalnya. Pernah ada festival layang-layang internasional (yang berakhir kacau karena anginnya terlalu kencang dan beberapa layang-layang raksasa tersangkut di menara sutet), pameran batu akik terbesar se-Jawa Barat (yang menarik lebih banyak pencopet daripada pembeli), dan bahkan percobaan pemecahan rekor dunia untuk "jemuran kerupuk terpanjang" (yang berhasil, namun kerupuknya keburu melempem sebelum sempat diukur secara resmi).
+
+Lampu sorot yang rusak itu sendiri telah menjadi legenda lokal. Awalnya dianggap sebagai gangguan, lama-kelamaan warga sekitar mulai memanfaatkannya. Ibu-ibu menggunakannya sebagai patokan waktu untuk menjemur pakaian (jika sinarnya sudah mengenai genteng rumah Bu Wati, berarti sudah jam 10 pagi). Anak-anak mengarang cerita hantu tentang "Penunggu Lampu Stadion". Dan, tentu saja, ada teori konspirasi yang beredar di grup WhatsApp RT bahwa lampu itu sebenarnya adalah pemancar sinyal rahasia alien yang menyamar sebagai peralatan olahraga. Pak Ujo tidak percaya teori alien, tapi ia mulai curiga bahwa lampu itu mungkin memiliki efek yang lebih aneh daripada sekadar menambah tagihan listrik.
+
+## Malam Pengintaian dan Wahyu Reptilian
+
+Malam ketiga di bawah "purnama buatan" stadion, Pak Ujo sudah siap. Berbekal tekad bulat, senter (yang baterainya mungkin sudah kedaluwarsa sejak Piala Dunia 1990), dan sepasang teropong opera peninggalan almarhumah istrinya, ia mengambil posisi strategis di balik rumpun bougenville di halaman rumahnya yang memberikan pandangan cukup jelas ke jendela ruang tamu Kuncoro (yang tirainya, untungnya, sedikit terbuka).
+
+Tepat pukul sembilan malam, aroma mi instan rendang mulai menguar lagi, lebih kuat dari sebelumnya. Pak Ujo menahan napas, mengangkat teropongnya. Di dalam ruang tamu Kuncoro yang remang-remang, ia melihat siluet tetangganya itu mondar-mandir dengan gelisah. Kuncoro tampak sedang berbicara pada dirinya sendiri, sesekali menggaruk-garuk lengannya dengan panik.
+
+Lalu, terjadilah. Saat cahaya dari lampu sorot stadion membanjiri ruangan melalui celah tirai, tubuh Kuncoro mulai bergetar hebat. Kulitnya tampak meregang dan berubah warna. Tangannya memanjang, jari-jarinya menebal dan melengkung menjadi cakar. Wajahnya menjorok ke depan, membentuk moncong kasar. Dalam hitungan detik yang terasa seperti keabadian yang sangat aneh, Kuncoro yang pemalu dan kurus telah lenyap, digantikan oleh makhluk setinggi dua meter yang tampak seperti persilangan mimpi buruk antara manusia canggung dan komodo prasejarah yang kelebihan berat badan.
+
+Were-Komodo.
+
+Pak Ujo menjatuhkan teropongnya. Mulutnya ternganga. Hipotesis gilanya ternyata benar. Tetangganya adalah hewan jadi-jadian. Bukan werewolf yang gagah seperti di film-film Hollywood murahan, tapi… Were-Komodo. Makhluk itu kini sedang mencoba membuka bungkus mi instan rasa rendang dengan cakarnya yang jelas tidak dirancang untuk tugas sehalus itu, sambil mengeluarkan suara geraman frustrasi yang terdengar sangat tidak mengancam, lebih seperti keluhan manja.
+
+Makhluk itu, dalam kepanikannya karena tidak bisa membuka bungkus mi, mulai mengamuk secara terbatas. Ia menabrak meja kopi, menjatuhkan vas bunga (yang untungnya plastik), dan menggaruk sofa dengan cakarnya, meninggalkan bekas seperti parutan keju raksasa. Pak Ujo menyaksikan dengan campuran antara ngeri dan rasa kasihan yang aneh. Makhluk malang ini jelas tidak berbahaya, hanya sangat lapar dan sangat kikuk.
+
+## Kekuatan Musik Pop Melankolis
+
+Dalam kepanikan sesaat, otak Pak Ujo yang biasanya dipenuhi lirik lagu lawas tiba-tiba memunculkan sebuah ingatan. Beberapa hari sebelumnya, saat ia sedang menyetel radio di teras, Kuncoro kebetulan lewat dan bergumam pelan, "Ah, lagu ini… mengingatkan saya pada masa sebelum… yah, sebelum segalanya jadi rumit." Lagu yang diputar saat itu adalah salah satu balada cinta paling cengeng dari akhir tahun 80-an, dinyanyikan oleh seorang pria berambut gondrong dengan tatapan sendu.
+
+Sebuah ide gila lainnya—malam itu tampaknya memang malam untuk ide-ide gila—terlintas di benak Pak Ujo. Tanpa pikir panjang, ia bergegas masuk ke rumah, menyambar boombox portabelnya (sebuah artefak teknologi dari masa jayanya), memasukkan kaset kompilasi "Golden Memories Tak Terlupakan Vol. 3", dan menekan tombol play dengan volume maksimal.
+
+Melodi synth yang lembut, diikuti oleh vokal mendayu-dayu tentang cinta yang hilang dan hujan di bulan Desember, mengalun keras ke udara malam, bersaing dengan cahaya lampu sorot stadion. Pak Ujo mengarahkan speakernya ke arah rumah Kuncoro.
+
+Efeknya instan dan tidak terduga. Were-Komodo Kuncoro, yang sedang sibuk mencoba menggigit sudut bungkus mi instan, tiba-tiba berhenti. Ia mengangkat kepalanya yang bersisik, telinga kecilnya (yang baru Pak Ujo sadari keberadaannya) tampak bergerak-gerak. Makhluk itu perlahan berbalik menghadap sumber suara. Amukannya berhenti. Geramannya berubah menjadi dengkuran bingung.
+
+Ia berdiri terpaku, menatap kosong ke arah boombox Pak Ujo, sementara penyanyi di kaset itu terus meratapi nasib cintanya. Ada sesuatu dalam tatapan mata reptilnya yang besar dan bulat itu—semacam pengenalan, atau mungkin hanya kebingungan total yang disebabkan oleh overload sensorik antara aroma rendang, cahaya terang, dan musik melankolis. Perlahan, makhluk itu duduk di lantai, menyandarkan punggungnya yang kasar ke dinding, tampak… tenang. Bahkan mungkin sedikit sedih.
+
+## Kesepakatan Aneh dan DJ Pribadi
+
+Ketika cahaya fajar pertama mulai menyapu Griya Harmoni Semu (meskipun sulit dibedakan dari cahaya stadion yang tak kunjung padam), Were-Komodo Kuncoro perlahan mulai menyusut kembali ke bentuk manusianya. Prosesnya tidak secepat transformasinya, lebih seperti balon kempes yang sangat lambat dan sedikit berlendir. Akhirnya, Kuncoro yang biasa, meskipun tampak sangat lelah dan sedikit tertutup lendir kehijauan, terduduk di lantai ruang tamunya yang berantakan, menatap nanar pada bungkus mi instan yang masih utuh.
+
+Pak Ujo, setelah memastikan keadaan aman (dan setelah mengganti baterai senternya), memberanikan diri mengetuk pintu Kuncoro. Butuh beberapa saat sebelum pintu terbuka sedikit, memperlihatkan Kuncoro dengan wajah penuh penyesalan dan sisa sisik di rambutnya.
+
+Penjelasan yang menyusul adalah salah satu percakapan paling aneh dalam hidup Pak Ujo, yang melibatkan cerita tentang kecelakaan di laboratorium pengembangan bumbu mi instan tempat Kuncoro dulu bekerja paruh waktu ("Saya hanya butuh uang tambahan untuk membeli kaset langka," akunya), kontaminasi silang antara ekstrak rendang super pekat dan serum pertumbuhan eksperimental untuk kadal peliharaan kepala laboratorium (yang juga penggemar komodo), dan kutukan aneh yang membuatnya berubah setiap kali mencium aroma spesifik itu di bawah cahaya terang yang menyerupai bulan purnama.
+
+"Cahaya stadion itu… entah bagaimana memicu frekuensi yang sama," jelas Kuncoro sambil menyeruput teh hangat yang dibuatkan Pak Ujo. "Dan musik itu… lagu-lagu lama itu… membawa kembali kenangan sebelum… yah, sebelum saya jadi begini. Rasanya menenangkan."
+
+Pada akhirnya, sebuah kesepakatan yang saling menguntungkan (dan sangat absurd) tercapai. Setiap kali Kuncoro merasakan dorongan untuk berubah (biasanya ditandai dengan keinginan tak terkendali untuk membeli mi instan rasa rendang dalam jumlah besar), ia akan memberi sinyal kepada Pak Ujo (kode ketukan rahasia di dinding: tiga ketukan pendek, satu panjang, dua pendek, meniru irama drum lagu favorit Kuncoro dari tahun 1988). Pak Ujo kemudian akan bertindak sebagai DJ darurat, memutar koleksi kaset nostalgia miliknya dengan volume cukup keras untuk menenangkan "sisi reptil" Kuncoro.
+
+Sebagai imbalannya, Kuncoro (dalam wujud manusianya, tentu saja) setuju untuk membantu Pak Ujo dengan tugas-tugas rumah tangga yang membutuhkan kekuatan ekstra, seperti membuka toples selai yang membandel atau membersihkan selokan kompleks yang sering tersumbat daun dan bungkus mi instan misterius. Kadang-kadang, jika transformasinya tidak terlalu parah, Pak Ujo bahkan membiarkan Were-Komodo Kuncoro membantunya menyiangi rumput liar di halaman (cakarnya ternyata sangat efisien untuk itu, meskipun meninggalkan pola garukan yang agak aneh).
+
+Kehidupan di Griya Harmoni Semu kembali ke rutinitasnya, meskipun dengan tambahan soundtrack balada 80-an yang mengalun secara sporadis di malam hari dan fakta bahwa Pak Ujo kini dikenal sebagai "Pawang Komodo Musik" oleh beberapa anak kecil yang terlalu banyak menonton televisi. Pak Ujo sendiri menemukan bahwa nostalgia, selain menjadi sumber kenyamanan pribadi, ternyata juga bisa menjadi alat penjinak makhluk mitologis perkotaan. Dan Kuncoro? Yah, setidaknya ia sekarang punya teman yang memahami kondisinya, meskipun teman itu lebih sering mengomentari kualitas rekaman kaset daripada masalah transformasi reptiliannya. Keduanya menemukan semacam harmoni semu mereka sendiri, di bawah cahaya abadi stadion dan irama lembut masa lalu.
+
+---
+**Illustration:** "A quirky, slightly awkward looking Komodo Dragon-human hybrid creature (Were-Komodo), about two meters tall with greenish-brown scales, wearing torn human clothes, sitting calmly on the floor of a messy living room, looking wistfully towards an old portable boombox playing music. The room is bathed in the overly bright, artificial moonlight glow from a nearby stadium spotlight visible through the window. An unopened instant noodle package (Rendang flavor) lies near the creature's clawed feet."

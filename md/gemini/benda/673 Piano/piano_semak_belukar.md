@@ -1,0 +1,56 @@
+# Sonata Semak Berduri nan Aneh
+
+Taman Kota Entah Berantah bukanlah tempat yang terkenal karena kejutan-kejutan spektakulernya. Paling banter, kejutannya berupa tupai yang secara tidak sengaja mencuri roti lapis pengunjung atau bangku taman yang baru dicat tanpa peringatan memadai. Namun, hari itu berbeda. Hari itu melibatkan Pak Juminto Wiguno, seorang petugas pemeliharaan taman yang dedikasinya pada klasifikasi flora lokal berbatasan dengan obsesi neurotik, dan sebuah anomali yang akan membuat katalog tanamannya benar-benar kacau.
+
+Pak Juminto sedang dalam misi rutinnya: memastikan bahwa setiap helai *Rumput Gajah Mini var. Trotol* tumbuh sesuai dengan regulasi ketinggian Bab IV Ayat 7 Perda Pertamanan No. 1138/PK/II/TAHUN KAPAN ITU DIBUAT. Matanya yang terlatih menangkap ketidakberesan di Sektor 7G, area yang didominasi oleh *Semak Durjana var. Perplexus*, sejenis tanaman berduri lebat yang tampaknya menikmati penderitaan siapapun yang mencoba mendekat. Di tengah-tengah kekusutan hijau berduri itu, teronggok sesuatu yang sangat, sangat tidak pada tempatnya. Sesuatu yang besar, hitam, berkilauan samar di bawah cahaya matahari yang menembus dedaunan, dan jelas-jelas bukan bagian dari ekosistem lokal.
+
+Sebuah piano. Grand piano, tepatnya.
+
+Bukan sembarang piano tua lapuk. Piano itu tampak relatif terawat, meskipun beberapa daun dan ranting kecil mulai menyusup ke celah-celah tutsnya seolah mencoba belajar tangga nada minor. Pikiran Pak Juminto tidak langsung melompat ke pertanyaan "Bagaimana bisa ada piano di sini?", melainkan ke "Formulir mana yang harus saya isi untuk melaporkan penemuan benda non-biologis berukuran besar di zona vegetasi terlarang?".
+
+## Birokrasi, Ritme Aneh, dan Ahli Botani Eksentrik
+
+Proses pelaporan ternyata serumit *Semak Durjana* itu sendiri. Formulir P-14N0 (Penemuan Instrumen Non-Flora/Fauna di Area Vegetasi) membutuhkan tiga salinan karbon, analisis komposisi tanah di sekitar objek (yang mustahil diambil tanpa kehilangan beberapa liter darah karena duri), dan persetujuan dari Departemen Estetika Aural dan Harmoni Hortikultura – sebuah departemen yang, menurut rumor, terakhir kali mengadakan rapat pada tahun 1987 untuk memperdebatkan dampak sonik mesin pemotong rumput pada pola kawin jangkrik. Pak Juminto menghela napas panjang, mengeluarkan buku catatan kecilnya, dan mulai mendokumentasikan pelanggaran spasial tersebut dengan ketelitian seorang ahli bedah saraf yang sedang membedah puding. Ia mencatat dimensi piano, perkiraan beratnya (berdasarkan kepadatan kayu eboni standar dikurangi potensi kerusakan rayap imajiner), dan tingkat intrusi vegetatif per jam. Ia juga mencatat detail kecil: sekaleng semprotan serangga super lengket dan mudah terbakar miliknya hampir habis setelah pertempuran sengit melawan nyamuk sebesar kelereng pagi itu.
+
+Sementara Pak Juminto bergulat dengan birokrasi imajiner, sosok lain mendekati semak-semak dari arah yang berbeda. Rendra Kecapi, seorang musisi yang bakatnya hanya dilampaui oleh kemampuannya menghindari Ibu Kos Galak Sekali (yang metode penagihan sewanya melibatkan teriakan bernada tinggi dan ancaman tersirat menggunakan koleksi spatula antiknya), melihat piano itu sebagai mercusuar harapan. Ia baru saja melarikan diri dari kejaran terbaru Ibu Kos (kali ini dipicu oleh kegagalannya membayar sewa dengan tiga kaleng biskuit wafer vanila *kadaluarsa* sebagai pengganti uang tunai) dan tersandung ke dalam taman.
+
+"Sang Muse!" bisik Rendra dramatis, matanya berkilat. "Ia memanggilku dari belantara keputusasaan urban!" Ia menerobos semak dengan semangat martir, mengabaikan duri yang merobek celana jin belelnya. Dengan penuh hormat, ia mengangkat penutup tuts piano. Jemarinya menari di atas gading sintetis yang dingin, siap melahirkan mahakarya yang akan membuatnya terkenal dan mampu membeli biskuit wafer *yang tidak kadaluarsa*.
+
+Yang keluar bukanlah musik surgawi. Melainkan serangkaian bunyi 'bip-bup' seperti modem dial-up era 90-an yang sedang sekarat, diselingi suara samar orang berdebat tentang rasa selai stroberi versus selai nanas. Rendra tidak kecewa. "Ah," gumamnya. "Ini adalah piano mistis. Ia membutuhkan ritual pemurnian!" Ia segera menyusun rencana yang melibatkan lilin aroma terapi (sisa dari usaha gagalnya menjual minyak esensial door-to-door), tarian interpretatif yang menggambarkan perjuangan seniman melawan kemiskinan, dan persembahan berupa setengah wadah yoghurt rasa leci yang sudah agak mencurigakan dari dasar tasnya.
+
+Keanehan di Sektor 7G tak luput dari perhatian Dr. Araminta Fluktuasi, seorang ahli botani dengan kecenderungan pada teori-teori yang membuat ahli botani lain mengernyitkan dahi dan diam-diam memeriksa ulang kredensialnya. Mendengar desas-desus tentang "anomali musikal di semak-semak", Dr. Araminta tiba dengan membawa tas berisi peralatan aneh: meteran kelembaban sonik, stetoskop geologis, dan bor kecil yang biasanya digunakan untuk mengambil sampel inti pohon.
+
+"Fenomenal!" seru Dr. Araminta setelah mengamati piano itu selama tujuh setengah menit, sesekali menempelkan stetoskopnya ke kayu piano seolah mendengarkan detak jantungnya. "Ini jelas bukan sekadar piano yang dibuang! Ini adalah *Pianoforte lithocarpus arborealis*, spesies simbiosis baru antara mineralogi, akustika, dan dendrologi! Ia mungkin menyerap kebisingan sekitar dan... dan keputusasaan kota tingkat rendah untuk menghasilkan resonansi unik ini!" Ia mulai mencatat dengan antusias, mengabaikan Pak Juminto yang menatapnya dengan pandangan campuran antara jengkel dan curiga bahwa Dr. Araminta mungkin telah memakan beberapa sampel jamur halusinogenik penelitiannya.
+
+## Crescendo Kekacauan dan Jingle yang Mengganggu
+
+Ketiga individu dengan agenda berbeda itu kini berkumpul di sekitar piano misterius, menciptakan segitiga ketegangan absurd. Pak Juminto, muak dengan formulir dan teori aneh, memutuskan mengambil tindakan langsung. Mengingat sesi pelatihan penanganan hama taman yang samar-samar ia ikuti (yang lebih banyak membahas cara mengusir merpati dengan tatapan tajam daripada memindahkan alat musik seberat setengah ton), ia menyimpulkan bahwa sedikit pelumasan mungkin membantu. Satu-satunya cairan yang ia miliki adalah sisa semprotan serangga super lengket dan *mudah terbakar* miliknya. "Untuk kelancaran!" gumamnya, mulai menyemprotkannya di sekitar dasar piano, berharap membuatnya lebih mudah digeser di atas tanah.
+
+Pada saat yang sama, Rendra memulai ritualnya. Lilin aroma terapi dinyalakan (berdekatan secara berbahaya dengan semprotan serangga Pak Juminto), yoghurt leci diletakkan di atas piano sebagai persembahan, dan ia mulai melakukan tarian interpretatif yang melibatkan banyak putaran membingungkan dan gerakan tangan dramatis. Di sisi lain, Dr. Araminta, yakin bahwa kunci untuk memahami *Pianoforte lithocarpus arborealis* terletak pada komposisi tutsnya, menyiapkan bor kecilnya untuk mengambil sampel mikro.
+
+Alam semesta, tampaknya, memiliki selera humor yang sangat kering. Seekor luwak pemarah (mari kita sebut dia Boris si Penggerutu), yang selama ini menganggap ruang di bawah pedal piano sebagai properti pribadinya yang utama, merasa terganggu oleh semua keributan itu. Ia melesat keluar, mendesis marah, dan secara tidak sengaja menyenggol lilin Rendra.
+
+Api kecil menyambar uap semprotan serangga yang mudah terbakar. Dengan suara *WHOOSH* yang tidak merdu, api menjalar di sekitar dasar piano.
+
+Pak Juminto berteriak kaget. Rendra berhenti menari di tengah putaran. Dr. Araminta menjatuhkan bornya. Api mulai menjilat kayu piano.
+
+Tapi kemudian, sesuatu yang lebih aneh terjadi. *Semak Durjana var. Perplexus* di sekitarnya, seolah bereaksi terhadap kombinasi panas, suara modem sekarat dari piano (yang entah kenapa aktif lagi), aroma yoghurt leci, dan mungkin getaran kepanikan manusia, mulai *tumbuh* dengan kecepatan yang mengkhawatirkan. Ranting-ranting berduri melesat maju seperti tentakel hijau, menutupi api dengan daun-daun lembabnya, memadamkannya seketika. Selama beberapa detik yang menegangkan, semak itu menelan piano, Pak Juminto (sampai pinggang), Rendra (terjerat di pergelangan kaki), dan Dr. Araminta (topi eksplorasinya hilang ditelan dedaunan).
+
+## Coda yang Tidak Memuaskan dan Misteri Kaleng Biskuit
+
+Sama cepatnya dengan pertumbuhannya, semak itu sedikit surut, meninggalkan pemandangan yang lebih aneh dari sebelumnya. Piano itu kini tertanam lebih dalam, sebagian besar tubuhnya terbungkus jaring hijau berduri yang dihiasi lumut aneh berpendar lembut. Ketiga manusia itu terbebas, sedikit acak-acakan dan berbau samar seperti semak basah dan yoghurt basi.
+
+Rendra, yang pertama pulih, dengan ragu menyentuh tuts piano. Kali ini, suara yang keluar jernih, merdu, dan sempurna secara teknis. Namun, yang dimainkannya bukanlah mahakarya Beethoven atau Chopin. Melainkan jingle iklan mi instan dari tahun 1989, diikuti dengan nada promosi deterjen bubuk yang ceria.
+
+Dr. Araminta menggeram frustrasi, merobek halaman-halaman catatannya. "Simbiosis dengan kapitalisme residu! Hipotesis saya hancur!"
+
+Pak Juminto menatap piano yang kini menjadi bagian semi-permanen lanskap. Ia menghela napas. Formulir P-14N0 tampak semakin tidak relevan. Ia memutuskan untuk membuat kategori baru dalam katalognya: "Zona Hening Bermusik Statis dengan Kecenderungan Jingle Retro."
+
+Saat itulah mata Rendra menangkap sesuatu yang berkilauan di dekat pedal piano, setengah terkubur oleh tanah yang baru terusik. Sebuah kaleng biskuit tua, merek "Renyah Jaya Abadi" – merek yang sama persis dengan yang selalu diminta Ibu Kos Galak Sekali sebagai bentuk pembayaran alternatif (karena, menurutnya, kalengnya sempurna untuk menyimpan koleksi kancing antiknya). Ini adalah harta karun!
+
+Beberapa hari kemudian, Rendra dengan bangga mempersembahkan kaleng biskuit itu kepada Ibu Kos. Wanita itu mengambilnya, memeriksanya dengan saksama, lalu berkata dengan nada datar, "Oh, kaleng ini. Baguslah ketemu. Piano itu? Ah, itu hilang waktu pindahan rumah lima tahun lalu. Dereknya rusak pas ada sekawanan angsa lewat, jatuh ke truk sampah yang salah. Saya kira sudah berakhir di TPA. Tidak usah dikembalikan, merepotkan. Kaleng ini lebih berguna."
+
+Piano itu tetap berada di Taman Kota Entah Berantah, menjadi daya tarik lokal minor. Orang-orang kadang melempar koin atau bungkus permen ke arahnya. Ia terus memainkan jingle-jingle lawas secara acak, terutama saat senja. Pak Juminto Wiguno terlihat setiap sore, bukan lagi untuk mengukur rumput, tapi untuk mengukur laju pertumbuhan lumut berpendar di piano, sesekali bersenandung pelan nada iklan obat nyamuk bakar. Kehidupan, seperti semak berduri itu, terus berjalan dengan caranya yang aneh dan tidak bisa dijelaskan.
+
+---
+**Illustration:** "An absurd scene in a park thicket: a meticulous park ranger in uniform (Pak Juminto) looks exasperated while holding a nearly empty, smoking can of insect repellent; nearby, a dishevelled musician (Rendra) is frozen mid-interpretive dance near a tub of spilled yogurt; an eccentric female botanist (Dr. Araminta) stares in disbelief at a grand piano that is halfway swallowed by rapidly growing, thorny green vines pulsing with faint bioluminescent moss; the piano itself looks slightly scorched and is emitting musical notes that visually form old advertising jingles. Style: whimsical, detailed cartoon, slightly surreal."

@@ -1,0 +1,79 @@
+# Saga Sentilan Bulu Mata
+
+Dunia, seperti yang sering terjadi pada hal-hal yang melibatkan manusia dan kompetisi, memiliki cara yang aneh untuk menemukan fokus. Pernah suatu masa fokusnya adalah siapa yang bisa melempar batu paling jauh. Lalu bergeser ke siapa yang bisa membangun piramida paling runcing dengan pekerja paling sedikit mengeluh (meskipun catatan sejarah tentang tingkat keluhan agak kabur). Kemudian, untuk periode singkat yang membingungkan di pertengahan abad ke-18, fokusnya adalah siapa yang bisa memakai topi paling tidak praktis saat menaiki kuda yang gelisah. Dan kini, di era modern yang penuh kabel serat optik dan kecemasan ringan yang konstan, fokus olahraga pertarungan paling bergengsi di planet ini secara tak terduga dan agak menggelikan, tertuju pada tindakan sederhana: berkedip.
+
+Selamat datang di dunia Tinju Kedipan Profesional, sebuah olahraga yang evolusinya lebih mirip kecelakaan laboratorium daripada progresi atletik yang logis. Intinya sederhana: dua orang di atas ring mencoba saling menjatuhkan, seperti tinju biasa. Namun, ada lapisan kerumitan tambahan yang membuat para filsuf olahraga menggaruk-garuk kepala dan para bandar taruhan mempekerjakan ahli statistik okular. Skor tidak hanya dihitung berdasarkan pukulan yang masuk, tetapi juga, dan ini krusial, berdasarkan jumlah dan kualitas kedipan. Lebih sedikit berkedip umumnya lebih baik, menunjukkan fokus dan ketahanan mental. Namun, berkedip terlalu sedikit bisa dianggap "tidak manusiawi" dan dikenai penalti oleh Federasi Regulasi Kedipan Tinju Internasional (FRKTI), sebuah badan yang terkenal karena buku peraturannya yang lebih tebal dari kamus Oxford dan cenderung direvisi setiap kali ada gerhana bulan parsial.
+
+## Sang Juara Tak Berkedip dan Penantang Berirama
+
+Di puncak piramida okular ini berdirilah "Tatapan Maut" Tarmuji, sang juara bertahan kelas berat divisi kedipan minim. Rekornya legendaris: dua belas ronde penuh tanpa satu kedipan pun dalam pertandingan perebutan gelar terakhirnya. Penonton terkesima. Komentator kehabisan superlatif. Dokter mata Tarmuji sendiri dilaporkan membuka praktik konsultasi kedua hanya untuk menangani surat penggemar yang menanyakan rahasia mata keringnya. Tarmuji adalah ikon, perwujudan baja dari kontrol diri, pria yang konon bisa menatap matahari terbenam tanpa menyipitkan mata (klaim ini belum diverifikasi secara independen, terutama karena FRKTI melarang keras "latihan okular ekstrem di luar jam pertandingan resmi").
+
+Pelatih Tarmuji, Pak Broto, adalah sosok yang tak kalah menarik. Pria gempal dengan kumis melintang yang tampaknya memiliki kehidupan sendiri, Pak Broto adalah penganut "Filsafat Kelopak Mata Statis". Teorinya, yang sering ia jabarkan dalam seminar-seminar berbayar yang dihadiri oleh tiga sampai lima orang (termasuk istrinya yang tampak bosan), berkisar pada gagasan bahwa setiap kedipan adalah pemborosan "energi siliaris" yang berharga. "Mata adalah jendela jiwa," gemanya sering terdengar di sasana latihan yang remang-remang, "dan jendela yang terus membuka-menutup hanya akan mengundang angin masalah!" Di sudut ring, Pak Broto selalu terlihat membawa botol semprot kecil berwarna perak buram, yang ia gunakan untuk menyemprotkan sesuatu ke arah mata Tarmuji di antara ronde. Isinya adalah rahasia yang dijaga ketat, hanya disebut sebagai "Embun Pagi Ketenangan Batin" dalam wawancara.
+
+Di sisi lain ring, bersiaplah Kilat Kedip Karyono. Muda, energik, dan dengan gaya bertarung yang membuat para puritan FRKTI tersedak biskuit teh sore mereka. Karyono tidak mencoba untuk tidak berkedip. Sebaliknya, ia *merayakan* kedipan. Kedipannya cepat, ritmis, kadang sinkopatik, seringkali bertepatan dengan gerakan kakinya yang lincah atau jab cepatnya. Para pendukungnya menyebutnya "revolusioner", "pendobrak paradigma okular". Para pencelanya menyebutnya "tukang pamer kelopak mata" dan "tidak menghormati tradisi tatapan kosong".
+
+Pelatih Karyono adalah Ibu Laras, mantan primadona balet yang beralih ke tinju setelah insiden yang melibatkan tutu yang terlalu mengembang dan lampu sorot panggung yang posisinya salah. Ibu Laras percaya pada "Koreografi Kornea". Baginya, tinju adalah tarian, dan kedipan adalah bagian integral dari ritme pertarungan. "Setiap sentilan bulu mata adalah tanda baca dalam puisi kekerasan," katanya dalam sebuah wawancara majalah gaya hidup, sambil mendemonstrasikan kombinasi plié dan kedipan ganda yang membingungkan. Ia sering terlihat di sudut Karyono bukan dengan botol semprot, tapi dengan metronom kecil yang berdetak pelan.
+
+Pertarungan antara Tarmuji dan Karyono bukan sekadar perebutan gelar. Itu adalah bentrokan filosofi, perang antara statis dan dinamis, duel antara mata kering dan mata berirama. Media melahapnya. Judul-judul berita utama bersaing dalam permainan kata-kata okular: "Tarmuji Siap Tatap Kemenangan!", "Karyono Berkedip Menuju Puncak?", "Perang Kelopak Mata Abad Ini!". FRKTI, tentu saja, tidak mau ketinggalan. Mereka merilis "Amandemen Sub-seksional Regulasi Kedipan 7.4.b revisi ketiga (Edisi Khusus Pra-Pertarungan Akbar)" setebal 50 halaman, yang memperkenalkan peraturan baru tentang "kedipan antisipatif", "kedipan provokatif", dan denda berat untuk "sinkronisasi kedipan dengan musik latar arena yang tidak disengaja".
+
+## Malam Pertarungan: Ketegangan dan Keganjilan Okular
+
+Malam pertarungan tiba di Arena Megah Sentosa, sebuah bangunan yang arsitekturnya tampak seperti seseorang mencoba membangun mangkuk sereal raksasa dari beton dan kaca patri. Udara dipenuhi listrik statis, bau popcorn basi, dan harapan kolektif akan drama okular tingkat tinggi. Di barisan komentator, duduk duo legendaris: Bambang "Suara Emas", pria dengan suara bariton yang bisa membuat daftar belanjaan terdengar seperti epik heroik, dan Siti "Analisis Tajam", seorang mantan wasit FRKTI yang pensiun setelah insiden "skandal kedipan tiga kali" yang melibatkan seekor ngengat dan petinju kidal.
+
+Wasit di atas ring adalah Pak Gito, seorang pria dengan garis rambut yang tampak surut secara *real-time* karena stres. Tugasnya malam ini tiga kali lipat: memastikan pertarungan bersih, menghindari pukulan nyasar, dan yang paling penting, secara akurat mencatat setiap kedipan menggunakan "Blink-o-Meter 3000", sebuah perangkat canggih yang dikenakan di kepalanya seperti helm sepeda futuristik yang agak memalukan, lengkap dengan sensor laser mini yang diarahkan ke mata kedua petinju. Blink-o-Meter 3000 terkenal canggih, namun juga terkenal rewel, terutama jika terkena keringat berlebih atau getaran bass dari sistem suara arena.
+
+Ronde pertama dimulai. Tarmuji, seperti biasa, memasang tatapan mautnya. Matanya terbuka lebar, tak berkedip, fokus pada Karyono seolah mencoba membakarnya dengan telepati okular murni. Karyono, sebaliknya, bergerak lincah, kakinya menari, dan matanya… berkedip. Cepat, ritmis, hampir seperti kode Morse. Satu kedipan panjang diikuti dua kedipan pendek saat ia melancarkan jab. Tiga kedipan cepat saat ia menghindar.
+
+"Luar biasa! Tarmuji mempertahankan rekor tanpa kedipannya di ronde pembuka!" seru Bambang.
+"Memang, Bambang," timpal Siti, menyipitkan matanya. "Tapi perhatikan pola kedipan Karyono. Itu bukan sekadar kedipan acak. Ada metode di balik kegilaan kelopak matanya. Saya curiga itu strategi untuk memecah konsentrasi Tarmuji. Atau mungkin dia hanya alergi terhadap kanvas."
+
+Di sudut Tarmuji, Pak Broto mengangguk puas, menggenggam botol semprot peraknya. Di sudut Karyono, Ibu Laras mengetukkan jarinya mengikuti irama metronom tak terlihat.
+
+Ronde demi ronde berlalu. Tarmuji tetap tak berkedip, sebuah prestasi fisiologis yang semakin terlihat menyakitkan. Pembuluh darah kecil mulai tampak di bagian putih matanya. Karyono terus menari dan berkedip, mendaratkan beberapa pukulan bersih, tapi juga menerima beberapa bogem mentah dari Tarmuji yang kekuatannya tak terbantahkan. Skor kedipan di layar raksasa menunjukkan: Tarmuji - 0, Karyono - 87.
+
+Memasuki ronde keenam, sesuatu yang aneh terjadi. Blink-o-Meter 3000 yang terhubung ke layar raksasa tiba-tiba mencatat satu kedipan untuk Tarmuji. Penonton terkesiap. Pak Broto melompat dari kursinya. Tapi mata Tarmuji terlihat tetap terbuka lebar, terpaku pada Karyono.
+
+"Apa itu tadi?" tanya Bambang bingung. "Saya tidak melihat Tarmuji berkedip, Siti!"
+"Mungkin gangguan teknis, Bambang," jawab Siti, meskipun matanya menyiratkan keraguan. "Atau... mungkin itu 'kedipan mikro tak sadar'? Sub-seksi 12.c. Peraturan FRKTI sangat jelas tentang ini. Kedipan di bawah 50 milidetik tetap dihitung jika terdeteksi oleh teknologi yang disetujui."
+
+Wasit Gito tampak sama bingungnya. Ia menepuk-nepuk helm Blink-o-Meter-nya, berharap itu hanya bug sementara. Pertarungan berlanjut. Tapi kemudian, skor kedipan Tarmuji bertambah lagi. Satu. Lalu dua lagi. Total empat kedipan terdeteksi di akhir ronde keenam, meskipun secara kasat mata, Tarmuji tampak seperti patung lilin dengan mata melotot.
+
+Kekacauan mulai terasa. Di sudut Tarmuji, Pak Broto terlihat panik. Ia menyemprotkan "Embun Pagi Ketenangan Batin" lebih banyak dari biasanya ke arah mata Tarmuji. Cairan itu tampak sedikit lebih kental malam ini, meninggalkan kilau aneh di sekitar mata sang juara.
+
+## Misteri Semprotan Perak dan Saksi Mata yang Meragukan
+
+"Saya melihatnya! Saya melihatnya!" teriak seorang penonton gemuk dari baris ketiga saat ronde ketujuh dimulai. Pria itu, yang kemudian diketahui bernama Pak Udin, seorang penjual asuransi paruh waktu dan penggemar berat teori konspirasi reptilian, menunjuk-nunjuk ke arah Karyono. "Dia melakukan kedipan ganda ilegal! Tepat saat bel berbunyi! Itu jelas pelanggaran pasal 15 ayat 3 paragraf 7b!"
+
+Kamera segera menyorot Pak Udin, yang wajahnya memerah karena semangat.
+"Kedipan ganda ilegal?" gumam Bambang ke mikrofonnya. "Itu peraturan yang baru diratifikasi minggu lalu dalam rapat darurat komite etika kedipan FRKTI, jika saya tidak salah ingat."
+"Benar, Bambang," sahut Siti. "Dikenai penalti pengurangan dua poin pukulan dan satu poin kedipan. Tapi… saya tidak melihatnya. Mungkin Pak Udin punya penglihatan super? Atau mungkin dia salah lihat lalat buah yang kebetulan melintas?" Rekaman ulang diputar dalam gerakan lambat. Memang ada gerakan cepat di dekat mata Karyono, tapi terlalu buram untuk dipastikan. Apakah itu kedipan ganda? Atau serangga? Atau hanya artefak digital? Kontroversi membengkak. Wasit Gito terlihat ingin menangis.
+
+Sementara semua perhatian tertuju pada dugaan kedipan ilegal Karyono dan kedipan hantu Tarmuji, tidak ada yang memperhatikan kilau aneh dari botol semprot perak Pak Broto. Cairan itu, yang disemprotkan dengan panik di antara ronde, bukanlah sekadar air embun mistis. Itu adalah formula eksperimental nano-optik yang dirancang untuk menciptakan lapisan film tipis di atas kornea, memberikan ilusi mata yang selalu terbuka sambil memungkinkan kedipan mikro yang sangat cepat dan hampir tak terlihat untuk menjaga kelembaban. Sebuah solusi jenius, jika saja dosisnya tepat. Malam ini, karena tekanan, Pak Broto tampaknya menggunakan campuran yang sedikit terlalu pekat. Efek sampingnya: lapisan film itu mulai sedikit mengganggu sensor presisi Blink-o-Meter 3000, dan kedipan mikro yang biasanya tak terdeteksi kini terbaca sebagai kedipan penuh. Semprotan perak itu, detail kecil yang selama ini dianggap sebagai ritual eksentrik, adalah kunci dari anomali skor kedipan Tarmuji.
+
+## Klimaks Kelopak Mata dan Keputusan Komite
+
+Memasuki ronde kedua belas, ronde terakhir. Tarmuji jelas kesakitan. Matanya merah padam, dan tatapan mautnya mulai goyah. Lapisan nano-optik tampaknya mulai menimbulkan iritasi. Skor kedipannya, menurut Blink-o-Meter yang kini mengeluarkan bunyi mendesis pelan, sudah mencapai 17. Sebuah angka yang tak terbayangkan bagi sang juara.
+
+Karyono, merasakan lawannya goyah, meningkatkan intensitasnya. Kedipannya menjadi badai sentilan bulu mata yang hipnotis. Cepat, tak terduga, membingungkan. Ia menari, menghindar, dan melancarkan kombinasi pukulan yang diselingi kedipan-kedipan tajam. Satu-dua pukulan, kedip-kedip. Hook kiri, kedip panjang. Uppercut, kedip tiga kali cepat. Itu adalah simfoni kinetik dan okular yang membuat penonton terpaku.
+
+Tiba-tiba, dengan desisan keras dan kepulan asap kecil, Blink-o-Meter 3000 di kepala Wasit Gito padam. Layar skor menjadi kosong. Pak Gito menatap perangkat itu dengan ngeri, lalu ke arah kedua petinju yang masih bertukar pukulan (dan kedipan), lalu ke arah penonton yang mulai berteriak. Ia membeku.
+
+Bel akhir pertandingan berbunyi, mengakhiri siksaan Pak Gito dan pertarungan itu sendiri. Kedua petinju terhuyung-huyung kembali ke sudut mereka. Arena diliputi kebingungan. Siapa yang menang? Berapa skor kedipan terakhir? Apakah kedipan ganda Karyono itu nyata? Apa yang terjadi dengan Tarmuji?
+
+Butuh waktu berjam-jam bagi FRKTI untuk mencapai keputusan. Komite darurat dibentuk, terdiri dari birokrat-birokrat penting yang lebih ahli dalam memo antar-departemen daripada analisis pertarungan. Mereka meninjau rekaman (yang buram), mendengarkan kesaksian Pak Udin (yang mulai bercerita tentang bagaimana kedipan Karyono mirip dengan pola terbang UFO), dan memperdebatkan interpretasi sub-sub-pasal dalam buku peraturan.
+
+Akhirnya, keputusan diumumkan oleh Presiden FRKTI, seorang pria bernama Agung Permana yang gaya rambutnya menentang gravitasi:
+"Setelah melalui deliberasi mendalam dan analisis forensik okular yang cermat," katanya dengan nada datar, "Komite memutuskan bahwa telah terjadi pelanggaran terhadap Regulasi Bahan Bantu Okular Non-Standar pasal 28.c oleh kubu Tarmuji. Cairan yang digunakan terbukti bukan 'Embun Pagi Ketenangan Batin' yang terdaftar, melainkan 'Lubrikan Kornea Eksperimental Berbasis Nano-Polimer Dengan Efek Samping Kedipan Tak Terkendali Tingkat Rendah'."
+
+Tarmuji didiskualifikasi.
+
+"Mengenai dugaan kedipan ganda ilegal oleh Karyono," lanjut Agung, "bukti dianggap tidak konklusif. Namun, komite memberikan peringatan keras tentang 'potensi ambiguitas ritme kedipan yang dapat disalahartikan'."
+
+Kilat Kedip Karyono dinyatakan sebagai juara baru. Kemenangannya disambut sorak-sorai bercampur gumaman kebingungan. Ia mengangkat tangannya, matanya berkedip cepat dalam campuran kelegaan dan mungkin sedikit rasa bersalah yang ambigu.
+
+Di belakang panggung, Pak Broto terlihat sedang menelepon produsen nano-polimer, menanyakan tentang versi "rendah asap". Ibu Laras sedang menjelaskan kepada Karyono bagaimana kedipan kemenangannya bisa lebih sinkron dengan musik tema arena. Wasit Gito menyerahkan surat pengunduran dirinya dan brosur untuk kursus merajut. Dan Pak Udin? Ia sudah diwawancara oleh saluran berita kabel lokal, menjelaskan teorinya tentang bagaimana kedipan Tarmuji yang aneh adalah sinyal rahasia dari koloni bawah tanah manusia kadal.
+
+Dunia tinju kedipan mungkin tidak akan pernah sama lagi. Atau mungkin akan sama saja, hanya dengan peraturan yang lebih rumit dan teknologi pendeteksi kedipan yang lebih mudah berasap. Bagaimanapun, fokus dunia memang aneh. Hari ini tinju kedipan, besok mungkin kompetisi menahan bersin tingkat Olimpiade. Siapa tahu?
+
+---
+**Illustration:** "An absurdist boxing ring scene. In the center, a stressed, balding referee (Pak Gito) wearing a smoking, malfunctioning, overly complex helmet ('Blink-o-Meter 3000'). On one side, a boxer ('Tatapan Maut' Tarmuji) with extremely wide, red, unblinking eyes, a trickle of weird silvery liquid near his eye. On the other side, a younger boxer ('Kilat Kedip' Karyono) is mid-blink, looking smugly energetic. In the background, two commentators (Bambang and Siti) look utterly confused. The crowd is a mixture of bewildered and excited faces. The overall style should be humorous, slightly chaotic, and reminiscent of witty absurdity."

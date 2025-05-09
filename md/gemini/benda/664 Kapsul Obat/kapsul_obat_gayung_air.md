@@ -1,0 +1,68 @@
+# Prosedur Pembilasan Pikiran Puddlewick
+
+Barnabas Puddlewick adalah definisi berjalan dari formulir B-77/alpha-revisi-3 yang terlupakan di sudut arsip berdebu. Ia bekerja—atau lebih tepatnya, mengisi hari-harinya dengan aktivitas yang menyerupai pekerjaan—di Departemen Urusan Kelembaban Berlebih dan Kekeringan Sporadis (DUKBKS) kota Keringatjaya. Nama departemen itu sendiri merupakan mahakarya birokrasi yang membingungkan, mencakup dua ekstrem hidrologi yang tampaknya saling meniadakan, namun entah bagaimana berhasil menjadi masalah kronis di Keringatjaya, kota yang terkenal karena bisa mengalami banjir bandang di pagi hari dan krisis air bersih di sore hari, seringkali di jalan yang sama.
+
+Barnabas sendiri memiliki kondisi yang sama membingungkannya dengan tempat kerjanya: Hidrofobia Terbalik Spasmodik. Sementara orang normal mungkin merasa tidak nyaman basah kuyup, Barnabas justru panik jika tidak *cukup* basah. Kekeringan, baik aktual maupun yang dibayangkan, memicu serangan kecemasan yang membuatnya merasa seperti selembar kerupuk yang hampir remuk. Akibatnya, Barnabas selalu tampak sedikit lembap, seolah baru saja berjalan menembus gerimis halus, bahkan di puncak musim kemarau Keringatjaya yang terkenal brutal.
+
+## Resep Aneh dan Kegelisahan Birokratis
+
+Hari itu, setelah sesi konsultasi yang terasa seperti interogasi silang tentang tingkat kelembapan kaus kakinya, Dr. Glibber, seorang pria dengan kumis yang tampak seperti dua ulat bulu yang sedang berunding alot, meresepkan obat baru. "Ini terobosan, Tuan Puddlewick," katanya dengan nada yang menyiratkan bahwa 'terobosan' ini mungkin melibatkan semacam ledakan terkontrol di dalam sistem pencernaan Barnabas. "Namanya... yah, nama kimianya terlalu panjang untuk diucapkan sebelum waktu makan siang. Sebut saja 'Pil Oranye Ceria Berbintik Ungu'."
+
+Pil itu memang demikian: kapsul gelatin berwarna oranye menyilaukan dengan bintik-bintik ungu yang tidak beraturan, seolah-olah seseorang secara tidak sengaja menumpahkan tinta saat mencoba mewarnainya. Tapi bukan penampilan kapsul itu yang membuat alis Barnabas menyatu dengan garis rambutnya yang mulai mundur. Instruksinya yang dicetak dengan huruf kecil di bawah label dosislah yang memicu alarm internalnya, alarm yang biasanya hanya berbunyi jika ada yang mencoba mengajukan formulir tanpa cap tanggal yang benar.
+
+Instruksinya berbunyi: *Satu (1) kapsul untuk dilarutkan dalam satu (1) gayung penuh air keran Keringatjaya (HARUS menggunakan Gayung Standar Nasional Model GS-7b 'Plastik Riang' - periksa kode di bagian bawah). Lakukan tepat pukul 19:17 setiap malam. Setelah larut sempurna (warna berubah menjadi hijau lumut keruh), SEGERA siramkan seluruh isi gayung ke saluran pembuangan kamar mandi utama Anda. JANGAN, dalam keadaan apa pun, DIMINUM. Ulangi selama tujuh (7) malam berturut-turut. Efek samping mungkin termasuk perasaan lega yang tidak dapat dijelaskan atau suara gemericik aneh dari pipa.*
+
+Barnabas membaca ulang instruksi itu tiga kali. Menyiram obat? Ke saluran pembuangan? Menggunakan gayung model spesifik? Pukul 19:17? Ini pasti semacam tes psikologis yang rumit, atau mungkin metafora untuk membuang pikiran negatif. Sebagai birokrat, Barnabas sangat menghargai prosedur, betapapun tidak masuk akalnya, tetapi ini terasa seperti lelucon kosmik yang diarahkan secara pribadi kepadanya. Atau lebih buruk lagi, mungkin Dr. Glibber hanya ingin menyingkirkan stok kapsul oranye-ungu yang gagal uji klinis dengan cara yang paling tidak mencurigakan.
+
+"Tapi... kenapa?" gumam Barnabas pada dirinya sendiri saat berjalan pulang, mencengkeram resep itu seolah-olah itu adalah memo antar-departemen yang sangat penting dan berpotensi meledak. "Kenapa GS-7b? Kenapa bukan GS-8 atau, astaga, gayung biasa saja?" Pikiran tentang potensi ketidakpatuhan membuatnya berkeringat dingin, yang ironisnya sedikit meredakan gejala Hidrofobia Terbalik Spasmodiknya.
+
+## Perburuan Gayung Legendaris
+
+Ternyata, menemukan Gayung Standar Nasional Model GS-7b 'Plastik Riang' bukanlah tugas yang mudah di Keringatjaya. Gayung itu, menurut riset panik Barnabas di katalog produk rumah tangga daring yang terakhir diperbarui saat internet masih menggunakan suara *dial-up*, adalah model edisi terbatas yang diproduksi selama tiga minggu pada tahun 1998 sebagai bagian dari kampanye pemerintah yang gagal total untuk mempromosikan "Kegembiraan Mandi Higienis". Kebanyakan orang menganggap gayung berwarna kuning neon dengan gagang berbentuk bebek tersenyum itu norak dan tidak praktis.
+
+Pencarian membawa Barnabas ke lorong-lorong paling tidak masuk akal di Keringatjaya. Ia mengunjungi "Toko Serba Ada Tapi Mungkin Tidak Ada yang Anda Cari", "Gudang Plastik Bekas Pak Gembul (Spesialis Wadah Tak Jelas)", dan bahkan sebuah butik kelas atas bernama "L'Eau de Toilette" yang menjual sabun batangan seharga ginjal dan memandang gayung plastik dengan penghinaan yang sama seperti mereka memandang pelanggan yang tidak memakai syal sutra.
+
+"GS-7b?" tanya seorang penjual di toko kelontong yang remang-remang, sambil mengorek telinga dengan ujung pulpen. "Oh, yang gagangnya bebek itu? Terakhir saya lihat satu dipakai buat nampung oli bekas di bengkel sebelah. Tapi itu sudah lama sekali. Mungkin bebeknya sudah migrasi."
+
+Barnabas hampir menyerah, membayangkan skenario terburuk di mana ia harus menjelaskan kepada Dr. Glibber bahwa ia gagal mengikuti prosedur karena kelangkaan gayung bebek. Itu akan menjadi catatan memalukan dalam arsip medisnya, bahkan mungkin memerlukan pengisian formulir permintaan maaf rangkap tiga.
+
+Akhirnya, di sebuah toko barang antik yang berdebu dan berbau kapur barus dan harapan yang pupus, di bawah tumpukan piringan hitam penyanyi lawas yang terlupakan dan di sebelah boneka porselen dengan tatapan kosong yang menakutkan, Barnabas menemukannya. Sebuah GS-7b 'Plastik Riang', sedikit pudar warnanya, bebek di gagangnya tampak sedikit depresi, dan—ini detail yang dicatat Barnabas dengan ketelitian seorang auditor—ada goresan kecil yang khas di dekat bibir gayungnya. Goresan itu tampak seperti tanda tangan kecil yang ceroboh, atau mungkin bekas gigitan makhluk kecil yang sangat frustrasi. Barnabas tidak peduli. Dia membelinya dengan harga yang keterlaluan, merasa seperti Indiana Jones yang baru saja menemukan Cawan Suci versi peralatan kamar mandi. Goresan kecil itu, entah kenapa, memberinya rasa kepastian yang aneh; ini *pasti* gayung yang benar.
+
+## Ritual Penyiraman Malam dan Simfoni Pipa
+
+Malam itu, tepat pukul 19:16, Barnabas berdiri di depan kamar mandinya, gayung GS-7b di satu tangan, kapsul oranye-ungu di tangan lain. Jantungnya berdebar lebih kencang daripada saat ia harus mempresentasikan laporan anggaran tahunan DUKBKS. Jarum jam berdetak menuju 19:17. Dengan tangan sedikit gemetar, ia mengisi gayung dengan air keran Keringatjaya yang terkenal agak keruh. Ia menjatuhkan kapsul itu ke dalam air.
+
+Kapsul itu mendesis pelan, melepaskan gelembung-gelembung kecil dan perlahan-lahan melarut, mengubah air menjadi warna hijau lumut keruh yang tidak menggugah selera, persis seperti deskripsi. Baunya samar-samar seperti kaus kaki basah dan ambisi yang gagal. Tepat pukul 19:17, Barnabas mengangkat gayung itu tinggi-tinggi, menarik napas dalam-dalam, dan dengan gerakan seremonial, menyiramkan seluruh isinya ke saluran pembuangan.
+
+*Gluk... gluk...* suara air menghilang ke dalam kegelapan pipa.
+
+Barnabas berdiri di sana, merasa sangat konyol. Dia baru saja menyiram obat mahal ke toilet menggunakan gayung bebek antik. Jika ada kamera tersembunyi, dia pasti akan menjadi bintang di acara komedi realitas tentang orang-orang yang melakukan hal-hal aneh di kamar mandi mereka.
+
+Dia mengulangi ritual ini setiap malam selama enam malam berikutnya. Absurditasnya tidak pernah berkurang, tetapi Barnabas, sebagai makhluk prosedur, menemukan semacam kenyamanan dalam rutinitas yang aneh itu. Anehnya, dia *memang* mulai merasa sedikit lebih tenang. Serangan panik kekeringannya berkurang. "Pasti efek plasebo," gumamnya pada gayung bebeknya, yang kini ia simpan dengan hormat di rak handuk. "Atau mungkin tindakan membuang sesuatu yang 'berharga' ini secara simbolis membersihkan kecemasanku." Narator dalam kepalanya, yang selalu cenderung pada penjelasan psikologis yang terlalu rumit, setuju dengan sepenuh hati.
+
+Namun, ada hal lain yang terjadi. Sekitar malam ketiga, Barnabas mulai mendengar suara-suara aneh dari pipa setelah ritual penyiramannya. Bukan hanya *gluk-gluk* biasa, tapi lebih seperti... *Glonk!* Disusul suara menyeruput pelan. Dia menganggapnya sebagai pipa tua Keringatjaya yang memang terkenal rewel. Tetangganya di lantai bawah, Nyonya Gerundul yang selalu mengeluh, justru berkomentar bahwa air di kerannya tiba-tiba menjadi jernih dan tekanannya kembali normal setelah berbulan-bulan seperti tetesan air mata pensiunan. Barnabas hanya mengangguk sopan, terlalu sibuk memikirkan apakah goresan di gayungnya semakin dalam.
+
+## Penjelasan yang Mungkin dan Realitas yang Lebih Aneh
+
+Pada malam ketujuh, setelah menyiram kapsul terakhir, suara *Glonk!* terdengar lebih keras, diikuti oleh sesuatu yang terdengar seperti sendawa puas dari makhluk yang sangat besar dan sangat basah. Barnabas memberanikan diri mengintip ke saluran pembuangan, tapi hanya melihat kegelapan yang lembap. Namun, perasaan lega yang dijanjikan dalam instruksi itu memang datang. Dia merasa lebih baik, lebih seimbang, seolah-olah beban birokrasi dan kekeringan eksistensial (meski dia tidak akan pernah menggunakan kata itu) telah terangkat. Dia menepuk gagang bebek gayung GS-7b-nya. "Kerja bagus, Kawan," bisiknya.
+
+Narator dalam kepalanya menyimpulkan dengan puas: ritual aneh itu adalah bentuk terapi perilaku yang jenius dari Dr. Glibber. Menyiram 'obat' adalah metafora untuk melepaskan masalah, gayung spesifik adalah jangkar fokus, dan waktu yang tepat membangun disiplin. Hidrofobia Terbalik Spasmodik Barnabas telah 'disiram' habis ke dalam sistem pembuangan limbah Keringatjaya. Sungguh elegan. Sungguh psikologis.
+
+Keesokan harinya di kantor DUKBKS, suasana terasa anehnya ceria. Nyonya Direktur Pompom, seorang wanita yang gaya rambutnya menentang gravitasi dan kesabaran, memanggil Barnabas ke ruangannya. Barnabas bersiap untuk ditegur karena menggunakan terlalu banyak staples atau salah mengurutkan memo.
+
+"Puddlewick," kata Nyonya Pompom, senyum tipis bermain di bibirnya, "Ada perkembangan menarik. Masalah pipa kronis di Sektor 7, distrik tempat tinggalmu itu, yang menyebabkan kekeringan sporadis dan kelembapan berlebih secara bersamaan selama berbulan-bulan... tiba-tiba teratasi tadi malam."
+
+Barnabas mengerjap. "Teratasi, Nyonya?"
+
+"Ya. Sepenuhnya. Laporan dari tim lapangan menyebutkan semua sumbatan hilang, karat terkikis bersih. Seolah-olah... yah, seolah-olah ada 'kontraktor bawah tanah' yang sangat efisien melakukan pembersihan besar-besaran." Nyonya Pompom mencondongkan tubuhnya sedikit. "Antara kita saja, Puddlewick, ada rumor di departemen teknik tentang 'Glonk Pipa' legendaris, makhluk pemakan limbah yang konon menjaga arteri bawah tanah kota ini. Tentu saja itu hanya dongeng... tapi, anehnya, metode 'pembersihan' baru yang diujicobakan secara rahasia di area Anda tampaknya berhasil gemilang."
+
+Dia menatap Barnabas. "Metode itu melibatkan pelepasan senyawa kimia khusus ke sistem pembuangan pada waktu yang sangat spesifik, menggunakan wadah pengiriman dengan tanda identifikasi unik untuk memastikan... yah, untuk memastikan dosisnya tepat mengenai sasaran. Laporan awal menyebutkan wadah itu memiliki goresan khas."
+
+Barnabas membeku. Goresan di gayungnya. Kapsul oranye-ungu. Waktu yang tepat. Ritual penyiraman. Itu bukan obat untuknya. Itu adalah *umpan*.
+
+Penyakit Hidrofobia Terbalik Spasmodiknya? Mungkin hanya kecemasan biasa, diperparah oleh absurditas pekerjaannya dan cuaca Keringatjaya. Kapsul itu sama sekali bukan untuknya. Itu adalah makanan gourmet, atau mungkin semacam panggilan kawin, untuk Glonk Pipa, makhluk penjaga pipa yang hanya bisa dipancing dengan larutan aneh itu, disajikan dalam wadah yang tepat—gayung GS-7b dengan goresan spesifik yang berfungsi sebagai penanda kimia—diantarkan tepat waktu ke sistem pipa yang tepat. Barnabas Puddlewick, birokrat tingkat rendah yang lembap, tanpa sadar telah menjadi ujung tombak operasi pemeliharaan infrastruktur paling aneh dalam sejarah Keringatjaya.
+
+Barnabas keluar dari ruangan Nyonya Pompom dengan perasaan campur aduk antara bingung, lega, dan sedikit tersinggung karena telah digunakan sebagai petugas pengantar makanan untuk makhluk lendir bawah tanah. Namun, ia tetap menyimpan gayung GS-7b 'Plastik Riang' itu dengan bangga di kamar mandinya, sesekali menepuk gagang bebeknya. Baginya, itu tetaplah simbol kemenangannya atas kondisi anehnya, bukti bahwa mengikuti prosedur, betapapun gilanya, pada akhirnya membawa hasil. Ia tidak pernah tahu betapa benarnya dia, meskipun untuk alasan yang sama sekali berbeda. Dan jauh di bawah jalanan Keringatjaya, seekor Glonk Pipa bersendawa puas, pipa-pipa di sekitarnya berkilauan bersih.
+
+---
+**Illustration:** "A dimly lit bathroom scene. A slightly damp, anxious-looking bureaucrat in a bathrobe (Barnabas Puddlewick) is ceremoniously pouring murky green liquid from a bright yellow, duck-handled plastic ladle (Gayung GS-7b with a visible scratch on its lip) down a drain. Inside the dark pipe below the drain, a large, multi-eyed, slug-like creature (Glonk Pipa) is looking up with eager anticipation, mouth open, ready to receive the liquid. The overall style should be absurd and slightly unsettlingly humorous."

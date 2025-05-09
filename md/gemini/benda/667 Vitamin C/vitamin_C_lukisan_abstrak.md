@@ -1,0 +1,110 @@
+# Odisea Optik Oranye Oksida
+
+Zulkifli Papilionanda adalah seorang pria yang hidupnya didedikasikan untuk ketidakjelasan yang monumental. Pekerjaannya, di Departemen Pelaporan Formulir Keluhan Kehilangan Stapler dan Penggantian Bohlam Koridor Sayap Kiri (DPFKKHS&PBKSK), adalah sebuah simfoni kesia-siaan birokratis yang dimainkan dengan tempo adagio yang menyiksa. Hari-harinya dihabiskan untuk memastikan bahwa formulir tipe 7-Bravo-Kuning-Pudar (untuk stapler hilang) tidak tertukar dengan formulir 8-Charlie-Hijau-Lumut (untuk bohlam putus), sebuah tugas yang membutuhkan tingkat konsentrasi yang biasanya hanya ditemukan pada penjaga mercusuar yang sangat bosan atau ahli bedah saraf yang sedang merakit miniatur kapal dalam botol.
+
+Pagi itu, Zulkifli merasa lebih lesu dari biasanya. Bukan sekadar lesu biasa karena prospek memilah tumpukan formulir setinggi Gunung Semeru versi kertas, tapi lesu yang merasuk hingga ke sumsum tulang, seolah-olah jiwanya sendiri telah mengajukan formulir pengunduran diri dan sedang menunggu persetujuan dari entitas kosmik yang lebih tinggi (dan mungkin sama birokratisnya). Dalam keputusasaan eksistensial ringan (istilah yang ia pinjam dari pamflet yoga yang ia temukan terselip di majalah gosip), Zulkifli teringat sebuah solusi yang menjanjikan: Vitamin C super dosis tinggi dari Jeruk Purut Langka Himalaya yang dipanen saat bulan purnama gerhana, sebuah produk ajaib yang diiklankan oleh seorang pria bernama Profesor Agamemnon Bramantyo melalui serangkaian email spam yang sangat gigih dan penuh tanda seru.
+
+"Rasakan Ledakan Energi Kosmik!" begitu bunyi judul emailnya. "Tingkatkan Aura Anda Hingga Menyilaukan Malaikat!" Klaim-klaim tersebut, meskipun terdengar seperti ditulis oleh copywriter yang baru saja menemukan kamus sinonim dan kafein dalam jumlah besar, terasa menarik bagi jiwa Zulkifli yang merindukan sesuatu—apa saja—selain warna krem pucat dinding kantornya. Maka, dengan semangat kepeloporan yang biasanya hanya ia tunjukkan saat memilih rasa donat di kantin, Zulkifli menenggak tidak hanya satu, tetapi *seluruh* isi botol kecil berwarna oranye terang itu. Rasanya seperti campuran antara harapan, asam sitrat pekat, dan sedikit penyesalan dini. Di botol itu tertulis dosis anjuran "Satu tetes per hari, jika berani", tapi Zulkifli, dalam kabut kelesuannya, membacanya sebagai "Satu botol per hari, jadilah legenda". Sebuah kesalahan interpretasi yang akan segera mewarnai dunianya, secara harfiah.
+
+## Transformasi Tonal Total
+
+Efeknya tidak langsung terasa. Selama sekitar lima belas menit, Zulkifli hanya merasakan sensasi geli aneh di ujung jari kakinya dan keinginan kuat untuk menyusun ulang klip kertas berdasarkan spektrum warna, sebuah ambisi yang segera pupus oleh kenyataan bahwa semua klip kertas di kantornya berwarna perak kusam yang monoton. Namun, ketika ia mengangkat pandangannya untuk menanggapi panggilan dari kepala seksinya, Bapak Prapto Mangkudirjo (seorang pria yang keberadaannya seolah dirancang khusus untuk menjadi perwujudan hidup dari kata "membosankan"), dunia Zulkifli mulai bergeser.
+
+Bapak Prapto tidak lagi tampak seperti pria paruh baya dengan kumis tipis dan perut buncit yang tersembunyi di balik kemeja safari krem. Sebaliknya, ia adalah komposisi dinamis dari sapuan kuas tebal berwarna magenta marah, berputar-putar dengan aksen kuning telur busuk yang berdenyut-denyut, diselingi garis-garis hitam bergerigi yang jelas menandakan ketidaksabaran akut. Suara Bapak Prapto, yang biasanya monoton seperti dengungan lemari es tua, kini terdengar seperti serangkaian bunyi klakson kapal feri yang dimainkan melalui synthesizer rusak, diterjemahkan oleh otak Zulkifli sebagai gelombang warna biru kobalt bergerigi yang menabrak gendang telinganya.
+
+"Papilionanda!" sembur komposisi magenta-kuning itu, atau begitulah yang Zulkifli terjemahkan dari ledakan warna tersebut. "Formulir 7-Bravo kuartal lalu belum kau rekapitulasi berdasarkan tingkat urgensi kehilangan stapler! Bagaimana kita bisa mempertanggungjawabkan anggaran penjepit kertas jika data kita seperti lukisan anak TK?!"
+
+Zulkifli mencoba menjawab, tetapi yang keluar dari mulutnya (atau dari area yang ia rasakan sebagai mulutnya, yang kini terasa seperti pusaran warna oranye dan hijau lumut) adalah serangkaian suara melengking dan warna-warna pastel yang tidak koheren. Ia menatap tangannya sendiri, yang kini tampak seperti lanskap cat air berwarna krem dan merah muda pucat, jari-jarinya memanjang dan meliuk seperti karya Salvador Dali yang sedang mencoba merakit furnitur IKEA tanpa instruksi.
+
+Kepala departemennya, Ibu Ratna Suminar, yang sedang berjalan melintasi ruangan, kini menjadi badai abstrak warna nila dan perak, bergerak dengan keanggunan glasial melintasi lantai kantor yang telah berubah menjadi mosaik geometris berwarna abu-abu dan beige. Stapler di mejanya bukan lagi benda logam fungsional, melainkan patung kecil berwarna perak mengkilap dengan sudut-sudut tajam yang memancarkan aura ketidakpedulian berwarna biru baja.
+
+Panik mulai merayap masuk, sebuah sensasi yang diterjemahkan Zulkifli sebagai serbuan bintik-bintik merah menyala yang menyebar di seluruh bidang visualnya. Ini bukan sekadar pusing atau penglihatan kabur. Ini adalah transformasi persepsi total. Dunianya, yang tadinya membosankan namun dapat diprediksi, kini telah menjadi kanvas raksasa bagi seorang seniman abstrak yang sangat antusias, mungkin sedikit mabuk, dan memiliki persediaan cat warna-warni yang tak terbatas. Vitamin C Jeruk Purut Langka Himalaya itu tampaknya tidak hanya meningkatkan auranya, tetapi juga merombak total sistem operasi visualnya.
+
+## Konsultasi Kosmik Kacau
+
+Dengan susah payah, berpegangan pada dinding yang terasa seperti kanvas kasar bertekstur tebal (meskipun secara objektif masih merupakan dinding partisi kantor yang membosankan), Zulkifli berhasil melarikan diri dari medan perang abstrak kantornya. Tujuannya hanya satu: menemukan Profesor Agamemnon Bramantyo dan menuntut penjelasan, atau setidaknya penawar, sebelum ia secara permanen menganggap lampu lalu lintas sebagai instalasi seni kinetik tiga warna.
+
+Kantor Profesor Agamemnon terletak di sebuah ruko sempit yang terjepit di antara toko reparasi mesin jahit antik dan warung makan spesialis soto babat dengan reputasi meragukan. Interiornya adalah campuran membingungkan antara laboratorium alkimia abad pertengahan, toko barang antik yang terlalu penuh, dan ruang tunggu dokter gigi alternatif. Udara dipenuhi aroma jeruk purut yang menyengat, dupa cendana, dan sedikit bau ozon samar, seolah-olah ada eksperimen aneh yang baru saja berjalan sedikit salah.
+
+Profesor Agamemnon sendiri adalah perwujudan visual dari produknya: energik secara berlebihan, dengan mata berbinar liar dan rambut putih acak-acakan yang seolah menentang gravitasi (atau mungkin hanya menolak disisir). Ia mengenakan jubah laboratorium berwarna ungu tua dengan sulaman konstelasi bintang yang akurasinya diragukan. Bagi Zulkifli, Profesor tampak sebagai ledakan warna ungu, emas, dan perak, dengan pusaran energi hijau zamrud yang berputar di sekelilingnya.
+
+"Ah, Tuan Papilionanda!" seru Profesor Agamemnon, suaranya terdengar seperti dentingan lonceng angin kosmik di telinga abstrak Zulkifli. "Saya merasakan aura Anda beresonansi pada frekuensi yang sama sekali baru! Spektakuler! Vitamin C Jeruk Purut Langka bekerja lebih baik dari yang diharapkan!"
+
+Zulkifli, melalui serangkaian gerakan tangan yang ia harap menyampaikan kepanikan dan bukan apresiasi artistik, mencoba menjelaskan kondisinya. Ia menunjuk matanya, lalu ke sekeliling ruangan, mencoba meniru sapuan kuas imajiner di udara.
+
+Profesor Agamemnon mengangguk-angguk dengan penuh pemahaman (atau setidaknya, itulah interpretasi Zulkifli dari getaran warna emas yang menenangkan). "Tentu saja! Tentu saja! Anda telah mencapai apa yang saya sebut 'Pencerahan Kromatika'! Vitamin C super kami tidak hanya membersihkan racun fisik, tetapi juga membuka 'Mata Ketiga Visual' Anda, memungkinkan Anda melihat realitas sebagaimana adanya: sebuah simfoni kuantum warna dan energi!"
+
+"Tapi... tapi saya tidak bisa bekerja!" Zulkifli berhasil mengeluarkan serangkaian bunyi yang ia harap terdengar seperti protes, diiringi ledakan warna oranye frustrasi. "Bos saya... magenta!"
+
+"Ah, birokrasi!" Profesor mendecakkan lidahnya, menghasilkan riak-riak perak di udara. "Selalu menjadi penghalang bagi evolusi kesadaran! Jangan khawatir, Tuan Papilionanda. Ini bukan penyakit, ini adalah *anugerah*! Anda sekarang melihat dunia seperti para maestro abstrak agung! Anda hanya perlu belajar menyelaraskan frekuensi visual baru Anda. Mungkin Anda harus mengunjungi galeri seni? Merenungkan karya-karya yang beresonansi dengan kondisi Anda?"
+
+Profesor kemudian menyerahkan sebuah brosur kecil kepada Zulkifli. Sangat, sangat kecil. Ukurannya tidak lebih besar dari perangko, dan dicetak dengan huruf yang membutuhkan mikroskop elektron untuk dibaca. "Ini sedikit bacaan tambahan tentang efek samping minor dan interaksi molekuler," kata Profesor sambil lalu, seolah-olah itu adalah detail sepele. Zulkifli, yang penglihatannya sedang sibuk menafsirkan jubah Profesor sebagai galaksi mini, hanya bisa mengantongi brosur mikroskopis itu tanpa banyak berpikir, sebuah tindakan yang kemudian akan terbukti secara mengejutkan relevan, meskipun ia belum mengetahuinya. Detail kecil ini, tersimpan di sakunya, menunggu momennya.
+
+## Ziarah ke Galeri Sapuan Jiwa Kosmik
+
+Merasa tidak punya pilihan lain, dan dengan gagasan samar bahwa mungkin menatap lebih banyak abstraksi akan menormalkan abstraksi yang sudah ada di kepalanya (sebuah logika yang hanya masuk akal dalam keadaan panik akibat overdosis vitamin), Zulkifli mengikuti saran Profesor. Ia berjalan terhuyung-huyung, menavigasi jalanan kota yang kini tampak seperti kolase raksasa karya Picasso yang sedang dalam mood sangat eksperimental. Mobil adalah coretan logam berwarna-warni, pejalan kaki adalah gumpalan energi yang bergerak cepat, dan lampu lalu lintas adalah tiga matahari mini yang berkedip-kedip dalam pola yang membingungkan.
+
+Entah bagaimana, mungkin melalui semacam takdir kosmik atau hanya karena ia tersandung dan secara tidak sengaja jatuh ke arah yang benar, Zulkifli menemukan dirinya di depan sebuah bangunan dengan fasad kaca hitam mengkilap dan plakat perak bertuliskan: "Galeri Sapuan Jiwa Kosmik: Di Mana Seni Bertemu Ketiadaan (dan Kadang Kopi Gratis)".
+
+Saat melangkah masuk, Zulkifli disambut oleh keheningan yang khusyuk dan dinginnya AC yang menusuk. Dinding putih bersih menjulang tinggi, digantungi kanvas-kanvas besar yang menampilkan berbagai macam bentuk, warna, dan tekstur yang tampaknya tidak memiliki hubungan sama sekali dengan realitas kasat mata. Anehnya, di lingkungan ini, penglihatan abstrak Zulkifli terasa sedikit... normal. Seolah-olah dunianya yang baru saja terdistorsi telah menemukan rumahnya.
+
+Seorang wanita tinggi kurus dengan gaun hitam asimetris, kacamata berbingkai tebal yang aneh, dan tatanan rambut yang menentang gravitasi (dan mungkin beberapa hukum fisika lainnya) meluncur ke arahnya. Bagi Zulkifli, wanita ini adalah komposisi elegan dari garis-garis hitam tajam, bidang abu-abu dingin, dan percikan warna merah darah yang mengejutkan di sekitar bibirnya.
+
+"Selamat datang di Sapuan Jiwa Kosmik," desis wanita itu, suaranya sehalus beludru namun setajam pecahan kaca (diterjemahkan Zulkifli sebagai gelombang suara berwarna perak keabu-abuan). "Saya Kanjeng Ratu Aurelia von Schnitzelberg, kurator dan penjaga gerbang menuju pencerahan estetika. Anda terlihat... *terganggu* secara artistik. Apakah Anda seorang kolektor, kritikus, atau... subjek?"
+
+Zulkifli mencoba menjelaskan situasinya lagi, kali ini dengan sedikit lebih sukses, mungkin karena Kanjeng Ratu tampaknya fasih dalam bahasa keputusasaan visual. Matanya (atau area yang Zulkifli persepsikan sebagai mata di balik komposisi kacamatanya) melebar dengan minat yang intens.
+
+"Luar biasa! Fenomenal!" seru Kanjeng Ratu, menghasilkan ledakan warna emas dan ungu pucat. "Anda tidak sakit, Tuan... eh?"
+"Papilionanda," gumam Zulkifli, merasa seperti variasi warna coklat lumpur.
+"Tuan Papilionanda! Anda adalah *metafora berjalan*! Kondisi Anda adalah kritik hidup terhadap realisme dangkal masyarakat kita! Anda adalah perwujudan dari perjuangan seniman untuk melepaskan diri dari belenggu representasi! Saya *harus* mempelajari Anda lebih lanjut!"
+
+Kanjeng Ratu mulai menyeret Zulkifli (atau lebih tepatnya, menarik medan energi berwarna krem-coklatnya) mengelilingi galeri, mengoceh tentang teori seni pasca-strukturalis dan dekonstruksi tatapan. Zulkifli hanya mengangguk kosong, terlalu sibuk mencoba membedakan antara patung perunggu dan tempat sampah desainer.
+
+Namun, di satu sudut galeri, perhatian Zulkifli terpaku pada sebuah lukisan besar yang mendominasi dinding. Lukisan itu berjudul "Letusan Limpa di Senja Kelabu", sebuah mahakarya (?) yang terdiri dari semburan warna merah marun, hitam pekat, dan abu-abu arang, dengan beberapa percikan kecil warna kuning kehijauan yang tampak tidak pada tempatnya. Anehnya, bagi Zulkifli, lukisan ini terasa berbeda. Di tengah kekacauan visual di kepalanya, sapuan kuas di kanvas ini tampak... lebih *teratur*. Garis-garisnya lebih tegas, warnanya lebih stabil. Seolah-olah lukisan ini berbicara dalam bahasa yang sama dengan persepsinya yang baru, tetapi dengan aksen yang lebih jelas.
+
+"Ah, Guntur Halilintar Perkasa," kata Kanjeng Ratu, mengikuti pandangan Zulkifli. "Seorang jenius yang tersiksa. Karyanya mengeksplorasi disonansi internal dan ledakan emosi visceral. Sangat kuat, bukan?"
+
+Tiba-tiba, sesosok pria muncul dari balik pilar terdekat, seolah-olah ia adalah bagian dari pameran. Pria itu bertubuh kecil, mengenakan overall penuh noda cat, dan memiliki ekspresi wajah yang sama datarnya dengan kanvas kosong. Inilah Guntur Halilintar Perkasa, sang seniman. Bagi Zulkifli, ia tampak seperti kumpulan warna tanah yang tenang – coklat, oker, terakota – dengan sedikit kilatan biru elektrik di matanya yang menatap tajam ke arah Zulkifli, lalu ke lukisannya, lalu kembali ke Zulkifli.
+
+Guntur tidak berbicara. Ia hanya mengangkat satu jari telunjuknya, menunjuk ke arah lukisan "Letusan Limpa", lalu menunjuk ke mata Zulkifli, lalu membuat gerakan mengaduk-aduk di udara dengan tangannya. Kanjeng Ratu terkesiap. "Brilian! Dia merasakan koneksi Anda! Dia menyarankan sebuah... perpaduan persepsi!"
+
+Zulkifli tidak tahu apa artinya perpaduan persepsi, tapi ia merasakan tarikan aneh ke arah lukisan itu. Seolah-olah kanvas itu memanggilnya, menjanjikan semacam jawaban atau setidaknya kelegaan dari kekacauan visual yang melandanya.
+
+## Klimaks Kromatika dan Kertas Mikroskopis
+
+Sementara Zulkifli sedang terpaku pada "Letusan Limpa", Profesor Agamemnon Bramantyo tiba-tiba muncul di galeri, membawa tas penuh botol Vitamin C Jeruk Purut Langka. Rupanya, ia melacak Zulkifli melalui "jejak aura kromatika"-nya (atau mungkin hanya bertanya pada resepsionis).
+
+"Luar biasa! Galeri ini adalah medan energi yang sempurna!" seru Profesor, membuat Kanjeng Ratu sedikit tersinggung karena kehadiran "ilmuwan rendahan" di kuil seninya. "Tuan Papilionanda, kondisi Anda adalah bukti hidup kehebatan produk saya! Lihat, hadirin sekalian!" (ia mulai berbicara kepada beberapa pengunjung galeri yang tampak bingung) "Rasakan kekuatan Jeruk Purut Langka! Ubah persepsi Anda! Lihat dunia dalam warna sejati!"
+
+Kekacauan mulai terjadi. Kanjeng Ratu mencoba mengusir Profesor Agamemnon sambil memuji "kondisi artistik" Zulkifli. Profesor mencoba menjual vitamin C kepada patung abstrak. Guntur Halilintar Perkasa berdiri diam, menatap intens pada interaksi antara Zulkifli dan lukisannya.
+
+Di tengah keributan itu, Zulkifli tiba-tiba teringat brosur mikroskopis di sakunya. Dengan tangan gemetar (yang tampak seperti getaran warna krem), ia mengeluarkannya. Tapi bagaimana cara membacanya? Penglihatannya masih berupa kaleidoskop abstrak. Kebetulan kosmik (atau mungkin hanya plot yang membutuhkan solusi) datang dalam bentuk petugas kebersihan galeri, Pak Bejo, yang sedang menyapu lantai di dekatnya menggunakan sapu dengan gagang yang memiliki kaca pembesar besar terpasang di ujungnya (untuk memeriksa detail debu di sudut-sudut, rupanya).
+
+"Permisi, Pak," Zulkifli berhasil menggumamkan serangkaian warna yang mudah-mudahan sopan. "Boleh pinjam... itunya?" Ia menunjuk kaca pembesar.
+
+Pak Bejo, seorang filsuf kebersihan yang tabah, mengangkat bahu (sebuah gerakan berwarna abu-abu netral) dan menyerahkan gagang sapunya. Zulkifli menempelkan brosur mikroskopis ke kaca pembesar. Dengan susah payah, di tengah dunia yang berputar-putar, ia berhasil membaca beberapa kata kunci yang tercetak dalam huruf seukuran semut: "...efek samping visual sementara... interaksi tak terduga dengan pigmen berbasis... Lulunium Oksida... dapat menyebabkan netralisasi atau... intensifikasi tak terduga..."
+
+Lulunium Oksida! Nama itu terasa familiar. Ia melirik ke label kecil di samping lukisan "Letusan Limpa". Di bawah judul dan nama seniman, tercantum daftar media yang digunakan: "Cat akrilik, arang, emosi murni, dan pigmen Lulunium Oksida eksperimental pada kanvas linen Belgia."
+
+Sebuah gagasan gila, yang hanya bisa lahir dari keputusasaan dan overdosis vitamin, terbentuk di benak Zulkifli. Guntur Halilintar Perkasa, seolah membaca pikirannya (atau mungkin hanya bosan), menunjuk lagi ke lukisan itu, lalu ke wajah Zulkifli, dan membuat gerakan menempel.
+
+Zulkifli menarik napas dalam-dalam (menghirup udara yang terasa seperti gradasi warna biru langit). Ia menatap lukisan itu, lalu ke Profesor Agamemnon yang sedang mencoba meyakinkan sebuah instalasi kawat bahwa ia butuh lebih banyak vitamin C, lalu ke Kanjeng Ratu yang sedang menjelaskan kepada sekelompok turis Jepang bahwa Zulkifli adalah "bagian dari karya". Dengan teriakan yang lebih mirip lengkingan warna daripada suara manusia, Zulkifli berlari ke depan dan menempelkan wajahnya ke tengah-tengah lukisan "Letusan Limpa di Senja Kelabu".
+
+Terjadi sensasi aneh. Rasa dingin cat meresap ke kulitnya, bercampur dengan getaran energi halus. Warna-warna di depan matanya mulai berputar lebih cepat, lalu melambat, lalu... menyatu. Sapuan kuas abstrak di lukisan itu tampak larut, sementara dunia di sekelilingnya mulai kembali fokus. Dinding galeri menjadi putih solid lagi. Kanjeng Ratu kembali menjadi wanita kurus dengan gaun aneh. Profesor Agamemnon menjadi pria tua eksentrik berjubah ungu.
+
+Namun, saat Zulkifli menarik wajahnya dari kanvas, ada satu perubahan besar. Penglihatannya kembali normal, tetapi lukisan "Letusan Limpa di Senja Kelabu" tidak lagi abstrak. Kanvas besar itu kini menampilkan pemandangan hiper-realistis yang sangat detail: interior kantor DPFKKHS&PBKSK, lengkap dengan tumpukan formulir 7-Bravo dan 8-Charlie, meja kerja Zulkifli yang membosankan, dan bahkan noda kopi samar di karpet dekat mesin fotokopi. Karya seni yang tadinya merupakan ledakan emosi visceral kini menjadi monumen ketidakberartian birokrasi yang menyedihkan.
+
+## Resolusi Realis yang Mengecewakan
+
+Keheningan menyelimuti galeri. Guntur Halilintar Perkasa menatap karyanya yang baru, wajahnya yang datar kini menunjukkan ekspresi ngeri yang tak terselubung. Ia mengeluarkan suara serak pertama malam itu, "Karyaku... jadi... *kantor*?!"
+
+Kanjeng Ratu Aurelia von Schnitzelberg mendekati Zulkifli, kekecewaan terpancar dari setiap garis hitam tajam sosoknya. "Anda... normal kembali? Oh, betapa mengecewakan. Potensi artistik Anda lenyap begitu saja. Sungguh sebuah tragedi estetika."
+
+Profesor Agamemnon Bramantyo, tidak pernah kehilangan kesempatan, segera beradaptasi. "Ah! Ini adalah fase 'Detoksifikasi Artistik'! Lihat bagaimana Vitamin C Jeruk Purut Langka tidak hanya membuka persepsi, tetapi juga mengembalikannya ke realitas yang membosankan jika diperlukan! Sekarang tersedia dalam varian baru: 'Pengembalian Kenormalan Kusam'!" Ia mulai menjajakan botol baru kepada pengunjung yang sama bingungnya.
+
+Zulkifli Papilionanda hanya berdiri di sana, sedikit pusing, dengan noda cat merah marun dan abu-abu arang di pipinya. Dunianya kembali normal, membosankan, dan dapat diprediksi. Ia kembali ke kantornya keesokan harinya, memilah formulir 7-Bravo dan 8-Charlie seolah tidak terjadi apa-apa. Bapak Prapto kembali menjadi pria berkumis biasa, bukan komposisi magenta yang marah.
+
+Namun, sesuatu telah berubah. Terkadang, saat ia menatap tumpukan formulir terlalu lama, atau ketika seberkas sinar matahari menimpa jeruk di meja makan siangnya, sudut matanya menangkap kilasan warna yang terlalu terang, garis yang terlalu meliuk. Apakah efek vitamin itu masih tersisa? Atau apakah pengalamannya di Galeri Sapuan Jiwa Kosmik telah secara permanen merusak persepsinya tentang kebosanan? Mungkin brosur mikroskopis itu—yang kemudian ia sadari, setelah diperiksa lebih teliti di bawah mikroskop sungguhan di laboratorium sekolah keponakannya, sebenarnya adalah resep rahasia kue lapis legit nenek Profesor Agamemnon yang salah cetak—tidak ada hubungannya sama sekali. Mungkin itu semua hanyalah kebetulan kosmik yang aneh, sebuah cegukan singkat dalam realitas yang membosankan. Zulkifli tidak yakin, dan sejujurnya, ia lebih suka tidak memikirkannya terlalu keras. Memilah formulir sudah cukup memusingkan.
+
+---
+**Illustration:** "A bewildered office worker, Zulkifli Papilionanda, with streaks of red and grey paint on his cheek, standing in a pristine white art gallery. In front of him, a large abstract painting titled 'Spleen Eruption at Grey Dusk' has inexplicably transformed into a hyper-realistic, boring depiction of Zulkifli's own mundane office cubicle. The eccentric artist, Guntur Halilintar Perkasa, stares in horror at his realist masterpiece. In the background, the flamboyant gallery curator, Kanjeng Ratu Aurelia von Schnitzelberg, looks utterly disappointed, while the quirky Professor Agamemnon Bramantyo tries to sell vitamin C bottles to confused onlookers. The style should be comical, absurd, slightly surreal, capturing the awkward aftermath of the visual chaos."

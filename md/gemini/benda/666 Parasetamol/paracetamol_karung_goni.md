@@ -1,0 +1,112 @@
+# Epidemik Sakit Kepala Eksentrik Kota Grumblesburg
+
+Di kota Grumblesburg, sebuah tempat yang reputasinya dibangun di atas fondasi keluhan yang konstan dan cuaca yang secara meteorologis diklasifikasikan sebagai "meh", hiduplah seorang pria bernama Glempo Sudargo. Glempo bukanlah pahlawan, bukan visioner, bahkan bukan jenis orang yang akan Anda perhatikan jika dia tidak sengaja menumpahkan kopi panas ke sepatu Anda yang baru disemir (sebuah kejadian yang, secara statistik di Grumblesburg, cukup mungkin terjadi setidaknya dua kali seminggu). Glempo adalah seorang Arsiparis Kelas III di Departemen Keluhan Pelanggan Tak Terbaca, sebuah divisi penting dari Biro Regulasi Hal-Hal Kurang Penting (BRHKKP). Tugasnya adalah mengkategorikan, memberi nomor seri, dan menyimpan dengan rapi ribuan formulir keluhan yang ditulis dengan tulisan tangan begitu buruk sehingga lebih mirip jejak kaki ayam yang panik daripada aksara manusia. Glempo menyukai keteraturan, sebuah ironi kejam mengingat sifat pekerjaannya dan, terus terang, sifat Grumblesburg itu sendiri.
+
+## Wabah yang Mengganggu Harmoni (atau Ketiadaannya)
+
+Belakangan ini, keteraturan Glempo yang rapuh semakin terancam. Bukan oleh tumpukan formulir baru yang menggunung seperti Pegunungan Alpen versi kertas buram, melainkan oleh fenomena aneh yang melanda kota. Wabah sakit kepala. Tapi ini bukan sakit kepala biasa yang bisa diredakan dengan secangkir teh kamomil atau membenturkan kepala ke dinding empuk (metode terakhir tidak direkomendasikan secara resmi oleh Dinas Kesehatan Grumblesburg, tetapi cukup populer). Tidak, ini adalah sakit kepala yang sangat spesifik, yang disertai dengan dorongan tak tertahankan untuk menyanyikan lagu-lagu mars angkatan laut era Perang Dunia Pertama. Dengan nada sumbang. Sangat sumbang.
+
+Bayangkan seorang akuntan paruh baya yang biasanya pendiam, tiba-tiba berdiri di tengah rapat anggaran tahunan dan mulai melolongkan "Hearts of Oak" sambil memegangi pelipisnya. Bayangkan ibu-ibu rumah tangga di pasar swalayan, mendorong troli penuh diskon brokoli sambil menyanyikan "Rule, Britannia!" dengan tempo yang salah dan lirik yang tertukar dengan resep sup buntut. Kekacauan sonik ini mulai mengganggu bahkan standar kekacauan Grumblesburg yang biasanya tinggi. Formulir keluhan tentang sakit kepala nyanyian mars menumpuk lebih cepat daripada kemampuan Glempo untuk menemukan kode arsip yang cocok (dia ragu antara "Gangguan Neurologis Minor dengan Implikasi Musikal Maritim" atau "Fenomena Psikologis Massa yang Berpotensi Memalukan").
+
+## Penemuan di Belakang Omega
+
+Suatu Selasa sore yang mendung seperti biasa (di Grumblesburg, matahari cerah dianggap sebagai anomali cuaca yang mencurigakan), Glempo sedang berjuang melawan tumpukan formulir terbaru. Kertas-kertas itu, banyak yang ditulis dengan tinta ungu beraroma samar lavender yang menurut Glempo agak tidak profesional, menolak untuk masuk dengan rapi ke dalam laci arsip berlabel "Keluhan Sakit Kepala - Subkategori: Vokal Tak Diinginkan". Saat dia mendorong laci dengan frustrasi yang tertahan (Glempo tidak pernah benar-benar marah, hanya mencapai tingkat kejengkelan terorganisir), dia mendengar bunyi *gedebuk* lembut dari belakang lemari arsip raksasa berlabel Z-minus-12-Omega.
+
+Lemari ini adalah legenda di BRHKKP. Tidak ada yang tahu persis apa isinya, karena kuncinya telah hilang sejak insiden "Kerusuhan Stapler" tahun 1978, dan tidak ada yang cukup peduli untuk mendobraknya. Didorong oleh kombinasi rasa ingin tahu dan keinginan untuk menunda pengarsipan formulir ungu yang menjengkelkan, Glempo menyelipkan tubuhnya yang kurus ke celah sempit antara lemari dan dinding yang lembap. Di sana, tersembunyi dalam debu dan bayangan, tergeletak sebuah karung goni tua. Karung itu kotor, kasar, dan mengeluarkan aroma aneh campuran kapur barus, debu abad pertengahan, dan sesuatu yang samar-samar mirip harapan yang telah lama menguap.
+
+Glempo, dengan susah payah, menyeret karung itu keluar. Terlalu berat untuk sekadar berisi dokumen yang terlupakan. Dengan jantung berdebar sedikit lebih cepat dari biasanya (sekitar 75 denyut per menit, naik dari standarnya 72), dia membuka ikatan tali di mulut karung. Isinya bukanlah formulir keluhan, bukan pula sisa-sisa makan siang petugas arsip yang terlupakan. Isinya adalah ribuan, mungkin puluhan ribu, tablet putih kecil dalam kemasan blister generik. Pada setiap kemasan tertera tulisan pudar: "PARACETAMOL 500mg". Desain kemasannya sangat kuno, menampilkan ilustrasi seekor flamingo merah muda yang dengan gembira mengendarai sepeda roda satu di bawah pelangi. Glempo belum pernah melihat merek paracetamol seperti itu.
+
+"Aneh," gumam Glempo pada dirinya sendiri, sebuah kata yang di Grumblesburg bisa berarti apa saja mulai dari "sedikit tidak biasa" hingga "invasi alien skala penuh sedang berlangsung di alun-alun kota". "Mengapa ada berton-ton paracetamol di balik lemari arsip Omega?" Pertanyaan itu menggantung di udara yang pengap, sama tak terjawabnya seperti mengapa flamingo harus mengendarai sepeda roda satu untuk menjual obat sakit kepala.
+
+## Tim Investigasi yang Tidak Mungkin
+
+Keteraturan Glempo terusik. Paracetamol dalam karung goni jelas tidak termasuk dalam sistem pengarsipannya. Ini adalah anomali, sebuah ketidakteraturan kosmik dalam skala mikro BRHKKP. Dia tidak bisa mengabaikannya. Dia harus tahu mengapa obat sakit kepala dalam jumlah industri disembunyikan di departemen yang tugas utamanya adalah mengabaikan keluhan.
+
+Langkah pertamanya adalah berkonsultasi dengan otoritas medis tertinggi di Grumblesburg: Dr. Klotilde Puspalaras. Kantor Dr. Klotilde lebih mirip rumah kaca daripada klinik. Rak-rak dipenuhi terarium berisi lumut dari seluruh penjuru dunia, masing-masing diberi label nama Latin yang rumit dan nama panggilan yang aneh ("Ini Algernon," katanya sambil menunjuk gumpalan hijau kusam, "dia sedikit murung hari ini"). Dr. Klotilde sendiri adalah seorang wanita dengan rambut diikat sanggul ketat dan kacamata yang bertengger di ujung hidungnya, memberinya ekspresi perpaduan antara keingintahuan ilmiah dan ketidaktertarikan yang mendalam pada spesies manusia.
+
+"Paracetamol? Di karung goni? Di belakang lemari arsip?" Dr. Klotilde mendengus, membetulkan kacamatanya sambil mengamati lumut langka dari Patagonia melalui kaca pembesar. "Glempo, sayang, mungkin kau hanya terlalu lelah. Wabah sakit kepala nyanyian mars ini hanyalah histeria massa. Mungkin disebabkan oleh kontaminasi spora jamur di sistem ventilasi BRHKKP, atau mungkin efek samping dari terlalu banyak menonton siaran ulang final kejuaraan catur antar-kecamatan tahun lalu. Paracetamol itu? Mungkin sisa dari pesta kantor yang gagal di tahun 70-an."
+
+Glempo mencoba menjelaskan bahwa jumlahnya ribuan, dan kemasannya sangat aneh. "Flamingo naik sepeda roda satu, Dokter!"
+
+"Ah, flamingo," Dr. Klotilde bergumam, perhatiannya kembali ke Algernon. "Makhluk yang menarik. Tahukah kau bahwa warna merah muda mereka berasal dari diet udang air asin? Mungkin paracetamol itu rasa udang. Coba satu?"
+
+Glempo memutuskan pendekatan medis tidak membuahkan hasil. Langkah berikutnya: penegak hukum. Atau setidaknya, apa yang dianggap sebagai penegak hukum untuk kasus seaneh ini di Grumblesburg. Masuklah Inspektur Rombeng dari Departemen Kejahatan Minor dan Kesalahpahaman Umum. Inspektur Rombeng adalah pria gempal dengan kumis melintang yang selalu tampak sedikit kusut, seolah-olah dia baru saja berguling keluar dari tumpukan laporan kasus yang belum terselesaikan. Dia selalu membawa buku catatan kecil, bukan untuk mencatat petunjuk, tetapi untuk mengerjakan teka-teki silang.
+
+"Karung goni berisi paracetamol?" Inspektur Rombeng menggaruk-garuk kumisnya, matanya menyipit saat mempelajari tablet bergambar flamingo. "Mencurigakan. Sangat mencurigakan. Bisa jadi ini modus operandi baru. Penyelundupan obat sakit kepala lintas batas kota? Atau mungkin... kode rahasia? 'Flamingo' berarti 'bahaya', 'sepeda roda satu' berarti 'transaksi akan dilakukan tengah malam'?" Dia mengeluarkan buku catatannya. "Menurun lima huruf: Obat pereda nyeri populer. P... A... R... A... C... Tidak, tidak cocok. Mungkin anagram?"
+
+Glempo menghela napas. Ini akan menjadi investigasi yang panjang dan kemungkinan besar tidak akan menghasilkan apa-apa selain sakit kepala tambahan (jenis biasa, untungnya). Namun, dia tidak punya pilihan lain. Karung goni itu adalah benang kusut yang harus diurai.
+
+## Menelusuri Jejak Karung Goni
+
+Inspektur Rombeng, meskipun lebih fokus pada teka-teki silangnya, memiliki satu momen kebetulan yang brilian. Saat memeriksa karung goni dengan kaca pembesar (yang biasanya dia gunakan untuk membaca petunjuk teka-teki silang yang dicetak kecil), dia menemukan cap tinta pudar di salah satu sudutnya. Sebagian besar tidak terbaca, tetapi beberapa kata masih bisa dikenali: "...operti Klub Fil...li Malam Sela... Grumblesburg - Div... Eks...rimen Pere... Amplop Alter...tif".
+
+"Filateli!" seru Glempo. "Klub perangko!"
+
+"Atau mungkin kode lagi?" gumam Inspektur Rombeng. "'Filateli' berarti 'target ada di kantor pos'? 'Malam Selasa' berarti 'waktu pertemuan'? 'Perekat amplop alternatif'? Ini semakin rumit."
+
+Pencarian di arsip kota (kali ini arsip yang lebih konvensional daripada milik Glempo) mengungkapkan bahwa Klub Filateli Malam Selasa Grumblesburg memang pernah ada. Klub itu bubar secara misterius sekitar dua puluh tahun yang lalu setelah "insiden" yang tidak dijelaskan secara rinci, hanya disebut sebagai "Kontroversi Perangko Biru Mauritius yang Lengket". Bekas markas mereka, sebuah bangunan kecil yang dulunya megah di pinggir kota, kini menjadi reruntuhan yang ditumbuhi tanaman liar dan, anehnya, menjadi lokasi penangkaran marmut semi-resmi untuk menguji produk rambut palsu baru yang revolusioner ("Dijamin tidak akan terbang tertiup angin kecuali angin topan kategori 3 atau lebih," klaim iklannya).
+
+Di tengah reruntuhan berdebu dan kandang marmut yang penasaran, mereka bertemu satu-satunya penghuni tetap tempat itu: Pak Tua Jenggotan. Dia adalah seorang pria renta dengan janggut putih panjang yang bisa menyembunyikan beberapa tupai kecil, dan matanya bersinar dengan kegilaan lembut seorang kolektor obsesif. Dia mengaku sebagai mantan anggota Klub Filateli, dan masih sering berkeliaran di sana, berharap menemukan perangko langka bergambar kekeliruan cetak legendaris: Ratu Victoria yang secara tidak sengaja digambarkan memakai kacamata hitam dan memegang es krim cone.
+
+"Karung goni? Paracetamol?" Pak Tua Jenggotan mengelus janggutnya, matanya menerawang. "Ah, ya... aku ingat sesuatu. Proyek rahasia Divisi Perekat Amplop. Kami mencoba membuat lem super kuat. Ada banyak bubuk putih... kupikir itu tepung kanji. Dan ya, ada karung-karung goni. Untuk menyimpan... sesuatu. Mungkin perangko? Atau mungkin... bubuk kanji itu?" Ingatannya kabur, terfragmentasi seperti koleksi perangkonya yang tidak lengkap.
+
+Sementara itu, Glempo terus dihantui oleh detail kecil yang mengganggunya: tinta ungu beraroma lavender pada formulir keluhan sakit kepala nyanyian mars. Mengapa begitu banyak orang menggunakan tinta yang sama persis? Di kota sebesar Grumblesburg, itu adalah kebetulan yang terlalu aneh, bahkan untuk standar Grumblesburg. Dia mencatatnya di buku catatannya, di bawah judul "Potensi Korelasi Tinta Ungu dengan Fenomena Akustik Maritim Tak Diinginkan". Itu tampak tidak penting saat itu, hanya satu lagi detail ganjil dalam kasus yang penuh dengan keganjilan.
+
+## Simfoni Kekacauan dan Lumut yang Menari
+
+Situasi di Grumblesburg memburuk. Wabah sakit kepala nyanyian mars mencapai puncaknya. Jalanan dipenuhi orang-orang yang berbaris secara spontan, menyanyikan lagu-lagu seperti "A Life on the Ocean Wave" dan "The Sailor's Hornpipe" dengan semangat yang mengerikan dan akurasi nada yang menyedihkan. Produktivitas kota anjlok, kecuali di toko-toko penjual obat tetes telinga dan aspirin (jenis biasa).
+
+Dr. Klotilde mulai mempertanyakan diagnosis awalnya tentang histeria massa ketika dia melihat sesuatu yang luar biasa. Algernon, lumut Patagonianya yang murung, mulai bergoyang perlahan di dalam terariumnya. Bukan goyangan biasa karena getaran atau angin sepoi-sepoi (kantornya kedap udara untuk melindungi lumutnya). Algernon bergoyang mengikuti irama mars yang samar-samar terdengar dari jalanan di bawah. "Fascinating," gumamnya, mencatat pengamatan itu dengan cermat. "Mungkin ada resonansi frekuensi rendah yang mempengaruhi protoplasma *Bryophyta*." Atau mungkin lumutnya hanya punya selera musik yang buruk.
+
+Inspektur Rombeng, dalam usahanya untuk "menindak tegas" situasi, secara keliru menangkap seorang penjual roti keliling yang sangat populer. Tuduhannya: "Membawa dan mengedarkan adonan yang mencurigakan dengan potensi mengganggu ketertiban umum." Setelah interogasi selama tiga jam (yang sebagian besar dihabiskan Inspektur Rombeng untuk menanyakan apakah si penjual roti tahu jawaban teka-teki silang "Enam huruf, sinonim bingung"), terungkap bahwa "adonan mencurigakan" itu hanyalah adonan roti gandum utuh untuk roti lapis makan siang. Penjual roti itu dibebaskan dengan permintaan maaf yang canggung dan voucher diskon untuk produk rambut palsu marmut.
+
+Teori konspirasi menyebar lebih cepat daripada nyanyian mars itu sendiri. Ada yang bilang paracetamol flamingo itu adalah proyek rahasia pemerintah untuk menciptakan tentara super yang bisa bertempur sambil bernyanyi (proyek itu gagal karena tentaranya terlalu sopan dan sering berhenti untuk minum teh). Ada yang menyalahkan alien (selalu salahkan alien), mengklaim tablet itu adalah alat pengendali pikiran yang dirancang untuk membuat populasi tunduk melalui lagu-lagu mars yang monoton. Kebenaran, seperti biasa, ternyata jauh lebih biasa dan, oleh karena itu, jauh lebih absurd.
+
+## Perangko, Perekat, dan Pencerahan Farmasi
+
+Kunci untuk membuka misteri itu ada pada Pak Tua Jenggotan. Setelah Glempo (dengan sedikit enggan) memberinya sebuah perangko langka dari koleksi pribadinya – sebuah perangko Grumblesburg tahun 1952 yang menampilkan kesalahan cetak di mana walikota saat itu terlihat memiliki tiga lubang hidung – ingatan Pak Tua Jenggotan tiba-tiba menjadi lebih jernih.
+
+"Ah, ya! Perekat!" serunya, matanya berbinar (entah karena perangko atau ingatan). "Itu bukan tepung kanji! Itu... semacam turunan kimia. Kami mencoba membuat lem amplop terkuat di dunia! Sesuatu yang bisa menahan bahkan surat tagihan pajak yang paling gigih sekalipun!"
+
+Dia menjelaskan bahwa Divisi Eksperimen Perekat Amplop Alternatif, dalam kebijaksanaannya yang tak terbatas, memutuskan untuk menggunakan bahan dasar yang tidak konvensional: turunan kimiawi dari paracetamol. Mengapa paracetamol? "Karena murah!" jelas Pak Tua Jenggotan. "Ada perusahaan farmasi lokal, Farmasi Fiasco namanya, baru saja bangkrut. Mereka punya stok paracetamol murni berton-ton yang harusnya dihancurkan. Kami membelinya dengan harga sangat murah untuk 'eksperimen ilmiah', katanya sambil mengedipkan mata. Tentu saja, semua dilakukan diam-diam. Melanggar peraturan kota tentang bahan kimia dekat perangko, kau tahu."
+
+Karung goni itu, ternyata, digunakan untuk menyimpan sisa tablet paracetamol murni yang belum diolah menjadi "perekat super". Eksperimen perekat itu sendiri gagal total. Alih-alih menciptakan lem, mereka secara tidak sengaja menciptakan substansi yang, ketika menguap, melepaskan senyawa volatil aneh.
+
+"Kami menemukan catatan laboratoriumnya!" Glempo menyela, teringat penemuan lain di reruntuhan klub. Tersembunyi di balik lukisan cat minyak Balthazar Plimpton, pendiri klub filateli yang wajahnya sangat mirip Glempo hanya saja dengan kumis yang jauh lebih mengesankan, mereka menemukan buku catatan kumal. Isinya detail eksperimen perekat. Salah satu entri terakhir berbunyi: *"Substansi P-7G (derivatif paracetamol) menunjukkan sifat adhesif minimal. Namun, uapnya tampaknya menimbulkan efek samping tak terduga pada subjek uji (Marmut #3, alias 'Si Kumis'): kecenderungan kuat untuk bersiul nada tinggi yang menyerupai mars angkatan laut. Perlu investigasi lebih lanjut. Mungkin bisa dipasarkan sebagai penyegar udara tematik?"*
+
+## Tinta Ungu Mengungkap Semuanya
+
+Saat itulah Glempo teringat kembali pada tinta ungu beraroma lavender. Dia merasakan sensasi dingin merambat di punggungnya – bukan karena lembapnya ruang arsip, tapi karena sebuah kesadaran. Dia buru-buru memeriksa catatannya. Tinta ungu itu! Dia melakukan beberapa penggalian cepat di arsip BRHKKP (kali ini menggunakan sistem, bukan firasat). Pulpen dengan tinta ungu beraroma lavender itu adalah edisi terbatas yang hanya dijual selama satu minggu di satu toko alat tulis di Grumblesburg: "Nostalgia Kertas". Toko itu terkenal menjual barang-barang alat tulis kuno dan aneh.
+
+Inspektur Rombeng, yang sedang frustrasi karena tidak bisa menemukan jawaban untuk "Tujuh huruf, perasaan tidak nyaman di perut setelah makan kari basi," secara tidak sengaja melihat nama pemilik toko "Nostalgia Kertas" di direktori bisnis Grumblesburg: Agripina Fiasco.
+
+"Fiasco?" ulang Glempo dan Inspektur Rombeng bersamaan.
+
+Penyelidikan lebih lanjut (kali ini lebih terarah) mengungkapkan kebenaran yang absurd. Agripina Fiasco adalah cucu dari pendiri Farmasi Fiasco yang bangkrut ITU. Dan, sebagai puncak ironi, dia juga tercatat sebagai anggota junior terakhir dari Klub Filateli Malam Selasa sebelum klub itu bubar! Rupanya, setelah menemukan catatan kakeknya dan sisa-sisa formula "perekat" P-7G yang aneh di gudang tua, Agripina, dalam upayanya menciptakan "sensasi aroma baru" untuk lini tinta eksklusifnya, secara tidak sengaja mencampurkan sedikit senyawa volatil penyebab nyanyian mars itu ke dalam tinta ungu beraroma lavendernya.
+
+Siklusnya menjadi jelas:
+1.  Warga Grumblesburg mengalami stres dan sakit kepala karena birokrasi kota atau cuaca "meh".
+2.  Mereka membeli pulpen ungu lavender edisi terbatas dari "Nostalgia Kertas".
+3.  Mereka menulis formulir keluhan di BRHKKP menggunakan pulpen tersebut.
+4.  Karena kebiasaan buruk (atau mungkin karena aroma lavendernya yang menenangkan), mereka menggigit ujung pulpen atau menghirup aromanya terlalu dekat.
+5.  Mereka terpapar uap P-7G dalam dosis kecil.
+6.  Otak mereka, yang sudah stres, bereaksi dengan cara yang aneh: sakit kepala yang ada diperparah oleh dorongan tak tertahankan untuk menyanyikan lagu mars angkatan laut dengan nada sumbang.
+
+Paracetamol dalam karung goni hanyalah bahan mentah asli, sisa dari eksperimen filateli yang gagal, yang secara kebetulan disimpan di tempat yang sama di mana keluhan tentang efek samping turunannya menumpuk. Itu adalah lingkaran sebab-akibat yang sempurna dan benar-benar konyol.
+
+## Resolusi yang Rapi (Menurut Standar Grumblesburg)
+
+Narasi resmi yang kemudian diadopsi oleh otoritas Grumblesburg (setelah serangkaian rapat komite yang panjang dan melelahkan, menghasilkan tumpukan memo baru untuk diarsipkan Glempo) adalah versi yang disederhanakan dan disanitasi. BRHKKP mengeluarkan edaran internal setebal 312 halaman (lengkap dengan diagram alir dan lampiran yang tidak relevan) berjudul "Pedoman Sementara Mengenai Penggunaan Alat Tulis Berpotensi Menginduksi Episode Musikal Spontan Bertema Maritim".
+
+Agripina Fiasco diberi peringatan resmi yang sangat sopan dan diminta untuk menarik tinta ungu lavendernya dari peredaran. Sebagai gantinya, dia meluncurkan aroma baru: "Esensi Roti Panggang Tawar", yang ternyata tidak terlalu laku.
+
+Paracetamol dalam karung goni? Secara resmi diklasifikasikan sebagai "Barang Bukti Kategori Zeta-Prime: Menunggu Peninjauan Kasus yang Mungkin Tidak Akan Pernah Terjadi". Karung itu kemudian menghilang secara misterius dari ruang barang bukti. Rumor mengatakan petugas kebersihan malam, Pak Slamet, menemukannya sangat nyaman sebagai alas tidur siang darurat di belakang mesin fotokopi. Tidak ada yang cukup peduli untuk memeriksanya.
+
+Wabah sakit kepala nyanyian mars perlahan mereda. Entah karena stok pulpen ungu habis, atau karena warga Grumblesburg terlalu lelah untuk mengeluh lagi. Mungkin keduanya. Dr. Klotilde berhasil menerbitkan sebuah makalah di "Jurnal Internasional Studi Lumut dan Fenomena Akustik Minor", yang segera dilupakan oleh semua orang kecuali editor jurnal tersebut (yang juga merupakan sepupu jauh Dr. Klotilde). Inspektur Rombeng akhirnya berhasil memecahkan teka-teki silangnya: "Empat huruf, alat makan: GARPU!" (Ternyata dia salah menghitung jumlah kotaknya selama ini).
+
+Glempo Sudargo kembali ke rutinitasnya mengarsipkan keluhan. Ruang arsip terasa lebih tenang sekarang, hanya diisi suara gemerisik kertas dan desahan sesekali Glempo. Keteraturannya, meskipun pernah terusik hebat, perlahan kembali. Dia menyimpan satu tablet paracetamol bergambar flamingo sebagai pengingat aneh akan epidemi tersebut. Terkadang, ketika sakit kepala biasa menyerang (yang sekarang terasa sangat membosankan), dia tergoda untuk mencobanya. Tapi dia tidak pernah melakukannya.
+
+Kota Grumblesburg kembali ke keadaan normalnya yang sedikit mengecewakan. Keluhan-keluhan kembali pada topik-topik standar: lampu jalan yang berkedip, jadwal bus yang tidak akurat, kualitas teh di kafetaria balai kota. Namun, beberapa penduduk bersumpah bahwa kadang-kadang, di malam yang sangat sunyi, jika angin bertiup ke arah yang benar, mereka masih bisa mendengar senandung samar lagu mars angkatan laut yang dinyanyikan dengan nada sumbang. Apakah itu efek sisa dari tinta ungu, nostalgia kolektif, atau hanya Pak Tua Jenggotan yang sedang bernyanyi untuk marmut-marmutnya? Tidak ada yang tahu pasti. Seperti banyak hal di Grumblesburg, kebenaran mungkin terkubur di suatu tempat di bawah tumpukan formulir yang tidak terbaca, menunggu untuk diarsipkan dengan benar, atau mungkin juga tidak. Dan Glempo, sang arsiparis, hanya bisa mengangkat bahu dan melanjutkan pekerjaannya, memastikan setiap keluhan, sekecil apa pun, mendapat tempatnya sendiri dalam kekacauan yang teratur.
+
+---
+**Illustration:** "An absurdly cluttered archive room filled with towering, leaning stacks of paperwork. In the center, a thin, meticulous archivist (Glempo) stares in bewilderment at an old, dirty burlap sack overflowing with thousands of blister packs of paracetamol pills. The pill packaging features a bizarre retro illustration of a pink flamingo cheerfully riding a unicycle under a rainbow. Dust motes dance in the single beam of light illuminating the scene. The mood is comically bureaucratic and strange."

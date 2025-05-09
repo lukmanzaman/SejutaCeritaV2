@@ -1,0 +1,88 @@
+# Audit Astral di Pohon Mangga
+
+## Kedatangan yang Keliru dan Ketidaknyamanan Kromatik
+
+Purnomo Jiwo, atau Parno sebagaimana ia lebih suka (atau lebih tepatnya, terpaksa) dipanggil dalam kondisi pasca-kehidupannya yang agak membingungkan, bukanlah hantu yang Anda bayangkan dari cerita api unggun atau film horor anggaran rendah. Ia tidak gentayangan dengan rantai berderit atau meratap tentang cinta yang hilang. Tidak, Parno adalah tipe hantu yang merindukan keteraturan map berkas manila, aroma samar tinta stempel, dan kepuasan sunyi dari neraca keuangan yang seimbang sempurna. Di kehidupan sebelumnya, Parno adalah seorang auditor pajak. Seorang auditor pajak yang sangat, sangat teliti. Kematiannya sendiri merupakan sebuah ironi birokratis yang kejam: tersandung tumpukan formulir SPT Tahunan yang belum diproses dan jatuh dari kursi kantornya yang secara ergonomis dipertanyakan.
+
+Sayangnya, efisiensi yang ia junjung tinggi dalam hidup tidak menular ke alam baka. Terjadi kesalahan administrasi kecil – sebuah salah ketik di Formulir Transisi Spektral 7-Gamma-Psi – yang menyebabkan proyeksi astralnya dialamatkan bukan ke apartemen studio mantan istrinya (tempat ia berniat menghabiskan keabadian dengan merapikan koleksi perangko miliknya secara alfabetis), melainkan ke sebuah pohon mangga tua yang rindang di pinggiran kota yang bahkan tidak memiliki kode pos yang layak.
+
+Pohon mangga itu sendiri cukup menyenangkan, jika Anda adalah tipe entitas yang menyukai kayu dan dedaunan. Namun, bagi Parno, pohon itu adalah sumber siksaan eksistensial yang konstan, bukan karena kesepian atau kurangnya fasilitas duniawi, tapi karena dua alasan yang sangat spesifik dan, menurutnya, sangat rasional: pertama, pohon itu adalah rumah bagi Koloni Lebah Madu Super-Produktif Agripina IV; kedua, dan ini yang paling parah, lebah-lebah itu berwarna *kuning*. Kuning cerah, kuning menyilaukan, kuning yang secara fundamental ofensif bagi sensibilitas spektralnya yang kini halus. Ditambah lagi dengan dengungan kolektif mereka, sebuah frekuensi sonik yang menggetarkan partikel ektoplasmanya dengan cara yang paling tidak menyenangkan, mirip seperti suara mesin fotokopi yang macet secara permanen.
+
+## Ratu Korporat dan Gangguan Non-Produktif
+
+Ratu Agripina IV, atau Aggie bagi lingkaran dalamnya (yang hanya terdiri dari dirinya sendiri dan mungkin seekor lebah sekretaris yang terlalu banyak bekerja bernama Sekretaria), memimpin koloninya dengan cengkeraman besi dan fokus tunggal pada satu hal: Key Performance Indicator (KPI) produksi madu. Sarang mereka, yang tersembunyi di dalam salah satu cabang pohon mangga yang paling kokoh, lebih mirip miniatur kantor korporat daripada rumah serangga pada umumnya. Ada grafik produksi harian yang dipajang di dinding lilin, jadwal shift pengumpulan nektar yang ketat, dan memo internal berkala tentang pentingnya sinergi dan pemikiran *outside-the-hive*.
+
+Aggie adalah produk dari garis keturunan ratu lebah yang panjang dan membanggakan, masing-masing lebih terobsesi pada efisiensi daripada pendahulunya. Aggie telah memperkenalkan sistem manajemen mutu ISO 9001 versi lebah, mengadakan sesi *brainstorming* mingguan (yang sebagian besar melibatkan dirinya sendiri mendengung keras tentang target kuartalan), dan bahkan sedang mengembangkan prototipe madu super eksperimental yang dijanjikan akan meningkatkan produktivitas sebesar 314,159% (angka pastinya masih dalam tahap uji coba A/B).
+
+Kehadiran Parno, entitas tak berwujud yang kadang-kadang melayang panik di dekat pintu masuk sarang ketika tingkat dengungan mencapai puncaknya, dianggap oleh Ratu Aggie sebagai "gangguan non-produktif tak berwujud" atau GNPTB dalam jargon manajemen lebah terbarunya. Awalnya, Aggie mengabaikannya sebagai anomali data minor, mungkin kesalahan pembacaan sensor feromon atau fluktuasi medan magnetik lokal. Namun, ketika grafik produksi madu mulai menunjukkan penurunan yang stabil, meskipun kecil, sebesar 0,007%, Aggie memutuskan tindakan diperlukan. Penurunan itu mungkin tampak sepele bagi pengamat luar, tetapi bagi Aggie, itu adalah indikasi awal dari potensi bencana efisiensi.
+
+"Sekretaria!" dengung Ratu Aggie suatu sore, suaranya tajam dan berwibawa, memotong keheningan relatif di ruang rapat pusat sarang (yang juga berfungsi sebagai kamar tidurnya dan laboratorium madu super). "Catat: Inisiasi Proyek Investigasi Anomali Eksternal, Kode Proyek: 'Penghilangan GNPTB'. Tugaskan unit pengumpul nektar sektor tujuh untuk melakukan observasi awal. Dan siapkan laporan analisis dampak pada produksi kuartal ini!"
+
+## Perjumpaan Antar Spesies (dan Antar Alam)
+
+Bejo bukanlah lebah pekerja biasa. Sementara rekan-rekannya puas dengan rutinitas harian mengumpulkan serbuk sari, membangun sarang, dan mengikuti perintah tanpa bertanya, Bejo memiliki rasa ingin tahu yang tak terpuaskan dan kecenderungan untuk mempertanyakan *status quo*. Mengapa jalur terbang harus selalu membentuk sudut 37 derajat terhadap matahari terbenam? Apa sebenarnya definisi 'nektar berkualitas premium'? Dan yang terbaru, apa benda transparan aneh yang kadang-kadang muncul di dekat cabang mangga sektor tujuh, mengeluarkan getaran aneh dan tampak sangat tidak nyaman dengan warna kuning?
+
+Ketika memo dari Ratu Aggie tentang Proyek 'Penghilangan GNPTB' sampai ke unitnya, Bejo melihatnya sebagai kesempatan emas. Sementara lebah lain enggan mendekati 'anomali' yang tidak dapat mereka sengat atau kumpulkan nektarnya, Bejo dengan antusias mengajukan diri. Ia membayangkan dirinya sebagai pelopor ilmu pengetahuan lebah, penjelajah batas antara yang diketahui dan yang tidak diketahui (atau setidaknya, yang tidak tercakup dalam manual prosedur operasi standar koloni).
+
+Pertemuan pertama antara Parno dan Bejo adalah sebuah studi kasus dalam komunikasi antar-spesies yang gagal total. Bejo, mendekat dengan hati-hati, mencoba protokol sapaan standar lebah: mengitari entitas baru tiga kali searah jarum jam sambil mengeluarkan dengungan pertanyaan frekuensi rendah.
+
+Bagi Parno, ini diterjemahkan sebagai serangan mendadak oleh proyektil kuning berdengung yang mengancam. Ia melolong (secara spektral, tentu saja, yang bagi Bejo terdengar seperti desisan angin aneh) dan mencoba mundur, tetapi karena panik, ia malah menembus cabang pohon tempat Bejo bertengger, menyebabkan getaran singkat yang hampir membuat Bejo jatuh.
+
+"Permisi, Tuan Entitas Tak Berwujud!" dengung Bejo, mencoba nada yang lebih formal. "Perkenalkan, saya Bejo dari Unit Pengumpul Nektar Sektor Tujuh. Bolehkah saya menanyakan tujuan kehadiran Anda di wilayah udara Koloni Agripina IV yang terhormat?"
+
+Parno, yang sebagian ektoplasmanya masih tersangkut di serat kayu, menatap Bejo dengan campuran ketakutan dan kejengkelan birokratis. "Wilayah udara? Ini adalah lokasi penugasan spektral saya berdasarkan Formulir Transisi 7-Gamma-Psi, meskipun saya yakin ada kesalahan administratif! Dan bisakah Anda tidak... *berdengung* seperti itu? Sangat tidak profesional!"
+
+Bejo memiringkan kepalanya (sebuah gerakan yang sulit bagi lebah tetapi ia berhasil melakukannya). "Formulir? Apakah itu semacam feromon padat? Dan mengenai dengungan, itu adalah mode komunikasi standar kami. Bagaimana lagi cara menyampaikan informasi penting seperti lokasi bunga forget-me-not terbaik atau peringatan tentang predator kadal?"
+
+Dialog berlanjut dengan nada serupa selama beberapa hari berikutnya. Parno mencoba menjelaskan konsep birokrasi alam baka, formulir berlapis karbon spektral, dan penderitaan abadi karena salah alamat. Bejo mencoba memahami semua ini dalam kerangka kerja dunianya: apakah 'alam baka' adalah sarang yang sangat besar? Apakah 'formulir' bisa dimakan? Apakah 'auditor pajak' semacam lebah pembersih kasta tinggi? Mereka berbicara melewati satu sama lain dengan dedikasi yang mengagumkan, masing-masing yakin bahwa pihak lainlah yang benar-benar absurd.
+
+Bejo, dalam laporannya kepada Ratu Aggie (yang ditulis dengan susah payah menggunakan jejak kaki di atas selembar daun), menggambarkan Parno sebagai "Entitas Transparan Dengan Obsesi Pada Struktur Hierarkis Non-Fisik dan Aversi Akut Terhadap Pigmen Xanthophyll." Laporan itu segera diarsipkan oleh Sekretaria di bawah kategori "Observasi Tidak Relevan Secara Produktif".
+
+## Eskalasi dan Eksperimen yang Serba Salah
+
+Sementara Bejo melakukan 'penelitian'-nya, Ratu Aggie mulai kehilangan kesabaran. Penurunan produksi 0,007% kini telah merambat menjadi 0,009% yang mengkhawatirkan. GNPTB itu, apa pun itu, jelas merupakan masalah. Sang Ratu mencoba beberapa solusi. Pertama, ia memerintahkan penguatan dengungan kolektif di sektor tujuh, berharap frekuensi yang lebih tinggi akan mengusir entitas tersebut. Hasilnya: Parno menjadi semakin panik, melayang tak menentu dan secara tidak sengaja merobohkan beberapa sel madu yang baru dibangun.
+
+Selanjutnya, Aggie berkonsultasi dengan arsip kuno koloni, mencari solusi tradisional untuk gangguan spektral. Satu teks samar menyebutkan penggunaan asap lavender konsentrat. Segera, unit khusus lebah mengipasi asap ungu beraroma kuat ke arah tempat Parno biasa muncul. Efeknya berlawanan dengan yang diharapkan. Ternyata, Parno, dalam hidupnya, sangat menyukai aroma lavender; itu mengingatkannya pada pengharum ruangan di kantor pajak lamanya. Alih-alih pergi, ia malah melayang lebih dekat, menghirup aroma itu dengan nostalgia, yang bagi lebah tampak seperti tindakan provokasi yang disengaja.
+
+"Ini tidak bisa diterima!" dengung Ratu Aggie dalam rapat darurat dewan lebah (yang lagi-lagi hanya dihadiri dirinya dan Sekretaria yang tampak lelah). "GNPTB ini mengejek protokol kita! Mengabaikan upaya pengusiran kita! Bahkan... *menikmati* lavender! Kita perlu solusi final. Percepat uji coba Madu Super!"
+
+Di sudut lain sarang, laboratorium madu super bekerja lembur. Bahan utamanya adalah nektar langka dari bunga *Magnolia Spectralis*, tanaman aneh yang tumbuh di perbatasan antara alam fisik dan, yah, alam *lainnya*. Tanaman ini dikabarkan memiliki sifat-sifat unik, dan Aggie yakin itulah kunci untuk meningkatkan produktivitas lebahnya secara eksponensial. Ia mengabaikan peringatan samar dalam teks-teks kuno tentang "efek samping tak terduga" dari serbuk sari *Magnolia Spectralis*.
+
+Secara kebetulan yang kosmik (atau mungkin hanya kebetulan biasa yang terjadi pada skala yang sedikit lebih aneh), Parno Jiwo memiliki satu alergi spesifik yang tercatat di Formulir Kesehatan Spektral 3B miliknya (yang selalu ia bawa ke mana-mana dalam tas kerja ektoplasma tak terlihat): alergi akut terhadap serbuk sari *Magnolia Spectralis*. Ia ingat pernah bersin hebat selama tiga hari spektral setelah secara tidak sengaja melayang melewati karangan bunga ucapan selamat datang di Pusat Orientasi Alam Baka.
+
+Sementara itu, Bejo, yang masih mencoba memahami Parno, memperhatikan tas kerja tak terlihat yang selalu dibawa hantu itu. "Apa yang ada di dalam 'tas kerja' itu, Tuan Parno?" tanyanya suatu hari.
+
+"Ini berkas-berkas penting!" jawab Parno gusar. "Salinan Formulir Transisi saya, keluhan resmi tentang kesalahan penempatan, draf awal memo protes kepada Manajemen Tingkat Atas Spektral, dan tentu saja, Formulir Kesehatan 3B saya. Anda tidak pernah tahu kapan Anda membutuhkannya!"
+
+Sebuah detail kecil, sebuah tas kerja penuh formulir birokrasi spektral, melayang di dekat sarang lebah yang sedang mengembangkan madu super dari bunga yang sama dengan alergen hantu tersebut. Alam semesta, tampaknya, memiliki selera humor yang sangat, sangat kering.
+
+## Bencana Birokratis dalam Toples Madu
+
+Puncaknya datang bukan dengan ledakan atau sengatan massal, melainkan dengan kecelakaan kerja yang melibatkan kepanikan spektral dan fisika cairan kental. Unit pengujian Madu Super Ratu Aggie sedang memindahkan batch eksperimental terbaru ke dalam tangki penyimpanan utama, yang terletak tidak jauh dari pintu masuk sarang. Pada saat yang sama, sekelompok besar lebah pekerja kembali dari misi pengumpulan nektar, menghasilkan gelombang dengungan dan kilatan warna kuning yang mencapai tingkat kritis bagi sistem saraf Parno yang sudah rapuh.
+
+Dalam ledakan panik murni, Parno mencoba melarikan diri, tetapi salah perhitungan arah. Ia meluncur *melalui* dinding sarang, langsung ke area penyimpanan madu. Tas kerja ektoplasmanya tersangkut pada katup tangki, dan dalam usahanya untuk membebaskan diri, ia secara tidak sengaja membuka katup tersebut *dan* merobek tas kerjanya.
+
+Hasilnya adalah pemandangan yang surealis: air terjun madu super berwarna amber kental bercampur dengan hujan formulir spektral semi-transparan yang berkibar-kibar – Formulir Keluhan Antar-Dimensi 7B, Lampiran Kematian Akibat Kesalahan Administratif 12-Omega, memo protes yang setengah jadi, dan tentu saja, Formulir Kesehatan 3B Parno yang malang. Semuanya larut ke dalam madu super eksperimental.
+
+Para lebah pekerja yang mengawasi proses itu membeku sesaat, antena mereka berkedut karena bingung. Lalu, mengikuti naluri, mereka mulai membersihkan kekacauan itu, mencicipi sedikit madu yang terkontaminasi saat mereka bekerja.
+
+Efeknya tidak langsung terlihat, tetapi dalam beberapa jam, sesuatu yang aneh mulai terjadi di koloni. Lebah-lebah yang telah mencicipi madu terkontaminasi mulai menunjukkan perilaku yang tidak biasa. Mereka berhenti mengumpulkan nektar dan malah mulai mengatur ulang sel-sel madu kosong menjadi tumpukan-tumpukan rapi yang menyerupai lemari arsip. Mereka terlihat mondar-mandir membawa butiran serbuk sari seolah-olah itu adalah dokumen yang perlu distempel, membentuk antrean yang tertib tanpa tujuan yang jelas di depan sel Ratu Aggie. Seekor lebah bahkan terlihat mencoba membuat salinan karbon dari sehelai daun menggunakan embun pagi.
+
+Koloni Lebah Madu Super-Produktif Agripina IV telah terinfeksi oleh virus yang lebih buruk daripada hama atau penyakit apa pun: birokrasi akut.
+
+## Keteraturan dalam Kekacauan, Kedamaian dalam Formulir
+
+Ratu Aggie awalnya murka. Produksi madu anjlok hingga nol. Sarangnya kini dipenuhi lebah-lebah yang terobsesi mengisi formulir imajiner dan mengadakan rapat komite tentang prosedur pemolesan antena yang benar. Sekretaria bahkan telah menyusun bagan organisasi baru setebal lima halaman lilin yang merinci hierarki departemen pengarsipan serbuk sari yang baru dibentuk.
+
+Namun, saat mengamati kekacauan yang teratur ini, sesuatu dalam diri Parno Jiwo bergeser. Ia melihat lebah-lebah itu, sibuk dengan tugas-tugas administratif yang tidak berarti, berbaris rapi, mengklasifikasikan butiran debu, dan ia merasakan... kedamaian. Ini adalah jenis kekacauan yang ia pahami. Ini adalah birokrasi dalam bentuknya yang paling murni dan paling tidak berguna. Dengungan koloni kini terdengar lebih seperti gumaman kantor yang sibuk daripada ancaman sonik. Bahkan warna kuning tampak kurang ofensif ketika dilihat sebagai bagian dari sistem pengkodean warna untuk formulir yang berbeda (meskipun sistem itu hanya ada di benak lebah).
+
+Parno melayang di tengah-tengah aktivitas itu, bukan lagi sebagai penyusup yang panik, tetapi sebagai pengamat yang puas, bahkan mungkin sedikit bangga. Ia secara tidak sengaja telah menciptakan utopia birokratisnya sendiri, di tempat yang paling tidak ia duga.
+
+Ratu Aggie, setelah periode frustrasi awal, menunjukkan kemampuan adaptasi yang luar biasa yang membuatnya menjadi pemimpin yang efektif (dalam caranya sendiri yang aneh). Ia tidak bisa menghentikan birokrasi, jadi ia memutuskan untuk mengukurnya. Ia memperkenalkan KPI baru: Jumlah Formulir yang Diproses Per Jam Lebah (FPHL), Tingkat Kepatuhan Prosedural (TKP), dan Indeks Kepuasan Pengarsipan (IKP). Anehnya, koloni mulai menunjukkan 'produktivitas' lagi, meskipun produknya sekarang adalah tumpukan daun yang distempel dengan rapi dan diagram alir prosedur yang rumit.
+
+Bejo, dengan rasa ingin tahunya yang tak terbatas, dengan cepat naik pangkat dalam struktur baru ini. Ia ditunjuk sebagai Kepala Departemen Inovasi Prosedural dan menghabiskan hari-harinya merancang formulir baru yang lebih efisien untuk tugas-tugas seperti "Pengajuan Cuti Mengumpulkan Embun" dan "Laporan Insiden Sengatan Tidak Sah". Ia bahkan mulai menulis disertasi tentang "Implikasi Ontologis Formulir 7-Gamma-Psi dalam Konteks Etologi Apian".
+
+Pohon mangga itu kini menjadi tempat yang aneh, bahkan menurut standar alam semesta yang sudah aneh. Sebuah koloni lebah yang menjalankan birokrasi demi birokrasi itu sendiri, dihantui oleh arwah seorang auditor pajak yang akhirnya menemukan kedamaian dalam kekacauan terstruktur yang ia ciptakan secara tidak sengaja. Parno tidak pernah berhasil sampai ke apartemen mantan istrinya, tetapi entah bagaimana, terjebak di pohon mangga bersama lebah-lebah birokrat ini terasa seperti... rumah. Atau setidaknya, kantor cabang spektral yang dikelola dengan sangat, sangat buruk, dan itu sudah cukup baginya. Madu super? Tidak ada yang ingat lagi soal itu. Fokus utama sekarang adalah memastikan semua formulir Tiga Salinan diserahkan sebelum akhir siklus bulan.
+
+---
+**Illustration:** "A semi-transparent, nerdy ghost (Parno Jiwo) wearing thick glasses and clutching spectral bureaucratic forms, floating with a strangely content expression amidst a chaotic beehive. The beehive interior resembles a miniature, absurd corporate office, with bees wearing tiny employee hats, carrying minuscule clipboards, lining up pointlessly, and stamping leaves with pollen. A larger Queen Bee (Aggie) with a tiny crown looks on with a mix of frustration and managerial focus at a wax chart showing 'Forms Processed Per Bee Hour'. The overall style is whimsical, detailed, and absurdist."

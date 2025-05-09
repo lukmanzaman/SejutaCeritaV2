@@ -1,0 +1,110 @@
+# Kronik Kedipan Kurang Ajar Kota Gembreng
+
+Di sudut alam semesta yang sering diabaikan oleh pembuat peta karena dianggap terlalu kotak-kotak dan kurang memiliki lekukan geografis yang dramatis, terdapatlah Kota Gembreng. Kota ini terkenal karena dua hal: pertama, memiliki tingkat kelembapan udara yang secara statistik mustahil namun tetap terjadi, menyebabkan semua roti tawar menjadi lembek dalam waktu tujuh menit setelah dikeluarkan dari bungkusnya; dan kedua, birokrasinya yang legendaris, sebuah labirin prosedur yang dirancang oleh seseorang yang jelas-jelas membenci gagasan tentang efisiensi dan waktu luang.
+
+Di jantung labirin birokrasi inilah Klintang Purunomo menghabiskan hari-harinya. Klintang adalah seorang pegawai negeri sipil tingkat menengah di sebuah lembaga dengan nama yang begitu panjang hingga sering disingkat menjadi sekadar "Dinas Urusan Kelopak Mata & Kegiatan Amal" (DUKMAKA), meskipun nama lengkapnya melibatkan setidaknya empat kata sifat lagi dan referensi samar tentang unggas air. Posisi resmi Klintang adalah "Staf Ahli Madya Bidang Koordinasi Sinkronisasi Refleks Kornea dan Filantropi Spontan," sebuah jabatan yang ia curigai diciptakan hanya karena ada sisa tinta di mesin cetak saat itu.
+
+Hidup Klintang biasanya berjalan dalam ritme monoton pengisian formulir rangkap tujuh, menghadiri rapat yang membahas pentingnya rapat berikutnya, dan sesekali mengganti bohlam di lorong departemennya yang remang-remang. Namun, ketenangan relatif ini hancur berkeping-keping pada suatu Selasa pagi yang lembapnya luar biasa, bahkan untuk standar Gembreng. Saat itu, sebuah memo internal mendarat di mejanya dengan bunyi *plop* yang basah kuyup. Memo itu, ditulis dengan tinta ungu beraroma samar bunga kamper pada kertas berwarna kuning telur busuk, berasal dari entitas misterius yang dikenal sebagai Bapak Sungsang Wijaya, Deputi Kepala Bidang Urusan Tak Terduga. Bapak Sungsang adalah sosok legendaris di DUKMAKA; tidak ada yang pernah melihatnya secara langsung, namun memo-memo instruksinya yang absurd secara berkala muncul, seringkali ditulis dengan gaya puitis yang membingungkan dan selalu menuntut tindakan segera atas hal-hal yang tampaknya tidak memerlukan tindakan sama sekali.
+
+Memo kali ini mengumumkan kebijakan baru yang brilian sekaligus membingungkan: "Implementasi Pajak Kedipan Progresif Berbasis Algoritma Refraktif untuk Pendanaan Pembangunan Monumen Jari Kelingking Raksasa di Alun-Alun Kota." Klintang membacanya tiga kali. Pajak Kedipan? Monumen Jari Kelingking Raksasa? Kepalanya mulai berdenyut pelan, sebuah sensasi yang biasanya ia asosiasikan dengan mencoba memahami laporan anggaran tahunan atau makan siang kantin hari Rabu.
+
+Tugas implementasi, tentu saja, jatuh ke pundak Klintang.
+
+## Mesin Pengintai dan Kepanikan Kelopak Mata
+
+Inti dari sistem pajak baru ini adalah sebuah perangkat teknologi mutakhir (setidaknya menurut brosur DUKMAKA) yang disebut "Okulo-Tron 5000". Mesin ini, yang bentuknya menyerupai persilangan antara mesin pembuat kopi espresso tahun 1970-an dan teropong bintang yang kelebihan berat badan, konon mampu memindai retina warga dari jarak hingga lima puluh meter dan secara akurat menghitung frekuensi kedipan mereka. Semakin sering seseorang berkedip, semakin tinggi tarif pajaknya. Logika di baliknya, seperti yang dijelaskan dalam lampiran memo Bapak Sungsang (yang ditulis dalam bentuk haiku empat baris), adalah bahwa "kedipan berlebih menandakan pemikiran yang boros atau kebohongan laten, keduanya merupakan sumber daya yang dapat dikenai pajak demi kemajuan bersama."
+
+Klintang ditugaskan untuk mengawasi pemasangan unit-unit Okulo-Tron 5000 di seluruh penjuru Kota Gembreng – di persimpangan jalan, di depan kantor-kantor pemerintah, di pintu masuk pusat perbelanjaan, bahkan di beberapa toilet umum (yang ini memicu protes singkat dari Asosiasi Pengguna Toilet Umum Higienis, tapi dengan cepat dibungkam oleh memo balasan dari Bapak Sungsang yang hanya berisi gambar sketsa seekor platipus mengenakan topi bowler).
+
+Awalnya, warga Gembreng bereaksi dengan campuran antara ketidakpercayaan dan apatisme khas mereka. Beberapa mencoba mengakali sistem dengan memakai kacamata hitam super gelap, yang lain berlatih menatap tanpa berkedip selama berjam-jam, menyebabkan peningkatan tajam dalam kasus mata kering dan penjualan obat tetes mata merek "Lega Sekejap". Pasar gelap untuk "Penahan Kedip Mekanis" (pada dasarnya penjepit jemuran yang dimodifikasi) sempat berkembang pesat sebelum dilarang keras melalui dekrit walikota yang dibacakan oleh robot penyiar berita berkepala merpati.
+
+Namun, kekacauan sesungguhnya dimulai ketika tagihan pajak kedipan pertama mulai dikirimkan. Unit-unit Okulo-Tron 5000, yang ternyata dirakit oleh perusahaan yang sama yang pernah memproduksi pemanggang roti yang cenderung melontarkan rotinya ke orbit rendah Bumi, mulai menunjukkan perilaku yang tidak menentu. Ada laporan tentang seorang pensiunan guru taman kanak-kanak yang ditagih pajak setara dengan PDB negara kecil karena mesin mengklaim dia berkedip 17.000 kali dalam satu menit saat membeli kembang kol. Seorang politisi lokal yang terkenal sering mengedipkan mata saat berbohong (yang berarti hampir sepanjang waktu) justru menerima kredit pajak karena mesin mencatat frekuensi kedipannya sebagai negatif.
+
+Kantor DUKMAKA dibanjiri keluhan. Telepon berdering tanpa henti. Antrean warga yang marah dan bingung mengular hingga ke jalan raya, menyebabkan kemacetan lalu lintas yang melibatkan setidaknya satu truk pengangkut ikan asin dan seekor kuda poni sirkus yang kabur. Klintang Purunomo, yang mejanya kini tertimbun Formulir Keluhan Pajak Kedipan (Formulir K-PK-7B/rev.9, rangkap dua belas, dengan satu salinan harus ditulis menggunakan krayon), merasa dunianya runtuh perlahan-lahan, seperti souffle yang terlalu banyak diaduk.
+
+## Gendhis Datang Menyelamatkan (Atau Semacamnya)
+
+Di tengah kepanikan massal inilah muncul sosok Gendhis "Centil" Pramudyawardhani. Gendhis adalah figur yang cukup dikenal di Kota Gembreng, terutama di kalangan pencinta seni avant-garde dan mereka yang memiliki toleransi tinggi terhadap keanehan. Ia adalah pendiri sekaligus satu-satunya anggota "Yayasan Sumbangsih Semesta Rasa," sebuah organisasi nirlaba yang tujuan utamanya tampak berubah-ubah setiap minggu, namun selalu melibatkan penggalangan dana melalui metode yang tidak konvensional. Pernah ia menggalang dana untuk "Pelestarian Awan Cumulonimbus Berbentuk Kelinci" dengan menjual selai rasa kebingungan (yang rasanya, menurut para pembeli, memang persis seperti itu). Di lain waktu, ia mengumpulkan donasi untuk "Program Pertukaran Budaya Antar Spesies Lumut Kerak" melalui pertunjukan tari interpretatif yang melibatkan banyak lompatan dan suara mendesis.
+
+Gendhis melihat kekacauan Pajak Kedipan bukan sebagai masalah, melainkan sebagai peluang emas. Dengan semangat membara (dan mengenakan setelan jumpsuit berwarna oranye menyala yang tampaknya terbuat dari bahan tirai kamar mandi daur ulang), ia meluncurkan kampanye tandingan: "Berkedip untuk Keadilan! Donasi untuk Dekonstruksi!"
+
+"Saudara-saudara se-kelopak mata!" serunya dari atas peti sabun di alun-alun kota, suaranya nyaring mengalahkan deru lalu lintas dan keluhan warga yang mengantre di DUKMAKA. "Mereka ingin memajaki refleks alami kita! Mereka ingin mengukur jiwa kita melalui jumlah kedipan! Ini adalah tirani optik! Tapi jangan takut! Yayasan Sumbangsih Semesta Rasa hadir untuk Anda!"
+
+Metode penggalangan dana Gendhis kali ini melibatkan penjualan "Kit Pertahanan Kedipan Spiritual" (berisi sepasang bulu ayam, sebongkah batu apung, dan instruksi meditasi yang membingungkan) serta pengumpulan donasi langsung. Uniknya, Gendhis mengklaim bahwa setiap rupiah yang didonasikan akan digunakan untuk "mengirimkan getaran protes metafisik langsung ke inti birokrasi" dan juga, mungkin, untuk membeli mesin kopi baru untuk kantor yayasannya (yang saat itu hanyalah sudut berdebu di belakang toko reparasi jam tua).
+
+Yang menarik perhatian Klintang (selain volume suara Gendhis yang luar biasa) adalah sebuah bros besar berbentuk mata yang selalu tersemat di dada jumpsuit oranyenya. Bros itu terbuat dari logam keperakan kusam, dengan 'pupil' berupa batu safir biru gelap yang tampak berkilauan aneh di bawah cahaya lampu kota yang redup. Itu adalah aksesori yang mencolok, bahkan untuk standar Gendhis yang eksentrik. Klintang mencatatnya dalam hati, di antara daftar panjang keluhan tentang tagihan pajak kedipan yang tidak masuk akal dan pertanyaan tentang keberadaan Bapak Sungsang Wijaya.
+
+## Kunjungan ke Laboratorium Spektrometri Refraktif Absurdisme
+
+Merasa terpojok oleh tekanan publik dan memo-memo Bapak Sungsang yang semakin aneh (salah satunya hanya berisi resep sup buntut dengan instruksi samar untuk "menemukan kebenaran di dasar mangkuk"), Klintang memutuskan untuk mengambil tindakan drastis: mencari pencipta Okulo-Tron 5000. Setelah melalui serangkaian panggilan telepon yang membingungkan dan mengisi Formulir Permohonan Informasi Penemu (Formulir PIP-0X/beta, yang membutuhkan sampel air liur dan tiga referensi karakter dari makhluk non-mamalia), ia akhirnya mendapatkan alamatnya: Laboratorium Spektrometri Refraktif Absurdisme, yang terletak di lantai basement sebuah gedung apartemen bobrok di distrik industri kota.
+
+Penemu Okulo-Tron 5000 adalah Profesor Algebriana Manifold, seorang wanita paruh baya dengan rambut acak-acakan berwarna perak yang tampaknya menentang hukum gravitasi, dan kacamata tebal yang membuatnya terlihat seperti seekor burung hantu yang baru saja dikejutkan oleh ledakan kecil. Laboratoriumnya adalah perwujudan kekacauan ilmiah: kabel-kabel menjuntai seperti liana logam, tumpukan jurnal ilmiah bersaing tempat dengan kotak pizza kosong, dan di sudut ruangan, sebuah terrarium besar berisi koloni capung gurun yang berdengung pelan.
+
+"Ah, Tuan Purunomo dari DUKMAKA," sapa Profesor Algebriana tanpa mengalihkan pandangannya dari mikroskop. "Anda datang pada saat yang genting. Saya sedang di ambang penemuan pola migrasi kuantum pada *Pantala flavescens* jantan selama musim kawin ekuinoksial."
+
+Klintang mencoba menjelaskan masalah Pajak Kedipan dan malfungsi Okulo-Tron 5000. Profesor Algebriana mendengarkan dengan setengah perhatian, sesekali menyela dengan fakta-fakta tidak relevan tentang anatomi serangga atau teori dawai.
+
+"Kedipan? Oh, ya, Okulo-Tron. Mesin yang cukup menarik, bukan?" komentarnya sambil mengetuk-ngetuk layar osiloskop yang menampilkan grafik bergelombang yang tidak dapat dipahami. "Saya merancangnya sebagai proyek sampingan saat mencoba mengukur fluktuasi medan Tachyon di sekitar sarang lebah madu. Ternyata, algoritma pendeteksi frekuensi kedipan itu cukup rumit. Ada variabel acak yang saya masukkan untuk mensimulasikan ketidakpastian kuantum... atau mungkin saya hanya salah ketik konstanta Pi. Sulit diingat."
+
+Klintang menelan ludah. "Profesor, mesin Anda menyebabkan kekacauan massal. Orang-orang ditagih pajak jutaan rupiah karena mesin mengira mereka berkedip seperti baling-baling helikopter!"
+
+"Benarkah? Fascinating!" Profesor Algebriana tampak lebih tertarik daripada khawatir. "Itu menunjukkan adanya anomali tak terduga dalam sistem. Mungkin ada interferensi dari medan bio-elektromagnetik lokal? Atau mungkin... mungkin ada hubungannya dengan resonansi harmonik dari emosi kolektif? Saya pernah membaca teori tentang itu di sebuah jurnal parapsikologi yang sangat tidak bereputasi."
+
+Klintang mulai merasa putus asa. Ia mencoba menjelaskan urgensi situasi, ancaman kerusuhan sipil, dan memo-memo Bapak Sungsang yang semakin mengkhawatirkan (yang terbaru hanya berisi instruksi untuk "mempertimbangkan sifat sementara dari eksistensi material sambil mengupas jeruk bali").
+
+"Ah, birokrasi," desah Profesor Algebriana, akhirnya mengalihkan perhatian dari capung-capungnya. "Selalu ingin jawaban yang sederhana untuk masalah yang kompleks. Baiklah, baiklah. Mungkin ada *sedikit* kemungkinan bahwa parameter kalibrasi awal agak... optimis. Atau mungkin ada bug kecil di subrutin pemrosesan data kedipan asinkron." Ia mengangkat bahu. "Tapi jujur saja, Tuan Purunomo, masalah sebenarnya bukanlah mesinnya. Masalahnya adalah gagasan konyol tentang memajaki sesuatu yang sama alaminya seperti bernapas... atau berkedip."
+
+Sebelum Klintang bisa menanggapi, Profesor Algebriana sudah kembali ke mikroskopnya, bergumam tentang pola sayap capung dan kemungkinan adanya dimensi kelima yang hanya bisa diakses melalui kombinasi tarian perut dan logaritma kompleks. Klintang meninggalkan laboratorium dengan perasaan lebih bingung dan putus asa daripada sebelumnya, membawa serta aroma samar capung gurun dan kepastian bahwa solusi tidak akan datang dari sang pencipta mesin itu sendiri.
+
+## Bros Biru dan Getaran Aneh
+
+Sementara Klintang menemui jalan buntu, kampanye Gendhis "Centil" Pramudyawardhani justru semakin populer. Donasi mengalir deras ke Yayasan Sumbangsih Semesta Rasa, meskipun tidak ada yang tahu pasti ke mana uang itu akan pergi. Aksi-aksi protesnya semakin teatrikal; ia pernah memimpin pawai "Slow Blink" di mana para peserta berkedip secara serempak dengan gerakan lambat yang menyiksa, menyebabkan beberapa unit Okulo-Tron 5000 mengeluarkan asap dan bunyi *bzzzt* yang aneh.
+
+Suatu sore, saat Gendhis sedang berorasi di depan kantor DUKMAKA, Klintang kebetulan berdiri di dekat salah satu unit Okulo-Tron 5000 yang baru saja diperbaiki (dengan cara dipukul menggunakan kunci inggris oleh teknisi yang tampak sama bingungnya). Ketika Gendhis, dalam puncak semangat oratorisnya, mencondongkan tubuh ke depan dan mengacungkan jari ke arah gedung DUKMAKA, bros mata safir di dadanya memantulkan sinar matahari sore dengan kilatan biru yang tajam. Tepat pada saat itu, Okulo-Tron 5000 di dekat Klintang mulai bergetar hebat, layarnya menampilkan serangkaian angka dan simbol acak sebelum akhirnya padam total dengan bunyi *phut* yang menyedihkan.
+
+Klintang tertegun. Mungkinkah hanya kebetulan? Atau apakah bros aneh itu... melakukan sesuatu? Ia teringat komentar Profesor Algebriana tentang interferensi medan bio-elektromagnetik atau resonansi harmonik. Pikiran itu terasa absurd, tetapi dalam konteks Kota Gembreng dan Pajak Kedipan, absurditas adalah norma baru.
+
+Ia memutuskan untuk menyelidiki. Menggunakan alasan yang dibuat-buat tentang "verifikasi data donasi untuk keperluan audit internal," Klintang berhasil mendekati Gendhis setelah salah satu aksinya.
+
+"Nona Pramudyawardhani," sapanya, berusaha terdengar setenang mungkin. "Bros yang menarik. Apakah itu... pusaka keluarga?"
+
+Gendhis tertawa, suara tawanya seperti denting lonceng angin di tengah badai. "Oh, ini? Ini 'Mata Kebenaran Batin Semesta'. Saya menemukannya di sebuah toko barang antik yang menjual jam kukuk bekas dan peta dunia yang salah cetak. Katanya sih bisa mendeteksi kebohongan... atau setidaknya membuat pemakainya terlihat lebih misterius." Ia mengedipkan sebelah matanya, sebuah gestur yang ironisnya mungkin akan membuatnya dikenai pajak tinggi seandainya Okulo-Tron di dekatnya masih berfungsi.
+
+Klintang memperhatikan bros itu lebih dekat. Batu safir di tengahnya tampak berdenyut dengan cahaya redup, atau mungkin itu hanya efek dari kelelahan matanya sendiri setelah berhari-hari menatap formulir dan layar komputer. Tapi ia yakin melihat sesuatu. Sebuah pola. Sesuatu yang terasa... disengaja.
+
+## Pengungkapan di Ruang Memo
+
+Didorong oleh kecurigaan barunya dan memo terakhir dari Bapak Sungsang yang hanya berisi gambar laba-laba memakai sepatu roda dengan catatan kaki "Perhatikan detailnya," Klintang memutuskan untuk melakukan sesuatu yang belum pernah ia lakukan sebelumnya: menyelinap ke Ruang Arsip Memo Bapak Sungsang. Ruangan itu, yang terletak di ujung koridor paling berdebu di DUKMAKA, dijaga oleh mitos dan rumor lebih dari sekadar kunci fisik.
+
+Dengan jantung berdebar, Klintang berhasil masuk (kuncinya ternyata ada di bawah pot tanaman kaktus yang tampak sekarat di dekat pintu). Ruangan itu dipenuhi rak-rak logam yang menjulang tinggi, dijejali ribuan memo berwarna kuning telur busuk, diatur dalam sistem pengarsipan yang tampaknya didasarkan pada fase bulan dan suasana hati Bapak Sungsang saat itu.
+
+Setelah berjam-jam mencari di bawah cahaya senter ponselnya yang redup, Klintang menemukan sebuah map tebal berlabel "Proyek Okulo-Genesis: Fase Beta (Sangat Rahasia - Jangan Dibaca Kecuali Anda Seekor Merpati Pos Berpengalaman)". Isinya mengejutkan.
+
+Memo-memo di dalamnya, yang ditulis dengan gaya yang jauh lebih teknis dan kurang puitis dibandingkan memo-memo biasa Bapak Sungsang, mengungkapkan kebenaran di balik Pajak Kedipan dan Okulo-Tron 5000. Ternyata, 'malfungsi' mesin itu bukanlah malfungsi sama sekali. Itu adalah bagian dari desain. Pajak Kedipan hanyalah kedok, pengalih perhatian.
+
+Profesor Algebriana Manifold, di bawah tekanan (atau mungkin bujukan eksentrik) dari Bapak Sungsang Wijaya, telah merancang Okulo-Tron 5000 bukan untuk menghitung frekuensi kedipan demi pajak, melainkan untuk tujuan yang jauh lebih aneh: memetakan dan mengkatalogkan *pola kedipan unik* setiap warga Kota Gembreng.
+
+"Setiap individu memiliki 'sidik jari kedipan' yang khas seperti sidik jari digital," tulis salah satu memo. "Pola mikro-ekspresi kelopak mata, durasi antar-kedipan, refleks sinkronisasi bilateral... semua ini membentuk data biometrik yang sangat berharga."
+
+Tapi untuk apa? Klintang terus membaca, napasnya tercekat. Tujuan akhirnya bukanlah sesuatu yang jahat atau mengancam seperti pengawasan total atau pengendalian pikiran. Tujuannya... lebih absurd dari itu. Bapak Sungsang Wijaya, dalam memo terakhir di map itu (yang ditulis dengan tinta emas berkilauan dan diakhiri dengan sketsa seekor badak bermain ukulele), mengungkapkan ambisi sejatinya: mengumpulkan data kedipan terbesar di dunia untuk melatih sebuah Kecerdasan Buatan (AI) agar bisa... *menulis puisi haiku yang benar-benar menyentuh hati*.
+
+"Hanya dengan memahami ritme jiwa manusia yang terungkap dalam kedipan mata," tulis Bapak Sungsang, "kita dapat menciptakan mesin yang mampu menghasilkan seni sejati. Haiku yang akan membuat bunga menangis dan batu merenung."
+
+Dan mengenai bros mata safir Gendhis? Sebuah catatan kaki kecil di salah satu diagram teknis Okulo-Tron menyebutkan tentang "frekuensi resonansi kalibrasi eksternal" yang secara tidak sengaja cocok dengan "batu permata biru tertentu dengan inklusi rutilium spesifik." Bros itu, tanpa disadari Gendhis, bertindak sebagai semacam 'kunci pas' universal yang mengganggu atau bahkan me-reset sistem pengumpulan data mesin ketika berada dalam jarak dekat. Kekacauan yang ditimbulkannya hanyalah efek samping yang tidak diinginkan dari sebuah proyek seni-teknologi yang sangat ambisius dan sangat aneh.
+
+## Epilog yang Menggantung Seperti Kelopak Mata Lelah
+
+Klintang Purunomo keluar dari Ruang Arsip Memo dengan perasaan campur aduk antara lega, bingung, dan sedikit mual. Kebenaran ternyata lebih aneh dari dugaannya.
+
+Apa yang terjadi selanjutnya di Kota Gembreng tetap menjadi subjek perdebatan di kedai-kedai kopi dan forum-forum internet lokal yang kurang populer. Beberapa mengatakan Klintang membocorkan penemuannya, menyebabkan skandal besar yang memaksa pembatalan Pajak Kedipan (meskipun Monumen Jari Kelingking Raksasa tetap dibangun, tampak canggung dan tidak pada tempatnya di alun-alun). Yang lain bersikeras bahwa Klintang memilih diam, membiarkan Bapak Sungsang melanjutkan proyek AI Haiku-nya secara rahasia, sementara ia sendiri dipromosikan ke posisi baru yang lebih membingungkan: "Kepala Divisi Meditasi Reflektif dan Manajemen Krisis Eksistensial Ringan."
+
+Nasib Gendhis "Centil" Pramudyawardhani juga tidak jelas. Yayasan Sumbangsih Semesta Rasa tiba-tiba menghilang, bersama dengan semua donasi yang terkumpul. Rumor mengatakan ia menggunakan uang itu untuk mendanai ekspedisi mencari peradaban bawah tanah di Antartika, atau mungkin hanya untuk membeli pasokan selai rasa kebingungan seumur hidup. Bros Mata Safirnya tidak pernah terlihat lagi.
+
+Profesor Algebriana Manifold dilaporkan berhasil menerbitkan makalah tentang pola migrasi kuantum capung gurun, meskipun sebagian besar komunitas ilmiah menganggapnya sebagai fiksi spekulatif. Ia sesekali terlihat di sekitar Kota Gembreng, bergumam tentang medan Tachyon dan menawarkan saran yang tidak diminta tentang cara mengoptimalkan frekuensi kedipan untuk kesehatan spiritual.
+
+Dan Bapak Sungsang Wijaya? Tidak ada yang pernah melihatnya. Memo-memonya terus muncul secara sporadis di DUKMAKA, kadang-kadang berisi haiku yang sangat indah dan menyentuh tentang kesepian sebuah mesin fotokopi atau kerinduan seekor stapler, membuat beberapa orang bertanya-tanya apakah AI penyairnya telah berhasil diciptakan.
+
+Kota Gembreng, pada akhirnya, kembali ke ritme normalnya yang lembap dan sedikit absurd. Warga berhenti khawatir tentang pajak kedipan, meskipun banyak yang melaporkan kebiasaan baru yang aneh: sesekali mereka mendapati diri mereka berkedip dengan pola ritmis yang aneh, hampir seperti... puisi tiga baris. Tapi mungkin itu hanya efek samping dari hidup di kota di mana logika seringkali mengambil cuti panjang, dan hal-hal aneh terjadi sesering kedipan mata.
+
+---
+**Illustration:** "In the absurdly bureaucratic city of Gembreng, a chaotic scene unfolds: civil servant Klintang Purunomo, looking overwhelmed amidst piles of blinking-tax complaint forms (Form K-PK-7B/rev.9), stares in disbelief as an eccentric activist, Gendhis 'Centil' Pramudyawardhani in a bright orange jumpsuit, rallies a confused crowd. Gendhis prominently wears a large, sapphire-eyed brooch that seems to emit a faint blue glow. Nearby, a malfunctioning Okulo-Tron 5000 machine (resembling a retro espresso maker mixed with a telescope) sparks and sputters, its screen displaying random symbols. In the background, the partially constructed, absurdly large 'Giant Pinkie Finger Monument' looms over the city square. The overall style should be whimsical, slightly surreal, and capture the bureaucratic chaos and Adams-esque humor."

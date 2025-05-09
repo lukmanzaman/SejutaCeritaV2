@@ -1,0 +1,136 @@
+# Gema Kayu di Gligir Gempa
+
+## Obsesi Nada Mayor Kasmuri Serabi
+
+Gligir Gempa adalah jenis kota yang namanya terdengar seperti sesuatu yang Anda gumamkan setelah tersandung kabel pengisi daya ponsel untuk ketiga kalinya dalam satu pagi. Kota ini tidak terkenal karena stabilitas geologisnya, meskipun secara ironis jarang sekali terjadi gempa sungguhan. Ketidakstabilan lebih banyak ditemukan pada infrastruktur mental warganya, yang cenderung memiliki obsesi-obsesi ganjil dan mempraktikkannya dengan semangat kompetitif yang membingungkan. Salah satu obsesi kolektif yang paling menonjol, setidaknya menurut sudut pandang saya yang tentu saja objektif dan tercerahkan, adalah seni menghasilkan nada musik dari alat penggiling adonan, atau yang lebih dikenal sebagai *rolling pin* kayu.
+
+Dan dalam konstelasi penggila nada *rolling pin* di Gligir Gempa, Kasmuri Serabi bersinar paling terang, atau mungkin lebih tepatnya, beresonansi paling ngotot. Kasmuri bukanlah koki profesional. Pekerjaan sehari-harinya melibatkan tugas yang jauh lebih membosankan, yakni menyortir perangko bekas berdasarkan tingkat kelengketan sisa lemnya di sebuah kantor filateli yang dikelola oleh seorang pria yang berkomunikasi hanya melalui siulan burung kenari. Namun, di luar jam kerja, Kasmuri adalah seorang pencari nada, seorang pemburu harmoni kayu, seorang pejuang frekuensi adonan.
+
+Obsesinya spesifik: menemukan *rolling pin* kayu yang, ketika digunakan dengan teknik yang benar pada adonan roti jenis tertentu (tepatnya, adonan roti gandum utuh dengan hidrasi 72% dan difermentasi selama 18 jam 4 menit pada suhu ruang yang dikontrol ketat), akan menghasilkan nada 'Do Mayor' yang paling murni, paling jernih, paling... 'Do Mayor'-ish. Kenapa Do Mayor? Saya pernah mencoba bertanya padanya sekali. Jawabannya melibatkan penjelasan berbelit-belit tentang resonansi fundamental alam semesta, warna aura adonan, dan dugaan bahwa kucing tetangganya hanya akan mengeong puas jika mendengar akord mayor yang sempurna. Saya memutuskan untuk tidak bertanya lagi dan hanya mencatatnya sebagai bagian dari lanskap mental Gligir Gempa yang unik.
+
+Kasmuri tinggal di sebuah apartemen sempit di atas toko yang menjual khusus penutup lubang kunci antik. Setiap malam, setelah menyortir perangko seharian, ia akan pulang, mengaduk adonan dengan presisi seorang ahli kimia saraf, lalu menghabiskan berjam-jam menggilingnya dengan koleksi *rolling pin*-nya. Koleksinya banyak, mulai dari kayu mahoni yang berat hingga bambu yang ringan, masing-masing menghasilkan rentetan nada yang berbeda, dari dentingan tumpul kayu nangka hingga desahan melankolis kayu pinus. Tetangganya sudah lama menyerah untuk mengeluh; mereka hanya berinvestasi pada penutup telinga industri dan berharap obsesi Kasmuri berikutnya melibatkan sesuatu yang lebih senyap, seperti merajut kaus kaki untuk flamingo.
+
+"Bukan, bukan ini," gumam Kasmuri pada suatu Selasa malam, seraya mengayunkan *rolling pin* kayu ceri yang baru dibelinya dengan gerakan anggun di atas adonan pucat. Suara yang keluar lebih mirip keluhan seekor tikus yang terjepit daripada Do Mayor yang agung. "Terlalu banyak nuansa minor ketujuh yang terselubung. Seperti ada kesedihan tersembunyi di serat kayunya. Mungkin pohon ceri ini patah hati sebelum ditebang." Saya, sebagai narator yang berdedikasi (meskipun kadang sedikit bingung dengan alur pemikiran subjek saya), hanya bisa mengangguk dalam hati. Tentu saja, pohon patah hati. Masuk akal sekali di Gligir Gempa.
+
+Obsesi Kasmuri memuncak setiap tahun menjelang Festival Adonan Berdendang, acara paling bergengsi di kota itu. Festival ini bukan tentang rasa pai apel atau tekstur croissant. Oh, tidak. Itu terlalu biasa. Festival Adonan Berdendang adalah tentang musik yang dihasilkan saat adonan digiling. Para juri, yang dipimpin oleh Tuan Penjor Sungsang yang legendaris (dan agak tuli nada kecuali untuk frekuensi *rolling pin*), akan menilai peserta berdasarkan kejernihan nada, kompleksitas harmoni, dan orisinalitas "aransemen adonan" mereka. Kasmuri belum pernah menang, selalu kalah tipis dari rival abadinya, Bu Rengginang Rempah, yang teknik perkusi *rolling pin*-nya lebih mirip pertunjukan drum solo daripada membuat kue. Tapi tahun ini, Kasmuri merasa berbeda. Dia merasakan getaran Do Mayor di udara, seperti bisikan takdir yang dibawa angin beraroma ragi. Dia hanya perlu menemukan instrumen yang tepat.
+
+## Penemuan di Sarang Debu Pak Jambrong
+
+Pencarian Kasmuri membawanya ke satu-satunya tempat di Gligir Gempa di mana harapan dan debu berkumpul dalam proporsi yang sama: toko barang antik dan loak milik Pak Jambrong. Toko itu adalah labirin rak-rak reyot yang dipenuhi artefak-artefak dari zaman yang terlupakan, atau mungkin hanya dari garasi orang yang baru pindahan. Bau kamper bercampur dengan aroma samar sejarah yang basi dan, entah kenapa, sedikit bau acar timun. Pak Jambrong sendiri adalah sosok yang tampak seperti perpaduan antara pustakawan pensiunan dan bajak laut darat, lengkap dengan penutup mata (yang menurut rumor hanya untuk gaya) dan kebiasaan berbicara dalam teka-teki.
+
+"Mencari sesuatu yang hilang, atau menemukan sesuatu yang tak dicari?" sapa Pak Jambrong ketika Kasmuri melangkah masuk, menyebabkan lonceng pintu berdentang dengan nada yang menurut Kasmuri sedikit terlalu F# minor untuk selera sebuah toko.
+
+"Saya mencari... resonansi," jawab Kasmuri, merasa sedikit konyol tapi tahu bahwa di Gligir Gempa, ini adalah permintaan yang cukup normal. "Sebuah *rolling pin* kayu. Yang memiliki jiwa Do Mayor."
+
+Pak Jambrong mengelus janggutnya yang tampak seperti tempat persembunyian ideal bagi ngengat kecil. "Ah, jiwa kayu... komoditas langka di zaman plastik ini. Ada banyak kayu di sini, Tuan Serabi, tapi jiwanya? Itu tergantung pada telinga yang mendengar." Ia memberi isyarat ke sudut ruangan yang paling gelap dan berdebu, tempat tumpukan alat dapur kuno teronggok seperti tulang belulang peradaban yang gagal.
+
+Kasmuri menghabiskan waktu yang terasa seperti tiga era geologis, menyibak panci penyok, saringan teh berkarat, dan alat pemecah kacang yang tampak mengancam. Debu beterbangan seperti konfeti di pesta hantu. Lalu, matanya menangkapnya. Tersembunyi di bawah tumpukan sendok sup perak yang ternoda, tergeletak sebuah *rolling pin* kayu yang tampak sederhana namun memancarkan aura... berbeda. Kayunya berwarna gelap, mungkin eboni atau jenis kayu eksotis lain yang namanya hanya diketahui oleh ahli dendrologi dan kumbang kayu tertentu. Permukaannya halus karena usia, namun ada ukiran spiral aneh di kedua ujung gagangnya, hampir tak terlihat di bawah lapisan patina waktu.
+
+Dengan hati berdebar, Kasmuri mengangkatnya. Beratnya pas, seimbang sempurna di tangannya. Tanpa pikir panjang, dia melakukan gerakan menggiling imajiner di udara. Tidak ada suara, tentu saja, tapi dia merasakan getaran samar di ujung jarinya. Getaran yang... menjanjikan.
+
+"Yang ini," kata Kasmuri, suaranya sedikit serak karena debu dan antisipasi. "Berapa harganya, Pak Jambrong?"
+
+Pak Jambrong menyipitkan matanya (yang tidak tertutup penutup mata). "Ah, si 'Simfoni Gulung', begitu pemilik sebelumnya menyebutnya. Barang tua. Sangat tua. Punya... karakter." Dia berhenti sejenak, seolah menimbang kata-katanya, atau mungkin hanya mencoba mengingat di mana dia meletakkan daftar harganya. "Konon, kayu ini berasal dari pohon yang tumbuh di tanah bekas pertunjukan opera yang gagal total. Menyerap semua nada sumbang dan harapan yang pupus."
+
+Kasmuri tidak peduli dengan nada sumbang masa lalu. Dia hanya merasakan potensi Do Mayor di masa depan. "Jadi, harganya?"
+
+"Untuk Anda, Tuan Pencari Nada," kata Pak Jambrong dengan senyum misterius, "Harga adalah tiga teka-teki yang belum terpecahkan dan janji untuk tidak pernah bertanya mengapa penutup mata saya kadang berpindah ke mata yang lain."
+
+Kasmuri, yang tidak pandai teka-teki tapi sangat ingin *rolling pin* itu, setuju tanpa ragu. Dia meninggalkan toko dengan Simfoni Gulung terselip aman di bawah lengannya, mengabaikan teka-teki pertama Pak Jambrong tentang ayam yang menyeberang jalan untuk alasan perpajakan. Dia juga tidak terlalu memikirkan ukiran spiral aneh di gagangnya. Itu hanya hiasan, pikirnya. Detail kecil yang tidak penting. Betapa naifnya dia. Betapa naifnya saya, naratornya, yang saat itu juga berpikir itu hanya hiasan. Padahal, seperti yang sering terjadi di Gligir Gempa (dan dalam cerita yang ditulis dengan baik, meskipun saya tidak seharusnya mengatakan itu), detail kecil seringkali membawa gema yang paling besar.
+
+## Latihan yang Meresahkan Telinga Tetangga
+
+Kembali di apartemennya yang beraroma ragi samar, Kasmuri memperlakukan Simfoni Gulung dengan khidmat, seolah itu adalah relik suci. Dia membersihkannya dengan lembut menggunakan kain lap khusus yang direndam dalam air embun pagi (sumber embun paginya adalah rahasia yang dijaga ketat, melibatkan selang taman dan jadwal bangun subuh yang tidak manusiawi). Kemudian, dengan adonan roti gandum utuh hidrasi 72% yang telah menunggu dengan sabar, dia memulai ritualnya.
+
+Ayunan pertama. Kayu gelap itu meluncur di atas adonan dengan keanggunan tak terduga. Dan kemudian... terdengar. Bukan ledakan Do Mayor yang dia harapkan, setidaknya belum. Tapi sebuah nada dasar yang dalam, kaya, dan beresonansi. Nada 'Do' yang begitu murni hingga Kasmuri merasa tulang rusuknya ikut bergetar.
+
+"Ya... ya!" bisiknya, matanya berbinar. Dia mengayun lagi, kali ini dengan sedikit tekanan berbeda. Nada 'Mi' yang jernih menyusul, diikuti oleh 'Sol' yang mantap saat *rolling pin* mencapai ujung adonan. Do-Mi-Sol. Akord Mayor yang sempurna. Itu dia!
+
+Kasmuri tertawa, tawa lega seorang penjelajah yang akhirnya menemukan sumber Sungai Nil, atau setidaknya keran air yang tidak bocor. Dia terus menggiling, bereksperimen dengan tekanan, kecepatan, dan sudut. Simfoni Gulung merespons dengan patuh, menghasilkan rangkaian nada yang harmonis. Terkadang, jika dia menggiling terlalu cepat, ada sedikit disonansi, semacam kres (#) yang menyelinap masuk, tapi secara keseluruhan, ini adalah *rolling pin* impiannya.
+
+Namun, ada sesuatu yang aneh. Semakin lama Kasmuri berlatih, semakin dia menyadari efek samping yang tidak biasa. Pertama, lampu gantung di dapurnya mulai berkedip-kedip mengikuti irama gilingannya. Bukan kedipan biasa karena listrik yang tidak stabil (itu hal normal di Gligir Gempa), tapi kedipan ritmis yang presisi. Lalu, sendok-sendok di tempatnya mulai berdenting pelan, seolah ikut bernyanyi. Kucing tetangga di lantai bawah, yang biasanya hanya mengeong untuk meminta makan atau mengeluhkan kualitas acara TV, mulai mengeluarkan suara dengkuran panjang yang anehnya terdengar seperti nada bass B Mayor.
+
+Saya, sebagai narator Anda yang setia, harus mengakui bahwa saya mungkin sedikit bias dalam menggambarkan ini. Kasmuri sendiri tampaknya tidak terlalu terganggu. Dia menganggap kedipan lampu sebagai "pencahayaan suasana hati otomatis" dan dentingan sendok sebagai "orkestrasi dapur spontan". Dengkuran kucing tetangga? "Ah, si Pus Meong akhirnya menemukan apresiasi untuk musik yang bagus," katanya sambil tersenyum puas. Dia terlalu fokus pada Do Mayor untuk memperhatikan bahwa getaran dari Simfoni Gulung tampaknya mempengaruhi benda-benda mati (dan mungkin juga yang setengah hidup seperti kucing pemalas) di sekitarnya dengan cara yang sedikit... mengganggu.
+
+Selain itu, ukiran spiral di ujung gagang *rolling pin* itu terasa sedikit hangat saat disentuh setelah sesi latihan yang panjang. Dan Kasmuri mulai melihat pola-pola geometris aneh menari-nari di sudut matanya ketika dia berkonsentrasi sangat keras pada nada. Dia menganggapnya sebagai tanda kelelahan atau mungkin efek samping dari terlalu banyak menghirup tepung. "Gejala kejeniusan," gumamnya pada bayangannya di jendela yang bergetar lembut. Oh, Kasmuri. Optimisme Anda benar-benar sesuatu yang perlu dipelajari... atau mungkin dikarantina.
+
+Para tetangga, tentu saja, memiliki pandangan yang berbeda. Mereka tidak menganggap dentingan sendok dan dengkuran kucing B Mayor sebagai hal yang artistik. Mereka menganggapnya sebagai alasan lain mengapa tinggal di sebelah Kasmuri Serabi membutuhkan kesabaran tingkat dewa dan persediaan aspirin yang tak terbatas. Keluhan resmi diajukan ke manajemen gedung (yang dikelola oleh robot penjawab otomatis dengan gangguan kepribadian ganda), tetapi seperti biasa, keluhan itu hilang dalam labirin birokrasi digital.
+
+## Arena Festival Adonan Berdendang
+
+Hari Festival Adonan Berdendang akhirnya tiba, membawa serta aroma ragi, ambisi, dan sedikit kepanikan massal. Arena festival, yang secara kreatif dinamai "Aula Harmoni Adonan", adalah sebuah bangunan berbentuk setengah kubah aneh yang dulunya merupakan observatorium astronomi yang gagal (para astronom terus salah mengira noda kopi di lensa sebagai galaksi baru). Sekarang, interiornya dipenuhi meja-meja stainless steel, karung-karung tepung berjejer seperti penonton bisu, dan udara berdengung dengan antisipasi dan dengungan rendah dari berbagai *rolling pin* yang sedang dipanaskan.
+
+Para peserta adalah kumpulan individu yang paling eksentrik di Gligir Gempa. Ada seorang pria dengan kumis melintang raksasa yang mengklaim *rolling pin*-nya terbuat dari tulang rusuk paus purba (klaim yang diragukan kebenarannya, terutama karena paus tidak terkenal karena kemampuan mereka bermain Do Mayor). Ada seorang wanita muda dengan rambut dicat warna pelangi yang menggunakan dua *rolling pin* kecil secara bersamaan, menghasilkan ritme polifonik yang membingungkan. Dan tentu saja, ada Bu Rengginang Rempah.
+
+Bu Rengginang, saingan abadi Kasmuri, berdiri angkuh di stasiun masaknya. Dia mengenakan celemek kulit hitam dan kacamata hitam, meskipun pencahayaan di dalam aula cukup redup. *Rolling pin*-nya, yang dijuluki "Guntur Garing", terbuat dari kayu jati tua yang tampak kokoh dan sedikit mengintimidasi. Teknik Bu Rengginang melibatkan pukulan-pukulan pendek dan cepat pada adonan, menghasilkan suara perkusi yang tajam dan ritmis, lebih mirip ketukan drum daripada melodi. Para pendukungnya (yang terdiri dari anggota klub penggemar makanan pedas Gligir Gempa) bersorak setiap kali dia melakukan pemanasan dengan memukul-mukul adonan latihannya.
+
+Di meja juri, duduklah Tuan Penjor Sungsang. Dia tampak khusyuk, mengenakan setelan jas beludru berwarna ungu terong dan penyumbat telinga khusus yang terbuat dari gabus sampanye antik. Di sebelahnya ada dua juri lain: seorang wanita paruh baya yang terus-menerus merajut sesuatu yang tampak seperti penutup teko raksasa, dan seorang pria muda yang lebih sibuk memainkan game di tabletnya daripada memperhatikan sekitar. Jelas Tuan Penjor adalah satu-satunya yang benar-benar penting. Pendengarannya, konon, mampu membedakan antara nada G# yang dihasilkan oleh kayu maple yang dikeringkan di bawah sinar bulan purnama dan G# dari maple yang dikeringkan di bawah lampu neon kantor.
+
+Kasmuri, menggenggam Simfoni Gulung dengan erat, mencoba menenangkan sarafnya. Dia melirik *rolling pin*-nya. Ukiran spiral itu tampak sedikit lebih jelas hari ini, hampir seperti berdenyut samar. Dia mengabaikannya. Itu pasti hanya pantulan cahaya aneh dari lampu sorot berbentuk croissant di langit-langit aula.
+
+"Para Maestro Adonan!" suara pembawa acara menggema melalui pengeras suara, sedikit terdistorsi. "Selamat datang di puncak perayaan auditif kuliner kita! Hari ini, kita akan menyaksikan pertarungan frekuensi, duel desibel, simfoni... yah, simfoni adonan! Mari kita mulai babak penyisihan!"
+
+Saya, sebagai narator, merasakan campuran antara geli dan sedikit khawatir. Ini bukan sekadar kompetisi memasak. Ini adalah Gligir Gempa dalam bentuknya yang paling murni: absurditas yang dijalani dengan keseriusan mutlak. Dan di tengah semua itu, Kasmuri dan Simfoni Gulung-nya bersiap untuk membuat sejarah... atau setidaknya, membuat suara.
+
+## Duel Gulungan dan Harmoni Gagal
+
+Babak penyisihan berjalan dengan kecepatan yang hanya bisa digambarkan sebagai 'glasial yang antusias'. Setiap peserta maju, mempresentasikan adonan mereka (yang dinilai berdasarkan kekenyalan dan potensi akustiknya), lalu mulai menggiling. Tuan Penjor Sungsang akan memiringkan kepalanya, matanya terpejam, sesekali membuat catatan di buku skornya dengan pensil emas murni. Juri perajut terus merajut. Juri gamer mencapai level baru di game-nya.
+
+Pria berkumis dengan *rolling pin* tulang paus didiskualifikasi karena *rolling pin*-nya tiba-tiba hancur menjadi debu saat kontak pertama dengan adonan (ternyata itu bukan tulang paus, melainkan plester Paris yang dicat). Wanita dengan dua *rolling pin* menghasilkan ritme yang menarik tapi nadanya, menurut Tuan Penjor, "terlalu sinkopatik untuk palet auditif pagi hari."
+
+Akhirnya, tiba giliran Kasmuri. Dia melangkah ke meja dengan adonan gandum utuh hidrasi 72%-nya yang sempurna. Dia mengambil napas dalam-dalam, memegang Simfoni Gulung. Keheningan (yang relatif, mengingat dengungan latar yang konstan) menyelimuti aula. Dia memulai.
+
+Gesekan pertama menghasilkan nada 'Do' yang jernih dan bergema, begitu murni hingga beberapa penonton terdengar menarik napas kaget. 'Mi' menyusul, lalu 'Sol'. Kasmuri mulai membangun melodi sederhana, rangkaian nada mayor yang mengalir mulus dari kayu gelap itu. Lampu di atas mejanya mulai berkedip lembut. Gelas air di meja juri bergetar sedikit. Kucing yang entah bagaimana berhasil menyelinap masuk ke aula tiba-tiba duduk tegak dan menatap Kasmuri dengan intensitas seorang kritikus musik.
+
+Kasmuri tersenyum. Ini berhasil. Dia merasakan aliran nada, harmoni kayu dan tepung. Dia melirik Tuan Penjor. Sang maestro tampak terpaku, kepalanya miring pada sudut yang tepat, ekspresi wajahnya campuran antara konsentrasi mendalam dan seseorang yang mencoba mengingat di mana dia memarkir sepedanya.
+
+Lalu giliran Bu Rengginang Rempah. Dia melangkah maju dengan percaya diri, mengacungkan Guntur Garing seperti tongkat dirigen. Adonannya lebih pucat, mungkin tepung terigu protein tinggi standar. Dia tidak membuang waktu. Dengan serangkaian pukulan cepat dan keras, dia mulai menghasilkan ritme yang menghentak. Bukan melodi, tapi ketukan yang kompleks dan bertenaga. *Tak-tak-tutuk-tak! Tak-tak-tutuk-tak!* Suaranya memenuhi aula, memantul dari dinding kubah. Para pendukungnya bersorak liar.
+
+Kasmuri mengerutkan kening. Itu bukan musik, itu keributan! Bagaimana Tuan Penjor bisa menyukai itu? Tapi sang maestro tampak sama terpesonanya, kali ini mengetuk-ngetukkan pensil emasnya mengikuti irama Bu Rengginang. Juri perajut menjatuhkan benangnya. Juri gamer akhirnya mengangkat kepalanya dari tablet, tampak terganggu.
+
+Saat Bu Rengginang menyelesaikan penampilannya dengan pukulan terakhir yang menggelegar (yang menyebabkan sebongkah plester kecil jatuh dari langit-langit), Tuan Penjor mengangguk perlahan. Dia menulis sesuatu di buku skornya. Keheningan kembali menyelimuti, hanya dipecahkan oleh suara rajutan dan efek suara samar dari game tablet.
+
+Saya, sebagai narator, harus jujur. Saya tidak tahu apa yang dipikirkan Tuan Penjor. Apakah dia lebih menghargai kemurnian melodi Kasmuri atau kekuatan ritmis Bu Rengginang? Kriteria penilaiannya selalu menjadi misteri, bahkan bagi panitia festival sendiri. Kasmuri tampak cemas. Bu Rengginang tersenyum miring. Suasana tegang seperti senar biola yang ditarik terlalu kencang... atau mungkin seperti adonan yang terlalu lama diuleni.
+
+Pengumuman finalis membuat Kasmuri dan Bu Rengginang sama-sama lolos ke babak final, bersama dengan seorang kontestan kejutan: seorang pustakawan pendiam yang *rolling pin*-nya terbuat dari gulungan mikrofilm tua dan menghasilkan serangkaian bunyi ‘klik’ dan ‘desis’ yang anehnya menenangkan. Duel utama akan segera dimulai.
+
+## Orkestra Bencana di Dapur Utama
+
+Babak final Festival Adonan Berdendang adalah peristiwa yang lebih megah dan jauh lebih kacau. Ketiga finalis diberikan adonan raksasa – cukup untuk membuat roti seukuran ban traktor – dan tantangannya adalah menciptakan "Komposisi Adonan Orisinal" selama lima belas menit.
+
+Pustakawan pendiam memulai dengan rangkaian klik dan desis mikrofilmnya yang lembut, menciptakan suasana seperti berada di dalam arsip yang sangat besar dan sedikit lembap. Itu menenangkan, tapi mungkin kurang memiliki 'faktor wow' yang dicari Tuan Penjor.
+
+Kemudian, Bu Rengginang mengambil alih. Dia meluncurkan serangan ritmis habis-habisan pada adonan raksasanya. *Tak-tak-tutuk-tak! G-duk! G-duk!* Guntur Garing-nya menghantam adonan dengan kekuatan sedemikian rupa sehingga meja stainless steel mulai bergetar hebat. Beberapa penonton mulai bergoyang mengikuti irama. Tuan Penjor tampak bersemangat, matanya bersinar di balik penyumbat telinga gabusnya.
+
+Akhirnya, giliran Kasmuri. Ini adalah momennya. Dia mengangkat Simfoni Gulung. Aula menjadi sunyi, kecuali gema samar dari penampilan Bu Rengginang dan suara klik mikrofilm yang menenangkan. Kasmuri memulai dengan nada Do Mayor andalannya, murni dan bergema. Dia membangun melodi yang kompleks, arpeggio yang mengalir, mencoba menenun sihir musiknya ke dalam adonan raksasa.
+
+Dan saat itulah segalanya mulai menjadi benar-benar aneh.
+
+Saat Kasmuri mencapai klimaks komposisinya, serangkaian nada tinggi yang cepat, Simfoni Gulung mulai bergetar hebat di tangannya. Bukan getaran musikal yang menyenangkan, tapi getaran yang terasa... mekanis. Ukiran spiral di ujung gagang mulai bersinar dengan cahaya biru redup. Lampu di seluruh aula mulai berkedip-kedip tak menentu, kali ini sama sekali tidak sinkron dengan musik Kasmuri.
+
+Gelas-gelas air di meja juri tidak hanya bergetar, tapi mulai meluncur melintasi meja seolah didorong oleh tangan tak terlihat. Rajutan juri perajut tiba-tiba terurai dengan sendirinya, benangnya terbang ke udara seperti ular berwarna-warni. Tablet juri gamer mengeluarkan suara statis keras dan layarnya menjadi hitam.
+
+Kasmuri, terkejut tapi masih mencoba mempertahankan nada, terus menggiling. Simfoni Gulung sekarang berdengung keras, nada musiknya bercampur dengan suara frekuensi rendah yang membuat gigi bergemeletuk. Kucing di aula melolong dengan nada G minor yang sempurna sebelum melesat keluar melalui lubang ventilasi.
+
+Tuan Penjor Sungsang melompat dari kursinya, penyumbat telinganya terlepas. Matanya melebar karena ngeri, atau mungkin takjub – sulit dibedakan. "Frekuensi itu!" teriaknya di atas keriuhan. "Aku mengenalinya! Itu bukan Do Mayor! Itu... itu kode aktivasi untuk..."
+
+Sebelum dia bisa menyelesaikan kalimatnya, terjadi ledakan kecil dari langit-langit tepat di atas meja Kasmuri. Bukan ledakan berbahaya, lebih seperti suara 'pop' keras diikuti hujan... bukan plester kali ini, tapi ribuan brosur wisata berwarna cerah yang mempromosikan liburan akhir pekan ke Kawah Bulan Ganymede ("Nikmati Gravitasi Rendah dan Pemandangan Jupiter yang Spektakuler! Diskon Khusus untuk Pemegang Kartu Anggota Perpustakaan Antargalaksi!").
+
+Di tengah hujan brosur, Simfoni Gulung berhenti bersinar dan berdengung. Keheningan yang canggung menyelimuti Aula Harmoni Adonan, hanya dipecahkan oleh suara beberapa brosur yang masih melayang turun dan dengkuran pelan dari pustakawan pendiam yang tampaknya tertidur selama kekacauan itu.
+
+Kasmuri berdiri terpaku, *rolling pin* di tangannya, adonan setengah jadi di depannya, dikelilingi lautan brosur wisata luar angkasa. Dia menatap Simfoni Gulung, lalu ke Tuan Penjor, lalu ke langit-langit. Do Mayor impiannya telah berubah menjadi iklan perjalanan interplanetari.
+
+## Gaung yang Tersisa Setelah Tepung Mereda
+
+Apa yang terjadi selanjutnya agak kabur, setidaknya dalam ingatan saya, yang seperti telah saya singgung, mungkin tidak sepenuhnya dapat diandalkan. Festival Adonan Berdendang dibatalkan secara tiba-tiba karena "gangguan atmosfer yang tidak terduga dan potensi pelanggaran peraturan periklanan antar-dimensi." Tuan Penjor Sungsang menghilang begitu saja di tengah kebingungan, meninggalkan pensil emas dan setumpuk brosur Ganymede. Beberapa orang mengatakan dia dijemput oleh kapal pesiar luar angkasa, yang lain bersikeras dia hanya pergi ke toilet dan tersesat di sistem ventilasi yang rumit.
+
+Bu Rengginang Rempah dinyatakan sebagai pemenang secara default, meskipun kemenangannya terasa hampa tanpa klimaks yang memuaskan. Dia terlihat terakhir kali mencoba menggunakan Guntur Garing-nya untuk mengusir sisa-sisa brosur dari stasiun masaknya. Pustakawan pendiam terbangun, tampak bingung, dan dianugerahi hadiah hiburan berupa langganan gratis seumur hidup ke jurnal "Debu Arsip Bulanan".
+
+Dan Kasmuri Serabi? Dia didiskualifikasi, tentu saja. Bukan karena musiknya, tapi karena secara tidak sengaja memicu kampanye pemasaran ilegal dari sistem bintang lain. Dia diizinkan menyimpan Simfoni Gulung, meskipun pihak berwenang Gligir Gempa (yang terdiri dari satu petugas paruh waktu dan seekor anjing pelacak yang alergi terhadap tepung) menempelkan stiker peringatan besar di atasnya: "PERHATIAN: Dapat Menyebabkan Gangguan Realitas Ringan dan/atau Keinginan Mendadak untuk Berlibur ke Bulan Jupiter."
+
+Kasmuri kembali ke apartemennya, ke keheningan yang kini terasa aneh tanpa dentingan sendok atau dengkuran B Mayor dari kucing tetangga (kucing itu rupanya telah memesan tiket satu arah ke Ganymede). Dia menatap Simfoni Gulung yang tergeletak di meja dapurnya. Ukiran spiral itu tampak biasa saja sekarang, kayunya dingin saat disentuh. Apakah itu semua hanya halusinasi yang disebabkan oleh tepung dan obsesi? Apakah Pak Jambrong tahu lebih banyak daripada yang dia katakan? Apakah Do Mayor yang dia dengar hanyalah frekuensi pembuka kunci untuk portal iklan antarplanet?
+
+Saya tidak punya jawabannya. Cerita ini, seperti banyak hal di Gligir Gempa, berakhir dengan lebih banyak pertanyaan daripada jawaban. Kasmuri tidak pernah lagi mencoba mencari Do Mayor yang sempurna. Dia kembali menyortir perangko, meskipun kadang-kadang, pada malam yang sangat sunyi, dia mengaku masih bisa mendengar gema samar dari nada yang salah – atau mungkin panggilan jauh dari Ganymede. Simfoni Gulung tetap menjadi misteri, sebuah artefak dari obsesi yang menggelinding sedikit terlalu jauh, sebuah pengingat bahwa kadang-kadang, nada yang paling aneh datang dari tempat yang paling tidak terduga. Dan mungkin, hanya mungkin, ada kebenaran dalam kata-kata Pak Jambrong: jiwa kayu memang tergantung pada telinga yang mendengar... atau mungkin pada agen perjalanan luar angkasa yang mendengarkan. Siapa tahu? Di Gligir Gempa, logika adalah adonan yang bisa digiling menjadi bentuk apa saja.
+
+---
+**Illustration:** "An absurdly serious culinary competition hall. In the center, a panicked man (Kasmuri Serabi) stands frozen, holding a dark wooden rolling pin with glowing spiral carvings on its handles. Above him, thousands of colorful space tourism brochures rain down from a small explosion hole in the ceiling. Judges look bewildered; one old man in a purple suit (Tuan Penjor) points dramatically at the rolling pin, his special earplugs falling off. Another competitor (Bu Rengginang), dressed in black leather apron and sunglasses, looks annoyed amidst the chaos. Style: Whimsical, slightly chaotic, detailed, reminiscent of humorous science fiction book covers."

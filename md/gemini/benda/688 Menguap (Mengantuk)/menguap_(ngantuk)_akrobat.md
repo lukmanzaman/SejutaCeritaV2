@@ -1,0 +1,94 @@
+# Balada Akuntan Yang Melayang Tanpa Sadar
+
+Pak Bonar Tampubolon adalah pria yang hidupnya dibangun di atas fondasi keteraturan yang kokoh, seperti tumpukan formulir pajak yang rapi. Profesinya sebagai akuntan di sebuah firma kecil bernama "Teliti Sampai Koma" (yang ironisnya sering salah menulis nama klien di faktur) menuntut presisi, ketenangan, dan, yang paling penting, ketidakmampuan untuk menarik perhatian. Pak Bonar membenci perhatian. Ia akan lebih memilih berenang di lautan spageti dingin daripada harus berdiri di bawah sorotan lampu, bahkan lampu bohlam 15 watt yang redup sekalipun. Hari-harinya adalah simfoni kalkulator, kopi instan yang terlalu manis, dan kepuasan aneh saat menemukan selisih dua perak dalam neraca keuangan setebal kamus.
+
+Namun, alam semesta, dalam kebijaksanaannya yang seringkali membingungkan dan cenderung iseng, memiliki rencana lain untuk Pak Bonar. Rencana ini melibatkan audit tahunan yang sangat ditakutinya di Dinas Pertamanan dan Pemakaman Absurd Kota Praja Unggul (DPPA-KPU). Dinas ini terkenal bukan hanya karena namanya yang ganjil, tetapi juga karena birokrasinya yang berlapis-lapis seperti kue lapis legit yang sudah kadaluwarsa dan stafnya yang tampak selalu berada di ambang tidur siang kolektif. Kepala dinasnya, Ibu Seruni Gundala, adalah wanita dengan tatapan sekeras batu nisan dan kesabaran setipis kertas tisu basah.
+
+Untuk menghadapi potensi serangan kantuk massal di DPPA-KPU, Pak Bonar memiliki senjata rahasia: sekantung permen jahe merek "Cap Tapir Terbang", warisan dari almarhumah tantenya yang percaya bahwa jahe adalah jawaban untuk semua masalah dunia, mulai dari masuk angin hingga invasi alien skala kecil. Permen itu memiliki rasa jahe yang menusuk dan sedikit aroma kapur barus yang aneh, tapi Pak Bonar bersumpah demi laporan laba rugi terakhirnya bahwa permen itu efektif menahan kantuk. Ia selalu menyimpannya di saku kiri celana bahan berwarna khaki kesayangannya, bersebelahan dengan kalkulator mini cadangan dan sebuah sisir kutu yang entah mengapa ada di sana.
+
+## Audit Yang Menguapkan Logika
+
+Hari pertama audit di DPPA-KPU berjalan persis seperti yang dibayangkan Pak Bonar: lambat, membosankan, dan diselimuti aura kelelahan kronis. Ruang rapat yang mereka gunakan memiliki ventilasi yang buruk, dihiasi poster-poster pudar tentang program "Gerakan Menanam Pohon Beringin di Balkon Apartemen", dan mengeluarkan bau samar campuran antara pupuk kompos dan cairan pembersih lantai aroma melati. Presentasi pembukaan oleh Kepala Bagian Anggaran, Pak Tejo Ngantukan, yang berbicara dengan monoton tentang fluktuasi harga pupuk kandang selama lima tahun terakhir, adalah siksaan audio-visual tingkat tinggi.
+
+Pak Bonar berjuang keras. Ia menegakkan punggungnya, mencubit pahanya di bawah meja, dan mengunyah permen jahe Cap Tapir Terbang dengan semangat keputusasaan. Tapi udara yang pengap, suara monoton Pak Tejo, dan visualisasi grafik batang alokasi dana pemangkasan rumput liar yang berwarna menjemukan akhirnya meruntuhkan pertahanannya. Sebuah kuapan besar, tak tertahankan, dan seismik mulai terbentuk di rahangnya.
+
+Mulut Pak Bonar terbuka lebar, seperti pintu gudang tua yang engselnya berkarat. Namun, yang terjadi selanjutnya bukanlah suara "hoaahhmm" yang lazim. Sebaliknya, tubuhnya yang biasanya sekaku penggaris besi, tiba-tiba melenting dari kursi dengan kelincahan seekor musang yang terkejut. Ia melakukan salto belakang sempurna, kakinya nyaris menyambar proyektor di langit-langit, sebelum mendarat dengan kedua kaki rapat di atas meja rapat, tepat di antara tumpukan dokumen anggaran dan gelas plastik berisi kopi dingin sisa Pak Tejo. Kertas-kertas beterbangan seperti konfeti dalam perayaan yang sangat tidak pantas.
+
+Ruangan itu hening seketika, kecuali suara dengkuran lembut Pak Tejo yang tidak terganggu sama sekali. Ibu Seruni Gundala menatap Pak Bonar, bukan dengan marah, tapi dengan kebingungan absolut, seolah baru saja menyaksikan seekor badak bermain harpa. Beberapa staf lain yang masih setengah sadar mengucek mata mereka, bertanya-tanya apakah kopi pagi mereka dicampur sesuatu yang ilegal.
+
+Pak Bonar sendiri membeku di atas meja, wajahnya pucat pasi karena horor dan kebingungan. Ia tidak tahu bagaimana ia bisa sampai di sana. Yang ia tahu hanyalah ia menguap, dan detik berikutnya ia sudah menjadi pusat perhatian yang tidak diinginkannya, dalam pose yang lebih cocok untuk sirkus keliling daripada audit pemerintah. Dengan kikuk dan gemetar, ia turun dari meja, merapikan kacamatanya yang melorot, dan bergumam, "Maaf... statik listrik... kursi ini..." sebelum ambruk kembali ke kursinya, berharap lantai akan menelannya utuh. Audit hari itu ditunda lebih awal dengan alasan "gangguan teknis tak terduga pada personel auditor".
+
+## Diagnosis Absurd dan Tawaran Tak Terduga
+
+Kejadian aneh itu bukan yang terakhir. Setiap kali Pak Bonar merasa kantuk dan tidak sengaja menguap – entah itu saat terjebak macet, menonton berita malam yang membosankan, atau mencoba membaca buku panduan pajak terbaru – tubuhnya akan bereaksi dengan manuver akrobatik yang semakin kompleks. Salto, putaran, lompatan, bahkan berjalan singkat di dinding seolah gaya gravitasi sedang cuti khusus untuknya. Hidupnya yang teratur berubah menjadi medan ranjau rasa kantuk. Ia mulai memakai helm sepeda motor saat tidur dan menghindari acara keluarga yang melibatkan presentasi foto liburan yang panjang.
+
+Putus asa, Pak Bonar mencari bantuan medis. Setelah ditolak oleh beberapa dokter umum yang mengira ia hanya mencari perhatian atau mengalami efek samping aneh dari terlalu banyak makan keripik singkong, ia akhirnya dirujuk ke Dr. Esmeralda Kutilang, seorang spesialis yang reputasinya sama eksentriknya dengan nama kliniknya: "Klinik Riset Fenomena Kinetik Spontan Akibat Osilasi Laringofaringeal".
+
+Dr. Kutilang adalah wanita paruh baya dengan rambut dikuncir dua seperti antena serangga, kacamata tebal yang membuatnya terlihat seperti burung hantu yang terkejut, dan antusiasme yang meluap-luap terhadap hal-hal yang kebanyakan orang anggap tidak masuk akal. Ruang praktiknya dipenuhi diagram anatomi tenggorokan yang rumit, model molekul yang tampak seperti mainan anak-anak yang dirakit asal-asalan, dan sebuah mesin aneh yang berdengung pelan dan mengeluarkan bau ozon samar.
+
+"Ah, Tuan Tampubolon!" sambut Dr. Kutilang dengan ceria, seolah Pak Bonar adalah selebriti yang datang untuk konsultasi. "Kasus Anda sungguh *fascinating*! Osilasi laringofaringeal Anda, atau bahasa awamnya menguap, tampaknya memicu pelepasan neurotransmiter langka yang secara temporer mengaktifkan jalur motorik serebelar yang biasanya hanya aktif pada atlet senam ritmik profesional dan tupai terbang yang sedang jatuh cinta! Saya menyebutnya Sindrom Bonar-Kutilang Tipe Gamma!"
+
+Pak Bonar hanya bisa melongo. "Jadi... saya tidak gila?"
+
+"Gila? Tentu saja tidak! Anda hanya... secara biomekanik unik!" Dr. Kutilang menepuk pundak Pak Bonar dengan simpatik. "Perawatan standarnya melibatkan terapi desensitisasi auditori dengan rekaman suara orang menguap selama delapan jam sehari, diet ketat berbasis lumut kerak Islandia, dan mengenakan rompi pemberat yang diisi pasir pantai selatan."
+
+Pak Bonar meninggalkan klinik Dr. Kutilang dengan perasaan lebih bingung daripada sebelumnya, membawa brosur tentang manfaat lumut kerak dan resep untuk rompi pemberat yang harus dipesan khusus di toko alat selam. Ia memutuskan untuk mencoba menahan kantuknya dengan cara lama: lebih banyak kopi dan permen jahe Cap Tapir Terbang.
+
+Namun, alam semesta rupanya belum selesai mempermainkannya. Suatu sore, saat sedang mengantre di supermarket untuk membeli stok kopi instan, rasa kantuk menyerangnya lagi. Ia mencoba menahannya, menggigit bibirnya, tetapi sebuah kuapan kecil berhasil lolos. Seketika, ia melakukan lompatan jungkir balik melewati troli belanja di depannya, mendarat dengan anggun di depan kasir yang ternganga, sambil tanpa sengaja menendang tumpukan kaleng sarden promosi.
+
+Di tengah kekacauan kaleng sarden yang menggelinding, seorang pria kurus dengan kumis melintang tipis dan mata berbinar penuh perhitungan mendekatinya. Pria itu mengenakan jaket beludru merah pudar yang terlalu mencolok untuk sebuah supermarket.
+
+"Luar biasa! Fenomenal! Sebuah bakat alami!" seru pria itu, tangannya menjabat tangan Pak Bonar dengan antusias. "Nama saya Renggo Jangkrik, mantan impresario sirkus 'Gemerlap Nusantara', sekarang pemilik 'Laundromat Jangkrik Boss' – cuci bersih, harga bersaing! Tapi saya melihat potensi besar dalam diri Anda, Tuan...?"
+
+"Tampubolon. Bonar Tampubolon," jawab Pak Bonar, masih berusaha mengendalikan napasnya dan mengabaikan tatapan aneh dari pengunjung supermarket lain.
+
+"Tuan Tampubolon! Dengan sedikit polesan, sedikit kostum berkilau, Anda bisa menjadi bintang! 'Bonar Si Akuntan Akrobatik'! Bayangkan! Kita bisa mulai dari pentas di acara sunatan massal, lalu naik ke panggung hajatan tingkat kabupaten! Rezeki nomplok, Tuan!" Renggo Jangkrik mengeluarkan kartu nama yang sedikit lecek dari sakunya. Di kartu itu tertulis: "Renggo Jangkrik - Visioner Hiburan & Ahli Noda Pakaian".
+
+Pak Bonar menatap kartu nama itu dengan ngeri. "Maaf, Pak Renggo, tapi saya ini akuntan. Saya tidak tertarik menjadi... akuntan akrobatik."
+
+"Tapi ini takdir, Tuan! Sebuah panggilan jiwa!" desak Renggo, matanya berkilat-kilat. "Pikirkan lagi! Hubungi saya jika Anda berubah pikiran!"
+
+Pak Bonar buru-buru membayar kopinya dan melarikan diri dari supermarket, meninggalkan Renggo Jangkrik yang menatap kepergiannya dengan pandangan seorang pemburu yang baru saja melihat mangsa langka lolos.
+
+## Bunga Ngantuk Abadi dan Permen Jahe Berbahaya
+
+Audit di DPPA-KPU terus berlanjut, dan tingkat kebosanannya semakin meningkat secara eksponensial. Pak Bonar sekarang hidup dalam ketakutan konstan akan kuapan berikutnya. Ia mencoba berbagai strategi: minum kopi super pekat yang membuatnya gemetaran tapi tetap mengantuk, menempelkan plester di mulutnya (yang hanya membuatnya terlihat konyol dan sulit berbicara), bahkan mencoba menghitung mundur dari seribu dalam bahasa Sansekerta kuno yang ia temukan di internet. Semuanya sia-sia. Setiap beberapa jam, sebuah kuapan tak terhindarkan akan muncul, diikuti oleh pertunjukan akrobatik dadakan yang membuat staf DPPA-KPU bergantian antara terkejut, terhibur, dan sedikit takut.
+
+Ironisnya, satu-satunya hal yang menarik dalam audit itu adalah penemuan pos anggaran yang aneh untuk proyek bernama "Pengembangan Bunga Ngantuk Abadi (Bunga Tidur Tropis Varietas Unggul)". Menurut dokumen, dinas pertamanan sedang mencoba mengembangkan spesies bunga baru yang mengeluarkan serbuk sari dengan efek menenangkan super kuat, dengan tujuan ditanam di taman-taman kota untuk mengurangi tingkat stres warga. Proyek ini tampak absurd dan menghabiskan dana yang tidak sedikit, tapi Pak Bonar hanya mencatatnya sebagai salah satu keanehan birokrasi lainnya, terlalu fokus pada perjuangannya sendiri melawan gravitasi yang tidak kooperatif. Ia bahkan sempat mencium aroma manis samar yang aneh saat memeriksa sampel tanah dari kebun percobaan dinas, tapi ia mengabaikannya, mengira itu hanya bau pupuk jenis baru.
+
+Sementara itu, Renggo Jangkrik tidak menyerah. Ia mulai muncul di tempat-tempat yang tidak terduga: di luar kantor Pak Bonar, di kantin tempat Pak Bonar makan siang, bahkan pernah menyamar sebagai petugas sensus penduduk untuk bisa berbicara dengannya. Setiap kali, ia menyodorkan proposal bisnis baru yang semakin aneh, lengkap dengan desain kostum yang melibatkan banyak payet dan topi tinggi. Pak Bonar selalu menolaknya dengan tegas, meskipun penolakan itu terkadang harus dilakukan sambil tergantung terbalik dari langit-langit setelah menguap saat melihat brosur Renggo.
+
+Hari presentasi final audit pun tiba. Seluruh nasib Pak Bonar – dan kemungkinan nasib firma "Teliti Sampai Koma" – bergantung pada kemampuannya untuk tetap terjaga dan tidak melakukan gerakan senam lantai di depan Ibu Seruni Gundala yang terkenal tidak punya selera humor. Ruangan rapat terasa lebih pengap dari biasanya. Pak Tejo Ngantukan, yang bertugas mengoperasikan proyektor, sudah tertidur pulas di kursinya bahkan sebelum presentasi dimulai. Ibu Seruni duduk tegak di ujung meja, tatapannya setajam silet, mengamati setiap gerakan Pak Bonar. Di sudut ruangan, hampir tersembunyi di balik tanaman hias plastik yang berdebu, Pak Bonar bisa melihat kilatan jaket beludru merah Renggo Jangkrik.
+
+Pak Bonar memulai presentasinya. Suaranya sedikit bergetar. Ia menjelaskan temuan audit dengan hati-hati, berusaha keras untuk tidak melihat grafik batang alokasi dana pemeliharaan air mancur yang sangat monoton. Tapi kombinasi antara udara pengap, keheningan yang tegang, dan tatapan menusuk Ibu Seruni mulai memberikan efek. Kelopak matanya terasa berat seperti karung beras. Sebuah kuapan raksasa mulai mengancam.
+
+Panik, Pak Bonar merogoh saku kirinya, mencari penyelamatnya. Tangannya gemetar saat mengeluarkan sebutir permen jahe Cap Tapir Terbang. Dengan gerakan putus asa, ia memasukkannya ke dalam mulut. Rasa jahe yang kuat dan aroma kapur barus yang familiar menyebar. Ia berharap ini akan cukup.
+
+Namun, ia tidak tahu satu hal krusial. Permen jahe Cap Tapir Terbang, karena proses pembuatannya yang melibatkan fermentasi akar jahe gajah dengan ekstrak kulit durian montong (resep rahasia almarhumah tantenya), memiliki komposisi kimia unik. Komposisi ini, ketika bertemu dengan serbuk sari konsentrasi tinggi dari Bunga Ngantuk Abadi yang tanpa sengaja terbawa angin dari kebun percobaan DPPA-KPU dan masuk melalui ventilasi ruangan rapat yang buruk, tidak menahan kantuk. Sebaliknya, ia bertindak sebagai katalisator super, sebuah pemicu ledakan energi kinetik laringofaringeal.
+
+Kuapan yang akhirnya lolos dari mulut Pak Bonar bukan sekadar kuapan biasa. Itu adalah kuapan kosmik, kuapan yang mengguncang fondasi ruang dan waktu (setidaknya di dalam ruangan rapat itu). Detik berikutnya, Pak Bonar melesat dari balik podium seperti roket. Ia melakukan serangkaian salto, putaran ganda, lompatan gaya gunting, dan gerakan-gerakan lain yang bahkan tidak memiliki nama dalam kamus senam. Ia melayang di udara, memantul dari dinding, berputar di sekitar lampu gantung, nyaris tidak menyentuh kepala staf yang ternganga. Gerakannya bukan lagi kikuk dan tak terkendali, melainkan presisi, anggun, dan menakjubkan secara absurd.
+
+Puncaknya adalah ketika ia melakukan pendaratan akhir yang mustahil: dengan keseimbangan sempurna, ia mendarat dengan satu ujung jari kaki di puncak tumpukan laporan audit setebal satu meter di depan Ibu Seruni Gundala, tanpa menggeser selembar kertas pun. Ia membeku dalam pose itu, seperti patung penari balet yang sangat kebingungan, napasnya terengah-engah.
+
+## Kesimpulan Yang Tidak Terduga
+
+Ruangan itu sunyi senyap. Bahkan dengkuran Pak Tejo pun berhenti sejenak. Renggo Jangkrik di sudut ruangan tampak hampir pingsan karena kegembiraan. Pak Bonar menutup matanya, menunggu teriakan kemarahan Ibu Seruni, pemecatan, atau mungkin penangkapan oleh petugas keamanan karena mengganggu ketertiban umum dengan cara yang sangat aneh.
+
+Perlahan, Ibu Seruni Gundala mulai bertepuk tangan. Pelan pada awalnya, lalu semakin keras. Beberapa staf lain, masih dalam keadaan syok, ikut bertepuk tangan dengan ragu.
+
+"Luar biasa, Pak Tampubolon," kata Ibu Seruni, suaranya datar seperti biasa, tapi ada kilatan aneh di matanya yang sulit diartikan. Mungkin kekaguman, mungkin kebingungan total. "Sungguh demonstrasi fokus dan kontrol diri yang mengagumkan di bawah tekanan. Kemampuan Anda untuk mempertahankan presisi bahkan saat... bermanuver... sungguh menunjukkan dedikasi pada detail. Audit ini... saya anggap berhasil dengan pujian."
+
+Pak Bonar hampir terjatuh dari tumpukan laporan karena terkejut. Berhasil? Karena dia baru saja melakukan pertunjukan sirkus dadakan? Logika birokrasi ternyata lebih absurd dari yang pernah ia bayangkan.
+
+Saat itulah pintu ruangan terbuka dan Dr. Esmeralda Kutilang menyerbu masuk, membawa setumpuk grafik dan diagram. "Ah, saya terlambat! Tapi saya sudah memprediksi ini! Analisis vektor propulsi laringofaringeal saya menunjukkan potensi manuver multi-axis! Ini semua ada di data resonansi serebelar Tipe Gamma!" serunya, sama sekali tidak menyadari konteks sebenarnya.
+
+Renggo Jangkrik segera mendekati Pak Bonar yang baru saja turun dari tumpukan laporan dengan kaki gemetar. "Tuan Bonar! Ini dia! Momen kita! Kontrak sudah siap! Tur dunia menanti!"
+
+Tapi Pak Bonar, yang kini memahami (atau setidaknya mulai menerima) absurditas kondisinya dan dunia di sekitarnya, hanya menggelengkan kepala. "Terima kasih, Pak Renggo. Tapi saya tetap seorang akuntan." Ia menatap sisa permen jahe Cap Tapir Terbang di tangannya, lalu ke arah jendela di mana ia bisa melihat samar-samar kebun percobaan DPPA-KPU di kejauhan. Ia akhirnya mengerti.
+
+Hidup Pak Bonar tidak kembali normal seperti semula. Sindrom Bonar-Kutilang Tipe Gamma tidak hilang, tapi ia belajar bahwa pemicunya adalah kombinasi spesifik antara permen jahe kesayangannya dan serbuk sari Bunga Ngantuk Abadi. Ia tidak lagi membawa permen itu sembarangan. Ia menjadi ahli dadakan dalam membaca arah angin dan laporan indeks polen sebelum meninggalkan rumah. Audit DPPA-KPU selesai dengan sukses yang membingungkan. Ia kembali ke firma "Teliti Sampai Koma", di mana ia disambut sebagai pahlawan yang entah bagaimana berhasil menaklukkan birokrasi paling absurd di kota.
+
+Terkadang, saat angin bertiup dari arah yang salah saat ia berjalan di dekat taman kota tertentu, atau jika ia lupa dan secara refleks hampir menguap setelah makan siang yang terlalu berat, ia masih merasakan sentakan energi kinetik itu. Tapi sekarang ia bisa mengendalikannya sedikit lebih baik, mengubah salto belakang penuh menjadi sekadar lompatan kecil yang canggung atau putaran setengah hati yang bisa disamarkan sebagai upaya menghindari genangan air. Hidupnya mungkin tidak lagi sepenuhnya teratur, tapi setidaknya, ia tidak lagi terbang tanpa sadar. Kecuali, tentu saja, jika ia benar-benar, *benar-benar* mengantuk dan kebetulan ada permen jahe Cap Tapir Terbang di dekat taman yang salah.
+
+---
+**Illustration:** "An utterly ordinary, middle-aged Indonesian accountant in boring khaki pants and glasses (Pak Bonar) is captured mid-air performing a complex, Cirque du Soleil-esque backflip over a chaotic meeting room table covered in scattered audit papers. Below him, several extremely bored-looking office workers in drab uniforms watch with mild surprise, except for one stern-looking woman (Ibu Seruni) at the head of the table who is starting to applaud slowly with a deadpan expression. In the background, a shady-looking man in a faded red velvet jacket (Renggo Jangkrik) peeks from behind a dusty plastic plant, eyes wide with manic glee. The overall style is absurd, slightly surreal, with a touch of mundane office comedy."

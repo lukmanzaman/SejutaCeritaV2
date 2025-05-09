@@ -1,0 +1,60 @@
+# Perang Suci Simbal dan Kesunyian
+
+Kenjiro Tanaka-Tanaka bukanlah samurai biasa. Tentu, ia menguasai seni pedang, kaligrafi kuas terbang, dan mampu membelah lalat di udara dengan sumpit sambil mengutip haiku tentang kesia-siaan eksistensi (meskipun ia akan menyangkal bagian eksistensi itu karena terdengar terlalu... lembek). Namun, medan perang terbarunya bukanlah padang rumput berdarah atau istana yang terkepung, melainkan sebuah drum set merek "Guntur Menggelegar" seri pemula yang ia beli cicilan tiga kali dari toko alat musik bekas di ujung gang senggol.
+
+Bagi Kenjiro, drum bukan sekadar instrumen penghasil kebisingan ritmis. Oh, tidak. Itu adalah *dojo* pribadi, sebuah mandala sonik di mana disiplin, presisi, dan kehormatan diuji hingga batas tertinggi. Stik drum adalah *bokken*, simbal adalah perisai refleksi jiwa, dan pedal bass drum adalah ujian ketahanan *hara* (pusat energi spiritual, bukan sakit perut karena kebanyakan makan sambal). Setiap pukulan harus tepat, setiap ketukan adalah manifestasi dari *Bushido*, jalan sang ksatria.
+
+Masalahnya, jalan sang ksatria drum ini ternyata lebih licin dari belut yang dilumuri oli bekas. Gurunya, Pak Tukiman Bebekson, seorang pria uzur dengan koleksi topi fedora yang mencurigakan banyaknya dan keyakinan teguh bahwa bebek adalah arsitek rahasia Piramida Giza, memiliki pandangan yang, menurut Kenjiro, sangat tidak terhormat tentang seni perkusi.
+
+"Rileks, Nak Kenjiro," Pak Tukiman pernah berkata, sambil menyesap kopi luwak dari cangkir bergambar bebek memakai mahkota. "Drum itu bukan soal memukul tepat di garis. Itu soal menari *di sekitar* garis. Rasakan *groove*-nya, biarkan ritme mengalir seperti... seperti saus kacang pada gado-gado yang sempurna."
+
+Kenjiro mengerutkan kening, cengkeramannya pada stik drum mengencang. "Guru Tukiman-Sensei," ia memulai dengan nada formal yang bisa membekukan lahar, "Ketidaktepatan adalah awal dari kekacauan. 'Mengalir' adalah kata lain untuk 'malas'. Samurai sejati tidak 'mengalir', ia *menebas* waktu menjadi segmen-segmen presisi absolut!" Di sebelahnya, sebuah metronom digital berkedip dengan setia, bagaikan suar di tengah lautan kekacauan sonik yang diusulkan Pak Tukiman.
+
+Narator ini, perlu diakui, sedikit bersimpati pada Kenjiro. Bagaimana mungkin seorang ksatria yang hidup dan mati demi keteraturan diharapkan untuk 'merasakan alur'? Itu seperti meminta gunung berapi untuk bermain petak umpet. Tentu saja Pak Tukiman, dengan obsesi unggas airnya yang aneh, tidak akan mengerti kedalaman filosofis di balik setiap pukulan *snare* Kenjiro.
+
+Oh, dan ada satu detail kecil tentang drum set Kenjiro. Simbal *crash* kanannya bukan simbal biasa. Itu adalah pusaka keluarga Tanaka-Tanaka (nama ganda itu, menurut catatan sipil yang sedikit basah karena tumpahan teh saat pencatatan, adalah takdir yang tak terhindarkan). Ditempa oleh buyutnya, seorang samurai legendaris yang juga memiliki hobi sampingan sebagai pandai besi amatir spesialis alat dapur dan senjata aneh, simbal itu terbuat dari logam meteorit yang jatuh di kebun belakang rumah mereka pada suatu Selasa Kliwon. Warnanya agak keunguan dan mengeluarkan dengung samar bahkan saat tidak dipukul, seperti kulkas tua yang merenungkan masa lalunya. Kenjiro merawatnya dengan khidmat, mengelapnya setiap pagi dengan kain sutra khusus yang direndam air mata penyesalan musuh-musuhnya (atau mungkin hanya air biasa, narator agak lupa detailnya).
+
+## Duel di Kelurahan Mekar Jaya Asri Bersatu Padu
+
+Kabar tentang "Festival Gebug Harmoni Tahunan Kelurahan Mekar Jaya Asri Bersatu Padu" sampai ke telinga Kenjiro melalui selebaran yang tertempel di tiang listrik, tepat di bawah iklan sedot WC dan seminar motivasi "Menjadi Kaya Raya dengan Ternak Jangkrik". Awalnya ia acuh tak acuh – festival kelurahan terdengar kurang memiliki martabat yang sesuai dengan jalan drum samurai. Namun, satu nama dalam daftar peserta membuatnya menegakkan punggung: Siluman Bayangan Bunyi.
+
+Siluman Bayangan Bunyi adalah legenda urban di kalangan drummer lokal. Seorang ninja perkusi yang konon bisa memainkan *fill* drum secepat kilat sambil menghilang dalam kepulan asap beraroma melati. Drum set-nya dikatakan muncul dan lenyap sesuka hati, seringkali di tengah-tengah solo yang membingungkan penonton dan teknisi suara. Tidak ada yang pernah melihat wajahnya di balik topeng hitam dan kacamata las yang selalu dikenakannya.
+
+"Seorang pengecut yang bersembunyi di balik trik murahan," gumam Kenjiro, matanya menyipit. "Kehormatan sejati terletak pada presisi yang terlihat, bukan ilusi yang memperdaya." Tantangan ini membakar semangat samurainya. Ia akan menghadapi ninja ini, bukan dengan pedang, tetapi dengan *paradiddle* yang dieksekusi sempurna. Ia akan menunjukkan bahwa keteraturan dan disiplin adalah kekuatan tertinggi, bahkan melawan asap dan cermin (atau apa pun yang digunakan ninja itu).
+
+Persiapannya menjadi semakin intens. Ia berlatih enam belas jam sehari, hanya berhenti untuk minum teh hijau dan melakukan meditasi menatap simbal meteoritnya. Pak Tukiman mencoba memberinya nasihat lagi. "Nak Kenjiro, lawanmu itu seperti angin. Kau tidak bisa menebas angin. Kau harus menari bersamanya. Atau, coba dengarkan bisikan karet ban dalam bekas di malam hari, kadang mereka memberi petunjuk ritme kosmik."
+
+Kenjiro hanya mengangguk sopan, dalam hati memutuskan bahwa nasihat Pak Tukiman lebih membingungkan daripada instruksi perakitan furnitur Swedia tanpa gambar. Ia justru fokus menyempurnakan *kata* drumnya, serangkaian pola pukulan yang ia rancang berdasarkan gerakan pedang kuno. Ia bahkan mulai memakai *obi* (ikat pinggang kimono) sutra berwarna nila warisan kakek buyut pandai besinya saat berlatih, merasa itu membantunya menyalurkan energi leluhur ke ujung stik drumnya. Obi itu terasa agak berat di salah satu ujungnya, tapi Kenjiro menganggapnya sebagai bagian dari latihan beban spiritual.
+
+Narator merasa perlu menekankan betapa mulianya dedikasi Kenjiro ini. Sementara ninja pengecut itu mungkin berlatih trik sulap murahan, Kenjiro mengasah jiwa dan raganya demi seni perkusi yang murni dan terhormat. Jelas siapa pahlawan sejati dalam kisah ini.
+
+## Gebugan Terakhir dan Konspirasi Unggas
+
+Festival Gebug Harmoni diadakan di lapangan voli kelurahan yang disulap menjadi panggung konser dadakan. Dekorasi terdiri dari balon-balon yang sudah agak kempis, spanduk sponsor dari toko material lokal ("Pasir Berkualitas, Bangunan Solid!"), dan sebuah patung gabus berbentuk snare drum raksasa yang miring karena salah pasang. Penontonnya adalah campuran warga kelurahan yang antusias, beberapa anak punk yang nyasar, dan sekelompok bebek mencurigakan yang berkumpul di dekat gerobak siomay.
+
+Siluman Bayangan Bunyi tampil sebelum Kenjiro. Penampilannya persis seperti yang digambarkan: asap mengepul, drum set muncul dan menghilang, stik drum melayang di udara memainkan ritme poliritmik kompleks yang membuat rahang penonton jatuh (dan beberapa gigi palsu ikut lepas). Tepuk tangan membahana saat ia membungkuk dalam diam dan menghilang dalam kepulan asap terakhir.
+
+Kemudian, giliran Kenjiro. Ia berjalan ke panggung dengan langkah mantap dan penuh perhitungan. Ia duduk di belakang drum set Guntur Menggelegarnya, mengatur posisi simbal meteoritnya dengan presisi milimeter. Metronom digitalnya mulai berkedip dalam keheningan yang tegang. Penonton menahan napas. Bahkan bebek-bebek di dekat gerobak siomay tampak berhenti berkuak.
+
+Kenjiro memulai. Pukulannya bersih, tajam, dan tanpa cela. Setiap ketukan jatuh tepat di tempatnya, membentuk pola ritmis yang kompleks namun terstruktur sempurna. Ini bukan sekadar bermain drum; ini adalah arsitektur sonik, sebuah monumen bagi keteraturan. Penonton terpukau oleh presisi yang hampir tidak manusiawi.
+
+Namun, di tengah-tengah *fill* drum yang paling rumit, sesuatu yang aneh terjadi. Saat Kenjiro memukul simbal meteoritnya dengan kekuatan penuh sebagai puncak dari *kata* drumnya, simbal itu tidak hanya berbunyi "crash". Ia mengeluarkan dengungan panjang bernada tinggi yang aneh, beresonansi ke seluruh lapangan.
+
+Dan tiba-tiba... kepulan asap terakhir Siluman Bayangan Bunyi, yang masih menggantung malas di sudut panggung, tersedot kembali ke arah ninja itu seolah ditarik magnet. Topeng ninja itu terbatuk, lalu bersin dengan keras. "HATCHIII!" Suara bersin itu terdengar sangat tidak ninja. Kacamata lasnya melorot, memperlihatkan mata seorang remaja canggung yang tampak sangat terkejut. Drum set-nya, yang tadinya setengah menghilang, kembali utuh dengan bunyi 'plop' yang antiklimaks.
+
+Ternyata, asap ninja itu dihasilkan oleh mesin asap mini yang disembunyikan di balik drum, dan resonansi aneh dari simbal meteorit Kenjiro (detail kecil yang penting!) mengganggu frekuensi mesin asap murahan tersebut. Siluman Bayangan Bunyi hanyalah seorang remaja bernama Agus Purnomo yang menggunakan gimmick ninja untuk menutupi rasa malunya tampil di depan umum.
+
+Penonton terdiam sesaat, lalu tawa pecah. Agus Purnomo alias Siluman Bayangan Bunyi menjadi merah padam dan buru-buru kabur dari panggung, tersandung kabel mikrofon dalam prosesnya.
+
+Kenjiro tertegun. Ia... menang? Tapi bukan karena presisinya. Bukan karena *Bushido* drumnya. Ia menang karena simbal anehnya membuat ninja palsu itu bersin. Ini terasa... tidak terhormat.
+
+Saat Kenjiro masih memproses kejadian itu, tiba-tiba Pak Tukiman Bebekson melompat ke atas panggung, merebut mikrofon dari MC yang kebingungan. "Saudara-saudara!" serunya dengan suara bergetar. "Ini semua pengalihan! Jangan tertipu oleh duel drum ini! Lihat bebek-bebek itu!" Ia menunjuk ke arah gerobak siomay, di mana bebek-bebek tadi kini tampak memakai topi kertas kecil dan memegang papan skor mini. "Mereka adalah juri sebenarnya! Mereka telah mengendalikan festival ini dari balik layar! Konspirasi unggas ini nyata!"
+
+Sebelum Pak Tukiman bisa melanjutkan tentang dugaan keterlibatan platipus, dua petugas keamanan kelurahan yang tampak lelah menyeretnya turun dari panggung. Festival berakhir dalam kebingungan massal. Tidak ada pemenang yang diumumkan secara resmi, meskipun beberapa warga bersikeras bahwa bebek-bebek memberi skor tertinggi pada penampilan Kenjiro sebelum mereka diseret pergi.
+
+Kenjiro pulang dengan perasaan campur aduk. Ia memandang *obi* sutra nilanya. Ujung yang terasa berat itu... ia membukanya. Ternyata isinya bukan batu pemberat spiritual, melainkan sebuah remot kontrol universal yang sangat usang dengan tulisan "Properti Pak Tukiman - JANGAN SENTUH!". Ia tidak ingat kapan atau bagaimana remot itu bisa ada di sana. Mungkin Pak Tukiman menyelipkannya saat ia tidak melihat?
+
+Malam itu, Kenjiro Tanaka-Tanaka duduk bermeditasi di depan drum setnya. Ia masih percaya pada presisi, tapi mungkin... mungkin ada sedikit ruang untuk ketidakterdugaan dalam jalan sang ksatria drum. Atau mungkin ia hanya perlu memastikan remot kontrol Pak Tukiman tidak berakhir di ikat pinggangnya lagi. Narator ini, sejujurnya, juga sedikit bingung. Tapi satu hal yang pasti, simbal meteorit itu jelas bukan barang biasa. Dan mungkin, hanya mungkin, Pak Tukiman benar soal bebek. Siapa tahu? Dunia memang tempat yang aneh.
+
+---
+**Illustration:** "An intense Japanese samurai in full traditional armor, named Kenjiro Tanaka-Tanaka, is sitting rigidly behind a cheap beginner's drum set on a makeshift stage in a chaotic neighborhood festival setting. He's hitting a peculiar, slightly glowing purple cymbal with fierce precision. In the corner of the stage, a ninja drummer (teenager Agus Purnomo) is mid-sneeze, his mask askew, revealing a panicked teenage face, surrounded by malfunctioning smoke effects. In the background, an eccentric old man (Pak Tukiman Bebekson) wearing multiple fedoras is being dragged offstage by security guards while pointing accusingly at a group of ducks near a food cart, the ducks are wearing tiny paper hats and holding miniature scorecards. The overall style is absurdist, humorous, slightly cartoonish but detailed."

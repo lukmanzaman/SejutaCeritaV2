@@ -1,0 +1,60 @@
+# Saga Teh Hangat Kuku dan Armada Kardus
+
+Udara di Muara Rintik memiliki konsistensi unik, semacam perpaduan antara kesedihan gerimis abadi dan optimisme samar dari pedagang ikan asin yang terlalu banyak minum kopi pagi. Kota pesisir ini, yang namanya secara harfiah berarti "Muara Gerimis", terkenal bukan karena pantainya yang berbatu atau industri kerupuk udangnya yang meragukan, tetapi karena acara tahunannya: Festival Pengantaran Harapan. Sebuah nama yang agung untuk kegiatan yang, jika diteliti lebih dekat, melibatkan pengiriman secangkir teh hangat kuku melintasi teluk yang berombak menuju mercusuar Pak Kemed yang pemurung menggunakan armada kendaraan air yang lebih cocok disebut "sampah terapung yang ambisius".
+
+Ketua panitia, sekaligus sumber utama antusiasme yang seringkali salah alamat di kota itu, adalah Pak Sobirin. Seorang pria dengan kumis yang tampaknya memiliki kehendak sendiri dan kecenderungan untuk menggunakan kata-kata seperti "sinergi" dan "paradigma" dalam percakapan tentang cuaca. Baginya, festival ini bukan sekadar tradisi; itu adalah "manifestasi kuantum dari kohesi komunal", sebuah frase yang ia ucapkan dengan bangga meskipun tidak ada seorang pun, termasuk dirinya sendiri, yang benar-benar mengerti artinya. Tujuan mulia tahun ini, seperti tahun-tahun sebelumnya, adalah memastikan Pak Kemed di mercusuar menerima tehnya tepat pada pukul 15:07, saat biskuit jahe favoritnya mencapai tingkat kerenyahan optimal sebelum berubah menjadi bubur lembek. Nasib moral seluruh Muara Rintik, menurut selebaran festival yang dicetak miring di atas kertas daur ulang yang basah, bergantung pada keberhasilan misi ini.
+
+Armada yang berkumpul di tepi pantai pagi itu adalah pemandangan yang akan membuat insinyur kelautan mana pun menangis tersedu-sedu atau tertawa histeris. Ada rakit yang terbuat dari gabungan ban dalam bekas dan papan reklame partai politik yang sudah pudar. Ada yang dirangkai dari botol plastik kosong yang diikat dengan jaring ikan compang-camping. Dan kemudian, ada kreasi-kreasi unggulan dari para peserta utama.
+
+## Persiapan yang Meragukan
+
+Jeng Wati, seorang pustakawan paruh waktu yang skeptisismenya terhadap dunia hanya dilampaui oleh koleksi syal rajutannya yang luar biasa banyak, berdiri di samping "Bahtera Direktori"-nya. Rakit ini, sesuai namanya, sebagian besar terdiri dari tumpukan buku telepon lama yang diikat menjadi satu dengan tali rafia berwarna cerah. "Secara teori," gumamnya kepada seekor kepiting yang kebetulan lewat, "kertas menyerap air. Jadi ini seharusnya menjadi kapal selam, bukan rakit. Tapi Pak Sobirin bilang 'optimisme mengalahkan hidrodinamika'. Aku curiga optimisme Pak Sobirin tidak pernah mengikuti kelas fisika." Harapannya pada festival ini sederhana: agar cepat selesai dan dia bisa kembali ke novel misteri Skandinavia-nya. Keikutsertaannya adalah hasil dari peraturan daerah yang sangat spesifik dan rumit yang melibatkan denda keterlambatan pengembalian buku perpustakaan dan partisipasi wajib dalam acara kemasyarakatan.
+
+Tak jauh darinya, Didu, seorang pemuda kurus dengan kacamata tebal dan noda oli permanen di kemejanya, sedang melakukan penyesuaian terakhir pada "Pendorong Turbulen V.2". Rakitnya adalah platform kayu lapis reyot yang dilengkapi dengan sangkar besar berisi setengah lusin hamster yang tampak gugup, masing-masing berlari di roda kecil yang terhubung melalui serangkaian katrol dan karet gelang ke sepasang dayung mini. "Prinsipnya sederhana," jelas Didu kepada siapa saja yang mau mendengarkan (yang saat itu hanyalah seekor burung camar yang tampak bosan), "Energi kinetik hamster diubah menjadi daya dorong rotasi. Saya sudah menghitung rasio konversi torsi terhadap asupan biji bunga matahari." Harapannya adalah teknologi hamster-hidronya akan merevolusi transportasi pesisir jarak pendek, atau setidaknya membuatnya sampai ke seberang teluk tanpa tenggelam terlalu cepat.
+
+Sementara itu, Pak Sobirin, dengan senyum lebar yang tampak sedikit tegang di ujungnya, sedang memeriksa rakit komandonya sendiri – sebuah struktur megah yang terbuat dari kotak-kotak kardus bekas lemari es, disatukan dengan selotip cokelat dan sejumlah besar lem putih yang ia sebut sebagai "Perekat Harapan Super". Tanpa disadari olehnya, dan mungkin oleh alam semesta itu sendiri, lem yang ia gunakan memiliki label kecil yang bertuliskan "Tidak Tahan Air. Sama Sekali." Detil ini, yang tampak sepele di tengah kemeriahan persiapan, menggantung di udara seperti bau ikan asin yang terlupakan. Pak Sobirin terus-menerus mengoleskan lebih banyak lem ke sambungan-sambungan kardus, sambil bersenandung riang.
+
+## Pelayaran Penuh Percikan
+
+Pukul 14:45, dengan seremoni yang melibatkan pemotongan pita satin basah oleh wakil walikota yang mengantuk dan pelepasan balon yang langsung tertiup kembali ke darat oleh angin laut, Festival Pengantaran Harapan secara resmi dimulai. Atau lebih tepatnya, para peserta mendorong rakit mereka yang meragukan ke dalam air keruh teluk dengan campuran antara tekad dan kepasrahan.
+
+Kekacauan segera terjadi. Rakit ban dalam mulai berputar tanpa tujuan. Rakit botol plastik tersangkut pada rumput laut. Jeng Wati mendapati Bahtera Direktorinya mulai menyerap air lebih cepat dari perkiraannya. "Sudah kubilang," keluhnya pada kepiting yang entah bagaimana berhasil menumpang di rakitnya, "Ini lebih mirip spons daripada kapal." Halaman-halaman kuning buku telepon mulai mengelupas dan mengapung di sekelilingnya seperti konfeti basah yang menyedihkan.
+
+Di sisi lain, Pendorong Turbulen V.2 milik Didu melesat maju dengan kecepatan yang mengejutkan selama sekitar tiga puluh detik, didorong oleh ledakan energi awal para hamster yang mungkin dipicu oleh kepanikan. Kemudian, salah satu karet gelang putus dengan bunyi 'plink' yang menyedihkan, menyebabkan satu dayung berhenti total sementara yang lain terus berputar liar, membuat rakit berputar seperti gasing mabuk. "Variabel tak terduga!" teriak Didu, mencoba menenangkan hamsternya yang sekarang mencicit panik. "Mungkin aku seharusnya memperhitungkan faktor kebosanan hamster!"
+
+Dari rakit komandonya, Pak Sobirin mengamati armadanya dengan bangga melalui teropong mainan. "Luar biasa! Semangat juang yang membara!" serunya pada angin. "Lihatlah sinergi antara manusia dan elemen! Perhatikan paradigma baru transportasi pesisir sedang terbentuk!" Dia sama sekali tidak menyadari bahwa Perekat Harapan Supernya mulai menyerah pada serangan air garam yang tanpa henti. Sudut-sudut kotak kardusnya mulai melunak dan melorot.
+
+Di mercusuar, Pak Kemed mengamati tontonan itu melalui jendela menaranya yang berembun. Dia menyesap teh panasnya sendiri, yang dibuatnya tepat pukul 15:00 tanpa bantuan festival apa pun. "Setiap tahun sama saja," gumamnya pada lampu mercusuar yang besar dan diam. "Kenapa mereka tidak bisa mengirimkannya lewat pos saja?" Harapannya yang terbesar saat itu adalah agar tidak ada rakit yang benar-benar berhasil mencapai dermaga kecilnya.
+
+## Fokus yang Salah Arah
+
+Perhatian semua orang, terutama Pak Sobirin, terfokus pada cangkir teh porselen yang diletakkan dengan hati-hati di atas tatakan anti-slip di rakit komando. Teh itu mulai mendingin, ancaman nyata bagi kesuksesan misi. "Cepat! Cepat!" teriak Pak Sobirin, mengabaikan suara robekan lembut yang datang dari bawah kakinya. "Demi moral Muara Rintik! Demi biskuit Pak Kemed!"
+
+Seekor pelikan besar, yang mungkin salah mengira hamster Didu sebagai camilan potensial, menukik turun. Didu berteriak. Hamster-hamster mencicit lebih keras. Jeng Wati menggunakan buku telepon edisi 1998 sebagai perisai darurat. Pelikan itu, setelah menyadari bahwa hamster berada di balik jeruji kawat, terbang menjauh dengan ekspresi jijik, tetapi manuvernya menciptakan gelombang kecil yang cukup untuk mengguncang rakit-rakit yang sudah rapuh.
+
+Dan saat itulah Perekat Harapan Super akhirnya menyerah sepenuhnya. Dengan suara 'kreeek... plop' yang basah dan menyedihkan, dasar rakit komando Pak Sobirin terlepas.
+
+## Krisis Eksistensial... Oh, Tunggu, Cuma Basah
+
+Satu detik Pak Sobirin berdiri tegak, meneriakkan slogan-slogan motivasi. Detik berikutnya, dia tercebur ke air teluk yang dingin dengan ekspresi terkejut yang luar biasa di wajahnya. Kumisnya terkulai sedih. Cangkir teh porselen itu terlempar ke udara, berputar sejenak, sebelum mendarat terbalik di kepala Pak Sobirin, menumpahkan teh hangat kuku yang berharga ke sekujur tubuhnya.
+
+Fokus festival langsung bergeser. Teh itu kini tidak relevan. Biskuit Pak Kemed terlupakan. Misi baru, yang jauh lebih mendesak, muncul: menyelamatkan ketua panitia yang basah kuyup dan berbau teh dari perairan teluk yang tidak terlalu dalam tapi cukup memalukan.
+
+"Tolong!" serak Pak Sobirin, mencoba tetap mengapung di antara serpihan kardus basah. "Integritas struktural saya... terganggu!"
+
+## Penyelamatan yang Tidak Direncanakan
+
+Jeng Wati mendesah panjang. Skeptisismenya tidak cukup kuat untuk membiarkan pria itu tenggelam dalam tehnya sendiri (meskipun gagasan itu memiliki daya tarik puitis yang kelam). "Baiklah, baiklah," gumamnya, mulai mendayung dengan sisa buku telepon yang belum sepenuhnya hancur. "Setidaknya ini lebih menarik daripada menyortir majalah lama."
+
+Didu, dalam kepanikannya, secara tidak sengaja menyambungkan kembali karet gelangnya secara terbalik. Alih-alih mendorong maju, Pendorong Turbulen V.2 tiba-tiba melesat mundur, menyeret rakitnya menjauh dari kekacauan. Namun, secara kebetulan yang aneh, salah satu dayung mini yang berputar terbalik berhasil menyangkut ujung syal Pak Sobirin yang mengambang. Dengan tarikan yang mengejutkan, rakit Didu mulai menarik Pak Sobirin kembali ke arah pantai seperti ikan yang enggan.
+
+"Eureka terbalik!" teriak Didu, bingung tapi juga sedikit bangga. "Fungsi penarik darurat! Saya harus mencatat ini!"
+
+Dari mercusuar, Pak Kemed menurunkan teropongnya. Dia menggelengkan kepala, menghabiskan tehnya, dan menarik tirai jendelanya. Festival tahun ini, seperti tahun-tahun sebelumnya, telah berhasil menyajikan hiburan yang tidak disengaja.
+
+Kembali ke pantai, Pak Sobirin ditarik ke darat, basah kuyup, berbau teh, tetapi secara ajaib tidak terluka. Dia berdiri terhuyung-huyung, meneteskan air dan sisa-sisa optimisme. "Luar biasa!" serunya, meskipun giginya gemeretak karena kedinginan. "Festival tahun ini mencapai tingkat kolaborasi spontan yang belum pernah terjadi sebelumnya! Semangat gotong royong dalam menghadapi kesulitan ringan! Ini adalah... ini adalah..." dia mencari kata yang tepat, "...sukses besar dalam pembangunan ketahanan komunitas!"
+
+Jeng Wati hanya menatapnya, lalu berjalan pergi mencari handuk kering dan tempat yang tenang untuk merenungkan absurditas keberadaan, atau setidaknya, absurditas Muara Rintik. Didu sibuk membuat sketsa diagram untuk sistem penarik bertenaga hamster. Teh hangat kuku untuk Pak Kemed tidak pernah terkirim, tetapi entah bagaimana, di Muara Rintik, itu tidak terlalu penting. Harapan mungkin telah gagal mencapai tujuannya, tetapi setidaknya ia telah menyediakan tontonan sore yang cukup basah. Dan lem yang tidak tahan air itu? Yah, setidaknya ia telah membuktikan klaim pada labelnya dengan sangat meyakinkan.
+
+---
+**Illustration:** "A chaotic scene at the 'Hope Delivery Festival' in the perpetually drizzling coastal town of Muara Rintik. Several absurdly constructed rafts are struggling in the choppy grey water. One raft made of telephone directories (Jeng Wati's) is visibly sinking, pages floating away. Another features a cage of hamsters running in wheels connected to tiny paddles (Didu's), but the paddles are spinning erratically, pulling a soaked Pak Sobirin by his scarf towards the shore. Pak Sobirin is half-submerged amidst dissolving cardboard boxes, an overturned teacup still precariously balanced on his head. The lighthouse looms grumpily in the foggy distance. The overall style should be whimsical, slightly gloomy, and very cluttered and absurd. Detailed watercolor illustration style."

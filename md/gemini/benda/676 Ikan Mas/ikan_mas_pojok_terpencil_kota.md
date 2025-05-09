@@ -1,0 +1,76 @@
+# Riwayat Seekor Fauna Akuatik Di Persimpangan Takdir Aspal Retak
+
+Di sudut paling terlupakan kota metropolis yang berdenyut nadi oleh klakson dan janji palsu diskon akhir pekan, terhampar sebuah gang sempit bernama Gang Senggol Bacok Tapi Damai. Nama ini, konon katanya, diberikan oleh seorang pensiunan algojo yang beralih profesi menjadi penjual es lilin rasa bunga kamboja, sebagai bentuk ironi tingkat tinggi yang hanya dipahami oleh kucing-kucing liar setempat dan tukang pos yang kebetulan lewat saat gerhana bulan parsial. Gang ini bukanlah tempat yang akan Anda temukan di brosur pariwisata, kecuali brosur itu secara spesifik menargetkan para filsuf spesialisasi kebosanan atau kolektor lumut dinding urban. Di sinilah, di antara retakan aspal yang membentuk pola menyerupai peta Mongolia jika Anda cukup lama menatapnya sambil sedikit memiringkan kepala, kisah kita bermula. Pusat cerita ini bukanlah gedung pencakar langit atau monumen pahlawan tak dikenal, melainkan sebuah ember plastik retak berwarna biru pudar yang isinya lebih berharga dari sekadar air keran dan beberapa butir kerikil.
+
+## Sang Kandidat Bersisik Emas
+
+Di dalam ember retak itu, hiduplah Komet Merah Delima. Nama yang agung untuk seekor ikan mas biasa, mungkin. Tapi Komet bukanlah ikan mas biasa. Sisiknya berkilau dengan intensitas yang membuat orang bertanya-tanya apakah ia menelan lampu LED kecil saat masih burayak. Namun, keistimewaannya bukan hanya pada penampilannya. Komet Merah Delima memiliki dua kemampuan unik: pertama, ia mampu berkomunikasi secara telepatis, namun sayangnya, hanya dalam bentuk haiku lima-tujuh-lima suku kata yang selalu berkisar tentang cuaca atau harga mi instan terkini. Kedua, ia bisa mengabulkan permintaan-permintaan kecil yang sangat spesifik dan biasanya sedikit merepotkan, seperti membuat tali sepatu seseorang selalu terlepas tepat saat akan naik angkot, atau memastikan kunci motor selalu salah posisi saat dimasukkan ke lubang kunci untuk pertama kali.
+
+Pemilik dan penerjemah resmi haiku Komet adalah Pak Bronto. Seorang pria paruh baya dengan tatapan mata yang seolah telah menyaksikan terlalu banyak episode sinetron laga Indosiar dan kini mempertanyakan realitas itu sendiri. Dulu, Pak Bronto adalah juara bertahan kompetisi menjilat perangko tingkat kecamatan selama tiga tahun berturut-turut, sebuah karir cemerlang yang terpaksa ia tinggalkan karena alergi lem perangko jenis baru yang diluncurkan PT Pos Indonesia (atau mungkin ia hanya bosan). Kini, ia menghabiskan hari-harinya mengelola warung mikro yang menjual tusuk gigi bekas pakai (dengan klaim "sudah disterilkan dengan uap nasi kemarin sore") dan menerjemahkan pesan-pesan puitis dari teman akuatiknya.
+
+"Komet bilang," ujar Pak Bronto suatu sore pada Bu Parmi, tetangga sebelah yang sedang membeli tusuk gigi untuk keperluan yang tidak pernah jelas, "Langit mendung kelabu / Mi goreng diskon seribu / Dompetku menangis."
+
+Bu Parmi, seorang wanita dengan sanggul setinggi tumpeng mini dan keyakinan kuat bahwa cicak di dinding adalah agen rahasia pemerintah, hanya mengangguk-angguk. "Ah, itu pasti kode, Pak Bronto. 'Langit mendung' itu artinya ada konspirasi baru dari perusahaan penyedot debu multinasional. 'Mi goreng diskon' itu metafora untuk penurunan kualitas moral generasi muda. 'Dompet menangis' jelas referensi ke pajak reptil yang akan segera diterapkan."
+
+Pak Bronto hanya menghela napas. Menerjemahkan haiku Komet sudah cukup sulit tanpa harus menyaringnya lagi melalui filter teori konspirasi Bu Parmi. Namun, saat ini ada hal yang lebih penting. Komet Merah Delima, dengan segala keterbatasannya dalam berkomunikasi dan mengabulkan permintaan remeh-temeh, tengah mencalonkan diri sebagai Ketua Rukun Tetangga (RT) Gang Senggol Bacok Tapi Damai.
+
+## Rivalitas Berkarat dan Berlendir
+
+Kampanye Komet Merah Delima bukannya tanpa tantangan. Pesaing utamanya adalah entitas yang sama sekali tidak terduga: sebuah hidran kebakaran tua berwarna merah pudar yang berdiri dengan angkuh di ujung gang. Namanya, atau setidaknya nama yang diberikan oleh warga sekitar yang punya terlalu banyak waktu luang, adalah Hidran Murka.
+
+Hidran Murka tidak bisa berbicara, tentu saja. Ia adalah hidran kebakaran. Namun, ia memiliki caranya sendiri untuk berkomunikasi: melalui tetesan air ritmis dari katupnya yang sedikit bocor, dan sesekali, semburan air berkarat yang mendadak jika ada kucing yang mencoba mengasahnya sebagai tiang garukan. Platform kampanyenya, yang entah bagaimana dipahami dan disebarluaskan oleh Bu Parmi (yang mengklaim bisa menerjemahkan bahasa tetesan air hidran), berpusat pada tiga pilar utama: 1) Menjamin akses air bersih bagi semua (terutama dirinya sendiri), 2) Mengutuk keras keran-keran bocor sebagai pemborosan sumber daya alam yang tidak patriotik, dan 3) Mengembalikan tradisi gotong royong membersihkan selokan setiap hari Minggu pukul lima pagi (sebuah ide yang disambut dengan antusiasme setara undangan pemeriksaan pajak mendadak).
+
+"Dengar tetesannya, Pak Bronto!" seru Bu Parmi suatu pagi, menempelkan telinganya ke badan Hidran Murka yang dingin dan lembap. "Tik... tik... tok... Ces! Itu jelas sekali! Dia bilang, 'Pilih saya untuk masa depan gang yang lebih terstruktur dan tidak mudah tergenang!' Yang 'Ces!' di akhir itu penekanan pada urgensinya. Atau mungkin ada cicak lewat."
+
+Pak Bronto memandang Hidran Murka dengan curiga. "Komet barusan berpikir," katanya sambil mengernyitkan dahi, berkonsentrasi pada pesan haiku yang masuk ke kepalanya. "Air keran mengalir / Hidran merah diam saja / Tagihan membengkak."
+
+"Nah, kan!" sahut Bu Parmi. "Itu serangan personal! Komet menuduh Hidran Murka bersekongkol dengan perusahaan air minum untuk menaikkan tarif! Ini politik kotor tingkat tinggi!"
+
+Persaingan memanas. Tim sukses Komet (yang hanya terdiri dari Pak Bronto dan Adik Specta, seorang bocah berusia delapan tahun yang yakin Komet adalah duta besar alien) menempelkan poster kampanye berupa gambar Komet yang digambar tangan dengan krayon di dinding-dinding gang. Isinya sederhana: "Pilih Komet! Setidaknya dia tidak akan menyemprot Anda dengan air karat saat Anda sedang menjemur kerupuk."
+
+Tim sukses Hidran Murka (yang terdiri dari Bu Parmi dan sekawanan lalat buah yang tampaknya tertarik pada genangan air di bawah hidran) membalas dengan menyebarkan pamflet tulisan tangan yang berisi transkrip pidato tetesan air Hidran Murka (versi Bu Parmi, tentu saja), lengkap dengan analisis mendalam tentang mengapa sisik ikan mas tidak aerodinamis untuk kepemimpinan tingkat RT.
+
+## Krisis Kaus Kaki Kiri dan Filateli Tak Terduga
+
+Suatu hari, Gang Senggol Bacok Tapi Damai dilanda krisis skala mikro yang mengguncang fondasi ketenangan absurd mereka: wabah kaus kaki kiri yang hilang secara misterius. Setiap pagi, warga menemukan pasangan kaus kaki mereka hanya tersisa yang sebelah kanan. Kaus kaki kiri lenyap begitu saja, tanpa jejak, tanpa pesan tebusan. Kepanikan ringan menyebar. Orang-orang mulai berjalan dengan satu kaki bersepatu dan satu kaki hanya memakai sandal jepit.
+
+"Ini pasti ulah makhluk dimensi lain yang hanya tertarik pada serat katun sisi kiri!" pekik Bu Parmi, matanya berbinar karena teori konspirasi baru.
+
+Komet Merah Delima, merasakan keresahan kolektif ini, memutuskan untuk bertindak. Melalui Pak Bronto, ia menawarkan solusi. "Komet mengabulkan permintaan," umumkan Pak Bronto di depan kerumunan kecil warga yang cemas (dan berkaki belang). "Agar semua kaus kaki kiri yang hilang segera kembali!"
+
+Dan memang benar, keesokan paginya, semua kaus kaki kiri yang hilang muncul kembali. Namun, sesuai dengan sifat permintaan Komet yang selalu sedikit menyebalkan, semua kaus kaki itu kembali dalam keadaan basah kuyup dan berbau seperti acar timun yang sudah kedaluwarsa tiga minggu. Masalah teratasi, tapi muncul masalah baru: bagaimana mengeringkan dan menghilangkan bau puluhan kaus kaki kiri yang sangat ofensif?
+
+Hidran Murka, melihat kesempatan untuk menunjukkan kepemimpinan yang tegas, mencoba mengambil alih situasi. Dengan interpretasi Bu Parmi yang berapi-api ("Dia bilang: 'Biar saya selesaikan dengan kekuatan hidrolik murni!'"), hidran itu tiba-tiba menyemburkan air dengan tekanan sedang ke arah tumpukan kaus kaki kiri yang dijemur warga di pagar bambu. Hasilnya? Kaus kaki tidak menjadi lebih bersih atau kering, malah semakin basah dan kini dihiasi bercak-bercak karat halus. Beberapa bahkan terlempar ke atap rumah Pak RT yang lama, yang kebetulan sedang tidur siang.
+
+Di tengah kekacauan kaus kaki ini, Adik Specta terus mendekati ember Komet. Ia tidak peduli soal kaus kaki atau pemilihan RT. Baginya, Komet adalah utusan dari konstelasi Andromeda yang menyamar. Ia menggambar diagram-diagram rumit di aspal dengan kapur tulis, menampilkan gambar piring terbang, alien bermata tiga, dan simbol-simbol yang ia yakini sebagai bahasa universal. "Komet," bisiknya pada ikan mas itu, "Sampaikan pada pemimpinmu, kami siap berdamai. Kami punya banyak kerupuk udang sebagai tanda persahabatan."
+
+Komet, melalui Pak Bronto, hanya menjawab dengan haiku: "Kapur putih di jalan / Matahari bersinar terang / Ingin makan pelet."
+
+Sementara itu, Pak Bronto, yang frustrasi dengan bau acar timun dan kegagalan strategi penyemprotan Hidran Murka, tiba-tiba teringat masa lalunya yang gemilang di dunia filateli. Ia membuka kotak kayu tua di bawah tempat tidurnya, tempat ia menyimpan koleksi perangko langka yang tidak pernah ia jilat. Di sana, terselip selembar perangko edisi terbatas bergambar "Durian Runtuh Menyambut Gerhana Matahari Total 1983", perangko yang terkenal karena lemnya yang super kuat dan beraroma nangka samar. Sebuah ide gila terlintas di benaknya. Malam itu, di bawah cahaya rembulan yang mengintip malu-malu dari balik awan tipis, Pak Bronto mengendap-endap keluar. Dengan hati-hati, ia mengoleskan sedikit air pada lem super kuat perangko Durian Runtuh itu, lalu menempelkan poster kampanye Komet Merah Delima tepat di badan Hidran Murka yang dingin dan berkarat. Poster itu menempel dengan sempurna, seolah menyatu dengan logam hidran. Sebuah aksi vandalisme politik tingkat RT yang elegan.
+
+## Debat Akbar dan Hasil yang Tidak Terduga
+
+Malam debat calon Ketua RT akhirnya tiba. Acara diadakan di lapangan kecil ujung gang, diterangi oleh satu lampu bohlam 15 watt yang berayun-ayun ditiup angin malam, memberikan suasana dramatis yang tidak perlu. Kursi plastik pinjaman dari kelurahan ditata seadanya.
+
+Di satu sisi, Pak Bronto berdiri memegang ember Komet Merah Delima dengan khidmat. Di sisi lain, Bu Parmi berdiri di samping Hidran Murka, telinganya menempel erat ke katup bocornya. Warga gang berkumpul, beberapa masih memakai kaus kaki belang, menantikan adu gagasan yang (mereka harapkan) akan lebih seru dari sinetron tadi sore.
+
+Moderator debat, seorang penjual siomay keliling yang kebetulan mangkal di situ dan dibujuk dengan iming-iming siomay gratis seumur hidup (atau setidaknya sampai minggu depan), memulai acara. "Baiklah, para kandidat! Pertanyaan pertama: Apa visi Anda mengenai tekstur ideal lumut yang tumbuh di paving block gang kita?"
+
+Pak Bronto mendekatkan telinganya ke ember. Setelah hening sejenak, ia mengumumkan, "Komet berkata: Lumut hijau nan lembut / Jangan terlalu licin / Sandal jepit aman."
+
+Tepuk tangan sopan terdengar. Kemudian giliran Hidran Murka. Bu Parmi mendengarkan dengan saksama rangkaian bunyi 'tik-tok-cesss'. "Hidran Murka menjawab!" seru Bu Parmi. "Tekstur lumut harus kokoh! Berakar kuat! Sebagai simbol ketahanan komunitas kita terhadap inflasi dan serangan rayap! Yang 'cesss' tadi itu artinya dia sangat serius soal rayap!"
+
+Debat berlanjut dengan pertanyaan-pertanyaan yang sama pentingnya: implikasi spiritual dari keran yang menetes, kebijakan mengenai penempatan gerobak sampah agar tidak menghalangi feng shui gang, dan apakah suara jangkrik di malam hari termasuk polusi suara atau musik alam gratis. Komet menjawab dengan haiku-haiku puitis tentang harga cabai dan kondisi awan. Hidran Murka menjawab dengan rangkaian tetesan air yang diterjemahkan Bu Parmi menjadi pernyataan-pernyataan bombastis tentang infrastruktur perairan dan ancaman laten dari saluran pembuangan yang tersumbat. Adik Specta, bosan dengan perdebatan, mulai menggambar peta bintang di tanah menggunakan sisa kerikil.
+
+Setelah satu jam penuh argumen absurd dan interpretasi yang meragukan, pemungutan suara dilakukan. Caranya unik: warga diminta melempar kerikil ke dalam salah satu dari dua kaleng biskuit kosong yang diletakkan di depan masing-masing kandidat (ember Komet dan kaki Hidran Murka).
+
+Saat penghitungan suara dimulai, terjadi keanehan. Kaleng di depan Komet berisi 15 kerikil. Kaleng di depan Hidran Murka berisi 14 kerikil. Kelihatannya Komet menang tipis. Namun, tiba-tiba seekor kucing belang tiga yang selama ini tidur di bawah kursi moderator, melompat, menyenggol kedua kaleng hingga isinya tumpah berhamburan. Dalam kekacauan itu, kucing tersebut (yang oleh warga dipanggil "Si Bos") dengan anggun berjalan ke tengah lapangan, mengeong tiga kali dengan nada yang sangat berwibawa, lalu kembali tidur.
+
+Penjual siomay, sang moderator, tampak bingung sejenak, lalu mengangkat bahu. "Baiklah," katanya. "Karena prosedur pemungutan suara terinterupsi oleh intervensi felin yang tidak terduga, dan mengingat Si Bos tampak lebih memiliki karisma kepemimpinan daripada kedua kandidat... dengan ini saya nyatakan pemilihan RT batal demi hukum! Kita akan menggunakan Ketua RT yang lama sampai ada pemberitahuan lebih lanjut, atau sampai Si Bos bersedia mengisi formulir pendaftaran."
+
+Warga bergumam setuju. Hasil ini terasa aneh, tapi entah kenapa juga terasa pas untuk Gang Senggol Bacok Tapi Damai. Pak Bronto menghela napas, lalu menatap Komet. Ikan mas itu hanya meniupkan beberapa gelembung kecil. Mungkin sebuah haiku tentang kekecewaan, atau mungkin hanya ingin buang angin. Bu Parmi menepuk-nepuk badan Hidran Murka. "Jangan khawatir," bisiknya. "Setidaknya kita tidak kalah dari ikan. Kalah dari kucing jauh lebih terhormat dalam skema konspirasi global."
+
+Malam itu, Gang Senggol Bacok Tapi Damai kembali tenang. Kaus kaki kiri masih sedikit berbau acar, poster Komet masih menempel erat di Hidran Murka berkat lem perangko durian, dan Adik Specta masih mencoba mengirim pesan telepati ke Andromeda menggunakan senter kecil. Di dalam embernya, Komet Merah Delima mungkin sedang menyusun haiku tentang ironi demokrasi tingkat gang sempit. Atau mungkin, hanya memikirkan kapan waktu makan pelet berikutnya. Kehidupan, dalam segala keanehannya, terus berjalan di sudut terlupakan kota itu.
+
+---
+**Illustration:** "A slightly chaotic night scene in a narrow, dimly lit Indonesian alleyway (Gang Senggol Bacok Tapi Damai). In the center, a debate is happening: a middle-aged man (Pak Bronto) solemnly holds a cracked blue bucket containing a single, brightly glowing goldfish (Komet Merah Delima). Opposite him, a stout woman with a tall bun (Bu Parmi) presses her ear against a grumpy-looking, rusty red fire hydrant (Hidran Murka), interpreting its drips. Nearby, a small boy (Adik Specta) is excitedly drawing complex chalk diagrams of stars and UFOs on the cracked pavement. A single bare bulb hangs overhead, casting long, absurd shadows. A nonchalant tabby cat sleeps under a plastic chair nearby."

@@ -1,0 +1,123 @@
+# Fenomena Basah Bernilai Tinggi
+
+## Sumber Keajaiban yang Agak Lengket
+
+Agripinus Peluhpermai adalah definisi berjalan dari kata 'lembab'. Bukan lembab dalam artian metaforis yang menggambarkan kepribadiannya yang agak membosankan dan mudah ditebak – meskipun itu juga benar – tetapi secara harfiah. Agripinus berkeringat. Banyak. Sangat banyak. Cukup banyak untuk membuat perusahaan minuman isotonik mempertimbangkan mensponsorinya jika saja ia memiliki minat sedikit pun pada olahraga kompetitif, yang tentu saja tidak ia miliki. Minat utamanya berkisar pada pengarsipan dokumen di kantor Dinas Penataan Kabel Bawah Tanah Sektor Tujuh Belas, sebuah pekerjaan yang entah bagaimana berhasil membuatnya berkeringat deras meskipun melibatkan duduk diam selama delapan jam sehari di ruangan ber-AC.
+
+Kehidupan Agripinus berjalan di rel monoton yang sama selama bertahun-tahun, sebuah simfoni klip kertas, map manila, dan aroma samar jamur arsip. Sampai suatu Selasa pagi yang sangat biasa, sesuatu yang luar biasa terjadi. Atau lebih tepatnya, sesuatu yang luar biasa mulai *terkumpul* di handuk kecil yang selalu ia bawa untuk menyeka dahi dan lehernya.
+
+Saat itu ia sedang mengalami momen stres akut – mesin fotokopi kesayangannya, model tua yang rewel bernama 'Bertha', menolak untuk bekerja sama dan malah mengeluarkan suara seperti kucing tercekik yang mencoba menelan garpu. Keringat mengalir deras di pelipis Agripinus. Ketika ia menyekanya dengan handuk, ada sensasi aneh. Bukan hanya basah, tapi juga... kasar. Seperti ada pasir halus yang tersangkut di serat handuk.
+
+Dia mengabaikannya. Mungkin hanya debu dari rak arsip yang belum dibersihkan sejak era Pencerahan. Tapi fenomena itu terus berlanjut. Setiap kali dia berkeringat – saat mengejar bus yang sengaja melaju lebih cepat saat melihatnya, saat mencoba membuka toples selai kacang yang disegel oleh kekuatan jahat, atau sekadar saat memikirkan kemungkinan Bertha mogok lagi – butiran-butiran kecil itu muncul. Keras, bening, dan kadang-kadang, di bawah cahaya lampu neon kantor yang kejam, tampak berkilauan samar.
+
+Agripinus, sebagai orang yang terbiasa mengabaikan hal-hal aneh demi menjaga kewarasan minimalnya, memutuskan bahwa ini mungkin hanya jenis baru dari kristal garam keringat. Mungkin dia perlu minum lebih banyak air. Atau lebih sedikit. Atau mungkin mengganti jenis sabun mandinya. Dia menempatkan masalah ini di folder mental bertuliskan "Akan Dipikirkan Nanti (Mungkin Tidak)".
+
+Namun, alam semesta, dalam kebijaksanaannya yang tak terbatas dan seringkali sangat menyebalkan, punya rencana lain. Rencana itu melibatkan seekor anjing pudel miniatur berwarna merah muda menyala bernama Princess Fluffybutt III dan tetangga Agripinus yang paling ditakuti, Bu Prita Pengintip.
+
+## Kesaksian dari Balik Tirai Renda
+
+Bu Prita Pengintip adalah institusi tersendiri di kompleks apartemen Melati Sesak. Dia memiliki kemampuan supernatural untuk mengetahui siapa yang memesan piza semalam, siapa yang lupa membayar iuran sampah bulan lalu, dan siapa yang diam-diam memelihara iguana di kamar mandi (itu Pak Sentot di lantai tiga, kalau Anda penasaran). Sumber informasinya adalah jendela dapurnya yang strategis menghadap halaman dan tempat sampah umum, serta jaringan informan tak terlihat yang mungkin terdiri dari kucing liar dan tukang antar galon.
+
+Sore itu, Agripinus sedang melakukan ritual mingguan yang menegangkan: membuang sampah. Menegangkan karena harus melewati wilayah kekuasaan Princess Fluffybutt III, makhluk mungil yang menyimpan kebencian mendalam terhadap semua bentuk kehidupan yang lebih tinggi dari pergelangan kakinya. Seperti biasa, saat Agripinus mendekati tempat sampah dengan kantong plastik berayun hati-hati, Princess Fluffybutt III melesat keluar dari bawah semak bugenvil, menyalak dengan frekuensi yang bisa memecahkan kaca dan mungkin mengganggu satelit cuaca.
+
+Agripinus, terkejut seperti biasa, menjatuhkan kantong sampahnya (menyebabkan ledakan kecil kulit pisang dan ampas kopi) dan berlari kembali ke gedung apartemennya. Keringat, tentu saja, mengucur deras. Di jendela dapurnya, mata Bu Prita menyipit seperti elang yang melihat tikus berjaket kulit.
+
+Tapi kali ini, bukan hanya ekspresi panik Agripinus yang menarik perhatiannya. Saat Agripinus berlari melewati genangan air hujan kecil di trotoar, tetesan keringat yang jatuh dari dahinya tampak... berbeda. Mereka tidak hanya membuat riak di air. Di bawah sinar matahari sore yang mulai redup, Bu Prita bersumpah – dan dia sering bersumpah tentang hal-hal yang jauh lebih sepele – bahwa tetesan itu berkilauan. Bukan kilauan basah biasa, tapi kilauan keras, seperti pecahan kaca kecil atau... perhiasan?
+
+Malam itu, telepon di kompleks Melati Sesak berdering tanpa henti. Versi cerita Bu Prita menyebar lebih cepat dari diskon tengah malam di toko daring. "Agripinus itu, lho! Dia sekarang berkeringat berlian! Aku lihat sendiri! Sebesar kelereng! Warnanya pelangi!" Tentu saja, detailnya berubah setiap kali diceritakan ulang. Ukuran 'berlian' berkisar dari debu hingga telur angsa, warnanya dari bening hingga ungu tua berbintik emas. Kebenaran, seperti biasa dalam kasus kesaksian Bu Prita, adalah konsep yang sangat fleksibel.
+
+Awalnya, orang-orang hanya menganggapnya sebagai gosip terbaru dari Bu Prita yang imajinasinya terlalu aktif. Tapi beberapa tetangga yang penasaran mulai memperhatikan Agripinus lebih dekat. Mereka melihat handuknya yang selalu basah, kilatan aneh sesekali saat cahaya mengenainya dengan tepat, dan fakta bahwa dia tampak semakin gelisah dan berkeringat lebih banyak dari biasanya (karena sekarang dia sadar sedang diawasi).
+
+## Konfirmasi Mengejutkan di Bawah Lampu Pegadaian
+
+Agripinus, yang akhirnya mendengar desas-desus tentang dirinya sendiri (versi yang melibatkan naga dan harta karun Firaun), merasa campuran antara ngeri dan penasaran. Mungkin dia memang tidak gila. Mungkin butiran-butiran itu bukan garam biasa. Didorong oleh keputusasaan dan keinginan samar untuk membuktikan bahwa dia tidak sepenuhnya kehilangan akal sehatnya, dia melakukan sesuatu yang sangat di luar karakternya: dia mengumpulkan 'keringatnya'.
+
+Prosesnya tidak glamor. Dia menghabiskan satu malam menonton film horor murahan sambil duduk di atas baskom plastik, menyeka dirinya dengan handuk bersih secara berkala, lalu memeras handuk itu ke dalam toples selai kosong. Hasilnya adalah cairan keruh yang agak menjijikkan dengan endapan kristal kecil di dasarnya. Dengan hati berdebar, dia menyaring kristal-kristal itu, mengeringkannya dengan tisu dapur, dan menatap segenggam kecil butiran keras yang berkilauan.
+
+Mereka memang tampak seperti permata kasar. Kecil, tidak beraturan, tetapi jernih dan memantulkan cahaya dengan cara yang aneh. Apa yang harus dilakukan? Dia tidak mungkin membawanya ke toko perhiasan mewah. Mereka akan menertawakannya, atau mungkin menelepon rumah sakit jiwa. Pilihannya jatuh pada satu-satunya tempat yang mungkin menerima benda aneh tanpa banyak bertanya: Pegadaian "Untung Dikit Gak Papa" di ujung jalan.
+
+Pak Gada, pemilik pegadaian yang matanya selalu setengah terpejam seolah menilai nilai jual kembali jiwa Anda, menerima toples kecil berisi kristal Agripinus dengan skeptis. Dia mengambil satu butir dengan pinset, menyipitkan matanya di bawah lampu meja yang terang benderang, lalu mengujinya dengan alat kecil yang mengeluarkan bunyi 'bip' pelan.
+
+Mata Pak Gada tiba-tiba terbuka lebar. Dia mengambil butir lain. 'Bip'. Lagi. 'Bip'. Dia menatap Agripinus, lalu ke kristal, lalu kembali ke Agripinus dengan ekspresi campuran antara kebingungan dan ketamakan yang nyaris tak terkendali.
+
+"Ini... ini apa, Mas?" tanya Pak Gada, suaranya serak.
+"Itu... err... semacam... produk sampingan metabolisme pribadi?" jawab Agripinus, berharap terdengar ilmiah dan tidak menjijikkan.
+Pak Gada tidak peduli. Dia melakukan beberapa tes lagi, bergumam sendiri tentang indeks bias dan konduktivitas termal. Akhirnya, dia menatap Agripinus. "Saya tawar lima juta rupiah untuk semua ini."
+
+Agripinus hampir tersedak ludahnya sendiri. Lima juta? Untuk keringatnya? Dia hanya berharap mendapatkan beberapa ratus ribu untuk membuktikan dia tidak gila. "Tu-tunggu, ini serius?"
+"Serius," kata Pak Gada, matanya berkilat. "Ini... unik. Sangat unik. Komposisinya aneh, tapi kekerasannya mendekati korundum. Sebut saja... Agripinit?"
+
+Agripinus keluar dari pegadaian dengan segepok uang kertas lecek dan perasaan surealis yang luar biasa. Berita itu, tentu saja, tidak bisa dirahasiakan. Pak Gada, meskipun berusaha diam, tidak bisa menahan diri untuk tidak pamer 'temuan' barunya kepada beberapa pelanggan tetap. Dalam waktu 24 jam, cerita "Agripinus Peluhpermai dan Keringat Permatanya" menjadi berita utama di koran lokal ("Manusia Permata dari Melati Sesak!"), viral di media sosial (#KeringatSultan), dan menarik perhatian pihak-pihak yang jauh lebih aneh daripada Bu Prita.
+
+## Parade Keanehan Dimulai
+
+Dunia Agripinus yang tenang dan lembab tiba-tiba menjadi pusat perhatian. Pagi berikutnya, bel apartemennya berbunyi tanpa henti. Di depan pintunya berdiri barisan orang yang tampak seperti karakter dari novel komik yang ditulis oleh seseorang yang terlalu banyak minum kopi.
+
+Yang pertama adalah seorang pria kurus tinggi dengan kacamata tebal, jas lab putih yang agak bernoda saus tomat, dan rambut yang berdiri seolah-olah dia baru saja memasukkan jarinya ke stopkontak. "Doktor Profesor Korundum Keringatmono!" serunya dengan antusias, menjabat tangan Agripinus dengan kekuatan yang mengejutkan. "Dari Institut Riset Fenomena Aneh Tapi Menguntungkan, atau IRFAM! Kami sangat tertarik dengan... eh... sekresi epidermal Anda yang luar biasa! Kami harus meneliti Anda! Untuk sains! Dan mungkin sedikit keuntungan sampingan!"
+
+Sebelum Agripinus bisa menjawab, seorang wanita muncul dari belakang Dr. Korundum. Dia mengenakan gaun sutra ungu mencolok, perhiasan yang cukup untuk membuat toko emas kecil merasa minder, dan kacamata hitam besar meskipun hari mendung. "Nyonya Berkilau Cincinmewah," desahnya dengan suara serak berasap rokok kretek mahal. "Kolektor. Saya mendengar Anda menghasilkan... *barang* unik. Saya harus memilikinya. Semua. Saya akan mengontrak Anda. Bayangkan, kolam renang pribadi hanya untuk Anda berkeringat! Dengan air mancur kecil berbentuk Anda!"
+
+Dan seolah itu belum cukup, seorang pria gempal berseragam khaki yang tidak pas, dengan kumis melintang tebal dan map tebal di bawah lengannya, menyela. "Inspektur Jempol Basah, Dinas Keringat dan Kelembaban Kota, Divisi Fenomena Cairan Tubuh Tak Lazim," katanya dengan nada datar birokratis. "Tuan Peluhpermai, kami menerima laporan tentang produksi mineral tak berizin di properti ini. Mohon isi formulir F-17B/sub-bagian Keringat/pasal 3-alfa rangkap tujuh. Anda juga perlu mengajukan izin penambangan personal skala mikro, formulir P-99-Omega."
+
+Agripinus hanya bisa berdiri mematung, pintu apartemennya terbuka lebar, membiarkan angin sepoi-sepoi yang anehnya terasa lembab masuk. Hidupnya baru saja berubah dari monoton menjadi sirkus tiga ring dalam semalam. Dr. Korundum sudah mengeluarkan alat-alat aneh dari tasnya (termasuk sesuatu yang tampak seperti pengering rambut yang dimodifikasi dengan antena parabola kecil), Nyonya Berkilau sedang mendiskusikan warna ubin untuk 'kolam keringat' dengan asistennya melalui telepon berlian, dan Inspektur Jempol Basah mulai membacakan peraturan daerah tentang tingkat kelembaban maksimum yang diizinkan untuk sekresi pribadi di area publik.
+
+Sementara itu, tanpa sepengetahuan mereka, di tempat sampah umum di halaman bawah, Princess Fluffybutt III menggaruk-garuk telinganya dengan kesal. Sesuatu terasa aneh. Dan di bawah cakarnya, sebutir kecil debu merah muda berkilauan samar di bawah cahaya pagi.
+
+## Eksperimen Lembab dan Kecurigaan Menguap
+
+Hari-hari berikutnya bagi Agripinus adalah kabut aneh dari tes ilmiah yang meragukan, negosiasi kontrak yang absurd, dan tumpukan formulir birokrasi yang semakin tinggi. Dr. Korundum Keringatmono mengubah ruang tamu Agripinus menjadi laboratorium darurat. Dia mencoba berbagai metode untuk memaksimalkan produksi 'Agripinit': sauna portabel yang suhunya bisa melelehkan lilin dari jarak lima meter, treadmill yang dipasangi layar yang hanya menampilkan rekaman rapat dewan kota yang paling membosankan, diet paksa cabai hantu dan acar bawang putih, bahkan pemutaran maraton film-film tentang pajak penghasilan.
+
+Hasilnya beragam. Sauna membuat Agripinus hampir pingsan tetapi menghasilkan beberapa kristal berkualitas baik. Treadmill dan rapat dewan kota hanya membuatnya tertidur. Diet cabai menghasilkan keringat yang sangat pedas yang membuat mata Dr. Korundum berair saat menganalisanya, tetapi kristalnya keruh. Anehnya, menonton film dokumenter tentang sejarah pembuatan penjepit kertas menghasilkan panen terbaik sejauh ini, sebuah fakta yang membuat Dr. Korundum mencatat dengan antusias di buku catatannya: "Subjek menunjukkan respons kristalogenik positif terhadap rangsangan birokrasi tingkat rendah. Hipotesis: Monotoni memicu mineralisasi?"
+
+Sementara itu, Nyonya Berkilau Cincinmewah terus membombardir Agripinus dengan tawaran yang semakin mewah dan aneh. Kontrak eksklusif seumur hidup, patung dirinya terbuat dari mentega di lobi kantor Nyonya Berkilau, pasokan tak terbatas kaus kaki penyerap super. Dia bahkan mengirim seorang 'konsultan gaya keringat' untuk menyarankan pakaian yang akan 'menonjolkan kilau alami Anda saat basah'. Agripinus dengan sopan menolak semuanya, lebih memilih ketidaknyamanan laboratorium darurat Dr. Korundum daripada prospek menjadi air mancur pribadi.
+
+Inspektur Jempol Basah adalah kehadirannya sendiri yang konstan dan membingungkan. Setiap hari dia datang dengan formulir baru. Formulir deklarasi komposisi kimia keringat (F-17C), formulir analisis dampak lingkungan dari penambangan epidermal (L-42 Gamma), formulir pendaftaran sebagai 'Sumber Daya Mineral Berbasis Karbon Unik' (SDM-BKU-01). Setiap formulir membutuhkan lampiran, fotokopi dokumen identitas dalam rangkap lima, dan seringkali sampel fisik (yang membuat Agripinus harus berkeringat sesuai permintaan ke dalam wadah steril kecil, pengalaman yang sangat memalukan).
+
+Di tengah kekacauan ini, sesuatu yang lain terjadi. Beberapa sampel 'Agripinit' terbaik yang dikumpulkan Dr. Korundum dari sesi 'monotoni penjepit kertas' menghilang dari tabung reaksi berlabel di 'laboratorium' ruang tamu. Dr. Korundum panik. "Pencuri! Ada mata-mata industri! Mereka ingin mencuri rahasia Agripinit!" tuduhnya, menatap curiga pada semua orang, termasuk tanaman hias Agripinus.
+
+Kecurigaan langsung tertuju ke berbagai arah. Nyonya Berkilau, dengan keinginannya yang jelas untuk memonopoli Agripinit? Asisten Dr. Korundum yang tampak gugup dan selalu membawa tas ransel besar? Atau mungkin Bu Prita Pengintip, yang terlihat mengendap-endap di lorong lebih sering dari biasanya? Inspektur Jempol Basah segera menambahkan investigasi pencurian mineral ke dalam daftar tugasnya, mengeluarkan serangkaian formulir baru untuk laporan kehilangan properti berbasis sekresi (LP-KS-007). Fokus semua orang tertuju pada misteri hilangnya permata keringat ini, sebuah pengalihan perhatian yang sempurna dari gambaran yang lebih besar dan lebih basah yang mulai terbentuk.
+
+## Petunjuk Berbusa dan Anjing Berkilau
+
+Sementara para 'ahli' sibuk dengan teori konspirasi dan formulir, beberapa petunjuk aneh mulai muncul di pinggiran cerita. Pertama, kesaksian Bu Prita Pengintip menjadi semakin tidak konsisten. Awalnya dia bersikeras melihat berlian seukuran kelereng. Kemudian dia bilang warnanya biru langit. Keesokan harinya, dia mengklaim Agripinus sebenarnya menembakkan laser permata dari matanya saat dikejar Princess Fluffybutt III. Kredibilitasnya, yang sudah tipis, menguap lebih cepat dari keringat di hari yang panas. Orang-orang mulai mengabaikan ceritanya, menganggapnya hanya mencari perhatian.
+
+Kedua, Princess Fluffybutt III mulai bertingkah lebih aneh dari biasanya. Anjing itu, yang biasanya hiperaktif, tampak lesu dan terus menggaruk-garuk. Pemiliknya, Nyonya Adopsi Hewanlucu, mengeluh bahwa karpet persia kesayangannya sekarang memiliki kilauan aneh di tempat anjing itu biasa tidur. Beberapa orang bahkan bersumpah melihat kilatan merah muda kecil saat Princess Fluffybutt III mengguncangkan tubuhnya setelah bermain di genangan air. Tapi siapa yang akan percaya anjing bisa berkeringat permata? Itu terlalu absurd, bahkan untuk standar situasi saat ini.
+
+Ketiga, dan mungkin yang paling signifikan meskipun paling diabaikan, adalah kehadiran yang konstan dari sebuah iklan di televisi dan radio lokal. Iklan untuk produk pembersih lantai baru bernama "Kilau Maksimal: Bersihnya Bikin Silau!" dengan jingle yang sangat catchy dan sedikit mengganggu. Iklan itu menampilkan lantai keramik yang berkilauan begitu terang sehingga keluarga yang tinggal di rumah itu harus memakai kacamata hitam di dalam ruangan. Agripinus samar-samar ingat membeli produk itu beberapa minggu lalu karena ada promo gila-gilan: beli satu botol, gratis sepuluh botol ukuran travel. Dia bahkan menggunakan salah satu botol travel untuk membersihkan tumpahan kopi di dekat area kerja Bertha si mesin fotokopi tempo hari. Tapi hubungan antara pembersih lantai dan keringatnya yang berharga tampak terlalu dibuat-buat.
+
+Dr. Korundum, terlalu sibuk mencoba mereplikasi kondisi 'monotoni penjepit kertas' (sekarang melibatkan Agripinus menyortir beras berdasarkan warna selama berjam-jam), mengabaikan laporan tentang anjing berkilau sebagai 'histeria massa'. Nyonya Berkilau terlalu fokus merancang lini busana 'Keringat Couture'. Inspektur Jempol Basah tenggelam dalam formulir laporan kehilangan. Tak seorang pun menghubungkan titik-titik aneh itu.
+
+Agripinus sendiri mulai merasa ada yang tidak beres. Fenomena keringat permatanya tampak sedikit berkurang intensitasnya. Kristal yang dihasilkan belakangan ini terasa lebih rapuh, warnanya lebih pudar. Dia juga mulai memperhatikan ruam kecil di pergelangan tangannya, tepat di tempat dia sering menyeka keringat. Sesuatu yang lain sedang terjadi, sesuatu yang tidak ada hubungannya dengan keunikan metabolismenya atau stres karena dikejar anjing pudel.
+
+## Ledakan Gelembung Kebenaran
+
+Klimaksnya datang bukan dengan ledakan dramatis, tetapi dengan serangkaian keluhan kecil yang membanjir. Dimulai dari beberapa penghuni lain di Melati Sesak yang mengeluh tentang lantai kamar mandi mereka yang tiba-tiba berkilauan aneh setelah dibersih. Lalu, laporan tentang kucing yang meninggalkan jejak berkilauan di sofa. Puncaknya adalah ketika Pak Sentot dari lantai tiga (pemilik iguana rahasia) melaporkan bahwa iguananya, Igor, mulai 'meneteskan' sesuatu yang mirip glitter hijau setelah dia tidak sengaja menumpahkan sebotol kecil "Kilau Maksimal" di dekat terariumnya.
+
+Dr. Korundum, awalnya menolak semua laporan ini, akhirnya setuju untuk menguji sampel 'glitter iguana' dan serpihan dari karpet Nyonya Adopsi Hewanlucu. Hasilnya mengejutkan dan agak memalukan baginya. Komposisi kimianya hampir identik dengan 'Agripinit', tetapi dengan beberapa molekul tambahan yang tidak stabil yang cocok dengan formula kimia nanopartikel peningkat kilau yang dipatenkan oleh perusahaan induk "Kilau Maksimal".
+
+Ternyata, "Kilau Maksimal" tidak hanya membersihkan lantai. Nanopartikel super reaktif di dalamnya dirancang untuk mengikat kotoran *dan* sedikit bereaksi dengan garam dan mineral di permukaan apa pun, menciptakan lapisan mikro-kristal yang memantulkan cahaya secara maksimal. Sayangnya, para ilmuwan di perusahaan pembersih itu tidak memperhitungkan reaksi tak terduga dengan garam dan asam amino spesifik yang ditemukan dalam konsentrasi tinggi pada keringat individu tertentu (seperti Agripinus yang super lembab), atau pada sekresi kulit hewan tertentu (seperti Princess Fluffybutt III atau Igor si iguana) ketika terpapar dalam jumlah yang cukup atau melalui kontak kulit yang lama.
+
+Promo "beli 1 gratis 10" telah menyebarkan produk ini ke mana-mana. Agripinus, dengan kebiasaan berkeringatnya dan kontak tidak sengaja dengan produk (mungkin saat membersihkan area Bertha atau dari residu di lantai apartemennya), menjadi 'pasien nol' yang paling menonjol. Keringatnya, yang biasanya hanya gangguan, menjadi medium sempurna bagi nanopartikel untuk mengkristal menjadi 'permata' yang tampak meyakinkan pada awalnya.
+
+Misteri hilangnya sampel Dr. Korundum juga terpecahkan dengan cara yang antiklimaks. Asistennya yang gugup mengaku bahwa dia tidak sengaja menukar label tabung reaksi 'Agripinit Murni' dengan sampel kontrol 'Air Keran Biasa' saat sedang panik karena hampir menumpahkan kopi ke alat sentrifugal mahal. Sampel yang 'hilang' sebenarnya aman tersimpan di lemari es, salah diberi label sebagai 'Jangan Diminum! (Mungkin Beracun)'.
+
+Kebenaran itu meledak seperti gelembung sabun – berkilauan sesaat, lalu lenyap tanpa bekas.
+
+## Kembalinya Kenormalan yang Lengket
+
+Fenomena 'permata keringat' mengempis secepat ia muncul. Perusahaan induk "Kilau Maksimal" buru-buru menarik produk mereka dari pasaran dengan permintaan maaf yang samar-samar tentang 'reaksi kilau yang terlalu antusias'. Nilai 'Agripinit' anjlok menjadi nol dalam semalam. Para kolektor yang sudah terlanjur membeli 'permata keringat' dari sumber-sumber meragukan (termasuk beberapa kristal yang mencurigakan mirip glitter kerajinan tangan) ditinggalkan dengan toples berisi barang tak berharga.
+
+Nyonya Berkilau Cincinmewah, dengan kekecewaan yang dramatis, membatalkan proyek 'kolam keringat' dan segera mengalihkan perhatiannya pada obsesi baru: mengoleksi variasi langka dari jamur lumut yang tumbuh di sisi utara pohon bonsai.
+
+Dr. Korundum Keringatmono mencoba menerbitkan makalah tentang 'Kristalisasi Nanopartikel Reaktif Akibat Kontak Dermal Berkepanjangan dalam Subjek Hiperhidrosis', tetapi ditolak oleh semua jurnal ilmiah terkemuka dengan catatan seperti "terlalu spesifik" atau "kurang relevan dengan tren penelitian jamur lumut saat ini". Dia akhirnya kembali ke IRFAM untuk meneliti misteri mengapa roti tawar selalu jatuh dengan sisi bermentega di bawah.
+
+Inspektur Jempol Basah, setelah berminggu-minggu bergulat dengan birokrasi, akhirnya berhasil menyelesaikan formulir terakhirnya – Formulir Penutupan Kasus Fenomena Cairan Tubuh Tak Lazim (PK-FCTTL-Final) – tepat pada hari berita tentang penarikan "Kilau Maksimal" diumumkan. Dia menghela napas lega, mengarsipkan map tebal itu, dan segera beralih ke kasus baru tentang laporan adanya embun pagi yang rasanya seperti jus jeruk nipis di Sektor Dua Puluh Tiga.
+
+Bu Prita Pengintip, setelah kredibilitasnya hancur lebur, dengan cepat menemukan sumber gosip baru: perseteruan sengit antara Pak Sentot dan Nyonya Adopsi Hewanlucu mengenai siapa yang berhak memberi makan tupai di taman kompleks.
+
+Dan Agripinus Peluhpermai? Hidupnya kembali ke ritme monoton yang familiar. Tidak ada lagi ilmuwan di ruang tamunya, tidak ada lagi kolektor eksentrik yang menelepon, tidak ada lagi formulir yang harus diisi (setidaknya, tidak lebih dari biasanya di kantor). Dia kembali ke pekerjaannya di Dinas Penataan Kabel Bawah Tanah, menyapa Bertha si mesin fotokopi dengan hati-hati, dan terus berkeringat seperti biasa. Satu-satunya perbedaan adalah sekarang dia membawa dua handuk kecil, hanya untuk berjaga-jaga.
+
+Suatu malam, saat merapikan laci kaus kakinya, dia menemukan sesuatu yang keras di dalam salah satu kaus kaki lamanya. Sebutir kristal 'Agripinit' terakhir, sisa dari puncak fenomena itu. Kristal itu masih berkilauan samar di bawah cahaya lampu kamarnya yang redup. Agripinus menatapnya sejenak, memikirkan beberapa minggu yang absurd dan melelahkan itu. Lalu, dia mengangkat bahu. Dia berjalan ke meja kecil di sudut kamarnya, mengambil kristal itu, dan dengan hati-hati menyelipkannya di bawah salah satu kaki meja yang goyang. Meja itu langsung berhenti bergoyang. Agripinus tersenyum tipis. Setidaknya, keringatnya yang berharga pernah berguna untuk sesuatu yang praktis.
+
+---
+**Illustration:** "An absurdly sweaty, nebbish man (Agripinus) looking horrified as a tiny, aggressive pink poodle (Princess Fluffybutt III) barks furiously at his ankles, while nearby, tiny sparkling crystalline gems fall from his forehead sweat onto the pavement, observed by a nosy neighbor woman (Bu Prita) peeking through her window blinds with binoculars. The scene is chaotic yet mundane, set in a slightly rundown apartment complex courtyard. Style: humorous, slightly cartoonish realism."

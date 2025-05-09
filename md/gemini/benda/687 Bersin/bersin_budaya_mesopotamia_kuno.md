@@ -1,0 +1,90 @@
+# Debu Ilahi di Langit Uruk
+
+## Peristiwa Kolosal di Kuil Anu
+
+Kota Uruk, permata peradaban di antara dua sungai yang murah hati namun kadang pemarah, sedang berada di puncak kegemilangannya. Atau setidaknya, begitulah brosur pariwisata yang baru saja selesai dicetak di atas lempengan tanah liat terberat yang pernah ada—selebaran yang membutuhkan tiga orang kuat hanya untuk membawanya dari percetakan ke kantor distribusi—menyatakannya. Hari itu adalah hari yang sangat penting, hari peresmian ekstensi sayap timur Ziggurat Agung Anu, sebuah proyek ambisius yang melibatkan lebih banyak batu bata lumpur daripada jumlah kutu pada anjing liar di seluruh Mesopotamia, dan hampir sama banyaknya argumen sengit antar arsitek.
+
+Di tengah kerumunan yang berdesakan, berkeringat di bawah matahari Mesopotamia yang tak kenal ampun, berdiri—atau lebih tepatnya, terjepit—seorang juru tulis rendahan bernama Lugal-Eribum. Lugal-Eribum bukanlah sosok penting. Tugas utamanya adalah mencatat hal-hal yang dianggap terlalu remeh oleh juru tulis yang lebih senior, seperti jumlah persediaan selada di dapur istana atau keluhan warga tentang saluran pembuangan yang tersumbat (sebuah topik yang secara konsisten menduduki peringkat teratas dalam daftar keluhan publik Uruk selama tiga abad terakhir). Namun hari ini, secara kebetulan yang ironis—atau mungkin karena juru tulis yang seharusnya bertugas tiba-tiba terserang penyakit perut misterius setelah menyantap hidangan domba panggang eksperimental—Lugal-Eribum ditugaskan mencatat jalannya upacara peresmian yang mahapenting ini.
+
+Di tangannya tergenggam sebuah lempengan tanah liat basah seukuran nampan kecil dan sebuah stilus runcing. Konsentrasinya terpusat pada sosok Pendeta Agung Ishkur-Adad, yang sedang berdiri di podium tertinggi, janggutnya yang dikepang rapi berkilauan karena minyak wangi mahal, siap memulai rentetan doa dan proklamasi yang panjangnya bisa menyaingi daftar dosa seorang pedagang karpet yang tidak jujur. Udara terasa berat, bukan hanya karena panas dan bau dupa murahan yang dibakar dalam jumlah berlebihan (anggaran untuk dupa berkualitas tinggi telah dipotong demi membiayai ukiran relief baru yang menggambarkan Raja mengalahkan singa khayalan dengan satu tangan), tetapi juga karena ekspektasi. Semua orang menahan napas, menunggu kata-kata bijak sang Pendeta Agung.
+
+Ishkur-Adad mengangkat tangannya, isyarat universal untuk 'diam dan dengarkan saya atau hadapi murka dewa (dan kemungkinan denda yang lumayan)'. Kerumunan menjadi senyap. Bahkan dengungan lalat yang biasanya gigih tampaknya ikut terdiam sesaat. Pendeta Agung membuka mulutnya, siap mengucapkan suku kata pertama dari doa pembuka yang telah ia latih selama berminggu-minggu di depan cermin perunggu pribadinya.
+
+Dan tepat pada saat itulah, momen paling khusyuk, paling sakral, ketika seluruh kota menahan napas… Lugal-Eribum bersin.
+
+Itu bukan bersin biasa. Bukan sekadar "hachii" yang sopan atau "etci" yang tertahan. Ini adalah ledakan kataklismik dari saluran hidung, sebuah letusan sonik yang bergema di antara dinding-dinding Ziggurat, memantul dari batu bata lumpur yang baru dipasang, dan mengirimkan gelombang kejut melalui kerumunan yang terhenyak. Suaranya begitu keras, begitu tak terduga, sehingga beberapa burung dara yang sedang bertengger di atap kuil terdekat kehilangan keseimbangan dan jatuh dengan gaya yang sangat tidak anggun. Seekor kucing kurus yang sedang menguntit seekor tikus di dekat podium Pendeta Agung melompat kaget setinggi tiga hasta dan mendarat di dalam keranjang berisi persembahan buah ara, menyebabkan kekacauan kecil namun signifikan di barisan depan.
+
+Keheningan total menyusul ledakan itu. Seribu pasang mata—dua ribu, sebenarnya, jika kita menghitung dengan benar—serentak menoleh ke arah sumber suara yang memalukan itu. Wajah Pendeta Agung Ishkur-Adad berubah dari ekspresi kesalehan agung menjadi campuran antara kaget, tidak percaya, dan kemarahan yang tertahan, mirip ekspresi seseorang yang baru saja menemukan bahwa sandal kesayangannya telah dikunyah oleh kambing tetangga.
+
+Lugal-Eribum membeku. Lempengan tanah liat di tangannya terasa seperti seberat gunung. Stilusnya terlepas dari jari-jarinya yang gemetar dan jatuh dengan bunyi 'pluk' yang menyedihkan di atas debu. Ia bisa merasakan tatapan seluruh Uruk menusuknya. Sensasi geli di hidungnya yang memicu bencana tadi telah hilang, digantikan oleh perasaan dingin yang merayap di punggungnya. Ia berharap tanah di bawah kakinya terbelah dan menelannya bulat-bulat, sebuah doa yang, sayangnya, jarang dikabulkan oleh para dewa Mesopotamia yang terkenal pelit dalam hal intervensi geologis mendadak untuk menyelamatkan juru tulis yang malu.
+
+"Siapa... siapa yang berani?" Suara Ishkur-Adad bergetar, bukan karena ketakutan ilahi, tetapi karena amarah yang nyaris tak terkendali. "Siapa yang berani mencemari momen sakral ini dengan... dengan *itu*?"
+
+Semua jari—secara metaforis, tentu saja, karena menunjuk langsung dianggap tidak sopan dan bisa dikenai denda tersendiri—mengarah pada Lugal-Eribum yang malang.
+
+## Birokrasi Hidung Tersumbat
+
+Peristiwa bersin Lugal-Eribum, yang kemudian dikenal dalam catatan sejarah (yang ditulis oleh juru tulis lain, tentu saja) sebagai "Insiden Letusan Nasal Agung", segera memicu krisis birokrasi skala penuh. Mesopotamia Kuno mungkin belum menemukan roda gigi atau antibiotik, tetapi mereka telah menyempurnakan seni birokrasi hingga tingkat yang membuat labirin paling rumit pun tampak seperti jalan lurus.
+
+Lugal-Eribum segera ditahan, bukan di penjara biasa (yang saat itu penuh oleh para penghindar pajak dan penyair buruk), tetapi di sebuah ruang penyimpanan arsip yang pengap di bawah Ziggurat, dikelilingi oleh tumpukan lempengan tanah liat berisi catatan panen gandum dari zaman Raja Gilgamesh masih mengeluh tentang jerawat remajanya. Statusnya membingungkan para pejabat: apakah dia penjahat? Korban kesurupan roh jahil? Atau, kemungkinan yang paling menakutkan bagi para birokrat, pembawa pertanda ilahi yang belum terklasifikasi?
+
+Pendeta Agung Ishkur-Adad bersikeras bahwa itu adalah penghinaan terang-terangan terhadap Dewa Anu, mungkin dipicu oleh roh jahat bernama Pazuzu yang sedang iseng, atau lebih buruk lagi, oleh dewa saingan dari kota sebelah yang iri dengan kemegahan Ziggurat baru Uruk. Ia menuntut ritual pemurnian yang rumit, melibatkan pengasapan dengan tujuh jenis herba langka (yang tiga di antaranya ternyata beracun ringan), pencambukan simbolis dengan daun lontar (yang ironisnya membuat Lugal-Eribum ingin bersin lagi), dan pembacaan doa selama tiga hari tiga malam tanpa henti (yang sebagian besar berisi keluhan para dewa tentang persembahan yang kurang memuaskan akhir-akhir ini).
+
+Sementara itu, Shumma-Ilum, kepala Departemen Interpretasi Omen dan Fenomena Tak Terjelaskan (sebuah departemen yang sangat sibuk dan selalu kekurangan staf), menghadapi dilema. Bersin tidak tercantum secara eksplisit dalam *Enuma Anu Enlil*, kompendium ramalan bintang dan pertanda langit yang menjadi kitab suci departemennya. Ada bagian tentang gempa bumi, gerhana, kelahiran anak domba berkepala dua, dan bahkan tentang lalat yang mendarat di hidung raja (pertanda buruk, rupanya, terutama jika lalat itu belum mandi), tetapi tidak ada satu baris pun tentang juru tulis rendahan yang bersin dengan volume memekakkan telinga di tengah upacara penting.
+
+"Ini belum pernah terjadi sebelumnya!" keluh Shumma-Ilum kepada asistennya yang bermata sayu, Nabu-Zer-Kitti-Lishir, sambil membolak-balik gulungan papirus (impor mahal dari Mesir) yang berisi preseden hukum dan interpretasi ilahi. "Bagaimana kita mengklasifikasikannya? Apakah ini Omen Kelas Tiga (Minor, Mungkin Pertanda Buruk)? Atau Fenomena Atmosfer Lokal yang Tidak Biasa? Atau—langit melarang—Manifestasi Langsung Kehendak Ilahi, Tipe B (Ambigu)?"
+
+Nabu-Zer, yang lebih tertarik pada teka-teki silang di bagian belakang lembar catatan inventaris kuil, hanya mengangkat bahu. "Mungkin dia hanya masuk angin, Tuan?"
+
+Shumma-Ilum memandangnya dengan tatapan ngeri. "Masuk angin? Omong kosong macam apa itu? Jangan bicara seperti petani bodoh, Nabu-Zer! Semuanya adalah pertanda! Pertanyaannya adalah, pertanda *apa*?"
+
+Sebuah komite darurat segera dibentuk: Komite Investigasi Penyebab dan Makna Letusan Nasal di Tempat Suci (KIPMLNTS). Anggotanya terdiri dari Ishkur-Adad (mewakili kepentingan ilahi dan harga dirinya yang terluka), Shumma-Ilum (mewakili kebingungan birokrasi), seorang perwakilan dari serikat arsitek yang khawatir bersin itu menyebabkan keretakan mikro pada struktur Ziggurat (yang dipimpin oleh Ur-Ningirsu, seorang pria yang lebih peduli pada sudut siku-siku daripada keselamatan jiwanya), dan, anehnya, seorang pedagang rempah-rempah kaya bernama Sin-Leqi-Unninni, yang berhasil melobi jalannya ke dalam komite dengan alasan bahwa ia ahli dalam segala hal yang berbau harum atau menyengat hidung. Sin-Leqi-Unninni diam-diam membawa agenda tersembunyi: ia baru saja mengimpor sejumlah besar lada hitam dari negeri Meluhha yang jauh, dan berharap bisa menghubungkan bersin itu dengan kebutuhan akan rempah-rempah baru yang 'memurnikan udara'.
+
+Pertemuan pertama KIPMLNTS berlangsung kacau. Ishkur-Adad menuntut pengorbanan seratus ekor kambing untuk menenangkan Anu. Shumma-Ilum meminta lebih banyak waktu dan dana untuk penelitian arsip, menyarankan pembentukan sub-komite untuk mempelajari pola angin di sekitar Ziggurat pada hari kejadian. Ur-Ningirsu mengeluarkan jangka sorong dan mulai mengukur getaran pada model miniatur Ziggurat setiap kali seseorang berbicara terlalu keras. Sin-Leqi-Unninni terus-menerus menyela untuk mempromosikan khasiat lada hitam sebagai penangkal 'udara buruk' yang mungkin menyebabkan bersin.
+
+Sementara itu, Lugal-Eribum duduk di ruang arsip, mencoba mengabaikan bau debu dan keputusasaan yang meresap. Ia mulai menulis catatan pribadinya di balik beberapa lempengan inventaris lama, mencoba mengingat detail sebelum bersin itu terjadi. Ada sesuatu... sesuatu yang aneh... Tepat sebelum sensasi geli di hidungnya memuncak, ia ingat sedang mengagumi relief baru di dekat podium. Relief itu menggambarkan adegan perburuan raja, detailnya sangat halus. Dan di dekat kaki raja, ada ukiran kecil yang aneh: sekelompok bunga kecil berwarna ungu yang belum pernah ia lihat sebelumnya. Ia bahkan sempat menyentuh ukiran bunga itu dengan ujung jarinya, merasakan tekstur debu batu yang halus... Debu...
+
+## Bunga Ungu dan Konspirasi Serbuk Sari
+
+Di tengah perdebatan sengit KIPMLNTS tentang apakah bersin itu berbunyi lebih seperti "HAAARGH-CHOOOM!" (versi Ishkur-Adad, menyiratkan murka ilahi) atau lebih ke "ka-TISSSHHH-brak!" (versi Ur-Ningirsu, menunjukkan potensi kerusakan struktural), Nabu-Zer-Kitti-Lishir, asisten Shumma-Ilum yang biasanya acuh tak acuh, tiba-tiba menunjukkan minat. Bukan pada perdebatan itu sendiri, tentu saja, tetapi pada sebuah lempengan kecil yang ia temukan saat diperintahkan (dengan enggan) untuk mengambilkan minuman dingin untuk atasannya.
+
+Lempengan itu adalah bagian dari catatan pengiriman barang untuk proyek Ziggurat, tampak tidak penting di antara ribuan lempengan lainnya. Namun, Nabu-Zer, yang memiliki bakat aneh untuk mengingat detail remeh (sebuah kemampuan yang sama sekali tidak berguna dalam karirnya sejauh ini), memperhatikan sebuah entri yang tidak biasa: "Satu peti 'Pewarna Batu Ungu Istimewa', asal: Pegunungan Zagros Utara. Catatan: Bubuk sangat halus, hindari terhirup. Digunakan untuk detail relief perburuan raja di Sayap Timur."
+
+Nabu-Zer mengerutkan kening. Pewarna ungu biasanya terbuat dari siput laut Murex yang mahal, bukan dari bubuk batu dari pegunungan. Dan mengapa ada peringatan "hindari terhirup"? Ia membawa lempengan itu ke Shumma-Ilum, yang awalnya mengabaikannya karena terlalu sibuk menyusun draf awal formulir baru: "Formulir Pelaporan Kejadian Hidung Tak Terduga - Versi 1.0".
+
+"Lihat ini, Tuan," kata Nabu-Zer, menunjuk entri tersebut. "Pewarna ungu dari bubuk batu? Dengan peringatan?"
+
+Shumma-Ilum meliriknya sekilas. "Mungkin batu mulia yang digiling halus? Atau mungkin... tunggu sebentar." Kilatan pemahaman (atau mungkin hanya refleksi cahaya dari kepalanya yang botak) muncul di mata Shumma-Ilum. "Relief perburuan raja... Sayap Timur... Bukankah di sanalah si juru tulis itu berdiri sebelum... sebelum *itu*?"
+
+Mereka segera memanggil Ur-Ningirsu, sang arsitek. Setelah beberapa pengukuran presisi dan konsultasi dengan cetak biru Ziggurat (yang serumit peta galaksi Bima Sakti), dipastikan bahwa posisi Lugal-Eribum memang berada tepat di bawah relief perburuan raja yang baru selesai diwarnai.
+
+"Bubuk batu ungu..." gumam Ur-Ningirsu, mengelus janggutnya yang dipotong persegi. "Saya ingat pemahat mengeluh tentang itu. Katanya membuat mata mereka gatal dan hidung berair. Tapi warnanya sangat cerah, sesuai permintaan Raja."
+
+Sementara itu, di ruang tahanan arsipnya, Lugal-Eribum juga mendapatkan pencerahan. Debu dari ukiran bunga ungu! Tentu saja! Ia ingat sekarang, sensasi geli di hidungnya dimulai *setelah* ia menyentuh relief itu. Itu bukan pertanda ilahi atau roh jahat. Itu hanyalah... debu! Debu ungu terkutuk!
+
+Ia mencoba memberi tahu penjaga tentang penemuannya, tetapi penjaga itu, seorang pria kekar bernama Ur-Bau yang lebih tertarik pada jadwal makan siangnya, hanya menggerutu bahwa tahanan tidak diizinkan berbicara tentang debu tanpa izin tertulis dari KIPMLNTS, Sub-Komite Partikel Udara dan Implikasinya (yang belum dibentuk).
+
+## Resolusi yang Mengecewakan (dan Sedikit Berdebu)
+
+Berbekal lempengan catatan pengiriman dan kesaksian (yang agak enggan) dari Ur-Ningirsu, Shumma-Ilum dan Nabu-Zer mengguncang pertemuan KIPMLNTS berikutnya.
+
+"Tuan-tuan!" seru Shumma-Ilum, melambaikan lempengan itu seperti bendera kemenangan. "Saya percaya kita telah menemukan penjelasan rasional... eh, maksud saya, interpretasi baru yang mungkin untuk fenomena nasal ini!"
+
+Ia menjelaskan tentang bubuk batu ungu misterius dari Pegunungan Zagros, peringatan tentang penghirupan, dan posisi Lugal-Eribum di dekat relief yang baru diwarnai. Untuk sesaat, ruangan itu hening.
+
+Ishkur-Adad tampak kecewa. Penjelasan duniawi seperti ini jauh kurang dramatis daripada murka ilahi atau konspirasi roh jahat. "Bubuk batu?" dengusnya. "Omong kosong. Jelas ini adalah cara Anu menunjukkan ketidaksenangannya pada pilihan warna ungu yang kurang cerah!"
+
+Ur-Ningirsu, sebaliknya, tampak lega. "Ah, jadi bukan getaran sonik yang merusak struktur! Hanya reaksi fisiologis minor terhadap partikulat asing. Ini menyederhanakan perhitungan saya secara signifikan."
+
+Sin-Leqi-Unninni, pedagang rempah, melihat peluangnya pupus. "Tapi... tapi lada hitam saya!" protesnya. "Pasti udara buruk yang diperparah oleh bubuk itu! Lada hitam bisa menetralisirnya!" Usahanya untuk mengalihkan pembicaraan kembali ke produknya diabaikan.
+
+Akhirnya, sebuah kompromi dicapai, seperti biasa dalam dunia birokrasi. Laporan akhir KIPMLNTS menyatakan bahwa bersin Lugal-Eribum adalah "Peristiwa Kompleks Multifaktorial". Kemungkinan besar dipicu oleh "paparan partikulat asal Zagros dengan potensi iritasi ringan", namun "tidak dapat sepenuhnya dikesampingkan adanya signifikansi ilahi minor, mungkin sebagai peringatan halus dari Dewa Anu untuk lebih berhati-hati dalam memilih bahan bangunan dan/atau tidak berdiri terlalu dekat dengan karya seni yang baru selesai". Laporan tersebut juga merekomendasikan pembentukan komite baru untuk mempelajari efek jangka panjang debu batu ungu pada kesehatan juru tulis dan standar kualitas udara di sekitar Ziggurat.
+
+Lugal-Eribum akhirnya dibebaskan, meskipun reputasinya sebagai "Si Hidung Petir" akan melekat padanya seumur hidup. Ia dipindahkan ke bagian pencatatan persediaan bulu domba di gudang terjauh istana, tempat yang minim debu batu dan jauh dari upacara penting. Lempengan tanah liat basah yang ia pegang saat bersin itu, yang secara tidak sengaja merekam pola cipratan liur mikroskopis akibat ledakan nasal tersebut, secara keliru dikatalogkan sebagai "Peta Bintang Tak Dikenal" dan disimpan di arsip terdalam, membingungkan para astronom Babilonia berabad-abad kemudian.
+
+Bubuk batu ungu itu sendiri diam-diam ditarik dari pasaran, bukan karena bahayanya, tetapi karena Sin-Leqi-Unninni berhasil menyebarkan rumor (dengan bantuan beberapa ons lada hitam gratis kepada para gosip istana) bahwa warna ungu tersebut dianggap 'norak' oleh istri kesayangan Raja.
+
+Dan begitulah, krisis bersin di Uruk berakhir bukan dengan ledakan ilahi atau bencana struktural, tetapi dengan gumaman birokrasi, beberapa formulir baru, dan seorang juru tulis yang selamanya waspada terhadap bunga ungu dan debu yang mencurigakan. Kota Uruk kembali ke kesibukannya, lupa pada insiden itu secepat mereka melupakan janji kampanye politisi lokal, membuktikan sekali lagi bahwa bahkan di jantung peradaban kuno yang agung, kadang-kadang hal paling berkesan yang bisa terjadi adalah bersin di saat yang paling tidak tepat. Lugal-Eribum, dalam catatannya yang hanya dibaca oleh dirinya sendiri, merenung bahwa mungkin para dewa memang punya selera humor yang aneh, atau mungkin mereka hanya sangat, sangat mudah terganggu oleh alergi. Ia tak pernah tahu pasti, dan sejujurnya, ia lebih suka begitu. Setidaknya, di gudang bulu domba, udaranya relatif bersih.
+
+---
+**Illustration:** "An ancient Mesopotamian scribe, Lugal-Eribum, standing frozen mid-sneeze during a solemn Ziggurat dedication ceremony in Uruk. His face contorted in a comical 'about-to-explode' expression, eyes wide with panic. The High Priest on a podium looks utterly shocked and furious. Tiny birds fall gracelessly from the sky, and a cat leaps into a basket of figs in the foreground. Clay tablets scatter around Lugal-Eribum's feet. The style should be humorous, slightly exaggerated, reminiscent of ancient relief carvings but with cartoonish absurdity."

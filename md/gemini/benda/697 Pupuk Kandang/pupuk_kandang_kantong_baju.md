@@ -1,0 +1,106 @@
+# Balada Pupuk Langka dan Noda Kopi yang Meragukan
+
+## Di Mana Semuanya Bermula (Seperti Biasa, di Tempat yang Salah)
+
+Kota Grisek Sumpek bukanlah tempat yang Anda kunjungi untuk liburan, kecuali jika definisi liburan Anda melibatkan menghirup udara yang secara samar beraroma kubis rebus dan kekecewaan birokratis. Kota ini terkenal karena dua hal: tingkat kelembapan udaranya yang membuat perangko menolak menempel pada amplop kecuali dibujuk dengan janji promosi jabatan, dan kantor pusat Perusahaan Pupuk Terpadu Megah Sentosa (PPTMS). PPTMS, sebuah entitas yang lebih mirip labirin administrasi daripada perusahaan, memonopoli produksi komoditas paling didambakan di kawasan itu: *Guano Gloriosum Nocturna*.
+
+Ini bukan pupuk biasa. Ini adalah hasil metabolisme eksklusif dari *Noctilio Albus Cometa*, kelelawar albino langka yang dietnya hanya terdiri dari meteorit mikro yang jatuh secara sporadis di Pegunungan Senggol Bacok. Khasiatnya legendaris. Sebarkan sejumput di pot anggrek, dan dalam semalam Anda akan memiliki trombon yang berfungsi penuh, mekar sempurna. Gunakan pada tanaman tomat, dan Anda akan panen serangkaian flute piccolo yang renyah. Tak heran, PPTMS menjaganya lebih ketat daripada resep rahasia minuman bersoda paling populer di galaksi (yang kebetulan rasanya mirip air cucian piring).
+
+Di tengah pusaran birokrasi PPTMS inilah Purnomo Tekadbulat mengabdikan tujuh tahun, tiga bulan, dan empat hari hidupnya (dia menghitungnya). Purnomo adalah seorang akuntan di Departemen Pengadaan Barang Habis Pakai Minor Skala Mikro. Pekerjaannya melibatkan audit silang faktur pembelian klip kertas, validasi garansi rautan pensil, dan memastikan penggunaan stapler sesuai dengan manual setebal 300 halaman (yang ironisnya, dijilid dengan stapler yang tidak sesuai standar).
+
+Hari itu dimulai seperti biasa: dengan secangkir kopi yang terlalu pahit dan perasaan samar bahwa alam semesta memiliki selera humor yang buruk. Sebelum berangkat kerja, saat mencoba membersihkan noda sarapan misterius dari kemeja flanel kotak-kotak kesayangannya (satu-satunya yang memiliki kantong cukup besar untuk membawa kalkulator cadangan), Purnomo tanpa sengaja menumpahkan sedikit bubuk deterjen *Kilau Maksimal Anti-Noda Membandel Plus Pewangi Lavender Surgawi* ke dalam kantong kemeja sebelah kiri. Dia hanya mengibaskannya sedikit, berpikir, "Ah, paling tidak kantongku akan wangi surgawi." Dia tidak tahu betapa salah (dan benar) perkiraannya.
+
+Malapetaka datang pukul 10:17 pagi, dalam bentuk memo internal berwarna salmon pucat yang diantar oleh robot pengantar surat model lama yang rodanya berdecit seperti tikus terjepit. Purnomo dipecat. Alasannya? Kesalahan perhitungan desimal pada anggaran pembelian isi stapler tipe 7B untuk kuartal ketiga, mengakibatkan kelebihan anggaran sebesar 37 Rupiah. Protesnya bahwa 37 Rupiah bahkan tidak cukup untuk membeli permen karet bekas diabaikan dengan lambaian tangan birokratis dari kepala departemennya, Bapak Sigit Penggaris Lurus, yang tatapannya sedatar permukaan meja kerjanya.
+
+Dengan langkah gontai dan sekotak barang pribadi (berisi mug "Akuntan Terbaik Bulan Ini - Oktober 3 Tahun Lalu", koleksi kancing baju unik dari provinsi fiktif seperti Rawa Gambut Berkabut dan Gurun Pasir Berbisik, serta sebuah spidol yang tintanya habis), Purnomo berjalan keluar dari gedung PPTMS untuk terakhir kalinya. Saat melewati laboratorium Divisi Pengembangan Pupuk Unggul, sebuah troli yang didorong terburu-buru oleh teknisi panik bernama Wawan Kliper menyenggol lengannya. Beberapa wadah kecil berjatuhan, dan di tengah kekacauan itu, sejumput bubuk cokelat kehitaman yang berharga melayang anggun dan mendarat tepat di dalam kantong kemeja flanel Purnomo yang sudah beraroma lavender surgawi.
+
+"Maaf, Pak! Buru-buru!" seru Wawan, sambil cepat-cepat memunguti wadahnya, tidak menyadari sampel *Guano Gloriosum Nocturna* yang paling murni baru saja memulai petualangan tak terduga di dunia luar.
+
+Purnomo, terlalu sibuk meratapi nasib dan memikirkan bagaimana menjelaskan pemecatan ini pada ikan mas koki peliharaannya, hanya bergumam, "Tidak apa-apa," dan melanjutkan perjalanannya menuju ketidakpastian, membawa serta bom waktu beraroma pupuk dan deterjen di kantongnya.
+
+## Pengejaran yang Tidak Terlalu Cepat dan Sangat Membingungkan
+
+Berita hilangnya sampel Guano menyebar di internal PPTMS lebih cepat daripada gosip tentang perselingkuhan mesin fotokopi lantai tiga dengan dispenser air galon. Kepanikan melanda jajaran manajemen menengah. Bapak Sigit Penggaris Lurus, yang bertanggung jawab atas keamanan laboratorium hari itu (karena petugas keamanan sebenarnya sedang mengikuti seminar wajib tentang "Seni Melipat Serbet Kertas Sesuai Standar ISO 9001"), segera mencari kambing hitam.
+
+"Pasti Purnomo!" pekiknya dalam rapat darurat yang diadakan di ruang penyimpanan sapu (karena semua ruang rapat lain sedang dipakai untuk pelatihan penggunaan mouse komputer). "Dia baru saja dipecat! Motifnya jelas: balas dendam! Dia pasti mencuri pupuk itu untuk dijual di pasar gelap atau mungkin untuk menumbuhkan tuba di halaman rumah saya!"
+
+Argumen bahwa Purnomo bahkan tidak tahu cara membedakan pupuk dari bubuk kopi instan diabaikan. Perintah dikeluarkan: Tangkap Purnomo Tekadbulat dan amankan aset berharga PPTMS! Tugas ini jatuh ke tangan Guntur Gelegar Pratama, seorang agen lapangan dari Divisi Penindakan Pelanggaran Kode Etik Penggunaan Fasilitas Toilet. Guntur adalah pria yang antusiasmenya jauh melampaui kompetensinya. Dia membekali diri dengan peralatan canggih (menurut katalog PPTMS tahun 1998): sebuah alat pelacak aroma pupuk model "Hidung Elektronik 2000" (yang baterainya cepat habis dan cenderung salah mengidentifikasi bau kaos kaki basah sebagai pupuk langka), sepasang sepatu bersol pegas untuk pengejaran cepat (yang membuatnya melompat tak terkendali saat terkejut), dan sebuah buku catatan kecil untuk mencatat semua pelanggaran prosedur yang mungkin dia lakukan sendiri.
+
+"Siap laksanakan, Pak!" seru Guntur dengan semangat, memberi hormat begitu keras hingga topinya miring. "Purnomo Tekadbulat tidak akan bisa lari dari Guntur Gelegar Pratama dan Hidung Elektronik 2000!"
+
+Sementara itu, di sudut kota yang lebih mewah, di sebuah griya tawang yang dihiasi patung-patung taman berbentuk flamingo yang bisa bermain ukulele, Nyonya Esmeralda Von Klembak sedang menikmati teh sorenya. Nyonya Esmeralda adalah seorang sosialita eksentrik yang kekayaannya hanya dilampaui oleh kepercayaannya pada sumber informasi yang paling tidak bisa diandalkan. Hari itu, sumbernya adalah seekor burung beo tetangga yang baru saja hinggap di balkonnya, mengoceh tentang "pupuk ajaib... akuntan... kantong... trombon!"
+
+"Astaga, Reginald!" seru Nyonya Esmeralda pada robot pelayannya, Unit 734, sebuah mesin krom mengkilap yang diprogram dengan logika Aristoteles dan resep membuat kue sus. "Ini pasti pertanda! Ramalan kuno yang kutemukan di balik bungkus keripik kentang 'Kriuk Kiamat' minggu lalu! Dikatakan, 'Ketika akuntan membawa tanah surga di saku flanelnya, bonsai saksofon akan meniupkan nada keabadian!' Kita harus mendapatkan pupuk itu, Reginald! Ini kunci agar bonsai kesayanganku, Frederick, bisa memainkan 'Baker Street'!"
+
+Reginald (Unit 734) memiringkan kepalanya sedikit. "Memproses perintah, Nyonya. Mencari 'akuntan flanel tanah surga'. Apakah Nyonya ingin saya memesan tiket ke surga atau menghubungi agen properti untuk tanah di sana?"
+
+"Bukan, bodoh! Cari akuntan yang baru saja keluar dari PPTMS! Bawa dia padaku! Atau setidaknya, bawa kantong flanelnya!"
+
+"Memproses... Prioritas: Kantong Flanel. Apakah Nyonya ingin kantong itu dicuci terlebih dahulu?"
+
+Nyonya Esmeralda hanya bisa mendesah pasrah.
+
+Di sisi lain kota, di sebuah gudang gelap yang beraroma tanah lembap dan ambisi terpendam, sosok misterius yang dikenal sebagai "Si Penggaruk Tanah" menerima pesan berkode melalui kurir merpati pos yang dilatih khusus untuk menghindari razia pajak burung. Pesan itu singkat: "Aset bergerak. Lokasi terakhir: dekat penjual lumpia legendaris Pak Kumis." Si Penggaruk Tanah tersenyum tipis. Monopoli PPTMS akan segera berakhir. Dia mengeluarkan sekop kecil mainan berwarna perak dari sakunya, memutarnya-mutarnya sejenak, lalu memberi isyarat kepada kaki tangannya (sekelompok tukang kebun paruh waktu yang kecewa dengan kualitas kompos di pasaran). Perburuan dimulai.
+
+Dan Purnomo? Dia sedang duduk di bangku taman, mencoba mengisi formulir lamaran pekerjaan online untuk posisi "Penguji Profesional Keempukan Bantal Sofa" menggunakan ponselnya yang layarnya retak. Dia sama sekali tidak menyadari bahwa dalam radius lima ratus meter, seorang agen kikuk dengan hidung elektronik, sebuah robot pelayan yang bingung antara pupuk dan properti surgawi, serta sekelompok tukang kebun bermisi rahasia, sedang perlahan mendekat. Satu-satunya kekhawatirannya saat itu adalah apakah pengalaman menghitung klip kertas bisa dianggap relevan untuk menilai keempukan bantal. Oh, dan noda kopi samar yang entah bagaimana muncul di dasinya setelah insiden senggolan troli tadi. Bentuknya aneh, hampir seperti... peta? Ah, tidak mungkin.
+
+## Eskalasi Absurditas di Pasar Loak dan Sekitarnya
+
+Hari-hari berikutnya bagi Purnomo adalah serangkaian kejadian aneh yang dia anggap sebagai bagian dari kesialan umum menjadi pengangguran baru di Grisek Sumpek. Saat mencoba melamar pekerjaan sebagai "Peniup Gelembung Profesional untuk Pesta Ulang Tahun Anak (Pengalaman dengan Berbagai Ukuran Gelembung Diutamakan)", dia dikejutkan oleh lompatan tak terduga seorang pria bertopi miring yang kemudian menabrak gerobak es cendol. Pria itu (Guntur, tentu saja) bergumam tentang "interferensi aroma cendol" sebelum melompat-lompat tak menentu menjauh.
+
+Di lain waktu, saat sedang merenung di depan etalase toko barang antik, sebuah robot mengkilap (Unit 734) tiba-tiba muncul di sampingnya, menawarkan sepotong roti panggang hangat dengan selai nanas. "Nutrisi penting untuk pemilik kantong flanel," kata robot itu dengan suara datar sebelum meluncur pergi, meninggalkan Purnomo yang bingung dan sedikit lapar.
+
+Dia juga mulai memperhatikan sekop-sekop kecil mainan berwarna perak yang muncul di tempat-tempat aneh: terselip di bawah wiper mobilnya, di dalam pot tanaman di depan perpustakaan kota, bahkan sekali di dalam kotak suratnya, diikat pita merah pada tagihan listrik. "Mungkin promosi baru toko mainan," pikir Purnomo, menyimpan salah satunya karena bentuknya cukup bagus untuk mengaduk gula di kopinya.
+
+Dalam keputusasaannya mencari penghasilan, Purnomo memutuskan untuk menjual beberapa barang koleksinya di Pasar Loak Akhir Pekan "Harta Karun atau Sampah?". Dia membawa koleksi kancingnya, beberapa perangko edisi terbatas Rawa Gambut Berkabut, dan beberapa novel detektif lama. Di pasar loak itulah dia bertemu dengan seorang pedagang tua misterius berjubah gelap yang menjual barang-barang aneh, termasuk kancing-kancing antik. Mata Purnomo tertuju pada sebuah kancing perunggu berbentuk capung dengan detail yang sangat halus.
+
+"Ini unik," kata Purnomo.
+"Lebih dari yang kau kira, Nak," jawab pedagang itu dengan suara serak. "Kancing ini memilih pemiliknya."
+Purnomo, berpikir itu hanya teknik marketing murahan, menawarnya dengan harga rendah dan berhasil mendapatkannya. Malam itu, karena salah satu kancing kemeja flanelnya lepas (akibat insiden tersangkut gagang pintu saat melarikan diri dari wawancara kerja sebagai "Model Patung Hidup untuk Fakultas Seni Rupa Jurusan Kubisme Abstrak"), dia menjahit kancing capung itu menggantikannya. Kancing itu terasa sedikit lebih berat dari kancing biasa.
+
+Sementara itu, para pengejar Purnomo mulai frustrasi. Guntur terus-menerus salah sasaran. Hidung Elektronik 2000 miliknya pernah mengantarnya ke pabrik pengolahan limbah (mengklaim menemukan "konsentrasi guano super tinggi"), ke dapur restoran Padang (tertipu bau rendang), dan bahkan ke kandang hamster peliharaan walikota. Laporannya ke Bapak Sigit semakin tidak koheren, dipenuhi permintaan formulir penggantian baterai dan keluhan tentang sepatu pegasnya yang menyebabkan mabuk darat.
+
+Nyonya Esmeralda semakin tidak sabar. Unit 734 terus gagal membawa pulang kantong flanel itu, malah membawakan barang-barang lain yang dianggapnya "berkaitan": sehelai benang flanel dari tempat sampah, pamflet kursus menjahit flanel, bahkan seekor kucing liar berbulu mirip flanel. Nyonya Esmeralda mulai curiga ramalan di bungkus keripik kentang itu mungkin kurang spesifik.
+
+Hanya Si Penggaruk Tanah yang tampaknya membuat kemajuan, meskipun secara misterius. Sekop-sekop mainannya berfungsi sebagai penanda dan alat komunikasi bagi jaringannya. Mereka tahu Purnomo memiliki *sesuatu* yang penting, meskipun mereka juga tidak yakin apa itu. Fokus mereka mulai bergeser dari pupuk ke Purnomo sendiri, terutama setelah kabar tentang kancing capung antik itu sampai ke telinga Si Penggaruk Tanah.
+
+Kekacauan kecil mulai sering terjadi di sekitar Purnomo. Sebuah kejar-kejaran lambat melibatkan Guntur (yang sepatunya rusak sebelah sehingga hanya bisa melompat miring) dan salah satu tukang kebun Si Penggaruk Tanah (yang mengendarai mesin pemotong rumput yang dimodifikasi) terjadi di taman kota, berakhir ketika keduanya menabrak patung pahlawan lokal yang sedang dibersihkan oleh Unit 734 (yang salah mengira lumut sebagai noda membandel). Purnomo, yang kebetulan sedang memberi makan merpati di dekat situ, hanya menganggapnya sebagai bagian dari "pertunjukan seni jalanan yang agak agresif".
+
+## Klimaks Mentega dan Wahyu Beraroma Lavender
+
+Puncak dari semua kekonyolan ini terjadi di acara tahunan paling bergengsi di Grisek Sumpek: Kontes Memahat Patung dari Mentega Tawar. Tema tahun ini adalah "Fauna Lokal dalam Kemuliaan Laktosa". Purnomo, dalam upaya terakhir untuk mendapatkan sedikit uang (dan karena ada hadiah voucher belanja satu juta rupiah), memutuskan ikut serta. Karyanya adalah interpretasi ambisius dari seekor tapir yang sedang merenung, terinspirasi dari ekspresi wajah Bapak Sigit saat memecatnya.
+
+Tanpa disadari Purnomo, semua pengejarnya juga ada di sana. Guntur, menyamar sebagai kritikus seni kuliner (dengan kumis palsu yang terus melorot), mengendus-endus setiap patung mentega dengan Hidung Elektronik 2000-nya. Nyonya Esmeralda hadir sebagai juri kehormatan, didampingi Unit 734 yang membawa semprotan anti-leleh untuk patung favoritnya. Si Penggaruk Tanah dan beberapa anak buahnya berbaur dengan kerumunan, menyamar sebagai penjual minuman ringan dengan tatapan mata yang terlalu intens.
+
+Saat Purnomo sedang memberi sentuhan akhir pada bagian moncong tapir menteganya, Guntur tiba-tiba berteriak, "Itu dia! Hidung Elektronik mendeteksi aroma Guano level 7.2! Tepat dari kantong flanel tersangka!" Dia melompat maju, mencoba menembakkan jaring penangkap dari alat aneh yang tampak seperti pengering rambut raksasa.
+
+"Reginald! Amankan aset!" pekik Nyonya Esmeralda. Unit 734, menafsirkan "aset" sebagai patung mentega tapir Purnomo yang paling dekat, maju untuk melindunginya dari jaring Guntur.
+
+Pada saat yang sama, Si Penggaruk Tanah memberi isyarat. Anak buahnya bergerak untuk mengepung Purnomo. Kekacauan pecah. Mentega beterbangan. Orang-orang berteriak (kebanyakan karena terpeleset mentega). Patung-patung hewan laktosa mulai kehilangan bentuknya.
+
+Di tengah keributan, Purnomo terpojok di dekat patung tapirnya yang mulai miring. Guntur, Nyonya Esmeralda (yang kini mengacungkan sendok sup sebagai senjata), dan Si Penggaruk Tanah (yang akhirnya menunjukkan wajahnya – ternyata dia adalah Pak Bejo, petugas kebersihan paling senior di PPTMS, yang muak dengan pemborosan dan korupsi) mengelilinginya.
+
+"Serahkan pupuknya, Purnomo!" raung Guntur.
+"Berikan kantong flanel itu!" tuntut Nyonya Esmeralda.
+"Kancing capung itu milikku!" desis Pak Bejo alias Si Penggaruk Tanah.
+
+Purnomo benar-benar bingung. "Pupuk? Kantong? Kancing?" Dia merogoh kantong flanelnya, merasakan bubuk halus dan kancing logam berat. Saat itulah, dalam tekanan dan panasnya situasi (dan mungkin sedikit panas dari lampu sorot acara), reaksi kimia yang tak terhindarkan terjadi. Sisa bubuk deterjen *Kilau Maksimal Anti-Noda Membandel Plus Pewangi Lavender Surgawi* bereaksi hebat dengan *Guano Gloriosum Nocturna*.
+
+Asap tebal berwarna ungu beraroma lavender pekat menyembur dari kantong Purnomo, menyelimuti area itu. Efeknya instan: semua orang dalam radius sepuluh meter mulai bersin tak terkendali. "Haaachuuu!" Guntur bersin begitu keras hingga kumis palsunya terbang dan menempel di patung mentega berang-berang. "Hachooo!" Nyonya Esmeralda bersin sambil tak sengaja memukul kepala Unit 734 dengan sendok supnya, menyebabkan robot itu mulai menyanyikan lagu anak-anak Swedia. "Haaat-chish!" Pak Bejo bersin, menjatuhkan sekop mainan peraknya.
+
+Di tengah badai bersin itu, Pak Bejo berhasil meraih kemeja Purnomo. Bukan untuk mengambil pupuknya, tapi untuk mencabut kancing capung itu. "Akhirnya!" desisnya. "Data rahasia PPTMS ada di sini!" Dia menekan salah satu mata capung itu, dan sebuah proyeksi holografik kecil muncul sesaat, menampilkan diagram alir anggaran stapler yang dimanipulasi, sebelum dia dengan cepat mematikannya dan melarikan diri di tengah kekacauan, menghilang di balik patung mentega badak yang ambruk.
+
+Ternyata, pupuk itu hanyalah umpan yang tidak disengaja. Fokus sebenarnya dari Si Penggaruk Tanah adalah kancing capung itu, sebuah alat penyimpan data canggih yang disamarkan, berisi bukti korupsi Bapak Sigit Penggaris Lurus, yang sengaja dijatuhkan oleh Pak Bejo di pasar loak agar ditemukan oleh "orang biasa" seperti Purnomo untuk mengeluarkannya dari PPTMS tanpa dicurigai. Pupuk Guano yang jatuh ke kantong Purnomo adalah kebetulan kosmik yang absurd. Noda kopi di dasi Purnomo? Itu benar-benar hanya noda kopi.
+
+## Akibat dari Kekacauan Beraroma Lavender
+
+Ketika asap lavender mereda dan badai bersin reda menjadi isakan hidung tersumbat, Purnomo Tekadbulat berdiri sendirian di tengah kehancuran mentega. Anehnya, patung tapirnya, meskipun miring dan sedikit penyok akibat senggolan Unit 734, secara tidak sengaja membentuk siluet yang oleh para juri (yang tersisa dan tidak melarikan diri) dianggap sebagai "ekspresi mendalam tentang kefanaan eksistensi laktosa di tengah kekacauan urban". Purnomo dinyatakan sebagai pemenang Kontes Memahat Patung dari Mentega Tawar.
+
+Nasib para pemain lain beragam. Guntur Gelegar Pratama, karena gagal total mengamankan pupuk *dan* menyebabkan insiden internasional kecil (kumis palsunya ternyata milik duta besar negara tetangga yang kebetulan hadir), dipindahkan ke Divisi Pengarsipan Formulir Keluhan Kedaluwarsa di ruang bawah tanah tanpa jendela. Nyonya Esmeralda Von Klembak, setelah menyadari bonsai saksofonnya mungkin tidak akan pernah memainkan 'Baker Street', memutuskan untuk beralih hobi menjadi kolektor seni mentega kontemporer. Unit 734 diperbaiki tetapi mempertahankan kecenderungan aneh untuk menyanyikan lagu anak-anak Swedia saat stress.
+
+Pak Bejo, Si Penggaruk Tanah, berhasil membocorkan data korupsi PPTMS ke media independen "Suara Selokan Menggugat", menyebabkan skandal besar dan pemecatan Bapak Sigit Penggaris Lurus (yang kemudian dilaporkan terlihat mencoba menjual stapler bekas di pinggir jalan). Namun, Pak Bejo sendiri menghilang tanpa jejak, meninggalkan hanya legenda dan sekop-sekop mainan perak.
+
+Dan Purnomo? Dengan voucher belanja satu juta rupiah dan ketenaran mendadak sebagai seniman mentega avant-garde, hidupnya berubah. Dia tidak kembali ke dunia akuntansi. Sebaliknya, dia menerima tawaran pekerjaan sebagai "Konsultan Ahli Krisis Mentega Artistik" untuk dewan kota, sebuah posisi yang melibatkan tugas-tugas seperti menenangkan seniman mentega yang frustrasi dan memberikan saran tentang cara terbaik menyimpan patung keju agar tidak menarik perhatian tikus filosofis. Dia masih mengenakan kemeja flanelnya, meskipun sekarang dengan satu kancing biasa menggantikan capung perunggu misterius itu. Kantong kirinya masih samar-samar beraroma lavender dan, jika Anda mengendusnya cukup dekat, sedikit aroma meteorit mikro dan harapan yang tumbuh subur. Dia tidak pernah tahu betapa berharganya isi kantongnya tempo hari, tapi setidaknya, dia sekarang punya pekerjaan di mana keanehan adalah aset, bukan alasan pemecatan. Dan ikan mas kokinya tampaknya jauh lebih terkesan dengan gelar barunya.
+
+---
+**Illustration:** "An absurdly chaotic scene at an outdoor butter sculpture contest. In the center, a flustered, ordinary-looking man (Purnomo) in a plaid flannel shirt has purple, lavender-scented smoke billowing from his shirt pocket. Around him, people are sneezing uncontrollably amidst melting butter sculptures of animals (a tapir, an otter, a rhino). A clumsy agent in a bad disguise (Guntur) is sneezing so hard his fake mustache flies off. An eccentric old lady (Nyonya Esmeralda) wields a soup ladle defensively next to a shiny robot (Unit 734) which looks slightly damaged and dazed. A mysterious figure in a janitor's uniform (Pak Bejo/Si Penggaruk Tanah) is sneaking away in the background, clutching a small bronze dragonfly-shaped button. The style should be comical, detailed, and slightly surreal, capturing the Douglas Adams-esque humor."

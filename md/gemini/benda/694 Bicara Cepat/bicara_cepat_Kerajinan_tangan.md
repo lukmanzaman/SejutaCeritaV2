@@ -1,0 +1,107 @@
+# Riwayat Kerajinan Tangan yang Muncul dari Obrolan Terlalu Antusias
+
+Prapanca Kilatlidah memiliki masalah yang agak unik, bahkan untuk standar Desa Dengung Cepat yang memang sudah terkenal agak miring otaknya. Setiap kali ia berbicara terlalu cepat—dan jujur saja, itu hampir setiap saat—benda-benda kecil berbentuk kerajinan tangan akan bermunculan begitu saja di sekitarnya. Bukan kerajinan tangan yang bagus dan layak jual, tentu saja, melainkan versi miniatur yang agak menyedihkan, seolah dibuat oleh seseorang yang sangat terburu-buru dan memiliki apresiasi seni yang dipertanyakan. Fenomena ini, yang oleh satu-satunya akademisi desa disebut sebagai "Fonokriya Spontan," telah menjadi bagian tak terpisahkan dari kehidupan Prapanca, Profesor Guntur Bicara yang antusias namun sering salah arah, dan Ibu Rumbai Kesabaran, pemilik toko kelontong merangkap galeri seni dadakan yang paling sering jadi korban hujan kerajinan tangan Prapanca.
+
+## Bab I: Prapanca dan Hujan Gerimis Anyaman Mini
+
+Prapanca Kilatlidah sebenarnya bukan orang yang jahat. Ia hanya... cepat. Dalam segala hal. Cara jalannya seperti dikejar hantu pajak, cara makannya mengingatkan pada mesin penghancur kertas industri, dan tentu saja, cara bicaranya melampaui kecepatan suara pesawat capung mainan. Namanya, "Kilatlidah," bukanlah sekadar julukan; itu adalah diagnosis tidak resmi dari seluruh penduduk Desa Dengung Cepat.
+
+Masalahnya dimulai sekitar setahun lalu, saat ia sedang tawar-menawar harga kangkung dengan semangat membara di pasar desa. "TidakbisaBuLimariburupasnyatigaribusajaitusudahbagussayahanyamau..." rentetan kata meluncur tanpa jeda, dan tiba-tiba, *plop!* Sebuah keranjang anyaman mini, seukuran tutup botol limun, mendarat di atas timbangan kangkung. Warnanya belang-belang aneh, anyamannya sedikit longgar di satu sisi. Ibu penjual kangkung terdiam, Prapanca terdiam (untuk sepersekian detik, sebuah rekor pribadi), lalu ia melanjutkan rentetan katanya, dan *plip! plop! plup!* Tiga keranjang mini lagi muncul, satu di rambut si Ibu, satu nyangkut di daun kangkung, satu lagi menggelinding ke selokan.
+
+Sejak saat itu, hidup Prapanca diwarnai hujan gerimis kerajinan tangan mini. Berbicara tentang cuaca? Muncul payung kertas seukuran kuku kelingking. Mengomentari pertandingan bulu tangkis? Kok miniatur dari benang kusut berjatuhan. Memesan kopi? Cangkir keramik seukuran biji jagung, lengkap dengan retakan artistik (baca: gagal produksi), akan mendarat di tatakannya.
+
+Kerajinan tangan ini memiliki kualitas yang konsisten: selalu kecil, selalu agak cacat, dan selalu muncul saat Prapanca mencapai kecepatan bicara di atas rata-rata orang normal yang sedang panik karena dikejar tawon. Kualitasnya yang buruk ini justru yang membuatnya semakin mengganggu. Setidaknya jika bagus, ia bisa mencoba menjualnya. Tapi siapa yang mau membeli asbak tanah liat seukuran kancing baju yang bahkan semut pun akan kesulitan memanfaatkannya?
+
+Desa Dengung Cepat, yang warganya memang sudah terbiasa dengan hal-hal ganjil (seperti festival tahunan melempar keju basi terjauh atau keberadaan Pak Kumis Goyang yang kumisnya bisa memprediksi hasil lotre desa), menerima fenomena Prapanca dengan campuran antara geli dan sedikit jengkel. Geli karena, yah, ini memang aneh. Jengkel karena serpihan-serpihan kerajinan mini ini seringkali menyumbat saluran air atau membuat orang terpeleset jika tidak hati-hati. Prapanca sendiri merasa campur aduk. Di satu sisi, ini merepotkan. Di sisi lain, setidaknya ini membuatnya unik, meskipun keunikannya melibatkan produksi massal barang-barang mungil yang tidak berguna.
+
+"Iniadalahmanifestasifisikdarigelombangsonikberfrekuensitinggiyangberinteraksidenganpartikeldebuambienlaluterkatalisolehenergi kinetikartikul-" Begitu Prapanca pernah mencoba menjelaskan (dengan sangat cepat, tentu saja), dan sebelum ia selesai, sebuah topeng kayu mini yang ekspresinya tampak bingung jatuh ke pangkuannya. Ia menghela napas, memungut topeng itu, dan menyimpannya di kantong yang sudah penuh dengan produk Fonokriya Spontan lainnya.
+
+## Bab II: Profesor Guntur Bicara dan Teori Fonokriya yang Rumit
+
+Satu-satunya orang di Desa Dengung Cepat (atau mungkin di seluruh kabupaten) yang melihat fenomena Prapanca bukan sebagai gangguan, melainkan sebagai peluang akademis emas, adalah Profesor Guntur Bicara. Profesor Guntur bukanlah profesor sungguhan dari universitas ternama; gelar "Profesor" lebih merupakan julukan kehormatan yang diberikan warga desa karena ia memiliki koleksi buku terbanyak dan sering menggunakan kata-kata seperti "paradigma," "empiris," dan "ontologis" dalam percakapan sehari-hari tentang harga cabai.
+
+Profesor Guntur, dengan kacamata tebal dan rambut yang selalu tampak seperti baru saja tersengat listrik statis, mendekati Prapanca dengan semangat seorang naturalis menemukan spesies baru. "Fenomenal! Sungguh sebuah anomali linguistik-material yang memesona!" serunya saat pertama kali menyaksikan Prapanca secara tidak sengaja menghasilkan hujan patung tanah liat mini berbentuk hewan-hewan ternak yang proporsinya agak aneh (sapinya berkaki lima, ayamnya tampak seperti bola bulu dengan paruh).
+
+Profesor Guntur segera mendedikasikan waktunya untuk mempelajari "Kasus Kilatlidah." Ia membawa buku catatan tebal, alat perekam suara model lama yang berisik, dan berbagai alat ukur aneh yang ia rakit sendiri dari bagian-bagian radio rusak dan sendok garpu. Ia akan mengikuti Prapanca berkeliling, mencatat setiap kata yang diucapkan (atau setidaknya mencoba), dan dengan cermat mengumpulkan setiap kerajinan tangan mini yang muncul.
+
+"Saya menyebutnya 'Fonokriya Spontan'," jelas Profesor Guntur kepada siapa saja yang mau (atau terpaksa) mendengarkan. "Dari 'fono' yang berarti suara, dan 'kriya' yang berarti kerajinan. 'Spontan' karena, yah, jelas sekali prosesnya tidak direncanakan. Hipotesis kerja saya adalah bahwa vibrasi vokal Prapanca pada frekuensi tertentu—kita sebut saja 'Puncak Kilat'—menciptakan resonansi sub-atomik pada partikel udara di sekitarnya. Debu, serbuk sari, molekul air, bahkan mungkin atom-atom kesia-siaan yang melayang bebas, dipaksa berkumpul dan membentuk struktur padat sesuai dengan... nah, ini bagian yang masih saya teliti... mungkin sesuai dengan 'muatan semantik' dari kata-kata yang diucapkan?"
+
+Teorinya semakin rumit dari hari ke hari. Ia mulai membuat grafik hubungan antara kecepatan bicara Prapanca (diukur dalam 'Kilatan per Menit' atau KpM), tingkat kelembaban udara, dan jenis kerajinan yang dihasilkan. "Perhatikan," katanya suatu hari sambil menunjuk grafiknya yang penuh garis warna-warni dan catatan kaki yang tidak terbaca, "Saat KpM Prapanca melampaui 500 dan ia berbicara tentang makanan, probabilitas munculnya piring atau mangkuk mini meningkat 37,4%. Namun, jika saat itu sedang gerimis dan ia mengeluh tentang politik desa, kita cenderung mendapatkan patung-patung kecil berbentuk politisi lokal dengan ekspresi masam. Korelasinya jelas, meskipun mekanisme pastinya masih... elusif."
+
+Prapanca sendiri tidak terlalu peduli dengan teori Profesor Guntur. Baginya, yang penting adalah bagaimana mengurangi produksi sampah kerajinan ini. "Mungkinkalausayabicara pelan Prof?" usul Prapanca suatu kali, berusaha keras melambatkan artikulasinya.
+"Ja... ngan... Pra... pan... ca...," balas Profesor Guntur, sama pelannya, sambil menyiapkan alat perekamnya. "Da... ta... nya... bi... sa... ti... dak... va... lid..."
+Percobaan bicara pelan itu hanya bertahan lima menit sebelum Prapanca tidak tahan dan kembali ke kecepatan normalnya saat menceritakan betapa membosankannya bicara pelan, menghasilkan selusin lonceng angin bambu mini yang berdenting samar saat jatuh ke tanah. Profesor Guntur mendesah kecewa, bukan karena kegagalan Prapanca, tapi karena ia lupa membawa kantong spesimen yang cukup besar.
+
+Salah satu proyek sampingan Profesor Guntur adalah mencoba menginduksi jenis kerajinan tertentu. "Coba, Prapanca, ceritakan tentang liburan impianmu ke pantai! Dengan sangat cepat! Saya ingin melihat apakah kita bisa mendapatkan miniatur istana pasir!" Prapanca, demi ilmu pengetahuan (dan sedikit karena bosan), mencoba. Ia bercerita tentang pasir putih, ombak biru, pohon kelapa, dengan kecepatan supersonik. Hasilnya? Tiga buah miniatur ban dalam mobil dan sebuah pelampung bebek yang kepalanya terpasang terbalik. Profesor Guntur mencatat dengan tekun: "Subjek: Liburan Pantai. Hasil: Artefak akuatik non-pantai. Kesimpulan: Muatan semantik mungkin terdistorsi oleh interferensi harapan peneliti. Atau Prapanca diam-diam ingin jadi montir."
+
+## Bab III: Ibu Rumbai dan Kutukan Inventaris yang Tak Diinginkan
+
+Di ujung jalan utama Desa Dengung Cepat, terjepit di antara warung mi ayam dan bengkel tambal ban, berdirilah Toko Kelontong & Serba Ada "Berkah Rumbai." Pemiliknya, Ibu Rumbai Kesabaran, adalah seorang wanita paruh baya dengan sanggul kokoh dan tatapan mata setajam silet baru. Nama "Kesabaran" dalam namanya terasa seperti ironi kosmik, terutama sejak fenomena Prapanca dimulai.
+
+Awalnya, Ibu Rumbai hanya menganggap kerajinan tangan mini Prapanca sebagai sampah visual. Mengganggu, tapi bisa disapu. Namun, masalah muncul ketika Prapanca, dalam usahanya untuk 'bertanggung jawab' atas produk sampingan vokalnya, mulai mengumpulkan hasil Fonokriya hariannya dan—atas saran Profesor Guntur yang berpikir ini adalah bentuk 'distribusi artefak'—menitipkannya di toko Ibu Rumbai.
+
+"Titip jual ya, Bu," kata Prapanca suatu sore, sambil menumpahkan sekarung penuh kerajinan mini ke konter Ibu Rumbai. Karung itu berisi campuran aneh dari vas bunga seukuran jari, patung kerbau tanpa tanduk, tikar pandan selebar kartu nama, dan entah mengapa, banyak sekali miniatur flamingo keramik berwarna lumpur. Hujan flamingo ini terjadi setelah Prapanca berdebat sengit (dan cepat) tentang resep gulai bebek terbaik. Hubungannya? Tidak ada yang tahu, termasuk Profesor Guntur yang hanya mencatatnya sebagai "Anomali Ornitologis Tropis."
+
+Ibu Rumbai menatap tumpukan itu dengan ekspresi datar yang menyembunyikan kekesalan mendalam. "Dijual ke siapa, Prapanca? Semut kolektor?" sindirnya.
+"MungkinkalaudikemasbagusadaminatnyaBu," jawab Prapanca cepat, tanpa sadar menghasilkan tiga buah sendok kayu mini yang jatuh ke dalam toples kerupuk Ibu Rumbai.
+"Keluar!" bentak Ibu Rumbai, menunjuk pintu dengan spatula penggorengan.
+
+Namun, Prapanca (dan Profesor Guntur yang bertindak sebagai 'manajer artefak') pantang menyerah. Setiap beberapa hari, mereka akan datang membawa 'stok baru'. Ibu Rumbai, setelah protes keras yang hanya menghasilkan lebih banyak kerajinan mini (termasuk satu set alat musik gamelan seukuran kotak korek api saat Ibu Rumbai mengomel tentang kebisingan), akhirnya menyerah dengan syarat: semua barang itu diletakkan di satu sudut khusus berlabel "Zona Eksperimen Fonokriya - Beli Risiko Sendiri."
+
+Anehnya, beberapa turis nyasar atau kolektor barang aneh sesekali membeli beberapa item. Bukan karena kualitasnya, tapi karena ceritanya yang absurd. Seorang pria dari kota besar pernah membeli satu kantong penuh miniatur sepatu bot dengan harga lumayan, hanya karena ia merasa itu "sangat post-modern." Ibu Rumbai tidak mengerti apa itu post-modern, tapi ia menerima uangnya dengan senang hati, meskipun keuntungannya hampir tidak cukup untuk menutupi biaya sabun pembersih lantai ekstra yang ia butuhkan untuk membersihkan debu kerajinan Prapanca.
+
+Masalah terbesar Ibu Rumbai adalah flamingo keramik berwarna lumpur itu. Entah mengapa, flamingo ini adalah produk Fonokriya Prapanca yang paling sering muncul dan paling tidak laku. Stoknya menumpuk di sudut toko, tatapan kosong mata keramiknya seolah mengejek Ibu Rumbai. "Kenapa harus flamingo?" keluhnya pada suatu malam sepi, sambil menatap tumpukan unggas keramik kusam itu. "Kenapa bukan sesuatu yang berguna? Seperti tusuk gigi? Atau kancing?" Seolah menjawab keluhannya, seekor cicak jatuh dari langit-langit dan mendarat tepat di atas kepala salah satu flamingo, membuatnya tampak seperti memakai topi yang sangat tidak serasi. Ibu Rumbai hanya bisa menghela napas.
+
+## Bab IV: Insiden Angsa Agresif dan Flamingo Penyelamat
+
+Desa Dengung Cepat memiliki satu masalah kronis selain Prapanca: seekor angsa jantan bernama Si Putih Ganas. Si Putih Ganas bukanlah angsa biasa. Ia memiliki teritori yang luas (seluruh desa, menurutnya), temperamen seburuk politisi kalah pemilu, dan kebencian mendalam terhadap apa pun yang bergerak lebih cepat darinya—yang berarti ia sangat membenci Prapanca.
+
+Setiap kali Prapanca melintas di dekat area kekuasaan Si Putih Ganas (biasanya di sekitar balai desa atau lapangan tempat anak-anak bermain), angsa itu akan mengejarnya dengan desisan marah dan kepakan sayap yang mengintimidasi. Prapanca, tentu saja, akan bereaksi dengan panik dan berbicara lebih cepat dari biasanya, yang ironisnya hanya membuat Si Putih Ganas semakin marah dan menghasilkan lebih banyak kerajinan tangan mini yang berjatuhan di sepanjang rute pelariannya. Ini adalah siklus yang melelahkan dan memalukan bagi Prapanca.
+
+Suatu sore, Prapanca sedang dalam perjalanan menuju toko Ibu Rumbai untuk 'menyetor' hasil Fonokriya terbarunya (kali ini banyak sekali miniatur kincir angin setelah ia mengomentari betapa lambatnya pelayanan di kantor pos). Seperti biasa, ia mengambil jalan pintas melewati lapangan desa. Dan seperti biasa, Si Putih Ganas sedang dalam mode patroli.
+
+"Oh tidak jangan lagi kumohonaku hanya inginmengantarkanini-" Ucapan panik Prapanca langsung memicu rentetan Fonokriya. Beberapa kincir angin mini jatuh di rumput, diikuti oleh beberapa miniatur traktor (ia sempat mengeluh tentang petani yang parkir sembarangan). Si Putih Ganas, melihat target favoritnya, langsung menyerbu dengan kecepatan mengejutkan untuk unggas sebesar itu.
+
+Prapanca berlari tunggang langgang, kata-katanya semakin cepat dan tidak jelas. "Aduh Tolong Angsanya Ngamuk Lagi Kenapa Harus Aku Terus..." Kali ini, kerajinan yang muncul lebih acak: beberapa sisir mini, satu set catur tanpa raja, dan—entah bagaimana—beberapa flamingo keramik berwarna lumpur yang identik dengan yang menumpuk di toko Ibu Rumbai.
+
+Saat Prapanca hampir tersudut di dekat tembok balai desa, salah satu flamingo keramik itu, yang baru saja muncul dari udara tipis di sebelahnya, terpental oleh getaran kakinya yang berlari. Flamingo mini itu terbang—atau lebih tepatnya, melayang jatuh—dengan lintasan yang aneh dan mendarat tepat di depan Si Putih Ganas.
+
+Angsa itu berhenti mendadak. Ia memiringkan kepalanya, menatap flamingo keramik lumpur itu dengan tatapan bingung. Mungkin warna lumpurnya yang tidak menarik? Mungkin bentuknya yang agak aneh? Atau mungkin angsa itu hanya terkejut melihat objek tak bergerak tiba-tiba muncul di jalurnya? Apapun alasannya, jeda singkat itu memberi Prapanca waktu yang cukup untuk melompati pagar rendah dan kabur menuju keamanan relatif toko Ibu Rumbai.
+
+Si Putih Ganas, setelah beberapa detik menatap flamingo itu, tampaknya kehilangan minat pada Prapanca. Ia mendekati flamingo keramik itu, mengendus-endusnya sebentar, lalu dengan jijik menyepaknya dengan kakinya yang berselaput sebelum berbalik dan berjalan pergi dengan angkuh.
+
+Prapanca, terengah-engah di depan toko Ibu Rumbai, menatap kembali ke lapangan. Ia melihat flamingo keramik kecil yang tergeletak sendirian di rumput. Flamingo yang sama yang selalu ia dan Ibu Rumbai keluhkan. Flamingo yang baru saja menyelamatkannya dari serangan angsa.
+
+"Bu Rumbai!" seru Prapanca saat masuk ke toko, masih sedikit gemetar. "Flamingonya! Flamingonya berguna!" Ia berbicara begitu cepat sehingga selusin flamingo mini baru bermunculan di sekitar kakinya.
+Ibu Rumbai, yang sedang menyusun kaleng sarden, hanya melirik tumpukan flamingo baru itu dan flamingo yang dibawa Prapanca. "Oh ya? Berguna untuk apa? Jadi umpan angsa?" tanyanya sinis.
+"Iya! Tepat sekali!" kata Prapanca antusias. "Kita bisa pasarkan sebagai 'Pengalih Perhatian Angsa Portabel'!"
+Ibu Rumbai memutar bola matanya begitu keras hingga Prapanca khawatir bola matanya akan menghasilkan kerajinan mini berbentuk bola mata. "Ambil flamingomu dan taruh di sudut sana, Prapanca. Dan sapu remah-remah ini sebelum aku berubah pikiran tentang mengizinkanmu masuk."
+
+Meskipun Ibu Rumbai tidak terkesan, Prapanca merasa sedikit lebih menghargai produk sampingan vokalnya hari itu. Setidaknya, salah satunya pernah berguna, meskipun dalam cara yang sangat spesifik dan absurd. Ia bahkan menyimpan satu flamingo lumpur di sakunya, sebagai jimat keberuntungan anti-angsa.
+
+## Bab V: Lomba Fonokriya Tahunan dan Kejutan di Akhir
+
+Untuk merayakan (atau mungkin mengejek) keunikan Prapanca, dan karena warga Desa Dengung Cepat memang suka alasan untuk berkumpul dan melakukan hal aneh, tercetuslah ide "Lomba Bicara Tercepat yang Menghasilkan Kerajinan Paling Tidak Berguna Tahunan." Profesor Guntur Bicara adalah penggagas utamanya, melihat ini sebagai kesempatan emas untuk mengumpulkan data komparatif.
+
+Peraturannya sederhana: Peserta (sejauh ini hanya Prapanca, karena tidak ada orang lain yang memiliki 'bakat' serupa) harus berbicara secepat mungkin selama lima menit tentang topik yang ditentukan oleh undian. Juri (terdiri dari Profesor Guntur, Ibu Rumbai yang terpaksa setuju karena diiming-imingi diskon pajak desa, dan Pak Kumis Goyang yang kumisnya akan bergoyang setuju jika kerajinan yang dihasilkan benar-benar tidak berguna) akan menilai berdasarkan tiga kriteria: Kecepatan Bicara (diukur oleh Profesor Guntur dengan alat KpM-nya), Jumlah Kerajinan yang Dihasilkan, dan Tingkat Ketidakbergunaan Kerajinan (dinilai secara subjektif oleh Ibu Rumbai dan Pak Kumis Goyang).
+
+Tahun ini, topik undian untuk Prapanca adalah "Manfaat Menanam Tauge di Dalam Sepatu." Prapanca menarik napas dalam-dalam, lalu meluncurkan rentetan kata dengan kecepatan penuh. "Manfaattaugedalamsepatuitusangatbanyaksatubisajadisumbermakanandaruratkalautersesatduamemberikansensasigelidikakiyangunikdanbisameningkatkansirkulasidar-"
+
+Kerajinan tangan mini mulai berhamburan. Kali ini variasinya luar biasa: sepatu bot mini (bisa diduga), beberapa gumpalan hijau kecil yang mungkin melambangkan tauge, beberapa miniatur buku catatan (mungkin karena kata 'manfaat'?), dan yang paling aneh, serangkaian sendok garpu plastik seukuran semut. Profesor Guntur sibuk mencatat, sesekali mengukur KpM Prapanca yang memecahkan rekor pribadinya. Ibu Rumbai tampak bosan, sementara kumis Pak Kumis Goyang bergetar hebat, menandakan tingkat ketidakbergunaan yang tinggi.
+
+Lima menit berakhir. Lapangan kecil di depan panggung darurat dipenuhi serpihan Fonokriya. Profesor Guntur mengumumkan hasilnya dengan bangga. "Kecepatan rata-rata 620 KpM! Jumlah artefak: 257! Tingkat ketidakbergunaan: Sangat Tinggi, dikonfirmasi oleh getaran kumis Pak Kumis Goyang!" Tepuk tangan meriah (dan sedikit bingung) terdengar dari penonton.
+
+Namun, saat Prapanca hendak menerima hadiahnya (sebuah piala berbentuk tanda tanya raksasa yang terbuat dari kaleng bekas), terjadi sesuatu yang tidak terduga. Salah seorang penonton, seorang remaja pendiam bernama Budi Pelan, tiba-tiba tersandung kabel mikrofon. Ia berteriak kaget, "Aduh!"
+
+Dan saat itu juga, dari udara di sekitar Budi Pelan, jatuh sebuah benda kecil. Bukan kerajinan tangan mini yang asal-asalan seperti milik Prapanca. Melainkan sebuah kelereng kaca yang sempurna, berkilauan indah di bawah sinar matahari sore.
+
+Semua orang terdiam. Profesor Guntur menjatuhkan buku catatannya. Ibu Rumbai berhenti mengipasi dirinya. Prapanca menatap Budi Pelan dengan mulut sedikit terbuka (tapi untungnya tidak cukup cepat untuk menghasilkan apa pun).
+
+Budi Pelan sendiri tampak paling terkejut. Ia memungut kelereng itu. "Saya... saya tidak sengaja," gumamnya pelan.
+
+Profesor Guntur adalah yang pertama pulih. Matanya berbinar dengan semangat penelitian yang baru. "Fenomenal! Varian baru! Fonokriya Presisi? Atau mungkin Akustikristalisasi Spontan? Budi! Ceritakan masa kecilmu! Dengan cepat!"
+
+Budi Pelan, yang jelas-jelas tidak terbiasa berbicara cepat atau menjadi pusat perhatian, hanya bisa menggelengkan kepala dan mundur perlahan. Prapanca memperhatikan Budi pergi, lalu melihat ke tumpukan kerajinan mininya yang tampak semakin menyedihkan dibandingkan kelereng mengkilap tadi. Untuk pertama kalinya, ia merasa Fonokriya Spontannya bukan hanya merepotkan, tapi juga... agak ketinggalan zaman. Mungkin sudah saatnya ia benar-benar mencoba bicara lebih pelan. Atau mungkin, ia bisa berkolaborasi dengan Budi? Kerajinan jelek Prapanca dengan kelereng indah Budi sebagai hiasan? Potensinya tak terbatas, dan pastinya, sangat absurd.
+
+---
+**Illustration:** "A slightly panicked Indonesian man, Prapanca Kilatlidah, stands mid-sentence with his mouth wide open, surrounded by a chaotic whirlwind of tiny, poorly made handicrafts falling around him like rain: miniature lopsided baskets, tiny ceramic flamingos the color of mud, small asymmetrical wooden masks. Beside him, an eccentric professor-type character, Profesor Guntur Bicara, with wild hair and thick glasses, excitedly takes notes in a large notebook, holding a strange measuring device made of spoons. In the background, a stern-looking middle-aged woman, Ibu Rumbai, owner of a cluttered shop, leans on a broom, looking utterly exasperated at the mess of miniature crafts accumulating on the ground."

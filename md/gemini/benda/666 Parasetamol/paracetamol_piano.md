@@ -1,0 +1,94 @@
+# Sonata Sakit Kepala di Gembrong Jaya
+
+Kota Gembrong Jaya memiliki dua kebanggaan nasional yang agak bertolak belakang, namun secara ajaib hidup berdampingan dalam harmoni yang sedikit sumbang. Pertama, kota ini adalah produsen tunggal Paracetamol merk "Cap Kaki Tiga Menari Tango", sebuah obat pereda nyeri yang diklaim mampu menyembuhkan sakit kepala akibat mendengarkan pidato politisi terlalu lama. Kedua, Gembrong Jaya adalah rumah bagi Aula Konser Megah Sentosa (sering disingkat AKMS, atau oleh warga lokal yang lebih jujur, "Gedung Gema Migrain"), yang membanggakan sebuah piano *grand concert* merek Steinway & Sons Seri D yang tutsnya konon lebih sensitif daripada perasaan remaja yang baru putus cinta.
+
+Hubungan antara paracetamol dan piano di Gembrong Jaya bukanlah sekadar kebetulan geografis. Ini adalah simbiosis yang rumit, dipelihara oleh tradisi, birokrasi, dan tingkat sakit kepala kronis kolektif yang menurut survei independen (yang didanai oleh produsen paracetamol lokal, jadi independensinya agak perlu dipertanyakan) setara dengan mencoba memahami formulir pajak sambil digelitik bulu ayam.
+
+## Sang Apoteker Presisi dan Pianis Berketergantungan
+
+Di jantung pusaran farmasi dan filharmoni ini berdiri Raditya Pangkas, kepala apoteker di Apotek Sehat Sentosa Selalu (sering disingkat ASSS, nama yang selalu menimbulkan sedikit senyum masam pada para pelanggannya). Raditya adalah pria yang hidupnya diatur oleh presisi dosis dan tanggal kedaluwarsa. Rak-rak obatnya tersusun secara alfabetis, lalu dikategorikan berdasarkan warna kemasan, dan akhirnya diurutkan berdasarkan nomor batch produksi. Kegemarannya pada keteraturan begitu ekstrem sehingga ia pernah menolak menjual obat batuk kepada seorang ibu yang panik karena si ibu salah menyebut nomor antrean – selisih satu digit. "Keteraturan adalah pilar peradaban, Bu," katanya dengan tenang, sambil merapikan tumpukan brosur vitamin C. "Tanpa nomor antrean yang benar, kita hanya selangkah lagi dari anarki dan dosis paracetamol yang tidak akurat."
+
+Di sisi lain spektrum obsesi Gembrong Jaya, ada Seruni Melodianti. Seorang pianis berbakat yang karirnya agak tersendat, bukan karena kurangnya kemampuan teknis, tapi karena keyakinan uniknya bahwa setiap kunci piano memiliki frekuensi resonansi spesifik yang hanya bisa diakses secara optimal setelah mengonsumsi dosis paracetamol tertentu. Untuk memainkan Chopin Nocturne Op. 9 No. 2, misalnya, ia memerlukan tepat 500mg paracetamol merk "Angin Sepoi", diminum 37 menit sebelum jari-jarinya menyentuh tuts pertama. Untuk Liszt La Campanella, dosisnya naik menjadi 750mg "Cap Badak Berlari", dikonsumsi dengan segelas air mineral bersuhu 21,5 derajat Celsius. Ritual ini membuat jadwal konsernya sama rumitnya dengan jadwal peluncuran roket antarplanet.
+
+Kehidupan di Gembrong Jaya berjalan dalam ritme yang dapat diprediksi: pagi hari diwarnai antrean di apotek, sore hari diisi latihan piano yang sayup-sayup terdengar dari jendela-jendela rumah, dan malam hari berpuncak pada perdebatan sengit di warung kopi tentang apakah sakit kepala tipe tegang lebih cocok diredakan dengan Sonata Beethoven atau paracetamol rasa durian (produk eksperimental yang untungnya cepat ditarik dari peredaran).
+
+## Kompetisi yang Menjanjikan Kupu-Kupu Berdendang
+
+Semua berubah ketika Walikota Gembrong Jaya, Bapak Purnomo Cekot-Cekot – seorang pria tambun dengan koleksi dasi kupu-kupu yang mengkhawatirkan dan riwayat sakit kepala legendaris – mengumumkan Kompetisi Piano Tahunan "Dentingan Pereda Nyeri". Biasanya, hadiah kompetisi ini adalah trofi berbentuk tuts piano emas (imitasi, tentu saja) dan kesempatan tampil solo di AKMS. Tapi tahun ini, Bapak Purnomo, yang baru saja menandatangani kontrak eksklusif yang agak mencurigakan, mengumumkan hadiah utama yang membuat seluruh kota menahan napas (sebagian karena terkejut, sebagian karena efek samping obat): suplai seumur hidup Paracetamol merk "Kupu-Kupu Berdendang".
+
+Di sinilah keanehan mulai merayap masuk, seperti efek samping langka yang tidak tercantum di brosur. Paracetamol "Kupu-Kupu Berdendang" adalah produk yang hampir terlupakan. Diluncurkan lima tahun lalu dengan kampanye pemasaran besar-besaran ("Rasakan Simfoni Keringanan!"), produk ini dengan cepat ditarik dari pasaran karena efek samping yang sangat spesifik dan membingungkan: menyebabkan penggunanya mengalami cegukan musikal yang tak terkendali, biasanya dalam tangga nada C Mayor. Produk ini menjadi legenda urban, bahan olok-olok, dan akhirnya menghuni gudang berdebu di pinggiran kota.
+
+Pengumuman ini memicu reaksi beragam. Raditya Pangkas mengerutkan kening, mencatat lonjakan permintaan informasi tentang "Kupu-Kupu Berdendang" di sistem komputernya. Ini mengganggu keteraturan dunianya. "Produk gagal," gumamnya pada rak botol antiseptik. "Tidak stabil. Tidak bisa diprediksi. Seperti mencoba meresepkan obat berdasarkan zodiak."
+
+Sementara itu, mata Seruni Melodianti berbinar. Suplai paracetamol seumur hidup! Ini adalah mimpi yang menjadi kenyataan. Bayangkan, tidak perlu lagi menghitung persediaan "Angin Sepoi" atau panik mencari "Cap Badak Berlari" di malam hari. Ia langsung menyusun jadwal latihan baru yang melibatkan eksperimen dosis dengan sisa-sisa "Kupu-Kupu Berdendang" yang berhasil ia dapatkan dari pasar gelap (yang bertransaksi menggunakan sandi berbasis not balok).
+
+Saingan utama Seruni, seorang pianis dengan ambisi besar dan nama yang ironisnya sangat tidak harmonis, Gregorius Nada Sumbang, juga melihat peluang. Gregorius tidak percaya pada ritual paracetamol Seruni, menganggapnya takhayul murahan. Namun, hadiah suplai paracetamol seumur hidup tetaplah menggiurkan. "Mungkin bisa dijual kembali," pikirnya licik, sambil memoles kacamata tebalnya. "Atau setidaknya, cukup untuk meredakan sakit kepala yang disebabkan oleh permainan Seruni."
+
+## Latihan, Teori Konspirasi, dan Cegukan Musikal
+
+Persiapan kompetisi mengubah Gembrong Jaya menjadi medan pertempuran sonata dan spekulasi farmasi. Seruni berlatih siang malam di apartemen kecilnya yang dindingnya dipenuhi grafik hubungan antara dosis paracetamol, kelembaban udara, dan kecepatan arpeggio. Tetangganya mulai mengeluh, bukan karena suara piano, tapi karena suara cegukan aneh yang kini sering terdengar mengiringi lantunan musik klasik. "Do.. re.. mi.. *hik!*.. fa.. sol.. *hik!*.. la.. si.. *hik!*.. do..," begitu bunyinya, dalam ritme yang mengganggu namun anehnya konsisten.
+
+Raditya Pangkas, didorong oleh naluri keteraturannya yang terusik, memulai penyelidikan tidak resmi. Ia menggali arsip lama di apoteknya, mencari data tentang "Kupu-Kupu Berdendang". Ia menemukan laporan uji klinis yang tidak lengkap, catatan tentang bahan aktif misterius yang disebut "Sonatinol Forte", dan memo internal yang ditulis dengan tergesa-gesa tentang "efek auditori tak terduga". Semakin dalam ia menggali, semakin ia yakin ada sesuatu yang sangat tidak beres dengan paracetamol ini dan kompetisi yang menjadikannya hadiah utama. Ia bahkan mulai mencurigai Walikota Purnomo Cekot-Cekot memiliki motif tersembunyi di balik ini semua, mungkin terkait dengan saham rahasianya di perusahaan farmasi yang kini bangkit dari kubur.
+
+Sementara itu, Gregorius Nada Sumbang menyebarkan rumor. Ia berbisik kepada siapa saja yang mau mendengarkan (dan beberapa yang tidak) bahwa Seruni menggunakan "doping farmasi" untuk meningkatkan permainannya. Ia bahkan mencoba melaporkannya ke Komite Etik Pianis Gembrong Jaya (sebuah badan yang terdiri dari tiga pensiunan guru les piano yang lebih sibuk berdebat tentang resep kue lapis terbaik). Laporannya ditolak karena formulir pengaduannya salah warna tinta.
+
+Di tengah hiruk pikuk ini, sebuah detail kecil yang tampak tidak penting mulai menarik perhatian Raditya. Dalam salah satu laporan uji klinis "Kupu-Kupu Berdendang", disebutkan bahwa efek cegukan musikal hanya muncul jika paracetamol dikonsumsi bersamaan dengan minuman bersoda rasa jeruk nipis. Raditya mengangkat alis. Ia teringat sesuatu. Walikota Purnomo Cekot-Cekot terkenal selalu membawa sebotol minuman bersoda rasa jeruk nipis kemana-mana, katanya untuk "menjaga kejernihan pikiran" saat sakit kepalanya kambuh. Sebuah kebetulan? Raditya tidak percaya pada kebetulan, terutama jika menyangkut farmakologi dan politisi lokal.
+
+## Babak Penyisihan yang Anehnya Harmonis
+
+Babak penyisihan Kompetisi "Dentingan Pereda Nyeri" diadakan di aula samping AKMS yang lebih kecil, yang karpetnya memiliki pola membingungkan menyerupai grafik EKG. Suasananya tegang, dipenuhi aroma campuran antara semir piano, antiseptik (beberapa kontestan tampak membawa semprotan sendiri), dan sedikit aroma samar jeruk nipis dari arah kursi VIP tempat Walikota Purnomo duduk.
+
+Satu per satu kontestan tampil. Ada yang bermain dengan teknik sempurna tapi tanpa jiwa, ada yang bermain dengan penuh semangat tapi sering salah nada (seperti Gregorius Nada Sumbang, yang penampilannya diwarnai beberapa akord yang terdengar seperti kucing berkelahi di atas keyboard). Lalu tibalah giliran Seruni Melodianti.
+
+Ia naik ke panggung dengan langkah anggun namun sedikit bergetar. Ia duduk di depan piano, menarik napas dalam-dalam, dan meminum segelas air dari botol yang dibawanya sendiri. Penonton menahan napas. Raditya Pangkas, yang menyelinap masuk dan berdiri di belakang, menyipitkan mata. Ia memperhatikan botol air Seruni. Tidak ada label merk paracetamol yang terlihat. Tapi ada sesuatu yang lain... kilatan hijau samar di dasar botol?
+
+Seruni mulai bermain. Dan sesuatu yang luar biasa terjadi. Jari-jarinya menari di atas tuts dengan kecepatan dan presisi yang belum pernah ia tunjukkan sebelumnya. Musik mengalir deras, bukan hanya technically perfect, tapi juga penuh emosi yang meluap-luap. Penonton terpesona. Bahkan Gregorius Nada Sumbang tampak terpana, mulutnya sedikit terbuka.
+
+Namun, ada yang aneh. Lagu yang dimainkannya... tidak ada yang mengenalinya. Itu bukan Chopin, bukan Liszt, bukan Beethoven. Itu adalah melodi yang kompleks, indah, namun sama sekali asing. Dan semakin lama ia bermain, semakin banyak penonton yang mulai bergumam. Beberapa mulai mengangguk-angguk mengikuti irama tanpa sadar. Yang lain mulai mengetuk-ngetukkan jari. Dan beberapa, terutama yang duduk di dekat Walikota Purnomo (yang sedang asyik meneguk minuman soda jeruk nipisnya), mulai cegukan. *Hik!*.. *Hik!*.. dalam nada C Mayor yang sempurna.
+
+Seruni menyelesaikan penampilannya dengan dentingan akord terakhir yang megah. Hening sejenak, lalu tepuk tangan membahana. Para juri tampak bingung namun terkesan. Saat Seruni membungkuk, Raditya melihatnya sekilas tersenyum penuh arti ke arah Walikota Purnomo.
+
+## Pengungkapan di Apotek dan Orkestra Cegukan
+
+Malam itu, Raditya Pangkas tidak bisa tidur. Permainan Seruni, cegukan penonton, senyum misterius, minuman jeruk nipis Walikota... potongan-potongan puzzle itu berputar di kepalanya seperti tablet paracetamol dalam segelas air. Ia kembali ke apoteknya yang sunyi, menyalakan komputer, dan mulai menggali lebih dalam.
+
+Ia meretas (dengan susah payah, karena password default "apotek123" ternyata sudah diganti menjadi "sakitkepalaohsakitkepala") database internal perusahaan farmasi yang memproduksi "Kupu-Kupu Berdendang". Di sana, terkubur di bawah laporan keuangan dan daftar keluhan pelanggan, ia menemukannya: sebuah proyek rahasia bernama "Proyek Orpheus". Tujuannya bukan untuk meredakan sakit kepala, tapi untuk *meningkatkan* kemampuan musikal secara drastis. Sonatinol Forte, bahan aktifnya, bekerja langsung pada pusat auditori dan motorik otak, menciptakan hubungan sinestetik antara suara dan gerakan.
+
+Efek samping cegukan musikal itu? Itu adalah *bug* awal, yang muncul hanya jika Sonatinol Forte bereaksi dengan asam sitrat dalam konsentrasi tinggi – seperti yang ditemukan dalam minuman bersoda rasa jeruk nipis. Perusahaan telah menemukan cara untuk menstabilkannya, tetapi proyek itu dihentikan karena dianggap "terlalu tidak etis" (dan mungkin karena subjek uji coba mulai mencoba mengubah simfoni Beethoven menjadi musik disko).
+
+Paracetamol "Kupu-Kupu Berdendang" yang asli memang produk gagal. Tapi batch baru yang diproduksi khusus untuk hadiah kompetisi ini... itu adalah versi stabil dari Sonatinol Forte, yang disamarkan sebagai paracetamol biasa. Dan Walikota Purnomo? Ia bukan hanya sponsor, ia adalah *subjek uji coba pertama* yang sukses (setelah bertahun-tahun gagal), yang kini terobsesi untuk menyebarkan "bakat" barunya kepada seluruh kota melalui kompetisi ini. Ia memberikan pasokan rahasia "Kupu-Kupu Berdendang" versi baru kepada Seruni, menjelaskan cara kerjanya, dengan imbalan Seruni membantunya memenangkan kontrak distribusi eksklusif jika kompetisi sukses. Minuman jeruk nipisnya? Itu hanya kebiasaan lama yang kebetulan memicu efek samping pada orang lain yang mungkin secara tidak sengaja terpapar versi lama atau dosis yang tidak stabil.
+
+Raditya tercengang. Ini bukan sekadar kompetisi piano dengan hadiah aneh. Ini adalah konspirasi farmasi skala kota kecil yang absurd!
+
+Sementara itu, di seluruh Gembrong Jaya, efek "Kupu-Kupu Berdendang" mulai menyebar. Orang-orang yang menonton penampilan Seruni, atau yang mungkin secara tidak sengaja bersentuhan dengan kontestan lain yang mencoba sampel hadiah, mulai menunjukkan bakat musik yang luar biasa namun sangat spesifik. Tukang pos mulai mengirimkan surat sambil bersenandung opera dalam bahasa Italia yang fasih. Penjual bakso mulai memukul mangkuknya dalam irama samba yang kompleks. Dan yang paling mengganggu, rapat dewan kota berubah menjadi sesi improvisasi jazz yang kacau balau. Semua orang bisa bermain atau bernyanyi dengan indah, tapi mereka hanya bisa membawakan satu lagu: melodi aneh yang dimainkan Seruni di babak penyisihan. Kota itu berubah menjadi orkestra satu lagu yang gila.
+
+## Final yang Sumbang dan Resolusi Farmasi
+
+Malam final Kompetisi "Dentingan Pereda Nyeri" adalah puncak dari segala keabsurdan. Aula Konser Megah Sentosa penuh sesak. Di barisan depan, Walikota Purnomo Cekot-Cekot tersenyum lebar, sesekali cegukan nada tinggi. Di panggung, piano Steinway tampak berkilauan di bawah sorotan lampu, seolah tidak menyadari kekacauan farmakologis yang melanda kota.
+
+Gregorius Nada Sumbang tampil pertama. Anehnya, permainannya sempurna. Terlalu sempurna. Ia memainkan melodi misterius yang sama persis seperti yang dimainkan Seruni, tanpa satu kesalahan pun, namun dengan ekspresi wajah bingung seolah ia tidak tahu apa yang sedang dilakukan tangannya. Penonton, yang sebagian besar juga sudah "terkontaminasi", mengangguk setuju dalam harmoni yang mengerikan.
+
+Lalu giliran Seruni. Ia tampak ragu. Ia melihat ke arah Raditya, yang berdiri di dekat pintu keluar, memegang sebuah map tebal berisi bukti-bukti hasil peretasannya. Seruni melirik ke arah Walikota, yang memberinya anggukan penuh semangat. Ia duduk di depan piano. Keheningan mencekam.
+
+Alih-alih memainkan melodi misterius itu lagi, Seruni mulai memainkan lagu yang sangat sederhana dan familiar: "Cicak di Dinding". Ia memainkannya dengan lambat, hampir ragu-ragu. Penonton bingung. Walikota Purnomo mengerutkan kening.
+
+Tiba-tiba, Raditya Pangkas melangkah maju. "Hentikan kompetisi ini!" serunya, suaranya menggema di aula. "Ini bukan kompetisi, ini eksperimen ilegal!"
+
+Ia membacakan temuannya tentang Proyek Orpheus, Sonatinol Forte, dan peran Walikota. Kekacauan meletus. Orang-orang mulai saling pandang, lalu ke jari-jari mereka sendiri yang seolah memiliki kemauan sendiri. Walikota Purnomo mencoba menyangkal, tetapi cegukan C Mayor-nya yang semakin keras mengkhianatinya.
+
+Di tengah keributan itu, Seruni terus memainkan "Cicak di Dinding". Dan sesuatu yang lebih aneh terjadi. Semakin lama ia bermain, semakin banyak orang yang cegukan musiknya mereda. Para musisi dadakan mulai kehilangan "bakat" mereka. Tukang pos berhenti bernyanyi opera, penjual bakso kembali memukul mangkuknya dengan irama monoton yang biasa. Seolah-olah melodi sederhana itu bertindak sebagai penawar bagi Sonatinol Forte.
+
+Mengapa "Cicak di Dinding"? Tidak ada yang tahu pasti. Raditya kemudian berteori bahwa kesederhanaan ekstrem dari lagu itu entah bagaimana "mereset" jalur saraf yang terlalu terstimulasi oleh Sonatinol Forte, seperti mematikan dan menyalakan kembali komputer yang error. Atau mungkin, seperti yang disindir oleh beberapa warga sinis, lagu itu begitu membosankan sehingga otak menolak untuk memprosesnya lebih lanjut.
+
+## Epilog: Ketenangan (dan Sakit Kepala) yang Kembali
+
+Kompetisi dibatalkan. Walikota Purnomo Cekot-Cekot mengundurkan diri dengan alasan "sakit kepala yang tak tertahankan" (kali ini mungkin benar). Perusahaan farmasi di balik "Kupu-Kupu Berdendang" menghadapi tuntutan hukum dan dengan cepat bangkrut untuk kedua kalinya.
+
+Seruni Melodianti, setelah sempat menjadi pusat skandal, menemukan ketenaran yang berbeda. Ia membuka sekolah musik yang mengajarkan "Terapi Piano Sederhana" untuk korban efek samping obat aneh. Ia tidak lagi membutuhkan paracetamol untuk bermain; ternyata yang ia butuhkan hanyalah sedikit kekacauan farmasi untuk menyadarkannya bahwa bakat sejatinya tidak bergantung pada pil.
+
+Raditya Pangkas kembali ke keteraturan apoteknya, meskipun kini ia menyimpan sebotol kecil penawar "Cicak di Dinding" di bawah meja kasirnya, untuk berjaga-jaga. Ia juga menambahkan kategori baru dalam sistem pengarsipannya: "Obat dengan Efek Samping Musikal yang Tidak Diinginkan".
+
+Gembrong Jaya perlahan kembali normal. Tingkat sakit kepala kronis kembali ke level yang "sehat" menurut standar lokal. Konser piano kembali diadakan di AKMS, memainkan repertoar standar yang aman dan membosankan. Dan Paracetamol "Cap Kaki Tiga Menari Tango" kembali menjadi raja pereda nyeri, meskipun penjualannya sedikit menurun – mungkin karena orang-orang mulai curiga bahwa semua paracetamol memiliki potensi untuk mengubah mereka menjadi pemain ukulele yang kompulsif. Kehidupan kembali tenang, membosankan, dan sedikit pusing. Persis seperti yang disukai warga Gembrong Jaya.
+
+---
+**Illustration:** "An absurdly chaotic concert hall scene in Gembrong Jaya. On stage, a grand piano is being played beautifully but manically by Seruni Melodianti, while her rival Gregorius Nada Sumbang watches in stunned horror. In the audience, Mayor Purnomo Cekot-Cekot is hiccuping musical notes (C Mayor) while sipping bright green lime soda. Other audience members are spontaneously breaking into perfectly harmonized but nonsensical opera singing or playing air instruments with intense concentration. In the background, the neurotic apothecary Raditya Pangkas is frantically waving papers, trying to expose the pharmaceutical conspiracy amidst the musical mayhem. The overall style is colorful, slightly surreal, and comedic."

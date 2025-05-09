@@ -1,0 +1,76 @@
+# Anomali Serat Katun di Gang Melati
+
+Pak Purnomo adalah seorang pria yang mendekati usia senja dengan keanggunan seekor tapir yang baru saja menyadari bahwa ia lupa di mana meletakkan kunci rumahnya. Hidupnya berjalan dalam ritme yang bisa diprediksi, sebagian besar ditentukan oleh jadwal siaran berita pagi, waktu minum kopi sore, dan kondisi handuk mandinya. Handuk mandi terakhir inilah yang baru-baru ini menjadi sumber disrupsi kecil dalam alam semesta pribadinya yang tertata rapi, memicu serangkaian kejadian yang bahkan menurut standar Gang Melati—sebuah gang yang pernah menyaksikan kompetisi memancing di selokan saat musim kemarau—tergolong aneh.
+
+## ## Pembelian yang Dipertanyakan
+
+Semua bermula beberapa minggu sebelumnya, ketika handuk mandi kesayangan Pak Purnomo, sebuah pusaka berwarna biru pudar yang telah menemaninya lebih lama dari beberapa pemerintahan, akhirnya menyerah pada entropi. Handuk itu menipis hingga pada titik di mana menggunakannya lebih terasa seperti menggosok badan dengan hologram handuk daripada dengan benda penyerap air sungguhan. Dengan berat hati, Pak Purnomo menyadari bahwa sebuah era telah berakhir.
+
+Mencari pengganti bukanlah tugas yang mudah. Pak Purnomo memiliki kriteria spesifik untuk handuk: harus menyerap dengan efisien, tidak terlalu kasar, dan idealnya, tidak memiliki gambar karakter kartun yang tersenyum lebar seolah mengejek kondisi basah kuyup penggunanya. Setelah pencarian yang sia-sia di beberapa toko serba ada modern yang hanya menawarkan handuk dengan tingkat kelembutan sintetis yang mencurigakan atau warna neon yang bisa membakar retina, ia tanpa sengaja menemukan sebuah toko kecil yang tersembunyi di antara bengkel las dan warung makan Padang. Toko itu tidak memiliki nama, hanya papan kayu lapuk dengan tulisan tangan "Aneka Kebutuhan Rumah Tangga... Mungkin."
+
+Di dalam toko yang remang-remang dan beraroma kapur barus campur misteri, di antara tumpukan panci penyok dan jam dinding berbentuk nanas, Pak Purnomo menemukan sebuah handuk. Warnanya cokelat tanah yang netral, tampak kokoh. Namun, ada sesuatu yang sedikit janggal. Handuk itu terasa *terlalu* tebal, hampir seperti karpet miniatur. Dan polanya... oh, polanya. Sekilas tampak seperti motif geometris biasa, tetapi jika diamati lebih lama, garis-garisnya seolah berdenyut lembut, menciptakan ilusi optik yang membuat kepala sedikit pusing, mirip efek menatap layar televisi rusak terlalu dekat. Penjaga toko, seorang pria tua dengan kacamata setebal dasar botol limun yang tampaknya lebih tertarik pada teka-teki silang daripada transaksi komersial, hanya menggumamkan harga yang anehnya sangat murah. Pak Purnomo, lelah mencari, memutuskan untuk membelinya. "Setidaknya tebal," pikirnya, "pasti menyerap."
+
+## ## Insiden Lantai Kamar Mandi
+
+Handuk baru itu memang menyerap. Bahkan, ia menyerap air dengan keagresifan yang hampir mengkhawatirkan, membuat kulit terasa kering kerontang seketika. Pak Purnomo butuh beberapa hari untuk terbiasa dengan efisiensi brutalnya. Namun, masalah sebenarnya muncul bukan saat handuk digunakan, melainkan saat ia tidak digunakan.
+
+Suatu Selasa pagi yang cerah dan tidak menaruh curiga, Pak Purnomo baru saja selesai mandi. Merasa segar dan siap menghadapi hari (yang kemungkinan besar melibatkan membaca koran dan mengomentari harga cabai), ia melangkah keluar dari kamar mandi. Dan di sanalah ia terjadi. Handuk baru berwarna cokelat tanah itu, yang seharusnya tergantung rapi di gantungan, entah bagaimana tergeletak di lantai tepat di jalur langkahnya.
+
+Pak Purnomo, yang refleksnya telah sedikit melambat seiring bertambahnya usia dan konsumsi gorengan, tidak sempat menghindar. Kakinya tersangkut pada gumpalan serat katun tebal itu. Dunia berputar sejenak dalam kaleidoskop ubin kamar mandi, pasta gigi, dan kesadaran samar bahwa gravitasi masih merupakan kekuatan yang patut diperhitungkan. Ia jatuh. Bukan jatuh yang elegan atau dramatis, melainkan jenis jatuh yang melibatkan suara gedebuk yang solid dan beberapa umpatan tertahan.
+
+Ia mendarat dengan posisi yang tidak anggun di lantai yang dingin, pinggulnya berdenyut memprotes perlakuan kasar itu. Sambil mengerang pelan, ia menatap handuk yang kini teronggok tak berdosa beberapa senti darinya. "Handuk sialan," gumamnya. Ia belum menyadari bahwa 'kesialan' itu baru saja dimulai dan memiliki jangkauan yang jauh melampaui lantai kamar mandinya.
+
+## ## Resonansi Kekacauan Skala Mikro
+
+Saat Pak Purnomo sedang berusaha mengumpulkan kembali martabatnya (dan memastikan tidak ada tulang yang patah), serangkaian peristiwa aneh terjadi hampir bersamaan di sekitar Gang Melati. Di seberang jalan, Bu Retno, ratu gosip tak terbantahkan sekaligus pemilik koleksi pot bunga terakota yang dibanggakannya, sedang menyiram tanaman Begonia kesayangannya. Tiba-tiba, tanpa angin, tanpa getaran, salah satu pot termahalnya—yang berbentuk kepala Cupid gemuk—retak menjadi dua dengan suara 'krak' yang memilukan. Bu Retno menjerit, lebih karena keterkejutan daripada kehilangan finansial.
+
+Beberapa meter dari sana, Mas Bejo, penjual gorengan favorit gang yang terkenal dengan bakwan udangnya yang legendaris dan perenungan filosofisnya tentang kerenyahan, sedang menyiapkan dagangannya. Tepat pada saat Pak Purnomo mencium lantai, gerobak Mas Bejo, yang telah diparkir dengan rem tangan terkunci rapat di permukaan datar, tiba-tiba meluncur maju sekitar tiga meter sebelum menabrak tiang listrik dengan bunyi 'dung' yang lembut namun cukup untuk menumpahkan sebagian besar adonan bakwan ke aspal. Mas Bejo menatap adonan yang meleber itu dengan ekspresi campuran antara kebingungan dan pencerahan mendadak tentang kefanaan materi.
+
+Dan mungkin yang paling aneh, Kucing Oranye Kompleks—seekor kucing liar jantan berperut buncit yang biasanya menghabiskan waktunya tidur di bawah mobil atau menatap manusia dengan tatapan menghakimi—tiba-tiba melompat ke atas pagar tembok, menegakkan tubuh, dan dengan suara serak yang mengejutkan, menyanyikan bait pertama lagu dangdut koplo populer tentang cinta segitiga dan hutang pinjol. Nyanyian itu berlangsung sekitar lima detik sebelum ia berhenti mendadak, menguap, lalu kembali menatap dunia dengan sikap acuh tak acuh yang sama seperti biasanya, seolah insiden vokal barusan hanyalah gangguan kecil dalam jadwal tidur siangnya.
+
+Tak satu pun dari mereka—Bu Retno, Mas Bejo, atau para penghuni gang yang kebetulan menyaksikan Kucing Oranye beraksi—menghubungkan kejadian aneh ini dengan insiden tersandungnya Pak Purnomo di kamar mandi pribadinya. Alam semesta, bagaimanapun, tampaknya memiliki selera humor yang sangat spesifik dan jaringan konektivitas yang absurd.
+
+## ## Teori Konspirasi Lokal dan Handuk Bumerang
+
+Kabar tentang pot pecah, gerobak meluncur, dan kucing berdangdut menyebar di Gang Melati lebih cepat daripada diskon minyak goreng di supermarket. Bu Retno, setelah pulih dari keterkejutannya, segera melancarkan investigasi ala detektif amatir. Kecurigaannya, tanpa bukti logis apa pun, langsung tertuju pada Pak Purnomo. "Pasti Pak Purnomo sedang mencoba ilmu hitam baru!" serunya kepada siapa saja yang mau mendengarkan, "Saya lihat kemarin dia beli kemenyan di warung sebelah!" (Pak Purnomo sebenarnya membeli obat nyamuk bakar).
+
+Mas Bejo, di sisi lain, mengambil pendekatan yang lebih introspektif. Sambil membersihkan adonan bakwan dari aspal, ia bergumam tentang hukum karma, efek kupu-kupu, dan kemungkinan bahwa alam semesta sedang mencoba memberitahunya untuk beralih profesi menjadi penulis puisi.
+
+Sementara itu, Pak Purnomo mulai merasakan ada yang tidak beres. Kejadian tersandung itu sendiri sudah cukup mengganggu, tetapi handuk itu... ada sesuatu yang salah dengan handuk itu. Ia memutuskan untuk menyingkirkannya. Sore itu, ia memasukkan handuk tebal berwarna cokelat itu ke dalam kantong plastik hitam, mengikatnya rapat-rapat, dan membuangnya ke tempat sampah umum di ujung gang. Ia merasa lega, seolah baru saja mengeluarkan pengaruh buruk dari rumahnya.
+
+Keesokan paginya, saat ia membuka pintu untuk mengambil koran, jantungnya hampir melompat keluar dari rongga dada. Handuk itu ada di sana, tergantung rapi di gagang pintu depan rumahnya, sedikit lembab oleh embun pagi, polanya seolah menyeringai padanya. Pak Purnomo mencoba lagi. Ia membawanya ke tempat sampah yang lebih jauh, di kompleks perumahan sebelah. Handuk itu kembali keesokan harinya, kali ini terlipat rapi di keset depan. Ia mencoba membakarnya, tetapi serat katun tebal itu menolak terbakar, hanya mengeluarkan bau aneh seperti roti panggang gosong dan kesedihan. Ia mencoba menguburnya di halaman belakang; keesokan paginya ia menemukannya digunakan sebagai alas tidur oleh Kucing Oranye Kompleks. Handuk itu tampaknya memiliki kemampuan bumerang yang luar biasa dan ikatan yang tidak sehat dengan Pak Purnomo.
+
+## ## Investigasi yang Buntu (dan Sedikit Lembab)
+
+Merasa putus asa dan sedikit paranoid, Pak Purnomo memutuskan untuk melacak asal-usul handuk terkutuk itu. Ia kembali ke lokasi toko kecil tempat ia membelinya beberapa minggu lalu. Namun, yang ia temukan hanyalah kekecewaan dan kebingungan lebih lanjut. Toko "Aneka Kebutuhan Rumah Tangga... Mungkin." itu telah lenyap. Di tempatnya kini berdiri sebuah gerai baru yang mengilap dengan nama "Spesialis Sumpit Kidal Profesional". Tidak ada jejak toko lama, tidak ada penjaga toko berkacamata tebal, hanya rak-rak penuh sumpit yang dirancang secara ergonomis untuk populasi minoritas pengguna tangan kiri.
+
+Pak Purnomo bertanya kepada pemilik gerai sumpit, seorang wanita muda energik yang berbicara dengan antusiasme seorang motivator, tentang toko sebelumnya. Wanita itu menatapnya dengan bingung. "Toko apa, Pak? Setahu saya tempat ini sudah kosong selama berbulan-bulan sebelum kami renovasi."
+
+Ini semakin aneh. Apakah Pak Purnomo hanya berhalusinasi membeli handuk itu? Tapi handuk itu nyata, terbukti dari kehadirannya yang persisten dan kemampuannya menyebabkan gangguan mikro di sekitarnya. Ia pulang dengan perasaan lebih bingung dari sebelumnya, mencengkeram handuk yang entah bagaimana berhasil menyelinap kembali ke dalam tas belanjaannya saat ia tidak melihat. Handuk itu terasa sedikit lembab, seolah baru saja menangis atau berkeringat karena gugup.
+
+## ## Ritual Penetralisir Berbahan Dapur
+
+Setelah berminggu-minggu hidup dalam bayang-bayang handuk bumerang dan kekacauan kecil yang menyertainya (termasuk insiden di mana semua jam di rumah Bu Retno tiba-tiba berjalan mundur selama lima menit), Pak Purnomo mencapai batas kesabarannya. Ia tidak bisa terus hidup seperti ini. Karena metode konvensional gagal, ia memutuskan untuk mencoba pendekatan yang tidak konvensional, bahkan cenderung konyol.
+
+Ia teringat sebuah artikel yang pernah ia baca di majalah wanita bekas tentang 'membersihkan energi negatif' menggunakan bahan-bahan rumah tangga. Meskipun ia biasanya menganggap hal semacam itu omong kosong, keputusasaan membuatnya terbuka pada ide-ide baru. Maka, pada suatu malam Kamis Kliwon (pemilihan hari yang sepenuhnya kebetulan, tapi menambah nuansa dramatis), Pak Purnomo menyiapkan ritual penetralisirnya.
+
+Di tengah ruang tamunya, ia meletakkan baskom besar berisi campuran air garam pekat, cuka apel, perasan jeruk nipis, dan sejumput bubuk kunyit (karena warnanya tampak kuat dan berwibawa). Kemudian, dengan ekspresi serius seperti seorang ahli bedah saraf yang akan melakukan operasi rumit, ia mengambil handuk cokelat tebal itu. Sambil menahan napas, ia mencelupkan handuk itu ke dalam larutan ajaib buatannya.
+
+Tidak berhenti di situ. Mengikuti instruksi samar dari artikel majalah yang ia ingat-ingat, Pak Purnomo mulai membacakan sesuatu dengan suara keras dan monoton. Bukan mantra kuno atau doa suci, melainkan resep gulai kambing dari buku masak warisan ibunya. Ia membacakan setiap langkah, mulai dari menumis bumbu halus hingga menambahkan santan, dengan keyakinan penuh bahwa getaran frekuensi rendah dari instruksi kuliner ini akan membingungkan atau menetralkan energi aneh handuk tersebut. Proses ini berlangsung selama hampir satu jam, diiringi aroma cuka dan kunyit yang menyengat.
+
+## ## Ketenangan yang Meragukan
+
+Anehnya, ritual dapur itu tampaknya berhasil. Setelah direndam semalaman dalam larutan garam-cuka-kunyit dan 'dibacakan' resep gulai, handuk itu kehilangan 'semangat'nya. Ia tidak lagi terasa tebal secara agresif, polanya tampak datar dan biasa saja, dan yang terpenting, ia berhenti kembali secara misterius setelah dibuang. Pak Purnomo berhasil membuangnya kali ini, di tempat sampah yang sama di ujung gang, dan handuk itu tidak pernah muncul lagi.
+
+Kehidupan di Gang Melati perlahan kembali normal. Pot bunga Bu Retno tidak lagi pecah tanpa sebab (meskipun ia masih kadang melirik curiga ke arah rumah Pak Purnomo). Gerobak Mas Bejo tetap diam di tempatnya, dan adonan bakwannya aman dari gravitasi spontan. Kucing Oranye Kompleks kembali ke rutinitas tidur dan menatapnya yang biasa, tidak pernah lagi terdengar menyanyikan lagu dangdut. Pak Purnomo akhirnya bisa menikmati ketenangan pagi tanpa khawatir tersandung handuk atau memicu anomali lokal. Semuanya tampak baik-baik saja.
+
+## ## Pola yang Menetap?
+
+Beberapa bulan kemudian, Pak Purnomo hampir melupakan seluruh episode aneh dengan handuk itu. Ia telah membeli handuk baru—kali ini dari supermarket terkemuka, berwarna biru langit yang membosankan tapi aman. Suatu malam, saat ia sedang bersantai menonton televisi, siaran tiba-tiba terganggu oleh gambar statis bersemut. Ini hal biasa terjadi, terutama saat cuaca buruk.
+
+Namun, saat ia hendak mematikan televisi, matanya menangkap sesuatu di antara riak-riak semut abu-abu itu. Untuk sesaat, hanya sepersekian detik, pola statis itu tampak berkumpul, membentuk sebuah bentuk geometris yang familier. Garis-garis yang seolah berdenyut lembut, pola yang sama persis dengan yang ada di handuk cokelat terkutuk itu. Pola itu berkedip sekali, lalu menghilang, digantikan kembali oleh semut acak sebelum siaran normal kembali.
+
+Pak Purnomo tertegun. Jantungnya berdebar. Apakah itu hanya imajinasinya? Kelelahan mata? Atau apakah 'anomali serat katun' itu tidak benar-benar hilang, hanya bermigrasi ke medium lain? Ia melirik ke luar jendela. Di bawah lampu jalan, ia melihat Kucing Oranye Kompleks sedang menjilati cakarnya. Di lehernya, tergantung sesuatu yang kecil dan berkilau—sebuah liontin murah yang tidak pernah ia lihat sebelumnya. Dari kejauhan, bentuk liontin itu tampak... geometris. Sangat geometris. Pak Purnomo menelan ludah. Mungkin ketenangan di Gang Melati hanyalah jeda sementara. Mungkin beberapa pola memang ditakdirkan untuk menetap.
+
+---
+**Illustration:** "An Indonesian man, Pak Purnomo, in his living room at night, seriously performing a bizarre ritual. He's dunking a thick, brown towel with a weird geometric pattern into a large basin filled with a murky yellow liquid (vinegar, turmeric, salt). He's holding a worn-out cookbook and solemnly reading a recipe aloud. The room is slightly messy, maybe some spilled turmeric powder on the floor. The atmosphere is absurdly serious yet comical."

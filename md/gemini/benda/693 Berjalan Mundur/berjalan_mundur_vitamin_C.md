@@ -1,0 +1,66 @@
+# Dekrit Asam Sang Pembalik Arah
+
+Kota Mundursari, seperti namanya yang kurang imajinatif namun secara deskriptif akurat, adalah tempat yang aneh. Bukan aneh dalam artian dihuni oleh makhluk bertentakel atau memiliki hukum fisika yang berbeda—meskipun kadang terasa demikian—tetapi aneh karena kecenderungannya untuk mengadopsi peraturan yang membuat logika mengernyitkan dahi dan menyerah. Peraturan terbaru, yang sedang membuat warga seperti Brenda Kleptomania merasa ingin memakan topinya sendiri (jika saja berjalan mundur sambil makan topi tidak terlalu merepotkan), adalah kewajiban berjalan mundur setiap Selasa kedua setiap bulan. Menurut narasi resmi—dan jujur saja, narasi di Mundursari sering kali sama dapat diandalkannya dengan ramalan cuaca yang dibuat oleh seekor hamster mabuk—ini adalah demi efisiensi trotoar. Tentu saja.
+
+## Maklumat Nomor Tujuh Belas Koma Empat
+
+Inisiator dari kebijakan brilian ini tak lain adalah Walikota Ignatius Polikarpus. Seorang pria dengan kumis yang tampaknya memiliki kehendaknya sendiri dan keyakinan teguh bahwa kemajuan sejati terletak pada kemampuan untuk membatalkan langkah sebelumnya. "Pikirkan penghematan pada sol sepatu bagian depan!" serunya dalam rapat dewan kota, mengabaikan fakta bahwa sol bagian belakang kini akan mengalami keausan eksponensial dan peningkatan klaim asuransi akibat tersandung pot bunga. "Ini adalah efisiensi terbalik! Sebuah konsep revolusioner!"
+
+Maklumat Nomor Tujuh Belas Koma Empat (dinomori demikian karena Walikota Polikarpus percaya angka desimal memberikan kesan presisi birokratis yang menenangkan) disambut dengan campuran antara kepasrahan apatis dan kebingungan massal. Beberapa warga mencoba membentuk kelompok protes, tetapi koordinasi menjadi mimpi buruk logistik. Mengorganisir pawai protes sambil semua orang berjalan mundur menghasilkan pemandangan yang lebih mirip tarian cha-cha yang sangat buruk daripada demonstrasi politik yang koheren. Akhirnya, kebanyakan orang hanya menggerutu pelan dan mencoba mengingat-ingat tata letak trotoar di belakang mereka.
+
+Di tengah kekacauan ini, muncullah Sersan Mundiarto, seorang penegak hukum yang menemukan panggilan sejatinya. Sejak kecil, Mundiarto memiliki bakat alami berjalan mundur—sesuatu yang sebelumnya hanya berguna untuk memenangkan taruhan aneh di pesta atau menghindari percakapan canggung. Kini, dengan dekrit baru, keahliannya tiba-tiba menjadi aset berharga. Ia berpatroli dengan keanggunan seekor flamingo yang sedang melakukan moonwalk, mampu mengeluarkan surat tilang atau menegur pelanggar tanpa pernah perlu memutar badannya. Ia adalah poster boy untuk era baru Mundursari.
+
+Brenda Kleptomania, di sisi lain, adalah antitesis Sersan Mundiarto. Namanya, meskipun terdengar sugestif, sebenarnya adalah warisan dari kakek buyutnya yang seorang kolektor obsesif sendok teh antik (keluarga mereka bersikeras itu "kolektor", bukan "klepto"). Masalah Brenda bukanlah kecenderungan mencuri, melainkan koordinasi spasial yang mengerikan, terutama saat dipaksa bergerak melawan arah naluri alaminya. Setiap Selasa kedua adalah serangkaian insiden nyaris jatuh, tabrakan dengan tiang lampu, dan permintaan maaf yang canggung kepada tong sampah yang baru saja ia peluk.
+
+Narator kisah ini, yang kebetulan adalah saya, seorang pengamat yang (katanya) objektif, merasa perlu menunjukkan bahwa kesulitan Brenda mungkin sedikit dibesar-besarkan. Mungkin ada unsur dramatisasi dalam keluhannya. Atau mungkin saya hanya tidak suka cara dia selalu tampak berhasil mendapatkan tempat parkir terakhir. Sulit untuk tetap objektif di Mundursari.
+
+## Sang Profesor dan Teori Askorbatnya
+
+Sementara warga berjuang dengan navigasi terbalik, di pinggiran kota, di sebuah laboratorium yang berbau samar seperti jeruk yang terlalu matang dan ambisi yang gagal, Profesor Agripinus Belimbingwuluh sedang mengembangkan teori yang lebih aneh lagi. Profesor Belimbingwuluh adalah tipe ilmuwan yang fotonya di buku tahunan sekolah mungkin menampilkan ekspresi "Saya baru saja membuktikan bahwa waktu adalah pretzel". Teorinya yang terbaru, yang ia sebut "Hipotesis Reversibilitas Askorbat Temporal Mikro", menyatakan bahwa dosis vitamin C yang sangat tinggi, terutama dari varietas jeruk langka yang ia kembangkan sendiri, *Citrus Reversus*, dapat membalikkan momen-momen kecil dalam aliran waktu pribadi seseorang.
+
+"Bayangkan!" jelasnya kepada hamster laboratoriumnya (subjek uji coba yang tampak skeptis), "Menumpahkan kopi? Sedikit ekstrak *Citrus Reversus* dan *poof!* Kopinya kembali ke cangkir! Mengatakan hal bodoh dalam rapat? Kunyah satu tablet vitamin C ultra-konsentrat kami, dan kata-kata itu belum pernah terucap!"
+
+Entah bagaimana, kabar tentang teori Profesor Belimbingwuluh sampai ke telinga Walikota Polikarpus. Tentu saja, Walikota tidak tertarik pada potensi menyelamatkan diri dari kecelakaan kopi. Ia melihat potensi birokrasi yang luar biasa. Membatalkan keputusan yang buruk? Menghapus memo yang memalukan? Mengulang pemungutan suara sampai hasilnya benar? Kemungkinannya tak terbatas dan sangat menggoda bagi seorang administrator yang terobsesi dengan kontrol (dan efisiensi terbalik).
+
+Profesor Belimbingwuluh, yang selama ini penelitiannya didanai oleh penjualan selai jeruk eksperimentalnya (yang memiliki efek samping aneh membuat orang berbicara dengan aksen Skotlandia selama satu jam), tiba-tiba mendapat perhatian dan potensi pendanaan. Ia mulai sering terlihat di Balai Kota, selalu membawa tas kerja yang menggembung dan sebuah botol semprot kecil berisi larutan vitamin C pekat berwarna oranye terang. "Untuk demonstrasi darurat," jelasnya kepada siapa saja yang bertanya, meskipun tidak ada yang pernah bertanya. Botol semprot itu tampak tidak penting, seperti detail latar dalam sebuah drama yang membosankan.
+
+## Kekacauan Selasa Terbalik
+
+Selasa kedua berikutnya tiba, membawa serta dosis kekacauan berjalan mundur yang biasa. Brenda Kleptomania sedang mencoba membeli roti di toko roti lokal. Berjalan mundur menuju kasir sambil memegang sebungkus roti gandum adalah tantangan tersendiri. Saat ia mencoba meraih dompet dari tasnya—sebuah manuver yang membutuhkan putaran canggung dan keseimbangan prima—ia kehilangan pijakan. Tangannya, alih-alih masuk ke tasnya sendiri, secara tidak sengaja menyambar dompet kulit berwarna cokelat milik pria di depannya (yang juga sedang berjalan mundur dan tidak menyadari apa pun).
+
+"Hei! Dompet saya!" Pria itu berbalik (melanggar aturan, tapi bisa dimaklumi).
+
+Brenda, panik, mencoba mengembalikan dompet itu, tetapi gerakannya yang kikuk malah membuatnya terlihat seperti sedang mencoba melarikan diri. Tentu saja, pada saat itulah Sersan Mundiarto sedang berpatroli mundur di tikungan.
+
+"Berhenti! Dengan nama efisiensi trotoar!" seru Sersan Mundiarto, mulai bergerak mundur ke arah Brenda dengan kecepatan yang mengagumkan.
+
+Apa yang terjadi selanjutnya adalah pengejaran paling absurd dalam sejarah penegakan hukum Mundursari. Seorang polisi berjalan mundur mengejar seorang wanita yang dituduh mencuri, yang juga berjalan mundur sambil mencoba menjelaskan bahwa itu adalah kecelakaan. Mereka bergerak menjauh satu sama lain secara efektif, namun entah bagaimana jarak di antara mereka menyusut karena lintasan mundur mereka yang tidak sempurna. Itu seperti balet yang ditulis oleh seseorang yang tidak mengerti konsep arah.
+
+Saya, sebagai narator, harus mengakui bahwa ini adalah momen yang membingungkan. Apakah Brenda benar-benar tidak sengaja? Reputasinya (atau lebih tepatnya, nama keluarganya) memang tidak membantu. Mungkin dia memang mencoba mengambil keuntungan dari kekacauan Selasa Terbalik. Sulit dikatakan. Orang-orang menjadi aneh di Mundursari.
+
+## Jeruk Pemutar Waktu dan Penyemprot Ajaib
+
+Dalam kepanikannya, mencoba melihat ke belakang sambil terus berjalan mundur, Brenda tidak melihat Profesor Agripinus Belimbingwuluh yang sedang bergegas keluar dari toko sebelah, membawa sekantong jeruk *Citrus Reversus* segar. Tabrakan tak terhindarkan. Jeruk-jeruk bergulingan ke segala arah, menciptakan bahaya tersandung tambahan bagi pejalan kaki mundur lainnya. Yang lebih penting, botol semprot vitamin C kesayangan Profesor terlempar ke udara, berputar sejenak seperti miniatur satelit oranye, sebelum mendarat dengan keras di trotoar dan pecah.
+
+Awan kabut oranye halus menyelimuti area itu, membawa aroma jeruk yang sangat kuat. Brenda, Sersan Mundiarto, pria pemilik dompet, beberapa pejalan kaki lain, dan sepotong roti panggang yang malang yang jatuh dari tas belanja seseorang, semuanya terkena semprotan.
+
+Untuk sesaat, tidak terjadi apa-apa. Lalu, hal-hal aneh mulai terjadi. Pria pemilik dompet tiba-tiba mengambil langkah mundur kecil, dompetnya melompat kembali ke tangannya, lalu ia kembali ke posisi semula, tampak bingung. Sersan Mundiarto, yang baru saja mengeluarkan buku tilangnya, mendapati buku itu melompat kembali ke sakunya, dan ia mengulangi kalimat terakhirnya, "...si trotoar!" Roti panggang yang jatuh tampak bergetar sejenak, seolah mempertimbangkan untuk melompat kembali ke dalam kantong.
+
+"Astaga!" seru Profesor Belimbingwuluh, wajahnya pucat pasi di tengah awan oranye. "Konsentrasinya! Terlalu tinggi! Ini bukan pembalikan mikro, ini... ini cegukan temporal acak!"
+
+Tepat pada saat itu, mobil dinas Walikota Polikarpus berhenti di dekat situ. Sang Walikota, yang sedang dalam perjalanan untuk memeriksa tingkat keausan sol sepatu belakang warganya, menyaksikan pemandangan itu dengan mata terbelalak. Awalnya ia tampak marah pada kekacauan itu. Tapi kemudian, senyum perlahan merekah di wajahnya saat ia melihat Sersan Mundiarto tanpa sadar mengulangi gerakan mengeluarkan buku tilang tiga kali berturut-turut. Ia tidak melihat kekacauan. Ia melihat potensi. Potensi untuk *mengedit* realitas. Fokusnya bergeser seketika dari masalah sepele berjalan mundur ke keajaiban asam askorbat.
+
+## Resolusi yang Sama Sekali Tidak Memuaskan
+
+Walikota Polikarpus, dalam kebijaksanaannya yang tak terbatas (dan sedikit terpengaruh oleh aroma jeruk pekat), segera mendeklarasikan insiden itu sebagai "uji coba lapangan yang sukses secara tak terduga". Ia memerintahkan Profesor Belimbingwuluh (yang terlalu bingung untuk menolak) untuk memproduksi massal semprotan "Korektor Temporal Askorbat" untuk digunakan di seluruh kantor pemerintahan. Tujuannya: mengoreksi kesalahan ketik minor, membatalkan komentar sarkastik dalam rapat, dan mungkin sesekali mengulang momen minum kopi pagi yang sempurna.
+
+Hasilnya, tentu saja, adalah bencana birokrasi dalam skala yang baru. Dokumen-dokumen penting melompat kembali ke folder yang salah tepat sebelum ditandatangani. Keputusan rapat yang krusial tiba-tiba terhapus dari notulen karena seseorang tidak sengaja menyemprotkan Korektor di dekat juru tulis. Mesin fotokopi mulai memuntahkan halaman kosong karena mencoba 'membatalkan' salinan terakhirnya. Kota Mundursari menjadi tempat di mana lima detik terakhir Anda bisa terulang kapan saja, seringkali pada saat yang paling tidak tepat.
+
+Bagaimana dengan Brenda? Tuduhan terhadapnya menguap begitu saja. Sersan Mundiarto, setelah beberapa kali mengalami 'cegukan temporal' akibat paparan semprotan, tidak bisa lagi mengingat dengan pasti apakah ia melihat pencurian atau hanya manuver berjalan mundur yang sangat buruk. Ingatannya tentang kejadian itu menjadi kabur dan kontradiktif, seperti mencoba mengingat mimpi setelah minum terlalu banyak jus jeruk. Brenda dibebaskan, meskipun reputasi keluarganya kini bertambah satu lagi cerita aneh.
+
+Dan saya, narator Anda yang (seharusnya) rendah hati? Saya hanya bisa menggelengkan kepala. Mereka mencoba memperbaiki masalah trotoar dengan berjalan mundur, lalu mencoba memperbaiki kekacauan berjalan mundur dengan semprotan vitamin C pemutar waktu. Mungkin masalahnya bukanlah trotoar atau vitamin C. Mungkin masalahnya adalah Mundursari itu sendiri. Atau mungkin, hanya mungkin, Brenda memang sengaja mengambil dompet itu dan semua kekacauan ini adalah pengalih perhatian yang brilian. Siapa yang tahu? Di Mundursari, kebenaran seringkali sama licinnya dengan trotoar yang baru disemprot jus jeruk.
+
+Warga Mundursari kini hidup dalam realitas baru: setiap Selasa kedua mereka berjalan mundur, dan setiap hari mereka berisiko mengulangi beberapa detik terakhir hidup mereka karena semprotan oranye di udara. Setidaknya, klaim asuransi akibat tersandung pot bunga kini bersaing ketat dengan klaim akibat menuangkan teh panas ke pangkuan sendiri... dua kali.
+
+---
+**Illustration:** "An absurdly chaotic street scene in the city of Mundursari. Several people are awkwardly walking backwards. In the center, a police officer (Sersan Mundiarto) wearing a slightly-too-small helmet is trying to chase a flustered woman (Brenda Kleptomania), but both are moving backwards away from each other. Between them, an elderly professor (Professor Belimbingwuluh) with wild hair looks panicked amidst rolling oranges on the ground. A bright orange mist from a broken spray bottle hangs in the air like bizarre confetti. A fallen piece of toast on the sidewalk appears to be vibrating slightly. The overall style is whimsical, slightly surreal, and comedic."

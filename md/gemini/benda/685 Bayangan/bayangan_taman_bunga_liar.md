@@ -1,0 +1,108 @@
+# Konspirasi Fotosintesis Terbalik
+
+## Pengantar Pada Ketidakteraturan Kromatik
+
+Eustakhius Drembel adalah seorang pria yang dibangun di atas fondasi keteraturan. Masa lalunya sebagai pengawas lalu lintas udara – sebuah profesi yang menuntut presisi absolut dan intoleransi total terhadap penyimpangan sekecil apa pun dari jalur yang telah ditentukan – telah meresap ke dalam setiap serat keberadaannya. Pesawat harus terbang pada ketinggian yang tepat, di koridor yang benar, dengan kecepatan yang terkalibrasi sempurna. Penyimpangan berarti potensi bencana, atau setidaknya, tumpukan formulir laporan insiden setebal buku telepon kota kecil yang terlupakan. Kini, di masa pensiunnya yang seharusnya tenang, Eustakhius menemukan dirinya dihadapkan pada bentuk kekacauan yang jauh lebih subtil namun, baginya, sama mengganggunya: taman bunga liar di belakang kompleks apartemennya, Apartemen Cemara Senja yang namanya ironis karena tidak ada satu pun pohon cemara di sana dan senja seringkali terhalang oleh gedung pencakar langit di seberangnya.
+
+Taman itu bukan sekadar liar; ia adalah sebuah deklarasi perang terbuka terhadap simetri, harmoni warna konvensional, dan segala bentuk prediktabilitas botani. Bunga-bunga tumbuh bukan dalam petak-petak rapi atau barisan yang teratur, melainkan dalam pusaran acak yang tampaknya sengaja dirancang untuk membuat pusing ahli geometri mana pun. Ada Petunia Pembangkang yang kelopaknya melengkung ke arah yang salah seolah menantang matahari, Krisan Kejanggalan yang warnanya berubah-ubah antara magenta menyilaukan dan hijau lumut kusam tergantung pada tekanan udara barometer lokal (setidaknya, itulah teori Eustakhius), dan Anyelir Apati yang tampak lesu secara permanen, seolah-olah proses fotosintesis adalah tugas yang terlalu membebani jiwanya yang rapuh.
+
+Dari jendela apartemennya di lantai tiga – sebuah pos pengamatan yang dilengkapi dengan teropong bekas Perang Dingin dan buku catatan bersampul kulit imitasi untuk mencatat setiap anomali – Eustakhius menghabiskan berjam-jam mengamati pemberontakan flora ini. Awalnya, ketidakteraturan itu hanya sekadar gangguan estetika. Namun, belakangan ini, sesuatu yang lebih meresahkan mulai menarik perhatiannya. Sesuatu yang gelap, cair, dan bergerak dengan cara yang menentang fisika dasar seperti yang ia pahami. Sesuatu yang ia sebut, dalam kerahasiaan buku catatannya, sebagai "Anomali Penumbra Bergerak," atau lebih singkatnya, Si Siluet.
+
+Si Siluet bukanlah bayangan biasa. Bayangan normal, dalam pandangan Eustakhius yang sangat terstruktur, adalah entitas pasif, produk sampingan dari cahaya dan objek, terikat secara geometris pada sumbernya. Mereka patuh, dapat diprediksi. Si Siluet, sebaliknya, memiliki kualitas otonom yang mengganggu. Ia muncul saat senja, ketika cahaya mulai memanjang dan mendistorsi bentuk, tetapi gerakannya seringkali tidak sinkron dengan objek apa pun yang mungkin menyebabkannya. Ia meluncur di antara bunga-bunga dengan kelincahan yang tak wajar, kadang-kadang tampak lebih pekat, lebih *hadir* daripada bayangan lain di sekitarnya. Dan yang paling aneh, terkadang, ia meninggalkan jejak – bercak-bercak gelap dan lembap di tanah atau kelopak bunga, seperti embun hitam yang menguap perlahan di bawah tatapan curiga Eustakhius.
+
+"Tidak logis," gumam Eustakhius pada teropongnya, seolah-olah lensa itu adalah rekan konspirator dalam usahanya mengungkap kebenaran. "Bayangan tidak meninggalkan residu. Hukum optik melarangnya. Bab Tiga, Sub-bagian Empat-B, Paragraf Tujuh." Ia merasa perlu mengutip preseden fisika, seolah-olah Si Siluet bisa didisiplinkan dengan referensi buku teks. Obsesinya terhadap keteraturan kini telah menemukan fokus baru: memetakan, memahami, dan pada akhirnya, mengklasifikasikan anomali bayangan ini. Ia yakin ada pola di balik kegilaan itu, sama seperti ia yakin ada jalur penerbangan yang benar untuk setiap Boeing 747. Ia hanya perlu menemukannya.
+
+## Percakapan Eterik dengan Nyonya Pinjep
+
+Penyelidikan Eustakhius tak pelak membawanya pada satu-satunya figur manusia lain yang secara teratur berinteraksi dengan taman pemberontak itu: Nyonya Pinjep. Seorang wanita sepuh yang usianya tampak mengambang di antara "masih cukup gesit untuk menghindari petugas sensus" dan "sudah cukup tua untuk menganggap kaus kaki belang-belang dengan sandal jepit adalah puncak mode," Nyonya Pinjep adalah penjaga *de facto* taman tersebut. Atau lebih tepatnya, komunikator utamanya.
+
+Eustakhius menemukannya suatu sore, berjongkok di depan rumpun Petunia Pembangkang yang hari itu tampaknya sedang dalam suasana hati sangat menantang, kelopaknya terbalik dengan sudut yang hampir mustahil. Nyonya Pinjep tidak sedang menyiangi atau menyiram dalam pengertian konvensional. Sebaliknya, ia terlibat dalam serangkaian gerakan tangan yang rumit dan gumaman ritmis yang terdengar seperti campuran resep kue kuno dan kutukan ringan dalam bahasa yang tidak dikenal.
+
+"Permisi, Nyonya Pinjep?" Eustakhius memulai, suaranya kaku karena ketidaknyamanan sosial dan sedikit ketakutan bahwa ia mungkin mengganggu ritual antarspesies yang penting.
+
+Nyonya Pinjep mendongak, matanya yang secerah kelereng di bawah alis putih lebat mengerjap. "Ah, Tuan Drembel. Menikmati simfoni kromatik sore ini? Para Petunia sedang sedikit... *tegang*. Mungkin karena tekanan barometrik, atau mungkin mereka tidak setuju dengan pilihan warna Krisan di sebelah sana. Sulit dikatakan tanpa diagram fase eterik yang tepat."
+
+Eustakhius mengabaikan referensi eterik itu. "Nyonya Pinjep, saya ingin bertanya tentang... aktivitas tak biasa di taman ini. Terutama saat senja."
+
+"Aktivitas tak biasa?" Nyonya Pinjep terkekeh, suara tawa yang seperti kerikil berguling di dasar kaleng biskuit kosong. "Tuan Drembel, di taman ini, 'biasa' adalah konsep yang sangat relatif. Apakah Anda merujuk pada Anyelir yang kemarin mencoba melakukan fotosintesis terbalik, atau mungkin Mawar Merajuk yang menolak mekar karena merasa komposnya kurang memiliki kedalaman emosional?"
+
+"Bukan, bukan itu," Eustakhius berkata, frustrasi mulai merayap. "Saya bicara tentang... bayangan. Bayangan yang bergerak sendiri. Yang meninggalkan jejak."
+
+Mata Nyonya Pinjep menyipit, ekspresinya berubah dari geli eksentrik menjadi sesuatu yang lebih serius, meskipun masih dilapisi keanehan. "Ah. *Dia*." Ia mengangguk perlahan. "Si Pengumpul Residu. Ya, dia memang sedikit merepotkan belakangan ini. Mengganggu keseimbangan eterik."
+
+"Pengumpul Residu?" Eustakhius mengulang, merasa seolah baru saja memasuki babak baru dalam sandiwara absurd yang tidak pernah ia setujui untuk tonton. "Apa maksud Anda? Apa yang dia kumpulkan?"
+
+Nyonya Pinjep bangkit, menepuk-nepuk tanah dari lutut celana panjangnya yang bermotif bunga matahari psikedelik. Ia meraih sebuah alat penyiram tanaman yang tampak sangat tua, terbuat dari perunggu yang menghijau karena usia, dengan beberapa tambalan patri yang jelas dan nosel yang tampak sedikit penyok. Benda itu jelas-jelas bocor di bagian sambungan antara badan dan ceratnya, meneteskan air dengan irama yang tidak teratur. "Energi kromatik residu, tentu saja," katanya, seolah itu adalah penjelasan paling gamblang di dunia. "Setiap warna, setiap kelopak, setiap proses fotosintesis yang berhasil (atau gagal, dalam kasus Anyelir Apati), meninggalkan jejak energi halus. Semacam... gema visual. Biasanya tidak berbahaya, menyatu kembali dengan eter kosmik. Tapi *dia*..." Nyonya Pinjep menatap ke arah sudut taman tempat bayangan memanjang paling pekat. "...dia tampaknya memiliki ketertarikan yang tidak sehat pada gema-gema itu. Mengumpulkannya. Menimbunnya. Entah untuk apa."
+
+Eustakhius menatap alat penyiram yang bocor itu. Detail kecil yang tampak tidak pada tempatnya di tengah penjelasan metafisik Nyonya Pinjep. "Dan... alat penyiram itu?" tanyanya, mencoba mengalihkan pembicaraan kembali ke sesuatu yang lebih material, meskipun kuno dan bocor.
+
+Nyonya Pinjep memeluk alat penyiram perunggu itu dengan protektif. "Oh, ini? Ini bukan sekadar alat penyiram, Tuan Drembel. Ini adalah Konduktor Harmoni Generasi Ketujuh. Warisan dari bibi buyut saya yang seorang ahli alkimia paruh waktu dan penjual acar yang sangat sukses. Perunggu khusus ini," ia menepuk sisinya dengan lembut, menyebabkan beberapa tetes air lagi bocor ke tanah, "memiliki resonansi frekuensi yang unik. Ia membantu menstabilkan fluktuasi eterik yang disebabkan oleh... yah, oleh pengumpul seperti *dia*, atau oleh Petunia yang terlalu dramatis. Kebocorannya? Itu bagian dari desain. Pelepasan tekanan terkontrol untuk mencegah akumulasi energi disharmonis."
+
+Eustakhius hanya bisa mengangguk perlahan, otaknya mencoba memproses informasi yang tampaknya datang dari alam semesta paralel di mana hukum fisika dan hortikultura ditulis oleh seorang penyair surealis yang sedang mabuk teh jamur. Narasi Nyonya Pinjep begitu percaya diri, begitu detail dalam keanehannya, sehingga sebagian kecil dari diri Eustakhius – bagian yang sama yang pernah percaya radar cuaca bisa memprediksi suasana hati pilot – mulai bertanya-tanya apakah *dia* yang salah memahami realitas. Mungkin taman ini memang beroperasi pada tingkat eterik, dan bayangan itu memang pengumpul energi kromatik. Atau mungkin, pikirnya dengan sedikit ngeri, Nyonya Pinjep hanya... sangat, sangat eksentrik. Dan alat penyiram itu hanyalah alat penyiram tua yang bocor.
+
+Namun, saat ia berjalan kembali ke apartemennya, keraguan mulai menyelinap. Ia adalah pengamat yang terlatih. Ia melihat apa yang ia lihat. Bayangan aneh. Jejak lembap. Tapi penjelasan Nyonya Pinjep, betapapun absurdnya, menawarkan semacam kerangka kerja. Kerangka kerja yang gila, tentu saja, tapi tetap saja kerangka kerja. Ia mulai bertanya-tanya apakah catatannya sendiri, yang penuh dengan pengukuran sudut matahari dan perkiraan kecepatan angin, benar-benar menangkap esensi dari apa yang terjadi di taman itu. Apakah obsesinya pada data kuantitatif membuatnya buta terhadap... *sesuatu yang lain*? Sesuatu yang hanya bisa dipahami melalui lensa Konduktor Harmoni Generasi Ketujuh yang bocor? Pikiran itu membuatnya merasa sangat tidak nyaman, seperti menemukan ada halaman yang hilang dari manual prosedur operasi standar.
+
+## Eskalasi Kegelapan dan Jaring Kupu-Kupu
+
+Hari-hari berikutnya, aktivitas Si Siluet tampak meningkat. Eustakhius, yang kini terbagi antara skeptisisme ilmiah dan kemungkinan realitas alternatif yang membingungkan, mengamati dengan intensitas baru. Bayangan itu tidak lagi sekadar meluncur; ia tampak... berinteraksi. Ia akan berlama-lama di dekat bunga-bunga yang paling cerah, dan setelah ia pergi, Eustakhius bersumpah warna bunga itu tampak sedikit lebih pudar, sedikit lebih kusam. Anyelir Apati, yang biasanya hanya lesu, kini tampak benar-benar putus asa, kelopaknya terkulai seperti kain basah. Bahkan Petunia Pembangkang tampak kehilangan sebagian semangat pemberontakannya.
+
+Jejak embun hitam menjadi lebih sering muncul, kadang membentuk pola-pola aneh di tanah – spiral yang tidak sempurna, bentuk geometris yang tampak familiar namun sedikit melenceng, seolah-olah seseorang mencoba menggambar lingkaran sempurna dengan tangan gemetar dalam gelap. Eustakhius mencoba mengumpulkan sampel jejak itu menggunakan penjepit steril dan tabung reaksi kecil yang ia pesan secara online dari pemasok peralatan laboratorium diskon. Hasilnya nihil. Jejak itu menguap sebelum ia bisa menutup tabungnya, meninggalkan aroma samar seperti ozon dan kaus kaki basah.
+
+Kegelisahan Eustakhius mencapai puncaknya. Ini bukan lagi sekadar pelanggaran terhadap keteraturan; ini adalah serangan aktif terhadap properti komunal (meskipun properti yang sangat aneh). Pola-pola yang ia coba temukan kini terasa mengancam. Si Siluet bukan hanya anomali; ia adalah entitas perusak. Ia harus dihentikan.
+
+Logika pengawas lalu lintas udaranya mengambil alih, meskipun diterapkan pada situasi yang sangat tidak logis. Jika sesuatu bergerak tak menentu dan menyebabkan masalah, ia harus dibatasi, diarahkan, atau jika perlu, dinetralisir. Bagaimana cara menetralisir bayangan? Eustakhius menghabiskan satu malam penuh meneliti konsep-konsep seperti "penjara cahaya," "pembalik polaritas foton," dan "perangkap bayangan kuantum" di sudut-sudut internet yang meragukan, sebelum akhirnya menyerah pada solusi yang lebih pragmatis, meskipun sama absurdnya.
+
+Ia menemukan jaring kupu-kupu tua peninggalan keponakannya di lemari penyimpanan, gagangnya sedikit bengkok dan jaringnya berlubang di beberapa tempat. Ia juga mempersenjatai dirinya dengan senter Maglite terbesar yang bisa ia temukan, yang beratnya hampir sama dengan seekor kucing kecil yang terlalu banyak makan. Teorinya, yang terbentuk dalam keputusasaan larut malam, adalah bahwa cahaya terang yang terkonsentrasi mungkin dapat "mengganggu" atau "membubarkan" struktur bayangan itu, dan jaring... yah, jaring itu ada di sana untuk... menangkap apa pun yang mungkin tersisa? Logikanya goyah, bahkan menurut standarnya sendiri, tetapi ia merasa harus melakukan *sesuatu*.
+
+Saat senja mulai merayap sekali lagi, mewarnai langit dengan nuansa jingga dan ungu yang biasanya akan ia catat dengan cermat, Eustakhius turun ke taman, jaring di satu tangan, senter di tangan lain, merasa seperti ksatria Don Quixote modern yang bersiap melawan kincir angin spektral.
+
+Si Siluet sudah ada di sana, meliuk-liuk di dekat rumpun Krisan Kejanggalan yang warnanya sedang berosilasi dengan panik antara biru telur asin dan kuning mustard. Eustakhius mengambil napas dalam-dalam, menguatkan cengkeramannya pada gagang jaring.
+
+"Berhenti!" serunya, suaranya terdengar lebih melengking dari yang ia inginkan. "Atas nama... keteraturan visual dan properti komunal, hentikan aktivitas ilegalmu!"
+
+Si Siluet berhenti. Ia tampak 'berbalik', meskipun tidak memiliki fitur untuk benar-benar berbalik. Bentuknya yang amorf berdenyut sedikit. Kemudian, dengan kecepatan yang mengejutkan, ia melesat pergi, bukan menjauh dari Eustakhius, tetapi ke arahnya, melewatinya seperti hembusan angin dingin.
+
+Eustakhius, terkejut, mengayunkan jaringnya dengan kikuk, hanya menangkap udara malam dan beberapa kelopak bunga yang terlepas. "Kembali kau, entitas penumbra tak bertanggung jawab!" teriaknya, kini berlari mengejar bayangan yang meluncur lincah di antara tanaman-tanaman aneh.
+
+Adegan itu pastilah tampak luar biasa konyol bagi pengamat mana pun: seorang pria paruh baya yang cemas, bersenjatakan senter besar dan jaring kupu-kupu rusak, mengejar bayangannya sendiri (atau sesuatu yang sangat mirip) melalui taman bunga yang tampak seperti hasil eksperimen genetik yang salah. Eustakhius tersandung akar, hampir menusuk matanya sendiri dengan ranting Mawar Merajuk, dan terus-menerus kehilangan jejak targetnya dalam cahaya yang memudar. Si Siluet tampak mempermainkannya, muncul dan menghilang di balik semak-semak, bentuknya meregang dan menyusut dengan cara yang menentang perspektif.
+
+Tiba-tiba, Nyonya Pinjep muncul dari balik rumpun Lavender Labil, wajahnya panik. "Tuan Drembel! Apa yang Anda lakukan? Anda mengganggu frekuensinya! Keseimbangan eterik bisa runtuh!" Ia mengacungkan alat penyiram perunggu antiknya, yang seperti biasa, meneteskan air.
+
+"Saya mencoba menghentikannya!" Eustakhius balas berteriak, sambil mengarahkan senternya ke arah Si Siluet yang kini bersembunyi di balik patung taman berbentuk flamingo beton yang catnya sudah mengelupas. Cahaya senter mengenai bayangan itu, tetapi tidak berpengaruh apa-apa selain membuatnya tampak lebih gelap dan lebih tajam di tepiannya.
+
+"Bukan begitu caranya!" pekik Nyonya Pinjep. "Anda hanya membuatnya semakin tidak stabil!"
+
+Dalam kekacauan itu, saat Eustakhius mencoba mengitari flamingo untuk menjebak Si Siluet, dan Nyonya Pinjep berlari ke arahnya sambil mengoceh tentang vorteks kromatik negatif, kaki Eustakhius tersangkut pada selang taman yang tersembunyi. Ia terhuyung ke depan, menabrak Nyonya Pinjep. Keduanya jatuh dalam tumpukan yang tidak elegan. Alat penyiram perunggu terbang dari genggaman Nyonya Pinjep, melayang sesaat di udara dalam gerakan lambat yang surealis, sebelum jatuh dengan bunyi *gedebuk* lembut di tanah – tepat di jalur Si Siluet yang sedang melesat keluar dari balik flamingo.
+
+Air dari alat penyiram yang bocor itu – air yang sama yang menurut Nyonya Pinjep memiliki resonansi frekuensi khusus – menyiprat langsung ke arah Si Siluet.
+
+## Patung di Antara Petunia
+
+Keheningan yang aneh menyelimuti taman itu seketika. Suara jangkrik terhenti. Angin sepoi-sepoi yang tadi bermain di antara dedaunan mendadak diam. Bahkan Krisan Kejanggalan berhenti berosilasi warnanya, membeku dalam rona ungu kecokelatan yang meragukan.
+
+Di tempat Si Siluet tadinya berada, kini berdiri sesuatu yang padat. Sangat padat. Air dari alat penyiram perunggu Nyonya Pinjep tampaknya tidak membubarkan bayangan itu, melainkan... memadatkannya. Mengkristalkannya.
+
+Eustakhius dan Nyonya Pinjep, masih setengah terduduk di tanah dalam posisi yang canggung, menatap dengan tak percaya. Di tengah taman bunga liar itu, di antara Petunia Pembangkang dan Anyelir Apati, kini berdiri sebuah patung. Patung setinggi manusia, terbuat dari bahan hitam mengkilap yang menyerupai obsidian atau kaca vulkanik yang sangat halus.
+
+Dan patung itu berbentuk... Eustakhius Drembel.
+
+Bukan sembarang pose, tapi pose yang sangat spesifik. Patung obsidian itu menangkap Eustakhius dalam gerakan membeku: satu kaki sedikit terangkat seolah baru saja akan melangkah, satu tangan terulur canggung ke depan seolah hendak menyeimbangkan diri (atau mungkin, mencoba menangkap sesuatu dengan jaring kupu-kupu imajiner), dan kepalanya menoleh sedikit ke samping, ekspresi wajahnya adalah campuran sempurna antara kebingungan, kegusaran, dan obsesi terfokus yang menjadi ciri khasnya saat mengamati taman. Kacamata berbingkai tebalnya pun terukir dengan detail yang menakjubkan di wajah obsidian itu.
+
+Seiring dengan pemadatan patung itu, sesuatu yang lain terjadi. Warna-warna di taman tampak kembali hidup dengan intensitas yang hampir menyakitkan mata. Bunga-bunga yang tadinya tampak pudar kini bersinar cerah. Anyelir Apati bahkan tampak sedikit mengangkat kelopaknya, seolah mempertimbangkan kembali keputusannya untuk menyerah pada kehidupan. Udara terasa lebih ringan, lebih jernih.
+
+Nyonya Pinjep bangkit perlahan, menepuk-nepuk debu dari celananya sekali lagi, ekspresinya kini tenang, bahkan sedikit puas. Ia berjalan mendekati patung obsidian itu, mengitarinya sekali dengan tatapan menilai. "Ah, begitu," gumamnya pada diri sendiri. "Energi kromatik residu yang terkumpul itu... perlu wadah. Penstabil. Dan frekuensi Konduktor Harmoni akhirnya menguncinya."
+
+Ia menoleh pada Eustakhius, yang masih duduk terpaku di tanah, mulutnya sedikit terbuka, menatap replika dirinya yang beku dan gelap. "Lihat? Keseimbangan telah pulih," kata Nyonya Pinjep dengan nada ceria yang tidak sesuai dengan keanehan situasi. "Dia tidak akan mengganggu pola lagi sekarang. Terstruktur sempurna."
+
+Eustakhius mencoba berbicara, tetapi tidak ada suara yang keluar. Ia merasa sangat, sangat lelah. Pandangannya mulai kabur di tepian. Taman di sekelilingnya tampak berdenyut lembut. Ia menatap patung itu – patung *dirinya* – yang kini berdiri permanen di tengah kekacauan floral yang begitu ia benci namun sekaligus terobsesi. Ada perasaan yang sangat salah, perasaan dislokasi yang mendalam, seolah-olah ia sedang melihat dirinya sendiri dari luar, atau seolah-olah bagian dari dirinya telah... dipadatkan.
+
+Apakah Si Siluet itu benar-benar pengumpul energi kromatik? Ataukah itu manifestasi dari obsesinya sendiri terhadap taman, sebuah bayangan dari keteraturannya yang kaku yang mencoba memahami atau mengendalikan kekacauan liar itu? Dan Nyonya Pinjep, dengan alat penyiram bocornya dan teori eteriknya, apakah ia seorang penjaga eksentrik, atau seorang dalang yang dengan sengaja menjebak... sesuatu? Menjebak bayangan itu? Atau menjebak *dia*?
+
+Pertanyaan-pertanyaan itu berputar di benaknya seperti bunga Krisan Kejanggalan, tanpa jawaban yang jelas. Ia tidak yakin lagi siapa narator dalam ceritanya sendiri. Apakah ia Eustakhius yang duduk di tanah, menatap patung itu dengan ngeri? Atau apakah kesadarannya kini entah bagaimana terperangkap di dalam obsidian itu, membeku dalam pose abadi pengamatan yang frustrasi?
+
+Ia melihat Nyonya Pinjep mengambil kembali alat penyiram perunggunya. Wanita tua itu berjalan ke patung obsidian Eustakhius dan, dengan senyum penuh teka-teki, mulai menyirami kakinya dengan air yang menetes dari nosel yang penyok. Seolah-olah patung itu adalah tambahan baru yang berharga untuk koleksi tanamannya yang aneh.
+
+Eustakhius (atau apa pun kesadaran yang tersisa yang mengamati adegan itu) hanya bisa menatap, terjebak dalam ambiguitas yang dingin dan gelap seperti obsidian itu sendiri, sementara taman bunga liar di sekelilingnya bersinar dengan warna-warni yang baru ditemukan, kini dijaga oleh bayangan yang menjadi padat, oleh keteraturan yang membeku di jantung kekacauan.
+
+---
+**Illustration:** "An absurdist scene in a wildly overgrown, strangely vibrant flower garden at twilight. An obsidian statue shaped exactly like a fussy, middle-aged man in spectacles stands frozen mid-stride among bizarrely shaped, brightly colored flowers (like spiral petunias and square sunflowers). An eccentric old woman with mismatched socks and complicated hand gestures lovingly waters the statue's feet with a leaky, ornate bronze watering can. The overall mood is humorous, surreal, and slightly unsettling."

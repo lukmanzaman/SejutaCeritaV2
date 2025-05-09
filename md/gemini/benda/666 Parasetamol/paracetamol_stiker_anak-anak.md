@@ -1,0 +1,75 @@
+# Hikayat Analgesik dan Fauna Perekat
+
+Di Kota Dodol Gemilang, sebuah kota yang terkenal bukan hanya karena dodolnya yang legitnya terkadang membuat gigi berkonspirasi untuk tanggal bersamaan, tapi juga karena tingkat keanehan warganya yang melampaui standar nasional kewajaran, hiduplah seorang pria bernama Bambang Sucipto. Bambang adalah seorang akuntan junior di perusahaan distributor kecap asin lokal, sebuah pekerjaan yang menawarkan tingkat keseruan setara dengan mengamati cat tembok mengering di musim hujan. Hidupnya monoton, teratur, dan hanya diinterupsi oleh sakit kepala sesekali akibat menghitung selisih pajak pertambahan nilai kecap asin rasa teriyaki dan rasa original.
+
+Suatu Selasa sore yang gerah, ketika angka-angka di layar komputernya mulai menari tango dengan tidak sopan, Bambang merasakan serangan migrain familier. Ia merogoh laci mejanya, melewati koleksi klip kertas beraneka warna yang ia susun berdasarkan gradasi kesedihan, dan menemukan sebotol Parasetamol Cap Tapir Terbang, satu-satunya merek yang dijual di warung Ibu Ratmi dekat kantornya. Konon, parasetamol ini dibuat dengan resep rahasia yang melibatkan air mata tapir yang sedang menonton sinetron sedih dan sedikit ekstrak bunga melati yang dipetik saat bulan purnama oleh perawan desa (atau setidaknya, seseorang yang mengaku demikian kepada bagian *procurement* pabrik). Rasanya? Agak seperti lavender dicampur penyesalan samar.
+
+Sambil menelan pil putih mungil itu dengan segelas air hangat yang sudah tidak terlalu hangat, pandangan Bambang tertuju pada meja sebelah, milik Pak Suryono dari divisi pemasaran yang sedang cuti melahirkan (anak kelimanya, kembar siam yang dinamai Avanza dan Xenia). Di meja itu tertempel beberapa stiker anak-anak koleksi putra Pak Suryono, seri "Fauna Fantastis Nusantara". Mata Bambang terpaku pada satu stiker spesifik: seekor Kucing Bersayap berwarna jingga terang dengan ekspresi wajah yang tampak bosan dengan eksistensinya sebagai makhluk mitologis. Detik berikutnya, sesuatu yang aneh terjadi. Monitor komputer Bambang berkedip sejenak, lalu menampilkan gambar seekor tapir yang sedang melakukan *breakdance* di atas pelangi. Di luar jendela, seekor kucing kampung belang tiga tiba-tiba mengepak-ngepakkan sepasang sayap kecil transparan yang baru tumbuh di punggungnya, terbang kikuk setinggi gagang pintu sebelum akhirnya menabrak pot bunga kaktus dengan bunyi "meooowww-brak!" yang menyedihkan. Sayap itu kemudian mengempis seperti balon kehilangan angin, meninggalkan si kucing dalam kebingungan dan sedikit terhina. Bambang mengucek matanya. Pasti efek samping parasetamol atau kecap asin yang sudah mendekati tanggal kedaluwarsa. Ia memutuskan untuk tidak memikirkannya lebih lanjut dan kembali bekerja, meskipun angka-angka kini tampak membentuk pola konstelasi rasi bintang Tapir Menari.
+
+## Profesor dan Teori Konspirasi Stiker
+
+Kabar tentang kucing bersayap sementara menyebar cepat di Kota Dodol Gemilang, lebih cepat dari gosip tentang siapa yang terakhir kali terlihat membeli dodol rasa jengkol edisi terbatas. Kabar ini sampai ke telinga Profesor Agapetus Wibisono, seorang akademisi lokal yang reputasinya sedikit tercoreng setelah ia mencoba membuktikan bahwa Monumen Nasional sebenarnya adalah antena raksasa untuk berkomunikasi dengan koloni semut cerdas di bawah tanah. Profesor Agapetus kini mendedikasikan hidupnya pada bidang yang ia sebut "Kripto-Farmako-Semiologi", studi tentang makna tersembunyi dalam obat-obatan generik dan benda-benda berperekat.
+
+"Ini dia!" seru Profesor Agapetus di laboratoriumnya yang berantakan, yang lebih mirip gudang barang bekas daripada pusat penelitian ilmiah. "Interferensi kuantum antara analgesik berbasis *acetaminophen* dengan matriks adhesif polivinil asetat yang mengandung representasi ikonografis fauna apokrifa! Sudah kuduga!"
+
+Ia menunjuk pada sebuah diagram rumit di papan tulis yang menghubungkan gambar molekul parasetamol, logo Tapir Terbang, denah Kota Dodol Gemilang, dan sketsa kasar berbagai stiker Fauna Fantastis Nusantara. Ada panah-panah bertuliskan "resonansi simpatetik", "fluktuasi realitas lokal", dan "kemungkinan efek samping: hujan teh hangat".
+
+"Bambang Sucipto," gumam Profesor Agapetus sambil mengelus janggutnya yang sejatinya adalah kumpulan benang wol yang ia tempelkan karena janggut aslinya menolak tumbuh sebagai bentuk protes terhadap teori-teorinya. "Dia kuncinya. Atau setidaknya, dia yang memegang kunci pertama. Parasetamol Cap Tapir Terbang dan stiker Kucing Bersayap... Kombinasi spesifik! Ini bukan sekadar efek samping, ini adalah gerbang!"
+
+Profesor Agapetus segera menyusun rencana. Ia harus mendapatkan sampel Parasetamol Cap Tapir Terbang dan seluruh seri stiker Fauna Fantastis Nusantara, terutama yang paling langka: Tapir Terbang Holografik. Menurut perhitungannya yang melibatkan algoritma berdasarkan pola jatuhnya remah-remah biskuit di atas peta kota, kombinasi parasetamol dengan stiker Tapir Terbang Holografik akan membuka portal ke dimensi di mana semua kaus kaki yang hilang saat dicuci berada. Sebuah penemuan yang akan merevolusi dunia laundry dan memberinya Hadiah Nobel (atau setidaknya, voucher belanja dodol gratis seumur hidup).
+
+## Perburuan Fauna Perekat dan Analgesik Ajaib
+
+Bambang Sucipto, yang tidak menyadari dirinya telah menjadi subjek penelitian seorang profesor eksentrik, menjalani hari-harinya dengan sedikit lebih waspada. Setiap kali ia merasa pusing, ia ragu untuk meraih Parasetamol Cap Tapir Terbang kesayangannya. Namun, suatu hari, sakit kepalanya begitu hebat (akibat mencoba memahami laporan pengeluaran biaya promosi kecap asin rasa kembang sepatu) sehingga ia terpaksa menelan satu pil lagi. Kali ini, pandangannya tanpa sengaja jatuh pada stiker "Kodok Metalik" yang menempel di botol minum rekan kerjanya. Seketika, keran air di pantry kantor mulai mengeluarkan aliran teh melati hangat alih-alih air biasa. Rekan-rekannya menyambut fenomena ini dengan gembira, menganggapnya sebagai program *benefit* baru dari kantor, meskipun sedikit bingung kenapa tehnya beraroma melati dan bukan, misalnya, kopi susu.
+
+Sementara itu, Profesor Agapetus mulai bergerilya. Ia mendatangi warung Ibu Ratmi, mencoba membeli seluruh stok Parasetamol Cap Tapir Terbang.
+"Mau borong parasetamol, Profesor?" tanya Ibu Ratmi sambil menyeka meja dengan lap yang meragukan kebersihannya. "Lagi musim pancaroba atau ada proyek penelitian baru? Kemarin ada kucing bisa terbang sebentar, jangan-jangan Profesor mau bikin pameran hewan sirkus?"
+"Ini untuk studi komparatif efektivitas analgesik, Ibu Ratmi," jawab Profesor Agapetus, berusaha terdengar ilmiah. "Dan omong-omong, apakah Ibu punya koleksi stiker Fauna Fantastis Nusantara? Terutama yang Tapir Terbang Holografik?"
+Ibu Ratmi menyipitkan matanya. "Stiker itu? Langka, Profesor. Konon cuma dicetak seratus lembar. Cucu saya, si Udin Pelor, punya satu. Tapi tidak akan dia jual. Katanya stiker itu bisa memprediksi kapan tukang es krim langganannya lewat depan rumah."
+
+Profesor Agapetus mencatat informasi itu dalam buku catatannya yang bersampul kulit imitasi motif kulit durian. Target baru: Udin Pelor, cucu Ibu Ratmi, seorang bocah kelas 4 SD yang dikenal sebagai pemimpin Kelompok Kolektor Stiker Kiamat (KKSK). KKSK adalah perkumpulan rahasia anak-anak (dan beberapa orang dewasa yang menolak dewasa) yang percaya bahwa stiker Fauna Fantastis Nusantara adalah artefak kuno yang meramalkan peristiwa-peristiwa penting skala lokal, seperti kapan sinyal Wi-Fi di balai desa akan lemot atau kapan akan ada diskon besar-besaran di toko mainan "Plastik Ceria". Tapir Terbang Holografik, menurut doktrin KKSK, adalah stiker pamungkas yang akan mengungkapkan lokasi harta karun terbesar: Es Krim Rasa Durian Montong Abadi yang legendaris.
+
+Di sisi lain, Bambang mulai curiga bahwa parasetamol dan stiker itu memang memiliki hubungan aneh. Ia menemukan selembar stiker "Cicak Elektrik" yang sudah agak kusam menempel di kalkulator lamanya. Stiker itu sudah ada di sana entah sejak kapan, hadiah dari promosi sereal sarapan bertahun-tahun lalu. Ia tidak terlalu memikirkannya, hanya menganggapnya sebagai hiasan kalkulator yang setia menemaninya menghitung untung rugi penjualan kecap.
+
+## Negosiasi Tingkat Tinggi dan Ancaman Hujan Teh
+
+Profesor Agapetus berhasil melacak markas KKSK, yang ternyata adalah sebuah rumah pohon reyot di belakang kompleks perumahan Griya Kucing Terencana. Negosiasi dengan Udin Pelor, sang pemimpin KKSK yang bergaya seperti bos mafia mini dengan kacamata hitam kebesaran dan jaket denim belel, berlangsung alot.
+
+"Jadi, Profesor tua," kata Udin dengan suara dibuat-buat berat, sambil mengunyah permen karet rasa anggur dengan gaya mengancam. "Anda mau stiker Tapir Terbang Holografik kami? Apa yang bisa Anda tawarkan?"
+"Saya bisa menawarkan pengetahuan!" kata Profesor Agapetus bersemangat. "Akses ke dimensi lain! Penjelasan ilmiah di balik fenomena kucing terbang dan hujan teh hangat!"
+Udin Pelor tampak tidak terkesan. "Dimensi lain ada Wi-Fi gratis? Kalau tidak, kami lebih tertarik pada Es Krim Rasa Durian Montong Abadi. Stiker ini adalah kuncinya, kata ramalan kuno KKSK (yang sebenarnya baru mereka tulis minggu lalu)."
+"Tapi dengan parasetamol saya," Profesor Agapetus berbisik konspiratif, "Kita bisa mengaktifkan kekuatan penuh stiker itu! Bukan hanya lokasi es krim, mungkin kita bisa menemukan resep rahasia dodol terenak di galaksi!"
+
+Negosiasi terhenti ketika salah satu anggota KKSK yang bertugas sebagai pengintai berteriak, "Gawat, Bos! Ada orang aneh bawa kalkulator mendekat!"
+Itu adalah Bambang Sucipto, yang kebetulan sedang berjalan pulang melewati area rumah pohon itu setelah membeli sebungkus nasi uduk untuk makan malam. Kalkulator lamanya dengan stiker Cicak Elektrik terselip di sakunya.
+
+Udin Pelor dan Profesor Agapetus saling pandang. Keduanya memiliki firasat yang sama, meskipun alasannya berbeda. Udin curiga Bambang adalah agen dari kelompok kolektor stiker saingan, "Aliansi Perekat Semesta". Profesor Agapetus curiga Bambang adalah "Yang Terpilih" secara tidak sengaja, pembawa katalisator farmakologis.
+
+"Tangkap dia!" perintah Udin Pelor.
+"Tunggu!" seru Profesor Agapetus. "Jangan gegabah! Kita perlu parasetamolnya... dan mungkin kalkulatornya!"
+
+Bambang, yang hanya ingin segera pulang dan menikmati nasi uduknya, mendadak dikepung oleh segerombolan anak kecil dan seorang pria berjanggut palsu. Ia merasa pusing lagi. Tanpa pikir panjang, ia menelan satu butir Parasetamol Cap Tapir Terbang terakhir yang tersisa di sakunya. Saat ia melakukannya, tangannya tanpa sengaja menyentuh kalkulator di sakunya, jari-jarinya menyentuh permukaan stiker Cicak Elektrik yang kusam.
+
+## Klimaks Kalkulator dan Konsekuensi Kosmik Kecil
+
+Apa yang terjadi selanjutnya sulit dijelaskan dengan kosakata standar. Tidak ada portal dimensi yang terbuka. Tidak ada lokasi es krim legendaris yang terungkap. Sebaliknya, semua cicak dalam radius lima kilometer dari rumah pohon itu tiba-tiba mulai bersinar redup dengan cahaya kehijauan dan mengeluarkan bunyi "ck-ck-ck" statis seperti radio rusak. Kalkulator di saku Bambang juga bersinar terang, menampilkan angka "8008135" (yang jika dibalik terbaca "SEBIBOOB" – sebuah pesan kosmik yang membingungkan).
+
+Lebih aneh lagi, semua stiker Fauna Fantastis Nusantara di seluruh Kota Dodol Gemilang mulai mengelupas sendiri dari tempatnya menempel dan terbang berputar-putar di udara seperti kawanan serangga berwarna-warni. Stiker Kucing Bersayap, Kodok Metalik, bahkan Tapir Terbang Holografik milik Udin Pelor, semuanya menari-nari di udara sebelum akhirnya membentuk formasi raksasa di langit senja: gambar wajah tapir yang sedang tersenyum masam, seolah berkata, "Ya ampun, kalian ini ada-ada saja."
+
+Profesor Agapetus tercengang. "Bukan Tapir Terbang Holografik? Tapi Cicak Elektrik? Perhitunganku salah! Algoritma remah biskuitku pasti terkontaminasi semut!"
+Udin Pelor dan anggota KKSK lainnya juga melongo. Ramalan Es Krim Rasa Durian Montong Abadi ternyata keliru. Yang mereka dapatkan hanyalah pertunjukan cicak bercahaya dan seni instalasi stiker terbang.
+
+Bambang Sucipto sendiri merasa sedikit lebih baik. Sakit kepalanya hilang, digantikan oleh perasaan aneh seperti baru saja bersin mengeluarkan debu bintang. Ia menatap kalkulatornya yang masih bersinar redup. "Jadi... gara-gara ini?" gumamnya.
+
+Fenomena cicak bercahaya dan stiker terbang berlangsung selama sekitar lima belas menit sebelum semuanya kembali normal. Cicak-cicak kembali menjadi cicak biasa (meskipun beberapa tampak sedikit trauma), dan stiker-stiker jatuh kembali ke tanah seperti konfeti yang kelelahan. Tapir Terbang Holografik mendarat dengan lembut di tangan Udin Pelor, kini tampak biasa saja, tidak lebih mistis dari stiker hadiah sereal lainnya.
+
+Profesor Agapetus mendekati Bambang. "Tuan Sucipto," katanya dengan nada hormat yang baru. "Anda... Anda telah membuka misteri Cicak Elektrik! Ini jauh lebih menarik daripada dimensi kaus kaki hilang! Ini... ini mungkin kunci untuk memahami mengapa sinyal televisi di kota ini selalu buruk saat ada pertandingan badminton!"
+
+Bambang hanya mengangkat bahu. "Saya cuma pusing, Profesor. Dan sepertinya parasetamol saya habis." Ia menepuk-nepuk sakunya, lalu menatap kalkulatornya. "Mungkin sebaiknya saya ganti baterai kalkulator ini."
+
+Sejak hari itu, kehidupan di Kota Dodol Gemilang kembali normal, atau senormal mungkin untuk kota itu. Parasetamol Cap Tapir Terbang tetap dijual di warung Ibu Ratmi, meskipun kini ada peringatan kecil di kemasannya: "Efek samping mungkin termasuk fenomena fauna lokal sementara dan/atau anomali peralatan kantor minor. Jangan dioperasikan bersamaan dengan stiker Cicak Elektrik saat gerhana bulan parsial." Profesor Agapetus mulai meneliti hubungan antara cicak, gelombang elektromagnetik, dan kualitas siaran langsung pertandingan badminton. KKSK mengubah fokus mereka dari ramalan kiamat kecil menjadi mencoba mencari tahu arti pesan "SEBIBOOB" di kalkulator Bambang.
+
+Bambang Sucipto sendiri? Ia kembali ke pekerjaannya menghitung pajak kecap asin. Namun, sesekali, ketika ia melihat stiker Cicak Elektrik di kalkulatornya, ia tersenyum tipis. Hidupnya mungkin monoton, tapi setidaknya ia pernah membuat semua cicak di kota bersinar dan stiker-stiker menari di langit. Itu lebih seru daripada kebanyakan rapat evaluasi anggaran kecap. Dan ia memutuskan untuk mencoba merek parasetamol lain lain kali. Mungkin yang rasa jeruk, lebih aman.
+
+---
+**Illustration:** "A slightly confused Indonesian man in office attire (Bambang Sucipto) standing amidst a chaotic scene: small, translucent wings briefly appear on a stray cat nearby, a water cooler dispenses warm tea instead of water, and in the background, a group of intense-looking children (KKSK) led by a kid in oversized sunglasses (Udin Pelor) are arguing with an eccentric professor wearing a fake wool beard (Profesor Agapetus) over a shiny holographic sticker depicting a flying tapir, while glowing green geckos crawl on the walls."

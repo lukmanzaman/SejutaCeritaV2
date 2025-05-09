@@ -1,0 +1,102 @@
+# Insiden Osmotik di Lorong Farmasi
+
+## Apotek dengan Aroma Amis yang Khas
+
+Farmasi Insang Sehat bukanlah apotek biasa Anda. Terletak terjepit di antara toko reparasi jam kakek yang waktunya selalu lima belas menit lebih cepat dan sebuah restoran Padang yang berspesialisasi pada hidangan rendang jengkol dengan tingkat kepedasan yang secara medis tidak disarankan, apotek ini memancarkan aura… amis. Bukan amis yang tidak menyenangkan seperti kaus kaki yang terlupakan di bawah tempat tidur selama musim hujan, melainkan aroma laut yang dalam, sedikit asin, dengan sentuhan samar formaldehida dan sesuatu yang mungkin, hanya mungkin, adalah bisikan terakhir seekor ikan kod sebelum menemui ajalnya di tangan nelayan yang ceroboh.
+
+Pemilik sekaligus apoteker tunggalnya, Tuan Pringgodani, adalah seorang pria yang posturnya mengingatkan pada tanda tanya yang agak lelah. Rambutnya, yang pernah berwarna hitam legam seperti tinta cumi-cumi premium, kini lebih menyerupai sarang burung camar yang ditinggalkan, dengan beberapa helai putih mencuat ke arah yang menentang gravitasi dan kesopanan umum. Jas labnya, yang mungkin pernah putih bersih di era prasejarah farmasi, kini dihiasi konstelasi noda berwarna cokelat, hijau lumut, dan sesekali percikan ungu misterius yang ia bersikeras berasal dari tinta pena bocor, meskipun ia tidak pernah terlihat menggunakan pena ungu.
+
+Hari itu, seperti kebanyakan hari lainnya, Tuan Pringgodani sedang sibuk di laboratorium belakangnya, sebuah ruangan yang lebih mirip kabin kapal selam yang terdampar daripada fasilitas medis. Pipa-pipa tembaga meliuk di langit-langit, meneteskan cairan tak dikenal secara berkala ke dalam ember-ember strategis. Tabung reaksi berjejer di rak, beberapa berisi cairan bening, yang lain berisi sesuatu yang berdenyut pelan dengan cahaya redup. Di tengah ruangan, sebuah alat penyulingan besar yang tampak seperti persilangan antara mesin espresso Italia dan organ pipa gereja yang mabuk, mendesis dan mengeluarkan uap beraroma… yah, amis.
+
+Tuan Pringgodani sedang mengaduk ramuan terbarunya, mahakarya farmasinya, "Sirup Gurami Gembira". Ini bukan sekadar obat batuk; ini adalah legenda lokal, sebuah larutan berwarna kecokelatan pekat dengan kekentalan mirip oli mesin bekas, yang dikabarkan mampu menyembuhkan batuk rejan, batuk kering, batuk basah, batuk karena tersedak duri imajiner, dan bahkan batuk yang disebabkan oleh rasa malu sosial akut. Rahasianya? Tuan Pringgodani akan memberitahu Anda dengan bangga, sambil mencondongkan tubuh ke depan seolah berbagi konspirasi tingkat tinggi, adalah ekstrak murni dari *neuron ganglia optikus* Ikan Kepala Pening (*Cephalopiscus Vertigonis*), spesies ikan laut dalam yang sangat langka dan, sejujurnya, sangat jelek. Kepala ikan ini, menurut teori Pringgodani yang belum teruji oleh rekan sejawat mana pun (terutama karena tidak ada rekan sejawat yang mau mendekati laboratoriumnya), mengandung senyawa unik yang menenangkan reseptor batuk di otak manusia dengan efisiensi brutal.
+
+Saat ia sedang dengan hati-hati meneteskan ekstrak kepala ikan berwarna kuning keruh ke dalam kuali besarnya menggunakan pipet yang ujungnya sedikit bengkok, lonceng di pintu depan berdentang nyaring, memecah keheningan beraroma amis.
+
+"Pringgodani! Apakah kau di sana? Batukku kembali! Lebih buruk dari kemarin! Rasanya seperti ada seekor landak kecil sedang bermain trampolin di tenggorokanku!" Suara melengking itu milik Bu Retno, pelanggan paling setia sekaligus paling… vokal di Farmasi Insang Sehat.
+
+Tuan Pringgodani menghela napas panjang, gumpalan uap amis keluar dari hidungnya. "Selalu saja landak," gumamnya. "Kenapa tidak pernah seekor hamster yang sopan atau kelinci percobaan yang pemalu?" Sambil menyeka tangannya di jas labnya (yang secara efektif hanya memindahkan noda ungu dari satu area ke area lain), ia berjalan menuju konter depan. Di sana, Bu Retno sudah berdiri, seorang wanita mungil dengan energi seekor kolibri yang baru saja menenggak tiga cangkir espresso pekat, sedang memegangi lehernya seolah-olah mencoba mencekik landak imajiner itu.
+
+"Ah, Bu Retno," sapa Tuan Pringgodani dengan nada lelah yang dipoles. "Batuk lagi, ya? Yang mana kali ini? Yang kering menusuk atau yang basah beriak?"
+
+"Yang ini jenis baru, Pringgodani!" seru Bu Retno, matanya melebar. "Jenis yang membuatku ingin… ingin… mengunyah kerikil!"
+
+Tuan Pringgodani mengerutkan kening. Itu memang baru. Biasanya efek samping yang dilaporkan berkisar dari keinginan mendadak untuk berenang melawan arus hingga kemampuan sementara untuk memahami bahasa lumba-lumba (meskipun hanya bagian keluhannya saja). "Mengunyah kerikil?" ulangnya, sambil menggaruk-garuk kepalanya yang sudah menyerupai sarang burung. "Aneh. Dosis terakhir kapan?"
+
+"Kemarin sore! Satu sendok teh penuh, seperti biasa! Tapi kali ini… rasanya berbeda. Lebih… mineral?"
+
+Tuan Pringgodani mulai merasa sedikit khawatir. Mungkin ada yang salah dengan batch terakhir? Atau mungkin Bu Retno hanya… menjadi Bu Retno. Sulit untuk membedakannya kadang-kadang. Wanita itu pernah mengklaim sirupnya membuatnya bisa melihat warna musik, yang ternyata hanyalah efek samping dari menonton acara musik disko lawas di televisi sambil berdiri terlalu dekat. Kesaksiannya seringkali tidak bisa diandalkan, terdistorsi oleh imajinasinya yang hiperaktif atau keinginannya untuk mendapatkan perhatian ekstra (dan mungkin diskon untuk sirup berikutnya).
+
+Sementara itu, di seberang jalan, tersembunyi di balik tumpukan koran bekas di depan kios rokok yang tutup permanen, Detektif Kusumo mengamati Farmasi Insang Sehat melalui teropongnya yang sedikit retak. Kusumo bukanlah detektif swasta berlisensi. Sejujurnya, ia adalah petugas keamanan di pusat perbelanjaan terdekat yang dipecat karena mencoba menerapkan sistem pemindaian retina untuk masuk ke toilet umum. Namun, ia mempertahankan mantel paritnya, topi fedoranya (yang sedikit terlalu kecil untuk kepalanya), dan keyakinan teguh bahwa dunia penuh dengan konspirasi gelap yang hanya bisa diungkap olehnya.
+
+Targetnya hari ini: Tuan Pringgodani. Kusumo telah mengamati apoteker eksentrik itu selama berminggu-minggu, terobsesi oleh pengiriman rutin ember-ember tertutup yang tiba di apotek pada jam-jam ganjil. Isi ember itu? Kusumo tidak tahu pasti, tapi imajinasinya, yang dipicu oleh terlalu banyak film noir murahan, telah menciptakan skenario liar melibatkan organ curian, cetak biru senjata rahasia, atau, yang paling mungkin menurutnya, sindikat penyelundupan kaviar palsu yang sangat licin. Kedatangan Bu Retno yang tampak panik hanya memperkuat kecurigaannya.
+
+"Aha!" gumam Kusumo pada dirinya sendiri, mencatat dengan cepat di buku catatan kecilnya yang kumal. "Subjek bertemu dengan kontak. Kontak tampak gelisah. Kemungkinan sedang membahas transaksi… kerikil ilegal?" Ia menggarisbawahi kata "kerikil" dua kali. Ini pasti signifikan.
+
+## Krisis Kepala Ikan dan Ekspedisi Subuh
+
+Beberapa hari kemudian, krisis melanda Farmasi Insang Sehat. Bukan krisis medis atau finansial, tetapi krisis yang jauh lebih mendasar bagi kelangsungan hidup Sirup Gurami Gembira: pasokan Ikan Kepala Pening telah mengering. Pemasok langganan Tuan Pringgodani, seorang nelayan pendiam dari pesisir utara yang berkomunikasi hanya melalui serangkaian kedipan mata dan dengusan, mengirimkan pesan singkat melalui merpati pos (metode komunikasi pilihan nelayan tersebut, karena ia tidak mempercayai teknologi "gelombang tak terlihat"): "Ikan Pening Mogok Muncul. Coba Umpan Baru? Mungkin Keju?"
+
+Tuan Pringgodani hampir pingsan membaca pesan itu. Keju? Untuk Ikan Kepala Pening? Itu konyol! Semua orang tahu *Cephalopiscus Vertigonis* hanya tertarik pada satu hal: kilauan samar mutiara palsu yang dijatuhkan ke kedalaman tertentu saat bulan purnama miring pada sudut 23,4 derajat dari garis khatulistiwa imajiner palung laut. Atau setidaknya, itulah yang selalu berhasil sebelumnya.
+
+Tanpa pasokan kepala ikan segar, produksi Sirup Gurami Gembira terhenti. Dan yang lebih buruk, persediaan di rak mulai menipis. Kepanikan mulai terasa di antara pelanggan setia. Telepon berdering tanpa henti. Orang-orang mulai berkumpul di depan apotek, memegang botol kosong dengan tatapan memohon. Bu Retno bahkan mencoba mendirikan tenda kecil di trotoar, mengklaim ia tidak akan pergi sampai "kebutuhan mineral"-nya terpenuhi.
+
+Tuan Pringgodani tahu ia harus bertindak. Hanya ada satu tempat di seluruh penjuru negeri yang mungkin masih memiliki stok tersembunyi Ikan Kepala Pening: Pasar Ikan Subuh Cikampek, khususnya di bagian "Sangat Tidak Direkomendasikan", sebuah area labirin yang terkenal dengan transaksi gelap, ikan-ikan yang secara biologis meragukan, dan penjual bermata satu yang legendaris bernama Pak Jenggot.
+
+Maka, pada suatu subuh yang dingin dan berkabut, Tuan Pringgodani memulai ekspedisinya. Ia mengenakan sepatu bot karetnya yang paling tebal, jaket tahan air yang baunya samar-samar seperti sirupnya sendiri, dan membawa ember kosong dengan tekad membara di matanya. Ia juga menyelipkan sesuatu ke dalam sakunya – sebuah kancing baju berwarna ungu terang yang berkilauan. Kancing ini adalah peninggalan dari kemeja lamanya yang paling disukai, yang secara tragis hancur dalam insiden kecil melibatkan asam sulfat dan kesalahpahaman tentang instruksi pencucian. Entah kenapa, ia merasa kancing ini mungkin berguna. Mungkin sebagai umpan darurat jika teori keju nelayan itu benar-benar gagal.
+
+Tentu saja, Detektif Kusumo tidak jauh di belakang. Setelah melihat Pringgodani menyelinap keluar rumah sebelum fajar dengan ember kosong yang mencurigakan, Kusumo yakin inilah saatnya "transaksi besar" terjadi. Ia membuntuti apoteker itu dari jarak yang aman (atau begitulah pikirnya, meskipun Pringgodani sesekali melirik ke belakang pada sosok berjas hujan yang kikuk bersembunyi di balik tempat sampah atau tiang lampu).
+
+Pasar Ikan Subuh Cikampek adalah sebuah simfoni kekacauan. Lantainya licin oleh campuran air, sisik ikan, dan entah apa lagi. Udara dipenuhi teriakan penjual, tawar-menawar sengit, dan aroma laut yang pekat, kali ini tanpa sentuhan formaldehida yang menenangkan. Pringgodani, dengan hidung terlatihnya, menavigasi kerumunan, mengabaikan tawaran belut listrik diskon dan cumi-cumi raksasa yang tampak terlalu antusias. Tujuannya adalah sudut tergelap pasar, tempat Pak Jenggot biasanya mendirikan lapak daruratnya di atas peti kayu reyot.
+
+Detektif Kusumo, sementara itu, kesulitan. Mantel paritnya menyerap bau ikan seperti spons. Topi fedoranya hampir terlepas beberapa kali karena senggolan dari kuli angkut yang membawa tuna seukuran torpedo. Ia mencoba mencatat, tetapi buku catatannya menjadi lembap dan tintanya luntur. "Subjek memasuki… zona bahaya," tulisnya dengan susah payah. "Aroma… mencurigakan. Kemungkinan lokasi pabrik kaviar palsu."
+
+Akhirnya, Pringgodani menemukan Pak Jenggot. Pria itu persis seperti yang dideskripsikan: satu mata menatap tajam, jenggot putih panjang menjuntai hingga ke ikat pinggangnya yang terbuat dari tali tambang, dan senyum yang mengungkapkan lebih banyak gusi daripada gigi. Di depannya, di atas es serut, tergeletak beberapa spesimen ikan yang tampak aneh, termasuk satu… ya, satu kepala Ikan Kepala Pening yang tampak murung.
+
+"Pak Jenggot," sapa Pringgodani, mencoba terdengar santai meskipun jantungnya berdebar kencang. "Saya dengar Anda mungkin memiliki… spesimen tertentu."
+
+Pak Jenggot menyipitkan satu matanya. "Tergantung spesimen apa yang kau cari, Apoteker. Dan tergantung apa yang kau tawarkan."
+
+Negosiasi pun dimulai. Itu adalah tawar-menawar yang epik, penuh dengan bahasa kiasan nelayan, perbandingan harga rumput laut kering, dan ancaman terselubung tentang kualitas insang. Kusumo, yang berhasil merayap lebih dekat dan bersembunyi di balik tumpukan keranjang kepiting (yang salah satunya mencapit ujung mantelnya), mendengarkan dengan penuh perhatian, salah menafsirkan setiap kata. "Mereka bicara soal 'kepala'," bisiknya pada buku catatannya. "Pasti kode untuk pemimpin sindikat! Dan 'insang'… mungkin nama sandi untuk markas rahasia?"
+
+## Puncak Kekacauan dan Pengkilap Perak
+
+Setelah perdebatan panjang yang melibatkan perbandingan antara nilai filosofis sirip dorsal dan potensi pasar sirip ekor, kesepakatan akhirnya tercapai. Harganya selangit, tapi Pringgodani tidak punya pilihan. Saat ia hendak menyerahkan sejumlah uang yang akan membuat akuntannya menangis, tiba-tiba terdengar seruan, "Berhenti! Atas nama… keamanan pusat perbelanjaan yang telah saya layani dengan setia (sebelum kesalahpahaman kecil itu)! Anda ditahan!"
+
+Detektif Kusumo melompat keluar dari balik keranjang kepiting, mantelnya robek di ujung, topinya miring, dan ekspresi kemenangan di wajahnya. Ia menodongkan jari telunjuknya ke arah Pringgodani dan Pak Jenggot. "Permainan sudah berakhir, Tuan-tuan! Serahkan… kepala itu!"
+
+Terjadi keheningan sesaat, hanya dipecahkan oleh suara kepiting yang masih mencapit mantel Kusumo. Kemudian, kekacauan pecah. Pak Jenggot, yang jelas tidak suka diganggu saat bertransaksi, menyambar seember ikan teri dan melemparkannya ke arah Kusumo. Pringgodani, panik, mencoba merebut kepala ikan yang berharga itu. Kusumo, dibutakan oleh ikan teri, tersandung ember kosong Pringgodani dan mulai meluncur tak terkendali di lantai pasar yang licin.
+
+Terjadilah kejar-kejaran paling lambat dan paling licin dalam sejarah pasar ikan. Pringgodani berlari zig-zag sambil memeluk kepala ikan, Kusumo meluncur di belakangnya seperti pemain curling yang kehilangan arah, dan Pak Jenggot mengejar mereka sambil mengumpat dalam dialek pesisir yang tidak bisa dipahami.
+
+Dan seolah situasi belum cukup absurd, tiba-tiba muncul Bu Retno entah dari mana, menerobos kerumunan. Rupanya ia telah mengikuti Pringgodani, didorong oleh "insting mineral"-nya. Melihat apoteker kesayangannya dalam bahaya (atau setidaknya dalam situasi yang sangat licin), ia memutuskan untuk bertindak.
+
+"Jangan sentuh dia!" teriak Bu Retno, melompat ke depan Kusumo yang sedang meluncur. "Grrrlllbb… Bllluuurrrppp… Glug Glug!" Ia mencoba meniru suara ikan, yakin itu adalah bahasa universal yang akan menakuti si penyerang. Efeknya, bagaimanapun, lebih mirip orang yang tersedak air liurnya sendiri.
+
+Kekacauan mencapai puncaknya. Kusumo akhirnya menabrak tumpukan peti es, menyebabkan longsoran kecil ikan beku. Pringgodani, dalam upaya menghindari longsoran, tersandung dan kepala ikan terlepas dari tangannya, melayang di udara sejenak dalam gerakan lambat yang dramatis sebelum mendarat dengan bunyi *plop* lembut tepat di atas kepala Kusumo yang pingsan. Pak Jenggot berhenti mengejar, mengangkat bahu, dan kembali ke lapaknya seolah tidak terjadi apa-apa. Bu Retno, puas dengan intervensi "ikannya", menepuk-nepuk kepala Pringgodani seolah ia adalah anjing laut yang penurut.
+
+Di tengah kebingungan itu, Pringgodani memperhatikan sesuatu. Kancing ungu yang tadi ia selipkan di saku, entah bagaimana terlepas saat ia berlari dan kini tergeletak di dekat kaki Pak Jenggot. Penjual ikan itu mengambilnya, memutarnya di jarinya, lalu matanya (yang satu itu) melebar. Ia membungkuk dan menekan sebuah tonjolan yang tampak biasa di peti kayu tempat ia berjualan. Dengan bunyi *klik* pelan, sebuah kompartemen rahasia terbuka, mengungkapkan bukan senjata atau kaviar palsu, melainkan koleksi tutup botol limun antik yang sangat banyak dan tertata rapi. Pak Jenggot tersenyum lebar, memperlihatkan gusinya lagi. Ternyata, kancing ungu itu adalah kunci yang hilang untuk membuka harta karunnya.
+
+## Sirup Baru, Rasa Lama (Sedikit Berbeda)
+
+Kembali ke Farmasi Insang Sehat, Tuan Pringgodani berhasil membawa pulang kepala ikan yang sedikit memar itu (setelah dengan hati-hati melepaskannya dari kepala Detektif Kusumo yang masih pingsan dan membayarnya ke Pak Jenggot dengan tambahan "uang tutup mulut" berupa beberapa tutup botol langka miliknya sendiri). Ia segera kembali ke laboratoriumnya, bertekad membuat batch baru Sirup Gurami Gembira secepat mungkin.
+
+Saat ia sedang sibuk menyuling, mengaduk, dan bergumam tentang keseimbangan osmotik, ia tidak menyadari bahwa sedikit bubuk halus berwarna perak ikut tercampur ke dalam kuali. Bubuk itu berasal dari lap pembersih yang ia gunakan untuk mengelap sendok takar antiknya beberapa hari sebelumnya – lap yang sama yang pernah ia gunakan untuk memoles koleksi kecil sendok perak warisan bibinya. Bubuk pengkilap perak, yang tampaknya memiliki daya lekat luar biasa, telah menempel di sudut kuali dan kini larut perlahan ke dalam sirup berwarna kecokelatan itu. Detail kecil yang terlupakan.
+
+Batch baru akhirnya siap. Warnanya tampak sama, kekentalannya sama, aromanya… yah, masih amis seperti biasa. Tuan Pringgodani menuangkannya ke dalam botol-botol kecil dengan label Gurami Gembira yang ikonik.
+
+Bu Retno adalah pelanggan pertama yang mencobanya. Ia menenggak satu sendok teh penuh dengan penuh semangat. Matanya terpejam sejenak, lalu ia membukanya. "Hmm," katanya. "Batuknya hilang, seperti biasa."
+
+"Dan… keinginan mengunyah kerikil?" tanya Pringgodani hati-hati.
+
+Bu Retno mengerutkan kening. "Kerikil? Kenapa aku mau mengunyah kerikil? Jangan konyol, Pringgodani. Tapi anehnya," tambahnya, sambil melihat ke luar jendela dengan tatapan menerawang, "aku tiba-tiba punya keinginan kuat untuk… menyeimbangkan buku cekku."
+
+Tuan Pringgodani tercengang. Menyeimbangkan buku cek? Itu efek samping yang paling normal dan membosankan yang pernah dilaporkan. Ia mencoba setetes sirup itu sendiri. Rasanya sedikit… datar? Khasiatnya masih ada, batuknya memang reda, tapi sensasi menggelitik aneh yang biasa menyertainya (yang ia kaitkan dengan "energi neuronal ikan") terasa berkurang.
+
+Ternyata, bubuk pengkilap perak yang tidak sengaja tercampur itu telah bereaksi dengan senyawa aktif dalam ekstrak kepala ikan. Reaksi kimia tak terduga ini secara efektif menetralkan sebagian besar efek samping neurologis yang aneh, termasuk keinginan mengunyah kerikil, berbicara bahasa lumba-lumba, atau melihat warna musik. Sayangnya, itu juga sedikit mengurangi potensi "tendangan" khas sirup tersebut. Sirup itu masih efektif, tetapi tidak lagi *spektakuler* secara absurd.
+
+Sementara itu, Detektif Kusumo sadar di pos keamanan pasar ikan, kepalanya berdenyut dan berbau amis. Ia menulis laporan terakhirnya tentang "Insiden Kaviar Cikampek", menyimpulkan bahwa ia telah berhasil membongkar sindikat penyelundupan kerikil internasional yang dipimpin oleh seorang apoteker licik dan kaki tangannya yang bermata satu, meskipun detailnya agak kabur setelah ia "dinetralkan oleh senjata sonik berbasis ikan". Laporannya ditolak mentah-mentah oleh mantan atasannya di pusat perbelanjaan, yang menyarankan agar ia mencoba hobi baru, mungkin merajut.
+
+Farmasi Insang Sehat terus beroperasi. Sirup Gurami Gembira, meskipun sedikit kurang "gembira", tetap menjadi pilihan utama untuk mengatasi batuk di lingkungan itu. Tuan Pringgodani tidak pernah tahu persis mengapa efek samping aneh itu hilang, ia hanya berasumsi Ikan Kepala Pening sedang melewati "fase tenang". Bu Retno, meskipun sedikit kecewa karena tidak lagi memiliki alasan eksentrik untuk mengeluh, menemukan kepuasan baru dalam kerapian finansialnya yang mendadak. Dan di sudut tergelap Pasar Ikan Subuh Cikampek, Pak Jenggot kadang-kadang mengeluarkan kancing ungu itu, memolesnya dengan lembut, sambil mengagumi koleksi tutup botolnya yang kini lengkap, berkat kesalahpahaman yang melibatkan kepala ikan, seorang apoteker linglung, dan seorang detektif yang terlalu bersemangat. Dunia, seperti biasa, terus berputar dengan caranya yang aneh dan sedikit amis.
+
+---
+**Illustration:** "An absurdly chaotic scene in a grimy, poorly lit fish market. In the center, a panicked, disheveled pharmacist in a stained lab coat clutches a large, grotesque fish head protectively. A comically inept detective in a trench coat lies unconscious on the floor nearby, the fish head having just bounced off his own head. An eccentric old lady customer stands triumphantly beside the pharmacist, attempting to make fish noises ('Grrrlllbb… Bllluuurrrppp'). Slippery fish and ice are scattered everywhere. In the background, a one-eyed fishmonger casually ignores the chaos, admiring a shiny purple button he just found. Hyper-detailed, humorous cartoon style."

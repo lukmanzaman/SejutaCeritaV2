@@ -1,0 +1,124 @@
+# Fenomena Filamen Fiktif di Kalisalak
+
+Guntur Pambudi hanyalah seorang pria yang menginginkan solusi sederhana untuk masalah yang sangat lazim: dompetnya, setelah bertahun-tahun mengabdi dengan setia (dan menampung lebih banyak struk daripada uang tunai), akhirnya menyerah pada entropi universal dan memutuskan untuk mengembangkan lubang seukuran koin seribu rupiah tepat di bagian paling krusial. Namun, solusi yang didapatnya dari Pak Jajang Replika, seorang pedagang dengan reputasi secerah lampu neon rusak di gang belakang, ternyata jauh dari sederhana. Dompet kulit ular sintetis KW super yang dibelinya dengan harga mencurigakan murah itu membawa efek samping yang tidak tercantum dalam garansi tak tertulisnya: transformasi bulanan menjadi reptil tiruan berkualitas rendah yang licin dan sedikit bau lem. Di kota Kalisalak, sebuah tempat yang kesehariannya sudah diwarnai keanehan-keanehan kecil yang diterima warga dengan mengangkat bahu kolektif, kemunculan fenomena Were-Dompet ini memicu serangkaian kejadian yang lebih membingungkan daripada instruksi perakitan furnitur Swedia yang diterjemahkan melalui tiga bahasa berbeda oleh mesin penerjemah yang sedang sakit gigi.
+
+## Kesepakatan yang Meragukan di Lorong Gelap (Menurut Standar Lorong Terang)
+
+Kalisalak, pada pandangan pertama, adalah jenis kota yang akan Anda lewati dalam perjalanan menuju tempat yang lebih menarik, mungkin sambil berkomentar, "Oh, lihat, ada kota." Jalan-jalannya cukup lebar untuk dua gerobak sapi berpapasan dengan sedikit manuver canggung, bangunan-bangunannya campuran antara gaya kolonial yang lelah dan beton modernis yang tampak menyesal telah dibangun, dan acara tahunan terbesarnya adalah lomba balap karung antar kelurahan yang pemenangnya lebih sering ditentukan oleh sabotase tali karung daripada kecepatan lari. Namun, di balik fasad kebosanan yang dipoles dengan baik itu, Kalisalak memiliki keunikannya sendiri. Ada patung perunggu di alun-alun yang menggambarkan seorang pahlawan lokal yang tidak jelas sedang berjabat tangan dengan seekor tapir yang tampak sama bingungnya. Ada juga tradisi aneh di mana setiap hari Selasa ketiga, warga secara kolektif hanya berkomunikasi menggunakan pantun selama dua jam penuh (yang seringkali menghasilkan percakapan yang sangat tidak efisien tentang harga cabai).
+
+Guntur Pambudi, seorang akuntan junior di pabrik pengolahan singkong lokal ("PT Singkong Jaya Sentosa Abadi Sejahtera Makmur Bersama," nama yang tampaknya dirancang oleh komite yang sangat antusias), adalah produk sempurna dari lingkungan ini: cukup normal untuk tidak menonjol, namun cukup terbiasa dengan keanehan untuk tidak terlalu terkejut oleh sebagian besar hal. Kecuali, mungkin, oleh dompetnya yang kini memiliki kemampuan ventilasi ekstra yang tidak diinginkan. Dengan anggaran seketat ikat pinggang pertapa, Guntur menjelajahi sudut-sudut Pasar Induk Kalisalak yang terkenal lebih karena debu daripada dagangannya. Di sanalah, di sebuah lorong yang pencahayaannya tampaknya disponsori oleh kunang-kunang yang sedang mogok kerja, dia menemukan lapak Pak Jajang Replika.
+
+Pak Jajang adalah sosok yang seolah-olah dirakit dari suku cadang manusia yang tidak saling cocok: kumisnya terlalu lebat untuk wajahnya yang tirus, kacamata bacanya melorot hingga ke ujung hidung mancungnya yang aneh, dan kemeja batiknya menampilkan motif yang tampak seperti perpaduan antara parang rusak dan tumpahan kopi. Lapaknya, "Replika Jaya Abadi," adalah surga bagi barang-barang yang *hampir* terlihat seperti aslinya, jika Anda melihatnya dari jarak jauh, dalam keadaan setengah tertidur, setelah minum tiga gelas es teh manis terlalu banyak.
+
+"Cari apa, Mas Bro?" sapa Pak Jajang, suaranya serak seperti amplas menggosok kerikil.
+"Dompet, Pak," jawab Guntur, mencoba terdengar santai sambil melirik tumpukan tas 'Channel', jam tangan 'Rollex', dan sepatu 'Adidos'. "Yang... tahan lama tapi nggak bikin kantong jebol lagi."
+Mata Pak Jajang berbinar seperti lampu disko murahan. "Ah, tepat sekali! Saya punya barang spesial hari ini. Datang langsung dari... eh... distrik mode ternama di... seberang sungai." Dia mengeluarkan sebuah dompet berwarna hitam mengkilap dengan tekstur yang mencoba meniru kulit ular, tapi lebih mirip plastik pembungkus sosis yang terlalu lama dijemur. "Kulit ular sintetis KW Super Premium Grade AAA Plus! Jahitan mesin presisi tinggi dari Italia... bagian Utara... dekat perbatasan Swiss, mungkin."
+
+Guntur memeriksanya. Baunya samar-samar seperti lem Aibon dan sepatu baru. Jahitannya terlihat agak miring di satu sudut, seolah-olah mesin jahitnya sedang mengalami krisis identitas. Ritsleting bagian koinnya terasa sedikit seret, seperti enggan membuka rahasia recehan di dalamnya. Tapi harganya? Sangat menggoda. Cukup untuk membeli dompet itu dan masih punya sisa untuk semangkuk bakso spesial pakai tetelan.
+
+"Saya ambil yang ini, Pak," putus Guntur.
+Pak Jajang tersenyum lebar, memperlihatkan gigi yang jumlahnya tampak ganjil. Sambil membungkus dompet itu dengan kertas koran bekas berita olahraga kemarin, dia berbisik dengan nada konspiratif, "Saran saya, Mas Bro... hati-hati kalau bulan lagi terang benderang. Kulitnya bisa... *bereaksi*."
+Guntur hanya mengangguk, menganggapnya sebagai metafora aneh tentang perawatan barang KW atau mungkin Pak Jajang hanya sedikit eksentrik. Oh, betapa naifnya dia. Dia tidak tahu bahwa 'bereaksi' dalam kamus Pak Jajang memiliki arti yang jauh lebih literal dan jauh lebih merepotkan daripada sekadar 'luntur jika dicuci'.
+
+## Malam Pertama yang Berlendir dan Sintetis
+
+Malam itu, bulan menggantung di langit Kalisalak seperti koin perak raksasa yang dijatuhkan oleh malaikat yang ceroboh. Guntur, setelah menikmati bakso spesialnya (tetelannya agak alot, tapi lumayan), sedang bersantai di kamar kosnya yang sempit, mencoba membaca buku tentang manajemen stres yang ironisnya justru membuatnya semakin stres. Sekitar pukul sebelas malam, sensasi aneh mulai menjalarinya. Bukan kantuk, bukan lapar, tapi semacam... gatal menyeluruh di bawah kulitnya. Seperti ada ribuan semut mikro sedang melakukan parade karnaval di sekujur tubuhnya.
+
+Awalnya dia mengabaikannya, menganggapnya alergi debu atau efek samping MSG dari bakso. Tapi rasa gatal itu semakin intens, disertai sensasi kulitnya yang terasa... kaku? Licin? Dia menggaruk lengannya, dan bukannya terasa lega, dia malah merasakan tekstur yang aneh, seperti plastik halus yang sedikit lembap. Kepanikan mulai merayapinya. Dia bercermin.
+
+Apa yang dilihatnya bukanlah Guntur Pambudi, akuntan junior penggemar bakso. Yang terpantul adalah sesuatu yang... lain. Tubuhnya tampak melipat ke dalam dirinya sendiri, tulang-tulangnya seolah melunak dan berubah bentuk. Kulitnya mengkilat hitam di bawah cahaya lampu kamar yang redup, dengan pola samar yang mencoba meniru sisik ular tapi gagal total. Tidak ada bulu serigala, tidak ada taring vampir. Yang ada hanyalah proses transformasi menjadi... dompet. Dompet kulit ular sintetis KW Super Premium Grade AAA Plus yang tadi sore dibelinya.
+
+Transformasi itu tidak disertai raungan mengerikan atau efek suara dramatis. Hanya ada serangkaian bunyi 'kresek-kresek' lembut seperti plastik diremas, desisan pelan mirip udara keluar dari balon kempes, dan akhirnya, bunyi 'klik' samar saat bentuk akhirnya terbentuk. Guntur Pambudi kini adalah sebuah objek persegi panjang, tergeletak di lantai kamarnya, dengan aroma samar lem Aibon.
+
+Menjadi dompet ternyata adalah pengalaman yang sangat membingungkan. Kesadarannya masih utuh, terperangkap dalam lipatan-lipatan kain furing murahan yang berfungsi sebagai lapisan dalam. Dia tidak punya mata, tapi entah bagaimana dia bisa 'merasakan' ruangan di sekitarnya dalam bentuk getaran dan perubahan suhu yang samar. Dia tidak punya mulut, jadi jeritan paniknya hanya bergema di dalam kekosongan mentalnya sendiri. Dia mencoba bergerak, mengerahkan seluruh sisa kehendak Guntur-nya, tapi yang berhasil hanyalah sedikit bergoyang di tempat. Keterbatasan ini sungguh menyiksa. Bagaimana jika ada kecoa? Bagaimana jika pemilik kos masuk tanpa izin? Bagaimana jika dia tidak sengaja tertendang ke bawah kolong tempat tidur dan terlupakan selamanya?
+
+Satu-satunya bagian dirinya yang masih memiliki semacam fungsi mekanis adalah ritsleting kompartemen koin. Dia bisa merasakan mekanisme internalnya yang agak macet itu. Sebuah detail kecil yang saat itu terasa tidak relevan, hanya menambah daftar keluhan eksistensialnya sebagai dompet KW.
+
+## Pagi Penuh Kebingungan dan Beberapa Recehan
+
+Cahaya matahari pagi yang menyelinap melalui celah gorden membangunkan Guntur. Atau lebih tepatnya, membangunkan kesadarannya yang kembali menghuni tubuh manusianya. Dia tergeletak di lantai, dalam posisi yang sangat tidak ergonomis, dengan pipi menempel pada ubin dingin. Kepalanya pusing, mulutnya terasa kering seperti gurun Sahara versi saku. Di sekelilingnya, tersebar beberapa koin receh – dua keping lima ratusan, satu seratusan – dan struk pembelian bakso semalam.
+
+"Mimpi buruk," gumamnya serak, mencoba duduk. Otot-ototnya terasa kaku, seolah habis digunakan untuk melipat origami skala besar. "Pasti karena tetelan alot itu." Dia melirik ke meja kecil di samping tempat tidurnya. Di sana, tergeletak dengan manisnya, adalah dompet kulit ular sintetis KW super itu. Tampak normal, tidak bergerak, dan sama sekali tidak menunjukkan tanda-tanda pernah menjadi wadah kesadaran seorang akuntan junior yang panik.
+
+Guntur memungutnya, memeriksanya dengan curiga. Masih bau lem. Jahitannya masih miring. Ritsletingnya masih agak macet. Tidak ada bukti fisik bahwa benda inilah penyebab mimpi paling aneh dan tidak nyaman dalam hidupnya. Dia mencoba meyakinkan dirinya sendiri bahwa itu semua hanya imajinasi, produk dari stres pekerjaan, kurang tidur, dan diet yang tidak seimbang. Mungkin dia hanya perlu minum lebih banyak air putih dan mengurangi micin.
+
+Sambil berusaha mengembalikan ritme normal ke dalam harinya, pikiran Guntur melayang ke sejarah absurd kota Kalisalak. Konon, jauh sebelum pabrik singkong mendominasi lanskap ekonomi, Kalisalak adalah pusat industri kancing baju yang terbuat dari tulang ikan pari. Sebuah industri yang unik, spesifik, dan pada akhirnya, benar-benar tidak relevan. Legenda urban menyebutkan keruntuhan industri ini bukan karena kalah saing dengan plastik, melainkan karena insiden misterius di mana seluruh stok tulang ikan pari di kota itu secara spontan berubah menjadi jeli rasa leci selama satu malam bulan purnama. Tentu saja itu hanya cerita konyol, pikir Guntur. Tidak mungkin benda mati bisa berubah... kan? Dia melirik lagi ke dompet di tangannya dengan perasaan sedikit tidak enak.
+
+## Pola Berulang dan Upaya Investigasi Mandiri
+
+Sebulan berlalu. Kehidupan Guntur kembali normal, atau senormal mungkin di Kalisalak. Dia bekerja, makan bakso (kali ini tanpa tetelan), dan mencoba melupakan insiden malam bulan purnama itu. Sampai bulan purnama berikutnya tiba.
+
+Kali ini, Guntur lebih siap. Atau setidaknya, dia mengira begitu. Saat rasa gatal itu mulai lagi, dia tidak panik. Dia duduk tenang di tempat tidurnya, mengamati prosesnya dengan campuran antara ketakutan dan keingintahuan ilmiah yang aneh. Sensasi kulit mengeras, tubuh melipat, bunyi 'kresek-kresek' yang familiar. Dan sekali lagi, dia menjadi Dompy (nama panggilan yang entah kenapa muncul di benaknya untuk versi dompet dirinya).
+
+Menjadi dompet untuk kedua kalinya tidak membuatnya lebih mudah, tapi setidaknya dia tahu apa yang diharapkan. Dia mencoba 'berbicara' – hasilnya hanya getaran samar di lapisan furingnya. Dia mencoba 'berjalan' – hasilnya hanya sedikit berguling jika permukaannya miring. Pengalaman ini memberinya banyak waktu untuk merenung. Tentang makna kehidupan. Tentang kualitas jahitan. Tentang mengapa ada orang yang mau membeli dompet kulit ular *sintetis*.
+
+Ketika pagi datang dan dia kembali menjadi Guntur, tekadnya sudah bulat. Ini bukan mimpi. Ini bukan keracunan makanan. Ini ada hubungannya dengan dompet KW sialan itu. Dan dengan Pak Jajang Replika, sang penjual barang meragukan. Dia harus menemui Pak Jajang lagi.
+
+Namun, saat Guntur kembali ke lorong gelap di pasar, lapak "Replika Jaya Abadi" sudah lenyap. Yang tersisa hanyalah bekas debu berbentuk persegi panjang di lantai dan bau lem Aibon yang samar namun persisten. Tertempel di dinding kotor di dekatnya adalah selembar kertas kumal dengan tulisan tangan tergesa-gesa: "Mohon maaf, pindah lapak ke dimensi diskon antar-galaksi. Stok terbatas! (P.S: Garansi tidak berlaku lintas alam semesta)." Guntur menatap catatan itu dengan nanar. Dimensi diskon? Ini lebih buruk dari yang dia bayangkan.
+
+## Inspektur Wibowo dan Laporan Kehilangan Identitas (Secara Harfiah)
+
+Sementara Guntur bergulat dengan realitas barunya yang absurd, di sudut lain Kalisalak, Inspektur Wibowo Prakoso sedang menghadapi dilemanya sendiri. Inspektur Wibowo adalah tipe polisi yang kariernya lebih banyak dihabiskan untuk mengisi teka-teki silang daripada mengejar penjahat, sebagian besar karena tingkat kejahatan serius di Kalisalak cenderung mendekati nol. Kejahatan terbesar yang pernah ditanganinya adalah kasus pencurian tiga ekor ayam jago milik ketua RW 03, yang pelakunya ternyata adalah seekor musang yang sangat ambisius.
+
+Namun, beberapa minggu terakhir ini, kantor polisi Kalisalak yang lengang (dan penuh dengan pot tanaman sukulen yang tampak depresi) mulai menerima laporan-laporan aneh. Bukan pembunuhan atau perampokan besar, tapi hal-hal kecil yang mengganggu. Beberapa warga melaporkan kehilangan barang-barang remeh – jepitan jemuran, tutup botol, satu kaos kaki – terutama saat malam bulan purnama. Yang lebih aneh, ada beberapa laporan dari orang-orang yang mengaku melihat dompet berperilaku ganjil. Seorang ibu rumah tangga bersumpah melihat sebuah dompet hitam berguling menuruni tangga teras rumahnya dengan sengaja. Seorang tukang ojek mengaku 'digigit' pergelangan kakinya oleh dompet yang terjatuh dari saku penumpangnya.
+
+Inspektur Wibowo, seorang pria dengan kecenderungan berpikir logis (meskipun logika itu sering kali berkelok seperti jalan setapak di hutan), awalnya mencurigai hal-hal yang masuk akal (menurut standar Kalisalak). Mungkin ada sindikat pencuri baru yang sangat terorganisir dan memiliki spesialisasi pada barang-barang kecil yang tidak berguna? Atau mungkin ada anomali medan magnet lokal yang menyebabkan objek-objek tertentu bergerak sendiri saat bulan purnama? Dia bahkan sempat mempertimbangkan teori tentang invasi alien skala mikro yang menyamar sebagai aksesoris sehari-hari.
+
+"Catat semua laporan ini, Briptu," perintahnya pada bawahannya yang tampak sama bingungnya, "Klasifikasikan di bawah 'Insiden Aksesoris Agresif dan Kleptomania Minor'. Kita perlu pola." Dia kembali menatap teka-teki silangnya. "Menurun, lima huruf: Perasaan tidak nyaman tanpa alasan yang jelas." Dia menulis: G-E-L-I-S-A-H. Entah kenapa, kata itu terasa sangat relevan hari ini.
+
+## Dompy Sang Were-Dompet Beraksi (Tanpa Sengaja)
+
+Bulan purnama ketiga datang membawa tingkat kekacauan baru. Malam itu, Guntur merasa sedikit lebih berani. Dia berpikir, mungkin jika dia berada di luar saat transformasi terjadi, sesuatu yang berbeda akan terjadi? Mungkin dia bisa mengendalikan bentuk dompetnya lebih baik? Ini adalah ide yang buruk, tentu saja.
+
+Saat sensasi gatal mulai terasa, Guntur sedang berjalan pulang dari warung kopi langganannya. Dia mempercepat langkahnya, berharap sampai di kamar kos sebelum perubahan total terjadi. Tapi dia terlambat. Tepat di bawah lampu jalan yang berkedip-kedip, tubuhnya mulai melipat. Dengan bunyi 'kresek' terakhir, Dompy si Were-Dompet terlepas dari saku celana Guntur yang kini kosong dan mendarat dengan bunyi 'pluk' lembut di trotoar.
+
+Kesadaran Guntur/Dompy langsung disergap panik. Tergeletak di tempat umum! Siapapun bisa menginjaknya! Atau lebih buruk, mengambilnya! Dan benar saja, sesosok bayangan mendekat. Seorang pria kurus dengan tatapan mata licik melihat Dompy tergeletak tak berdaya. Seorang pencopet oportunis.
+
+"Wah, rejeki nomplok," gumam pria itu, membungkuk untuk mengambil Dompy.
+Guntur/Dompy hanya bisa menjerit dalam hati. Dia mencoba melawan, mengerahkan seluruh kekuatannya untuk menjadi seberat mungkin, selicin mungkin. Hasilnya, pencopet itu sedikit kesulitan menggenggamnya. "Dompet licin amat," gerutunya.
+
+Kemudian, pencopet itu mencoba membuka kompartemen koin, mungkin berharap menemukan harta karun recehan. Di sinilah detail kecil yang tampaknya tidak penting itu berperan. Ritsletingnya macet total. Pencopet itu menariknya dengan kasar, menggoyangkannya, bahkan mencoba membukanya dengan kuku. Tapi ritsleting KW super itu tetap kokoh pada posisinya yang setengah terbuka.
+
+"Sialan! Dompet murahan!" seru pencopet itu dengan kesal. Kehilangan kesabaran, dia mengayunkan tangannya dan melempar Dompy dengan keras. Dompy melayang sejenak di udara sebelum mendarat dengan bunyi 'cebur' yang tidak menyenangkan di selokan terdekat yang airnya berwarna abu-abu misterius. Sang pencopet berlalu pergi, menggerutu tentang kualitas barang curian zaman sekarang.
+
+## Penjelasan yang Lebih Absurd dari Dugaan
+
+Pagi menjelang. Guntur kembali ke bentuk manusianya di tengah genangan air selokan yang berbau seperti kaus kaki basah dan harapan yang pupus. Dia merangkak keluar, basah kuyup, bau, tapi secara ajaib utuh. Pengalaman hampir dicopet dan berakhir di selokan dalam bentuk dompet sudah cukup. Dia butuh jawaban. Sekarang.
+
+Dia kembali ke lokasi bekas lapak Pak Jajang, berharap menemukan petunjuk lain. Tidak ada apa-apa selain bau lem yang kini terasa seperti parfum pribadi kegagalannya. Namun, saat dia hendak menyerah, matanya menangkap sesuatu yang terselip di celah paving block: selembar brosur promosi yang sudah lecek dan sedikit lembap. Warnanya norak, desainnya amatir, tapi judulnya menarik perhatiannya:
+
+**"PROMO SPESIAL AKHIR ZAMAN (ATAU AKHIR BULAN)! DOMPET LYCANTHROPIC GRADE C - Ubah Malam Anda (Secara Harfiah dan Mungkin Permanen)!**
+*Rasakan sensasi unik menjadi aksesoris fashion Anda sendiri!*
+*Terbuat dari bahan Pleatherium-X sintetis hasil daur ulang nebula!*
+*Peringatan: Efek samping termasuk perubahan bentuk tak terduga, kehilangan martabat sementara, dan kemungkinan menarik perhatian makhluk antar-dimensi yang tertarik pada barang diskonan. Penjual tidak bertanggung jawab atas kehilangan identitas, dompet yang dimakan anjing, atau transformasi menjadi barang lain jika terpapar produk KW kompetitor. Garansi batal jika segel dimensi rusak atau dompet dicuci dengan deterjen pemutih.*"
+
+Guntur membaca ulang brosur itu tiga kali. Dompet Lycanthropic? Pleatherium-X? Makhluk antar-dimensi? Ini jauh lebih gila dari yang dia duga. Pak Jajang bukan sekadar penjual KW biasa, dia adalah pedagang barang aneh antar-dimensi dengan standar keselamatan produk yang tampaknya opsional. Pantas saja dia pindah ke 'dimensi diskon'. Mungkin di sana peraturan perdagangannya lebih longgar soal efek samping metamorfosis paksa.
+
+Pikiran Guntur melayang pada *tangent* singkat tentang kemungkinan adanya seluruh industri bawah tanah (atau antar-dimensi) yang didedikasikan untuk memproduksi barang-barang tiruan magis atau teknologi alien dengan kualitas seadanya. Apakah ada versi KW dari karpet terbang yang hanya bisa melayang setinggi mata kaki? Atau sepatu bot tujuh liga yang liganya ternyata hanya sepanjang gang senggol? Prospeknya sungguh... meresahkan sekaligus sedikit lucu.
+
+## Konfrontasi yang Tidak Terjadi dan Penerimaan yang Aneh
+
+Dengan brosur di tangan, Guntur menyadari situasinya. Tidak ada Pak Jajang yang bisa dimintai pertanggungjawaban. Tidak ada 'layanan pelanggan dimensi diskon' yang bisa dihubungi. Dia terjebak dengan kondisi Were-Dompet KW-nya. Kutukan modern yang dibeli dengan harga murah.
+
+Sementara itu, Inspektur Wibowo Prakoso, setelah gagal menemukan korelasi antara kehilangan jepitan jemuran dan dompet agresif, mulai mengembangkan teori baru yang lebih fantastis: adanya sebuah kultus rahasia di Kalisalak yang memuja Dewa Dompet Kuno, dan ritual mereka melibatkan persembahan barang-barang kecil serta pemberdayaan dompet-dompet terpilih. Teori ini tidak membantunya memecahkan kasus, tapi setidaknya memberinya ide untuk cerita pendek fiksi ilmiah yang mungkin akan ditulisnya jika teka-teki silangnya sudah selesai.
+
+Guntur, di sisi lain, mulai menerima nasibnya dengan tingkat ketabahan yang mengejutkan. Dia membeli kalender baru dan menandai semua tanggal bulan purnama dengan spidol merah tebal. Sebelum tanggal-tanggal itu, dia memastikan semua pintu dan jendela terkunci, memberitahu teman-temannya bahwa dia sedang 'meditasi mendalam' atau 'detoks digital', dan mempersiapkan diri untuk beberapa jam menjadi objek tak bernyawa yang sedikit bau lem. Anehnya, ada semacam kedamaian dalam keheningan dan imobilitas menjadi dompet. Tidak ada tagihan yang harus dibayar, tidak ada laporan yang harus diselesaikan, hanya eksistensi sederhana sebagai wadah potensi kekayaan (meskipun dalam kasusnya, lebih sering potensi struk belanjaan). Dia bahkan mulai bereksperimen: bisakah dia, sebagai Dompy, menguping pembicaraan di kamar sebelah? Jawabannya: samar-samar, dan kebanyakan tentang harga telur yang naik lagi.
+
+Dia menyimpan brosur Pak Jajang di laci mejanya, di antara tumpukan struk dan pena yang sudah habis tintanya. Sebuah pengingat absurd tentang bagaimana keputusan impulsif untuk membeli barang murah bisa mengubah hidup seseorang secara fundamental, dan secara harfiah.
+
+## Normalitas Baru di Kalisalak
+
+Kehidupan di Kalisalak kembali ke ritme normalnya yang sedikit miring. Insiden dompet-dompet aneh perlahan memudar dari ingatan kolektif warga, dianggap sebagai salah satu keanehan musiman kota, seperti musim kawin katak pohon yang suaranya mirip alarm mobil rusak atau munculnya pedagang es potong keliling yang hanya menjual rasa durian basi.
+
+Guntur Pambudi melanjutkan hidupnya sebagai akuntan junior. Dia masih makan bakso (tapi lebih selektif soal tetelan), masih mengisi laporan, dan masih sesekali merindukan dompet lamanya yang bolong tapi setidaknya tidak membuatnya berubah jadi reptil sintetis sebulan sekali. Transformasi bulanannya menjadi rutinitas yang terkelola. Dia bahkan kadang merasa sedikit kecewa jika bulan purnama tertutup awan tebal, seolah melewatkan janji temu yang aneh tapi familiar.
+
+Namun, sesuatu telah berubah dalam dirinya. Dia mulai memandang barang-barang KW dengan cara yang berbeda. Setiap kali dia melihat tas tangan 'Gucci' yang logonya sedikit miring, atau sepatu kets 'Nikee' dengan tanda centang yang tampak ragu-ragu, sebersit kecurigaan muncul. Apakah tas itu balas menatapnya? Apakah sol sepatu itu berdenyut samar? Dunia barang tiruan kini terasa penuh potensi tersembunyi yang meresahkan.
+
+Suatu sore, saat berjalan pulang melewati pasar malam dadakan, Guntur melihat seorang pedagang kaki lima yang wajahnya samar-samar mengingatkan pada Pak Jajang Replika – kumisnya mungkin sedikit lebih tipis, kacamatanya berbeda merek, tapi aura barang meragukannya sama kuat. Pedagang itu menjual gantungan kunci murah meriah. Salah satunya menarik perhatian Guntur: gantungan kunci berbentuk monyet plastik kecil dengan mata googly yang tampak hidup dan senyum yang sedikit terlalu lebar. Harganya hanya lima ribu rupiah. Tanpa pikir panjang, Guntur membelinya dan memasangnya di ritsleting Dompy yang masih macet.
+
+Malam bulan purnama berikutnya tiba. Guntur bersiap seperti biasa. Transformasi dimulai... tapi kali ini ada yang berbeda. Saat dia menjadi Dompy, dia merasakan kehadiran lain yang melekat padanya. Gantungan kunci monyet itu! Dan yang lebih aneh, dia bisa merasakan gantungan kunci itu bergerak sendiri. Lengan plastik kecilnya mengayun-ayun pelan, mata googly-nya seolah mengamati ruangan dengan minat yang tidak wajar.
+
+Guntur/Dompy terdiam dalam keheningan dompetnya. Transformasinya tampaknya telah... di-upgrade? Atau mungkin di-hack? Apa artinya ini? Apakah dia sekarang Were-Dompet-dengan-Gantungan-Kunci-Monyet-Semi-Hidup? Apa yang akan terjadi selanjutnya? Akankah monyet itu mencoba mengambil alih? Akankah mereka berdua memulai duet kriminalitas kecil-kecilan di Kalisalak? Di kota yang absurditasnya adalah norma, hanya waktu (dan mungkin brosur promosi antar-dimensi berikutnya) yang akan menjawabnya.
+
+---
+**Illustration:** "A slightly shabby synthetic snakeskin wallet (Dompy) lying on a dusty pavement at night under a flickering streetlamp. Attached to its stubbornly jammed zipper is a cheap plastic monkey keychain whose googly eyes seem unnaturally alert and its tiny plastic arm is subtly waving. The overall mood is absurdly mundane yet subtly unsettling."

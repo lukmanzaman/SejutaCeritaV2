@@ -1,0 +1,88 @@
+# Balada Kelopak Mata Kiri dan Semprotan Cap Matahari Terik
+
+Pak Sobirin, pensiunan pembuat kerupuk udang legendaris dari Jatiwangi Asri nan Absurd, menemukan dirinya dalam situasi yang agak... lengket. Bukan karena adonan kerupuk, melainkan karena kelopak mata kirinya. Sejak Selasa Kliwon minggu lalu, kelopak mata tersebut mogok kerja mandiri. Ia hanya mau berkedip jika kelopak mata kanan memberinya aba-aba. Fenomena ini, meski terdengar sepele, mulai mengganggu harmonisasi kehidupan Pak Sobirin yang biasanya setenang permukaan empang di belakang rumahnya.
+
+## Keganjilan di Pagi Rabu Legi
+
+Semua bermula saat Pak Sobirin sedang menikmati secangkir kopi tubruk pahit sambil membaca koran lokal "Suara Jatiwangi Menggema". Tiba-tiba, seekor nyamuk, yang kelak dikenal sebagai Aristoteles karena kecenderungannya berdengung dengan nada mempertanyakan makna kehidupan, mendarat di ujung hidungnya. Pak Sobirin, dengan refleks seorang mantan juara bulu tangkis tingkat RT, mencoba mengusirnya dengan kedipan mata cepat. Anehnya, hanya mata kanannya yang merespons. Mata kirinya tetap terbuka lebar, menatap Aristoteles dengan ekspresi yang bisa diartikan sebagai "Silakan, Bung, lanjutkan perenunganmu."
+
+Aristoteles, mungkin merasa tertantang oleh tatapan filosofis itu, berdengung lebih keras, kali ini dengan intonasi yang jelas-jelas menyindir teori kausalitas Hume. Pak Sobirin, merasa terhina secara intelektual oleh seekor serangga, mencoba lagi. Kanan berkedip, kiri tetap mematung. Kanan berkedip lagi, kiri masih membatu. Barulah ketika mata kanan berkedip untuk ketiga kalinya dengan sedikit hentakan kesal, mata kiri ikut menutup dengan enggan, seolah berkata, "Baiklah, baiklah, jangan cerewet."
+
+Masalah ini berkembang dari sekadar gangguan minor menjadi problem sosial. Saat membeli lotek di warung Bu Tum, Pak Sobirin mencoba tersenyum ramah. Namun, karena hanya mata kanannya yang berkedip, senyumnya jadi tampak seperti kedipan genit yang sangat tidak pada tempatnya. Bu Tum, seorang janda kembang desa yang terkenal mudah tersipu, langsung salah tingkah dan memberi Pak Sobirin bonus kerupuk bawang yang gosong sebagian. Ini adalah kali pertama Pak Sobirin merasa kualitas kerupuk tidak sepenting interpretasi kedipan mata.
+
+Di rumah, masalah berlanjut. Menonton acara debat kusir di televisi menjadi siksaan. Setiap kali ada argumen sengit, Pak Sobirin terbiasa berkedip cepat sebagai tanda setuju atau tidak setuju (tergantung kecepatan kedipan). Kini, hanya mata kanannya yang aktif berkedip, membuat komentarnya terlihat setengah-setengah dan tidak meyakinkan. Bahkan kucingnya, Si Belang Telon van Java, tampak memandangnya dengan curiga.
+
+Puncaknya adalah ketika ia hampir salah menilai tingkat kerenyahan prototipe kerupuk terbarunya (Kerupuk Rasa Rendang Pedas Level Antariksa). Proses menilai kerenyahan melibatkan ritual menutup mata sesaat untuk merasakan sensasi "kriuk" secara mendalam. Dengan mata kiri yang membangkang, pengalaman sensorik itu menjadi timpang. "Ini bencana," gumam Pak Sobirin pada pot bunga kaktus di terasnya, yang hanya merespons dengan duri-duri diam.
+
+## Intervensi Semprotan Pembasmi Filsuf Terbang
+
+Aristoteles si nyamuk filosofis menjadi semakin berani. Ia tidak lagi sekadar berdengung, tapi mulai meninggalkan catatan-catatan kecil berupa dengungan melengking di dekat telinga Pak Sobirin saat tidur, berisi pertanyaan-pertanyaan rumit seperti "Apakah kesadaran itu ilusi?" atau "Jika pohon tumbang di hutan dan tidak ada yang mendengar, apakah ia benar-benar mengeluarkan suara atau hanya getaran udara yang belum diinterpretasi?".
+
+Merasa tidurnya terganggu dan kewarasannya terancam oleh eksistensialisme nyamuk, Pak Sobirin memutuskan bertindak. Ia pergi ke Toko Kelontong Pak Giman yang terkenal menjual barang-barang ajaib dan kadaluwarsa secara bersamaan. Di rak paling belakang, di antara tumpukan sabun colek beraroma melati sintetis dan kamper berbentuk angsa, ia menemukan solusinya: Semprotan Anti-Nyamuk Cap Matahari Terik.
+
+Kalengnya berwarna oranye menyala dengan gambar matahari berkacamata hitam sedang tersenyum sinis ke arah sekumpulan nyamuk yang tampak ketakutan. Deskripsinya menjanjikan: "Membasmi Nyamuk, Lalat, Kecoa, dan Keraguan Diri dalam Sekali Semprot!" Di bagian peringatan, tertulis dengan huruf kecil: "Jauhkan dari jangkauan filsuf amatir. Dapat menyebabkan apresiasi mendadak terhadap puisi buruk dan keinginan tak tertahankan untuk merapikan awan kumulonimbus. Kocok sebelum digunakan, tapi jangan terlalu bersemangat."
+
+Pak Sobirin membelinya tanpa ragu. Harga yang sedikit di atas rata-rata (setara dengan tiga bungkus kerupuk udang supernya) terasa sepadan demi mengusir Aristoteles dan potensi krisis makna hidup yang dibawanya. Malam itu, ia menunggu dengan sabar. Saat Aristoteles mulai berdengung tentang paradoks Epimenides di dekat lampu baca, Pak Sobirin menyemprotkan cairan oranye itu dengan gerakan tegas seorang matador.
+
+Ajaibnya, Aristoteles tidak langsung jatuh. Ia malah terdiam di udara, berputar tiga kali, lalu terbang membentuk pola spiral menuju jendela, sambil berdengung lirih, "Ah, relativitas..." sebelum menghilang ditelan malam. Pak Sobirin merasa lega. Namun, ia tidak menyadari bahwa sebagian kecil kabut semprotan itu mengenai sudut mata kirinya yang sedang terbuka lebar karena mata kanannya sedang fokus membidik si nyamuk. Ada sensasi dingin sesaat, diikuti rasa gatal ringan yang segera hilang. Ia mengabaikannya, terlalu puas dengan kemenangan sementaranya atas filsafat serangga.
+
+## Konsultasi Para Ahli Lokal yang Meragukan
+
+Masalah kedipan tak kunjung membaik. Keesokan paginya, mata kirinya terasa sedikit kaku, seolah otot-otot kecil di sekitarnya baru saja mengikuti latihan beban yang intens. Pak Sobirin memutuskan mencari bantuan profesional, atau setidaknya, bantuan yang tersedia di Jatiwangi Asri nan Absurd.
+
+Kunjungan pertama adalah ke Bu Dermi, dukun spesialis kehilangan kaus kaki dan keluhan mata minor. Bu Dermi, dengan kacamata tebal dan rambut disanggul menyerupai sarang burung manyar, memeriksa mata Pak Sobirin menggunakan lup yang biasa ia pakai untuk mencari motif batik yang hilang pada kain jarik. Setelah meniup-niup mata Pak Sobirin dengan asap kemenyan beraroma pandan, ia mendiagnosis, "Ini ada 'penunggu'-nya, Pak. Jin mata iseng. Mungkin dia tersinggung karena Bapak tidak sengaja mengedip padanya saat dia sedang menyamar jadi tiang listrik." Solusinya? Mandi kembang tujuh rupa dicampur air rendaman batu akik bacan selama tiga malam Jumat Kliwon. Pak Sobirin mengucapkan terima kasih, membayar mahar berupa sebungkus kerupuk rasa terasi, dan memutuskan mencari opini kedua.
+
+Selanjutnya adalah Dr. Purnomo, dokter hewan yang memperluas praktiknya ke manusia dengan keyakinan bahwa 90% penyakit manusia disebabkan oleh postur tubuh yang salah saat menonton sinetron azab. Ruang praktiknya dipenuhi poster anatomi kuda di samping diagram posisi duduk ideal saat adegan tokoh protagonis tertabrak truk. "Hmm," gumam Dr. Purnomo sambil menyuruh Pak Sobirin duduk tegak lurus dengan sudut 92 derajat dari layar televisi imajiner. "Masalah kedipan ini jelas akibat Bapak terlalu membungkuk saat adegan mertua jahat sedang merencanakan fitnah. Ini menyebabkan tekanan tidak seimbang pada saraf optik sebelah kiri." Resepnya: Senam peregangan leher tiga kali sehari dan mengurangi dosis tontonan sinetron dengan konflik menantu durhaka. Pak Sobirin mulai curiga bahwa mencari bantuan di Jatiwangi Asri nan Absurd mungkin lebih rumit daripada membuat kerupuk renyah tanpa minyak.
+
+Terakhir, atas rekomendasi Pak RT yang juga pelanggan setia kerupuknya, Pak Sobirin menemui Tuan Gluduk. Tuan Gluduk adalah pensiunan guru fisika yang kini mendedikasikan hidupnya pada "Ilmu Kedipan Mata Kuantum". Ia tinggal di rumah berbentuk bola observatorium mini dan menyambut Pak Sobirin dengan jubah laboratorium yang sedikit kebesaran. "Ah, kasus klasik ketidakselarasan partikel kedip!" seru Tuan Gluduk setelah mendengar keluhan Pak Sobirin. "Kelopak mata Anda, Pak Sobirin, beroperasi dalam superposisi. Mata kanan berada di realitas A, sementara mata kiri terjebak dalam probabilitas B. Ini terjadi karena fluktuasi acak dalam medan kedip universal, kemungkinan dipicu oleh paparan medan elektromagnetik tak terduga atau, Anda tahu, nyamuk yang terlalu banyak berpikir."
+
+Tuan Gluduk menjelaskan panjang lebar tentang teori dawai, dualitas gelombang-partikel kelopak mata, dan kemungkinan adanya lubang cacing mikro di saluran air mata Pak Sobirin. Solusinya melibatkan meditasi mendalam sambil memvisualisasikan kedua kelopak mata berkedip serempak dalam frekuensi resonansi Schumann, ditambah diet khusus yang hanya terdiri dari makanan berwarna ungu (terong, ubi ungu, kol ungu) untuk menyeimbangkan chakra mata ketiga (yang menurut Tuan Gluduk terletak persis di antara kedua alis).
+
+Pak Sobirin pulang dengan kepala pening, membawa brosur seminar Tuan Gluduk tentang "Mengedip Menembus Dimensi" dan keraguan yang semakin besar. Mungkin masalahnya bukan pada mata, tapi pada tingkat keabsurdan inheren di kotanya.
+
+## Lomba Kedip Serentak dan Konfrontasi Kerupuk
+
+Di tengah kebingungan okulernya, Pak Sobirin teringat bahwa Lomba Kedip Serentak tahunan Jatiwangi Asri nan Absurd akan segera tiba. Ini adalah acara paling bergengsi di kota itu, lebih penting daripada pemilihan kepala desa atau festival layang-layang adu. Pak Sobirin adalah juara bertahan lima kali berturut-turut, berkat kemampuannya berkedip dengan ritme sempurna mengikuti irama musik dangdut koplo yang diputar panitia. Gelarnya: "Sang Maestro Kedipan Sinkron".
+
+Tahun ini, posisinya terancam. Bagaimana ia bisa mempertahankan gelar dengan kelopak mata kiri yang pembangkang? Lebih buruk lagi, rival abadinya dalam dunia perkerupukan dan perkedipan, Pak Jumadi (pembuat Kerupuk Kulit Ikan Lele Rasa Keju Asin), mulai menyebarkan gosip. "Saya dengar Sobirin kena 'ain'," bisik Pak Jumadi di warung kopi, "Katanya gara-gara terlalu sombong memamerkan piala kedipannya tahun lalu. Atau mungkin dia pakai 'susuk kedip' yang kedaluwarsa."
+
+Pak Sobirin merasa tertantang. Ia tidak bisa membiarkan Pak Jumadi merebut gelar Sang Maestro Kedipan Sinkron. Ia harus menemukan cara untuk mengatasi masalahnya. Ia mencoba berlatih di depan cermin. Mengedipkan mata kanan dengan cepat, berharap mata kiri ikut. Hasilnya adalah kedipan asimetris yang lebih mirip orang kelilipan debu kosmik. Ia mencoba fokus, berkonsentrasi, bahkan menyenandungkan lagu mars Jatiwangi Asri nan Absurd, tapi mata kirinya tetap independen dalam keengganannya.
+
+Di puncak keputusasaannya, ia teringat Semprotan Anti-Nyamuk Cap Matahari Terik. Bukan untuk disemprotkan ke mata, tentu saja (meskipun ide itu sempat terlintas sesaat), tapi karena ia ingat sensasi aneh setelah tidak sengaja terkena kabutnya. Mungkin ada hubungannya? Ia membaca kembali label peringatan: "...Dapat menyebabkan apresiasi mendadak terhadap puisi buruk..." Ia segera mencari buku kumpulan puisi Sapardi Djoko Damono palsu yang pernah ia beli di pasar loak (judulnya "Hujan Bulan Juni yang Agak Gerimis Saja"). Setelah membaca satu puisi tentang kerinduan pada sandal jepit yang hilang, ia tidak merasakan apa-apa. "...keinginan tak tertahankan untuk merapikan awan kumulonimbus..." Ia menatap ke langit. Awan-awan tampak berantakan seperti biasa, dan ia tidak merasakan dorongan sedikit pun untuk naik ke sana membawa sapu lidi raksasa.
+
+Namun, saat ia tanpa sadar menggaruk pelipis kirinya yang masih sedikit gatal sejak insiden penyemprotan Aristoteles, sesuatu terjadi. Mata kirinya tiba-tiba berkedip sendiri! Hanya sekali, tapi itu sebuah kemajuan. Kemudian, saat ia menggaruk lagi, mata kanannya ikut berkedip serempak. Ini aneh. Seolah-olah semprotan itu tidak memperbaiki mata kirinya, tapi malah 'menyinkronkan' keduanya dengan cara yang baru dan tidak terduga. Sekarang, jika satu mata berkedip, mata yang lain *harus* ikut berkedip. Tidak ada lagi kedipan independen.
+
+Pak Sobirin mencoba lagi. Kedip kanan, kiri ikut. Kedip kiri (yang sekarang bisa dipicu oleh garukan ringan di pelipis), kanan ikut. Mereka kini bergerak serempak seperti tim dayung juara. Ini bukan solusi yang ia harapkan, tapi... ini adalah sinkronisasi! Mungkin ini cukup untuk Lomba Kedip Serentak?
+
+## Klimaks di Arena Kedipan
+
+Hari perlombaan tiba. Arena Balai Desa Jatiwangi Asri nan Absurd dipenuhi warga. Spanduk bertuliskan "Sukseskan Lomba Kedip Serentak Demi Harkat dan Martabat Perkedipan Bangsa!" terbentang gagah. Pak Jumadi tampak percaya diri, memamerkan kedipan cepatnya yang seperti kepakan sayap kolibri.
+
+Pak Sobirin naik ke panggung dengan sedikit gamang. Ia membawa kaleng Semprotan Anti-Nyamuk Cap Matahari Terik di sakunya, bukan untuk digunakan, tapi sebagai semacam jimat keberuntungan absurd. Musik dangdut koplo "Kedip Aku Dengan Bismillah" mulai menghentak. Para peserta mulai berkedip mengikuti irama.
+
+Pak Sobirin memulai. Kedipannya kini sempurna serempak. Setiap ketukan gendang disambut dengan kedipan kedua mata yang kompak. Penonton terkesima. "Lihat! Pak Sobirin kembali!" seru seseorang. Pak Jumadi, yang awalnya memimpin, mulai kehilangan konsentrasi melihat kesempurnaan sinkronisasi Pak Sobirin yang baru.
+
+Namun, ada masalah. Karena kedua matanya kini terhubung secara absolut, Pak Sobirin tidak bisa lagi melakukan kedipan satu mata untuk variasi gaya, sebuah teknik andalan yang memberinya poin ekstra tahun lalu. Kedipannya memang sinkron, tapi monoton. Juri mulai berbisik-bisik.
+
+Di tengah lagu, seekor lalat buah (mungkin kerabat jauh Aristoteles yang kurang tertarik pada filsafat) mendarat di hidung Pak Sobirin. Refleksnya bekerja. Ia mencoba mengusir lalat itu dengan kedipan cepat satu mata. Tapi ia tidak bisa! Kedua matanya berkedip bersamaan dengan keras, membuat kepalanya sedikit tersentak. Lalat itu tetap di sana, membersihkan kakinya dengan santai.
+
+Pak Sobirin panik. Ia butuh kedipan independen! Dalam sepersekian detik keputusan impulsif, ia teringat sensasi gatal di pelipis kirinya. Ia meraih kaleng semprotan dari sakunya. Bukan untuk menyemprot lalat itu, tapi... mungkin sedikit paparan lagi? Ia menyemprotkan sedikit ke udara di dekat pelipis kirinya.
+
+Tidak terjadi apa-apa. Lalat itu masih di sana. Kedipannya tetap sinkron sempurna. Musik mencapai klimaksnya. Pak Sobirin, dalam keputusasaan dan iritasi oleh si lalat, melakukan hal yang tak terpikirkan. Ia mengedipkan kedua matanya sekuat tenaga, serempak, tepat saat lalat itu berada di antara bulu matanya. Jepit! Lalat itu terjebak.
+
+Penonton terdiam. Kemudian riuh rendah. Apakah itu bagian dari koreografi? Juri tampak bingung. Pak Sobirin, dengan lalat terjepit di antara bulu mata kirinya, menyelesaikan lagu dengan kedipan sinkron yang sempurna, meskipun kini ada titik hitam kecil yang ikut bergerak naik turun.
+
+## Resolusi yang Agak Gatal
+
+Hasilnya mengejutkan. Pak Sobirin dinyatakan sebagai juara kedua. Gelar Sang Maestro Kedipan Sinkron jatuh ke tangan Pak Jumadi, yang kedipannya memang lebih bervariasi meskipun kurang sinkron secara absolut. Juri menyatakan bahwa meskipun sinkronisasi Pak Sobirin sempurna, insiden lalat dianggap sebagai "gangguan eksternal yang mengurangi estetika kedipan".
+
+Pak Sobirin menerima piala peraknya dengan perasaan campur aduk. Ia melepaskan lalat yang malang itu (yang segera terbang pergi dengan trauma kedipan). Saat ia turun panggung, mata kirinya tiba-tiba berkedip sendiri. Lalu mata kanannya. Lalu keduanya bergantian. Sinkronisasi absolut tadi hilang. Mata kirinya kini bisa berkedip sendiri lagi, meskipun kadang masih sedikit kaku. Semprotan terakhir tadi, entah bagaimana, membatalkan efek sinkronisasi sebelumnya. Ia tidak kembali normal sepenuhnya, tapi setidaknya ia bisa mengedipkan satu mata lagi.
+
+Bu Tum menghampirinya, "Selamat ya, Pak. Kedipan Bapak tadi... unik sekali." Kali ini, Pak Sobirin bisa membalas dengan senyum dan kedipan mata kanan yang normal, tanpa bonus kerupuk gosong.
+
+Semprotan Anti-Nyamuk Cap Matahari Terik menjadi buah bibir. Beberapa warga mencoba menyemprotkannya di dekat mata berharap mendapat kemampuan kedip super (hasilnya hanya mata merah dan iritasi). Tuan Gluduk mulai mengembangkan teori baru tentang "Interferensi Kuantum Insektisida pada Medan Kedip Lokal". Aristoteles si nyamuk tak pernah terlihat lagi, kemungkinan besar ia telah mencapai pencerahan atau menemukan audiens yang lebih apresiatif di selokan belakang pasar.
+
+Pak Sobirin kembali ke rutinitasnya membuat kerupuk. Kedipan mata kirinya masih suka bertingkah sesekali, terutama saat ia terlalu bersemangat menjelaskan kerenyahan kerupuk rasa baru (Rasa Soto Lamongan Tanpa Koya). Tapi ia belajar menerimanya sebagai bagian dari keunikan Jatiwangi Asri nan Absurd. Setidaknya, ia tahu jika ada nyamuk filosofis lain yang mengganggunya, ia punya senjata pamungkas di lemari: sekaleng semprotan oranye yang efek sampingnya lebih aneh daripada masalah yang coba dipecahkannya. Dan kadang-kadang, dalam keabsurdan, itulah solusi terbaik yang bisa diharapkan.
+
+---
+**Illustration:** "A slightly bewildered middle-aged Indonesian man, Pak Sobirin, standing on a small stage decorated with kitschy village fair banners. He is holding a second-place trophy awkwardly. One of his eyes (the left one) has a tiny, stunned fruit fly stuck between its eyelashes. In his pocket, the bright orange can of 'Anti-Nyamuk Cap Matahari Terik' insect spray is visible, featuring a sun with sunglasses smiling cynically. In the background, another man, Pak Jumadi, smugly holds the first-place trophy shaped like a giant winking eye."

@@ -1,0 +1,117 @@
+# Lembabnya Aroma Kompetisi Plastik
+
+Basahudin Peluh memiliki masalah yang agak... lembab. Bukan sekadar lembab biasa seperti embun pagi di daun talas atau perasaan lengket setelah terjebak macet di dalam angkot tanpa AC selama dua jam di bawah terik matahari khatulistiwa. Masalah Basahudin jauh lebih personal, lebih aromatik, dan terus terang, lebih merepotkan daripada rata-rata kutu buku yang mencoba menjelaskan mekanika kuantum menggunakan analogi kucing dalam kotak kepada seekor marmut. Ia menderita kondisi langka yang oleh satu-satunya dokter yang bersedia mendengarkannya lebih dari lima menit (sebelum buru-buru menulis resep untuk bedak bayi curah dan menyarankan Basahudin untuk "lebih banyak bersantai, mungkin coba yoga kambing?") disebut sebagai "Hiperhidrosis Aromatik Spesifik".
+
+Artinya, Basahudin tidak hanya berkeringat deras—mampu mengisi gelas ukuran sedang dalam waktu sepuluh menit saat menonton berita tentang kenaikan harga bawang merah—tetapi keringatnya juga mengeluarkan aroma yang spesifik dan berubah-ubah sesuai suasana hatinya. Senang? Aroma melati segar yang bisa membuat toko bunga bangkrut. Gugup? Bau sangit ban truk Fuso yang baru saja melakukan pengereman mendadak untuk menghindari kawanan bebek menyeberang jalan tol. Marah? Aroma belerang murni yang dicampur durian terlalu matang. Bosan? Aroma debu di bawah sofa yang belum dibersihkan sejak lebaran tahun lalu. Dan seterusnya, dalam spektrum wewangian yang membingungkan dan seringkali tidak pantas.
+
+Akibatnya, kehidupan sosial Basahudin bisa dibilang setara dengan popularitas pajak penghasilan tambahan di kalangan pedagang kaki lima. Ia menghabiskan sebagian besar waktunya di apartemennya yang sempit di lantai 17 sebuah gedung bernama "Apartemen Panorama Selokan"—nama yang ironisnya cukup akurat—berusaha keras untuk tidak merasakan emosi apa pun yang terlalu kuat.
+
+## Selebaran Tak Diundang dan Harapan Anti-Gravitasi
+
+Suatu Selasa pagi yang gerah, ketika Basahudin sedang mencoba mencapai kondisi zen sempurna dengan menatap pola retakan di langit-langit sambil berusaha tidak memikirkan cicilan kulkasnya yang akan jatuh tempo (yang biasanya memicu aroma samar-samar kertas tagihan basi), sebuah objek pipih berwarna mencolok melayang masuk melalui ventilasi udara yang sedikit terbuka. Objek itu mendarat dengan anggun—setidaknya seanggun kertas bisa mendarat—tepat di atas perutnya yang sedikit membuncit.
+
+Itu adalah sebuah selebaran. Dicetak di atas kertas mengkilap dengan warna-warna neon yang menyilaukan, menampilkan gambar anak-anak tersenyum lebar sambil memegang senjata plastik warna-warni. Judulnya terpampang besar-besar: **"TURNAMEN TEMBAK RIANG ANTAR-KELURAHAN MEGAH MAKMUR KE-7: Rebutkan Piala Bergilir Kepala Dinas Kebersihan dan Pertamanan serta Hadiah Utama Spektakuler!"**
+
+Basahudin biasanya akan langsung menggunakan selebaran semacam ini untuk alas tatakan gelas atau, jika kertasnya cukup tebal, sebagai pengganjal kaki meja yang goyang. Tapi sesuatu di bagian "Hadiah Utama Spektakuler" menarik perhatiannya. Di bawah gambar trofi plastik emas yang tampak mencurigakan mirip botol semprotan serangga yang dicat ulang, tertulis: **"PASOKAN DEODORAN ANTI-GRAVITASI 'LEVITASI SEGAR' SEUMUR HIDUP!"**
+
+Deodoran Anti-Gravitasi. Basahudin mengerjap. Ia pernah mendengar rumor tentang produk revolusioner ini di forum-forum daring yang meragukan, di antara diskusi tentang teori konspirasi bumi datar dan resep rahasia membuat mi instan rasa keju tanpa keju. Deodoran yang konon tidak hanya menghilangkan bau badan, tapi juga mengurangi efek gravitasi lokal di area ketiak, membuatnya terasa ringan dan bebas. Terdengar seperti omong kosong ilmiah tingkat tinggi, tentu saja. Tapi bagi seseorang yang keringatnya bisa digunakan sebagai barometer emosi sekaligus senjata biologis ringan, konsep "Levitasi Segar" terdengar seperti tiket menuju kehidupan normal. Atau setidaknya, kehidupan di mana ia bisa naik lift bersama orang lain tanpa memicu evakuasi massal.
+
+Masalahnya: Turnamen Tembak Riang. Melibatkan senapan mainan. Dan orang banyak. Yang berarti potensi besar untuk gugup (aroma ban terbakar), antusias (aroma permen kapas campur bensin), atau frustrasi (aroma kaus kaki basah terfermentasi). Namun, iming-iming deodoran anti-gravitasi terlalu kuat untuk diabaikan.
+
+## Warisan Berdebu dan Keputusan Nekat
+
+Basahudin bangkit dari sofa, meninggalkan lekukan lembab berbentuk dirinya. Ia berjalan menuju lemari tua di sudut ruangan, sebuah peninggalan dari kakeknya, seorang pria eksentrik yang mengklaim pernah mengajari burung beo berbicara bahasa Sansekerta dan memiliki koleksi perangko bergambar sayuran akar yang paling lengkap di belahan bumi selatan. Di dalam lemari itu, di bawah tumpukan album foto hitam putih yang menampilkan orang-orang dengan ekspresi serius dan topi-topi aneh, terbaring sebuah benda yang sudah lama terlupakan.
+
+Itu adalah sebuah senapan mainan. Tapi bukan sembarang senapan mainan modern yang ramping dan penuh lampu LED. Ini adalah "Glockenspiel Plastik Mark II", sebuah mahakarya (atau mungkin kegagalan desain total, tergantung sudut pandang) dari era ketika plastik masih berwarna krem kusam dan mainan dirancang untuk bertahan lebih lama dari siklus berita selebriti terbaru. Bentuknya aneh, agak mirip terompet yang kawin silang dengan alat penyiram tanaman. Di sisinya terdapat kenop-kenop misterius dan sebuah tuas kecil yang tampaknya tidak melakukan apa-apa. Kakek Basahudin pernah berkata, dengan sorot mata penuh rahasia, bahwa senapan ini "lebih dari sekadar mainan". Tentu saja, kakeknya juga pernah berkata bahwa awan kumulonimbus sebenarnya adalah kumpulan domba raksasa yang sedang tidur siang.
+
+Basahudin mengangkat Glockenspiel Plastik Mark II. Terasa berat dan kokoh di tangannya, tidak seperti mainan plastik tipis zaman sekarang. Ia meniup debu dari moncongnya, menyebabkan awan kecil partikel beterbangan di udara, berkilauan dalam seberkas cahaya matahari yang menerobos jendela kotor. Sebuah kenangan samar muncul: kakeknya, bertahun-tahun yang lalu, mencoba menjelaskan fungsi tuas kecil itu. Sesuatu tentang "kalibrasi frekuensi harmonik" dan "resonansi polimer amorf". Basahudin kecil lebih tertarik pada es krim loli yang dijanjikan setelahnya, jadi penjelasan itu masuk telinga kanan keluar telinga kiri, meninggalkan jejak kebingungan ringan. Detail ini, seperti catatan kaki dalam buku sejarah yang sangat membosankan, tampak tidak relevan saat itu.
+
+Melihat selebaran di satu tangan dan Glockenspiel Plastik Mark II di tangan lain, sebuah keputusan nekat mulai terbentuk di benak Basahudin yang biasanya berhati-hati. Mungkin... mungkin ini saatnya keluar dari zona nyaman (dan lembab) nya. Mungkin ini adalah takdirnya. Atau mungkin ia hanya sangat, sangat menginginkan deodoran anti-gravitasi itu. Apapun alasannya, ia akan mengikuti turnamen itu. Apa hal terburuk yang bisa terjadi? Selain memicu kepanikan massal dengan aroma kombinasi ketakutan (asam sulfat encer) dan kegembiraan sesaat (roti jahe panggang)?
+
+## Arena Riuh dan Faksi-Faksi Plastik
+
+Lapangan serbaguna Kelurahan Megah Makmur Selatan, tempat turnamen diadakan, adalah sebuah simfoni kekacauan terorganisir. Spanduk-spanduk berwarna cerah berkibar lesu ditiup angin panas yang membawa aroma campuran antara popcorn mentega, minyak rem, dan entah kenapa, sedikit bau kapur barus. Ratusan orang—peserta, pendukung, dan penonton yang penasaran (atau mungkin hanya tersesat dalam perjalanan ke pasar loak)—memadati area tersebut. Udara terasa kental dengan antisipasi dan, tentu saja, berbagai tingkat kelembaban pribadi.
+
+Basahudin, mengenakan topi fedora lebar (untuk menyembunyikan wajahnya dan menampung tetesan keringat di dahi) dan jaket parasut tipis (meskipun cuaca panas menyengat, sebagai lapisan pertahanan aroma terakhir), merasa sangat tidak pada tempatnya. Ia mencengkeram Glockenspiel Plastik Mark II-nya erat-erat, mencoba mengatur napas dan mengendalikan emosinya. *Pikirkan hal-hal netral,* batinnya. *Pikirkan tentang warna krem. Pikirkan tentang algoritma pengurutan gelembung. Pikirkan tentang tekstur kertas amplas nomor 400.* Usahanya sia-sia; kerumunan dan kebisingan membuatnya gugup, dan ia bisa mencium aroma samar ban terbakar mulai menguar dari balik kerah jaketnya.
+
+Ia segera menyadari bahwa Turnamen Tembak Riang ini jauh lebih serius daripada yang ia bayangkan. Para peserta terbagi menjadi faksi-faksi yang jelas, masing-masing dengan gaya dan persenjataan khas mereka. Ada "Legiun Busa Presisi", sekelompok individu berkacamata tebal yang membawa senapan mainan laras panjang yang dimodifikasi dengan teropong dan laser penunjuk (yang sepertinya lebih sering menunjuk ke arah kaki mereka sendiri). Mereka menembakkan peluru busa dengan akurasi yang mengkhawatirkan, mampu mengenai lalat buah dari jarak lima meter (jika lalat buah itu cukup besar dan tidak bergerak).
+
+Lalu ada "Brigade Serbuan Air Cepat", gerombolan remaja hiperaktif yang dilengkapi dengan pistol air super besar dan ransel berisi tangki air cadangan. Taktik mereka sederhana: maju sambil menyemprotkan segala sesuatu yang bergerak (dan beberapa yang tidak bergerak, seperti tiang bendera dan petugas kebersihan yang malang). Kehadiran mereka membuat area sekitar selalu becek dan licin.
+
+Dan yang paling aneh adalah "Kultus Peluru Gelatin Misterius", sekelompok orang berjubah gelap yang membawa senjata aneh berbentuk seperti gurita mekanik, menembakkan proyektil gelatin lengket berwarna ungu yang berbau seperti anggur basi. Tujuan mereka tampak kurang jelas; mereka lebih sering terlihat berdebat tentang interpretasi filosofis dari aturan turnamen daripada benar-benar menembak.
+
+Di tengah semua ini, Basahudin dengan Glockenspiel Plastik Mark II-nya tampak seperti artefak dari museum yang salah tempat. Beberapa peserta menatapnya dengan campuran antara geli dan kasihan.
+
+"Hei, Pak Tua! Itu senapan mainan atau alat musik tiup?" ejek seorang anggota Brigade Serbuan Air Cepat, sebelum terpeleset genangan air yang ia ciptakan sendiri dan mendarat dengan bunyi 'gedebuk' yang memuaskan.
+
+Basahudin hanya menghela napas, yang langsung menghasilkan kepulan kecil beraroma kekecewaan (mirip bau buku perpustakaan yang sudah lapuk).
+
+## Pertandingan Dimulai dan Manuver Dr. Kering Kontang
+
+Turnamen dimulai dengan sambutan panjang lebar dari Kepala Dinas Kebersihan dan Pertamanan, seorang pria gempal bernama Pak Timbul Subur, yang sepertinya lebih tertarik membahas program kompos barunya daripada strategi menembak plastik. Akhirnya, setelah pidato yang terasa sepanjang usia geologis sebuah benua, pertandingan pertama diumumkan.
+
+Basahudin, secara ajaib, berhasil melewati beberapa babak awal. Lawan-lawannya tampaknya terlalu sibuk dengan persaingan internal faksi mereka atau terganggu oleh aroma aneh yang menyelimuti Basahudin (yang terus berfluktuasi antara vanila hambar saat ia merasa sedikit percaya diri dan aspal panas saat ia hampir mengenai juri dengan tembakan nyasar). Glockenspiel Plastik Mark II, meskipun kuno, ternyata memiliki jangkauan tembak yang lumayan dan peluru plastiknya yang keras (terbuat dari polimer pra-era keselamatan anak, tampaknya) mampu menjatuhkan target kardus dengan bunyi 'plok' yang meyakinkan.
+
+Namun, saat turnamen berlanjut, Basahudin mulai merasakan ada sesuatu yang tidak beres. Beberapa keputusan juri tampak aneh. Aturan-aturan tertentu sepertinya diterapkan secara selektif. Dan ada seorang pria kurus berkacamata tebal dengan senyum kaku yang selalu terlihat di pinggir lapangan, mengamati Basahudin dengan intensitas yang tidak wajar. Pria itu sering terlihat berbisik dengan para juri atau memberikan anggukan samar kepada Renata Riuh, juara bertahan turnamen dan pemimpin de facto Legiun Busa Presisi.
+
+Renata Riuh adalah sosok yang mengintimidasi. Dengan tatapan setajam elang (atau setidaknya setajam pensil yang baru diraut) dan kemampuan menembak peluru busa yang legendaris, ia melaju mulus ke babak final. Ia tampak tidak terpengaruh oleh kekacauan di sekitarnya, fokusnya hanya pada kemenangan. Dan, anehnya, ia tampaknya kebal terhadap fluktuasi aroma Basahudin.
+
+Sementara itu, mari kita mundur sejenak, ke sebuah laboratorium bawah tanah yang terletak tepat di bawah pabrik pengolahan limbah Kota Megapolitan Megah Makmur. Di sini, Dr. Kering Kontang, CEO Anti-Peluh Maksima dan seorang pria dengan kebencian patologis terhadap segala bentuk kelembaban (berakar dari insiden masa kecil yang melibatkan ensiklopedia yang sangat tebal, seekor siput yang sangat besar, dan lem yang sangat lengket), sedang memantau turnamen melalui serangkaian layar beresolusi tinggi.
+
+"Sempurna," gumamnya, menggosok-gosokkan tangannya yang kering kerontang. "Subjek B menunjukkan respons emosional yang diharapkan. Fluktuasi aroma keringatnya sesuai dengan prediksi algoritma. Renata hampir mencapai posisi final. Sebentar lagi..."
+
+Dr. Kering Kontang bukanlah sponsor turnamen biasa. Hadiah "Deodoran Anti-Gravitasi" itu memang nyata—semacamnya. Itu adalah prototipe terbaru dari penemuan terbesarnya: bukan deodoran, melainkan perangkat pengendali cuaca skala mikro yang dirancang untuk menciptakan zona kekeringan ekstrem secara lokal. Teorinya (yang didukung oleh grafik-grafik rumit dan beberapa asumsi fisika yang sangat berani) adalah bahwa jenis keringat tertentu, ketika terkena frekuensi sonik yang tepat, dapat memicu reaksi berantai di atmosfer mini, menyerap semua kelembaban dalam radius beberapa meter. Dan keringat Basahudin, dengan komposisi aromatiknya yang unik dan sangat reaktif, adalah katalisator yang sempurna.
+
+Turnamen Tembak Riang ini hanyalah kedok rumit untuk menguji perangkatnya di lingkungan yang ramai dan tidak terkendali. Renata Riuh adalah agennya, ditugaskan untuk memastikan Basahudin mencapai final dan berada dalam kondisi emosional yang tepat (yaitu, sangat gugup) pada saat aktivasi. Jika berhasil, Dr. Kering Kontang akan memiliki bukti konsep untuk senjata (atau produk, tergantung pemasarannya) yang dapat membuat gurun instan di mana saja, kapan saja. Pasar untuk "Anti-Peluh Maksima" akan meroket. Dunia akan menjadi tempat yang jauh lebih kering, persis seperti yang ia inginkan. Dia adalah sang dalang, menarik tali-tali plastik dari balik layar.
+
+## Kilas Balik: Parfum, Mesin Cuci, dan Obsesi Kakek
+
+Bagaimana Basahudin mendapatkan kondisi anehnya? Mari kita putar waktu kembali ke masa remajanya. Basahudin muda, yang saat itu hanya memiliki masalah keringat remaja biasa, sedang membantu pamannya di toko parfum "Aroma Surgawi" miliknya. Suatu sore yang naas, saat mencoba memindahkan drum besar berisi ekstrak melati murni (bahan yang sangat mudah menguap dan mahal), ia tersandung kabel mesin cuci industri tua yang pamannya gunakan untuk mencuci kain sampel (jangan tanya kenapa). Drum terguling, isinya tumpah mengenai Basahudin tepat saat mesin cuci itu memasuki siklus putaran tinggi dengan pintu terbuka (pelanggaran keselamatan kerja yang mencengangkan).
+
+Kombinasi antara rendaman ekstrak melati konsentrasi tinggi, getaran frekuensi aneh dari mesin cuci tua, dan mungkin medan elektromagnetik liar dari lampu neon toko yang berkedip-kedip, entah bagaimana secara permanen mengubah kimiawi kelenjar keringat Basahudin. Sejak hari itu, emosinya memiliki aroma. Pamannya, merasa bersalah (dan mungkin takut dituntut), memberinya pasokan parfum gratis seumur hidup, yang ironisnya tidak berguna sama sekali bagi Basahudin.
+
+Sementara itu, Glockenspiel Plastik Mark II memiliki sejarahnya sendiri. Kakek Basahudin, selain terobsesi dengan perangko sayuran akar, adalah seorang insinyur akustik amatir yang percaya bahwa frekuensi suara tertentu dapat memanipulasi materi pada tingkat molekuler. Ia merancang senapan mainan itu bukan hanya untuk menembakkan plastik, tetapi sebagai eksperimen dalam "penyaluran harmonik terkonsentrasi". Tuas kecil misterius itu seharusnya mengatur frekuensi resonansi yang dipancarkan bersamaan dengan peluru. Tujuannya? Ia tidak pernah benar-benar menyelesaikannya. Teorinya berkisar dari "menenangkan lebah yang marah" hingga "membuat puding mengeras lebih cepat". Senapan itu adalah prototipe yang belum teruji, sebuah catatan kaki dalam karir eksentrik sang kakek. Sebuah detail kecil yang menunggu momennya.
+
+## Final Penuh Aroma dan Aktivasi Tak Terduga
+
+Akhirnya, tibalah saatnya: babak final Turnamen Tembak Riang. Di satu sisi lapangan, berdiri Renata Riuh, tenang dan fokus, senapan busa presisinya terangkat. Di sisi lain, Basahudin Peluh, basah kuyup oleh keringat gugup yang kini mengeluarkan aroma kuat ban Fuso terbakar yang bercampur dengan sedikit bau kaporit dari kolam renang umum yang terlalu ramai. Topinya sudah jenuh, dan jaketnya terasa seperti sauna pribadi.
+
+"Peserta, siap!" teriak Pak Timbul Subur, yang tampaknya sudah lupa dengan komposnya dan kini menikmati peran sebagai pembawa acara.
+
+Di laboratorium bawah tanahnya, Dr. Kering Kontang mencondongkan tubuh ke depan, matanya terpaku pada layar monitor yang menampilkan tingkat kelembaban dan spektrum aroma di sekitar Basahudin. "Sekarang! Renata, buat dia semakin panik!" perintahnya melalui earpiece tersembunyi.
+
+Renata mengangguk tipis, lalu mulai menembakkan rentetan peluru busa ke arah Basahudin dengan kecepatan dan akurasi yang mengerikan. Peluru-peluru itu mengenai target di sekitar Basahudin, beberapa bahkan menyerempet topinya. Penonton bersorak. Basahudin semakin panik. Aroma ban terbakar semakin pekat, membuat beberapa penonton di barisan depan mulai batuk-batuk.
+
+"Frekuensi aroma target tercapai!" seru seorang teknisi di lab Dr. Kering Kontang.
+"Aktifkan Resonator Kelembaban!" perintah Dr. Kering Kontang, menekan sebuah tombol merah besar dengan jarinya yang kurus.
+
+Di suatu tempat di bawah lapangan, sebuah perangkat mulai berdenyut dengan energi aneh. Udara di sekitar Basahudin mulai terasa aneh, kering dan statis. Tapi tidak ada yang terjadi.
+
+"Apa yang terjadi? Kenapa tidak bekerja?" geram Dr. Kering Kontang. "Periksa kalibrasinya!"
+
+Di lapangan, Basahudin, dalam kepanikannya, secara tidak sengaja menyenggol tuas kecil di sisi Glockenspiel Plastik Mark II-nya saat mencoba menghindari rentetan peluru busa. Tuas itu bergeser ke posisi yang belum pernah ia coba sebelumnya, bertanda simbol aneh yang mirip not musik G mayor yang digambar oleh seseorang yang sedang bersin.
+
+Saat ia secara refleks menarik pelatuk untuk menembak balik ke arah Renata, sesuatu yang tidak terduga terjadi. Alih-alih peluru plastik keras, moncong Glockenspiel Plastik Mark II menyemburkan awan kabut halus berwarna lavender pucat. Kabut itu menyebar dengan cepat, membawa aroma lavender yang menenangkan dan sangat kuat.
+
+Dan inilah bagian yang benar-benar aneh: kabut lavender itu tampaknya berinteraksi dengan frekuensi sonik yang dipancarkan oleh perangkat Dr. Kering Kontang. Alih-alih menyerap kelembaban, kombinasi aneh itu menciptakan gelombang ketenangan massal.
+
+Renata Riuh, yang tadinya fokus dan garang, tiba-tiba menurunkan senapannya, tersenyum lembut, dan mulai bersenandung lagu anak-anak. Para anggota Brigade Serbuan Air Cepat berhenti menyemprot dan mulai saling memijat bahu. Kultus Peluru Gelatin Misterius melepas jubah mereka dan mulai melakukan tarian interpretatif tentang keindahan persahabatan. Pak Timbul Subur tertidur pulas di podiumnya. Bahkan Dr. Kering Kontang di labnya merasakan dorongan kuat untuk merajut selimut bayi.
+
+Aroma ban terbakar di sekitar Basahudin lenyap seketika, digantikan oleh aroma lavender yang damai. Keringatnya melambat menjadi tetesan normal. Ia menatap Glockenspiel Plastik Mark II di tangannya dengan takjub. Kakeknya, entah bagaimana, secara tidak sengaja telah menciptakan senjata pengendali massa berbasis aromaterapi. Tuas kecil itu adalah pengatur aroma!
+
+## Resolusi Wangi dan Spa Terapi Peluh
+
+Kekacauan yang tenang itu akhirnya menarik perhatian pihak berwenang—bukan karena percobaan senjata pengendali cuaca, tetapi karena beberapa keluhan tentang "pesta dansa tak berizin" dan "aroma lavender yang berlebihan di ruang publik". Dr. Kering Kontang dan teknisinya ditemukan dalam keadaan setengah tertidur di lab bawah tanah mereka, mencoba merajut syal dari kabel data. Mereka ditangkap atas tuduhan "pelanggaran regulasi polusi aroma" dan "pengoperasian laboratorium bawah tanah tanpa izin mendirikan bangunan yang sesuai".
+
+Renata Riuh, setelah efek lavender mereda, mengakui perannya dalam skema Dr. Kontang, tetapi hukumannya diringankan karena ia setuju untuk memberikan lokakarya gratis tentang "Teknik Pernapasan untuk Mengatasi Stres Kompetisi Menembak Busa".
+
+Dan Basahudin? Ia tidak mendapatkan deodoran anti-gravitasi seumur hidup (ternyata itu hanyalah *mock-up* akrilik yang dicat perak). Namun, ia mendapatkan sesuatu yang lebih baik. Kisahnya sebagai "Pahlawan Lavender" menyebar luas. Orang-orang mulai tertarik pada potensi terapeutik dari keringat aromatiknya yang kini bisa ia kendalikan (sedikit) berkat penemuan fungsi Glockenspiel Plastik Mark II (yang kini berfungsi ganda sebagai dispenser aroma pribadi).
+
+Dengan sedikit bantuan modal dari seorang investor eksentrik yang percaya pada kekuatan penyembuhan bau badan alami (dan melihat potensi keuntungan besar), Basahudin membuka "Spa Aroma Peluh Basahudin: Relaksasi Melalui Sekresi". Tempat itu menjadi sangat populer, menawarkan sesi terapi di mana Basahudin, dengan konsentrasi penuh dan bantuan Glockenspiel Plastik Mark II-nya yang disetel dengan hati-hati, akan menghasilkan aroma spesifik—melati untuk relaksasi, roti jahe untuk membangkitkan semangat, bahkan aroma hujan di tanah kering (yang ia capai dengan memikirkan cicilan kulkasnya dengan kadar kekhawatiran yang tepat)—untuk klien-kliennya.
+
+Glockenspiel Plastik Mark II akhirnya dipensiunkan ke Museum Mainan Aneh dan Teknologi Gagal Kota Megapolitan Megah Makmur, dipajang di sebelah kalkulator bertenaga kentang yang meledak dan prototipe sisir otomatis yang cenderung mencabut rambut penggunanya.
+
+Basahudin Peluh mungkin masih berkeringat, tetapi kini keringatnya bukan lagi kutukan, melainkan sumber penghasilan dan, anehnya, ketenangan bagi orang lain. Hidup memang terkadang menyajikan kejutan yang lembab dan beraroma tak terduga. Dan terkadang, solusi untuk masalah terbesar Anda tersembunyi di dalam senapan mainan tua berdebu dan kemampuan tubuh Anda untuk meniru bau ban terbakar.
+
+---
+**Illustration:** "A man named Basahudin Peluh, looking flustered and sweating profusely (subtle comical steam/droplets), awkwardly holding an absurdly shaped retro toy rifle (part trumpet, part watering can, beige plastic). He's accidentally spraying a calming lavender-colored mist from the rifle's nozzle. Around him, in a chaotic outdoor tournament setting with colorful banners ('Turnamen Tembak Riang'), various eccentric participants in bizarre costumes (foam armor, water gun backpacks, dark robes) are suddenly relaxing in comical ways: one fierce-looking woman champion is smiling serenely, teenagers with water guns are giving each other shoulder massages, robed figures are doing interpretive dance. In the background, an official in a uniform is fast asleep on a podium. The overall style should be vibrant, slightly chaotic, and humorous, capturing the absurd moment of accidental mass relaxation via lavender mist from a toy gun. Douglas Adams inspired visual style, slightly fish-eye perspective."

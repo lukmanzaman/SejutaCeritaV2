@@ -1,0 +1,107 @@
+# Turbulensi Tomat dan Tragedi Terigu
+
+Kota Patingtrangtrung bukanlah tempat yang akan Anda temukan di peta pariwisata standar, atau bahkan di peta yang tidak standar sekalipun. Letaknya cenderung bergeser tergantung pada siapa yang Anda tanya dan seberapa banyak kopi yang sudah mereka minum pagi itu. Satu hal yang konsisten tentang Patingtrangtrung, selain ketidakpastian geografisnya, adalah anginnya. Bukan angin biasa yang sekadar meniup daun kering atau menerbangkan topi pejalan kaki yang lengah. Angin di Patingtrangtrung memiliki... kepribadian. Setidaknya, itulah yang diyakini oleh Profesor Arundati Blitzen, satu-satunya ahli meteorologi berlisensi (lisensinya dikeluarkan oleh asosiasi pembuat layang-layang lokal yang meragukan) di kota itu.
+
+## Angin yang Punya Preferensi Kuliner
+
+Profesor Arundati, seorang wanita paruh baya dengan rambut yang selalu tampak seperti baru saja berdebat sengit dengan pengering rambut dan kalah telak, menghabiskan sebagian besar waktunya di observatorium mini di atap apartemennya. Observatorium itu lebih mirip tumpukan kaleng biskuit bekas dan antena TV rusak daripada fasilitas ilmiah, tetapi di situlah ia mencatat perilaku angin kota dengan dedikasi seorang kolektor perangko langka yang baru saja menemukan edisi terbatas bergambar capung berkumis.
+
+"Lihat ini, Kliwon?" Profesor Arundati menunjuk grafik acak-acakan pada selembar kertas grafik yang lebih mirip coretan anak TK hiperaktif. Kliwon adalah kucing belang tiga miliknya yang lebih tertarik pada kemungkinan adanya ikan sarden di balik lemari arsip daripada anomali atmosfer. "Pola hembusan ini! Bukan sekadar turbulensi biasa. Ada... niat. Kemarin, angin dengan sengaja meniupkan tagihan listrik tetangga sebelah ke jendela Pak RT tepat saat rapat penting tentang iuran sampah. Hari ini, lihat? Hembusannya berbelok tajam di sekitar Warung Nasi Uduk Universal Jambul Jaya, seolah menghormati aroma sambal terasinya."
+
+Ah, Warung Nasi Uduk Universal Jambul Jaya. Institusi kuliner Patingtrangtrung yang dipimpin oleh Juragan Jambul, pria gempal dengan kumis melintang yang bisa digunakan sebagai tempat bertengger burung kolibri jika suasana hatinya sedang baik. Warungnya terkenal bukan hanya karena nasi uduknya yang konon dimasak dengan air mata kebahagiaan dewa-dewi lokal, tetapi juga karena sambal terasinya yang legendaris. Rumor mengatakan, sambal itu begitu kuat hingga bisa membuat pemakannya melihat sekilas masa depan – biasanya masa depan yang melibatkan sakit perut hebat dan penyesalan mendalam, namun tetap saja, masa depan.
+
+Juragan Jambul memiliki pengikut setia, pasukan pecinta gorengan yang dipimpin oleh figur mengesankan bernama Komandan Kentang Goreng Krispi. Nama aslinya Bambang Kriyuk, seorang mantan koki kapal selam yang kini mendedikasikan hidupnya pada seni menggoreng hingga mencapai tingkat kerenyahan transendental. Mereka berkumpul di warung Jambul, menikmati bakwan seukuran piring makan dan tempe mendoan yang begitu berminyak hingga bisa digunakan untuk melumasi engsel pintu gerbang kota (jika saja Patingtrangtrung punya gerbang kota).
+
+Namun, di kota mana pun yang memiliki kubu pro-gorengan, pasti ada antitesisnya. Di Patingtrangtrung, antitesis itu berwujud Klan Kembang Kol Klandestin. Kelompok rahasia ini, yang bertemu di ruang bawah tanah toko buku bekas yang menjual manual perbaikan mesin jahit antik, memuja sayuran kukus dan memandang minyak goreng dengan kebencian yang biasanya hanya ditujukan untuk politisi korup atau acara televisi realitas. Pemimpin mereka adalah Nyonya Brokoli Bening, seorang wanita dengan tatapan setajam pisau keramik dan keyakinan teguh bahwa gluten adalah konspirasi global. Anggota intinya termasuk Pakcoy Pucat, yang alergi terhadap warna cerah, dan Wortel Waspada, yang selalu membawa semprotan air murni untuk "membersihkan aura negatif makanan olahan".
+
+Ketegangan antara Warung Jambul dan Klan Kembang Kol sudah berlangsung lama, seperti perdebatan antara bubur diaduk dan tidak diaduk. Mereka saling melempar pandangan sinis di pasar, meninggalkan ulasan buruk anonim di aplikasi pesan-antar makanan fiktif, dan sesekali terlibat dalam perang poster di tiang listrik ("Gorengan itu Kehidupan!" vs "Kukuslah Jalan Menuju Pencerahan!"). Namun, sejauh ini, konflik mereka masih sebatas perang dingin kuliner. Hingga suatu hari, angin Patingtrangtrung memutuskan untuk ikut campur.
+
+## Insiden Tepung Terbang dan Tahu Tersesat
+
+Semua dimulai pada Selasa pagi yang cerah namun berangin. Sebuah truk pemasok sedang membongkar muatan di depan Warung Jambul. Karung-karung tepung terigu, bahan baku utama bakwan raksasa Jambul, ditumpuk rapi di trotoar. Tiba-tiba, hembusan angin yang luar biasa kencang, yang menurut catatan Profesor Arundati memiliki "karakteristik iseng yang mencurigakan," menyapu salah satu karung tepung terigu seberat dua puluh lima kilogram itu. Karung itu melayang di udara seperti balon udara yang kelebihan muatan, berputar-putar sejenak di atas persimpangan jalan, sebelum akhirnya mendarat dengan bunyi *DUK!* yang memuakkan tepat di depan pintu masuk markas rahasia Klan Kembang Kol Klandestin, beberapa blok jauhnya. Awan putih tepung menyelimuti pintu masuk, memberikan kesan musim dingin prematur yang sangat tidak organik.
+
+Di dalam markas, Nyonya Brokoli Bening sedang memimpin sesi meditasi sayuran. "Rasakan energi murni dari akar bit ini," gumamnya, matanya terpejam. Tiba-tiba, pintu markas terbuka dengan keras, dan Pakcoy Pucat masuk terbatuk-batuk, seluruh tubuhnya tertutup lapisan putih halus.
+
+"Nyonya! Serangan! Mereka menyerang kita dengan... dengan bubuk putih jahat!" serunya panik.
+
+Nyonya Brokoli membuka matanya. Tatapannya mengeras. "Tepung terigu," desisnya. "Senjata kaum barbar penggorengan. Ini deklarasi perang."
+
+Sementara itu, di Warung Jambul, Juragan Jambul sedang mengawasi penggorengan raksasanya yang mendesis. Robot pengantar pesanannya, RX-7 "Roti Sobek", sebuah mesin rakitan dari suku cadang mesin cuci bekas dan pemanggang roti tua yang dimodifikasi untuk bisa menembakkan lontong, berdiri kaku di sudut. Robot ini adalah kebanggaan Jambul, meskipun program kecerdasannya sedikit... eksentrik. Kadang ia memberi nasihat keuangan yang buruk, di lain waktu ia mencoba merapalkan puisi tentang kesunyian eksistensial ketel listrik.
+
+Tiba-tiba, hembusan angin lain, kali ini datang dari arah yang berlawanan, membawa aroma samar kedelai fermentasi. Sesaat kemudian, sebuah kotak kardus besar melayang masuk melalui jendela warung yang terbuka, melewati kepala beberapa pelanggan yang terkejut, dan mendarat tepat di tengah penggorengan raksasa Jambul. *BYURRR!* Minyak panas muncrat ke mana-mana. Kotak itu berisi puluhan balok tahu sutra organik kualitas premium, pesanan khusus Klan Kembang Kol. Tahu-tahu itu kini mendesis dan berubah warna menjadi cokelat keemasan di lautan minyak panas.
+
+Juragan Jambul menatap pemandangan itu dengan ngeri. "Sabotase!" raungnya. "Mereka mencoba mencemari kesucian minyak gorengku dengan... dengan tahu lembek itu! Komandan! Siapkan pasukan!"
+
+Komandan Kentang Goreng Krispi, yang sedang asyik memoles koleksi sutil antiknya, segera berdiri tegak. "Siap, Juragan! Operasi Krispi Kencana segera dimulai!"
+
+Di observatoriumnya, Profesor Arundati mencoret-coret grafiknya dengan panik. "Luar biasa! Angin ini jelas memihak! Hembusan pertama mendukung Jambul dengan mengirimkan 'proyektil' tepung ke markas Kembang Kol. Hembusan kedua mendukung Kembang Kol dengan mengirimkan 'amunisi' tahu ke benteng Jambul! Ini... ini seperti strategi perang yang dimainkan oleh atmosfer! Kliwon, kau lihat ini? Ini revolusioner!" Kliwon hanya menguap, lebih tertarik pada lalat yang baru saja mendarat di ujung anemometer sendok sup darurat Profesor.
+
+Narator cerita ini, yang kebetulan memiliki kelemahan pribadi terhadap bakwan udang hangat, merasa bahwa interpretasi Profesor Arundati mungkin sedikit bias. Jelas sekali bahwa angin hanya mencoba menyampaikan pesan bahwa tahu sutra akan jauh lebih enak jika digoreng krispi. Tapi siapa yang bisa menyalahkan Profesor karena semangat ilmiahnya? Atau mungkin karena dia belum sarapan?
+
+## Deklarasi Perang Saus Sambal
+
+Berita tentang insiden tepung terbang dan tahu tersesat menyebar di Patingtrangtrung lebih cepat daripada gosip tentang perselingkuhan walikota dengan tanaman hias kantornya. Kedua kubu, merasa diserang dan dihina secara kuliner, segera memobilisasi pasukan mereka.
+
+Komandan Kentang Goreng Krispi mengumpulkan para pecinta gorengan di depan warung Jambul. Mereka membawa senjata andalan masing-masing: beberapa membawa kantong plastik penuh cireng keras yang bisa digunakan sebagai proyektil, yang lain membawa perisai dari tutup panci besar, dan ada satu orang antusias yang membawa semprotan minyak jelantah. "Saudara-saudara seperjuangan kolesterol!" seru Komandan Kentang Goreng. "Kaum sayuran rebus telah melintasi batas! Mereka mencemari altar penggorengan kita! Hari ini, kita akan tunjukkan pada mereka kekuatan kerenyahan sejati! Maju!"
+
+Di sisi lain kota, Nyonya Brokoli Bening memberikan instruksi kepada pasukannya di markas yang masih beraroma tepung. "Mereka pikir bisa mengintimidasi kita dengan karbohidrat olahan?" desisnya, sambil mengacungkan sebatang seledri panjang seperti pedang. "Kita akan lawan api dengan air... atau lebih tepatnya, minyak dengan kukusan! Siapkan katapel brokoli! Isi ulang botol semprot jus pare! Tunjukkan pada mereka bahwa serat adalah kekuatan!"
+
+Perang makanan pun pecah di jalanan Patingtrangtrung. Adegan-adegan surealis mulai bermunculan. Seorang anggota Klan Kembang Kol menembakkan rentetan kacang polong dari pistol air yang dimodifikasi, hanya untuk dibalas dengan lemparan tahu isi panas dari kubu Jambul. Sekelompok pecinta gorengan mencoba membangun barikade dari tumpukan kardus mi instan, sementara pasukan Kembang Kol meluncurkan serangan udara menggunakan layang-layang yang membawa bom tomat ceri.
+
+Di tengah kekacauan itu, Robot Roti Sobek milik Juragan Jambul diaktifkan. Dengan mata LED-nya yang berkedip-kedip merah, ia mulai berputar-putar sambil menembakkan lontong ke segala arah. Sayangnya, sistem penargetannya tampaknya lebih tertarik pada burung merpati dan pot bunga daripada musuh yang sebenarnya. Beberapa lontong nyasar menghantam jendela kantor pajak, memicu alarm yang melengking.
+
+Profesor Arundati, yang mencoba mengukur kecepatan dan arah angin di tengah pertempuran dengan anemometer daruratnya (sebuah sendok sup yang ditempelkan pada gagang sapu), tiba-tiba merasakan sesuatu terlepas dari wajahnya. "Kacamataku!" serunya panik. Dunianya langsung berubah menjadi kabur dan tidak fokus, mirip lukisan impresionis yang dibuat oleh seseorang yang sedang mabuk laut. "Oh tidak, tidak sekarang!" Ia mulai meraba-raba tanah yang licin oleh saus kacang dan remah-remah kerupuk, sementara di sekelilingnya, perang antara karbohidrat dan vitamin semakin memanas. Tanpa kacamatanya, catatannya tentang "perilaku angin" menjadi semakin spekulatif dan cenderung menyalahkan hembusan angin selatan karena "terdengar sarkastik".
+
+## Badai Bumbu dan Balada Bakso Terbang
+
+Pertempuran jalanan segera meluas dan berpusat di alun-alun kota Patingtrangtrung. Alun-alun ini adalah ruang terbuka yang luas, dihiasi dengan patung perunggu abstrak yang menurut sebagian orang mirip tumpukan piring kotor, dan yang paling penting, sebuah kipas angin raksasa di tengahnya. Kipas angin ini adalah proyek mercusuar dari pemerintahan kota sebelumnya, dirancang untuk "menjamin sirkulasi udara segar dan mencegah bau pasar ikan menempel pada pakaian pejabat". Namun, sejak diresmikan dengan pidato panjang yang membosankan tentang aerodinamika perkotaan, kipas itu lebih sering rusak daripada berfungsi, dan kini bilah-bilahnya berputar dengan kecepatan yang tidak menentu dan arah yang acak, mengeluarkan suara mengerang seperti kerbau yang sakit gigi. Anehnya, di tengah kekacauan perang makanan, tidak ada yang terlalu memperhatikan kipas angin aneh ini. Semua terlalu sibuk saling lempar makanan.
+
+Angin di alun-alun menjadi semakin gila. Hembusan kuat datang dari segala arah, menciptakan fenomena cuaca kuliner yang belum pernah tercatat dalam sejarah meteorologi (atau buku masak manapun). Terjadi hujan deras bumbu pecel yang membuat aspal menjadi lengket. Tornado mini terbentuk dari debu kerupuk udang. Sesekali, bakso utuh atau potongan ayam goreng melesat di udara seperti peluru nyasar.
+
+Kubu Jambul, dipimpin oleh Komandan Kentang Goreng, bertahan di dekat patung tumpukan piring kotor. Mereka menggunakan gerobak siomay terbalik sebagai benteng pertahanan. "Isi ulang peluncur perkedel!" teriak Komandan. "Awas serangan sayap dari timun acar!"
+
+Di seberang alun-alun, Klan Kembang Kol berlindung di balik air mancur yang (untungnya) sedang tidak berfungsi. Nyonya Brokoli Bening mengarahkan serangan dengan presisi dingin. "Tim Lobak Putih, tahan sisi kiri! Tim Pare Pahit, berikan tembakan penekan jus detoks! Jangan biarkan aroma minyak kemenangan mereka mencapai hidung kita!"
+
+Profesor Arundati, masih buta tanpa kacamatanya, merangkak di tengah zona perang, mencoba meraih apa saja yang terasa seperti gagang kacamata. Ia secara tidak sengaja mengidentifikasi sebongkah rendang sebagai batu meteorit dan sepotong lontong sebagai fosil hewan prasejarah. Narator, yang mulai merasa lapar melihat semua makanan beterbangan ini, ingin sekali memberitahu Profesor bahwa kacamatanya mungkin sudah menjadi bagian dari gado-gado raksasa yang mulai terbentuk di sudut alun-alun akibat baku tembak silang. Tapi, tugas narator adalah mengamati, bukan mengintervensi (atau memesan makanan).
+
+Profesor Arundati, dalam keputusasaannya, mulai mencatat pengamatannya dengan pensil alis yang ditemukannya di tanah (kemungkinan milik salah satu anggota Klan Kembang Kol yang mengutamakan penampilan alami bahkan di medan perang). "Angin... menunjukkan pola dendam kesumat," gumamnya sambil meraba-raba. "Terutama hembusan dari barat daya... sangat pasif-agresif. Mungkin tersinggung oleh kurangnya apresiasi terhadap seni meniup debu secara artistik." Ia sama sekali tidak menyadari bahwa hembusan aneh itu selalu bertepatan dengan putaran bilah kipas angin raksasa yang tidak menentu di atas kepalanya. Kipas itu, sang biang keladi yang tersembunyi di depan mata, terus mengerang dan berputar, meniupkan kekacauan kuliner ke seluruh penjuru alun-alun.
+
+## Wahyu di Tengah Kekacauan Kolesterol
+
+Pertempuran mencapai klimaksnya. Komandan Kentang Goreng Krispi, dengan kilatan fanatik di matanya, memerintahkan persiapan senjata pamungkas mereka: "Bom Kentang Mustofa". Ini adalah bola raksasa kentang kering pedas manis yang dipadatkan, yang rencananya akan diluncurkan dengan ketapel industri yang 'dipinjam' dari proyek pembangunan jembatan mangkrak di pinggir kota.
+
+Di seberang, Nyonya Brokoli Bening tidak mau kalah. "Siapkan Artileri Asparagus!" perintahnya. Beberapa anggota klan dengan susah payah menyeret sebuah alat aneh yang tampak seperti persilangan antara peluncur roket dan alat pembuat jus ukuran industri, siap menembakkan proyektil asparagus berkecepatan tinggi.
+
+Kedua kubu bersiap untuk serangan terakhir yang kemungkinan besar akan mengakhiri peradaban (atau setidaknya persediaan makanan ringan) di Patingtrangtrung. Udara terasa kental oleh antisipasi, aroma minyak panas, dan bau samar keputusasaan.
+
+Pada saat genting itulah, Profesor Arundati, yang masih merangkak buta, tersandung sesuatu yang keras dan datar di dekat pusat alun-alun. Kakinya menendang sebuah panel logam yang tergeletak di tanah, tepat di bawah tiang kipas angin raksasa. Panel itu terlempar dan menghantam dasar tiang kipas dengan bunyi *KLANG!* yang keras.
+
+Seketika, terjadi keheningan yang aneh. Suara mengerang dari kipas angin raksasa berhenti. Bilah-bilahnya melambat, lalu berhenti total. Dan yang paling ajaib, angin gila yang selama ini mengamuk di alun-alun langsung mereda menjadi hembusan sepoi-sepoi yang normal dan membosankan. Hujan bumbu kacang berhenti. Tornado kerupuk menghilang. Bakso terakhir yang terbang di udara jatuh dengan bunyi *plop* lembut ke genangan kuah soto.
+
+Semua orang berhenti. Komandan Kentang Goreng membeku dengan tangan terangkat, siap memberi aba-aba peluncuran Bom Kentang Mustofa. Nyonya Brokoli Bening menatap Artileri Asparagusnya dengan bingung. Para prajurit dari kedua kubu saling pandang, wajah mereka belepotan saus dan remah-remah, ekspresi mereka campuran antara kelelahan dan kebingungan total. Kekacauan yang tiba-tiba berhenti itu terasa lebih aneh daripada kekacauan itu sendiri.
+
+## Gencatan Senjata Gado-Gado
+
+Dalam keheningan yang canggung itu, seorang petugas kebersihan kota yang entah bagaimana berhasil menghindari baku tembak makanan, berjalan santai menuju panel kontrol kipas angin yang ditendang Profesor Arundati. Ia mengambil panel itu, memasangnya kembali ke tempatnya di tiang kipas, lalu menekan beberapa tombol. Tidak terjadi apa-apa.
+
+"Oh, yang ini," gumam petugas itu, sambil menunjuk kipas angin raksasa yang kini diam. "Udah korslet dari minggu lalu. Kabelnya kegigit tikus got yang obesitas kayaknya. Makanya muternya aneh gitu, kadang kenceng kadang pelan, kadang niup ke sana ke mari nggak jelas. Mestinya sih diperbaiki, tapi anggarannya kepake buat beli pot bunga baru buat kantor kelurahan."
+
+Terungkap sudah. Tidak ada angin berkarakter. Tidak ada niat atmosferik. Tidak ada konspirasi angin pasif-agresif. Penyebab seluruh kekacauan itu hanyalah sebuah kipas angin raksasa yang rusak akibat kombinasi birokrasi yang lamban dan tikus yang kelebihan berat badan. Sumber malapetaka kuliner itu tersembunyi di depan mata, diabaikan karena semua orang terlalu sibuk berperang soal mana yang lebih mulia: digoreng atau dikukus.
+
+Profesor Arundati, mendengar penjelasan sederhana itu, merasakan dunianya runtuh (meskipun dunianya memang sudah kabur sejak awal). Tepat pada saat itu, sesuatu yang kecil dan keras jatuh dari langit-langit alun-alun (yang entah bagaimana ada di sana) dan mendarat tepat di atas kepalanya, bersarang di rambutnya yang sudah acak-acakan. Ia merabanya. Sebuah onde-onde. Dan tersangkut di wijennya... adalah kacamatanya! Ia segera memakainya. Dunia kembali fokus. Ia melihat kekacauan makanan di sekelilingnya, kipas angin yang diam, dan petugas kebersihan yang kini sedang menyapu remah-remah peyek.
+
+"Jadi... bukan anginnya?" bisiknya kecewa. Narator yang tidak bisa dipercaya itu kini dengan cepat menyesuaikan narasinya. "Tentu saja bukan anginnya! Sejak awal sudah jelas ini masalah mekanis biasa. Hanya pengamat yang kurang berpengalaman yang akan terjebak dalam interpretasi antropomorfik fenomena cuaca!" (Narator diam-diam menghapus catatan sebelumnya tentang 'angin sarkastik').
+
+Juragan Jambul dan Nyonya Brokoli Bening saling pandang di seberang alun-alun yang kini tenang namun sangat kotor. Wajah mereka sama-sama tertutup lapisan tipis adonan bakwan dan percikan jus seledri. Ada momen pemahaman bersama yang langka di antara mereka. Mereka melihat kekonyolan perang mereka, yang dipicu oleh kipas angin rusak dan diperparah oleh kesalahpahaman kuliner.
+
+Dengan enggan, mereka berjalan ke tengah alun-alun. "Gencatan senjata?" usul Juragan Jambul, sambil membersihkan sepotong acar dari kumisnya.
+"Hanya jika itu termasuk pembersihan bersama," jawab Nyonya Brokoli Bening, menunjuk ke lautan makanan yang mengotori alun-alun.
+
+Mereka akhirnya setuju untuk gencatan senjata sementara. Sebagai simbol perdamaian (dan karena tidak ada lagi makanan utuh yang tersisa), mereka memutuskan untuk mengumpulkan sisa-sisa bahan yang beterbangan dan membuat gado-gado raksasa bersama. Ironisnya, gado-gado itu terdiri dari lontong tembakan Roti Sobek, tahu goreng Jambul, sayuran organik Kembang Kol, bumbu kacang yang tadi sempat hujan, dan kerupuk dari tornado mini.
+
+Robot Roti Sobek, yang baterainya hampir habis, mendekati mereka. "Sebuah resolusi damai," komentarnya dengan suara monoton. "Mengingatkan saya pada teorema rekonsiliasi tekstur. Kerenyahan dan kelembutan dapat hidup berdampingan dalam satu piring... atau mungkin itu hanya berlaku untuk roti sobek isi coklat keju?"
+
+Kota Patingtrangtrung perlahan kembali ke kenormalannya yang aneh. Alun-alun dibersihkan (membutuhkan waktu seminggu dan tim pembersih khusus dengan selang tekanan tinggi). Peraturan baru tentang penyimpanan tepung dan tahu di ruang terbuka diberlakukan, meskipun tidak ada yang yakin bagaimana menegakkannya. Profesor Arundati Blitzen, setelah kekecewaan singkat, segera menemukan obsesi baru: meneliti apakah pola jatuhnya tetesan air hujan saat gerimis memiliki "preferensi emosional". Perang antara gorengan dan kukusan mungkin hanya jeda, menunggu pemicu absurd berikutnya. Tapi untuk saat ini, setidaknya, ada gado-gado untuk semua orang.
+
+---
+**Illustration:** "A chaotic and absurd food fight scene in a town square. A giant, broken fan looms in the center. An eccentric professor crawls on the ground searching for her glasses amidst flying vegetables and fried snacks. A portly shop owner and a stern woman in green glare at each other. A clunky robot made of washing machine parts fires rice cakes randomly. The style should be whimsical, colorful, and reminiscent of cartoonish chaos, capturing the Douglas Adams-esque humor."

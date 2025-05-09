@@ -1,0 +1,77 @@
+# Elegi Empuk Dawai Kusut
+
+Pak Slamet Gundala, seorang pria yang keyakinan dirinya berbanding terbalik dengan ketebalan dompetnya, mendapati dirinya dalam situasi yang agak ganjil, bahkan untuk standar gang senggol tempat kosnya di bilangan Tanah Abang yang terkenal karena populasi kucingnya yang bisa membaca peta Google Maps. Ia baru saja mewarisi dua benda dari paman buyutnya yang eksentrik, Paman Gepeng namanya—seorang filsuf jalanan yang meyakini bahwa teori relativitas bisa dijelaskan dengan teka-teki silang. Warisan tersebut adalah sebuah gitar akustik usang dengan stiker band rock tahun 70-an yang namanya mirip grup musik luar negeri terkenal tapi diganti jadi "Led Zeplin Udara" dan sebuah kasur kapuk tua yang baunya seperti campuran kamper dan optimisme yang terlupakan.
+
+Gitar itu, yang oleh Paman Gepeng dinamai "Melodi Merana", memiliki senar yang tampak lebih tertarik pada konsep gravitasi ketimbang menghasilkan nada harmonis. Sedangkan kasur "Kapuk Kosmik"—nama pemberian Pak Slamet sendiri setelah malam pertama tidur di atasnya terasa seperti dipeluk oleh nebula yang ramah—memiliki pola kain yang aneh. Pola itu sekilas tampak seperti batik Parang Rusak biasa, tetapi jika diperhatikan lebih lama, motifnya seolah bergerak subtil, membentuk konstelasi bintang yang tidak ada di buku astronomi mana pun, atau kadang-kadang, wajah selebritas lokal yang sedang cemberut. Ini bukan halusinasi; tetangga sebelah kamar Pak Slamet, Mas Broto sang penjual pulsa yang juga merangkap sebagai pengamat UFO amatir, mengonfirmasinya setelah menatap kasur itu selama lima belas menit sambil mengunyah keripik singkong. "Iya, Pak," katanya dengan mulut penuh remah, "Tadi saya lihat jelas motifnya membentuk peta rute angkot KWK 03, tapi terus berubah jadi resep gado-gado siram."
+
+## ## Denting Pertama dan Keajaiban Minimalis
+
+Awalnya, Pak Slamet hanya menganggap kedua benda itu sebagai tambahan perabotan di kamarnya yang sudah sesak oleh tumpukan majalah otomotif bekas dan koleksi botol saus sambal kosong yang katanya "bernilai seni instalasi". Melodi Merana disandarkan di sudut, berfungsi lebih sebagai pengganjal pintu daripada alat musik. Kapuk Kosmik, meskipun nyaman luar biasa—tidur di atasnya membuat Pak Slamet merasa seperti bayi dugong yang dibuai ombak Samudra Hindia—tetaplah sebuah kasur.
+
+Semuanya berubah pada suatu Selasa Kliwon yang gerah. Jakarta sore itu macetnya mencapai level legendaris; konon seekor siput yang merangkak dari Monas ke Bundaran HI bisa menyelesaikan perjalanannya lebih cepat daripada mobil. Merasa frustrasi oleh kebisingan klakson yang terdengar seperti simfoni keputusasaan massal dan terinspirasi oleh sebungkus mi instan rasa rendang yang baru disantapnya, Pak Slamet memutuskan untuk mencoba memainkan Melodi Merana. Bukan karena hasrat artistik, lebih karena ia kehabisan cara untuk mengusir nyamuk yang berdengung dengan nada fals.
+
+Dengan jari-jemari yang lebih terbiasa memegang sendok daripada *chord*, Pak Slamet memetik senar E rendah. Suara yang keluar tidak seperti yang diharapkan. Alih-alih *deng* yang gagah, yang terdengar adalah bunyi *plek* yang menyedihkan, mirip suara cicak jatuh dari plafon ke atas tumpukan kertas tagihan. Namun, sesuatu yang aneh terjadi. Kasur Kapuk Kosmik, yang hanya berjarak satu langkah dari tempat Pak Slamet duduk, bergetar lembut. Getarannya bukan seperti getaran ponsel murahan, melainkan lebih halus, seperti dengkuran kucing raksasa yang puas.
+
+Pak Slamet, yang awalnya mengira itu gempa bumi skala mikro atau efek samping MSG dari mi instan, mencoba lagi. Kali ini ia mencoba memainkan *chord* G mayor, atau setidaknya sesuatu yang mendekati G mayor. Bunyinya tetap saja menyedihkan, seperti kaleng kerupuk digelindingkan menuruni tangga. Tapi kasur itu bereaksi lagi. Kali ini, getarannya lebih kuat, dan pola batiknya mulai bersinar redup dengan cahaya kehijauan lembut, membentuk gambar abstrak yang samar-samar mirip kembang kol raksasa sedang bermain saksofon.
+
+"Wah," gumam Pak Slamet pada dirinya sendiri, atau mungkin pada cicak yang tadi jatuh. "Ini... tidak ada di buku manual gitar mana pun."
+
+## ## Eksperimen Musikal Kapuk
+
+Didorong oleh rasa penasaran yang mengalahkan rasa kantuknya (sesuatu yang jarang terjadi), Pak Slamet mulai bereksperimen. Ia mencoba memainkan berbagai nada dan *chord*, meskipun sebagian besar hasilnya terdengar seperti pertengkaran antara dua kaleng biskuit kosong. Reaksi Kapuk Kosmik ternyata bervariasi tergantung pada "musik" yang dimainkan.
+
+*   Nada-nada tinggi yang sumbang (yang sering tak sengaja dihasilkan Pak Slamet) membuat kasur itu sedikit melayang, sekitar satu sentimeter dari lantai, sebelum jatuh kembali dengan bunyi *gedebuk* pelan.
+*   *Chord* minor yang dimainkan dengan tempo lambat (dan biasanya salah pencet) menyebabkan kasur memancarkan aroma melati yang samar namun menenangkan, cukup untuk membuat lalat buah yang paling hiperaktif pun terlelap.
+*   Upaya Pak Slamet memainkan lagu "Balonku Ada Lima" dengan gaya *heavy metal* (yang berakhir seperti suara gardu listrik meledak) membuat pola kasur berubah menjadi kaleidoskop warna-warni cerah yang berputar cepat, disertai suara dengungan rendah mirip paduan suara biksu Gregorian yang sedang berkumur.
+*   Dan yang paling aneh, ketika Pak Slamet hanya memetik satu senar G berulang-ulang selama lima menit karena jarinya kram, kasur itu mulai menampilkan serangkaian simbol matematis kompleks yang tampak seperti bagian dari persamaan fisika kuantum, sebelum akhirnya menampilkan gambar kartun seekor bebek memakai topi koboi. Mungkin itu Donal Bebek versi lokal, Paman Bebek.
+
+Pak Slamet tercengang. Ia bukan seorang ilmuwan, tapi ia cukup yakin bahwa interaksi antara gitar akustik butut dan kasur kapuk seharusnya tidak melibatkan levitasi ringan atau emisi aroma melati. Ia mencoba memainkan gitar di bagian lain kamarnya, jauh dari kasur. Tidak ada efek apa pun, kecuali keluhan dari Mas Broto di sebelah yang mengira ada orang sedang menyiksa kucing. Jelas, ada hubungan khusus antara Melodi Merana dan Kapuk Kosmik.
+
+"Mungkin ini semacam teknologi akustik resonansi frekuensi rendah yang dipadukan dengan material kapuk kuantum," pikir Pak Slamet, menggunakan istilah-istilah canggih yang ia dengar dari film fiksi ilmiah murahan di televisi. "Atau mungkin Paman Gepeng menaruh semacam... jin ramah di dalam kasur ini?" Opsi kedua terasa lebih masuk akal dalam konteks keeksentrikan pamannya.
+
+## ## Ambisi Dangdut Psikedelik dan Realita Pasar Kaget
+
+Terlintas sebuah ide brilian di benak Pak Slamet, sebuah ide yang berkilauan seperti lampu diskotek murahan di tengah malam. Jika gitar ini bisa membuat kasur melakukan hal-hal aneh, mungkin... mungkin ia bisa memanfaatkannya! Ia membayangkan dirinya di panggung besar, memainkan Melodi Merana dengan penuh perasaan (meskipun mungkin masih sumbang), sementara Kapuk Kosmik melayang di belakangnya, memancarkan cahaya dan pola psikedelik, menciptakan pertunjukan musik paling unik abad ini. "Pak Slamet Gundala dan Kasur Terbang Ajaib!" Nama itu terdengar hebat di kepalanya. Ia bahkan sudah membayangkan *merchandise*-nya: kaos oblong dengan gambar kasur bersayap dan gantungan kunci berbentuk gitar mini yang bisa mengeluarkan aroma melati jika ditekan.
+
+Kesempatan pertama datang saat ada acara Panggung Gembira tingkat RT untuk merayakan Hari Kemerdekaan yang agak terlambat karena panitianya sibuk nonton sinetron. Dengan penuh percaya diri—atau mungkin nekat—Pak Slamet mendaftarkan diri. Ia menyeret Kapuk Kosmik ke lapangan kecil tempat panggung darurat dari triplek didirikan, mengabaikan tatapan heran warga yang mungkin berpikir ia sedang pindahan rumah di tengah malam.
+
+Malam pertunjukan tiba. Setelah penampilan dari grup qasidah ibu-ibu PKK yang vokalisnya lupa lirik dan digantikan suara *beatbox* dari sound system, giliran Pak Slamet. Ia naik ke panggung, menempatkan Kapuk Kosmik di tengah, dan menyapa penonton dengan cengiran lebar. "Selamat malam, Bapak-bapak, Ibu-ibu, Adik-adik, dan para pengamat UFO!" sapanya, yang disambut beberapa batuk sopan dan suara jangkrik yang lebih antusias.
+
+Ia mulai memetik Melodi Merana, mencoba memainkan lagu dangdut populer dengan aransemen akustik versinya sendiri. Hasilnya? Seperti yang bisa diduga, sumbang. Tapi ia berharap pada reaksi Kapuk Kosmik. Dan kasur itu memang bereaksi. Ia mulai bergetar. Polanya mulai berubah... menjadi gambar peta diskon supermarket terdekat. Lalu, ia mulai memancarkan cahaya... kuning redup seperti lampu bohlam 5 watt yang sekarat. Dan aroma melati? Yang tercium malah bau sangit dari warung sate di sebelah lapangan.
+
+Penonton tampak bingung. Beberapa anak kecil mulai menunjuk-unjuk kasur sambil tertawa. Pak RT, yang duduk di barisan depan, terlihat mengernyitkan dahi, mungkin sedang menghitung berapa biaya sewa lapangan yang terbuang sia-sia. Pak Slamet mencoba lebih keras, memainkan *riff* gitar paling rumit yang ia tahu (yang hanya terdiri dari tiga nada berulang). Kasur itu merespons dengan... mengeluarkan bunyi *krieeet* pelan, mirip suara pintu engsel karatan. Tidak ada levitasi, tidak ada cahaya spektakuler, tidak ada paduan suara biksu Gregorian.
+
+Penampilan Pak Slamet berakhir dengan tepuk tangan yang lebih mirip suara orang mengusir lalat. Ia turun panggung dengan lesu, menyeret Kapuk Kosmik kembali ke kosannya, merasa lebih merana daripada nama gitarnya. Mimpi ketenaran dangdut psikedeliknya menguap seperti embun pagi di knalpot bajaj.
+
+## ## Dialog Bisu dengan Kapuk Kosmik
+
+Meskipun gagal total di panggung RT, Pak Slamet tidak menyerah begitu saja pada potensi duo gitar-kasurnya. Ia mulai menghabiskan lebih banyak waktu di kamarnya, bukan hanya tidur di atas Kapuk Kosmik, tapi juga "berbicara" dengannya melalui Melodi Merana. Ia akan memainkan nada-nada acak dan memperhatikan reaksi kasur, mencoba memahami bahasa aneh mereka.
+
+Kadang-kadang, ia merasa kasur itu mencoba berkomunikasi. Ketika ia memainkan nada sedih (yang sering terjadi karena kemahirannya memang terbatas di area itu), pola kasur akan membentuk gambar awan hujan atau kadang-kadang, ikon *emoticon* menangis. Ketika ia mencoba memainkan sesuatu yang ceria (dengan hasil yang meragukan), polanya akan menampilkan gambar bunga matahari yang sedikit layu atau pelangi dengan warna yang agak pudar.
+
+Suatu malam, setelah seharian mencoba memperbaiki keran air yang bocor dengan selotip dan doa, Pak Slamet duduk kelelahan di tepi Kapuk Kosmik. Ia iseng memetik senar A, lalu D, lalu G, tanpa tujuan jelas. Tiba-tiba, kasur itu bergetar dengan cara yang berbeda, lebih teratur. Polanya berubah menjadi serangkaian titik dan garis yang familier. Pak Slamet terbelalak. Itu... Kode Morse! Ia tidak terlalu paham Kode Morse, tapi ia ingat pernah melihat posternya di kantor kelurahan. Dengan bantuan aplikasi penerjemah Kode Morse di ponsel bututnya (yang berhasil ia unduh setelah menghapus separuh galeri fotonya yang berisi gambar makanan warteg), ia mencoba menerjemahkan pesan dari kasurnya.
+
+Titik-titik dan garis-garis itu perlahan membentuk kata: `S-A-B-U-N`.
+
+"Sabun?" gumam Pak Slamet bingung. "Kasur ini menyuruhku mandi?" Ia memang belum mandi sejak pagi, tapi rasanya agak aneh mendapat nasihat kebersihan dari sepotong perabotan tidur. Ia mencoba memainkan *chord* lain, kali ini C mayor yang sumbang. Kasur itu menampilkan pesan baru: `K-U-R-A-N-G`.
+
+"Sabun kurang?" Pak Slamet menggaruk kepalanya yang tidak gatal. "Maksudnya stok sabun di kamar mandi habis?" Ia beranjak ke kamar mandi bersama yang sempit dan pengap. Dan benar saja, sabun batangan merek "Kesegaran Fajar" tinggal seukuran kancing baju.
+
+Pak Slamet kembali ke kamarnya, menatap Kapuk Kosmik dengan campuran rasa takjub dan sedikit ngeri. "Jadi... kau bisa tahu kalau sabunku habis?" Ia memainkan nada tanya (atau setidaknya, nada yang menurutnya terdengar seperti pertanyaan). Kasur itu merespons dengan pola batik Parang Rusak standarnya, seolah berkata, "Rahasia perusahaan."
+
+Sejak saat itu, hubungan Pak Slamet dengan kasurnya menjadi lebih... interaktif. Ia akan "bertanya" pada kasur tentang hal-hal sepele menggunakan gitarnya. Apakah besok akan hujan? (Kasur menampilkan gambar payung terbalik). Apakah warung nasi uduk favoritnya buka? (Kasur menampilkan gambar rolling door tertutup). Apakah ia akan menang undian berhadiah motor? (Kasur menampilkan pola kosong selama lima menit, yang Pak Slamet artikan sebagai "jangan berharap").
+
+Tentu saja, kemampuan kasur ini tidak membuatnya kaya atau terkenal. Informasi yang diberikan selalu bersifat trivial dan kadang-kadang ambigu. Ketika Pak Slamet mencoba bertanya tentang nomor lotere atau harga saham besok, kasur itu hanya akan menampilkan pola statis seperti layar televisi rusak atau gambar kucing mengejar tikus. Sepertinya Kapuk Kosmik memiliki kode etiknya sendiri, atau mungkin ia hanya tertarik pada hal-hal duniawi seperti ketersediaan sabun dan cuaca.
+
+## ## Simfoni Tidur Nyenyak
+
+Meskipun potensinya sebagai mesin penghasil ketenaran atau kekayaan gagal total, Pak Slamet mulai menemukan fungsi lain dari kombinasi Melodi Merana dan Kapuk Kosmik: sebagai alat bantu tidur paling absurd di dunia.
+
+Setiap malam sebelum tidur, ia akan duduk di tepi kasur dan memainkan beberapa nada lembut pada gitarnya. Bukan lagu yang koheren, hanya petikan-petikan acak yang menenangkan. Kapuk Kosmik akan merespons dengan getaran lembut yang menjalar ke seluruh permukaannya, seperti pijatan halus. Polanya akan berubah menjadi pemandangan malam berbintang yang tenang, atau kadang-kadang, lautan biru dengan ikan-ikan aneh berenang perlahan. Cahaya redup yang dipancarkannya—biasanya biru atau hijau lembut—menciptakan suasana yang damai di kamar kosnya yang sempit. Aroma melati yang samar akan memenuhi udara, mengusir bau apak khas kamar kos dan aroma masakan tetangga.
+
+Dalam suasana seperti itu, diiringi "musik" sumbang tapi tulus dari Melodi Merana dan dipeluk oleh kenyamanan Kapuk Kosmik yang ajaib, Pak Slamet akan tertidur lelap. Tidurnya lebih nyenyak daripada yang pernah ia alami sebelumnya. Mimpi-mimpinya menjadi lebih aneh tapi menyenangkan. Kadang ia bermimpi terbang di atas Jakarta naik kasur bersayap, melambai pada kemacetan di bawah. Kadang ia bermimpi berduet dengan Paman Bebek di panggung megah, diiringi orkestra kasur-kasur yang melayang.
+
+Ia tidak lagi bermimpi menjadi bintang dangdut psikedelik. Ia tidak lagi terlalu pusing memikirkan tagihan listrik atau keran bocor. Ia punya gitar yang buruk, kasur yang aneh, dan tidur malam yang luar biasa. Mungkin, pikirnya dalam kantuk, itu sudah cukup. Atau mungkin, kasur itu hanya membuatnya terlalu nyaman untuk peduli pada hal lain. Siapa tahu? Yang jelas, besok pagi ia harus ingat membeli sabun. Kasurnya pasti akan mengingatkannya lagi jika ia lupa, mungkin dengan menampilkan gambar busa sabun raksasa di permukaannya. Dan itu, dalam dunia Pak Slamet Gundala, adalah bentuk perhatian yang paling tulus.
+
+---
+**Illustration:** "A slightly bewildered middle-aged Indonesian man, Pak Slamet, sits cross-legged on a worn, slightly glowing kapok mattress ('Kapuk Kosmik') inside a cramped, dimly lit room. The mattress pattern subtly shifts into a glowing, nonsensical star chart. He awkwardly holds a battered acoustic guitar ('Melodi Merana') with peeling stickers. In the background, visible through a small window, is a surreal Jakarta skyline with a few flying Bajaj taxis. The overall mood is mundane yet strangely magical and humorous."

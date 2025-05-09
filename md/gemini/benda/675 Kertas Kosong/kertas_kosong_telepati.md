@@ -1,0 +1,98 @@
+# Spektrum Hampa Aksara Wijaya
+
+Bambang Prakoso, seorang pria yang namanya terdengar seperti kombinasi antara merek biskuit dan penyakit tropis langka, menjalani hidup yang warnanya setara dengan palet cat dinding rumah sakit pemerintah: abu-abu monoton, dengan sesekali bercak noda kopi yang tak terhindarkan. Hari-harinya dihabiskan di balik kubikel berwarna krem pucat di firma akuntansi "Laba Jaya Sentosa Abadi"—sebuah nama yang optimisme besarnya berbanding terbalik dengan semangat para karyawannya—menatap angka-angka yang menari tarian kematian di layar komputernya. Satu-satunya variasi dalam rutinitasnya adalah memilih antara teh tawar atau kopi instan rasa karton dari pantry, dan perdebatan internal sengit tentang apakah makan siang nasi kotak hari ini akan menyertakan kerupuk udang atau kerupuk bawang.
+
+Namun, pada suatu Selasa yang kelabunya terasa ekstra kelabu, sesuatu yang luar biasa—atau setidaknya, sangat aneh—terjadi. Rekan kerjanya, Pak Bejo, yang terkenal hanya memiliki dua ekspresi wajah (mengantuk dan sangat mengantuk), meletakkan selembar kertas HVS kosong di mejanya, mungkin berniat menggunakannya sebagai alas gelas atau sekadar mengagumi ketiadaan makna di permukaannya. Bambang, dalam puncak kebosanannya, menatap kertas itu. Dan tiba-tiba, sebuah 'gambar' muncul di benaknya, sejelas iklan properti di koran pagi: sepiring gado-gado dengan lontong ekstra, disiram saus kacang melimpah, ditemani emping yang renyah. Anehnya, Bambang merasa *tahu* itulah yang sedang dipikirkan Pak Bejo.
+
+"Pak Bejo," kata Bambang, lebih untuk memecah kesunyian daripada mengharapkan jawaban koheren, "lagi pengen gado-gado, ya?"
+
+Pak Bejo, yang sedang dalam fase 'sangat mengantuk', tersentak sedikit. Matanya yang sayu melebar sepersekian milimeter. "Lho? Kok tahu, Mas Bambang? Ini baru saja kepikiran, mau pesan nanti pas istirahat."
+
+Bambang terdiam. Dia menatap kertas kosong itu lagi. Lalu ke Pak Bejo. Lalu kembali ke kertas. Mungkinkah? Mungkinkah kertas kosong ini bertindak sebagai semacam... antena pikiran? Atau mungkin dia hanya beruntung? Atau mungkin kopi instan rasa karton itu akhirnya memiliki efek samping psikoaktif yang tidak tercantum di kemasan? Narasi internal Bambang, yang biasanya dipenuhi keluhan tentang saldo rekening dan sakit punggung, kini dipenuhi tanda tanya sebesar balon udara. Inilah awal dari perjalanan Bambang "Bingung" Prakoso ke dalam dunia absurditas telepati kertas.
+
+## Eksperimen Awal dan Seekor Marmut Skeptis
+
+Penemuan yang tidak disengaja ini memicu serangkaian eksperimen pribadi yang dilakukan Bambang dengan semangat seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju cheddar. Dia mulai secara 'tidak sengaja' menatap kertas-kertas kosong di sekitar kantor. Hasilnya bervariasi secara komikal. Dia berhasil menebak bahwa Bu Retno dari bagian personalia sedang memikirkan diskon sepatu di mal (benar), tapi gagal total saat mencoba membaca pikiran Pak Direktur, yang menurut 'bacaan' Bambang sedang merencanakan invasi ke planet Mars menggunakan pasukan angsa bersenjata laser (ternyata Pak Direktur hanya sedang pusing memikirkan tagihan listrik kantor).
+
+Kesimpulannya? Kemampuan ini tidak konsisten, seperti sinyal Wi-Fi di daerah pelosok. Namun, Bambang, didorong oleh kebosanan kronis dan secercah harapan untuk menjadi 'sesuatu' selain akuntan paruh waktu, memutuskan untuk menekuninya. Dia mulai membawa persediaan kertas HVS 80 gram sendiri ke mana-mana. Entah kenapa, dia merasa kertas dengan ketebalan spesifik ini bekerja paling 'baik'. Mungkin ada hubungannya dengan resonansi frekuensi alfa otak atau semacamnya—penjelasan yang dia rangkai sendiri setelah membaca artikel sains populer abal-abal di internet.
+
+Di rumah, satu-satunya saksi bisu eksperimen lanjutannya adalah Reginald, marmut peliharaannya. Reginald adalah makhluk gempal berbulu coklat yang sebagian besar waktunya dihabiskan untuk mengunyah wortel dengan ekspresi filosofis atau tidur di dalam serutan kayu dengan gaya seorang pertapa yang telah mencapai pencerahan. Reginald tampak sama sekali tidak terkesan dengan klaim telepati tuannya. Ketika Bambang menatap selembar kertas kosong dan mencoba membaca pikiran Reginald, yang dia 'lihat' hanyalah gambaran abstrak wortel raksasa yang menari salsa. Reginald, sementara itu, hanya berdecit pelan dan kembali mengunyah. Skeptisisme seekor hewan pengerat bisa jadi lebih menusuk daripada kritik paling tajam sekalipun.
+
+Kegagalan membaca pikiran marmutnya tidak menyurutkan semangat Bambang. Dia mulai menawarkan 'jasa' baca pikiran kertas kosong kepada tetangga dan kenalan, biasanya sebagai ganti traktiran bakso atau sekadar untuk memuaskan rasa penasarannya. Reputasinya sebagai "Si Orang Aneh yang Ngomong sama Kertas" mulai menyebar di kompleks perumahannya, mengalahkan popularitas gosip tentang ketua RT yang diduga memakai wig.
+
+## Kedatangan Para Pakar (dan Birokrat)
+
+Kabar tentang fenomena aneh Bambang Prakoso akhirnya sampai ke telinga pihak-pihak yang, dalam ekosistem absurditas modern, selalu tertarik pada hal-hal yang tidak bisa dijelaskan: ilmuwan (atau yang mengaku-ngaku) dan birokrat.
+
+Yang pertama muncul adalah Dr. Albus Planktonium. Nama lengkapnya saja sudah mencurigakan, terdengar seperti hasil persilangan antara kepala sekolah sihir dan organisme laut mikroskopis. Dr. Planktonium memperkenalkan dirinya sebagai "Pakar Parapsikologi Terapan dan Fenomenologi Kertas Terkemuka", sebuah gelar yang ia klaim didapat dari Universitas Interdimensional Korespondensi Cabang Bekasi (yang gedungnya ternyata ruko kosong di sebelah toko material). Penampilannya pun tak kalah eksentrik: jas lab putih yang agak kekuningan, kacamata setebal dasar botol soda, dan rambut yang berdiri menantang gravitasi, seolah-olah baru saja memasukkan jari ke stopkontak.
+
+"Tuan Prakoso!" seru Dr. Planktonium saat pertama kali bertemu Bambang, matanya berbinar di balik lensanya yang tebal. "Fenomena Anda sungguh... menggugah! Potensi untuk merevolusi komunikasi! Bayangkan, rapat dewan direksi tanpa perlu bicara! Cukup saling sodorkan kertas kosong!"
+
+Dr. Planktonium segera memulai serangkaian 'eksperimen ilmiah' di ruang tamu Bambang yang sempit. Dia membawa berbagai macam sampel kertas: karton manila berwarna suram, kertas minyak tembus pandang, papirus Mesir imitasi murahan, bahkan tisu toilet tiga lapis (untuk menguji batas kemampuan, katanya). Dia juga membawa peralatan aneh: helm yang dipasangi antena parabola mini, sarung tangan yang terhubung ke alat pengukur kelembaban udara, dan sebuah alat yang mengeluarkan bunyi 'ping' secara acak tanpa alasan jelas.
+
+Hasil eksperimen ini, bisa ditebak, sangat membingungkan. Ketika menggunakan karton manila, Bambang 'membaca' pikiran Dr. Planktonium tentang resep rahasia acar bawang. Dengan kertas minyak, dia 'melihat' gambaran seekor flamingo bermain ukulele. Tisu toilet hanya menghasilkan 'sensasi' basah dan keinginan untuk mencuci tangan. Dr. Planktonium mencatat semuanya dengan serius di buku catatannya, menggumamkan istilah-istilah seperti "fluktuasi medan psionik kuantum" dan "interferensi resonansi selulosa". Reginald si marmut mengamati semua kekacauan ini dari kandangnya dengan tatapan yang bisa diartikan sebagai campuran antara geli dan kasihan. Fokus pada jenis kertas yang berbeda ini, meskipun tampak krusial bagi Dr. Planktonium, sebenarnya hanya mengalihkan perhatian dari... yah, dari apapun yang sebenarnya (atau tidak) terjadi.
+
+Tak lama setelah Dr. Planktonium memulai 'penelitiannya', datanglah perwakilan dari pemerintah. Bukan dari kementerian sains atau kebudayaan, tentu saja, melainkan dari entitas yang baru dibentuk secara darurat: "Badan Regulasi Fenomena Sub-Normalitas Kertas" (BRFSNK). Perwakilannya adalah seorang wanita paruh baya bernama Ibu Perwita Sungsang, yang penampilannya sangat kontras dengan Dr. Planktonium. Ibu Perwita mengenakan seragam batik korpri yang disetrika kaku, kacamata berbingkai kotak, dan sanggul yang kokohnya bisa menahan terjangan angin puting beliung skala kecil.
+
+"Selamat siang, Bapak Bambang Prakoso," kata Ibu Perwita dengan nada datar yang menyiratkan bahwa antusiasme adalah bentuk pelanggaran kode etik pegawai negeri. "Kami dari BRFSNK telah mendengar tentang... aktivitas Anda. Pemerintah merasa perlu untuk melakukan standarisasi dan regulasi terhadap praktik pembacaan pikiran melalui medium kertas kosong demi ketertiban dan kemaslahatan bersama."
+
+Ibu Perwita kemudian mengeluarkan setumpuk formulir setebal kamus. "Ini adalah draf awal Formulir Aplikasi Izin Praktik Telepati Kertas (FAIPTK) dan Standar Operasional Prosedur (SOP) Penggunaan Kertas Kosong untuk Tujuan Non-Tulis."
+
+Bambang menatap formulir itu dengan ngeri. Isinya penuh dengan jargon birokrasi yang membingungkan: "Klasifikasi Tingkat Kekosongan Kertas (Skala Richterius-Papyrus)", "Prosedur Verifikasi Validitas Pikiran Terbaca (Lampirkan minimal 3 saksi notaris)", "Kewajiban Pelaporan Bulanan Hasil Pembacaan (Formulir BRFSNK-007B/Psi)". Hidupnya yang sudah aneh kini terancam tenggelam dalam lautan birokrasi absurd.
+
+## Momen Pencerahan (atau Noda?) di Tengah Kekacauan
+
+Kehidupan Bambang berubah menjadi sirkus tiga ring. Pagi hari diisi dengan eksperimen aneh Dr. Planktonium ("Coba fokuskan pikiran Anda pada kertas roti ini, Tuan Prakoso! Apakah Anda merasakan aroma kayu manis?"). Siang hari dihabiskan untuk mengisi formulir BRFSNK yang jumlahnya seolah tak terbatas ("Lampiran 4C: Pernyataan Tidak Membaca Pikiran Anggota Keluarga Kerajaan atau Pejabat Tinggi Negara Tanpa Izin Tertulis"). Sore hari mencoba melayani 'klien' dadakan yang datang karena penasaran ("Mas Bambang, tolong bacain pikiran kucing saya dong, dia kok nggak mau makan whiskas rasa tuna?").
+
+Popularitasnya, atau lebih tepatnya keanehannya, membawanya ke acara talkshow pagi lokal, "Sentilan Mentari Pagi". Didudukkan di sofa berwarna oranye menyala di sebelah pembawa acara yang senyumnya lebih lebar dari jalan tol, Bambang merasa seperti ikan sarden dalam kaleng yang terlalu panas.
+
+"Jadi, Pak Bambang," kata pembawa acara dengan antusiasme palsu, "bisa demonstrasikan kehebatan Anda? Coba baca pikiran saya!" Dia menyodorkan selembar kertas kosong yang diambil dari catatan produsernya.
+
+Bambang menatap kertas itu dengan gugup. Lampu studio terasa panas, senyum pembawa acara terasa mengancam. Dia mencoba fokus, mencoba menangkap 'sinyal' pikiran. Yang muncul hanyalah... kepanikan. Dan gambaran samar angsuran panci presto.
+
+"Eh," gagap Bambang, "Anda... Anda sedang... memikirkan... cicilan... panci?"
+
+Senyum pembawa acara membeku sesaat, lalu kembali merekah dengan kekuatan penuh. "Wah! Luar biasa! Sangat... spesifik! Pemirsa, inilah bukti nyata kemampuan unik Pak Bambang!" Penonton di studio bertepuk tangan dengan sopan, meskipun beberapa tampak bingung. Bambang merasa lega sekaligus semakin bingung. Bagaimana bisa tebakan ngawurnya benar (lagi)?
+
+Kekacauan mencapai puncaknya suatu sore di ruang tamu Bambang. Dr. Planktonium sedang mencoba metode baru yang melibatkan medan magnet lemah yang dihasilkan oleh dua buah pemanggang roti tua. Ibu Perwita sedang menjelaskan poin ke-73 dalam SOP BRFSNK tentang "Jarak Aman Minimal Antara Pembaca dan Subjek Baca". Bambang sedang mencoba membaca pikiran seorang klien yang ingin tahu apakah investasinya di peternakan jangkrik akan berhasil.
+
+Di tengah keributan itu, Bambang secara tidak sengaja menyenggol kandang Reginald. Marmut itu, yang mungkin kesal karena tidurnya terganggu oleh bunyi 'ping' acak dari alat Dr. Planktonium, melesat keluar. Dalam kepanikannya, Bambang menjatuhkan kertas HVS 80 gram kesayangannya. Reginald, dalam pelariannya menuju kebebasan (atau setidaknya, menuju kolong sofa), menginjak kertas itu dengan kaki belakangnya yang mungil, yang kebetulan sedikit basah setelah minum dari botol airnya. Jejak kaki samar tercetak di permukaan putih kertas.
+
+Bambang buru-buru mengambil kertas itu sebelum Ibu Perwita sempat mengutip pasal tentang "Kontaminasi Material Medium Telepati". Saat dia mengangkat kertas bernoda jejak kaki marmut itu, sesuatu yang aneh terjadi. Sebuah pikiran yang sangat jelas, jernih, dan tidak ambigu muncul di benaknya: *“Ya ampun, kapan semua keributan ini selesai? Saya butuh es teh manis sekarang juga.”* Pikiran itu begitu kuat dan spesifik. Dan Bambang tahu, entah bagaimana, itu adalah pikiran Ibu Perwita Sungsang.
+
+"Ibu Perwita," kata Bambang, setengah tak percaya, "Anda sedang ingin sekali minum es teh manis, kan?"
+
+Ibu Perwita, yang sedang bersiap mengutip peraturan tentang hewan peliharaan di area eksperimen fenomena sub-normalitas, berhenti. Wajahnya yang biasanya datar menunjukkan sedikit keterkejutan. "Bagaimana... bagaimana Anda tahu?"
+
+Bambang menatap jejak kaki marmut di kertasnya. Lalu ke Ibu Perwita. Lalu ke Reginald yang kini mengintip dari balik kaki meja. Sebuah bola lampu imajiner (mungkin bohlam 5 watt yang agak redup) menyala di atas kepalanya. Mungkinkah... mungkinkah bukan kertas kosongnya? Mungkinkah *noda* di kertas itu? Kertas HVS 80 gram itu sendiri tidak penting, mungkin hanya kanvas yang bagus untuk menangkap... jejak?
+
+Narator internal Bambang, yang selama ini dengan setia melaporkan setiap 'keberhasilan' telepatinya sebagai bukti kekuatan supernatural, kini mulai gagap. Bambang sendiri mulai curiga pada 'bakat'-nya. Sejak saat itu, dia mulai secara diam-diam 'mempersiapkan' kertas-kertasnya sebelum sesi pembacaan: setetes kecil kopi, coretan samar pensil yang dihapus lagi, bahkan kadang-kadang sedikit remah biskuit. Anehnya, 'bacaannya' menjadi jauh lebih konsisten dan seringkali tepat sasaran (atau setidaknya, cukup ambigu untuk ditafsirkan sebagai tepat). Dia mulai 'membaca' emosi dasar atau keinginan sederhana, bukan lagi invasi Mars atau konspirasi reptilian. Reginald si marmut, sementara itu, tampak semakin tertarik pada kertas-kertas 'yang sudah disiapkan' ini, seringkali mencoba mengendus atau bahkan menggigitnya.
+
+## Kompetisi Tingkat Nasional dan Klimaks Marmut
+
+Puncak dari kegilaan ini adalah ketika BRFSNK, dalam upaya mereka untuk melegitimasi bidang baru yang mereka atur sendiri, mengumumkan penyelenggaraan "Kompetisi Pembaca Pikiran Kertas Kosong Tingkat Nasional" yang pertama. Acara ini diadakan di sebuah aula serbaguna kelurahan yang didekorasi seadanya dengan balon-balon kempes dan spanduk bertuliskan "Menuju Era Komunikasi Transparan Melalui Kekosongan!".
+
+Final mempertemukan dua kontestan terhebat (atau teraneh): Bambang "Bingung" Prakoso, sang pionir telepati kertas (yang kini bersenjatakan setumpuk kertas HVS 80 gram yang telah 'dipersiapkan' dengan hati-hati), melawan Esmeralda Lopian, seorang wanita flamboyan dengan rambut ungu menyala yang mengklaim bisa membaca pikiran terdalam seseorang hanya dengan menatap struk belanja kosong dari supermarket.
+
+Dewan juri terdiri dari Dr. Albus Planktonium (sebagai juri ilmiah, lengkap dengan alat pengukur kelembaban jejak kaki marmut yang baru dirancangnya), beberapa pejabat BRFSNK yang tampak bosan, dan seorang selebriti lokal yang terkenal karena tidak punya pendapat tentang apapun. Ibu Perwita Sungsang bertindak sebagai Ketua Dewan Juri, memegang formulir penilaian setebal ensiklopedia dengan ekspresi serius.
+
+Kompetisi berjalan alot. Esmeralda Lopian membuat penonton terpukau (dan bingung) dengan 'membaca' dari struk kosong bahwa salah satu juri diam-diam adalah anggota perkumpulan rahasia penyembah dewa mesin fotokopi. Bambang membalas dengan 'membaca' dari kertas HVS-nya bahwa kameramen acara sedang khawatir tentang harga cabai yang naik.
+
+Saat giliran terakhir Bambang, bencana terjadi. Dia merogoh tasnya dan menyadari bahwa semua kertas HVS 80 gram 'yang sudah disiapkan' telah habis digunakan di babak sebelumnya. Yang tersisa hanyalah selembar kertas kosong murni, bersih tanpa noda. Kepanikan melanda Bambang. Tanpa 'pemicu', dia hanyalah seorang akuntan biasa yang kebetulan pandai menebak (kadang-kadang).
+
+Tepat ketika Bambang hampir menyerah, terjadi keributan di dekat pintu masuk aula. Reginald si marmut, yang entah bagaimana berhasil kabur dari kandang sementaranya di belakang panggung (mungkin karena bosan dengan ceramah Dr. Planktonium tentang etika penelitian pada hewan pengerat), berlari masuk ke aula dengan kecepatan mengejutkan untuk makhluk seukuran roti tawar.
+
+Reginald berlari zig-zag melewati kaki penonton, melompat ke meja juri, menggigit sudut formulir penilaian Ibu Perwita (menyebabkan Ibu Perwita memekik pelan), lalu melompat ke panggung tepat di depan Bambang. Dengan gerakan lincah, Reginald menginjak satu-satunya kertas kosong yang tersisa di tangan Bambang, meninggalkan jejak kaki basah yang jelas terlihat di bawah sorotan lampu panggung, sebelum akhirnya melesat kabur lagi ke balik tirai.
+
+Penonton terdiam. Para juri termangu. Ibu Perwita menatap formulirnya yang rusak dengan horor. Bambang menatap jejak kaki marmut di kertasnya. Dalam keputusasaan, dia mengangkat kertas itu tinggi-tinggi. Dia tidak tahu harus berkata apa. Jadi, dia hanya mengatakan apa yang tiba-tiba muncul di benaknya, mungkin dipicu oleh atmosfer di aula, mungkin oleh jejak kaki itu, atau mungkin hanya karena dia lelah.
+
+"Saya... saya merasakan... kebosanan kolektif," gumam Bambang ke mikrofon. "Keinginan kuat untuk segera pulang... dan... rasa lapar akan... onde-onde dan lemper?"
+
+Hening sejenak. Lalu, Dr. Planktonium berdiri dan bertepuk tangan dengan antusias. "Brilian! Sungguh sebuah pembacaan yang menangkap *zeitgeist* audiens! Kedalaman psikologis yang luar biasa!"
+
+Para juri lain, yang mungkin juga merasakan hal yang sama (terutama bagian lapar jajanan pasar), ikut bertepuk tangan. Esmeralda Lopian protes keras, mengklaim struk kosongnya baru saja mengungkapkan bahwa kemenangan Bambang adalah hasil konspirasi industri kertas dan marmut internasional, tapi protesnya tenggelam dalam riuh tepuk tangan. Ibu Perwita Sungsang, setelah gagal menemukan pasal yang relevan tentang sabotase formulir oleh hewan pengerat, akhirnya pingsan karena stres dan kemungkinan kekurangan gula darah akibat mendambakan es teh manis terlalu lama.
+
+Bambang Prakoso dinyatakan sebagai juara pertama Kompetisi Pembaca Pikiran Kertas Kosong Tingkat Nasional. Dia menerima trofi berbentuk penjepit kertas raksasa berwarna emas dan voucher belanja di toko alat tulis. Saat dia berdiri di panggung, memegang trofi aneh itu dan menatap kertas dengan jejak kaki marmut, narator internalnya (dan mungkin narator cerita ini juga) masih berspekulasi. Apakah itu benar-benar telepati yang dipicu noda? Apakah Reginald si marmut adalah kunci rahasianya? Atau mungkinkah, dalam kekosongan absolut selembar kertas, memang terkandung gema samar dari pikiran dan keinginan kolektif umat manusia yang bosan dan lapar? Pertanyaan itu menggantung di udara, sejelas ketiadaan tulisan di atas kertas.
+
+---
+**Illustration:** "An absurdly serious competition stage. In the center, a bewildered middle-aged Indonesian man in a slightly-too-tight shirt (Bambang) holds up a single sheet of blank paper marked with a tiny, wet paw print. He looks confused. On the judges' table, an eccentric scientist (Dr. Planktonium) excitedly points a strange humidity-measuring device at the paw print. Another judge, a stern woman in a batik uniform (Ibu Perwita), has fainted dramatically over a thick stack of forms, one corner of which is visibly chewed. A flamboyant woman with purple hair (Esmeralda) gestures wildly in protest. A small, furry guinea pig (Reginald) is seen scurrying away behind a curtain in the background. The trophy on the table is a giant golden paperclip. The overall mood is bureaucratic absurdity meets low-budget game show."

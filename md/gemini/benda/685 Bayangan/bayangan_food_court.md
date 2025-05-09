@@ -1,0 +1,137 @@
+# Dilema Siluet di Pusat Jajanan Sentosa
+
+## Babak Pertama: Di Mana Lantai Lebih Menarik Daripada Gravitasi
+
+Namaku Guntur Prasojo. Bukan, bukan Guntur yang sering muncul di berita karena kesuksesannya membangun kerajaan bisnis tusuk gigi daur ulang. Bukan juga Guntur penyanyi dangdut koplo yang video klipnya selalu melibatkan traktor dan penari latar berkostum ayam. Aku adalah Guntur yang eksistensinya terdefinisi oleh interaksi konstan dengan remah-remah peradaban yang tercecer di lantai keramik mengkilap (atau setidaknya, pernah mengkilap) Food Court "Selera Nusantara Hypermodern". Secara sederhana, aku adalah petugas kebersihan paruh waktu, seorang filsuf lantai, pengamat detail kehidupan yang sering terlewatkan oleh mereka yang sibuk menatap layar ponsel atau mengeluhkan harga es teh yang naik seribu perak.
+
+Pekerjaan ini, meskipun sering dianggap remeh, memberiku akses ke sisi lain kemanusiaan. Kau bisa mempelajari psikologi sebuah masyarakat hanya dengan menganalisis pola tumpahan saus kacang, atau tingkat keputusasaan seseorang dari cara mereka meninggalkan bungkus sedotan plastik. Hari ini, bagaimanapun, objek pengamatanku yang paling setia – lantai – mulai menunjukkan gejala yang sedikit mengkhawatirkan. Bukan jenis gejala yang memerlukan pembersih antibakteri ekstra kuat, tapi lebih ke arah... metafisika murahan.
+
+Semua bermula ketika aku sedang berjibaku dengan genangan minuman bersoda berwarna ungu neon yang secara heroik mengorbankan diri di dekat gerai "Bakmi Jawa Reinkarnasi" (mereka mengklaim resepnya diturunkan melalui mimpi leluhur yang berbeda setiap minggu). Aku sedang melakukan gerakan mengepel memutar andalanku, manuver yang telah kusampurnakan selama berbulan-bulan hingga mencapai tingkat efisiensi zen, ketika mataku menangkap sesuatu yang ganjil di bawah sorotan lampu LED baru yang dipasang manajer dengan antusiasme seorang anak kecil yang baru diberi mainan berisik.
+
+Bayangan. Biasanya merupakan entitas dua dimensi yang membosankan, sekadar penanda bahwa objek tiga dimensi sedang menghalangi cahaya. Tapi bayangan-bayangan di Selera Nusantara Hypermodern hari ini punya agenda sendiri. Bayangan seorang anak laki-laki yang sedang tantrum karena tidak dibelikan mainan kapsul berisi miniatur politikus korup (edisi terbatas, katanya) tampak beberapa inci lebih jangkung dari bocah aslinya. Proporsinya aneh, lengannya yang terulur dalam bayangan lebih mirip tentakel kurus daripada lengan gempal seorang anak.
+
+"Pasti lampu baru," gumamku pada ember pelku, yang hanya membalas dengan keheningan berair. "Merek 'Sinar Terang Benderang Tapi Bikin Mata Berkunang-kunang'. Kualitas impor dari negara yang namanya sulit dieja."
+
+Aku mengangkat bahu, mencoba mengabaikan anomali visual tersebut. Prioritasku adalah genangan ungu lengket yang berpotensi menjadi magnet bagi koloni semut paling ambisius di kecamatan ini. Aku melanjutkan perjalananku melintasi medan perang kuliner ini, menuju wilayah kekuasaan Mbak Yayuk, pemilik gerai legendaris "Gado-Gado Fusion Omega 3". Mbak Yayuk adalah sosok monumental di food court ini, seorang wanita dengan sanggul sekeras batok kelapa dan kemampuan menatap tajam yang bisa membuat pelanggan paling rewel pun membayar tanpa kembalian. Gado-gadonya adalah sebuah anomali gastronomi: perpaduan kacau antara sayuran rebus, lontong, tahu, tempe, telur, kerupuk udang, bumbu kacang tradisional, kaldu ramen rasa kari hijau Thailand, dan taburan keju parmesan bubuk. Anehnya, orang-orang menyukainya. Atau mungkin mereka hanya terlalu takut untuk protes.
+
+Di sanalah keanehan kedua menyergapku. Mbak Yayuk sedang melayani pelanggan dengan efisiensi seorang robot perakit mobil. Tangannya bergerak dengan kecepatan kilat, mencampur, menuang, membungkus. Tapi bayangannya di dinding keramik di belakangnya... sedang melakukan aktivitas yang sama sekali berbeda. Bayangan itu tampak sedang asyik bermain catur dengan dirinya sendiri, menggerakkan bidak-bidak imajiner di papan catur imajiner. Sesekali, bayangan itu menggaruk dagunya yang juga imajiner, tampak berpikir keras.
+
+Aku mengerjapkan mata beberapa kali. Mungkin aku dehidrasi. Atau mungkin asap dari gerai "Sate Maranggi Aroma Terapi Lavender" di sebelah mulai mempengaruhi neuronku. Aku memutuskan ini bukan urusanku. Sampai aku melihat botol itu lagi.
+
+Botol saus sambal cap "Naga Bersepeda Roda Tiga". Sebuah artefak keramik merah menyala yang menampilkan seekor naga oriental dengan ekspresi sangat jengkel, terpaksa mengayuh sepeda roda tiga anak-anak. Saus di dalamnya adalah legenda urban di kalangan staf food court – tingkat kepedasannya setara dengan mendengarkan politisi berjanji, dengan *aftertaste* kompleks yang mengingatkan pada ban terbakar dan harapan yang pupus. Yang membuatnya semakin misterius adalah sifat nomadennya. Botol ini seharusnya tersimpan aman di bawah meja kasir Mbak Yayuk, hanya dikeluarkan untuk pelanggan paling berani (atau paling bodoh). Tapi tadi pagi, aku yakin sekali melihatnya bertengger manis di atas mesin capit boneka yang isinya hanya boneka berbentuk sayuran sedih. Dan sekarang, ia berdiri gagah di tengah meja kosong dekat pintu keluar darurat yang selalu terkunci dari luar. Seolah sedang mempertimbangkan untuk kabur. Aku berjanji pada diriku sendiri untuk mengamankannya nanti. Sebuah janji yang kemungkinan besar akan terlupakan di antara lautan remah dan tumpahan lainnya.
+
+## Babak Kedua: Ketika Bayangan Mulai Beropini
+
+Jika keanehan-keanehan awal itu ibarat bisikan angin, maka jam makan siang adalah saat badai absurditas itu benar-benar menerjang. Food court berubah menjadi lautan manusia yang lapar, berisik, dan tampaknya tidak menyadari bahwa realitas dua dimensi mereka sedang mengalami krisis identitas. Para pekerja kantoran dengan dasi sedikit miring, mahasiswa dengan laptop menyala terang mencari colokan listrik, keluarga dengan anak-anak yang energinya setara reaktor nuklir mini, dan tentu saja, para penghuni tetap yang eksentrik.
+
+Di antara kerumunan itu, ada Reginald "Reggy" Puspawarna, seorang pria yang gaya busananya tampaknya terinspirasi dari ledakan di pabrik cat rambut dan toko kacamata antik. Dikenal di jagat maya sebagai *food influencer* dengan slogan "Mengunyah Demi Kemanusiaan!", Reggy sedang sibuk mendokumentasikan pengalamannya menyantap hidangan terbaru dari gerai "Pasta Pustaka" (pasta yang disajikan dalam mangkuk berbentuk buku terbuka, dengan saus yang diklaim mengandung ekstrak kebijaksanaan).
+
+"Yo yo yo, para Pejuang Rasa!" seru Reggy ke arah ponsel pintarnya yang bertengger manis di atas tripod mini seukuran chihuahua. "Reggy is in the house, lebih tepatnya di Selera Nusantara Hypermodern, surganya para petualang lidah! Hari ini kita akan menyelami misteri 'Fetucini Fiksi Ilmiah' dengan saus nebula!" Dia mengarahkan kamera ke piringnya yang berisi pasta berwarna biru berkilauan.
+
+Aku sedang bertugas membersihkan tumpahan misterius berwarna cokelat di dekatnya (aku curiga itu kombinasi antara saus teriyaki dan kesedihan), berusaha keras agar tidak masuk dalam *frame* videonya. Pengalaman mengajarkanku bahwa tampil sekilas di video Reggy bisa memicu debat online sengit tentang merek pembersih lantai terbaik. Saat itulah aku melihatnya. Bayangan Reggy di lantai seharusnya menirukan gerakannya yang heboh saat mengambil garpu. Tapi tidak. Bayangan itu malah terlihat sedang mencoba membuka ikatan tali sepatu Reggy dengan jari-jari siluetnya yang lentik.
+
+"Mas Reggy!" aku berbisik, tak kuasa menahan diri.
+Reggy menoleh, ekspresinya campuran antara terganggu dan ingin tahu apakah aku punya rekomendasi makanan tersembunyi. "Ada apa, Kawan Kuliner? Mau titip salam buat followers?"
+"Bukan," kataku, menunjuk ke lantai dengan gagang pelku yang setia. "Itu... bayangan Anda... sedang berusaha membuat Anda tersandung."
+
+Reggy tertawa, suara tawanya seperti sekawanan burung camar yang sedang menertawakan lelucon buruk. "Hahaha! Brilian! Ini pasti fitur interaktif baru dari manajemen! *Shadow Prank Experience*! Konsep yang *out-of-the-box*! Pasti buat nambah *viral potential*! Oke, Pejuang Rasa, kalian dengar sendiri? Food court ini tidak hanya memanjakan lidah, tapi juga mengajak bayangan kita bermain! Lima sendok emas untuk kreativitas!"
+
+Dia kembali berbicara pada kameranya, sama sekali tidak menyadari bahwa bayangannya kini tampak mengangkat bahu dengan acuh tak acuh, seolah berkata, "Yah, setidaknya aku sudah mencoba." Aku hanya bisa menghela napas panjang, aroma pembersih lantai rasa "Melati Putus Asa" memenuhi paru-paruku.
+
+Dengan langkah gontai, aku menghampiri benteng pertahanan Mbak Yayuk. Antrean di depannya sudah seperti ular naga, penuh dengan orang-orang yang mendambakan sensasi aneh gado-gado fusi-nya. "Mbak," aku mencoba lagi, suara tertelan oleh hiruk-pikuk jam makan siang. "Ini serius, Mbak. Bayangan-bayangan di sini pada aneh. Bergerak sendiri."
+Mbak Yayuk, tanpa mengalihkan pandangannya dari tumpukan lontong, menjawab dengan nada datar yang bisa memotong baja. "Guntur, kamu kurang minum air putih atau kebanyakan minum air pel? Kalau bayangannya kurang kontras, bilang sama bagian perawatan gedung. Urusan saya itu memastikan kacang ini tidak terlalu gosong dan pelanggan tidak minta diskon pakai alasan feng shui."
+
+"Tapi bayangan Mbak tadi main catur!" desakku, merasa seperti karakter dalam drama absurd yang ditulis oleh seseorang yang terlalu banyak minum kopi.
+Akhirnya, Mbak Yayuk menoleh. Tatapannya sedingin es batu dari kutub utara. "Guntur," ujarnya pelan, setiap suku kata penuh tekanan. "Terakhir kali ada yang bilang lihat bayangan aneh di sini, ternyata dia cuma lupa pakai kacamata minusnya. Sekarang, tolong periksa dispenser saus tomat di meja nomor tujuh belas. Ada laporan dia mengeluarkan saus mustard."
+
+Aku mundur teratur. Jelas, aku berjuang sendirian melawan fenomena fisika yang membangkang ini. Atau mungkin, aku adalah satu-satunya orang yang tingkat kebosanannya sudah mencapai level di mana memperhatikan perilaku bayangan menjadi hiburan utama. Aku memutuskan, dengan keberanian seorang martir kebersihan, untuk melakukan investigasi mandiri. Modalku? Sepasang mata yang lelah, sepasang telinga yang berdenging, dan pengetahuan mendalam tentang jenis-jenis noda lantai.
+
+## Babak Ketiga: Investigasi Amatir dan Sambal Misterius
+
+Otakku yang biasanya dipenuhi pemikiran tentang cara menghilangkan noda permen karet yang mengeras, kini berputar merumuskan hipotesis:
+
+1.  **Konspirasi Pencahayaan:** Lampu LED baru ini bukan sekadar produk gagal hemat energi, tapi mungkin sebuah senjata rahasia yang dirancang oleh perusahaan pesaing food court untuk membuat pelanggan pusing dan kehilangan nafsu makan melalui manipulasi bayangan halus. Mungkin ada frekuensi kedipan subsonik yang hanya mempengaruhi partikel bayangan.
+2.  **Efek Samping Kuliner Eksotis:** Bisa jadi kombinasi unik bahan-bahan dalam hidangan-hidangan aneh di sini (seperti "Sup Tom Yam Rasa Permen Karet" atau "Rendang Jengkol Beraroma Kemenyan") menciptakan medan energi aneh yang membuat bayangan memberontak. Mungkin MSG-nya sudah mencapai tingkat kesadaran kuantum.
+3.  **Sang Ilmuwan Nyentrik:** Teori ini semakin menguat di benakku. Profesor Adipati Kwok. Sosok yang seolah tersesat dari novel fiksi ilmiah tahun 70-an. Dengan rambut putihnya yang menentang gravitasi, jas labnya yang menjadi kanvas sejarah tumpahan makanan eksperimental, dan kebiasaannya menyantap "Bubur Ayam Schrödinger" (kau tidak pernah tahu isinya ayam atau bukan sampai kau membukanya) sambil menggambar diagram partikel subatomik di atas tisu bekas. Ranselnya yang selalu bersamanya sering mengeluarkan suara-suara aneh, seperti dengungan lebah robot atau percikan api kecil yang gugup.
+
+Aku memulai penyelidikan dengan target termudah: lampu. Aku berdiri tegak di bawah salah satu lampu spiral raksasa, membiarkan cahayanya yang dingin membasuh wajahku. Aku melambaikan tangan, melakukan gerakan robot kikuk, bahkan mencoba menari poco-poco versi lambat. Bayanganku di lantai meniru setiap gerakanku dengan kesetiaan yang membosankan. Tidak ada tanda-tanda pembangkangan. Teori konspirasi pencahayaan runtuh lebih cepat dari harga saham perusahaan dot-com di awal milenium.
+
+Selanjutnya, makanan. Aku tidak mungkin mencicipi semua hidangan aneh itu (anggaran dan sistem pencernaanku tidak mengizinkan). Tapi aku bisa mengamati para korban... eh, pelanggan. Aku berpura-pura sibuk mengelap meja di dekat seorang pria yang sedang berjuang menghabiskan seporsi "Nasi Uduk Rasa Matcha Latte". Aku mengamati bayangannya dengan saksama. Normal. Tidak ada gerakan mencurigakan, tidak ada upaya untuk mencuri sendok garpunya sendiri. Teori efek samping kuliner tampaknya juga tidak berdasar.
+
+Hanya tersisa satu kemungkinan. Profesor Adipati Kwok.
+
+Aku menemukannya di singgasananya, meja pojok dekat tempat pembuangan sampah elektronik (dia pernah bilang tempat itu memiliki "resonansi frekuensi rendah yang menenangkan"). Dia sedang asyik menyeruput "Es Kopi Sianida" (nama yang murni kiasan... semoga) sambil membuat catatan kaki yang rumit pada sebuah jurnal ilmiah berjudul "Implikasi Paradoks Kucing dalam Manajemen Antrian Supermarket". Ranselnya yang menggembung tergeletak di kursi sebelahnya, mengeluarkan dengungan ritmis yang samar. Dan di atas mejanya, di antara tumpukan kertas dan cangkir kopi kosong, berdiri dengan angkuh... botol keramik merah menyala itu. Saus sambal cap "Naga Bersepeda Roda Tiga".
+
+Ini dia! Benang merahnya! Atau mungkin... saus merahnya? Bagaimana botol legendaris itu bisa berpindah dari dekat pintu darurat ke meja Profesor Kwok? Apakah Profesor yang mengambilnya? Atau apakah botol itu memiliki semacam afinitas terhadap medan energi aneh yang mungkin dipancarkan oleh Profesor?
+
+Dengan jantung berdegup kencang seperti mesin cuci yang kelebihan muatan, aku mendekatinya. "Selamat siang, Profesor," sapaku, mencoba menjaga suaraku agar tidak bergetar.
+Profesor Kwok mendongak, matanya yang besar di balik kacamata setebal dasar botol berkedip beberapa kali, seolah sedang menyesuaikan fokus dari alam semesta paralel. "Ah, Tuan Prasojo, sang Arsitek Kebersihan Lingkungan. Ada keperluan mendesak? Apakah Anda ingin berdiskusi tentang potensi lubang cacing mikro yang terbentuk akibat tumpahan minyak jelantah?"
+
+"Eh, bukan, Prof," balasku, sedikit bingung. "Saya hanya ingin bertanya... apakah Profesor memperhatikan sesuatu yang... tidak biasa hari ini? Terutama dengan... bayangan?"
+Percikan minat terlihat di mata Profesor Kwok. "Tidak biasa? Itu istilah yang sangat relatif dalam kerangka acuan multiverse, Tuan Prasojo. Apakah Anda secara spesifik merujuk pada fluktuasi minor dalam koherensi fotonik siluet yang disebabkan oleh aktivasi sementara Generator Medan Disosiasi Siluet Lokal saya?"
+
+Aku merasa otakku mencoba mengikat simpul pada dirinya sendiri. "Eh... ya? Mungkin itu?"
+"Tepat sekali!" seru Profesor Kwok, memukul meja pelan, membuat botol saus sambal sedikit terlonjak. "Eksperimen awal saya untuk mengoptimalkan koefisien gesekan bayangan tampaknya menghasilkan beberapa fenomena sekunder yang menarik! Tujuan akhirnya adalah revolusi dalam efisiensi pergerakan manusia! Bayangkan dunia di mana bayangan Anda tidak lagi 'menahan' Anda! Kita bisa berjalan lebih cepat, menghemat energi!"
+
+"Jadi... Profesor yang bikin bayangan-bayangan ini jadi... hidup?" tanyaku, campuran antara lega karena tidak berhalusinasi dan ngeri karena menyadari sumber kekacauan ini adalah seorang pria yang ingin membuat bayangan lebih licin.
+"Hidup itu konsep biologis yang usang, Tuan Prasojo," koreksi Profesor Kwok sambil menyeruput kopinya. "Saya lebih suka menyebutnya 'pemberian otonomi visual terbatas'. Tentu, ada beberapa bug minor. Kecenderungan inheren siluet untuk meniru aktivitas manual kompleks seperti bermain catur atau mencoba membuka tali sepatu, misalnya. Perlu penyesuaian algoritma."
+
+"Tapi, Prof, ini kan bikin heboh!" protesku. "Orang-orang bisa panik!"
+Profesor Kwok mengibaskan tangannya dengan sikap seorang maestro yang diganggu saat menciptakan simfoni. "Kehebohan adalah produk dari ketidaktahuan. Bagi ilmu pengetahuan, ini adalah data emas! Sekarang, mohon maaf, saya harus mengkalibrasi ulang frekuensi resonansi sendok ini sebelum kopinya dingin." Dia kembali tenggelam dalam catatannya, mengabaikan potensi anarki bayangan yang membayangi food court.
+
+Aku mundur perlahan, kepala dipenuhi jargon ilmiah yang membingungkan dan pertanyaan eksistensial tentang tujuan hidup bayangan. Membuat bayangan lebih aerodinamis? Kenapa tidak sekalian membuat kecoak bisa terbang lebih cepat? Dan botol saus sambal itu... perannya apa dalam semua ini? Firasatku mengatakan botol itu lebih dari sekadar bumbu pedas. Firasat yang membuat bulu kudukku berdiri, dan bukan karena pendingin ruangan.
+
+## Babak Keempat: Pesta Pora Para Siluet
+
+Seolah mendapat restu diam-diam dari ketidakpedulian Profesor Kwok, fenomena bayangan memutuskan untuk meningkatkan permainannya. Ini bukan lagi sekadar anomali kecil yang bisa diabaikan. Ini adalah pertunjukan kabaret dua dimensi yang kacau balau.
+
+Di dekat gerai "Es Teh Tarik Tarik Ulur Perasaan" (yang terkenal karena penyajiannya yang dramatis dan sering berakhir tumpah), aku menyaksikan pemandangan surealis: antrean yang seluruhnya terdiri dari bayangan. Ya, hanya siluet-siluet gelap di lantai dan dinding. Bayangan seorang eksekutif muda dengan tas kerja tampak mengetuk-ngetuk 'kaki' tidak sabar. Bayangan seorang nenek bungkuk terlihat mencoba menyikut bayangan di depannya. Orang-orang asli pemilik bayangan itu entah di mana – mungkin sedang asyik makan, mungkin sudah pulang. Tapi bayangan mereka tetap setia mengantre. Mengantre apa? Es teh tarik imajiner? Konsep kehausan?
+
+Kekacauan merajalela di area tempat duduk utama. Bayangan seorang mahasiswa yang sedang khusyuk belajar untuk ujian (atau setidaknya, membuka buku tebal sambil melamun) tiba-tiba bangkit dan mulai melakukan senam aerobik dengan semangat yang membara, membuat si mahasiswa tersedak keripik singkong. Bayangan seorang ayah yang sedang mencoba menenangkan anaknya yang menangis terlihat diam-diam memindahkan garam dan merica dari meja sebelah ke mejanya sendiri. Pemilik garam dan merica, sepasang turis bingung, hanya bisa saling pandang dengan curiga.
+
+Momen paling absurd terjadi saat bayangan Reggy si *influencer* memutuskan sudah cukup dengan ulasan positif tuannya. Sementara Reggy dengan fasih memuji "sensasi kosmik" dari pasta birunya ke kamera, bayangannya di dinding melakukan pantomim yang sangat ekspresif: menggelengkan kepala dengan jijik, menutupi 'mulut' seolah mau muntah, dan akhirnya memberikan acungan jempol ke bawah yang sarkastis.
+
+"Dan rasa saus nebulanya, Pejuang Rasa, benar-benar membawa lidahku bertualang ke galaksi lain!" seru Reggy.
+Bayangannya di dinding: *Menunjuk ke arah toilet dengan panik.*
+
+Para pengunjung mulai menyadari ada sesuatu yang tidak beres, namun reaksinya jauh dari kepanikan. Beberapa tertawa terbahak-bahak, mengira ini adalah *flash mob* bayangan yang disponsori. Beberapa mengeluarkan ponsel untuk merekam, berharap mendapat konten viral dengan tagar #FoodCourtBerhantuTapiLucu. Beberapa hanya mengernyitkan dahi sejenak sebelum kembali fokus pada makanan mereka, seolah pemberontakan bayangan adalah gangguan minor setara dengan lalat yang terbang terlalu dekat. Mungkin perut yang lapar adalah peredam kepanikan terbaik.
+
+Di tengah hiruk-pikuk dua dimensi ini, ada Bayangan Pak Bejo. Pak Bejo, sang pensiunan pelanggan setia, sedang terlelap damai di kursi favoritnya di sudut, wajah tertutup koran lokal yang memberitakan skandal korupsi pupuk bersubsidi. Tapi bayangannya sedang menjalani kehidupan terbaiknya. Aku melihat siluet kurus itu meluncur lincah dari satu gerai ke gerai lain seperti agen rahasia. Dia 'mengendus' aroma dari gerai "Nasi Bebek Metafisika", lalu berbelok tajam ke arah gerai "Martabak Manis Multiverse" yang sedang menawarkan sampel gratis martabak rasa klepon. Aku menyaksikan dengan mata kepalaku sendiri saat bayangan itu 'mengambil' sepotong sampel martabak imajiner dan 'memakannya' dengan nikmat. Sebuah bayangan baru saja melakukan pencurian martabak!
+
+Ini sudah melampaui batas kewarasan. Aku, Guntur Prasojo, harus bertindak. Tapi bagaimana? Menantang Profesor Kwok berdebat tentang etika bayangan? Mencoba menyiram bayangan-bayangan itu dengan air pel suci? Berteriak di tengah keramaian bahwa akhir dunia dua dimensi sudah dekat?
+
+Dalam keputusasaan, aku berlari menuju Profesor Kwok, yang masih tenggelam dalam dunianya sendiri, mungkin sedang menghitung probabilitas keberadaan sendok teh di alam semesta paralel. Aku berlari terlalu kencang, lantai masih sedikit licin akibat tumpahan soda ungu tadi (catatan untuk diri sendiri: tingkatkan kualitas pembersihan), dan kakiku tersandung sesuatu yang keras dan berbunyi *gedebuk!* disusul bunyi *zzrrttt... pok!* yang sangat final.
+
+Aku menoleh ke bawah. Sepatuku baru saja menghantam ransel Profesor Kwok dengan keras. Dari dalam ransel terdengar bunyi desisan terakhir, seperti robot tua yang menghembuskan napas terakhirnya. Lampu-lampu food court berkedip liar selama beberapa detik, lalu kembali normal.
+
+Hening. Keheningan yang tiba-tiba dan absolut.
+
+Semua bayangan serentak membeku di tempat, lalu dengan gerakan cepat dan sinkron, mereka kembali menempel pada pemiliknya masing-masing seperti magnet yang menemukan kutubnya. Bayangan Reggy kembali meniru senyum lebarnya. Bayangan di antrean es teh lenyap seketika. Bayangan Pak Bejo kembali meringkuk patuh di bawah kursi Pak Bejo. Semuanya kembali normal. Terlalu normal.
+
+## Babak Kelima: Amnesia Kolektif dan Saus Temporal
+
+Profesor Kwok akhirnya terlonjak dari kursinya, bukan karena kekacauan yang baru saja berakhir, tapi karena keheningan mendadak dari ranselnya. "Celaka! Generator Medan Disosiasi Siluet Lokal saya! Kenapa tidak ada denyut kuantumnya lagi?" Dia buru-buru membuka ranselnya, wajahnya pucat pasi. "Sirkuit modulator warp-nya pasti terganggu! Ini pasti akibat interferensi dari sinyal Wi-Fi gratisan murahan ini! Atau mungkin... sabotase industri bayangan hitam!"
+
+Orang-orang di sekitarku mulai melihat sekeliling dengan ekspresi bingung, seperti baru saja keluar dari bioskop setelah menonton film yang sangat membingungkan.
+"Eh, barusan kenapa ya? Kok rasanya aneh?" celetuk seorang wanita berbaju batik pada temannya.
+"Nggak tahu juga, mungkin efek AC-nya terlalu dingin?" jawab temannya sambil menggosok lengannya. "Atau jangan-jangan... ada hantunya?" Keduanya tertawa kecil, menganggapnya lelucon.
+Reggy si *influencer* memeriksa hasil rekamannya dengan kecewa. "Yah, kok efek bayangan lucunya hilang? Padahal tadi seru banget buat konten. Aneh."
+
+Dalam beberapa menit, suasana kembali seperti semula. Orang-orang kembali makan, mengobrol, menggeser layar ponsel, mengeluh tentang politik. Seolah-olah parade bayangan liar barusan hanyalah mimpi kolektif yang disebabkan oleh makan siang yang terlalu berat. Amnesia instan? Efek samping tak terduga dari matinya alat Profesor Kwok? Atau sekadar bukti bahwa manusia modern memiliki kapasitas luar biasa untuk menormalisasi keanehan? Aku, Guntur Prasojo, sang Penjaga Lantai, tampaknya menjadi satu-satunya pemegang memori tentang pemberontakan siluet paling aneh abad ini.
+
+Profesor Kwok masih meratapi ranselnya yang kini diam membisu. "Gagal! Eksperimen efisiensi bayangan harus dimulai dari nol! Tapi... ini memunculkan ide baru yang revolusioner!" Matanya kembali berbinar. "Bagaimana jika kita bisa mentransfer kesadaran ke dalam bayangan? Menciptakan duplikat digital dua dimensi! Potensi untuk keabadian! Atau setidaknya, cadangan diri yang sangat tipis!" Dia meraih serbet baru dan mulai menggambar diagram yang lebih rumit lagi.
+
+Aku hanya bisa menggelengkan kepala, merasa lelah yang mendalam. Aku meraih pel-ku lagi. Masih ada dunia nyata yang penuh remah dan noda untuk dihadapi. Namun, saat aku berjalan melewati meja Profesor Kwok untuk terakhir kalinya, mataku tertuju pada sesuatu yang terguling di lantai. Botol saus sambal cap "Naga Bersepeda Roda Tiga". Posisinya miring, dan sedikit saus kental berwarna merah darah bocor, membentuk genangan kecil di atas keramik putih.
+
+Aku membungkuk untuk mengambilnya, berniat menyimpannya di tempat yang sangat aman (mungkin di dalam lokerku yang terkunci, di sebelah semprotan serangga). Tapi saat ujung jariku menyentuh lantai yang basah oleh saus itu, sensasi aneh menjalar di lenganku. Dingin, namun berdenyut seperti listrik statis. Dan untuk sepersekian detik yang membingungkan, aku melihat pantulan bayanganku di lantai – tapi bukan bayanganku yang sekarang. Itu adalah bayangan diriku di masa depan, tampak lebih tua, lebih lelah, tapi sedang memegang piala emas berbentuk pel. Lalu visi itu menghilang secepat datangnya.
+
+Aku memungut botol saus itu dengan hati-hati. Aku memutarnya, mencari petunjuk. Di bagian dasarnya, di bawah stiker peringatan "Sangat Pedas, Tanggung Sendiri Akibatnya", ada tulisan kecil yang dicetak dengan huruf mikroskopis: "Komponen Baterai Cadangan Berbasis Chronoton - Paparan Berlebih Dapat Menyebabkan Dislokasi Temporal Ringan dan/atau Keinginan Kuat untuk Makan Pedas."
+
+Aku menatap Profesor Kwok, yang kini sedang bergumam tentang "paradoks bayangan kembar". Lalu aku menatap botol saus di tanganku. Jadi, ini bukan sekadar saus. Ini adalah... baterai waktu? Dan baru saja bocor di lantai food court? Menjelaskan sensasi aneh tadi? Pantas saja naganya tampak kesal harus naik sepeda roda tiga, mungkin dia lebih suka naik mesin waktu.
+
+Aku memutuskan bahwa tingkat gajiku tidak cukup untuk menangani masalah temporal. Aku akan menyimpan botol ini baik-baik. Dan aku akan membersihkan tumpahan saus itu dengan sangat, sangat hati-hati. Mungkin sambil memakai kacamata hitam dan topi aluminium foil, untuk berjaga-jaga.
+
+Sejak insiden itu, aku selalu membawa senter kecil di saku. Bukan untuk mencari kotoran, tapi untuk melakukan pemeriksaan rutin pada bayanganku. Memastikan ia tetap setia, tidak sedang merencanakan karir solo sebagai penari latar atau kritikus makanan bayangan. Food court ini mungkin tempat paling aneh di planet ini. Tapi setidaknya, lantainya (sebagian besar) sudah kembali normal. Kecuali satu titik kecil di dekat tempat sampah elektronik, yang jika kau perhatikan saat lampu sedikit redup, terkadang tampak berkilauan dengan warna-warna aneh. Seperti tumpahan bensin di genangan air hujan. Atau mungkin, hanya mataku yang lelah. Aku benar-benar butuh kenaikan gaji. Atau setidaknya, gado-gado gratis tanpa kaldu ramen.
+
+---
+**Illustration:** "In the brightly lit but slightly chaotic 'Selera Nusantara Hypermodern' food court, a janitor (Guntur Prasojo) looks bewildered, holding a mop and a small, red ceramic chili sauce bottle labeled with a comical dragon riding a tricycle ('Naga Bersepeda Roda Tiga'). Nearby, an eccentric old scientist (Professor Kwok) with wild white hair and a stained lab coat frantically scribbles equations onto a napkin, oblivious. The main focus is the floor where the chili sauce has spilled: the small red puddle seems to shimmer and ripple unnaturally, and within the puddle, a faint, distorted reflection shows the janitor not as he is, but slightly older, holding a golden mop-shaped trophy. Other customers in the background eat and chat, completely ignoring the bizarre scene."

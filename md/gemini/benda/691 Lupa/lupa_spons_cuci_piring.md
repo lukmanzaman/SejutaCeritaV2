@@ -1,0 +1,102 @@
+# Busa Berwarna Jingga di Atas Pisang Goreng
+
+Di Kampung Apung Apak, sebuah pemukiman yang rumah-rumahnya mengambang dengan gaya arsitektur menentang gravitasi dan hukum fisika dasar, fenomena lupa bukanlah hal asing. Namun, kedatangan sebuah objek pembersih sehari-hari mengantarkan tingkat kelupaan kolektif ke level yang baru, mengubah rutinitas warga yang sudah cukup eksentrik menjadi simfoni kekacauan yang membingungkan namun entah kenapa terasa... bersih. Ikuti perjalanan Budi Pelupa dan sebuah spons cuci piring berwarna mencolok dalam menguak misteri amnesia massal yang melanda kampung mereka.
+
+## Bab Satu: Penemuan yang Tidak Terlalu Menggemparkan di Pagi Hari
+
+Budi Pelupa, seorang pria yang tingkat kelupaannya bisa membuat ikan mas koki merasa superior dalam hal memori jangka panjang, memulai harinya seperti biasa: dengan kebingungan ringan. Ia duduk di teras rumah apungnya, menatap ke permukaan air kanal yang keruh oleh endapan lumpur dan sisa-sisa harapan kemarin. Di tangannya tergenggam secangkir kopi tubruk yang sudah dingin—ia lupa kapan membuatnya, tapi aromanya masih samar-samar mengingatkan pada sesuatu yang menyenangkan, mungkin kopi. Di piring sebelahnya, tiga buah pisang goreng tersaji. Atau mungkin empat? Budi tidak yakin. Ia baru saja akan mengambil satu ketika matanya menangkap sesuatu yang janggal.
+
+Menempel dengan anggun di atas pisang goreng teratas, seperti hiasan avant-garde yang tidak dipesan, adalah sebuah spons cuci piring. Bukan spons biasa yang lusuh dan berbau sisa sabun colek. Spons ini berwarna jingga terang yang nyaris menyilaukan, dengan sisi hijau abrasif yang berkilauan seperti sisik naga disko. Bentuknya nyaris geometris sempurna, sebuah kubus dengan sudut-sudut tajam yang tidak lazim untuk benda sejenisnya. Budi mengernyit. Sejak kapan pisang goreng disajikan dengan aksesori pembersih? Apakah ini tren kuliner terbaru dari kota yang belum ia dengar? Atau mungkin ia lupa membelinya kemarin? Atau lupa kalau ia punya hobi baru mengoleksi spons artistik?
+
+"Hmm," gumam Budi, mencoba mengingat-ingat. Proses mengingat bagi Budi mirip seperti mencoba menangkap belut dengan tangan berminyak di dalam kolam lumpur saat gerhana matahari total. Sia-sia, tapi tetap dicoba sesekali. Ia mengangkat spons itu. Teksturnya aneh—lembut namun padat, dan terasa sedikit hangat, seolah baru saja menyelesaikan sesi meditasi yang intens. Tidak ada label merek, tidak ada petunjuk asal-usul. Yang ada hanya sensasi aneh saat menyentuhnya, seperti listrik statis yang sangat sopan, nyaris tak terasa.
+
+Ia mengangkat pisang gorengnya, kini bebas dari hiasan jingga itu, dan menggigitnya. Rasanya... biasa saja. Tidak ada jejak sabun atau pembersih. Ia mengangkat bahu, sebuah gestur yang sering ia lakukan ketika otaknya menyerah mencari jawaban. Mungkin spons ini jatuh dari langit? Atau dibawa oleh burung camar pengantar paket? Di Kampung Apung Apak, hal-hal aneh sering terjadi dan biasanya diabaikan demi menjaga kewarasan kolektif.
+
+Tanpa pikir panjang lagi—karena berpikir panjang seringkali membuatnya lupa apa yang sedang dipikirkan—Budi membawa spons itu ke dapur terapungnya. Wastafelnya penuh piring kotor sisa makan malam kemarin (atau mungkin kemarin lusa?). "Nah, setidaknya berguna," pikirnya, sambil menuangkan sabun cuci piring aroma melati sintetis ke permukaan spons jingga itu. Anehnya, spons itu menyerap sabun dengan kecepatan luar biasa, menghasilkan busa melimpah ruah yang tampak lebih antusias dari busa spons biasa. Budi mulai mencuci. Dan saat itulah keanehan yang sesungguhnya dimulai, meskipun ia belum menyadarinya. Sambil menggosok piring bekas sambal terasi, ia tiba-tiba merasa... ringan. Sebuah kenangan spesifik, tentang rasa kesalnya pada Pak RT yang kemarin menegurnya karena menjemur ikan asin terlalu dekat jendela kamar Pak RT, lenyap begitu saja. Bukan terlupakan seperti biasanya, tapi benar-benar hilang, seolah tak pernah terjadi. Ia selesai mencuci piring dengan perasaan damai yang tak bisa dijelaskan. Ia bahkan tersenyum samar pada seekor lele yang melompat keluar dari kanal, seolah menyapanya. Padahal biasanya ia menggerutu kalau ada lele mendekati dapurnya.
+
+## Bab Dua: Wabah Lupa yang Berbusa
+
+Spons Memori Sirna—nama ini belum terpikirkan oleh siapa pun, karena untuk menamainya, orang perlu mengingat keberadaannya cukup lama—mulai perjalanannya menyusuri Kampung Apung Apak. Setelah Budi selesai mencuci piring (dan secara tidak sengaja melupakan di mana ia meletakkan panci kesayangannya), ia meletakkan spons jingga itu di tepi jendela dapur untuk dikeringkan.
+
+Beberapa jam kemudian, Ibu Wati, tetangga sebelah Budi yang terkenal dengan es cendol dawetnya yang legit, sedang terburu-buru menyiapkan pesanan untuk arisan PKK. Kehabisan serbet bersih, matanya menangkap spons jingga cerah di jendela Budi. "Pinjam sebentar ya, Bud!" serunya, meskipun Budi sedang di dalam rumah, mencoba mengingat apakah ia sudah sarapan atau belum. Ibu Wati mengambil spons itu dan menggunakannya untuk mengelap noda cendol yang tumpah di meja dapurnya. Seketika, resep rahasia cendol dawet warisan nenek buyutnya yang selalu ia banggakan, lenyap dari benaknya. Ia menatap adonan cendol di panci dengan tatapan kosong. "Ini... dikasih gula merah atau terasi, ya?" gumamnya bingung, sebelum akhirnya memutuskan menambahkan sejumput bubuk kayu manis karena warnanya mirip gula merah. Para ibu arisan hari itu disuguhi es cendol dawet dengan rasa yang... unik. Beberapa menikmatinya sebagai "inovasi kuliner yang berani."
+
+Spons itu kemudian dipinjam lagi oleh Mang Udin, tukang perahu tambang, untuk membersihkan lumut membandel di lambung perahunya. Sambil menggosok dengan spons jingga itu, Mang Udin tiba-tiba lupa rute tercepat menuju pasar ikan. Ia menghabiskan sisa harinya berputar-putar tanpa tujuan di kanal-kanal kampung, sesekali menyapa dermaga yang sama dengan senyum bingung. Penumpangnya mulai curiga ketika mereka melewati rumah Pak Lurah untuk kelima kalinya.
+
+Bahkan Kucing Kampung bernama Belang, yang biasanya galak dan teritorial, tak luput dari pengaruh spons itu. Seekor anak kecil, Dodo, menemukan spons itu tergeletak di dermaga (Ibu Wati lupa mengembalikannya ke Budi, dan Mang Udin lupa di mana ia meletakkannya setelah membersihkan perahu). Dodo mengira itu mainan baru dan melemparkannya ke arah Belang. Kucing itu, alih-alih mendesis marah, justru mengejar spons itu dengan antusias, menggigitnya pelan, lalu tiba-tiba duduk tegak dan mengeluarkan suara aneh: "Guk! Guk!" yang terdengar sangat sopan dan penuh tanda tanya. Sejak saat itu, Belang kehilangan kemampuan mengeongnya dan hanya bisa menggonggong lirih, membuat tikus-tikus kampung kebingungan dan anjing-anjing tetangga merasa tersaingi secara tidak adil.
+
+Wabah lupa mulai menyebar seperti tumpahan minyak di air. Pak Lurah, yang sedang mengagumi koleksi miniatur becak presisinya, secara tidak sengaja menyentuh spons itu (Dodo meninggalkannya di dekat koleksi Pak Lurah setelah bosan bermain). Beberapa saat kemudian, Pak Lurah menatap deretan becak mininya dengan dahi berkerut. "Benda-benda kecil ini... punya siapa, ya? Dan kenapa saya menyimpannya di ruang tamu?" gumamnya, sebelum memutuskan untuk menggunakannya sebagai pemberat kertas tagihan PBB. Koleksi yang ia rawat selama dua puluh tahun itu kehilangan semua makna sentimentalnya dalam sekejap.
+
+Di sudut lain kampung, seorang penyair lokal, Mas Senja Merana, menggunakan spons itu (ditemukan di bawah bangku taman, entah bagaimana caranya sampai di sana) untuk membersihkan tinta yang tumpah di buku catatannya. Akibatnya, ia lupa semua metafora dan simile yang pernah ia pelajari. Puisinya yang biasanya penuh kiasan bunga dan rembulan kini menjadi sangat harfiah dan membosankan: "Malam ini gelap. Ada bintang. Saya lapar." Para penggemarnya mengira ini adalah fase artistik baru yang minimalis dan mendalam.
+
+Kampung Apung Apak perlahan tenggelam dalam kabut amnesia kolektif. Percakapan menjadi terputus-putus, orang-orang seringkali lupa tujuan mereka di tengah jalan, dan banyak yang memulai hari dengan pertanyaan fundamental seperti, "Siapa saya, dan kenapa saya memakai dua sepatu yang berbeda?"
+
+## Bab Tiga: Paradoks Budi dan Kemunculan Tuan Serba-Ingat
+
+Di tengah kekacauan yang membingungkan ini, terjadi sebuah paradoks. Budi Pelupa, sang episentrum awal penyebaran spons, justru merasa sedikit... lebih jernih. Bukan berarti ia sembuh total dari kelupaannya yang kronis—ia masih sering lupa nama tetangganya atau di mana ia memarkir perahu sandalnya. Namun, kabut tebal kebingungan yang biasanya menyelimuti pikirannya terasa sedikit menipis. Mungkin karena spons itu telah menyerap sebagian "noise" statis kelupaan bawaannya? Atau mungkin karena level kelupaan di sekitarnya kini begitu tinggi sehingga levelnya sendiri terasa normal?
+
+Ia mulai memperhatikan pola aneh di kampungnya. Ibu Wati menyajikan cendol kayu manis, Mang Udin menawarkan tur keliling kampung tanpa akhir, Pak Lurah menggunakan miniatur becak sebagai ganjal pintu, Kucing Belang menggonggong. Ini semua... aneh. Bahkan untuk standar Kampung Apung Apak. Dan sepertinya semua keanehan ini mulai muncul setelah... setelah apa, ya? Budi mengernyit, mencoba mengingat. Sesuatu tentang pagi hari... pisang goreng... benda berwarna... jingga?
+
+"Spons!" seru Budi tiba-tiba, membuat seekor ikan gabus yang sedang berjemur kaget dan tercebur kembali ke kanal. Ia ingat spons jingga itu! Dan ia ingat sensasi aneh saat menggunakannya untuk mencuci piring. Mungkinkah spons itu penyebabnya? Ide ini terasa begitu absurd sehingga Budi hampir melupakannya lagi. Tapi kali ini, entah kenapa, ide itu bertahan.
+
+Ia memutuskan untuk mencari spons itu. Pencarian ini terbukti sulit, bukan hanya karena ia mudah lupa di mana ia terakhir kali mencarinya, tapi juga karena spons itu terus berpindah tangan (atau cakar, dalam kasus Belang). Setiap kali ia bertanya pada seseorang, "Apakah Anda melihat spons jingga terang?", jawabannya selalu berupa tatapan kosong atau pertanyaan balik seperti, "Spons? Apakah itu sejenis kue lapis baru?"
+
+Di tengah usahanya yang sia-sia, muncullah Tuan Serba-Ingat. Ia datang dengan perahu motor kecil yang dihiasi spanduk gemerlap bertuliskan: "TONIK PENAMBAH MEMORI 'INGAT JAYA'! Lupakan Kelupaan Anda!" Tuan Serba-Ingat adalah seorang pria tambun dengan kumis melintang yang dipilin rapi dan setelan jas berwarna kuning kenari yang terlalu mencolok untuk iklim tropis. Ia membawa koper penuh botol-botol kecil berisi cairan biru kehijauan yang ia klaim sebagai ramuan ajaib penguat ingatan (komposisi: air gula, pewarna makanan, ekstrak Ginko Biloba dosis homoeopati, dan optimisme berlebihan).
+
+Melihat kondisi Kampung Apung Apak yang dilanda amnesia massal, mata Tuan Serba-Ingat berbinar karena potensi keuntungan. Ini adalah pasar yang sempurna! Ia mulai berkeliling, menawarkan toniknya dengan suara lantang dan janji-janji muluk. "Ingat nama mantan pacar pertama Anda! Ingat di mana Anda menaruh kunci motor tahun lalu! Ingat kenapa Anda masuk ke ruangan ini!"
+
+Beberapa warga yang cukup ingat bahwa mereka punya masalah dengan ingatan mencoba membeli toniknya. Hasilnya? Mereka merasa sedikit lebih segar (karena air gula) tapi ingatan mereka tetap compang-camping.
+
+Nasib Tuan Serba-Ingat berubah ketika ia bertemu Dodo, si anak kecil, yang kebetulan sedang memegang Spons Memori Sirna (ia menemukannya lagi di dekat kandang bebek Pak Somad). "Wah, mainan bagus!" seru Tuan Serba-Ingat, mencoba mengambil hati calon konsumen masa depan. Ia mengulurkan tangan untuk menepuk spons itu. "Ini terbuat dari apa, Nak? Kelihatannya empuk dan... dan..."
+
+Saat jarinya menyentuh permukaan jingga spons itu, arus listrik statis yang sopan itu bekerja. Wajah Tuan Serba-Ingat menjadi kosong. Kilatan potensi keuntungan di matanya meredup. Ia menatap spons di tangan Dodo, lalu ke koper toniknya, lalu kembali ke spons. Sebuah ide baru yang aneh terbentuk di benaknya yang baru saja 'dibersihkan'.
+
+"Nak," katanya dengan nada serius yang baru, "Tonik ini sudah ketinggalan zaman. Masa depan ada di sini!" Ia menunjuk spons itu. "Lihatlah! Ini bukan sekadar spons! Ini... ini adalah topi revolusioner! Aerodinamis, menyerap keringat, dan warnanya cerah, cocok untuk segala suasana!" Ia mengambil spons itu dari Dodo (yang terlalu bingung untuk protes) dan meletakkannya di atas kepalanya. Spons itu bertengger dengan canggung di atas rambutnya yang berminyak.
+
+"Hadirin sekalian!" serunya kepada kerumunan warga yang kebetulan lewat (dan lupa mau ke mana), "Lupakan tonik! Beli Topi Spons Ajaib ini! Hanya seratus ribu rupiah! Melindungi dari sinar matahari dan pikiran-pikiran rumit!"
+
+Tuan Serba-Ingat menghabiskan sisa harinya mencoba menjual spons cuci piring sebagai aksesori kepala mutakhir, benar-benar lupa pada bisnis tonik penguat ingatannya. Ironi ini luput dari perhatian semua orang, termasuk dirinya sendiri.
+
+## Bab Empat: Operasi Pemusnahan Spons yang Serampangan
+
+Budi Pelupa, setelah menyaksikan transformasi Tuan Serba-Ingat dari penjual tonik menjadi penjual topi spons dadakan, semakin yakin bahwa spons jingga itu adalah biang keladinya. Dengan sisa-sisa kejernihan pikirannya yang baru ditemukan, ia mencoba mengumpulkan warga kampung untuk membahas masalah ini. Tugas ini lebih sulit dari yang dibayangkan. Mengumpulkan orang-orang yang mudah lupa untuk rapat tentang benda yang membuat mereka lupa adalah sebuah latihan kesabaran tingkat dewa.
+
+"Bapak-bapak, Ibu-ibu," Budi memulai rapat darurat di balai desa apung (yang sedikit miring ke kiri hari itu). "Kita punya masalah serius. Ada... benda... yang membuat kita semua jadi... yah... begini." Ia menunjuk ke sekeliling. Pak Lurah sedang mencoba menggunakan sendok sebagai telepon, Ibu Wati menawarkan minuman rasa misterius kepada semua orang, dan Mang Udin bertanya untuk ketiga kalinya di mana rapat ini diadakan.
+
+"Benda apa, Bud?" tanya seseorang dari belakang, sebelum lupa pertanyaannya sendiri.
+
+"Spons! Spons cuci piring warna jingga!" kata Budi, sedikit frustrasi. "Yang dipakai Tuan Serba-Ingat di kepalanya itu!" Ia menunjuk Tuan Serba-Ingat yang duduk di pojok, masih mengagumi 'topi' barunya di pantulan jendela.
+
+Perlahan, dengan susah payah, Budi berhasil meyakinkan sebagian warga bahwa spons itu berbahaya dan harus dimusnahkan. Tentu saja, proses meyakinkan ini harus diulang beberapa kali karena banyak yang lupa apa yang baru saja mereka setujui.
+
+Operasi pemusnahan spons pun dimulai, dipimpin oleh Budi (yang sesekali harus diingatkan kembali apa tujuan operasi ini). Tuan Serba-Ingat dengan enggan menyerahkan 'topinya' setelah dibujuk bahwa akan ada topi baru yang lebih modis terbuat dari batok kelapa.
+
+Metode pemusnahan pertama: Dilarung ke laut lepas. Mang Udin ditugaskan membawa spons itu jauh ke tengah kanal utama dan membuangnya. Sayangnya, di tengah perjalanan, Mang Udin lupa tujuannya. Ia kembali ke dermaga sambil bersiul, membawa spons itu kembali, mengira itu adalah pelampung baru untuk perahunya.
+
+Metode kedua: Dibakar. Warga mengumpulkan ranting kering dan mencoba membakar spons itu. Anehnya, spons itu tidak terbakar. Ia hanya mengeluarkan asap berwarna pelangi yang berbau seperti vanila dan kenangan masa kecil yang terlupakan. Beberapa warga yang menghirup asap itu tiba-tiba mulai berbicara dalam bahasa bayi selama beberapa menit.
+
+Metode ketiga: Ditenggelamkan dengan pemberat. Mereka mengikat batu besar ke spons itu dan melemparkannya ke bagian terdalam kanal. Keesokan paginya, spons itu ditemukan mengambang dengan riang di permukaan air, batu pemberatnya hilang entah ke mana (kemungkinan besar lupa kalau ia seharusnya menahan spons itu di dasar).
+
+Metode keempat: Diberikan kepada Lele Raksasa Penunggu Kanal. Ada legenda di Kampung Apung Apak tentang seekor lele raksasa bernama Kumis Perkasa yang hidup di bawah dermaga tertua dan konon bisa menelan apa saja. Dengan upacara sederhana (yang detailnya cepat dilupakan), mereka melemparkan spons itu ke dekat wilayah kekuasaan Kumis Perkasa. Tidak ada yang terjadi. Mungkin Kumis Perkasa sedang tidur siang, atau mungkin ia juga lupa kalau ia seharusnya menjadi monster pemakan segala. Spons itu hanya mengapung di sana, berkilauan di bawah sinar matahari.
+
+Putus asa, Budi menatap spons jingga itu. Benda ini tampaknya kebal terhadap metode pemusnahan konvensional. Lalu, matanya tertumbuk pada sesuatu di sudut balai desa: sekarung dodol garut sisa hajatan minggu lalu yang sudah mulai mengeras dan sedikit... mencurigakan baunya. Di sebelahnya ada sisa adukan semen dari perbaikan dermaga kemarin. Sebuah ide gila—atau mungkin satu-satunya ide yang tersisa—muncul di benak Budi.
+
+## Bab Lima: Monumen Dodol Semen dan Akhir yang (Agak) Jernih
+
+"Saya punya ide!" seru Budi, cukup lantang hingga beberapa warga yang sedang melamun tersentak. "Bagaimana kalau kita... mengurungnya?"
+
+Warga saling pandang, bingung. Mengurung spons?
+
+Budi, dengan antusiasme yang jarang ia tunjukkan (karena biasanya ia lupa apa yang membuatnya antusias), menjelaskan rencananya. Menggunakan sisa semen dan dodol garut yang sudah mengeras (kombinasi yang hanya mungkin terpikirkan di Kampung Apung Apak), mereka akan membuat sebuah blok permanen dan menanam Spons Memori Sirna di tengah-tengahnya. Seperti mengabadikan serangga dalam damar, tapi dengan bahan bangunan lokal dan penganan kadaluwarsa.
+
+Ajaibnya, ide ini disetujui. Mungkin karena kelelahan, atau mungkin karena kata 'dodol' membangkitkan sedikit kenangan samar tentang rasa manis. Warga bergotong-royong (dengan tingkat efisiensi yang bervariasi karena lupa instruksi setiap beberapa menit). Mereka mencampur semen dengan potongan dodol keras, menciptakan adonan abu-abu kecokelatan dengan aroma yang membingungkan indra penciuman.
+
+Dengan hati-hati (dan beberapa kali hampir lupa di mana sponsnya diletakkan), mereka menempatkan spons jingga itu di tengah cetakan kayu darurat, lalu menuangkan adonan dodol-semen ke atasnya. Mereka bekerja cepat, sebelum efek lupa dari spons (yang masih memancarkan aura anehnya) atau bau dodol membuat mereka pingsan.
+
+Blok dodol-semen itu dibiarkan mengeras selama beberapa hari di alun-alun kampung. Hasilnya adalah sebuah monumen absurd: sebuah kubus berwarna abu-abu kecokelatan dengan bercak-bercak hitam dodol, dan di tengahnya, terperangkap selamanya, tampak secuil warna jingga terang dari Spons Memori Sirna yang kini tak berdaya. Warga menamakannya "Monumen Ingat Lupa Dodol Abadi".
+
+Anehnya, setelah spons itu 'dipenjara', kabut amnesia kolektif di Kampung Apung Apak perlahan mulai menipis. Ibu Wati kembali mengingat resep cendol aslinya (meskipun sesekali masih tergoda menambahkan kayu manis). Mang Udin menemukan kembali rute-rute kanalnya. Pak Lurah mulai menghargai kembali koleksi miniatur becaknya, meskipun ia masih tidak yakin seratus persen kenapa ia mengumpulkannya ("Mungkin ini investasi seni?"). Kucing Belang masih sesekali menggonggong, terutama saat kaget, tapi perlahan mulai mengingat kembali cara mengeong. Tuan Serba-Ingat, tanpa spons di kepalanya, kembali menjual tonik penguat memori, meskipun penjualannya menurun drastis karena warga merasa ingatan mereka sudah 'cukup baik, terima kasih'.
+
+Budi Pelupa? Ia kembali ke tingkat kelupaannya yang normal, yang bagi orang lain mungkin masih parah, tapi baginya terasa nyaman dan akrab. Ia sering duduk di dekat Monumen Ingat Lupa Dodol Abadi, menatap secuil warna jingga yang terperangkap di dalamnya. Ia tidak ingat persis apa benda itu atau kenapa itu penting, tapi ia merasa ada hubungan dengannya. Mungkin itu pemberat kertas raksasa? Atau hiasan taman yang aneh? Entahlah. Tapi setiap kali melihatnya, ia merasa sedikit lega, seolah sebuah masalah besar telah teratasi, meskipun ia lupa masalah apa itu. Dan di Kampung Apung Apak, kadang-kadang, melupakan masalah adalah solusi terbaik. Setidaknya, sampai spons aneh berikutnya muncul di atas pisang goreng.
+
+---
+**Illustration:** "A slightly tilted floating village house porch in Kampung Apung Apak. Budi Pelupa, a man with a confused but mild expression, is holding a perfectly cuboid, dazzlingly bright orange and green dishwashing sponge he just picked up from his plate of pisang goreng (fried bananas). In the background, the canal water looks murky, and another floating house leans at an impossible angle. A catfish is peeking out of the water nearby, looking judgemental."

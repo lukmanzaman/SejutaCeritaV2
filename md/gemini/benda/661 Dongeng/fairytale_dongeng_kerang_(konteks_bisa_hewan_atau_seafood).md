@@ -1,0 +1,83 @@
+# Nada Sumbang Penyelamatan Kerajaan
+
+## Prolog: Harmoni yang Goyah dan Garpu Tala yang Tak Berguna
+
+Kerajaan Harmonia, terletak di sebuah semenanjung yang bentuknya agak mirip roti panggang yang digigit di satu sisi, bukanlah kerajaan biasa. Kekayaan dan reputasinya tidak dibangun di atas tambang emas atau ladang gandum yang subur, melainkan di atas sesuatu yang jauh lebih licin dan berlendir: kerang. Bukan sembarang kerang, tentu saja. Ini adalah Kerang Simfoni, makhluk-makhluk bercangkang yang, ketika dipelihara dengan benar (yaitu, diberi makan plankton pilihan dan diperdengarkan musik klasik lembut setiap Selasa ketiga), akan menghasilkan resonansi nada murni yang bisa membuat malaikat iri dan kritikus musik paling kejam sekalipun menitikkan air mata haru.
+
+Raja Harmonius XII, penguasa saat ini, adalah seorang penggemar berat kerang-kerang ini. Mungkin terlalu berat. Istana dipenuhi rak-rak berisi kerang berbagai ukuran, masing-masing diberi label dengan nada spesifik yang dihasilkannya. Rapat kabinet sering terganggu oleh sang Raja yang tiba-tiba melompat untuk 'menyetel ulang' kerang Do# yang menurutnya terdengar sedikit melenceng setelah makan siang. Masalahnya, pendengaran Raja Harmonius sudah tidak sebagus dulu, sebuah fakta yang hanya diketahui oleh para pelayan yang harus menahan tawa ketika sang Raja memuji 'nada sempurna' dari sebuah kerang yang sebenarnya sedang tertidur pulas.
+
+Puncak kebanggaan Raja adalah putrinya, Putri Serenade. Diberkahi suara merdu alami, sang Putri adalah satu-satunya manusia yang bisa 'mengaktifkan' Kerang Melodi Agung, artefak kerang paling langka dan paling murni nadanya di seluruh kerajaan. Konon, hanya dengan memegang kerang itu, suara Putri Serenade bisa menyembuhkan tanaman layu dan membuat petugas pajak merasa sedikit lebih ceria. Namun, di balik senyum manisnya, Putri Serenade menyimpan rahasia: ia diam-diam lebih suka memainkan akordeon polka daripada menyanyi lagu-lagu kerajaan yang membosankan.
+
+Suatu pagi yang cerah seperti biasa (di Harmonia, cuaca selalu cerah, mungkin karena tekanan atmosfer yang diatur oleh kerang cuaca khusus di menara utara), bencana melanda. Putri Serenade hilang dari kamarnya. Satu-satunya petunjuk adalah catatan tebusan yang ditulis di atas kulit ikan kering, menuntut Kerang Melodi Agung sebagai gantinya. Raja Harmonius panik. Bukan hanya karena putrinya hilang, tapi karena potensi hilangnya Kerang Melodi Agung! Itu bencana protokoler tingkat tertinggi!
+
+Dalam kepanikannya, Raja memanggil ksatria paling… tersedia di kerajaan: Sir Reginald yang (Kurang) Tangguh. Reginald adalah pria berperawakan sedang dengan kumis tipis yang selalu tampak sedikit terkejut. Reputasinya lebih banyak dibangun di atas kemampuannya menceritakan kembali petualangan orang lain dengan tambahan detail heroik tentang dirinya sendiri, daripada prestasi nyata. Kelemahan utamanya adalah fobia aneh terhadap segala jenis moluska dan alergi parah terhadap air asin. Ironis, mengingat tugasnya seringkali melibatkan pantai. Satu hal yang selalu dibawanya adalah sebuah garpu tala kuno. "Untuk kalibrasi," jelasnya kepada siapa saja yang bertanya (atau tidak bertanya), "Sangat penting menjaga standar nada, bahkan di tengah pertempuran." Tak seorang pun pernah melihatnya menggunakan garpu tala itu untuk tujuan yang berguna.
+
+"Reginald!" seru Raja, suaranya bergema di aula kerang. "Putriku! Diculik! Mereka meminta… *kerang itu*!"
+"Yang Mulia!" jawab Reginald, memberi hormat dengan canggung hingga hampir menjatuhkan garpu talanya. "Sebuah tragedi! Tapi jangan khawatir, saya akan segera membentuk satuan tugas pencarian, menginterogasi saksi, menganalisis jejak kaki, dan…"
+"Tidak ada waktu!" potong Raja. "Kau harus pergi sekarang! Temukan Kerang Melodi! Selamatkan putriku! Atau setidaknya bawa kembali kerangnya!"
+Reginald menelan ludah. "Kerang, Yang Mulia?"
+"Ya, kerang! Tebusannya! Cepat!"
+Untuk mendampingi Reginald, Raja menugaskan Brenda, ajudan pribadi sang ksatria. Brenda adalah wanita jangkung dengan tatapan mata setajam pisau bedah dan kesabaran setipis kertas roti. Ia adalah mantan kepala pustakawan Arsip Kerajaan yang dipecat karena bersikeras menyusun ulang seluruh koleksi berdasarkan spektrum warna sampul, bukan sistem desimal Dewey yang dianggapnya "kuno dan tidak estetis". Ia setuju menjadi ajudan Reginald karena pekerjaan itu memberinya akses ke kantin istana yang menyajikan puding karamel terbaik di kerajaan.
+"Brenda," kata Reginald dengan nada penting dibuat-buat, "Siapkan kuda kita! Dan peta! Dan… pastikan garpu tala saya sudah dipoles!"
+Brenda hanya menghela napas. "Kuda kita sedang dipakai divisi katering untuk mengantar pesanan quiche lorraine ke perbatasan, Sir. Kita harus naik gerobak sayur. Dan peta terakhir yang kita punya ternyata adalah resep sup bawang nenek buyut Anda. Saya sudah menemukan peta yang lebih baru di pasar loak, tergambar di balik nota cucian."
+Reginald tampak bingung sejenak. "Ah… bagus sekali, Brenda. Selalu bisa diandalkan. Mari kita berangkat! Demi Putri! Demi Kerajaan! Demi… nada yang terkalibrasi dengan benar!" Ia mengacungkan garpu talanya ke udara, nyaris mencolok mata seorang pelayan yang lewat membawa nampan berisi kerang Re Mayor.
+
+## Sudut Pandang Kapal Goyah dan Ambisi Musikal
+
+Sementara Sir Reginald dan Brenda memulai misi mereka dengan menaiki gerobak yang berbau kol, di suatu tempat di laut lepas yang aromanya lebih dominan garam dan ikan basi, Putri Serenade sedang duduk di kabin Kapten Klembak dari kelompok Bajak Laut Flotsam. Kabin itu dipenuhi peta laut yang coretannya lebih mirip spageti, botol-botol kosong yang pernah berisi minuman bersoda rasa rum, dan seekor beo bermata satu yang terus-menerus mengeluh tentang kualitas kerupuk yang disajikan.
+
+Kapten Klembak, seorang pria gempal dengan janggut lebat yang sering tersangkut remah biskuit, sedang mondar-mandir dengan cemas. "Jadi… kau benar-benar tidak tahu lagu 'Yo Ho Ho dan Sebotol Teh Kamomil'?" tanyanya pada Putri Serenade untuk kelima kalinya.
+Putri Serenade menggeleng sopan. "Maaf, Kapten. Di istana, kami lebih sering menyanyikan 'Ode untuk Kerang A Minor' atau 'Balada Plankton Bergizi'. Tapi, jika Anda mau, saya bisa ajarkan akord dasar pada akordeon ini?" Ia menunjuk sebuah akordeon tua berwarna merah pudar yang tergeletak di sudut kabin.
+"Akordeon?" gerutu salah satu kru bajak laut, seorang pria kurus bernama Cegukan Charlie (karena ia selalu cegukan setelah tertawa). "Bos, kita butuh penyanyi buat Kontes Bakat Bajak Laut Tahunan! Bukan pemain… benda kotak berisik itu!"
+Kapten Klembak menghela napas. Ternyata, penculikan ini adalah hasil kesalahpahaman kolosal. Seorang mata-mata bajak laut yang kurang informasi (dan sedikit rabun dekat) melaporkan bahwa Putri Serenade adalah penyanyi paling terkenal di daratan, yang suaranya bisa memenangkan kontes apa saja. Mereka membayangkan kemenangan gemilang, piala emas berbentuk jangkar, dan hak membual selama setahun penuh. Mereka tidak tahu kalau kekuatan suara sang Putri hanya berfungsi jika ia memegang Kerang Melodi Agung.
+"Dengar, Putri," kata Kapten Klembak, mencoba bersikap diplomatis. "Kami ini bajak laut. Kami merompak, menjarah, dan sesekali menyanyikan lagu mars yang semangat. Kami tidak main akordeon."
+"Tapi akordeon itu menyenangkan!" balas Putri Serenade antusias. "Lihat, ini kunci C Mayor…" Ia mulai memainkan nada polka yang ceria, membuat beo bermata satu itu mengepakkan sayapnya dengan irama yang aneh.
+Para bajak laut saling pandang. Mereka menculik seorang putri untuk memenangkan kontes menyanyi, dan sekarang mereka malah terjebak dalam pelajaran musik dadakan dengan instrumen yang paling tidak bajak laut sedunia. Ini jelas tidak ada dalam buku panduan perompakan.
+
+## Perjalanan Melintasi Absurditas dan Bebek Filosofis
+
+Kembali ke daratan, perjalanan Sir Reginald dan Brenda tidak kalah anehnya. Mereka meninggalkan gerobak sayur setelah bannya kempes karena melindas landak laut darat (spesies langka yang hanya ditemukan di Harmonia, terkenal karena durinya yang keras dan seleranya pada sayuran akar). Mereka melanjutkan dengan berjalan kaki, mengikuti peta nota cucian yang secara mengejutkan akurat, meskipun ada instruksi samar seperti "belok kiri setelah bau kaus kaki Paman Herbert".
+
+Mereka melewati Hutan Bisikan, tempat pohon-pohonnya tidak hanya berdaun tapi juga bermulut ember. Reginald mencoba bertanya arah kepada sebuah pohon ek tua, tapi pohon itu malah sibuk bergosip tentang skandal tupai di cabang sebelah. Brenda berhasil mendapatkan arah yang benar dengan menyogok pohon willow dengan sebotol semir daun terbaru.
+
+Selanjutnya adalah Sungai Soda. Airnya berkarbonasi dan memiliki rasa jeruk nipis samar. Menyeberanginya adalah pengalaman yang membuat perut kembung. Reginald bersendawa keras setiap beberapa langkah, sementara Brenda, yang selalu siap sedia, mengeluarkan sedotan lipat dari sakunya dan menikmati minuman gratis itu. "Setidaknya ini lebih baik daripada air laut," gumamnya, melirik Reginald yang wajahnya pucat pasi karena fobianya.
+
+Akhirnya, peta nota cucian mengarahkan mereka ke sebuah kolam lumpur yang tenang di tengah padang rumput. Lumpur itu berkilauan aneh, dan di tepinya duduk seekor bebek putih gemuk yang memakai kacamata baca kecil di paruhnya. Bebek itu sedang membaca sebuah buku filsafat yang sampulnya sudah lusuh.
+"Permisi, Tuan Bebek," sapa Brenda sopan. "Kami mencari Kerang Melodi Agung."
+Bebek itu mendongak dari bukunya, membetulkan kacamatanya. "Ah, pencari kebenaran sonik," katanya dengan suara serak yang mengejutkan. "Kerang yang Anda cari memang bersemayam di dasar kolam ini. Tapi, apakah Anda sudah mempertimbangkan sifat fana dari harmoni itu sendiri? Apakah nada yang sempurna hanyalah ilusi persepsi, sebuah konstruksi subjektif dalam lautan entropi akustik?"
+Reginald tampak bingung. "Apakah… apakah dia bertanya apakah garpu tala saya asli?" bisiknya pada Brenda.
+Brenda mengabaikan Reginald. "Kami hanya perlu mengambilnya, Tuan Bebek. Ini untuk menyelamatkan seorang putri."
+"Ah, penyelamatan," gumam bebek itu. "Sebuah konsep yang menarik. Tapi bukankah tindakan menyelamatkan satu individu seringkali mengabaikan penderitaan kolektif lumpur yang terinjak-injak dalam prosesnya? Renungkanlah itu." Bebek itu kembali membaca bukunya.
+Dengan enggan, Reginald (didorong oleh Brenda) melangkah ke dalam kolam lumpur. Lumpur itu hangat dan anehnya berbau seperti biskuit jahe. Setelah beberapa saat meraba-raba dengan ekspresi jijik, tangannya menyentuh sesuatu yang keras dan halus. Kerang Melodi Agung. Ukurannya sebesar kepalan tangan orang dewasa, dengan pola spiral berwarna pelangi.
+Begitu kerang itu diangkat dari lumpur, sebuah suara kecil yang mengganggu mulai bergema langsung di kepala Reginald dan Brenda. *“Ugh, akhirnya! Apa kalian tahu betapa lembabnya di bawah sana? Dan pasirnya? Kasar sekali! Sama sekali tidak cocok untuk cangkang sehalus milikku. Apa tidak ada yang punya kain lap sutra?”*
+Reginald menjatuhkan kerang itu kembali ke lumpur karena kaget. "Dia… dia bicara?"
+Brenda memungut kerang itu lagi. *“Tentu saja aku bicara! Melalui telepati, dasar organisme berbasis karbon yang lamban. Sekarang, bisakah kita pergi dari tempat menjijikkan ini? Aku butuh dipoles. Dan mungkin sedikit mentega tawar.”*
+Bebek filosofis itu terkekeh pelan. "Ah, ironi. Mencari harmoni, menemukan keluhan abadi."
+
+## Negosiasi Nada Sumbang dan Kekuatan Akordeon
+
+Dengan Kerang Melodi yang terus mengomel di dalam tas kain (yang juga dikeluhkannya karena 'teksturnya tidak menyenangkan'), Reginald dan Brenda akhirnya melacak para Bajak Laut Flotsam ke sebuah teluk terpencil. Mereka menemukan para bajak laut sedang duduk melingkar di pantai, tampak putus asa, sementara Putri Serenade dengan sabar mencoba mengajari Kapten Klembak cara memainkan intro lagu 'Roll Out the Barrel' dengan akordeon. Hasilnya terdengar lebih seperti kucing berkelahi di dalam tempat sampah logam.
+
+"Berhenti, penjahat!" seru Reginald, melangkah maju dengan gagah (meskipun sedikit terhuyung karena pasir). Ia mengacungkan garpu talanya. "Saya, Sir Reginald yang (Kurang) Tangguh, datang untuk menyelamatkan Putri Serenade dan mengklaim kembali artefak kerajaan!"
+Para bajak laut menatapnya, lalu kembali menatap akordeon. Kapten Klembak menghela napas. "Oh, baguslah. Bawa saja dia. Dan bisakah kau hentikan suara kerang ini?" Ternyata, telepati Kerang Melodi juga sampai ke telinga para bajak laut, dan mereka sudah muak mendengar keluhan tentang kualitas udara laut dan kurangnya layanan pemolesan cangkang.
+Reginald terkejut dengan respons antiklimaks itu. "Tunggu… semudah itu?"
+Brenda melangkah maju, mengabaikan Reginald. "Kami punya kerang yang kalian minta," katanya sambil mengeluarkan Kerang Melodi yang langsung mengeluh, *“Jangan dipegang begitu kasar! Apa kau tidak punya perasaan?”*
+"Kami tidak mau kerang itu lagi!" seru Cegukan Charlie. "Dia lebih menyebalkan daripada beo Kapten!"
+Putri Serenade tiba-tiba angkat bicara. "Tunggu! Bagaimana kalau begini? Kalian kembalikan saya ke ayah saya, dan sebagai gantinya, saya akan mengajari kalian semua cara bermain akordeon? Kalian bisa membentuk band bajak laut pertama di dunia!"
+Para bajak laut saling berpandangan. Ide itu terdengar… aneh. Tapi juga menarik. Jauh lebih menarik daripada mencoba memenangkan kontes menyanyi dengan kapten mereka yang buta nada.
+"Dan," tambah Brenda cepat, melihat peluang. "Kalian bisa *memiliki* Kerang Melodi ini. Anggap saja sebagai bonus." Ia menyodorkan kerang itu pada Kapten Klembak.
+Kapten Klembak ragu-ragu, lalu menerimanya. *“Hei! Tanganmu bau ikan! Apa tidak ada losion di kapal ini?”* keluh sang kerang. Kapten Klembak meringis.
+"Setuju!" kata Kapten Klembak buru-buru. "Ambil putrinya, berikan kami pelajaran akordeon, dan singkirkan benda pengomel ini dari pendengaran kami!"
+
+## Epilog: Harmoni Baru yang Aneh
+
+Pertukaran pun dilakukan. Putri Serenade dengan gembira memberikan pelajaran akordeon pertamanya di pantai itu, mengajarkan 'Polka Bajak Laut Ceria' ciptaannya sendiri. Para bajak laut, meskipun awalnya canggung, mulai menikmatinya.
+Sir Reginald, merasa perlu melakukan sesuatu yang heroik, mengeluarkan garpu talanya. "Mari kita kalibrasi nada kemenangan!" serunya, lalu memukul garpu tala itu ke lututnya dan mendekatkannya ke telinga. Ia mengangguk puas. "Sempurna! Nada La yang murni!" (Sebenarnya, garpu tala itu menghasilkan nada Si♭ yang sedikit fals, tapi tidak ada yang berani mengoreksinya).
+Brenda mengawasi semuanya dengan senyum tipis. Misinya berhasil, meskipun dengan cara yang sama sekali tidak terduga. Kerang yang seharusnya menjadi tebusan malah menjadi bonus yang tidak diinginkan. Penyelamatan terjadi bukan karena pedang atau negosiasi alot, melainkan karena instrumen musik yang paling tidak heroik.
+
+Kembali di Kerajaan Harmonia, Raja Harmonius sangat gembira putrinya kembali (dan sedikit kecewa Kerang Melodi Agung hilang, tapi kelegaannya lebih besar). Ia bahkan setuju mendanai 'Akademi Akordeon Kerajaan' yang baru didirikan Putri Serenade. Brenda dipromosikan menjadi Kepala Penasihat Strategi Akordeon dan Puding Karamel. Sir Reginald menulis memoar setebal 800 halaman berjudul "Aku, Garpu Talaku, dan Penyelamatan Nada Kerajaan", yang sebagian besar berisi deskripsi detail tentang garpu talanya.
+Para Bajak Laut Flotsam, di bawah bimbingan sang Putri (yang sesekali mengunjungi mereka dengan menyamar), membentuk band 'The Squeezebox Swashbucklers' dan menjadi sensasi di sirkuit musik bawah tanah pelabuhan, terkenal karena penampilan energik mereka meskipun sering lupa lirik lagu mereka sendiri.
+Dan Kerang Melodi Agung? Setelah berpindah tangan beberapa kali (setiap pemilik baru dengan cepat muak dengan keluhannya), ia akhirnya berakhir di akuarium pribadi seorang kolektor barang antik eksentrik yang tuli nada namun sangat menghargai cangkang yang mengkilap. Sang kerang akhirnya menemukan kedamaian relatif, meskipun masih sesekali mengeluh secara telepati kepada ikan mas koki di sebelahnya tentang suhu air yang 'sedikit terlalu biasa'. Harmoni, tampaknya, memang datang dalam bentuk yang sangat aneh.
+
+---
+**Illustration:** "A clumsy medieval knight (Sir Reginald) holding a tuning fork aloft proudly, standing next to a tall, cynical woman (Brenda) holding a complaining, rainbow-colored conch shell. In the background, a group of goofy-looking pirates are awkwardly trying to play accordions on a beach, instructed by a cheerful princess (Serenade). The scene is sunny and slightly chaotic, absurd humor style."

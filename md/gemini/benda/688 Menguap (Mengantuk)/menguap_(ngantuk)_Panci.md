@@ -1,0 +1,106 @@
+# Misteri Hipnotis Aroma Semir Sepatu
+
+Kota Ambruk Ngantuk biasanya tidak terlalu ambruk, dan kadar kantuknya pun standar saja untuk sebuah kota yang namanya seperti itu. Nama tersebut, konon, berasal dari legenda pendiri kota yang tertidur selama tiga hari tiga malam setelah tidak sengaja memakan sup jamur yang salah jenis. Sejak itu, warga kota memiliki semacam kebanggaan aneh terhadap kemampuan kolektif mereka untuk tidur siang kapan saja, di mana saja. Namun, beberapa minggu terakhir, kantuk di Ambruk Ngantuk mulai terasa… berlebihan. Bukan lagi kantuk nyaman setelah makan siang, melainkan gelombang kelelahan akut yang bisa merobohkan seekor kerbau yang sedang lari maraton di tengah jalan pada jam sibuk.
+
+Orang-orang mulai menguap dengan frekuensi yang mengkhawatirkan. Bukan sekadar *hoaaahm* sopan di balik tangan, tapi nguapan kolosal yang meregangkan rahang hingga batasnya, seringkali diakhiri dengan suara mirip segel yang patah dan air mata yang berlinangan tanpa alasan jelas. Rapat dewan kota menjadi sesi dengkur berjamaah. Pertandingan sepak bola lokal "Persatuan Tendang Bola Sampai Capek" (PTSBSC) melawan "Klub Kaki Kanan Kaku" (K4) harus dihentikan di babak pertama karena kedua kiper tertidur pulas di gawang masing-masing, dan wasit ditemukan sedang membangun benteng dari kartu kuning dan merah di lingkaran tengah lapangan.
+
+Di tengah epidemi kelelahan massal ini, tersebutlah Karyo Kembang Sepatu, seorang petugas kebersihan malam di Museum Artefak Terlupakan Ambruk Ngantuk. Karyo bukanlah tipe orang yang mudah panik, sebagian besar karena ia seringkali terlalu sibuk memikirkan teori konspirasi tentang bagaimana debu museum sebenarnya adalah bentuk kehidupan cerdas yang berkomunikasi melalui bersin, atau mengapa pola di lantai marmer lobi terlihat seperti peta harta karun jika dilihat setelah minum tiga cangkir kopi basi. Namun, bahkan Karyo pun merasa ada yang tidak beres malam itu. Nguapannya sendiri terasa lebih dalam, lebih memuaskan, dan lebih sulit dikendalikan. Ia hampir saja menyedot kemocengnya sendiri saat membersihkan etalase di Aula Peradaban Hilang dan Ditemukan Kembali (Lagi).
+
+Fokus pekerjaannya malam itu adalah area Pameran Khusus: "Panci, Priuk, dan Peradaban: Wadah Kehidupan Sehari-hari (dan Kadang Sedikit Gaib)". Bintang utama pameran ini adalah artefak yang baru saja dipinjam dari museum provinsi tetangga yang terkenal pelit: Panci Khayangan. Sebuah panci perunggu besar, berukir rumit dengan motif awan, naga tidur, dan apa yang tampak seperti resep sup ayam kuno yang sangat detail. Menurut legenda (yang dicetak tebal di brosur museum dan dibisikkan dengan nada seram oleh pemandu wisata paruh waktu), panci ini pernah dimiliki oleh Dewa Tidur lokal yang sangat pelupa bernama Sang Hyang Lelap. Konon, Sang Hyang Lelap menggunakan panci ini untuk memasak ramuan tidur paling manjur sejagat raya, tapi karena sering lupa menaruh pancinya di mana, efek kantuknya kadang bocor dan menyebabkan seluruh desa tertidur selama seminggu.
+
+Karyo tidak terlalu percaya legenda. Ia lebih curiga pada sistem ventilasi museum yang sudah tua dan sering mengeluarkan suara seperti orang tersedak roti kering. Tapi saat ia mendekati Panci Khayangan untuk menyeka debu imajiner (karena Dr. Agni Setyawati, sang kurator perfeksionis, akan murka jika ada satu molekul debu pun terlihat), Karyo merasakan sesuatu yang aneh. Bukan hanya gelombang kantuk yang lebih kuat dari biasanya, tapi ada semacam… getaran halus di udara. Dan ketika ia menguap—nguapan terbesar sepanjang hidupnya, yang membuatnya merasa seperti rahangnya akan lepas dan terbang mengelilingi ruangan—ia bersumpah melihat ukiran naga di panci itu ikut menguap. Atau setidaknya, mengernyit sedikit.
+
+"Ah, sudah mulai ngaco," gumam Karyo, mengucek matanya. "Pasti kopi basi tadi. Atau jangan-jangan… debu cerdas itu sedang mencoba mengirim pesan lewat panci?" Ia menggelengkan kepalanya, berusaha fokus. Tapi saat ia berbalik, ia melihat sesuatu yang lebih aneh lagi. Di lantai dekat sudut ruangan, dekat dengan salah satu kisi-kisi ventilasi besar yang tampak menganga seperti mulut gua mini, ada noda basah berwarna… ungu terang. Ungu yang sangat tidak pada tempatnya di museum yang didominasi warna krem, cokelat, dan abu-abu debu.
+
+"Aneh," pikir Karyo. "Seingatku tidak ada cat ungu di sini. Kecuali…" Ia teringat kejadian kikuk tadi sore. Saat memindahkan persediaan pembersih di gudang, ia tidak sengaja menyenggol kaleng semir sepatu cair berwarna "Ungu Elektrik Malam Minggu" edisi terbatas yang ia beli karena diskon dan kemasannya yang norak. Kaleng itu terguling, isinya tumpah sedikit di dekat pintu gudang yang kebetulan bersebelahan dengan ruang kontrol sistem ventilasi utama. Ia sudah membersihkannya—setidaknya, ia pikir sudah—tapi mungkin ada yang tercecer dan terbawa sepatunya? Atau mungkin… tidak. Itu terlalu jauh dari sini. Noda ungu ini ada di dekat Panci Khayangan. Ia mengangkat bahu, terlalu lelah untuk memikirkannya lebih jauh. Mungkin hanya ilusi optik akibat kelelahan. Ia menyelesaikan pekerjaannya, mengunci museum, dan pulang dengan serangkaian nguapan yang bisa membangunkan orang mati (jika saja orang mati itu tidak ikut mengantuk).
+
+## Kegemparan Pagi dan Teori Semakin Liar
+
+Keesokan paginya, Kota Ambruk Ngantuk terbangun (atau lebih tepatnya, berusaha keras untuk terbangun) dalam kondisi yang lebih parah. Wabah menguap telah mencapai tingkat pandemi lokal. Burung-burung di taman kota tampak kesulitan mengepakkan sayap, lebih memilih duduk melamun di dahan pohon. Bahkan patung perunggu pendiri kota yang terkenal gagah berani tampak sedikit merosot bahunya, seolah ingin merebahkan diri di bangku taman terdekat.
+
+Berita utama di koran lokal, "Suara Ambruk Ngantuk" (yang dicetak di atas kertas daur ulang berwarna agak kusam yang membuatnya tampak selalu sedikit mengantuk), adalah: "KUTUKAN PANCI KHAYANGAN MENYERANG! KOTA DISERBU NGANTUK AKUT!" Ditulis dengan gaya sensasional oleh Gendis Maniswara, wartawati yang lebih tertarik pada rating daripada fakta, artikel itu mengutip sumber-sumber anonim (kemungkinan besar adalah dirinya sendiri dengan suara disamarkan) yang mengklaim melihat panci itu "bersinar redup dan mengeluarkan dengungan aneh" di malam hari. Artikel itu juga menampilkan wawancara eksklusif dengan Pak Bejo Tukang Siomay, yang sering mangkal di dekat museum saat subuh.
+
+"Saya lihat, Mbak Gendis," kata Pak Bejo dalam wawancara itu, sambil sesekali tertidur di tengah kalimat. "Pas saya lagi siapin gerobak… *hoaaahm*… sekitar jam… jam berapa ya… pokoknya gelap tapi udah mau terang… saya lihat kayak ada… *zzzz*… cahaya ungu gitu dari jendela museum. Kayak… kayak lampu disko tapi pelan. Terus ada bau aneh… kayak… *ngorok pelan*… kayak semir sepatu campur melati?"
+
+Kesaksian Pak Bejo, meskipun terdengar absurd dan terputus-putus, langsung menyulut imajinasi publik yang sudah lelah dan mudah percaya. Teori konspirasi merebak lebih cepat dari wabah menguap itu sendiri. Ada yang percaya Panci Khayangan adalah artefak alien yang sedang mengisi ulang daya. Ada yang bilang itu portal ke dimensi tidur. Dan tentu saja, ada Lingkaran Piring Terbang Karatan (LPTK), kelompok penggemar teori konspirasi lokal yang selalu siap sedia dengan penjelasan paling tidak masuk akal. Mereka mengklaim panci itu adalah alat komunikasi yang digunakan oleh ras kadal dari bintang lain untuk menidurkan umat manusia sebelum invasi.
+
+Di tengah kekacauan ini, Dr. Agni Setyawati berusaha mempertahankan citra rasionalitas dan ketenangan. Ia mengadakan konferensi pers darurat di lobi museum yang penuh sesak oleh wartawan yang mengantuk dan warga yang penasaran (dan juga mengantuk).
+
+"Hadirin sekalian," mulai Dr. Agni, suaranya tegas meskipun ada lingkaran hitam samar di bawah matanya. "Saya ingin menegaskan bahwa tidak ada bukti ilmiah yang mendukung klaim sensasional tentang 'kutukan panci'. Panci Khayangan adalah artefak bersejarah yang penting, bukan sumber wabah penyakit tidur."
+
+"Tapi bagaimana dengan kesaksian Pak Bejo tentang cahaya ungu dan bau semir sepatu?" teriak Gendis Maniswara dari barisan depan, mikrofonnya hampir mengenai hidung Dr. Agni.
+
+Dr. Agni menghela napas panjang, nyaris berubah menjadi nguapan. "Pak Bejo adalah saksi yang… antusias. Namun, kita harus ingat bahwa kondisi pencahayaan subuh dan kelelahan dapat mempengaruhi persepsi. Mengenai bau, mungkin saja ada sumber lain yang tidak terkait." Ia melirik sekilas ke arah Karyo yang berdiri canggung di sudut ruangan, berusaha terlihat tidak mencolok sambil menahan nguapan raksasa. Karyo buru-buru menunduk, pura-pura mengagumi pola lantai marmer.
+
+"Kami menduga," lanjut Dr. Agni, "bahwa fenomena ini kemungkinan besar disebabkan oleh kombinasi faktor lingkungan. Mungkin perubahan tekanan udara, serbuk sari dari tanaman langka yang baru mekar, atau bahkan… kualitas kopi di beberapa kedai lokal yang perlu ditinjau ulang." Beberapa wartawan mengangguk setuju pada poin terakhir.
+
+Konferensi pers itu tidak banyak membantu. Justru sebaliknya, penyangkalan Dr. Agni dianggap sebagai upaya menutupi kebenaran oleh para penganut teori konspirasi. Fokus publik semakin terpaku pada Panci Khayangan. Museum dijaga lebih ketat, tapi itu tidak menghentikan orang-orang untuk berkumpul di luarnya, berharap melihat sekilas 'cahaya ungu' atau mungkin mendengar 'dengungan alien'.
+
+## Investigasi Pribadi Seorang Petugas Kebersihan
+
+Karyo Kembang Sepatu merasa semakin resah. Teori Dr. Agni tentang kopi atau serbuk sari terasa lemah. Ingatan tentang noda ungu di dekat ventilasi dan kesaksian Pak Bejo tentang bau semir sepatu terus menghantuinya. Ditambah lagi, ia sendiri merasa semakin sulit untuk tetap terjaga. Setiap kali ia mencoba fokus, otaknya terasa seperti terendam dalam puding karamel hangat.
+
+"Tidak mungkin ini hanya kebetulan," gumam Karyo pada dirinya sendiri saat menyapu koridor museum yang sepi malam itu. Nguapannya sekarang datang dalam interval yang semakin pendek. "Panci itu… mungkin tidak menguap. Tapi noda ungu itu… bau semir sepatu… ventilasi…"
+
+Sebuah ide gila mulai terbentuk di benaknya yang berkabut. Bagaimana jika… bagaimana jika bukan pancinya yang bermasalah, tapi sesuatu yang lain? Sesuatu yang berhubungan dengan noda ungu dan ventilasi? Sesuatu yang ia, secara tidak sengaja, mungkin telah sebabkan?
+
+"Kaleng semir sepatu itu," bisiknya. "Aku menumpahkannya di dekat ruang kontrol ventilasi."
+
+Ia bergegas menuju gudang penyimpanan. Di sana, tergeletak di sudut, kaleng semir sepatu "Ungu Elektrik Malam Minggu" yang setengah kosong. Ia mengambilnya, mencium baunya. Aroma kimia yang tajam, dicampur dengan aroma manis sintetis yang aneh. Sama sekali tidak seperti melati, tapi mungkin Pak Bejo, dalam kondisi setengah tidur, salah mengira?
+
+Kemudian ia menuju ruang kontrol ventilasi. Ruangan kecil, penuh debu (ironis, mengingat pekerjaannya), dan didominasi oleh mesin-mesin tua yang berderit. Ia melihat ke lantai dekat pintu, tempat ia ingat menumpahkan semir itu. Ada bekas noda ungu samar yang sudah dibersihkan, tapi… ia melihat sesuatu yang lain. Beberapa tetes ungu tampak mengarah ke sebuah celah kecil di bawah pintu, menuju ke dalam ruang kontrol.
+
+Dengan jantung berdebar (yang terasa sangat lambat karena efek kantuk), Karyo menyalakan senter ponselnya dan mengarahkannya ke dalam sistem saluran udara utama. Saluran itu besar, tua, dan dilapisi sesuatu yang tampak seperti… lumut kering berwarna keabu-abuan. Ini adalah sistem filtrasi udara 'alami' yang dipasang puluhan tahun lalu, sebuah kebanggaan museum pada masanya karena dianggap ramah lingkungan, meskipun sekarang lebih mirip eksperimen sains yang gagal.
+
+Dan di sana, di dekat sambungan saluran yang mengarah langsung ke Aula Peradaban Hilang dan Ditemukan Kembali (Lagi), tempat Panci Khayangan dipamerkan, Karyo melihatnya. Residu ungu terang yang sama dengan yang ia lihat di lantai dekat panci. Tampaknya uap dari semir sepatu yang tumpah telah tersedot ke dalam sistem ventilasi, dan entah bagaimana, bereaksi dengan lumut penyaring udara kuno itu.
+
+"Ya Tuhan," Karyo terkesiap, diikuti oleh nguapan dahsyat yang hampir membuatnya kehilangan keseimbangan. "Bukan pancinya. Ini… ini semua salahku. Aku… aku telah menyemir sepatu seluruh kota dengan kantuk ungu."
+
+Kesadaran itu begitu mengejutkan sekaligus melelahkan. Ia ingin berlari mencari Dr. Agni, menjelaskan semuanya. Tapi kakinya terasa berat seperti timah, dan kelopak matanya seperti digantungi pemberat. Ia hanya bisa bersandar di dinding, menatap noda ungu di saluran ventilasi dengan campuran rasa bersalah dan kantuk yang tak tertahankan.
+
+## Klimaks di Tengah Kabut Kantuk
+
+Sementara Karyo bergulat dengan penemuannya yang mengerikan (dan keinginan untuk tidur siang selama seminggu), situasi di luar museum semakin kacau. Lingkaran Piring Terbang Karatan (LPTK), yakin bahwa inilah saatnya untuk bertindak, memutuskan untuk 'membangunkan' Panci Khayangan. Berbekal garpu tala raksasa yang mereka 'pinjam' dari departemen fisika universitas lokal (dengan meninggalkan catatan yang menjelaskan bahwa ini demi keselamatan galaksi), mereka menyelinap melewati penjagaan museum yang longgar (karena para penjaga juga sedang berjuang melawan kantuk) menuju pameran khusus.
+
+Rencana mereka adalah memukul garpu tala itu sekeras mungkin di dekat panci, berharap frekuensi resonansinya akan mengaktifkan 'sinyal komunikasi alien' atau setidaknya mengganggu 'medan penidur'. Apa yang tidak mereka perhitungkan adalah akustik ruangan dan efek kelelahan mereka sendiri.
+
+Pemimpin LPTK, seorang pria bernama Bambang Spatula yang selalu memakai topi aluminium foil, mengangkat garpu tala raksasa itu dengan susah payah. "Demi Kadal Antarbintang!" serunya dengan suara serak karena menguap. Ia mengayunkan garpu tala itu dan memukulkannya ke lantai marmer di dekat panci.
+
+*Deeeeeeeeeenggggggg…*
+
+Suara yang dihasilkan bukan hanya keras, tapi juga beresonansi dengan cara yang sangat aneh di ruangan itu. Getarannya terasa sampai ke tulang, dan entah bagaimana, alih-alih membangunkan, suara itu justru memperkuat gelombang kantuk yang sudah ada. Anggota LPTK lainnya langsung ambruk satu per satu, tertidur pulas di lantai museum dengan ekspresi damai di wajah mereka. Bambang Spatula sendiri berhasil bertahan beberapa detik lebih lama, cukup untuk melihat Panci Khayangan bergetar sedikit akibat suara itu, sebelum akhirnya ia pun menyerah pada gravitasi dan kantuk, jatuh tertelungkup di atas salah satu brosur pameran.
+
+Pada saat yang hampir bersamaan, Karyo, dengan sisa-sisa tenaga terakhirnya, berhasil menyeret dirinya keluar dari ruang kontrol ventilasi. Ia harus memberitahu Dr. Agni. Ia harus menghentikan kegilaan ini. Ia terhuyung-huyung menuju Aula Peradaban Hilang dan Ditemukan Kembali (Lagi), tertarik oleh suara *dengggg* yang aneh.
+
+Ia tiba tepat saat Bambang Spatula mencium lantai marmer. Pemandangan di depannya surealis: anggota LPTK bergelimpangan seperti korban perang bantal, garpu tala raksasa berdengung pelan, dan Panci Khayangan berdiri megah di tengahnya, tampak sama sekali tidak terpengaruh, mungkin malah sedikit geli (jika panci bisa merasa geli).
+
+Dan di ambang pintu, berdiri Dr. Agni Setyawati. Wajahnya pucat, matanya merah karena kurang tidur, tapi tatapannya setajam silet. Ia rupanya mendengar keributan itu dan datang untuk menyelidiki.
+
+"Karyo?" desis Dr. Agni, matanya menyipit melihat kondisi bawahannya yang acak-acakan dan pemandangan aneh di depannya. "Apa yang terjadi di sini? Dan kenapa… kenapa aku mencium bau semir sepatu?"
+
+Karyo terlalu lelah untuk merangkai kalimat yang koheren. Ia hanya bisa mengangkat tangannya yang gemetar, menunjuk bergantian antara anggota LPTK yang tertidur, kaleng semir sepatu ungu yang masih dipegangnya, dan ke arah langit-langit, tempat kisi-kisi ventilasi besar menganga.
+
+"Ventilasi… ungu… lumut… *hoaaahm*… salah saya… semua… tidur…" Karyo berhasil mengeluarkan beberapa kata sebelum akhirnya menyerah. Lututnya lemas, dan ia merosot ke lantai, menggunakan kemocengnya sebagai bantal darurat, dan langsung tertidur pulas di antara para penganut teori konspirasi.
+
+## Setelah Badai Kantuk Ungu
+
+Dr. Agni Setyawati berdiri terpaku selama beberapa saat, memproses pemandangan di hadapannya: bawahannya yang tertidur sambil memegang kaleng semir sepatu ungu, sekelompok orang aneh dengan topi aluminium foil terkapar di lantai, sebuah garpu tala raksasa, dan bau samar bahan kimia yang menusuk hidung bercampur dengan aroma apek dari ventilasi. Otaknya yang biasanya bekerja secepat superkomputer kini terasa seperti kalkulator rusak yang kehabisan baterai.
+
+Namun, Dr. Agni adalah seorang profesional. Dengan sisa-sisa kesadarannya, ia mulai menghubungkan titik-titik: kesaksian Pak Bejo tentang bau semir sepatu dan cahaya ungu (mungkin pantulan dari tumpahan di dekat ventilasi?), keluhan Karyo yang tidak jelas, noda aneh yang dilaporkan petugas kebersihan pagi, dan kini, pengakuan Karyo yang terputus-putus sambil menunjuk ke ventilasi.
+
+Ia mendekati salah satu kisi-kisi ventilasi besar di dinding, mengendus hati-hati. Ya, bau kimia itu lebih kuat di sini. Ia mengeluarkan senter kecil dari sakunya dan mengarahkannya ke dalam. Meskipun sulit dilihat, ia bisa melihat lapisan lumut tua itu, dan di beberapa bagian, ada jejak residu keunguan yang samar.
+
+"Luar biasa," gumam Dr. Agni pada dirinya sendiri, campuran antara kekesalan dan kekaguman yang aneh pada absurditas situasi itu. "Seluruh kota dibuat lumpuh oleh… semir sepatu murahan dan sistem ventilasi prasejarah." Panci Khayangan, pusat perhatian selama ini, hanyalah kebetulan yang spektakuler, pengalih perhatian yang sempurna.
+
+Dengan tekad baru (didorong oleh prospek bisa tidur nyenyak lagi), Dr. Agni bertindak cepat. Ia menghubungi tim teknisi museum (yang harus dibangunkan dari tidur siang mereka yang tidak terjadwal), memerintahkan pembersihan dan perbaikan darurat sistem ventilasi, dengan instruksi spesifik untuk menghilangkan semua jejak lumut penyaring dan residu ungu. Ia juga mengatur agar anggota LPTK yang tertidur 'dievakuasi' secara diam-diam (dan mungkin diberi sedikit obat tidur tambahan untuk memastikan mereka tidak ingat apa-apa).
+
+Kepada publik dan media, Dr. Agni merilis pernyataan resmi. Ia mengumumkan bahwa tim ahli museum (yang tidak disebutkan namanya) telah mengidentifikasi penyebab wabah kantuk massal: serbuk sari langka dari spesies bunga tidur nokturnal eksotis yang secara tidak sengaja terbawa angin dan terperangkap dalam sistem ventilasi museum yang unik. Ia memuji sistem filtrasi lumut kuno karena (ironisnya) berhasil 'menahan' sebagian besar serbuk sari, mencegah bencana yang lebih parah. Perbaikan ventilasi darurat, katanya, telah berhasil menetralisir ancaman tersebut.
+
+Publik Ambruk Ngantuk, terlalu lelah untuk bertanya lebih banyak dan terlalu lega karena akhirnya bisa menguap tanpa merasa seperti akan menelan dunia, menerima penjelasan itu dengan anggukan mengantuk. Gendis Maniswara menulis artikel lanjutan berjudul: "BUNGA TIDUR MISTERIUS DI BALIK WABAH NGANTUK! PANCI KHAYANGAN AMAN!", dengan sedikit kekecewaan karena tidak ada alien atau kutukan yang terlibat.
+
+Beberapa hari kemudian, Kota Ambruk Ngantuk kembali ke tingkat kantuk normalnya. Karyo Kembang Sepatu bangun di ranjangnya sendiri tanpa ingatan jelas bagaimana ia sampai di sana, hanya perasaan samar bahwa ia telah melakukan sesuatu yang sangat bodoh atau sangat brilian, atau mungkin keduanya. Ia tidak dipecat, tetapi Dr. Agni memindahkannya ke divisi pembersihan fasilitas luar ruangan, dengan tugas utama memastikan toilet umum di taman kota bebas dari noda misterius dan bau aneh. Karyo menerima tugas barunya dengan pasrah, setidaknya udara di luar lebih segar dan tidak ada ventilasi berlumut yang bisa ia salahkan (atau tumpahi semir sepatu).
+
+Panci Khayangan tetap menjadi primadona pameran, kini diselimuti aura misteri yang lebih tebal. Beberapa orang masih berbisik tentang 'energi tidurnya', sementara yang lain (terutama Pak Bejo, yang ingatannya masih kabur) bersumpah pernah melihatnya bersinar ungu redup di malam hari. Dr. Agni hanya tersenyum tipis setiap kali mendengar rumor itu. Ia tahu yang sebenarnya, dan kebenaran itu jauh lebih absurd, lebih lengket, dan berbau semir sepatu murah daripada legenda mana pun. Dan terkadang, dalam kesunyian kantornya yang bersih tanpa cela, ia bertanya-tanya: bagaimana jika reaksi kimia antara semir ungu dan lumut itu tidak sengaja menciptakan sesuatu yang lebih dari sekadar gas penenang? Tapi pikiran itu terlalu melelahkan. Ia lebih memilih membuat secangkir kopi yang kuat dan memastikan tidak ada kaleng semir sepatu di dekat sistem ventilasi yang baru.
+
+---
+**Illustration:** "A disheveled museum janitor in a grubby uniform, yawning uncontrollably with tears in his eyes, frantically pointing with a feather duster at a large, grimy air vent high on a museum wall. Faint wisps of purple vapor leak from the vent. An empty, tipped-over can of bright purple shoe polish lies near his feet. In the dimly lit background, several figures in bizarre aluminum foil hats are sleeping soundly on the floor around a giant, ornate bronze pot resting on a pedestal under a dramatic spotlight. The overall mood is one of chaotic exhaustion and sheer absurdity."
