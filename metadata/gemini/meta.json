@@ -1,0 +1,40 @@
+{
+  "name": "gemini",
+  "path": "gemini",
+  "files": [],
+  "folders": [
+    {
+      "name": "benda",
+      "path": "gemini/benda",
+      "metadataPath": "gemini/benda/meta.json",
+      "totalFileCount": 846767,
+      "totalReadingTimeMinutes": 7228833
+    },
+    {
+      "name": "panjang",
+      "path": "gemini/panjang",
+      "metadataPath": "gemini/panjang/meta.json",
+      "totalFileCount": 20372,
+      "totalReadingTimeMinutes": 592430
+    },
+    {
+      "name": "random",
+      "path": "gemini/random",
+      "metadataPath": "gemini/random/meta.json",
+      "totalFileCount": 16631,
+      "totalReadingTimeMinutes": 610014
+    },
+    {
+      "name": "tematik",
+      "path": "gemini/tematik",
+      "metadataPath": "gemini/tematik/meta.json",
+      "totalFileCount": 543245,
+      "totalReadingTimeMinutes": 4726272
+    }
+  ],
+  "fileCount": 0,
+  "readingTimeMinutes": 0,
+  "totalFileCount": 1427015,
+  "totalReadingTimeMinutes": 13157549,
+  "lastUpdated": "2025-05-09T10:22:55.647962+00:00"
+}
