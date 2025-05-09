@@ -1,0 +1,108 @@
+# Fenomena Fiskal Fauna Akuatik Lokal
+
+Pambudi Pranoto adalah seorang pria yang hidup di persimpangan jalan antara ketelitian obsesif dan kekacauan yang pasrah. Di satu sisi, koleksi perangko Hindia Belandanya tersusun rapi berdasarkan tahun emisi, kondisi perekat, dan tingkat kekuningan kertas—sebuah katalog presisi yang membuat arsiparis nasional pun akan mengangguk hormat. Di sisi lain, sisa apartemennya tampak seperti medan pertempuran antara tornado lokal dan toko barang antik yang sedang obral. Namun, obsesi terbesarnya, yang bahkan mengalahkan filateli, adalah kancing bajunya. Setiap kancing pada setiap kemeja, jaket, bahkan piyama miliknya, harus berkilau dengan intensitas yang mampu memantulkan citra tetangga usil dari jarak dua puluh meter. Proses pemolesan kancing ini adalah ritual malamnya, melibatkan kain mikrofiber khusus, larutan pembersih rahasia (campuran cuka apel, air mata penyesalan, dan sedikit soda kue), serta lampu sorot kecil yang biasanya digunakan dokter gigi.
+
+Di tengah kekacauan terorganisir dan kilauan kancing inilah Komet hidup. Komet adalah seekor ikan mas jenis Ryukin, gembul dan berwarna oranye cerah, yang menghuni sebuah akuarium berukuran lumayan di sudut ruang tamu. Akuarium itu sendiri merupakan anomali; airnya jernih sempurna, tanamannya tertata artistik, berbeda drastis dengan tumpukan majalah memancing tahun 70-an dan patung keramik berbentuk angsa patah leher di sekitarnya. Pambudi merawat Komet dengan dedikasi yang sama seperti ia merawat perangko dan kancingnya.
+
+Suatu Selasa pagi, saat Pambudi sedang mengagumi kilau kancing piyamanya sebelum menggantinya dengan kemeja berkancing super-mengkilap lainnya, ia melihat sesuatu yang aneh. Komet, yang biasanya berenang dengan gaya anggun seorang diva opera yang kelebihan berat badan, tampak sedikit… gelisah. Ia berputar-putar di dekat dasar akuarium, membuka-tutup mulutnya lebih cepat dari biasanya, seolah sedang mencoba mengucapkan sesuatu yang sangat penting atau baru saja menelan lalat gosip. Pambudi mendekat, mengernyit. Lalu ia melihatnya. Dari insang kanan Komet, keluar sebutir benda kecil, berkilauan seperti harapan palsu di Senin pagi. Butiran itu melayang perlahan, menangkap cahaya dari lampu sorot pemoles kancing Pambudi yang belum dimatikan, sebelum akhirnya tenggelam dan mendarat lembut di atas kerikil akuarium berwarna pelangi.
+
+Pambudi terdiam. Otaknya, yang biasanya sibuk mengkategorikan jenis perforasi perangko atau teknik menjahit kancing terbaik, kini berputar secepat baling-baling helikopter yang lepas kendali. Butiran apa itu? Apakah Komet sakit? Apakah ia secara tidak sengaja menelan salah satu kancing cadangannya yang paling kecil (meskipun Pambudi yakin tidak ada yang hilang)? Ia menyipitkan mata. Butiran itu kecil, mungkin seukuran biji wijen, tapi kilauannya intens, seperti miniatur disko bola yang hanya bisa dinikmati oleh bakteri. Dengan hati-hati, menggunakan penjepit perangko kesayangannya (yang ujungnya dilapisi beludru), Pambudi mengambil butiran itu dari akuarium.
+
+Di bawah cahaya lampu, butiran itu berkilauan dengan spektrum warna yang aneh, sedikit kebiruan, sedikit kehijauan, dengan inti keemasan. Ini jelas bukan kancing. Ini juga tidak terlihat seperti penyakit ikan yang pernah ia baca di pamflet toko hewan peliharaan. Ini… ini terlihat mahal. Sangat mahal. Pikiran tentang "rejeki nomplok" mulai berdansa tango liar di benaknya, mengalahkan iramawaltz filateli yang biasanya mendominasi pikirannya.
+
+## Observasi Oportunistik dan Opini Optimal
+
+Kabar tentang sesuatu yang aneh terjadi di rumah Pambudi menyebar lebih cepat daripada diskon tengah malam di toko swalayan. Penyebabnya bukan Pambudi sendiri, yang berusaha keras menjaga penemuannya serahasia mungkin (ia bahkan mulai memberi makan Komet di balik tirai), melainkan Bu Retno, tetangga sebelah yang memiliki kemampuan pengamatan setajam elang dan daya imajinasi seluas samudra Pasifik yang sedang pasang.
+
+Bu Retno, seorang pensiunan guru tata boga yang kini mendedikasikan hidupnya untuk mengamati pergerakan tirai jendela tetangga dan menyusun teori konspirasi berdasarkan pola terbang burung gereja, melihat kilatan aneh dari jendela Pambudi pada malam hari. Kilatan itu tidak konsisten, kadang terang, kadang redup, dan berpindah-pindah. Tentu saja, itu adalah pantulan dari butiran misterius yang sedang diamati Pambudi di bawah lampu sorot pemoles kancingnya, tetapi bagi Bu Retno, itu adalah bukti tak terbantahkan.
+
+"Pasti komunikasi!" gumam Bu Retno pada kucingnya, Si Belang, yang hanya menatapnya dengan tatapan bosan khas makhluk yang sudah mendengar terlalu banyak teori aneh. "Dia pasti sedang berkomunikasi dengan… mereka! Makhluk dari konstelasi Orion yang menyamar sebagai penjual enciklopedi keliling! Aku lihat di acara 'Misteri Antargalaksi Murah Meriah' semalam!"
+
+Keesokan paginya, Bu Retno mencegat Pambudi di depan pintu saat ia hendak membuang sampah (yang isinya hanya bungkus makanan ikan dan sehelai kain mikrofiber usang).
+"Selamat pagi, Pak Pambudi," sapa Bu Retno dengan senyum manis yang menyembunyikan ribuan pertanyaan investigatif. "Tidur nyenyak semalam? Tidak ada gangguan… sinyal?"
+Pambudi, yang memang kurang tidur karena sibuk mengagumi butiran kedua yang dikeluarkan Komet, hanya mengangguk gugup. "Eh, nyenyak, Bu. Sangat… analog."
+"Analog?" alis Bu Retno terangkat. "Aneh sekali istilahnya. Biasanya orang bilang digital zaman sekarang. Kecuali… sinyalnya memang kuno? Mungkin dari peradaban yang lebih tua?"
+"Maksud saya… biasa saja, Bu. Tidak ada yang spesial," Pambudi mencoba mengelak, tangannya tanpa sadar meremas kantong plastik sampah.
+"Oh ya? Tapi saya lihat ada kilatan cahaya dari jendela Bapak semalam. Seperti… kode morse? Atau mungkin… pancaran energi kuantum termodulasi?" Bu Retno mencondongkan tubuhnya sedikit, matanya menyelidik. "Jangan-jangan, Bapak sedang terlibat proyek rahasia pemerintah? Atau… jangan tersinggung ya… sindikat pemalsu perangko internasional?"
+
+Pambudi tergagap. "Ti-tidak, Bu! Itu hanya… lampu belajar saya. Agak rusak, suka kedap-kedip." Ini adalah kebohongan terburuk yang pernah ia ciptakan, mengingat reputasinya sebagai pemelihara barang elektronik yang teliti.
+Bu Retno tersenyum penuh arti. "Lampu belajar, ya? Yang sinarnya bisa menembus tirai tebal dan memantul sampai ke pot bunga saya? Menarik sekali teknologi lampu belajar zaman sekarang."
+
+Sejak saat itu, Bu Retno semakin intens mengawasi Pambudi. Ia mulai mencatat jam berapa Pambudi keluar rumah, berapa lama ia di kamar mandi (berdasarkan suara air), dan jenis burung apa saja yang hinggap di atap rumahnya (mungkin drone mata-mata berbulu, pikirnya). Teori Bu Retno berkembang dari komunikasi alien menjadi operasi penyelundupan berlian mikro, lalu beralih ke dugaan bahwa Pambudi sebenarnya adalah agen tidur dari sebuah negara kecil di Eropa Timur yang terkenal dengan produksi keju dan spionase tingkat rendah. Semua perhatian ini berfungsi sebagai pengalih perhatian yang sempurna dari kebenaran yang jauh lebih absurd: sumber kekayaan potensial Pambudi adalah seekor ikan mas gembul.
+
+## Konsultasi Kekerabatan Koral dan Keahlian Kelistrikan
+
+Panik karena diawasi Bu Retno dan bingung dengan fenomena Komet yang kini rutin mengeluarkan satu atau dua butiran berkilauan setiap hari, Pambudi memutuskan ia butuh bantuan ahli. Bukan ahli permata, karena ia takut ketahuan. Bukan ahli konspirasi, karena ia sudah punya satu di sebelah rumah. Ia butuh ahli ikan. Setelah pencarian daring yang membingungkan (menghasilkan forum tentang "Apakah Ikan Bermimpi?" dan "Cara Mengajari Ikan Mas Bermain Catur"), ia menemukan nama Dr. Fiko Fishandro, seorang Ichthyologist dengan gelar Ph.D. dari universitas daring yang berbasis di sebuah pulau kecil yang terkenal karena ekspor nanas kalengan dan tingkat koneksi internet yang meragukan.
+
+Dr. Fishandro setuju untuk datang berkonsultasi, dengan biaya yang cukup mahal ditambah penggantian ongkos bensin untuk skuternya yang dimodifikasi agar bisa berjalan di atas air (meskipun ia datang lewat jalan darat biasa). Kedatangannya disambut Pambudi dengan penuh harap. Dr. Fishandro adalah pria kurus tinggi dengan kacamata tebal dan jas lab putih yang agak kekuningan, membawa tas kulit besar yang mengeluarkan bunyi mendengung pelan.
+
+"Ah, Tuan Pranoto," sapa Dr. Fishandro, menjabat tangan Pambudi dengan erat. "Kasus yang menarik, sangat menarik. Berdasarkan deskripsi samar Anda di telepon, saya menduga kita berhadapan dengan fenomena bio-luminesensi atipikal atau mungkin… sekresi kristal akibat ketidakseimbangan medan elektro-akuatik lokal."
+Pambudi hanya bisa mengangguk, tidak mengerti separuh dari kata-kata itu. Ia membawa Dr. Fishandro ke depan akuarium Komet.
+
+Dr. Fishandro mengamati Komet dengan saksama selama hampir lima belas menit, sesekali bergumam "Hmmm," "Menarik," dan "Polaritasnya terbalik?". Ia mengeluarkan berbagai alat aneh dari tasnya: sebuah garpu tala raksasa, sebuah alat pengukur kelembaban udara yang dimodifikasi dengan antena parabola kecil, dan sebuah stetoskop yang ujungnya terhubung ke mikrofon bawah air.
+"Apakah dia menunjukkan gejala lain?" tanya Dr. Fishandro, menempelkan stetoskop anehnya ke kaca akuarium. "Perubahan pola renang? Nafsu makan meningkat terhadap alga berwarna magenta? Atau mungkin… kemampuan menghasilkan listrik statis saat bulan purnama?"
+"Tidak, Dokter," jawab Pambudi. "Dia hanya… mengeluarkan ini." Pambudi menunjukkan salah satu butiran yang sudah ia kumpulkan dalam sebuah wadah film bekas.
+
+Dr. Fishandro mengambil butiran itu dengan pinset, mengamatinya di bawah kaca pembesar saku yang lensanya tampak tergores. "Luar biasa! Teksturnya halus, indeks refraksinya tidak konsisten. Ini mengingatkan saya pada kasus ikan pari listrik di hulu Sungai Amazon yang ginjalnya termutasi akibat paparan medan magnet dari endapan bijih besi langka, menyebabkan mereka mengekskresikan nodul silika bermuatan positif."
+"Tapi… Komet ini ikan mas biasa, Dokter. Dibeli di toko ikan hias di pasar," kata Pambudi lirih.
+"Ah, penampilan bisa menipu, Tuan Pranoto!" seru Dr. Fishandro. "Mungkin ada jalur air bawah tanah tersembunyi yang menghubungkan akuarium Anda dengan sistem sungai Amazon? Atau mungkin leluhur Komet pernah berlibur ke sana? Genetik itu rumit. Apakah Anda pernah mengukur tingkat radiasi latar di ruangan ini?"
+
+Pambudi menggeleng pasrah.
+"Saya sarankan kita lakukan beberapa tes," lanjut Dr. Fishandro, mengeluarkan formulir sepanjang lengan. "Pengukuran resistivitas air, analisis spektral cahaya ambient, pemetaan medan bio-elektrik Komet… dan mungkin kita perlu sampel jaringan insang. Apakah Komet keberatan diambil sedikit sampelnya?"
+Komet, seolah mengerti, meniupkan serangkaian gelembung yang jika diterjemahkan secara bebas mungkin berarti "Coba saja kalau berani."
+
+Pambudi menolak biopsi, tetapi setuju untuk membayar sejumlah besar uang untuk serangkaian tes non-invasif yang melibatkan Dr. Fishandro mengarahkan berbagai antena dan sensor ke arah akuarium selama satu jam, sambil sesekali mencatat sesuatu di buku catatannya dengan ekspresi serius. Hasilnya? Sebuah laporan setebal 20 halaman yang penuh dengan grafik rumit, persamaan yang tampak penting, dan kesimpulan bahwa "terdapat anomali tak terdefinisi yang signifikan secara statistik namun tidak konklusif secara kausal, kemungkinan berhubungan dengan fluktuasi medan geomagnetik lokal atau konsumsi plankton yang tidak terdokumentasi." Laporan itu juga menyarankan Pambudi untuk mengganti lampu ruang tamunya dengan jenis bohlam spektrum penuh dan memutar musik klasik (khususnya Vivaldi) untuk menenangkan medan bio-elektrik Komet. Tidak ada penjelasan sama sekali tentang butiran berkilauan itu.
+
+## Intervensi Institusional Inkonvensional
+
+Sementara Pambudi semakin frustrasi dengan Komet yang terus memproduksi 'permata' misterius dan penjelasan Dr. Fishandro yang semakin absurd (kunjungan kedua melibatkan teori tentang pengaruh lubang hitam mini), rumor yang disebarkan secara tidak sengaja oleh Bu Retno (yang kini yakin Pambudi adalah bagian dari kultus penyembah kancing antik) mulai menarik perhatian pihak yang lebih resmi. Bukan polisi, bukan badan intelijen, melainkan entitas yang jauh lebih membingungkan: Dinas Urusan Hal-Hal Tak Terduga, Sub-Bagian Fenomena Akuatik Skala Kecil yang Berpotensi Mengganggu Pola Cuaca Lokal (DUHTU-SBFASKKBPMPCL).
+
+Dua petugas DUHTU-SBFASKKBPMPCL muncul di depan pintu Pambudi pada suatu Kamis pagi. Mereka mengenakan seragam berwarna beige yang tidak pas di badan, membawa tas kerja identik yang tampak terlalu berat, dan memiliki ekspresi wajah yang menunjukkan kombinasi antara kebosanan birokratis dan kebingungan permanen. Petugas pertama, bernama Wawan Wibisono (berdasarkan name tag yang sedikit miring), berperawakan pendek gempal. Petugas kedua, Supriadi Susanto, tinggi kurus dan tampak seperti baru saja bangun tidur meskipun jam sudah menunjukkan pukul sepuluh pagi.
+
+"Selamat pagi, Bapak Pambudi Pranoto?" tanya Wawan dengan nada datar yang bisa membuat kopi paling pekat pun terasa hambar.
+"I-iya, saya," jawab Pambudi gugup.
+"Kami dari DUHTU-SBFASKKBPMPCL," lanjut Supriadi, menguap lebar tanpa ditutupi. "Ada laporan mengenai… aktivitas akuatik anomali di kediaman Anda."
+Pambudi merasa jantungnya turun ke perut. "Aktivitas… apa?"
+"Menurut laporan tidak resmi namun cukup persisten dari sumber yang dapat dipercaya namun cenderung hiperbolis," Wawan membaca dari map tebal, "Diduga terjadi fenomena sekresi material berkilauan non-standar dari spesimen *Carassius auratus auratus*."
+Pambudi menelan ludah. "Maksud Anda… Komet?"
+"Jika Komet adalah nama operasional untuk spesimen tersebut, maka ya," kata Supriadi, mengeluarkan formulir setebal buku telepon kota kecil. "Kami perlu melakukan verifikasi dan mengisi Formulir DUHTU-FA/SKK/BMPCL/007-Bis-Revisi 3. Mohon kerja samanya."
+
+Selama dua jam berikutnya, Pambudi terjebak dalam labirin birokrasi yang absurd. Ia harus menjawab pertanyaan-pertanyaan seperti: "Sejak kapan spesimen menunjukkan kecenderungan mengeluarkan materi tak teridentifikasi?", "Apakah frekuensi sekresi berkorelasi dengan fase bulan atau harga saham perusahaan pakan ikan?", "Apakah Anda pernah mengamati spesimen berkomunikasi telepati dengan peralatan rumah tangga?", dan "Mohon deskripsikan warna kilauan material dalam skala Pantone edisi terbatas 'Warna-Warna Yang Seharusnya Tidak Ada'".
+
+Wawan dan Supriadi mengukur akuarium dengan meteran kain, mengambil sampel air menggunakan sendok sup, dan mengamati Komet dengan tatapan yang sama seperti orang mengamati cat mengering. Mereka tampak lebih tertarik pada prosedur pengisian formulir daripada fenomena itu sendiri. Puncak keabsurdan terjadi ketika Wawan mengeluarkan sebuah alat aneh berbentuk seperti pengering rambut yang terhubung ke kalkulator saku.
+"Ini Detektor Potensi Gangguan Pola Cuaca Skala Mikro," jelas Wawan. "Standar operasional prosedur." Ia mengarahkan alat itu ke akuarium. Alat itu berbunyi 'bip' pelan.
+"Menarik," gumam Supriadi, mencatat di formulirnya. "Terdeteksi potensi gangguan sebesar 0.00001 skala Richter-Cuaca. Kemungkinan menyebabkan gerimis lokal di area seluas pot bunga selama 5 detik."
+
+Setelah formulir terisi penuh (dengan banyak kolom dikosongkan karena Pambudi tidak tahu jawaban warisan genetik Komet sampai tujuh generasi ke belakang), kedua petugas itu berpamitan.
+"Kami akan memproses laporan ini," kata Wawan. "Biasanya memakan waktu 6 sampai 8 bulan kerja, tergantung pada siklus migrasi burung camar dan ketersediaan tinta printer warna magenta di kantor pusat."
+"Jika ada perkembangan signifikan," tambah Supriadi sambil menguap lagi, "Seperti spesimen mulai meramal cuaca atau mengubah air menjadi jus jeruk, mohon segera laporkan menggunakan Formulir DUHTU-FA/SKK/BMPCL/008-Ter."
+Mereka pergi, meninggalkan Pambudi yang semakin bingung dan selembar salinan karbon Formulir 007-Bis-Revisi 3 yang tidak bisa ia mengerti.
+
+## Kilau Kebenaran dan Konsekuensi Kancing
+
+Beberapa minggu berlalu. Komet terus memproduksi butiran-butiran berkilauan. Pambudi mulai terbiasa dengan keanehan itu, menyimpannya dalam toples selai bekas yang semakin penuh. Teori Bu Retno kini melibatkan Pambudi sebagai pusat jaringan mata-mata antar-dimensi yang menggunakan ikan mas sebagai portal. Dr. Fishandro sesekali mengirim email berisi tautan ke artikel ilmiah tentang medan magnet udang dan saran untuk membungkus akuarium dengan aluminium foil (Pambudi mengabaikannya). DUHTU-SBFASKKBPMPCL tidak memberikan kabar apa pun.
+
+Suatu sore, saat Pambudi sedang melakukan ritual pemolesan kancing kemeja favoritnya – sebuah kemeja batik sutra dengan kancing dari batok kelapa yang dipernis tujuh lapis – ia tanpa sengaja menyenggol toples selai berisi butiran Komet. Toples itu jatuh, isinya tumpah berhamburan di atas meja kerja yang penuh perangko dan peralatan filateli.
+
+Saat Pambudi memunguti butiran-butiran itu dengan kesal, salah satu butiran jatuh tepat di sebelah kancing batok kelapa yang baru saja selesai ia poles hingga berkilau maksimal. Di bawah cahaya lampu sorot kecilnya, sesuatu yang aneh terjadi. Kilauan dari kancing yang dipoles sempurna itu tampak berinteraksi dengan kilauan butiran misterius tersebut. Keduanya memancarkan cahaya yang hampir identik, spektrum warna yang sama, intensitas yang serupa.
+
+Pambudi tertegun. Ia mengambil butiran lain, membandingkannya lagi dengan kancing. Sama. Ia mengambil kancing cadangan dari laci, yang belum dipoles. Kilauannya kusam, tidak seperti butiran Komet. Lalu ia teringat obsesinya pada kebersihan kancing, larutan pembersih rahasianya, kain mikrofibernya, lampu sorotnya.
+
+Sebuah gagasan gila, namun dalam konteks semua keanehan ini terasa sangat mungkin, mulai terbentuk di kepalanya. Mungkinkah...?
+
+Ia mengambil sebutir pelet makanan ikan Komet yang biasa. Warnanya coklat kusam. Dengan hati-hati, ia mengoleskan sedikit larutan pembersih kancing rahasianya pada pelet itu, lalu menggosoknya dengan kain mikrofiber di bawah lampu sorot. Perlahan, secara ajaib, pelet itu mulai berkilauan. Semakin digosok, semakin berkilau, hingga akhirnya memancarkan cahaya kebiruan-kehijauan dengan inti keemasan, persis seperti butiran yang dikeluarkan Komet.
+
+Pambudi terduduk lemas di kursinya. Jadi... selama ini... butiran itu bukanlah permata, bukan produk mutasi genetik, bukan alat komunikasi alien, bukan pula kristal akibat medan elektro-akuatik. Itu hanyalah pelet makanan ikan biasa yang entah bagaimana caranya, di dalam sistem pencernaan Komet yang mungkin sedikit unik, mengalami proses pemolesan alami yang mirip dengan ritual pemolesan kancingnya! Mungkin enzim tertentu? Atau gesekan dengan pasir halus di akuarium? Atau mungkin Komet diam-diam mengagumi kilau kancing Pambudi dan mencoba menirunya dari dalam? Logika internalnya absurd, tapi itulah satu-satunya penjelasan yang kini terasa pas.
+
+Rejeki nomplok itu ternyata hanya makanan ikan yang terlalu bersih. Semua kepanikan, kecurigaan Bu Retno, analisis Dr. Fishandro yang tidak nyambung, birokrasi DUHTU-SBFASKKBPMPCL... semuanya karena obsesinya pada kancing mengkilap secara tidak langsung 'menular' pada ikan masnya.
+
+Pambudi tertawa, tawa yang kering dan sedikit histeris. Ia melihat ke arah akuarium. Komet meniupkan gelembung, tampak acuh tak acuh.
+
+Namun, cerita belum berakhir di sana. Keesokan harinya, sebuah surat datang. Bukan dari DUHTU, tapi dari sebuah firma hukum bernama "Skrup, Mur & Baut: Spesialis Sengketa Hak Kekayaan Intelektual Partikel Kecil". Surat itu, dengan bahasa hukum yang sangat rumit, pada intinya menyatakan bahwa formula larutan pembersih Pambudi (yang detailnya entah bagaimana bocor – mungkin dari catatan Dr. Fishandro? Atau drone mata-mata Bu Retno?) secara tidak sengaja menciptakan "efek kilau nano-struktural" yang hak patennya dimiliki oleh sebuah perusahaan multinasional yang bergerak di bidang pelapisan anti-lengket untuk peralatan masak dan satelit mata-mata.
+
+Mereka tidak menuntut Pambudi. Sebaliknya, mereka menawarkan kontrak eksklusif untuk membeli semua "butiran berkilau hasil sekresi biologis" yang diproduksi Komet, dengan harga yang cukup untuk membeli pulau kecil (atau setidaknya pasokan makanan ikan seumur hidup). Mereka percaya butiran itu memiliki potensi sebagai komponen optik mikro revolusioner.
+
+Pambudi menatap surat itu, lalu ke arah Komet yang sedang mengunyah pelet makanan (yang kini tampak biasa saja), lalu ke arah kancing bajunya yang berkilau. Rejeki nomplok itu nyata, tapi bukan karena butirannya berharga seperti permata, melainkan karena proses absurd yang menghasilkannya secara tidak sengaja melanggar paten teknologi tinggi. Apakah ia harus menerima tawaran itu? Apa konsekuensinya bagi Komet? Dan bagaimana menjelaskan ini pada Bu Retno atau DUHTU? Akhir ceritanya menggantung, ambigu, seperti kilauan pelet ikan yang dipoles dengan larutan pembersih kancing.
+
+---
+**Illustration:** "An absurdly shiny goldfish (Ryukin type) named Komet inside a pristine aquarium, blowing questioning bubbles. Next to the aquarium, a flustered man, Pambudi, is accidentally comparing a tiny, sparkling fish pellet from a spilled jar with an equally sparkling button on his shirt under a bright spotlight. In the background, the silhouette of a nosy neighbor, Bu Retno, is peeking through the window with toy binoculars. The room is a chaotic mix of antique furniture, stacks of old magazines, and philatelic equipment. Style: Whimsical, slightly surreal, reminiscent of humorous book illustrations."

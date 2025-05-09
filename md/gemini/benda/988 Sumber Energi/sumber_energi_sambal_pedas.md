@@ -1,0 +1,114 @@
+# Saga Termodinamika Cabai Dari Tenggara
+
+Kota Megalopolis Tenggara sedang tidak baik-baik saja. Bukan karena serangan monster gurita dari selokan atau invasi turis yang salah membaca peta dan mengira alun-alun kota adalah pantai nudis—hal-hal semacam itu sudah dianggap sebagai gangguan Selasa pagi yang standar. Masalah kali ini lebih fundamental, lebih meresap, dan jauh lebih mengganggu rutinitas minum kopi pagi: krisis energi.
+
+Lampu-lampu kota berkedip seperti bintang yang sedang mengalami krisis paruh baya. Jadwal pemadaman bergilir diumumkan melalui selebaran yang dicetak dengan tinta simpatik yang mudah luntur jika terkena gerimis atau air mata frustrasi. Harga token listrik melambung lebih tinggi dari harapan seorang politisi menjelang pemilu. Situasi ini, seperti yang akan dikatakan oleh seorang filsuf jalanan yang baru saja kehilangan akses Wi-Fi gratisnya, sungguh menyebalkan secara kosmik.
+
+Di tengah keputusasaan kolektif inilah, secercah harapan—atau mungkin hanya pantulan aneh dari lampu neon laboratorium—muncul dari sosok Profesor Agastya Pijar. Profesor Pijar adalah tipe ilmuwan yang fotonya di buku tahunan mungkin diberi keterangan "Berpotensi Meledakkan Sesuatu, Tapi Dengan Niat Baik". Laboratoriumnya, yang terletak di lantai paling atas sebuah gedung apartemen yang dulunya megah tapi kini lebih mirip tumpukan bata yang lelah, adalah sebuah simfoni kekacauan terorganisir. Toples-toples berisi cabai aneka warna dan tingkat kepedasan berjejer di rak, berbagi tempat dengan osiloskop antik, tumpukan jurnal ilmiah yang belum disampul, dan sebuah bonsai kaktus yang tampak curiga.
+
+Penemuan terbarunya, yang ia yakini akan merevolusi peradaban atau setidaknya membuat tagihan listriknya sedikit lebih masuk akal, adalah Reaktor Sambal "Gelegar-Energi". Konsepnya sederhana sekaligus membingungkan: mengubah potensi energi laten yang terkandung dalam tingkat kepedasan ekstrem menjadi listrik yang bisa digunakan. Bagaimana persisnya? Profesor Pijar akan menjelaskan dengan antusiasme meluap-luap tentang "resonansi kuantum kapsaisinoid", "medan energi berbasis penderitaan lidah", dan "efisiensi termal skala Scoville", yang semuanya terdengar sangat ilmiah jika Anda tidak terlalu memikirkannya.
+
+"Intinya," Profesor Pijar pernah menjelaskan kepada seekor cicak yang kebetulan lewat di dinding labnya (karena tidak ada orang lain yang mau mendengarkan cukup lama), "adalah menangkap *getaran* fundamental dari rasa pedas itu sendiri! Bukan panasnya, bukan kimianya secara langsung, tapi... *aura* pedasnya! Seperti musik, tapi yang membuat Anda ingin minum satu galon susu!" Cicak itu hanya berkedip, mungkin merenungkan implikasi filosofisnya, atau mungkin hanya mencari nyamuk.
+
+Di salah satu sudut lab, di atas tumpukan buku tentang "Aerodinamika Lontong" dan "Teori String untuk Pemula yang Bingung", tergeletak sebuah termos antik berwarna jingga mencolok. Itu tampak tidak pada tempatnya di antara peralatan canggih (atau setidaknya tampak canggih) lainnya. Jika ditanya, Profesor Pijar hanya akan melambai samar, "Oh, itu? Sekadar... penstabil frekuensi pedas. Warisan nenek buyut. Beliau dulu suka sekali rujak cingur super pedas." Tidak ada yang pernah bertanya lebih lanjut, sebagian besar karena perhatian mereka biasanya teralih oleh bau menyengat dari prototipe sambal terbaru Profesor.
+
+## Operator Berlidah Baja dan Formulir Tiga Rangkap
+
+Masalah terbesar Profesor Pijar bukanlah pada teorinya yang, jujur saja, agak goyah di beberapa bagian fundamental fisika. Masalahnya adalah menemukan seseorang yang bersedia—dan mampu—secara rutin mengonsumsi cabai varietas "Petir Menggelegar" hasil rekayasa genetiknya, yang konon memiliki tingkat kepedasan yang bisa membuat naga api mempertimbangkan karier sebagai akuntan. Cabai ini adalah bahan bakar utama Reaktor Gelegar-Energi.
+
+Setelah serangkaian audisi yang membawa malapetaka—termasuk seorang binaragawan yang pingsan setelah mencium aroma cabai dari jarak lima meter dan seorang yogi yang mencoba bermeditasi melewati rasa pedas tapi malah berakhir melakukan pose "Anjing Menjilat Es Batu dengan Panik"—Profesor Pijar hampir putus asa. Iklan lowongan kerjanya ("Dicari: Operator Reaktor Sambal, Toleransi Pedas Ekstrem adalah Keharusan, Asuransi Gigi dan Lidah Disediakan") hanya menarik perhatian orang-orang iseng dan beberapa agen penagih utang yang salah alamat.
+
+Harapan datang dalam bentuk yang paling tidak terduga: Bambang "Si Lidah Baja" Prakoso. Bambang adalah legenda lokal di sirkuit lomba makan sambal. Namanya dibisikkan dengan penuh hormat di warung-warung penyetan dan kedai mi ayam pinggir jalan. Dia pernah dikabarkan menghabiskan semangkuk penuh sambal yang terbuat dari cabai yang hanya tumbuh di kawah gunung berapi aktif tanpa mengedipkan mata, meskipun beberapa saksi mata mengklaim melihat sedikit asap keluar dari telinganya.
+
+Pertemuan mereka bersejarah, setidaknya dalam skala mikro. Profesor Pijar menyajikan sesendok teh sambal Petir Menggelegar. Bambang menelannya dengan tenang, mengunyah perlahan seolah sedang menikmati permen mint. Setelah keheningan yang menegangkan selama sepuluh detik, Bambang hanya berkomentar, "Hmm, sedikit kurang terasi, Prof. Tapi not pedasnya cukup... *mezzo-forte*."
+
+Profesor Pijar hampir menangis terharu. "Anda diterima!" serunya, sambil buru-buru menyodorkan kontrak kerja yang ditulis di belakang nota pembelian bahan kimia.
+
+Dengan operator yang tepat, Reaktor Gelegar-Energi siap untuk didemonstrasikan kepada dunia, atau setidaknya kepada perwakilan dari Departemen Energi Alternatif dan Kuliner Eksotis (DEAKE), sebuah badan pemerintah yang baru dibentuk sebagai respons panik terhadap krisis energi dan surplus koki selebriti yang menganggur.
+
+Perwakilan DEAKE adalah Ibu Ratna Kusuma. Ibu Ratna adalah perwujudan birokrasi yang berjalan dan berbicara. Dia selalu membawa tas kerja yang menggembung berisi formulir tiga rangkap untuk setiap kemungkinan skenario, termasuk "Formulir Permohonan Izin Bersin di Fasilitas Eksperimental" (Formulir DEAKE-B/SNZ-007). Pakaiannya selalu rapi jali, senyumnya kaku dan dipaksakan, dan dia memiliki aura seseorang yang diam-diam percaya bahwa inovasi adalah kata lain untuk "potensi masalah administrasi". Rumor mengatakan dia alergi terhadap paprika dan menganggap lada hitam sebagai puncak petualangan kuliner.
+
+Demonstrasi dimulai. Reaktor Gelegar-Energi, sebuah konstruksi rumit dari tabung kaca, kumparan tembaga, dan apa yang tampak seperti bagian-bagian dari mesin cuci tua, berdengung pelan. Di pusatnya, terdapat sebuah wadah kecil tempat sampel sambal akan ditempatkan.
+
+"Baiklah, Bambang, silakan," kata Profesor Pijar dengan nada seorang konduktor orkestra yang akan memulai simfoni mahakaryanya.
+
+Bambang, dengan ekspresi serius seorang profesional, mengambil sendok perak kecil yang disediakan khusus. Dia mencelupkannya ke dalam toples berisi sambal Petir Menggelegar, mengambil seukuran ujung jari kelingking. Dia memasukkannya ke mulut.
+
+Untuk sesaat, tidak terjadi apa-apa. Ibu Ratna mulai mengetuk-ngetukkan pulpennya ke formulir "Laporan Kegagalan Demonstrasi Awal" (Formulir DEAKE-F/DEMO-FAIL-001).
+
+Lalu, mata Bambang sedikit melebar. Keringat mulai membasahi pelipisnya. Reaktor Gelegar-Energi mulai bergetar. Lampu-lampu indikatornya menyala dari hijau redup menjadi kuning terang, lalu merah menyala. Dengungan reaktor meningkat menjadi raungan rendah. Di luar jendela, lampu-lampu jalan di seluruh blok yang tadinya padam tiba-tiba menyala terang benderang, bahkan lebih terang dari biasanya. Seekor kucing di atap seberang yang sedang tidur siang terlonjak kaget.
+
+"Berhasil!" pekik Profesor Pijar.
+
+Ibu Ratna menurunkan formulirnya, tampak terkejut sejenak, sebelum dengan cepat menguasai diri. "Sangat... menarik, Profesor," katanya dengan nada datar. "Sekarang, mengenai prosedur keselamatan. Apakah Anda sudah mengisi Formulir Analisis Risiko Kepedasan Tak Terkendali (Formulir DEAKE-R/HOT-RISK-042)? Dan bagaimana dengan Protokol Pembuangan Limbah Kapsaisinoid Sisa (Formulir DEAKE-W/CAP-DISP-11B)? Saya perlu setidaknya tiga salinan bermaterai."
+
+Profesor Pijar hanya menatapnya kosong, antusiasmenya mengempis seperti balon yang tertusuk jarum birokrasi. Bambang, sementara itu, diam-diam mengeluarkan sebotol kecil susu UHT dari sakunya dan meneguknya perlahan. Pekerjaan ini mungkin akan lebih rumit dari yang dia bayangkan.
+
+## Fluktuasi Energi dan Robot Filosofis
+
+Operasi skala kecil Reaktor Gelegar-Energi dimulai beberapa minggu kemudian, setelah Profesor Pijar berhasil (dengan bantuan beberapa mahasiswa magang yang dibayar dengan janji makan siang gratis seumur hidup) mengisi tumpukan formulir yang tingginya hampir menyamai tumpukan jurnal ilmiahnya. Reaktor tersebut kini secara resmi memasok listrik untuk satu blok apartemen tempat laboratorium Profesor berada, sebuah pencapaian yang dirayakan dengan pemotongan pita yang agak canggung oleh Ibu Ratna (menggunakan gunting steril yang dibawanya sendiri) dan konsumsi beberapa keripik singkong oleh Bambang (yang tingkat kepedasannya kini dianggap "nada dasar C").
+
+Namun, seperti halnya teknologi revolusioner yang diciptakan di laboratorium yang berantakan oleh seorang profesor pelupa, masalah mulai bermunculan. Pasokan listrik ternyata tidak stabil. Kadang-kadang lampu menyala begitu terang hingga membuat orang merasa seperti sedang diinterogasi malaikat, di lain waktu meredup hingga hanya cukup untuk melihat garis besar furnitur dan bertanya-tanya mengapa Anda meletakkan vas bunga di tengah jalan. Profesor Pijar menyebutnya "fluktuasi harmonik pedas", sebuah istilah yang tidak menenangkan siapa pun, terutama Ibu Ratna yang mulai menyusun draf "Formulir Keluhan Varians Voltase Akibat Kuliner" (Formulir DEAKE-C/VOLT-FOOD-99).
+
+Masalah lain datang dari Robot Pembersih "Usus Bersih 3000". Robot ini, yang didesain khusus untuk membersihkan residu sambal Petir Menggelegar dari ruang reaktor menggunakan semprotan larutan susu dan soda kue bertekanan tinggi, mulai menunjukkan perilaku aneh. Suatu hari, ia ditemukan sedang mencoba menyiram bonsai kaktus Profesor Pijar dengan saus tomat. Di hari lain, ia berhenti di tengah koridor dan mulai mengeluarkan serangkaian bunyi bip dan derit yang, ketika diterjemahkan oleh komputer laboratorium (setelah pembaruan perangkat lunak darurat), berbunyi: "Apa makna dari sisa sambal? Apakah kita semua hanyalah residu dalam reaktor kosmik eksis... Maksud saya, kehidupan?" Profesor Pijar menyalahkan paparan jangka panjang terhadap "uap kepedasan filosofis", sementara Bambang curiga robot itu hanya butuh di-reset.
+
+Bambang sendiri mulai mengalami efek samping yang menarik. Dia melaporkan bahwa dia mulai bisa "mendengar" warna dan "mencicipi" suara musik. Suatu kali, setelah mengonsumsi batch sambal yang sedikit lebih kuat dari biasanya, dia bersin dan mengeluarkan percikan api kecil yang hampir membakar tirai jendela laboratorium (untungnya, tirai itu terbuat dari bahan tahan api sisa proyek sebelumnya tentang pakaian antariksa berbahan asbes). Yang paling aneh, aksen bicaranya mulai berubah-ubah tergantung pada tingkat kepedasan sambal yang baru saja dikonsumsinya. Sedikit pedas membuatnya terdengar seperti bangsawan Jawa keraton, sementara tingkat kepedasan tinggi membuatnya berbicara dengan logat bajak laut Skandinavia. Ini membuat percakapan dengannya menjadi pengalaman yang agak membingungkan.
+
+Sementara itu, Ibu Ratna terus menjadi sumber tekanan birokrasi. Kunjungan mingguannya selalu ditandai dengan kedatangan formulir-formulir baru: "Formulir Audit Tingkat Kebisingan Dengungan Reaktor", "Formulir Pernyataan Bebas Alergi Susu untuk Personil Terpapar", "Formulir Laporan Insiden Percikan Api dari Operator". Setiap formulir tampak lebih absurd dari sebelumnya, seolah-olah DEAKE sedang mencoba memenangkan kompetisi Kafkaesque tingkat nasional.
+
+Perhatian publik dan media (yang awalnya skeptis) mulai terfokus pada Reaktor Gelegar-Energi. Mereka lebih tertarik pada aspek sensasionalnya—manusia super pedas, robot filosofis, potensi ledakan dahsyat—daripada implikasi energinya. Sebuah tabloid bahkan menerbitkan artikel dengan judul bombastis: "LIDAH BAJA PENYELAMAT KOTA ATAU BOM WAKTU BERBUMBU?" Ini, tentu saja, semakin membuat Ibu Ratna cemas dan menghasilkan lebih banyak formulir.
+
+Di tengah semua kekacauan ini, termos antik berwarna jingga milik Profesor Pijar tetap berada di raknya, mengumpulkan debu, tampak seperti peninggalan masa lalu yang tidak relevan di tengah hiruk-pikuk teknologi energi baru. Tidak ada yang memperhatikannya. Semua orang terlalu sibuk mengkhawatirkan fluktuasi energi, robot yang merenung, bersin api Bambang, dan tumpukan formulir Ibu Ratna yang terus meninggi. Fokus semua orang tertuju pada bahaya yang tampak jelas: kepedasan sambal itu sendiri.
+
+## Festival Durian dan Sambal Supernova
+
+Situasi energi di Megalopolis Tenggara mencapai titik kritis baru ketika pemerintah kota, dalam upaya putus asa untuk meningkatkan moral warga (dan mungkin mengalihkan perhatian dari masalah listrik), memutuskan untuk menyelenggarakan "Festival Durian Runtuh Sedunia". Acara ini menjanjikan parade durian raksasa, lomba makan durian tercepat, dan atraksi utama: air mancur durian setinggi sepuluh meter. Tentu saja, acara kolosal seperti ini membutuhkan daya listrik yang sangat besar, jauh melampaui kapasitas pasokan kota yang sudah terengah-engah.
+
+Semua mata kini tertuju pada Profesor Pijar dan Reaktor Gelegar-Energinya. DEAKE, di bawah tekanan dari balai kota (dan kemungkinan lobi kuat dari asosiasi pedagang durian), memberikan ultimatum: tingkatkan output reaktor secara signifikan, atau proyek ini akan ditinjau ulang (baca: dihentikan dan diganti dengan solusi yang lebih membosankan tapi lebih mudah diadministrasikan, seperti hamster raksasa yang berlari di roda).
+
+Profesor Pijar, terpojok dan sedikit panik, memutuskan untuk mengambil langkah drastis. Dia menghabiskan tiga hari tiga malam di laboratorium, hanya ditemani oleh Usus Bersih 3000 (yang kini sedang dalam fase mempertanyakan sifat roda gigi) dan aroma cabai yang semakin pekat. Hasilnya adalah sebuah batch sambal baru yang dia sebut "Petir Menggelegar Supernova". Warnanya bukan lagi merah menyala, melainkan hitam legam dengan kilauan aneh yang tampak menyerap cahaya di sekitarnya. Baunya saja sudah cukup membuat bulu kuduk berdiri dan hidung terasa seperti baru saja menghirup debu bintang.
+
+"Ini dia, Bambang," kata Profesor Pijar, menyodorkan toples kecil berisi zat hitam mengerikan itu. Nada suaranya terdengar campuran antara bangga dan khawatir. "Satu sendok teh ini seharusnya cukup untuk menerangi seluruh festival, bahkan mungkin stadion sepak bola tetangga."
+
+Bambang menatap sambal Supernova itu dengan ekspresi yang belum pernah terlihat sebelumnya di wajahnya: keraguan. Lidahnya mungkin terbuat dari baja, tapi instingnya mengatakan bahwa benda ini berada di level yang berbeda. Dia bisa merasakan "nada" kepedasannya dari jarak satu meter—sebuah raungan disonan yang mengancam merobek struktur realitas itu sendiri. "Prof," katanya pelan, aksennya kali ini terdengar seperti filsuf Yunani kuno yang baru saja melihat Medusa, "Anda yakin ini aman?"
+
+"Tentu saja... mungkin," jawab Profesor Pijar, menghindari tatapan Bambang. "Ilmu pengetahuan membutuhkan pengorbanan! Pikirkan tentang air mancur durian!"
+
+Saat genting itu, ketika Bambang sedang menimbang antara loyalitas pada sains (dan air mancur durian) dan kelangsungan hidup selaput lendirnya, terjadi serangkaian peristiwa tak terduga dalam suksesi yang cepat. Pertama, Usus Bersih 3000, dalam upaya eksistensialnya untuk memahami konsep "lengket", secara tidak sengaja menabrak meja kerja Profesor Pijar dan menumpahkan sekaleng *selai kacang* (bahan yang sangat dihindari Profesor karena alergi parahnya) ke panel kontrol sekunder reaktor. Panel itu mulai mengeluarkan percikan api berwarna ungu dan bau kacang panggang yang aneh.
+
+Kedua, tepat pada saat itu, terjadi pemadaman listrik total di seluruh kota—bukan karena fluktuasi reaktor, tapi karena seekor tupai yang sangat sial (atau sangat berdedikasi pada sabotase) memutuskan untuk mengunyah kabel utama di gardu induk pusat. Ini menyebabkan sistem pendingin darurat reaktor (yang ironisnya ditenagai oleh susu UHT yang dipompa oleh generator kecil) mati mendadak. Reaktor Gelegar-Energi mulai bergetar hebat, lampu-lampunya berkedip merah panik, dan mengeluarkan suara melengking seperti seribu teko teh yang mencapai titik didih secara bersamaan.
+
+"Gawat!" seru Profesor Pijar, wajahnya pucat pasi. "Tanpa pendinginan dan dengan kontaminasi selai kacang... reaktor akan overload! Kita butuh energi Supernova itu sekarang, Bambang!"
+
+Bambang mengangkat sendok, matanya terpejam, siap melakukan tugasnya. Tapi Profesor Pijar tiba-tiba berteriak, "Tunggu!" Matanya tertuju pada sudut laboratorium, pada termos antik berwarna jingga yang berdebu di rak. Sebuah ingatan, sebuah pemahaman yang terkubur di bawah tumpukan teori kuantum dan resep sambal, muncul ke permukaan.
+
+"Bukan sambalnya!" pekiknya, berlari ke arah termos itu. "Ini dia kuncinya!"
+
+## Kebenaran yang Mengecewakan (dan Sedikit Lengket)
+
+Profesor Pijar meraih termos jingga itu. Debu beterbangan saat dia memutarnya di tangannya. "Ini bukan sekadar termos! Nenek buyutku bukan hanya penggemar rujak cingur, beliau juga seorang... yah, sebut saja fisikawan psikis amatir! Ini bukan penstabil frekuensi pedas, ini adalah... *Pengukur Resonansi Emosi Kolektif*!"
+
+Bambang dan Usus Bersih 3000 (yang kini berhenti merenung dan hanya mengeluarkan bunyi bip bingung) menatap Profesor Pijar seolah dia baru saja mengumumkan bahwa bulan terbuat dari keju edam.
+
+"Selama ini kita salah!" lanjut Profesor Pijar dengan napas terengah-engah, sambil membersihkan debu dari sebuah tombol tersembunyi di dasar termos. "Energi ini... bukan dari cabai! Sambal Petir Menggelegar hanyalah katalis, fokus! Seperti antena! Energi sebenarnya berasal dari... kekesalan! Frustrasi! Kemarahan kolektif warga Megalopolis Tenggara terhadap pemadaman listrik!"
+
+Dia menekan tombol tersembunyi itu. Termos jingga itu mulai bersenandung pelan dan memancarkan cahaya oranye lembut. Profesor Pijar mengarahkannya ke Reaktor Gelegar-Energi yang bergetar hebat. "Reaktor ini secara tidak sengaja menyerap emosi negatif warga dan mengubahnya menjadi listrik! Semakin kesal orang-orang karena lampu mati, semakin banyak energi yang dihasilkan! Ironis, bukan?"
+
+Getaran reaktor mulai mereda. Lampu-lampu peringatan kembali ke kuning, lalu hijau. Suara melengkingnya berubah menjadi dengungan stabil. Krisis tampaknya telah dihindari, bukan oleh kepedasan Supernova, tapi oleh sebuah termos antik dan pengakuan bahwa sumber energi terbarukan terbesar adalah kemarahan manusia.
+
+Tepat pada saat itu, listrik kota kembali menyala (tupai sial itu rupanya telah disingkirkan dari gardu induk). Lampu laboratorium menyala terang, menerangi wajah-wajah yang tercengang.
+
+Ibu Ratna Kusuma, yang baru saja tiba untuk memeriksa persiapan peningkatan daya (dan membawa setumpuk formulir baru terkait "Prosedur Evakuasi Darurat Akibat Supernova"), berdiri terpaku di ambang pintu. Dia telah mendengar seluruh penjelasan Profesor Pijar. Wajahnya pucat pasi. Implikasi birokrasi dari penemuan ini begitu mengerikan—bagaimana cara mengukur "Tingkat Kekesalan Warga"? Apakah perlu ada "Indeks Kemarahan Harian"? Formulir apa yang harus dibuat untuk ini?—sehingga otaknya yang terbiasa dengan keteraturan dan prosedur mengalami korsleting. Dia terjatuh pingsan di tempat, tumpukan formulirnya berhamburan di sekelilingnya seperti confetti birokratis.
+
+Kota Megalopolis Tenggara akhirnya mendapatkan pasokan listrik yang stabil, meskipun tidak ada yang tahu persis mengapa (kecuali segelintir orang di laboratorium yang kini menatap termos jingga dengan campuran rasa kagum dan ngeri). Festival Durian Runtuh Sedunia berjalan lancar, lengkap dengan air mancur durian yang spektakuler (dan baunya menyebar hingga ke kota tetangga).
+
+DEAKE, setelah Ibu Ratna sadar (dan diberikan cuti panjang untuk "pemulihan administratif"), mulai bergulat dengan konsep baru ini. Mereka membentuk sub-komite khusus untuk merancang "Formulir Survei Kepuasan Energi dan Tingkat Iritasi Warga" (Formulir DEAKE-S/MOOD-NRG-001) dan secara diam-diam mempertimbangkan untuk sengaja menciptakan ketidaknyamanan-ketidaknyamanan kecil di seluruh kota—seperti memindahkan halte bus lima meter tanpa pemberitahuan atau mengganti nada tunggu telepon layanan publik dengan lagu yang sangat menyebalkan—untuk menjaga pasokan energi tetap stabil.
+
+Profesor Agastya Pijar kembali ke laboratoriumnya, kini merenungkan potensi energi dari sumber emosi lain. "Bagaimana kalau energi dari rasa canggung saat bertemu mantan?" gumamnya pada Usus Bersih 3000, yang hanya menjawab dengan bunyi bip yang terdengar skeptis. Sambal Petir Menggelegar dan varian Supernova-nya kini hanya menjadi pajangan, pengingat akan kesalahpahaman ilmiah yang hampir membakar lidah operatornya.
+
+Bambang "Si Lidah Baja" Prakoso, setelah mengalami krisis identitas singkat ("Jadi selama ini aku bukan pahlawan energi, hanya... termometer emosi?"), memutuskan untuk memanfaatkan pengalamannya. Dia membuka sebuah warung makan kecil di sudut jalan, yang dengan cepat menjadi populer, bernama "Warung Fluktuasi Energi Bambang". Menu andalannya: Nasi Goreng Kejengkelan (pedasnya disesuaikan dengan tingkat kemacetan lalu lintas hari itu) dan Es Teh Legowo (sangat manis dan menenangkan).
+
+Dan termos antik berwarna jingga itu? Ia kembali diletakkan di rak di laboratorium Profesor Pijar, di antara tumpukan buku dan toples cabai yang kini tak terpakai. Kadang-kadang, jika Anda memperhatikannya dengan saksama, terutama saat jam sibuk atau ketika ada berita politik yang sangat menjengkelkan di TV, termos itu tampak berdenyut dengan cahaya oranye yang sangat, sangat redup.
+
+---
+**Illustration:** "An absurdly complex contraption labeled 'Gelegar-Energi Reactor' made of glass tubes, copper coils, and old washing machine parts, glowing brightly. In front of it, a man with a steely gaze (Bambang) is sweating profusely after eating a tiny spoonful of black goo from a jar labeled 'Supernova'. A frantic, glasses-wearing professor (Profesor Pijar) is holding up a dusty, glowing orange antique thermos towards the reactor. A stiff-looking bureaucrat woman (Ibu Ratna) has fainted dramatically nearby, surrounded by scattered official forms. In the corner, a cleaning robot ('Usus Bersih 3000') is philosophically contemplating a mop. Outside the window, city lights are blazing brightly, including a ridiculous ten-meter tall durian fountain at a festival. Style: whimsical, detailed, slightly retro-futuristic cartoon."

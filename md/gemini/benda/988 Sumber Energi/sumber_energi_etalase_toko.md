@@ -1,0 +1,80 @@
+# Kejutan Kilowatt Kaca Jendela
+
+Pak Lumut memandang etalase tokonya, "Serba Ada Tapi Jarang Laku", dengan kerutan di dahi yang lebih mirip peta topografi lembah yang rumit daripada sekadar ekspresi berpikir. Toko itu sendiri adalah sebuah anomali arsitektur di tengah deretan butik mengkilap dan kafe trendi; sebuah bangunan tua yang catnya mengelupas dengan gaya yang lebih mirip penyakit kulit kronis daripada pesona vintage. Etalasenya, saat ini, adalah kanvas bagi visi terbaru Pak Lumut, yang diilhami oleh halaman 73 buku "Feng Shui Harmonis untuk Dompet Tipis" yang ia temukan terselip di antara tumpukan majalah gosip kadaluwarsa.
+
+Buku itu menyarankan penempatan objek dengan "energi stagnan" untuk "mengaktifkan chi keberuntungan finansial yang tertidur". Pak Lumut, yang interpretasinya terhadap konsep abstrak seringkali seakurat lemparan batu bata oleh bayi, memutuskan bahwa barang-barang paling tidak laku di tokonya pastilah memiliki energi paling stagnan. Maka, etalase itu kini dihuni oleh trio artefak kesedihan komersial: sebuah patung kucing maneki-neko emas yang lengannya macet di posisi setengah melambai (lebih mirip sedang menahan sakit gigi), bola salju yang isinya bukan miniatur Menara Eiffel melainkan replika detail pabrik pengolahan limbah lokal (lengkap dengan asap mini yang membeku), dan sebuah jam dinding berbentuk nanas yang jarumnya selalu menunjuk pukul 3:17, terlepas dari waktu sebenarnya atau ketersediaan baterai. Ada juga beberapa barang lain—sepasang sandal jepit beda ukuran, kaleng biskuit kosong bergambar keluarga kerajaan yang tidak dikenal, dan sebuah topi fedora yang sepertinya pernah dipakai oleh seseorang yang sangat berkeringat—tapi trio utama itulah yang dianggap Pak Lumut sebagai pilar strategi feng shui-nya.
+
+Ia juga sengaja membiarkan kaca etalase sedikit kotor. Bukan karena malas, tentu saja tidak. Buku itu, di catatan kaki yang ditulis tangan dengan tinta ungu pudar, menyebutkan bahwa "lapisan debu tipis dapat membiaskan energi negatif menjadi peluang positif, terutama jika debunya berasal dari area dengan lalu lintas pejalan kaki tinggi dan tingkat kekecewaan rata-rata di atas 6.8 Skala Richter Emosional". Pak Lumut tidak yakin apa itu Skala Richter Emosional, tapi ia yakin debu di depan tokonya memenuhi syarat.
+
+"Nah," gumam Pak Lumut pada patung kucing macet itu, "Sekarang tinggal menunggu chi keberuntungan finansial itu bangun. Mungkin dia butuh alarm?" Ia mengetuk-ngetuk kaca berdebu itu, menghasilkan suara tumpul yang menyedihkan. Di sebelahnya, dari arah toko es krim "Lumer di Lidah, Berat di Pinggang", terdengar suara dengungan monoton yang konstan. Mesin es krim rasa durian alpukat mereka sudah rusak selama tiga minggu, menghasilkan getaran frekuensi rendah yang membuat gigi Pak Lumut kadang-kadang terasa longgar.
+
+Apa yang Pak Lumut tidak tahu adalah bahwa kombinasi absurd dari kaca berdebu, patung kucing macet pada sudut presisi 37.4 derajat menghadap barat daya, pantulan sinar matahari sore yang spesifik pada hari Selasa ketiga setiap bulan, getaran 22 Hz dari mesin es krim rusak, dan tingkat kekecewaan kumulatif pejalan kaki yang melintas saat melihat etalase tersebut, secara tidak sengaja telah menciptakan fenomena fisika kuantum lokal yang belum pernah tercatat dalam sejarah peradaban (atau setidaknya, dalam jurnal ilmiah yang dibaca orang). Fenomena ini, yang nantinya secara anumerta akan dinamai "Resonansi Kecewa Estetis Lumut-Gultom" oleh seorang fisikawan teoretis yang sedang bosan, mulai menghasilkan energi listrik bersih dalam jumlah yang menggelikan.
+
+## Investigasi Berformulir Rangkap Tujuh
+
+Seminggu kemudian, anomali mulai terdeteksi. Tagihan listrik di seluruh blok pertokoan Jalan Melati Nomor Sekian turun drastis. Bukan sekadar turun; beberapa meteran listrik mulai berputar mundur seolah-olah waktu memutuskan untuk melakukan jogging ke belakang khusus untuk urusan kilowatt. Lampu-lampu jalan di sekitar toko Pak Lumut bersinar lebih terang dari biasanya, membuat para pekerja shift malam merasa seperti sedang berjalan di bawah lampu sorot interogasi kosmik. Sinyal Wi-Fi di area itu menjadi luar biasa cepat, memungkinkan para remaja mengunduh seluruh musim serial drama Korea dalam waktu yang dibutuhkan untuk mengedipkan mata.
+
+Keluhan resmi pertama datang bukan dari warga yang senang karena tagihan listrik turun, tetapi dari perusahaan energi konvensional, "Kilau Kilat Korporat" (KKK). Mereka melihat penurunan konsumsi yang drastis sebagai ancaman eksistensial terhadap bonus akhir tahun para eksekutifnya. Laporan mereka, yang tebalnya menyaingi ensiklopedia jamur langka, mendarat di meja Ratih Rembulan, Inspektur Lapangan Senior dari "Dinas Pengawasan Fluktuasi Energi Tak Lazim" (DPFETL).
+
+DPFETL adalah lembaga pemerintah yang keberadaannya sering dipertanyakan, bahkan oleh pegawainya sendiri. Didirikan setelah insiden "Kentang Goreng Bercahaya Nasional 1987" yang misterius, tugas utama mereka adalah menyelidiki fenomena energi yang tidak bisa dijelaskan oleh fisika standar, hukum termodinamika, atau akal sehat. Ratih Rembulan adalah perwujudan birokrasi yang paling murni: rambut disanggul ketat, kacamata berbingkai tegas bertengger di hidung, dan selalu membawa map berisi formulir rangkap tujuh untuk setiap kemungkinan situasi, mulai dari "Invasi Alien Skala Kecil" hingga "Gangguan Poltergeist pada Mesin Fotokopi". Kelemahannya hanya dua: alergi akut terhadap apa yang ia sebut "debu metaforis" (alasan yang tidak jelas atau dibuat-buat), dan fakta bahwa formulirnya selalu, entah bagaimana, kurang satu lembar salinan karbon.
+
+Ratih tiba di depan toko Pak Lumut dengan tatapan penuh kecurigaan. Auranya begitu kaku hingga burung-burung dara yang biasanya berkumpul di depan toko memilih untuk bermigrasi sementara ke kecamatan sebelah. Ia memandang etalase itu dengan ekspresi seseorang yang baru saja disuguhi roti lapis berisi kaus kaki bekas.
+
+"Permisi," kata Ratih dengan nada datar yang bisa membekukan lahar. "Saya Ratih Rembulan dari DPFETL. Kami menerima laporan adanya fluktuasi energi anomali di area ini, yang berpusat di properti Anda."
+
+Pak Lumut, yang sedang asyik membandingkan dua katalog perangko antik palsu yang identik, mendongak dengan bingung. "Energi? Oh, maksud Anda chi feng shui itu? Sudah mulai bekerja ya? Luar biasa! Buku itu memang tidak bohong. Apakah sudah ada peningkatan penjualan? Saya belum cek laci kasir."
+
+Ratih menghela napas panjang, suara yang terdengar seperti udara keluar dari balon yang sangat tua dan lelah. "Bukan, Pak. Maksud saya energi listrik. Kilowatt-jam. Voltase. Meteran yang berputar mundur." Ia mengeluarkan formulir "Penyelidikan Sumber Energi Non-Konvensional Skala Lokal - Formulir A1-Gamma". "Menurut data kami, properti ini memancarkan... atau lebih tepatnya, *menyebabkan* surplus energi yang signifikan. Apakah Anda melakukan eksperimen fusi dingin di ruang belakang? Atau mungkin memelihara belut listrik raksasa?"
+
+"Belut listrik?" Pak Lumut mengerutkan dahi. "Saya lebih suka ikan mas koki. Lebih menenangkan. Dan tidak perlu formulir rangkap tujuh kalau mau memberi makan." Ia menunjuk formulir Ratih.
+
+Ratih merasakan pembuluh darah di pelipisnya berdenyut. "Pak, ini serius. Surplus energi sebesar ini bisa mengganggu kestabilan jaringan. Kami perlu melakukan inspeksi."
+
+"Inspeksi?" Pak Lumut tampak cemas. "Apakah ada hubungannya dengan katalog ini? Saya jamin ini hanya replika kualitas tinggi, bukan barang curian. Lihat, sertifikat keasliannya saja dicetak di kertas HVS biasa."
+
+Investigasi Ratih berlangsung alot. Ia mengukur medan elektromagnetik di sekitar etalase (nilainya tidak masuk akal), memeriksa instalasi listrik toko (standar, cenderung kuno), dan mewawancarai Pak Lumut (yang lebih banyak bicara tentang perbedaan cap pos Kamboja tahun 1972 dan 1973). Ia juga berbicara dengan pemilik toko es krim sebelah, Pak Maman, yang mengeluh tentang suara dengungan mesin rusaknya tapi juga senang karena tagihan listriknya bulan ini hanya sebesar biaya parkir satu jam di pusat kota.
+
+"Tidak ada penjelasan logis," gumam Ratih sambil mencoret-coret formulirnya. "Semua data mengarah ke etalase ini, tapi... isinya hanya sampah." Ia menatap patung kucing macet itu dengan penuh kebencian. "Mungkin ini semacam gangguan psikokinetik massal? Atau... tidak, itu ada di Formulir B3-Omega, saya tidak bawa hari ini."
+
+Sementara Ratih sibuk dengan formulir dan kebingungannya, di seberang kota, di gedung pencakar langit berkilauan milik Kilau Kilat Korporat, CEO Baskoro Batu Bara sedang memelototi grafik penurunan pendapatan di layar raksasanya. Baskoro adalah tipe pria yang percaya bahwa dasinya harus cukup mengkilap untuk bisa digunakan sebagai cermin darurat atau senjata laser reflektif.
+
+"Sumber energi baru?" dengus Baskoro pada asistennya yang gemetaran, seorang pemuda bernama Dodo. "Di toko rongsokan? Ini pasti sabotase! Atau... mungkin kesempatan." Matanya berkilat licik. "Dodo, kirim Tim Pengintai Klandestin kita. Cari tahu apa yang dilakukan orang tua itu. Jika itu teknologi baru, kita ambil. Jika itu sihir... kita ambil juga, lalu kita patenkan!"
+
+"Tim Pengintai Klandestin, Pak?" tanya Dodo gugup. "Maksud Bapak... Mas Bejo, yang biasanya salah kirim memo itu?"
+
+"Justru itu! Siapa yang akan curiga pada orang yang bahkan tidak bisa menemukan ruang fotokopi?" bentak Baskoro. "Beri dia penyamaran. Suruh dia mengintai toko itu. Dan katakan padanya, kegagalan kali ini tidak akan ditoleransi. Bonus tahunannya bergantung pada ini... dan mungkin juga suplai oksigen ke kubikelnya."
+
+## Mata-Mata yang Kurang Kompeten dan Resonansi Kecewa
+
+Mas Bejo, sang Tim Pengintai Klandestin satu orang KKK, tiba di lokasi dengan penyamaran yang ia anggap jenius: kostum badut penuh warna dengan sepatu raksasa dan hidung merah bulat. Logikanya, siapa yang akan memperhatikan badut yang berkeliaran di depan toko pada hari kerja? Ternyata, semua orang. Termasuk Ratih Rembulan, yang langsung merasa alergi debu metaforisnya kambuh melihat pemandangan yang begitu absurd.
+
+Bejo mencoba berbaur dengan lingkungan, yang sulit dilakukan ketika sepatu Anda berbunyi 'squik-squok' setiap melangkah dan balon berbentuk anjing pudel terus membentur kepala pejalan kaki. Ia mencoba mengamati etalase dari seberang jalan, tetapi pandangannya terhalang oleh kerumunan orang yang berhenti untuk menertawakannya atau memberinya uang receh.
+
+Di dalam toko, Pak Lumut sedang menjelaskan teorinya tentang katalog kepada Ratih. "...jadi, kalau dilihat dari jenis kertas dan tinta yang digunakan, ini jelas bukan cetakan asli tahun 1888. Mungkin sekitar tahun 1995, dibuat di percetakan kecil di daerah Tangerang yang juga spesialis cetak undangan sunatan..."
+
+"Pak Lumut," potong Ratih, menahan keinginan untuk merobek formulirnya. "Kita sedang membahas anomali energi. Apakah Anda baru-baru ini memasang sesuatu... apapun... yang tidak biasa di etalase?"
+
+"Tidak biasa?" Pak Lumut berpikir keras. "Yah, patung kucing itu lengannya macet setelah keponakan saya mencoba membuatnya 'berjoget'. Dan bola salju itu hadiah dari tur pabrik yang saya menangkan kuis tebak jumlah baut. Jam nanas itu... sejujurnya saya tidak ingat dari mana datangnya. Mungkin muncul begitu saja suatu pagi."
+
+Tiba-tiba, Bejo si badut, dalam upaya putus asa untuk mendapatkan sudut pandang yang lebih baik, tersandung trotoar dan jatuh menabrak etalase toko Pak Lumut. Terjadi bunyi 'BRAK!' yang diikuti oleh serangkaian 'KRincing-KRincing' dan 'Squok!' dari sepatu Bejo.
+
+Kaca etalase tidak pecah, tetapi guncangannya cukup kuat untuk menggeser posisi patung kucing maneki-neko beberapa sentimeter. Kepalanya yang tadinya macet pada sudut 37.4 derajat, kini terkulai sedikit ke bawah. Pada saat yang hampir bersamaan, di toko sebelah, Pak Maman akhirnya berhasil mematikan mesin es krim rusaknya setelah mencabut kabelnya secara paksa. Dengungan frekuensi rendah berhenti.
+
+Di seluruh blok, terjadi kedipan singkat. Lampu jalan kembali ke tingkat kecerahan normal. Sinyal Wi-Fi melambat menjadi kecepatan biasa yang membuat orang frustrasi. Meteran listrik berhenti berputar mundur dan mulai bergerak maju dengan kecepatan yang wajar. Resonansi Kecewa Estetis Lumut-Gultom telah lenyap secepat kemunculannya.
+
+Ratih menatap panel indikator energinya. Semua pembacaan kembali normal. "Aneh," gumamnya. "Anomalinya hilang. Begitu saja." Ia memandang Bejo yang sedang berusaha bangkit dengan kikuk, hidung merahnya sedikit penyok. "Mungkin hanya gangguan sementara pada matriks realitas lokal. Atau mungkin badut itu menyerap energinya?" Ia mulai mencari formulir "Interferensi Entitas Sirkus terhadap Medan Energi Kuantum". Tentu saja, formulir itu tidak ada.
+
+Pak Lumut, tidak menyadari signifikansi kosmik dari kejadian barusan, hanya mengomel. "Aduh, Mas Badut! Hati-hati dong! Nanti barang feng shui saya rusak!" Ia masuk ke etalase untuk memeriksa. "Lihat, kepala kucingnya jadi loyo begini. Ini pasti mengubah aliran chi lagi. Jangan-jangan sekarang malah menarik nasib sial percintaan." Ia dengan hati-hati mengambil patung kucing itu dan bola salju pabrik limbah. "Sebaiknya saya simpan dulu di gudang sampai saya baca bab selanjutnya."
+
+Bejo, merasa misinya gagal total, buru-buru kabur sebelum Ratih sempat menanyainya atau meminta foto selfie. Ia melapor kepada Baskoro Batu Bara bahwa sumber energi itu tampaknya terkait dengan badut dan feng shui, sebuah laporan yang membuat Baskoro melempar penjepit kertas berlapis emasnya ke dinding.
+
+Ratih, tanpa penjelasan logis dan dengan anomali yang sudah hilang, memutuskan untuk menutup kasus tersebut. Laporan akhirnya menyatakan: "Fluktuasi energi sementara tak terjelaskan, kemungkinan disebabkan oleh kombinasi faktor atmosferik langka dan/atau interferensi badut minor. Tidak diperlukan tindakan lebih lanjut." Ia merasa sedikit tidak puas, tetapi setidaknya ia bisa pulang dan merendam kakinya sambil membaca ulang manual prosedur DPFETL setebal bantal.
+
+## Epilog di Gudang Berdebu
+
+Beberapa minggu kemudian, kehidupan di Jalan Melati Nomor Sekian kembali normal. Tagihan listrik kembali membuat orang mengeluh. Wi-Fi kembali lambat. Pak Lumut sudah mengganti isi etalasenya dengan koleksi tutup botol limun langka dari tahun 1960-an, mengikuti saran dari buku feng shui lain yang ia beli di obralan. Penjualan masih sama sepinya.
+
+Di gudang belakang tokonya yang gelap dan berdebu, di antara tumpukan katalog usang dan barang-barang lain yang energinya terlalu stagnan bahkan untuk etalase, patung kucing maneki-neko emas itu duduk dengan kepala terkulai. Di sebelahnya, bola salju pabrik limbah memantulkan seberkas cahaya redup dari bohlam 15 watt yang berkedip-kedip. Tidak ada yang memperhatikan, tetapi setiap kali truk sampah lewat di gang belakang, menyebabkan getaran kecil, lengan patung kucing itu berkedut sedikit, dan ujung hidung kucing itu tampak bersinar samar selama sepersekian detik. Energi itu tidak hilang sepenuhnya, hanya tertidur, menunggu kombinasi absurditas yang tepat untuk bangkit kembali. Dan Pak Lumut, sibuk mencari katalog perangko Suriname yang hilang, sama sekali tidak menyadarinya. Chi keberuntungan finansial mungkin masih tertidur, tapi potensi kekacauan energi jelas masih terjaga.
+
+---
+**Illustration:** "An eccentric, slightly dishevelled middle-aged Indonesian man (Pak Lumut) looking confusedly at a bizarre shop window display. Inside the dusty window are: a golden lucky cat statue with its arm stuck awkwardly mid-wave, a snow globe containing a detailed miniature cement factory, and a pineapple-shaped clock stuck at 3:17. Outside, a stern-looking bureaucratic woman in a neat uniform (Ratih Rembulan) is holding a massive stack of forms, looking skeptically at the window. In the background, a ridiculously incompetent spy dressed as a brightly colored clown (Mas Bejo) is tripping over the pavement near the shop. The overall atmosphere is mundane urban setting meets utter absurdity, slightly chaotic, bright afternoon light hitting the dusty window."

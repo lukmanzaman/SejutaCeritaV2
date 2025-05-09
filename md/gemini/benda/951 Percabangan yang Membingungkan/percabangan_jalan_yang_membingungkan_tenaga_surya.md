@@ -1,0 +1,62 @@
+# Petunjuk Arah Bertenaga Matahari yang Meragukan
+
+## Babak Pertama: Dimana Profesor Flumph Bertanya-tanya Mengapa Aspal Terasa Begitu Sarkastik
+
+Profesor Aldebaran Flumph, seorang pria yang dedikasinya pada studi klasifikasi kutu daun hanya bisa disaingi oleh ketidakmampuannya membaca peta yang lebih kompleks dari diagram satu arah menuju kamar mandi, menemukan dirinya dalam situasi yang, menurut standar pribadinya yang sudah cukup rendah, sangat membingungkan. Dia berdiri di tengah apa yang tampak seperti hasil dari perancang kota yang sedang mengalami krisis paruh baya dan diberi akses tak terbatas ke aspal, rambu lalu lintas, dan mungkin sedikit terlalu banyak minuman berkafein. Tempat ini, yang dikenal oleh penduduk setempat yang malang dengan nama Simpang Lima Ribu Satu Malam, bukanlah tempat yang ingin Anda kunjungi jika Anda memiliki tujuan spesifik, atau bahkan jika Anda hanya ingin mempertahankan kewarasan Anda hingga waktu makan siang.
+
+Tujuan Profesor Flumph, ironisnya, cukup spesifik: menemukan *Cicadellidae Viridis Lumina*, spesies wereng langka yang dikabarkan hanya muncul saat senja di bawah bayangan pohon Flibbertigibbet, yang menurut buku panduan botani obskurnya, seharusnya tumbuh "agak ke kiri setelah tikungan ketiga dari jalan utama". Masalahnya, di Simpang Lima Ribu Satu Malam, konsep "jalan utama" sama cairnya dengan argumen politisi sebelum pemilu, dan "tikungan ketiga" bisa berarti apa saja dari belokan tajam ke jalur sepeda hingga portal dimensi sementara yang mengarah ke departemen keluhan pelanggan perusahaan kabel lokal.
+
+Persimpangan itu sendiri merupakan mahakarya inkompetensi kolaboratif. Rambu-rambu saling bertentangan dengan antusiasme yang mengkhawatirkan. Satu rambu besar dengan huruf kapital yang agresif menyatakan "KE KOTA BAHAGIA", sementara panah di bawahnya menunjuk langsung ke tempat sampah industri yang meluap. Rambu lain, yang jelas-jelas hasil modifikasi iseng, menyarankan "BELOK KIRI UNTUK WAFFLE GRATIS (Mungkin)", dengan panah menunjuk vertikal ke langit. Dan seolah kekacauan terestrial ini belum cukup, seluruh area itu dinaungi oleh konstruksi logam dan kaca raksasa yang berkilauan—instalasi panel surya terbaru dari SinarMaju Energi Surya Lestari Abadi Jaya, sebuah perusahaan yang namanya terdengar seperti diciptakan oleh komite pemasaran yang dibayar per suku kata. Panel-panel ini, yang konon dirancang untuk memberi daya pada lampu jalan dan mungkin mesin pembuat kopi di kantor walikota, saat ini tampaknya lebih sibuk memantulkan sinar matahari langsung ke mata pengemudi yang bingung dan mengeluarkan dengungan rendah yang membuat gigi geraham terasa gatal.
+
+Profesor Flumph menghela napas, suara yang lebih mirip ban kempes daripada ekspresi frustrasi manusia. Di tangannya tergenggam erat sebuah alat yang tampak seperti persilangan antara teko teh era Victoria dan satelit komunikasi yang gagal. Ini adalah Higrometer Feromonik Bertenaga Surya Model 'Pelacak Kutu' 7000 (dengan modifikasi pribadi berupa antena tambahan dari gantungan baju kawat), alat yang sangat diperlukan untuk mendeteksi jejak kimiawi wereng incarannya. Saat ini, satu-satunya yang dideteksinya adalah aroma samar keputusasaan dan knalpot diesel.
+
+Narator cerita ini, yang kebetulan memiliki akses ke beberapa dokumen perencanaan kota yang sangat rahasia dan sebagian besar tidak koheren, dapat memberi tahu Anda bahwa Simpang Lima Ribu Satu Malam dirancang demikian bukan karena ketidaksengajaan, melainkan melalui serangkaian rapat komite yang sangat panjang di mana satu-satunya konsensus yang tercapai adalah bahwa tidak ada yang setuju pada apa pun, kecuali mungkin pada kualitas biskuit yang disajikan. Panel surya raksasa itu, sebenarnya, adalah hasil dari kesalahpahaman monumental terkait proposal untuk "pencahayaan bertenaga matahari" yang entah bagaimana berubah menjadi "mari kita tutupi seluruh persimpangan dengan kaca dan berharap yang terbaik". Listrik yang dihasilkannya, sejauh ini, cukup untuk menyalakan satu lampu neon berkedip di toilet petugas dan, secara misterius, memanaskan gagang pintu kantor Departemen Pengaduan Rambu Lalu Lintas hingga suhu yang tidak nyaman.
+
+## Babak Kedua: Dialog dengan Entitas Birokrasi Berwujud Manusia (atau Semacamnya)
+
+Upaya Profesor Flumph untuk memahami kekacauan ini membawanya ke sebuah bilik kecil berlabel "Informasi & Keluhan Arah (Mohon Bersabar)", di mana duduk seorang wanita dengan ekspresi wajah yang menunjukkan bahwa kesabaran telah lama habis dan digantikan oleh semacam ketidakpedulian kosmik. Namanya, menurut lencana yang disematkan miring di blusnya, adalah Grizelda Pootle.
+
+"Permisi, Nona Pootle," Profesor Flumph memulai, suaranya sedikit bergetar. "Saya sedikit... tersesat. Saya mencoba mencari pohon Flibbertigibbet."
+
+Grizelda Pootle mendongak dari formulir rangkap tiga yang sedang diisinya dengan sangat lambat, seolah setiap huruf membutuhkan pertimbangan filosofis yang mendalam. "Flibbertigibbet, ya?" gumamnya, nadanya menyiratkan bahwa Flumph baru saja menanyakan arah ke Atlantis menggunakan bahasa isyarat lumba-lumba. "Formulir B-7 Sub-bagian K diperlukan untuk pertanyaan terkait flora non-standar di zona persimpangan."
+
+"Formulir?" tanya Flumph, kebingungan mulai merayapi tepi kesadarannya seperti lumut pada batu nisan. "Saya hanya butuh arah."
+
+"Arah adalah informasi," Grizelda menjelaskan dengan sabar, seolah berbicara kepada anak kecil yang baru saja mencoba memakan krayon. "Informasi tentang flora non-standar memerlukan otorisasi Formulir B-7 Sub-bagian K. Anda bisa mendapatkannya di Gedung Administrasi Persimpangan, lantai tiga, loket H. Tapi loket H hanya buka pada hari Selasa ketiga setiap bulan ganjil, antara pukul 14:15 dan 14:45, itupun jika petugasnya, Pak Wobbly, sedang tidak cuti sakit karena alergi debu arsip."
+
+Profesor Flumph menatap Grizelda, lalu ke arah Higrometer Feromoniknya, lalu kembali ke Grizelda. Higrometer itu mengeluarkan bunyi 'bip' pelan, yang bisa diartikan sebagai simpati atau sekadar indikasi baterai lemah karena matahari mulai tertutup awan tipis.
+
+"Tapi... rambu-rambu di luar sana..." Flumph mencoba lagi, menunjuk ke arah kekacauan visual di luar jendela bilik. "Yang satu bilang ke kota, yang lain ke waffle..."
+
+"Ah, rambu-rambu," Grizelda mengangguk, seulas senyum tipis yang tidak mencapai matanya muncul. "Itu bagian dari Proyek Interaktivitas Pengguna Beta. Kami sedang menguji respons emosional pengemudi terhadap informasi yang ambigu dan seringkali salah. Data awal menunjukkan peningkatan signifikan dalam penggunaan klakson dan kosa kata kreatif."
+
+"Tapi bagaimana saya bisa keluar dari sini?" desak Flumph, rasa putus asa mulai menggelegak.
+
+"Keluar?" Grizelda tampak terkejut. "Tujuan utama Simpang Lima Ribu Satu Malam bukanlah untuk 'keluar', Profesor. Tujuannya adalah 'pengalaman'. Pengalaman menavigasi ambiguitas modern. Tidakkah Anda merasa tercerahkan?"
+
+Pada saat itu, awan yang menutupi matahari bergeser sedikit. Seberkas cahaya kuat menerpa panel surya tepat di atas bilik Grizelda. Terdengar bunyi 'klik' keras, diikuti oleh suara mendesis. Salah satu rambu di luar—yang tadinya bertuliskan "JALAN MENUJU KETENANGAN BATIN"—tiba-tiba berputar dan kini menampilkan gambar seekor tupai yang sedang bermain akordeon dengan tulisan "Kejutan!" di bawahnya.
+
+"Oh, bagus," gumam Grizelda datar. "Jadwal rotasi rambu acak bertenaga surya tampaknya aktif lebih awal hari ini. Itu selalu membuat laporan harian saya jadi rumit."
+
+Higrometer di tangan Flumph tiba-tiba berdengung lebih keras, antenanya yang terbuat dari gantungan baju bergetar hebat. Jarum penunjuknya berputar liar sebelum berhenti menunjuk ke arah rambu tupai akordeon.
+
+## Babak Ketiga: Pencerahan yang Tidak Disengaja dan Wereng di Tempat Tak Terduga
+
+Profesor Flumph, didorong oleh kombinasi keputusasaan dan perilaku aneh alat kesayangannya, memutuskan untuk mengabaikan logika, birokrasi, dan naluri bertahan hidupnya sendiri. Dia mengucapkan terima kasih yang agak kaku kepada Grizelda (yang sudah kembali fokus pada formulir rangkap tiganya) dan berjalan menuju rambu tupai akordeon, Higrometernya bergetar seperti sedang kesurupan.
+
+Dia mengikuti arah yang ditunjuk oleh akordeon tupai itu—sebuah jalur sempit berkerikil yang tampak lebih cocok untuk gerobak dorong daripada kendaraan bermotor, terjepit di antara bagian belakang kedai kopi yang tutup permanen dan tembok yang ditumbuhi lumut tebal. Jalur itu berkelok tak jelas, dan Profesor Flumph hampir yakin dia hanya akan berakhir di tempat sampah yang sama dengan yang ditunjuk rambu "KE KOTA BAHAGIA".
+
+Namun, Higrometer itu terus berdengung, semakin keras seiring langkahnya. Dan kemudian, dia melihatnya. Bukan pohon Flibbertigibbet—jelas tidak. Tapi sesuatu yang lain. Di balik tembok berlumut itu, tersembunyi dari pandangan hiruk-pikuk persimpangan, ada sepetak kecil tanah terlantar yang secara ajaib luput dari aspalisasi massal. Dan di tengah petak itu, tumbuh subur sekelompok tanaman merambat aneh yang daunnya berkilauan samar dalam cahaya matahari yang tersaring.
+
+Dan di daun-daun itulah mereka berada. Puluhan, mungkin ratusan, serangga kecil berwarna hijau cemerlang, memancarkan cahaya lembut mereka sendiri saat matahari sore mulai turun. *Cicadellidae Viridis Lumina*. Wereng yang dicarinya. Bukan di bawah pohon Flibbertigibbet, tetapi di sini, di jantung kekacauan modern, tumbuh subur di bawah bayang-bayang panel surya raksasa dan diabaikan oleh dunia.
+
+Profesor Flumph ternganga. Higrometernya kini berdengung puas, jarumnya stabil menunjuk ke arah koloni wereng itu. Dia menyadari sesuatu. Alatnya tidak hanya mendeteksi feromon wereng, tetapi entah bagaimana, kombinasi unik dari energi surya yang dipantulkan panel, frekuensi dengungan rendah dari instalasi, dan mungkin sedikit keberuntungan kuantum, telah mengkalibrasi ulang alatnya untuk menunjuk langsung ke konsentrasi terbesar *Cicadellidae* di area tersebut. Rambu tupai akordeon itu? Kebetulan semata. Atau mungkin tidak. Di Simpang Lima Ribu Satu Malam, batas antara kebetulan dan desain yang buruk sangatlah tipis.
+
+Dia berjongkok, mengeluarkan buku catatannya dan pensilnya yang selalu siap. Dia lupa tentang arah, tentang Grizelda, tentang waffle gratis yang mungkin tidak pernah ada. Dia telah menemukan sesuatu yang jauh lebih berharga.
+
+Narator, sekali lagi merujuk pada dokumen perencanaan yang membingungkan itu, menemukan sebuah catatan kaki kecil di halaman 472 yang menyatakan bahwa lokasi petak tanah terlantar itu secara teknis ditetapkan sebagai "Zona Penyangga Akustik Tupai Akordeon" setelah keluhan kebisingan dari kedai kopi sebelahnya (sebelum tutup). Tidak ada yang pernah benar-benar tahu apa artinya itu, tetapi tampaknya wereng-wereng itu menyukainya.
+
+Profesor Flumph tidak pernah benar-benar "keluar" dari Simpang Lima Ribu Satu Malam hari itu dalam artian konvensional. Dia menghabiskan sore harinya dengan gembira mencatat perilaku wereng bercahaya itu. Ketika matahari terbenam dan panel surya berhenti berdengung, Higrometernya kembali diam. Dia akhirnya menemukan jalan kembali ke jalan yang lebih dikenal, bukan karena mengikuti rambu, tetapi karena mengikuti aroma samar roti bakar dari sebuah kafe yang buka 24 jam beberapa blok jauhnya. Dia mungkin tidak tahu bagaimana menuju pohon Flibbertigibbet, tetapi dia membawa pulang data berharga tentang spesies baru (atau setidaknya, spesies yang sangat tersesat) dan keyakinan baru bahwa kadang-kadang, jawaban paling tidak masuk akal bisa ditemukan di tempat yang paling tidak masuk akal, terutama jika ada tupai bermain akordeon yang terlibat. Dan panel surya? Mereka terus berdengung, memanaskan gagang pintu, dan sesekali memutar rambu, sebuah monumen abadi untuk ambiguitas bertenaga matahari.
+
+---
+**Illustration:** "A bewildered, tweed-suited professor (Professor Aldebaran Flumph) stands utterly lost in the middle of a ridiculously complex road intersection with dozens of contradictory, bizarre road signs pointing in all directions (one sign shows a squirrel playing an accordion). Giant, slightly malfunctioning solar panels loom overhead casting strange shadows. The professor holds a peculiar, clunky Victorian-teakettle-like solar-powered gadget with a coat hanger antenna that is emitting a faint, confusing glow towards the squirrel sign. Absurdist humor style, detailed clutter, slightly desaturated colors, afternoon light."

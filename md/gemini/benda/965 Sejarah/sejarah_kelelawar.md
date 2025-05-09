@@ -1,0 +1,118 @@
+# Satu Titik Yang Terlewatkan Oleh Keheningan Malam
+
+## Markas Besar Kegemilangan Masa Lalu (yang Agak Lembap)
+
+Di kedalaman perut bumi, atau setidaknya di bagian yang oleh para perencana kota dengan optimisme berlebihan disebut sebagai "lantai dasar minus satu" Gedung Arsip Kotamadya Plintiran, bersemayamlah markas besar Perkumpulan Sejarawan Eksentrik "Pelita Masa Silam". Nama ini, harus diakui, terdengar jauh lebih megah daripada kenyataannya, yang lebih mirip gudang penyimpanan barang-barang yang dilupakan Tuhan dan petugas kebersihan. Ruangan itu lembap secara permanen, diterangi oleh satu bohlam neon yang berkedip-kedip dengan ritme yang tampaknya sinkron dengan tetesan air dari pipa di langit-langit, dan beraroma khas campuran debu abad pertengahan, jamur ambisius, dan keputusasaan akademis.
+
+Perkumpulan ini dipimpin oleh Profesor Agripinus Kumbangrungu, seorang pria yang penampilannya—jenggot lebat tak terurus yang sering tersangkut remah biskuit, kacamata setebal dasar botol soda, dan setelan tweed yang tampaknya telah menyerah pada perjuangan melawan gravitasi—berteriak "intelektual", meskipun volume teriakannya seringkali teredam oleh serangan bersin hebat yang dipicu oleh alerginya yang ironis terhadap debu arsip. Profesor mengklaim gelar "Profesor" dari sebuah universitas daring yang alamat IP-nya kini mengarah ke situs penjualan kaus kaki bermotif alpaka. Teorinya tentang sejarah seringkali melibatkan alien kuno, konspirasi reptilian, atau pengaruh medan magnet bumi pada pola migrasi kutu buku.
+
+Tangan kanannya, atau lebih tepatnya tangan yang mengatur segalanya dengan sistem yang hanya dipahami oleh dirinya sendiri, adalah Blandina Puspalarva. Blandina adalah perwujudan efisiensi yang membingungkan. Mejanya bersih tanpa noda, pena-penanya tersusun rapi berdasarkan gradasi warna tinta, dan jadwal rapat perkumpulan selalu tercetak di kertas berwarna lavender dengan jenis huruf Comic Sans—font yang menurutnya memancarkan "otoritas yang bersahabat". Namun, sistem pengarsipannya di markas adalah legenda tersendiri. Dokumen tidak diurutkan berdasarkan tanggal, topik, atau alfabet, melainkan berdasarkan "aura historis" yang dirasakan Blandina, atau terkadang, berdasarkan warna sampul yang paling cocok dengan taplak meja pada hari itu. Di balik penampilan rapinya, Blandina menyimpan keyakinan teguh bahwa sebagian besar kejadian aneh di dunia, termasuk roti tawar yang cepat berjamur, adalah hasil operasi rahasia pemerintah yang melibatkan kelelawar sibernetik. Sebuah bros perak berbentuk kelelawar bergaya art-deco yang selalu tersemat di kerah blusnya—yang ujung sayapnya setajam silet dan seringkali, tanpa sengaja, melukai jarinya saat ia bersemangat menunjuk sesuatu—adalah satu-satunya perhiasan yang pernah terlihat dikenakannya.
+
+Anggota termuda dan paling antusias adalah Rekso Waskito, seorang pemuda dengan mata berbinar dan kecenderungan kronis untuk salah mengartikan petunjuk paling jelas sekalipun. Rekso bergabung dengan perkumpulan karena ia percaya bahwa mempelajari sejarah akan membantunya memahami mengapa kaus kakinya selalu hilang sebelah di mesin cuci. Kontribusi utamanya pada perkumpulan, selain semangatnya yang tak kunjung padam, adalah kehadiran seekor kelelawar buah peliharaan ilegal bernama Si Dengung, yang sering ia selundupkan ke markas dalam kotak bekalnya. Si Dengung memiliki bakat luar biasa untuk kabur dan bersembunyi di sudut-sudut paling mustahil di arsip, menyebabkan kepanikan kecil setiap beberapa minggu sekali.
+
+Narator cerita ini? Baiklah, mari kita anggap saja narator adalah entitas yang mengamati dari sudut ruangan yang paling berjamur, dengan perspektif yang mungkin sedikit terdistorsi oleh spora halusinogenik ringan dan bias pribadi terhadap karakter yang paling sering menyediakan biskuit. Objektivitas adalah konsep yang terlalu kering untuk lingkungan yang lembap ini.
+
+## Desas-desus di Lorong Berdebu
+
+Belakangan ini, suasana di markas "Pelita Masa Silam"—dan memang, di seluruh lantai dasar minus satu Gedung Arsip—menjadi sedikit lebih aneh dari biasanya. Bukan hanya soal bau jamur yang tampaknya semakin menusuk hidung atau kedipan lampu neon yang kini disertai suara dengungan rendah yang mengganggu, tapi serangkaian kejadian kecil yang, jika dilihat satu per satu, mungkin bisa diabaikan. Namun, ketika dikumpulkan, mereka mulai membentuk pola yang cukup untuk membuat Profesor Agripinus mengelus jenggotnya dengan penuh arti (dan tak sengaja menelan remah biskuit basi).
+
+Buku-buku tebal bersampul kulit mulai terjatuh dari rak tanpa sebab yang jelas, mendarat dengan bunyi gedebuk yang bergema di lorong-lorong sepi. Suara kepakan sayap samar sering terdengar di malam hari, bahkan ketika semua jendela tertutup rapat dan tidak ada satu pun merpati tersesat yang terlihat. Dan yang paling meresahkan, beberapa staf arsip (yang jumlahnya bisa dihitung dengan jari satu tangan dan umumnya menghabiskan waktu kerja mereka untuk bermain solitaire atau merajut) melaporkan adanya "bintik-bintik bergerak" aneh di sudut mata mereka dan rasa gatal misterius yang mereka sebut sebagai "Borok Hantu".
+
+Profesor Agripinus, setelah berkonsultasi dengan sumber-sumbernya yang meragukan (sebuah forum daring tentang fenomena paranormal dan pamflet fotokopian dari tahun 1970-an), dengan cepat sampai pada satu kesimpulan: ini adalah ulah "Kutukan Kelelawar Borok".
+
+Menurut legenda lokal yang samar-samar diingat dan banyak dibumbui oleh Profesor, kutukan ini berasal dari Baron von Hoots, seorang tokoh eksentrik dari abad ke-19 yang konon tinggal di sebuah rumah besar di lokasi yang sekarang menjadi Gedung Arsip. Sang Baron, begitu cerita bergulir, memiliki obsesi yang tidak wajar terhadap kelelawar. Beberapa versi mengatakan ia mencoba melatih mereka untuk mengirim pesan rahasia, versi lain mengklaim ia percaya bisa berkomunikasi dengan arwah leluhur melalui dengungan ultrasonik mereka. Versi yang paling tidak populer, dan mungkin paling akurat (meskipun narator ini tidak akan bertaruh), menyebutkan bahwa "Baron" sebenarnya adalah nama julukan untuk Pak Hoots, seorang imigran ulet yang menemukan ceruk pasar yang menguntungkan dalam menjual kelelawar goreng krispi di pasar malam. Apapun kebenarannya, legenda mengatakan bahwa ketika dewan kota memutuskan untuk menggusur rumahnya demi membangun gedung arsip modern (yang pada masanya dianggap sebagai puncak kemajuan arsitektur anti-api dan anti-rayap, meskipun ironisnya kini lebih mirip surga bagi jamur dan serangga arsip), sang Baron mengutuk tempat itu, bersumpah bahwa arwahnya dan legiun kelelawar spektralnya akan menghantui para birokrat dan kutu buku selamanya, menyebabkan mereka gatal-gatal dan melihat bintik-bintik.
+
+"Jelas sekali!" seru Profesor Agripinus dalam rapat darurat yang diadakan di bawah cahaya lampu neon yang berkedip. Ia memukul meja dengan telapak tangannya, mengirimkan awan debu beterbangan yang langsung memicu serangan bersin beruntun. "Hatsyi! Ini... hatsyi!... pekerjaan Baron von... hatsyi!... Hoots! Arwahnya gelisah! Kelelawar-kelelawar astralnya menuntut... hatsyi!... keadilan! Atau mungkin... hanya ingin mengganggu kita. Sulit membedakannya dengan arwah era Victoria."
+
+Blandina mengetuk-ngetukkan pena berwarna ungu mudanya ke buku catatan. "Dengan segala hormat, Profesor," katanya dengan nada datar, "saya cenderung berpikir ini lebih merupakan indikasi peningkatan aktivitas pengawasan chiropteran oleh Divisi Operasi Terselubung. Suara kepakan itu kemungkinan besar adalah drone pengintai mini model K-7 'Nokturnal'. Bintik-bintik bergerak itu adalah gangguan visual yang dirancang untuk mengalihkan perhatian. Dan 'Borok Hantu' itu jelas efek samping dari paparan frekuensi sonik penyamaran mereka." Ia menyesuaikan bros kelelawarnya, nyaris menusuk dagunya sendiri.
+
+Rekso Waskito, yang sibuk mencoba mengeluarkan Si Dengung dari dalam teko kosong di sudut ruangan, hanya mengangkat bahu. "Mungkin... mungkin Si Dengung punya teman baru?" usulnya penuh harap.
+
+Maka, dimulailah penyelidikan resmi Perkumpulan "Pelita Masa Silam" terhadap Kutukan Kelelawar Borok. Misi mereka: mengungkap kebenaran, menenangkan arwah (atau menonaktifkan drone), dan mungkin, jika beruntung, menemukan alasan mengapa dokumen tentang reformasi agraria tahun 1920-an disimpan di bawah label "Resep Puding Tape Nenek".
+
+## Ekspedisi ke Dalam Labirin Kesalahan Pengarsipan
+
+Penyelidikan dimulai dengan semangat membara dan kompetensi yang goyah. Profesor Agripinus mengeluarkan "Pendeteksi Ektoplasma Portabel" buatannya, sebuah alat yang tampak mencurigakan seperti pengering rambut tua yang dimodifikasi dengan antena televisi rusak dan beberapa lampu LED berwarna-warni. Teorinya adalah alat itu akan berbunyi nyaring jika mendeteksi energi residual spektral. Sejauh ini, alat itu hanya berbunyi nyaring di dekat microwave di ruang istirahat dan ketika diarahkan ke tumpukan keju tua yang dilupakan Blandina di lemari es mini.
+
+Blandina, dengan efisiensinya yang khas, mulai menyusun daftar semua dokumen yang mungkin relevan. Masalahnya, karena sistem pengarsipannya yang unik, "dokumen relevan" bisa berarti apa saja mulai dari catatan rapat dewan kota abad ke-19 yang secara kebetulan diarsipkan di bawah kategori "Fauna Lokal (Bersayap dan Berbulu)" hingga koleksi kartu pos bergambar mercusuar yang sampul albumnya berwarna cokelat kelelawar.
+
+Rekso ditugaskan untuk "patroli lapangan", yang pada dasarnya berarti ia berkeliaran di lorong-lorong arsip yang remang-remang, memanggil-manggil Si Dengung yang, tentu saja, telah berhasil kabur lagi dari kotak bekalnya saat Rekso lengah karena terpukau oleh diagram sistem irigasi sawah abad ke-18.
+
+Sesi penelitian pertama mereka berlangsung di ruang baca utama arsip, sebuah ruangan megah dengan langit-langit tinggi dan rak-rak buku yang menjulang yang tampaknya lebih banyak menampung debu daripada pengetahuan. Profesor Agripinus meletakkan Pendeteksi Ektoplasmanya di tengah meja, di mana alat itu mengeluarkan dengungan rendah yang monoton. Blandina mengeluarkan setumpuk dokumen yang ia yakini paling "berenergi kelelawar".
+
+"Ini dia!" seru Profesor, menunjuk sebuah buku besar bersampul kulit yang retak. "Buku Harian Baron von Hoots! Kunci misteri pasti ada di sini!"
+
+Buku itu memang tampak tua dan penting, dengan halaman-halaman menguning yang ditulis tangan dalam aksara Jerman kuno yang sulit dibaca. Tim "Pelita Masa Silam" menghabiskan tiga hari berikutnya membungkuk di atas buku harian itu, bersenjatakan kamus Jerman-Indonesia kuno, kaca pembesar, dan persediaan biskuit jahe yang melimpah. Profesor mengklaim merasakan "getaran psikis" dari halaman-halamannya. Blandina curiga ada mikrofilm tersembunyi di jilidannya. Rekso sesekali menyumbangkan terjemahan kata-kata acak seperti "mentega", "kelelawar", dan "remah roti".
+
+Setelah kerja keras yang melelahkan, diwarnai perdebatan sengit tentang arti kata "Flughundknuspergebraten", mereka akhirnya berhasil menerjemahkan sebagian besar entri yang terbaca. Hasilnya? Bukan rahasia kutukan atau rencana komunikasi antar-dimensi. Buku harian itu ternyata berisi catatan rinci tentang eksperimen Baron (atau Pak) Hoots dalam menciptakan resep kelelawar goreng yang sempurna. Ada entri tentang bumbu marinasi rahasia (campuran kecap, jahe, dan sesuatu yang diterjemahkan secara ambigu sebagai "kaus kaki bekas"), catatan tentang suhu minyak yang ideal, dan keluhan panjang tentang sulitnya mendapatkan pasokan kelelawar segar berkualitas di musim hujan. Entri terakhir yang terbaca adalah keluhan tentang "birokrat tak berperasaan" yang ingin merobohkan dapurnya yang "bersejarah". Tidak ada kutukan, hanya kekesalan seorang pengusaha kuliner kecil.
+
+"Ini... ini pasti kode!" Profesor Agripinus tergagap, menolak menerima kekecewaan. "Resep ini adalah metafora! 'Kelelawar goreng' melambangkan jiwa yang terjebak! 'Bumbu marinasi' adalah ritual pemanggilan!"
+
+Blandina mendengus. "Atau mungkin," katanya sinis, sambil membersihkan debu buku dari blusnya dengan gerakan cepat—lagi-lagi nyaris tertusuk bros kelelawarnya, "dia benar-benar hanya menjual kelelawar goreng. Dan 'Kutukan Kelelawar Borok' itu sebenarnya adalah reaksi alergi terhadap remah-remah adonan basi yang mungkin masih tertinggal di sistem ventilasi."
+
+Itu adalah momen langka di mana Blandina mengucapkan sesuatu yang sangat mendekati kebenaran, meskipun ia sendiri tidak menyadarinya dan langsung kembali ke teori drone pengintainya. Fokus pada buku harian itu ternyata hanyalah sebuah jalan buntu yang lezat namun tidak relevan.
+
+## Interlud dengan Penjaga dan Teori Konspirasi
+
+Upaya mereka untuk mendapatkan informasi dari satu-satunya saksi mata potensial lainnya—penjaga keamanan Gedung Arsip, Pak Sardi—juga terbukti sia-sia. Pak Sardi adalah seorang pria paruh baya dengan kumis melintang dan ekspresi wajah yang menunjukkan ketidakpedulian kosmik. Sebagian besar jam kerjanya dihabiskan di pos jaganya yang sempit, tertidur pulas di kursi plastik dengan cangkir teh di tangan. Tehnya adalah ramuan aneh berwarna hijau keruh yang ia sebut "Teh Lumut Spesial", dibuat dari lumut yang dikikisnya sendiri dari dinding luar gedung arsip. Ia mengklaim teh itu memiliki "khasiat menenangkan jiwa". Kemungkinan besar khasiatnya adalah membius ringan.
+
+Ketika Profesor Agripinus mencoba menanyainya tentang suara kepakan atau bintik-bintik aneh, Pak Sardi hanya membuka sebelah mata. "Oh, itu?" gumamnya. "Mungkin cuma angin. Atau tikus. Atau arwah penasaran. Siapa peduli? Yang penting teh saya tidak tumpah." Lalu ia kembali mendengkur.
+
+Blandina mencoba pendekatan yang berbeda, mencoba memancing informasi tentang aktivitas mencurigakan yang mungkin terkait dengan operasi pemerintah. "Pak Sardi," bisiknya konspiratif, "pernahkah Anda melihat... transmisi data aneh? Atau... kelelawar yang terbang dengan pola yang terlalu teratur?"
+
+Pak Sardi menguap lebar. "Nona, satu-satunya transmisi yang saya pedulikan adalah siaran pertandingan sepak bola tadi malam. Dan satu-satunya kelelawar yang saya lihat adalah yang ada di bros Nona. Hati-hati, ujungnya tajam." Ia menutup matanya lagi.
+
+Sementara itu, Rekso masih sibuk mencari Si Dengung. Pencariannya membawanya ke sudut-sudut arsip yang paling terlupakan, melewati tumpukan laporan sensus yang belum dibuka sejak tahun 1950-an dan rak-rak berisi peta topografi daerah yang kini telah tenggelam oleh pembangunan waduk. Ia menemukan banyak hal menarik—koleksi perangko langka yang terselip di buku telepon, resep acar bawang rahasia milik seorang bupati dari era kolonial, bahkan kerangka seekor kucing yang tampaknya telah tersesat dan menyerah pada nasib bertahun-tahun lalu—tetapi tidak ada tanda-tanda Si Dengung.
+
+Kegagalan demi kegagalan ini hanya memperkuat keyakinan Profesor Agripinus pada teori hantu dan keyakinan Blandina pada teori konspirasi. Profesor mulai melakukan ritual pengusiran arwah kecil-kecilan menggunakan garam dapur dan rekaman suara paus bungkuk yang diputar terbalik. Blandina mulai memetakan lokasi kamera CCTV di gedung, yakin ia bisa menemukan titik buta untuk mengamati kedatangan drone kelelawar.
+
+Narator? Narator mulai curiga bahwa "Teh Lumut Spesial" Pak Sardi mungkin memiliki efek psikoaktif yang lebih kuat dari yang diperkirakan, dan mungkin menjelaskan sebagian besar "fenomena" yang dilaporkan. Tapi itu teori yang terlalu sederhana dan kurang dramatis.
+
+## Simfoni Kekacauan di Lorong Ventilasi
+
+Suasana semakin tegang. Suara kepakan di malam hari menjadi lebih sering, kini disertai semacam suara siulan aneh. Beberapa map dokumen ditemukan tercabik-cabik secara misterius (kemungkinan besar ulah tikus, tapi Profesor bersikeras itu adalah manifestasi kemarahan spektral). Rasa gatal "Borok Hantu" dilaporkan oleh dua anggota staf arsip lainnya, yang segera mengajukan cuti sakit dengan alasan "alergi sejarah akut".
+
+Profesor Agripinus memutuskan tindakan drastis diperlukan. Ia mengumumkan akan melakukan "Eksorsisme Ilmiah Skala Penuh" menggunakan versi upgrade dari Pendeteksi Ektoplasmanya, yang kini dilengkapi dengan corong gramofon tua dan tabung reaksi berisi cairan hijau berpendar (yang sebenarnya adalah limun dicampur pewarna makanan).
+
+Malam itu, ketiganya berkumpul kembali di ruang baca utama yang gelap dan sunyi, hanya diterangi oleh cahaya redup dari alat Profesor dan senter Rekso.
+"Menurut perhitungan saya," bisik Profesor, suaranya bergetar karena antisipasi (dan mungkin sedikit kedinginan), "aktivitas spektral akan mencapai puncaknya di dekat lorong arsip bagian utara, tepat di bawah... hmm... catatan pajak properti tahun 1910."
+
+Blandina mendengus skeptis, tapi tetap mengikuti. Ia membawa semprotan serangga ukuran industri, "untuk berjaga-jaga jika drone itu mencoba menyerang." Rekso mengikuti di belakang, matanya waspada mencari Si Dengung, sambil sesekali tersandung tumpukan buku yang tergeletak di lantai.
+
+Mereka bergerak perlahan menyusuri lorong yang semakin sempit dan berdebu. Udara di sini terasa lebih pengap, dan bau jamur semakin kuat. Alat Profesor mulai berkedip lebih cepat dan mengeluarkan bunyi "bip-bip" yang tidak menentu.
+"Kita mendekat!" seru Profesor. "Energinya kuat di sini!"
+
+Tiba-tiba, dari ujung lorong terdengar suara kepakan yang keras, diikuti oleh siulan melengking.
+"Itu dia!" pekik Blandina, mengangkat semprotan serangganya. "Drone K-7! Dalam mode serangan!"
+"Bukan! Itu arwah Baron!" balas Profesor, mengarahkan corong gramofonnya ke arah suara. "Pergi kau, entitas pengganggu!"
+
+Dalam kekacauan itu, Rekso tiba-tiba berteriak, "Si Dengung! Aku melihatnya!" Ia menunjuk ke arah langit-langit, ke sebuah lubang ventilasi tua yang tertutup kisi-kisi berkarat. Di balik kisi-kisi itu, tampak sepasang mata kecil berbinar dan siluet kecil yang mengepak-ngepak panik.
+
+Saat itulah segalanya terjadi serempak. Profesor Agripinus, dalam upayanya mengusir "arwah", menyalakan fitur "Gelombang Sonik Pemurni" pada alatnya. Alih-alih mengusir hantu, alat itu mengeluarkan suara melengking yang memekakkan telinga, menyebabkan bohlam neon di dekatnya meledak dalam hujan percikan api kecil. Blandina, terkejut oleh ledakan dan yakin diserang, menyemprotkan isi kaleng semprotan serangganya secara membabi buta ke arah langit-langit. Rekso, panik melihat Si Dengung terperangkap, mencoba memanjat rak buku reyot untuk mencapai ventilasi.
+
+Dan Blandina, saat ia tersentak kaget oleh suara ledakan bohlam, tanpa sengaja menyenggol rak di sebelahnya. Lengannya terayun, dan bros kelelawar perak kesayangannya terlepas dari kerahnya. Bros itu melayang sejenak di udara sebelum jatuh—bukan ke lantai, tetapi tepat masuk ke dalam celah kisi-kisi ventilasi yang berkarat itu.
+
+Terdengar bunyi *klang* kecil, diikuti oleh suara tersedak, lalu hening sejenak. Kemudian, dari dalam ventilasi, terdengar suara gemeretak keras, seolah-olah ada sesuatu yang tersangkut akhirnya terlepas. Aliran udara yang tadinya tersumbat tiba-tiba mengalir lancar, membawa serta awan spora berwarna kehijauan dan bau jamur yang sangat pekat. Suara kepakan dan siulan misterius itu langsung berhenti.
+
+Di tengah awan spora, Si Dengung berhasil meronta keluar dari kisi-kisi yang sedikit terbuka karena getaran tadi, lalu terbang dengan gaya mabuk ke arah Rekso yang menyambutnya dengan lega.
+
+Profesor Agripinus menatap alatnya yang kini berasap dan diam. Blandina menatap kaleng semprotan serangganya yang kosong dengan bingung. Rekso memeluk Si Dengung erat-erat.
+
+Hening.
+
+## Penjelasan yang Kurang Memuaskan dan Kesimpulan yang Absurd
+
+Keesokan harinya, setelah udara dibersihkan (secara harfiah) dan petugas pemeliharaan gedung (yang tampak sama terkejutnya dengan keberadaan lantai dasar minus satu) dipanggil, misteri "Kutukan Kelelawar Borok" terpecahkan.
+
+Ternyata, sistem ventilasi tua di bagian arsip utara telah tersumbat selama bertahun-tahun oleh kombinasi debu, sarang tikus, dan yang paling signifikan, koloni jamur langka bernama *Aspergillus chiropterus*—dinamakan demikian karena sporanya, di bawah mikroskop, secara kebetulan tampak seperti kelelawar mini. Jamur ini, ketika tumbuh subur di lingkungan gelap dan lembap, melepaskan spora yang tidak hanya menyebabkan iritasi kulit ringan (si "Borok Hantu") tetapi juga, dalam konsentrasi tinggi, dapat menyebabkan halusinasi auditori dan visual ringan (suara kepakan, siulan, dan bintik-bintik bergerak). Sumbatan di ventilasi menyebabkan udara berputar di dalam saluran dengan cara yang menghasilkan suara kepakan dan siulan ketika ada sedikit saja aliran udara.
+
+Apa yang membebaskan sumbatan itu? Kemungkinan besar adalah kombinasi dari getaran akibat ledakan bohlam, semprotan serangga Blandina yang melonggarkan sebagian jamur, dan yang paling krusial, bros kelelawar perak Blandina yang jatuh tepat ke mekanisme kipas internal yang macet, mengganjalnya dengan cara yang aneh sehingga kipas itu berputar sebentar dengan kekuatan terakhir sebelum mati total, namun cukup untuk mendorong keluar gumpalan jamur terbesar. Sebuah detail kecil yang tampak tidak penting—bros perak berbentuk kelelawar—ternyata menjadi kunci penyelesaian masalah, meskipun tidak ada yang menyadarinya kecuali mungkin narator ini (yang juga tidak sepenuhnya yakin).
+
+Profesor Agripinus menolak penjelasan rasional ini. Ia bersikeras bahwa ritualnya telah berhasil mengusir arwah Baron von Hoots, dan jamur itu hanyalah "efek samping ektoplasmik". Blandina diam-diam yakin bahwa drone pemerintah telah menyelesaikan misinya dan ditarik kembali, meninggalkan jamur sebagai kamuflase. Rekso hanya senang Si Dengung selamat dan tidak terlalu peduli pada jamur atau hantu. Pak Sardi, ketika diberitahu, hanya bergumam, "Oh, jamur ya? Mungkin bisa dicampur ke teh saya," sebelum kembali tidur.
+
+Dan begitulah akhir dari penyelidikan Kutukan Kelelawar Borok. Arsip kembali ke keadaan normalnya yang sedikit kurang aneh. Perkumpulan "Pelita Masa Silam" kembali menyusun teori konspirasi baru (kali ini tentang pola migrasi capung dan pasar saham). Blandina memesan bros kelelawar baru secara daring. Dan Si Dengung? Ia ditemukan beberapa hari kemudian tertidur pulas di dalam laci berisi mikrofilm sensus penduduk tahun 1930, mungkin memimpikan petualangan berikutnya di labirin arsip yang tak berujung.
+
+Sejarah, seperti kelelawar di malam hari, seringkali terbang dalam pola yang tidak terduga, muncul dari kegelapan arsip yang terlupakan, dan kadang-kadang, hanya kadang-kadang, kebenaran yang paling aneh tersembunyi bukan dalam kutukan kuno atau konspirasi canggih, tetapi dalam sistem ventilasi yang tersumbat dan bros perak yang jatuh di saat yang tepat. Atau mungkin tidak. Siapa yang tahu pasti di tempat selembab ini? Yang jelas, membersihkan filter udara secara teratur mungkin lebih berguna daripada memanggil arwah. Mungkin.
+
+---
+**Illustration:** "An absurdist, dimly lit scene inside a chaotic, dusty archive basement. In the center, Professor Agripinus, a man with a wild beard and thick glasses, holds a smoking, bizarre contraption resembling a hairdryer mixed with a gramophone horn. Beside him, Blandina, a stern woman in a neat blouse, points accusingly at a rusty ventilation grate high on the wall, her signature bat-shaped silver brooch visibly falling towards the grate. Rekso, a young man, is precariously balanced on a rickety bookshelf, trying to catch a small, frantic bat (Si Dengung) emerging from the grate amidst a cloud of greenish spores. In the background, Pak Sardi, the uniformed security guard, sleeps soundly in a plastic chair, oblivious, next to a steaming mug labeled 'Teh Lumut'. Piles of poorly stacked books and scattered papers fill the room. Style: Humorous, slightly surreal, reminiscent of Terry Gilliam's visuals mixed with detailed clutter."

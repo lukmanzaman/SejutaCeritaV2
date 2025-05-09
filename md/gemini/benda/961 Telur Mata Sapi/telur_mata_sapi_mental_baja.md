@@ -1,0 +1,58 @@
+# Perkara Kuning Telur dan Logam Pikiran
+
+## Gerimis, Sarapan, dan Keresahan Tingkat Menengah
+
+Paiman Kuspito memulai harinya seperti kebanyakan hari di Kota Gerimis Abadi: dengan suara rintik hujan yang monoton di jendela apartemennya yang menghadap tembok bata apartemen sebelah. Kota ini, yang konon didirikan oleh seorang peramal cuaca pesimis yang ramalannya selalu tepat (yakni, selalu gerimis), memiliki kelembapan permanen yang membuat roti tawar sekalipun terasa sedikit lembek sebelum dipanggang. Namun, bukan cuaca yang meresahkan Paiman pagi itu. Bukan pula pekerjaannya yang luar biasa membosankan di Kantor Arsip Fluktuasi Kelembapan Udara Tingkat Kelurahan. Masalah Paiman jauh lebih fundamental, lebih primordial: telur mata sapi.
+
+Bagi Paiman, telur mata sapi bukanlah sekadar sarapan. Itu adalah kanvas eksistensi, barometer kondisi mentalnya, dan, seringkali, sumber kekecewaan mendalam. Ia mendambakan Kesempurnaan Kuning Telur: bulatan jingga cerah yang masih cair lembut di tengah, namun dikelilingi oleh putih telur yang matang sempurna tanpa sedikit pun bagian yang *crispy* kecokelatan di pinggirnya. Sebuah ideal yang, dalam praktiknya, sama sulitnya dicapai seperti menemukan tempat parkir di pusat kota saat diskon besar-besaran peralatan anti-hujan.
+
+Pagi itu, usahanya kembali gagal. Kuning telurnya pecah prematur, menyebar seperti lukisan abstrak yang menyedihkan di atas wajan anti-lengketnya yang mulai kehilangan sifat anti-lengketnya. Putih telurnya, di sisi lain, berhasil mencapai tingkat kematangan yang menyerupai karet sol sepatu bot nelayan. Paiman menatap tragedi kuliner itu dengan tatapan nanar. "Mental," gumamnya pada dirinya sendiri, atau mungkin pada cicak yang sedang melakukan senam pagi di langit-langit dapurnya. "Aku butuh mental baja."
+
+Seolah menjawab gumamannya (meskipun kemungkinan besar hanya kebetulan belaka, seperti kebanyakan hal di Kota Gerimis Abadi), selembar brosur yang terlepas dari genggaman tukang pos dan tertiup angin melalui jendela dapurnya yang sedikit terbuka, mendarat dengan anggun tepat di atas wajan berisi telur gagalnya. Brosur itu berwarna mencolok, menampilkan foto seorang pria berkumis tebal dengan senyum sekeras baja galvanis. Judulnya berteriak: "SEMINAR REVOLUSIONER: TEMPA MENTAL ANDA SEKERAS BAJA! BERSAMA GURU SPIRITUAL KETAHANAN, BAPAK SUGONDO PERKASA!" Di bawahnya, dengan huruf lebih kecil tapi tak kalah heboh, tercantum: "Bonus Sesi: Mengatasi Tantangan Sarapan Pagi!"
+
+Pada saat yang sama, matanya menangkap pengumuman lain yang tertempel di tiang listrik seberang jalan, terlihat samar melalui tirai hujan: "KOMPETISI TELUR MATA SAPI SEMPURNA TAHUNAN KE-42! JURI KEHORMATAN: CHEF GLORBUS MAXIMUS! Buktikan Kehebatan Penggorengan Anda!"
+
+Takdir, pikir Paiman, seringkali datang dalam bentuk selebaran basah dan pengumuman tiang listrik. Ini adalah pertanda. Ia harus mengikuti keduanya. Ia akan mencapai Kesempurnaan Kuning Telur, dan ia akan melakukannya dengan Mental Baja.
+
+## Pelatihan Intensif dan Spatula Filosofis
+
+Seminar Bapak Sugondo Perkasa diadakan di aula serbaguna kelurahan yang berbau sedikit apek dan dihiasi poster-poster lama tentang bahaya demam berdarah. Bapak Sugondo sendiri tampil energik, mondar-mandir di panggung kecil dengan setelan jas yang tampak satu ukuran terlalu kecil, membuatnya terlihat seperti sosis yang antusias.
+
+"Mental Baja!" serunya, suaranya menggema memantul dari dinding lembap. "Bukan sekadar kiasan, Saudara-saudara! Ini adalah kondisi pikiran yang bisa *dicapai*! Dipahat! Ditempa!" Ia kemudian memandu peserta melalui serangkaian latihan yang… unik. Mereka diminta menatap lilin menyala tanpa berkedip selama lima menit ("Melatih fokus setajam silet!"), meneriakkan afirmasi positif ke arah dinding ("Saya adalah wajan anti-lengket bagi negativitas!"), dan melakukan meditasi sambil membayangkan pikiran mereka adalah adonan baja cair yang sedang dituang ke dalam cetakan berbentuk kepala mereka sendiri.
+
+Paiman mencoba mengikuti dengan sungguh-sungguh, meskipun ia merasa sedikit konyol saat meneriakkan "Kuning telurku akan sempurna!" ke arah poster pencegahan DBD. Sesi "Mengatasi Tantangan Sarapan Pagi" ternyata lebih aneh lagi. Bapak Sugondo mengeluarkan sebuah wajan dan sebutir telur. "Lihat telur ini!" perintahnya. "Rasakan kerentanannya! Lalu, tatap wajan ini! Rasakan potensi panasnya! Sekarang, proyeksikan Mental Baja Anda ke dalam proses memasak! Perintahkan telur itu untuk matang sesuai kehendak Anda!"
+
+Beberapa peserta mencoba, menatap telur dengan intensitas yang biasanya hanya diperuntukkan bagi layar final Piala Dunia Kelereng Antar-RT. Hasilnya bervariasi, dari telur yang tidak melakukan apa-apa hingga telur yang retak karena ditatap terlalu keras oleh seorang ibu-ibu yang tampak sangat termotivasi.
+
+Sementara itu, persiapan Paiman untuk kompetisi telur mata sapi juga berjalan… menarik. Ia membaca buku-buku masak kuno, menonton tutorial video daring yang dibawakan oleh koki-koki dengan aksen aneh, bahkan mencoba berkonsultasi dengan penjual telur di pasar (yang memberinya tatapan curiga dan menyarankan agar ia lebih banyak makan sayur). Ia bereksperimen dengan berbagai jenis wajan, tingkat panas api kompor yang berbeda-beda (dari "nyaris padam" hingga "inferno mini"), dan bahkan jenis minyak goreng (minyak kelapa, minyak zaitun, minyak wijen, hingga minyak jelantah bekas gorengan tetangga yang ia pungut diam-diam – ini tidak berhasil).
+
+Satu detail kecil yang selalu menyertainya dalam setiap eksperimen adalah sebuah sendok perak kecil kusam warisan neneknya. Ia selalu menggunakannya untuk menyendok sedikit minyak ke wajan atau sekadar mengetuk-ngetuk pinggiran wajan saat menunggu panas. Sendok itu terasa pas di tangannya, sebuah jangkar kecil di tengah lautan ketidakpastian kuliner. Narator cerita ini, yang kebetulan punya ketertarikan pada benda-benda berkilau dan sejarah keluarga yang tidak jelas, merasa sendok ini cukup menarik, meskipun mungkin tidak relevan sama sekali dengan perjuangan Paiman mencapai Kesempurnaan Kuning Telur. Cuaca hari itu, ngomong-ngomong, masih gerimis dengan tingkat kelembapan 87%, sedikit di atas rata-rata musiman.
+
+## Arena Penggorengan dan Wahyu Berkilau
+
+Hari Kompetisi Telur Mata Sapi Sempurna Tahunan ke-42 tiba, disambut dengan gerimis yang sedikit lebih antusias dari biasanya. Aula kompetisi, yang ironisnya adalah aula yang sama dengan seminar Bapak Sugondo, kini dipenuhi aroma minyak panas, harapan yang meluap-luap, dan sedikit kepanikan. Meja-meja panjang diatur dengan kompor portabel dan wajan aneka rupa. Pesertanya beragam, dari ibu rumah tangga yang tampak profesional hingga remaja tanggung yang sepertinya salah masuk ruangan.
+
+Di meja juri, duduklah Chef Glorbus Maximus. Sosoknya flamboyan, mengenakan topi koki setinggi menara Pisa dan kacamata berlensa kuning tebal. Ia dikenal memiliki standar yang mustahil dan lidah setajam pisau filet yang baru diasah. Di sebelahnya, entah bagaimana caranya, duduk pula Bapak Sugondo Perkasa, rupanya diundang sebagai "Pakar Motivasi Kuliner".
+
+Kompetisi dimulai. Suara desisan minyak, dentingan spatula, dan gumaman penuh konsentrasi memenuhi ruangan. Paiman, berdiri di stasiun masaknya, mencoba menerapkan semua yang telah ia pelajari. Ia menatap telurnya dengan intensitas baja ("Matanglah sesuai kehendakku!"). Ia mengatur api kompornya dengan presisi seorang insinyur nuklir ("Fokus setajam silet!"). Ia bahkan mencoba meneriakkan afirmasi pelan ke wajannya ("Kau adalah wajan anti-lengket bagi kegagalan!").
+
+Namun, tekanan kompetisi, kelembapan ruangan yang tinggi, dan tatapan menusuk dari Chef Glorbus mulai mempengaruhi Paiman. Tangannya sedikit gemetar saat memecahkan telur. *Krak*. Kuning telurnya… sempurna! Tidak pecah! Ia menuangkannya dengan hati-hati ke wajan yang sudah panas pas. Putih telur mulai memadat dengan anggun. Harapan membuncah di dada Paiman.
+
+Saat itulah kekacauan dimulai. Di stasiun sebelah, seorang kontestan yang terlalu bersemangat menyenggol tabung gas portabelnya, menyebabkan semburan api kecil yang segera dipadamkan dengan siraman air mineral oleh peserta lain, menimbulkan kepulan asap beraroma gosong dan mineral. Di sisi lain, seorang peserta mencoba teknik "membalik telur tanpa spatula" dengan hasil telur mendarat di topi Chef Glorbus.
+
+Di tengah kekacauan itu, Paiman berusaha menjaga fokus. Telurnya hampir matang. Ia meraih sendok perak kecilnya, entah kenapa, mungkin hanya kebiasaan atau mencari ketenangan. Saat ujung sendok itu tak sengaja menyentuh permukaan kuning telur yang hampir matang, sendok itu tiba-tiba bergetar dan mengeluarkan bunyi *bip* elektronik lembut.
+
+Semua mata tertuju pada Paiman. Chef Glorbus, setelah berhasil membersihkan telur dari topinya, mendekat dengan langkah mengancam. "Apa itu?" tanyanya, menunjuk sendok Paiman dengan spatula emasnya.
+
+Paiman, bingung, mengangkat sendok itu. Di gagangnya, yang selama ini tertutup kotoran dan patina, kini terlihat tulisan kecil yang terukir rapi: *Prototipe Termometer Kuantum Kuning Telur XK-7 - Properti Lab Fisika Sarapan Terapan*.
+
+"Astaga," bisik seorang penonton yang ternyata adalah fisikawan paruh waktu yang sedang cuti. "Itu kan alat legendaris yang hilang bertahun-tahun lalu! Dikatakan bisa mengukur tingkat kematangan kuning telur hingga ke tingkat sub-atomik!"
+
+Chef Glorbus merebut sendok itu dari tangan Paiman yang masih terpana. Matanya berbinar di balik kacamata kuningnya. "Ini... ini..." ia tergagap, "Ini lebih indah dari telur mata sapi manapun!" Ia melupakan kompetisi, melupakan telur-telur lainnya. Ia memegang sendok itu seolah memegang cawan suci.
+
+Sementara itu, Bapak Sugondo Perkasa melihat kesempatan. Ia melompat ke atas meja, mengabaikan wajan-wajan panas. "Saudara-saudara!" serunya. "Kalian lihat? Mental Baja bukan hanya tentang memasak telur! Ini tentang *mengenali peluang*! Dan peluang terbesar hari ini adalah bergabung dengan tim saya dalam memasarkan Spatula Berlapis Baja 'SugondoSteel' yang revolusioner! Dapatkan diskon khusus anggota baru!" Ia mulai membagikan brosur spatula dari dalam jasnya.
+
+Paiman menatap telurnya di wajan. Kuningnya kini sedikit terlalu matang karena terabaikan. Tapi entah kenapa, ia tidak merasa kecewa. Ia melihat kekacauan di sekelilingnya – Chef Glorbus yang memuja sendok neneknya, Bapak Sugondo yang ternyata agen MLM, para peserta yang kini saling berdebat tentang fisika kuantum dan spatula baja – dan ia hanya bisa tersenyum tipis. Mungkin ia tidak mendapatkan Kesempurnaan Kuning Telur. Mungkin Mental Baja versinya bukanlah tentang menatap lilin atau meneriaki dinding. Mungkin itu adalah kemampuan untuk menghadapi absurditas pagi hari di Kota Gerimis Abadi dengan sedikit senyuman dan kesadaran bahwa sendok warisan neneknya lebih menarik daripada sarapannya. Ia mengambil telurnya yang sedikit kelewat matang itu, menaruhnya di piring, dan memakannya dengan nikmat. Rasanya… cukup enak.
+
+---
+**Illustration:** "A chaotic cooking competition hall. In the foreground, a man named Paiman looks bewilderedly at a small, antique silver spoon in his hand that is glowing faintly and emitting a soft 'beep'. In the background, an eccentric chef with a tall hat (Chef Glorbus) has an egg splattered on his hat, looking annoyed. Another man in a tight suit (Bapak Sugondo) stands on a table, enthusiastically trying to sell steel spatulas to the confused contestants amidst smoke and general disarray. The overall atmosphere is humid and slightly absurd, set in a mundane community hall. Style: whimsical, slightly cartoonish, detailed."

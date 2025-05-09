@@ -1,0 +1,60 @@
+# Salah Belok Setelah Sarapan Prasmanan
+
+## Kabin dengan Pemandangan Nebula
+
+Kapten Reginald Pumble menyesap teh paginya – Earl Grey, diseduh tepat empat menit tiga puluh tujuh detik, dengan sejumput susu dari sapi yang (menurut brosur) dibesarkan di padang rumput digital paling damai di server Devonshire – sambil memandang keluar jendela anjungan. Pemandangannya, harus diakui, sedikit berbeda dari yang dijanjikan dalam paket wisata "Karibia Klasik VII: Rum, Reggae, dan Relaksasi". Alih-alih laut biru kehijauan dan pulau-pulau berpasir putih, yang terlihat adalah hamparan ungu tua, hijau zamrud, dan biru kobalt yang berputar-putar, diselingi titik-titik cahaya yang menyilaukan dan sesekali gumpalan gas raksasa yang tampak mencurigakan seperti kaus kaki kakek yang hilang di mesin cuci kosmik.
+
+"Hmm," gumam Kapten Pumble pada petugas navigasi pertamanya, seorang pemuda bernama Kevin yang wajahnya menunjukkan tingkat kepanikan yang konstan sejak sarapan kemarin. "Kevin, apakah kau yakin peta ini sudah diperbarui? Rasanya pohon kelapa di Barbados tidak sebesar itu dan tidak berpendar."
+
+Kevin menelan ludah, buku-buku jarinya memutih saat mencengkeram tepi konsol. "Kapten, dengan segala hormat, itu bukan pohon kelapa. Itu... eh... Katalog Astronomi NGC 7000, atau yang biasa disebut Nebula Amerika Utara. Dan kita, eh, tampaknya sedang berlayar *melewatinya*."
+
+Kapten Pumble mengerutkan kening. "Nebula? Omong kosong. Pasti efek cahaya pagi Karibia yang terkenal itu. Sedikit terlalu dramatis pagi ini, kalau boleh jujur. Coba putar sedikit ke kiri, hindari bagian yang tampak seperti Florida. Aku benci lalu lintas di sana." Ia kemudian mengetuk interkom. "Perhatian seluruh penumpang S.S. Keliru Arah. Selamat pagi. Hanya pengingat ramah bahwa kelas merajut taplak meja antar-galaksi akan dimulai pukul sepuluh di Ruang Serbaguna Andromeda. Dan untuk sarapan, koki kita hari ini menyajikan Omelet Debu Bintang Spesial dan Sosis Lubang Cacing. Nikmati pelayaran Anda!"
+
+Di dek kolam renang, Brenda Klaxon, pensiunan akuntan dengan obsesi pada perhitungan probabilitas, sedang mencoba mengatur kursi berjemurnya. Ini agak sulit karena gravitasi lokal terasa sedikit... *pilih-pilih*. Kadang ia merasa seringan kapas, kadang seberat gajah kecil yang baru saja makan siang besar. Ia mengoleskan tabir surya faktor 5000 (produk baru yang ia beli di toko suvenir kapal kemarin, dengan label "Perlindungan Optimal Terhadap Radiasi Gamma dan Tatapan Ingin Tahu Makhluk Dimensi Keempat") sambil memandang ke pusaran warna-warni di atas.
+
+"Luar biasa," gumamnya pada wanita di kursi sebelah, yang sedang asyik membaca novel roman berjudul "Cinta di Medan Asteroid". "Pemandangannya spektakuler, bukan? Tapi aku agak khawatir. Menurut jadwal, seharusnya kita sedang snorkeling di Grand Cayman sekarang."
+
+Wanita itu, tanpa mengalihkan pandangan dari bukunya, menjawab, "Oh, tenang saja, Sayang. Suamiku bilang ini bagian dari paket 'Kejutan Kosmik'. Katanya lebih eksklusif. Aku hanya berharap mereka punya sinyal Wi-Fi yang lebih baik di kuadran ini. Aku ketinggalan episode terbaru *reality show* favoritku, 'Siapa yang Mau Menikahi Konglomerat Zorgon?'"
+
+Brenda menghela napas. Ia mengeluarkan kalkulator sakunya dan selembar kertas grafik yang ia temukan terselip di bawah bantalnya pagi itu, bertuliskan "Peta Darurat Rute Pelayaran Antar Nebula Kelas Turis". Angka-angkanya tampak rumit, melibatkan konstanta Planck, kecepatan cahaya, dan diskon grup untuk pembelian minimal sepuluh tiket lubang cacing. Peluang mereka untuk kembali ke Bumi sebelum waktu minum teh, menurut perhitungannya, adalah sekitar satu banding delapan triliun, plus minus kemungkinan kesalahan pembulatan akibat fluktuasi ruang-waktu lokal.
+
+## Gnorman dan Misteri Pel Lantai
+
+Di tengah kebingungan kosmik ini, ada satu sosok yang tampak tenang, bahkan mungkin sedikit bosan: Gnorman, petugas kebersihan kapal. Gnorman bertubuh kecil, mengenakan seragam biru pudar yang agak kebesaran, dan memiliki kebiasaan aneh mengepel lantai dek dengan pola spiral yang rumit, seolah-olah sedang menulis pesan rahasia untuk debu-debu angkasa. Kulitnya berwarna hijau pucat yang tidak sehat, dan matanya – oh, matanya – cenderung bergerak secara independen, satu memandang lurus ke depan sementara yang lain sibuk mengamati nebula atau mungkin lalat (atau apa pun yang menyerupai lalat di kehampaan ini).
+
+*Sebenarnya*, narator ini harus mengakui (karena narator ini, tidak seperti beberapa karakter di sini, berusaha jujur... sebagian besar waktu), Gnorman bukanlah Gnorman. Namanya yang sebenarnya jauh lebih kompleks, melibatkan serangkaian bunyi klik, desisan, dan getaran subsonik yang akan membuat laring manusia menyerah dan mengajukan pensiun dini. Ia adalah seorang Pengamat Lapangan Tingkat Tiga dari Perserikatan Peradaban Sadar (Sektor 7G, Sub-Kuadran Biru Kehijauan), yang ditugaskan untuk mempelajari fenomena aneh yang dikenal sebagai "turis manusia". Penyamarannya sebagai petugas kebersihan adalah pilihan strategis; ia berasumsi bahwa posisi ini akan memberinya akses tanpa dicurigai ke berbagai area kapal sambil meminimalkan interaksi sosial yang membingungkan.
+
+Sejauh ini, misinya berjalan... menarik. Ia telah mencatat dengan cermat perilaku aneh spesies ini: obsesi mereka pada makanan prasmanan meskipun pasokan nutrisi kapal secara otomatis disesuaikan dengan kebutuhan biologis individu; kemampuan luar biasa mereka untuk mengeluh tentang hal-hal sepele (seperti kekuatan pancuran air atau kurangnya pilihan saus tomat) bahkan ketika mengapung di tengah keajaiban kosmik; dan ritual aneh mereka yang disebut "bingo", yang tampaknya melibatkan teriakan angka secara acak dan perebutan hadiah berupa voucher minuman gratis.
+
+Gnorman (mari kita tetap memanggilnya begitu, lebih mudah) menemukan bahwa teori tentang kapal pesiar ini cukup banyak beredar di antara penumpang. Ada teori "Eksperimen Rahasia Pemerintah", teori "Halusinasi Massal Akibat Udang Basi", dan favorit Gnorman, teori "Ini Semua Salah Koki Pierre yang Memasak dengan Antimateri Lagi". Semua teori ini, tentu saja, salah. Kebenaran, seperti yang sering terjadi dalam urusan antar-galaksi, jauh lebih membosankan dan birokratis. Terjadi kesalahan pengisian formulir navigasi C-7b/Gamma (bagian "Tujuan Akhir") di kantor pusat perusahaan kapal pesiar oleh seorang pegawai magang yang sedang stres karena putus cinta dan secara tidak sengaja mencentang kotak "Rute Wisata Nebula Alternatif (Promo Akhir Pekan)". Kesalahan ini baru akan ditemukan sekitar tiga siklus kerja standar Galaksi Andromeda, ketika laporan audit kuartalan akhirnya dibaca oleh seseorang yang tidak sedang tidur siang.
+
+Saat Gnorman sedang mengepel genangan kecil zat berwarna pelangi yang bocor dari salah satu pipa pendingin (yang jelas bukan bagian dari desain asli kapal), Brenda Klaxon mendekatinya.
+
+"Permisi, Gnorman?" tanya Brenda, memegang kalkulatornya. "Menurutmu, jika kita menggunakan konstanta gravitasi universal yang disesuaikan dengan massa jenis rata-rata nebula ini, bisakah kita menghitung vektor dorong yang dibutuhkan untuk kembali ke jalur pelayaran Karibia?"
+
+Gnorman berhenti mengepel. Satu matanya menatap Brenda, mata lainnya melirik ke pipa bocor. "Peluangnya," katanya dengan suara monoton yang sedikit bergetar, hasil dari vokoder universalnya yang murah, "kurang lebih sama dengan peluang seekor tapir memenangkan kontes puisi antar-spesies di Rigel VII. Tapi," tambahnya, melihat ekspresi kecewa Brenda, "lantai ini akan sangat bersih. Itu pasti." Ia kembali mengepel, pola spiralnya kali ini tampak lebih tegas.
+
+## Krisis Serbet dan Kebenaran yang Fleksibel
+
+Kehidupan di S.S. Keliru Arah terus berjalan dengan absurditasnya yang tenang. Para penumpang mulai beradaptasi. Mereka menggunakan nebula sebagai latar belakang swafoto, mengeluh bahwa bintang neutron terlalu terang untuk tidur siang, dan memperdebatkan apakah rasa debu kosmik lebih enak dipanggang atau direbus. Aktivitas kapal tetap berjalan: kelas aerobik gravitasi nol, turnamen shuffleboard medan gaya, dan tentu saja, bingo yang dipimpin oleh Kapten Pumble sendiri, yang tampaknya lebih bersemangat meneriakkan "B-12!" daripada mengeluarkan perintah navigasi yang berarti.
+
+Namun, krisis akhirnya datang, bukan dalam bentuk lubang hitam atau serangan bajak laut luar angkasa, melainkan dalam bentuk yang jauh lebih mengerikan: persediaan serbet makan malam dengan lipatan angsa hampir habis.
+
+"Ini bencana!" seru Kapten Pumble di anjungan, mondar-mandir dengan panik. "Bagaimana kita bisa menyajikan makan malam gala tanpa serbet lipat angsa? Ini melanggar Protokol Perhotelan Maritim Antar Bintang pasal 17, sub-bagian C, paragraf 4a! Reputasi kita hancur!"
+
+Kevin, petugas navigasi, mencoba menyela. "Kapten, ada anomali energi aneh mendekat dari sektor tiga..."
+
+"Tidak sekarang, Kevin!" bentak Kapten. "Prioritas! Kita butuh angsa kertas! Mungkin Gnorman bisa membuatnya? Dia tampak cekatan dengan tangannya... atau tentakelnya... atau apa pun itu."
+
+Sementara Kapten Pumble sibuk mengatur operasi darurat pencarian serbet alternatif (ada proposal untuk menggunakan peta bintang bekas, tapi ditolak karena dianggap kurang higienis), Brenda Klaxon akhirnya menemukan sesuatu yang menarik di kalkulatornya. Bukan solusi untuk kembali ke Bumi, tapi sebuah pola. Pola dalam fluktuasi energi aneh yang dilaporkan Kevin, pola dalam jadwal kedatangan "ikan paus" luar angkasa pemakan antena, bahkan pola dalam kebocoran pipa pelangi yang sering dibersihkan Gnorman. Semuanya tampak terhubung, tapi bagaimana?
+
+Di sudut lain kapal, Gnorman menerima transmisi mendesak dari atasannya. "Pengamat 7G-Alpha, laporan situasi. Terdeteksi gangguan formulir C-7b/Gamma. Perusahaan kapal pesiar Bumi telah menyadari kesalahan rute. Mereka menawarkan solusi: pengalihan sementara ke 'Paket Wisata Lubang Cacing Kejutan' dengan diskon 15% untuk perjalanan berikutnya. Instruksi Anda: terus amati dan jangan mengintervensi. Dan tolong, berhenti membuat pola spiral dengan pel Anda, itu mengganggu sensor kami."
+
+Gnorman menghela napas (atau melakukan tindakan fisiologis alien yang setara). Manusia memang membingungkan. Mereka tersesat di kosmos, menghadapi fenomena yang menentang fisika, namun krisis terbesar mereka adalah kekurangan serbet berbentuk unggas air. Mungkin, pikirnya, ketidakpedulian inilah yang membuat mereka begitu tangguh, atau mungkin hanya sangat, sangat aneh.
+
+Ia melihat ke luar jendela, ke hamparan bintang yang tak terhitung jumlahnya. S.S. Keliru Arah terus melaju, sebuah pulau kecil berisi kebingungan dan bingo di lautan kosmik yang luas. Apakah mereka akan kembali? Mungkin. Apakah mereka akan belajar sesuatu? Mungkin tidak. Tapi setidaknya, lantainya akan bersih. Dan bagi Gnorman, dalam skema besar alam semesta, itu sudah cukup berarti. Brenda Klaxon, di dek kolam, melihat ke kalkulatornya lagi. Pola itu... rasanya hampir seperti... tidak, tidak mungkin. Tapi angka-angka tidak berbohong. Pola itu cocok dengan irama lagu tema *reality show* "Siapa yang Mau Menikahi Konglomerat Zorgon?". Mungkin wanita di sebelah tadi ada benarnya. Mungkin ini semua hanyalah bagian dari paket hiburan yang sangat, sangat aneh.
+
+Kapten Pumble akhirnya menemukan solusi serbet: ia memerintahkan kru untuk melipat menu makan malam menjadi bentuk origami yang samar-samar menyerupai burung camar yang kurang gizi. Krisis teratasi. Pelayaran bisa berlanjut. Menuju... entah ke mana.
+
+---
+**Illustration:** "A middle-aged woman, Brenda Klaxon, wearing large sunglasses and a wide-brimmed beach hat, tries to sunbathe on a tilting deck chair aboard a cruise ship floating in space. Spectacular swirling nebulas in purple, green, and blue fill the background. Nearby, a small, slightly green-skinned janitor alien, Gnorman, with independently roving eyes, mops the deck with a strange multi-tentacled mop, leaving a faint rainbow trail. The overall mood is absurdly casual despite the cosmic setting. Style: humorous, detailed, slightly retro sci-fi."

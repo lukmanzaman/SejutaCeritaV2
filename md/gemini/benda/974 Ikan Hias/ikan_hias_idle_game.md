@@ -1,0 +1,101 @@
+# Operasi Gelembung Semesta Kecil
+
+Pak Sobirin adalah pria yang menemukan kenyamanan dalam keteraturan. Pensiunan kepala bagian pembukuan di sebuah pabrik kecap yang produksinya lebih banyak menghasilkan aroma menyengat daripada kecap berkualitas, hidupnya kini berputar di sekitar jadwal minum teh pukul empat sore, menyusun koleksi perangko berdasarkan gradasi warna (bukan negara atau tahun), dan memastikan lipatan serbet makannya membentuk sudut tepat 90 derajat. Dunia luar, dengan segala kekacauan dan ketidakpastiannya, adalah sesuatu yang ia amati dari balik jendela ruang tamunya yang selalu bersih, seperti menonton dokumenter alam liar yang sedikit mengecewakan.
+
+Namun, kekosongan jadwal pasca-pensiun mulai menggerogoti benteng keteraturannya. Atas saran Bu Wati, tetangganya yang energetik dan sumber gosip utama kompleks perumahan Taman Harmoni Asri III (yang ironisnya sering tidak harmonis dan jauh dari asri), Pak Sobirin memutuskan untuk mengisi kekosongan itu dengan hobi baru: memelihara ikan hias. Sebuah akuarium berukuran sedang, lengkap dengan filter internal, lampu LED hemat energi, dan segenggam kerikil berwarna pastel yang menenangkan, kini menghuni sudut ruang tamunya.
+
+## Akuisisi Fauna Akuatik dan Artefak Misterius
+
+Proses pemilihan penghuni akuarium dilakukan Pak Sobirin dengan ketelitian layaknya audit akhir tahun. Setelah riset intensif selama tiga hari penuh—termasuk membaca forum daring obskur berjudul "Diskusi Insang dan Sirip Nusantara"—pilihannya jatuh pada: seekor Guppy jantan flamboyan dengan ekor yang megar seperti kipas penari kabuki (dinamai Si Jambul Merona), seekor ikan Sapu-Sapu jenis Plecostomus dengan ekspresi wajah permanen seperti baru saja membaca berita kenaikan pajak (dinamai Kapten Kerut), dan tiga ekor Neon Tetra yang selalu berenang dalam formasi segitiga sama sisi yang presisi (secara kolektif dijuluki Trio Kwek-Kwek, sebuah nama yang diprotes keras oleh naluri keteraturan Pak Sobirin tapi entah kenapa terasa pas).
+
+Semua perlengkapan dibeli dari "AquaFantasia", toko ikan hias lokal yang dikelola oleh Pak Jajang, seorang pria kurus dengan kumis melintang dan tatapan mata yang seolah menyimpan rahasia algoritma pasang surut air laut. Selain peralatan standar, Pak Jajang menyertakan sebuah bonus "gratis ongkos kedip": sebuah batu dekorasi berwarna ungu kusam dengan bintik-bintik perak yang berkilauan samar ketika terkena cahaya lampu LED akuarium. "Ini... uh... penstabil pH kosmik," jelas Pak Jajang dengan nada datar, seolah menjelaskan fungsi penjepit kertas. Pak Sobirin, yang lebih percaya pada data terukur daripada istilah "kosmik", hanya mengangguk sopan dan meletakkan batu aneh itu di sudut belakang akuarium, tersembunyi di balik replika tanaman Anubias plastik. Baginya, batu itu hanyalah pengganggu estetika minimalis akuariumnya, sebuah variabel tak terduga dalam persamaan visual yang ingin ia ciptakan. Ia bahkan mencatatnya dalam buku log akuariumnya sebagai "Item Dekoratif Tidak Teridentifikasi #1 (Potensi Sumber Alga?)".
+
+Kehidupan akuatik Pak Sobirin dimulai dengan rutinitas yang menenangkan. Memberi makan dua kali sehari (tepat pukul 07:15 dan 18:30), mengukur suhu air setiap jam, dan mencatat jumlah gelembung yang dihasilkan filter per menit (rata-rata 47.3, dengan deviasi standar 2.1). Si Jambul Merona dengan genit memamerkan ekornya, Kapten Kerut menempel di kaca dengan dedikasi seorang petugas parkir, dan Trio Kwek-Kwek melakukan patroli formasi mereka. Semuanya berjalan sesuai rencana, teratur, dan membosankan—persis seperti yang diinginkan Pak Sobirin.
+
+## Anomali Gelembung dan Kemunculan Antarmuka Tak Diundang
+
+Seminggu berlalu dalam kedamaian akuatik yang terukur. Hingga suatu Selasa pagi, saat Pak Sobirin sedang melakukan observasi rutin sambil menyeruput teh melati paginya, sesuatu yang aneh terjadi. Si Jambul Merona, dalam usahanya memikat perhatian seekor siput Keong Tanduk yang jelas-jelas tidak tertarik, berenang terlalu dekat dengan batu ungu misterius itu. Tepat saat sirip ekornya yang berwarna jingga menyentuh permukaan batu, sebuah kilatan cahaya perak yang sangat redup terpancar dari batu itu. Bersamaan dengan itu, ponsel Pak Sobirin yang tergeletak di meja samping akuarium—ponsel model lama yang biasanya hanya digunakan untuk menelpon tukang ledeng dan menerima SMS pengingat tagihan listrik—bergetar pelan dan layarnya menyala, menampilkan angka "1" besar berwarna hijau neon sebelum kembali padam.
+
+Pak Sobirin mengerjap. "Gangguan optik," gumamnya, menyalahkan pantulan sinar matahari pagi atau mungkin teh melatinya yang sedikit terlalu kuat. Ia mencatat kejadian itu di log-nya: "Pukul 08:03 - Observasi anomali visual minor dekat Item Dekoratif #1. Investigasi lebih lanjut diperlukan jika terulang."
+
+Namun, kejadian itu terulang. Beberapa jam kemudian, Kapten Kerut, dalam gerakannya yang lambat dan megah seperti kapal tanker, mengeluarkan serangkaian gelembung udara saat membersihkan alga dekat batu ungu. Lima gelembung. Ponsel Pak Sobirin bergetar lagi, kali ini menampilkan angka "5". Lalu, Trio Kwek-Kwek, dalam sebuah manuver formasi dadakan yang membentuk huruf "L" (mungkin singkatan dari "Lapar"?), melesat melewati batu itu. Ponsel Pak Sobirin bergetar hebat, menampilkan angka "10".
+
+Jantung Pak Sobirin mulai berdebar tidak teratur, mengabaikan jadwal detaknya yang biasanya presisi. Ini bukan gangguan optik. Ini pola. Dan jika ada satu hal yang Pak Sobirin kuasai, itu adalah mengenali pola. Dengan tangan sedikit gemetar, ia mengambil ponselnya. Tidak ada aplikasi baru yang terinstal. Tidak ada notifikasi aneh selain angka-angka tadi. Ia mencoba mengetuk layar, membuka menu, mencari petunjuk. Nihil. Hingga akhirnya, ia secara tidak sengaja menekan tombol volume naik dan tombol power secara bersamaan—kombinasi yang biasanya tidak melakukan apa-apa pada ponsel tuanya.
+
+Layar ponselnya berkedip, lalu menampilkan antarmuka grafis sederhana yang tampak seperti dibuat dengan perangkat lunak presentasi tahun 90-an. Judulnya terpampang jelas: **AquaIdle Tycoon: Edisi Gelembung Semesta Kecil**. Di bawahnya, ada gambar skematis akuarium Pak Sobirin, lengkap dengan representasi ikonik Si Jambul Merona, Kapten Kerut, dan Trio Kwek-Kwek. Di pojok kanan atas, tertera angka: 16 Koin Gelembung (KG). Rupanya, ponselnya, entah bagaimana caranya, telah tersinkronisasi dengan aktivitas di akuariumnya, dan batu ungu itu adalah semacam... sensor? Atau portal? Atau keduanya?
+
+Narator di kepala Pak Sobirin (yang biasanya hanya mengomentari kerapian lipatan celananya) mulai berbisik bahwa ini mungkin hanya halusinasi akibat terlalu banyak menghirup uap air akuarium. Tapi angka 16 KG di layar ponselnya terasa sangat nyata. Dan ide "mengoptimalkan" produksi Koin Gelembung mulai menggelitik naluri akuntannya yang lama tertidur.
+
+## Eskalasi Produktivitas dan Upgrade Aneh
+
+Pak Sobirin kini memiliki tujuan baru yang jauh lebih menggairahkan daripada menyusun perangko. Akuariumnya bukan lagi sekadar hobi pasif, melainkan sebuah mesin penghasil Koin Gelembung virtual yang harus dioptimalkan efisiensinya. Log akuariumnya kini dipenuhi tabel-tabel kompleks yang melacak korelasi antara jenis makanan, posisi dekorasi, fase bulan (ia mulai curiga ada pengaruhnya), dan produksi KG per jam (KG/Jam).
+
+Fokus utamanya adalah meningkatkan output. Ia mulai bereksperimen. Musik klasik (Mozart Sonata No. 11) tampaknya membuat Si Jambul Merona sedikit lebih aktif (+0.5 KG/Jam) tapi membuat Kapten Kerut semakin murung dan menolak keluar dari balik filter (-1 KG/Jam). Musik dangdut koplo (via ponsel yang didekatkan ke kaca) menyebabkan kepanikan massal dan penurunan drastis produksi KG (-5 KG/Jam), serta protes halus dari Bu Wati mengenai "suara hajatan aneh di jam sepi".
+
+Kunjungan berikutnya ke AquaFantasia menjadi lebih terarah. Pak Sobirin tidak lagi mencari tanaman hias atau obat anti-jamur. Ia mencari cara meningkatkan KG.
+"Pak Jajang," katanya dengan nada konspiratif, "apakah Anda punya... makanan ikan... yang bisa meningkatkan... uh... *vitalitas gelembung*?"
+Pak Jajang mengelus kumisnya. "Ah, maksud Bapak Pelet Peningkat Produktivitas Gelembung Super Ekstra?" tanyanya, seolah itu adalah produk paling umum di dunia. Ia meraih sebuah kemasan berwarna perak mengkilap dari bawah meja kasir. Labelnya hanya bertuliskan "PPGS-X" dengan huruf kecil. "Efek samping minor: ikan mungkin jadi sedikit... ambisius."
+
+Pak Sobirin membelinya tanpa ragu. Hasilnya instan. KG/Jam melonjak 25%. Si Jambul Merona mulai berenang dengan kecepatan manuver jet tempur mini, Trio Kwek-Kwek melakukan formasi yang semakin kompleks (termasuk bentuk limas segi empat dan sesekali, secara mengkhawatirkan, simbol tak terhingga), bahkan Kapten Kerut terlihat sedikit lebih... bersemangat, mengeluarkan gelembung dengan ritme yang hampir seperti kode morse. Obsesi Pak Sobirin semakin dalam. Angka KG di ponselnya terus bertambah. Fokusnya terpaku pada angka itu, mengabaikan detail-detail kecil lainnya.
+
+Dengan akumulasi KG yang cukup, Pak Sobirin mulai menjelajahi menu "Upgrade" di antarmuka AquaIdle Tycoon. Toko upgrade ini, anehnya, hanya bisa diakses dengan memindai kode batang tersembunyi di balik label PPGS-X menggunakan kamera ponselnya. Upgrade yang ditawarkan sungguh di luar nalar.
+
+*   **Upgrade #1: Filter Nyanyian Keroncong Minor (500 KG):** Deskripsi: "Menenangkan jiwa akuatik dengan alunan melodi nostalgia, sedikit sedih. Bonus +10% KG."
+    Pak Sobirin membelinya. Malam itu, filter akuariumnya benar-benar mulai menyenandungkan lagu "Bengawan Solo" dalam kunci minor dengan suara bariton yang agak serak. Ikan-ikannya tampak sedikit melankolis, tapi produksi KG memang meningkat. Bu Wati mengetuk pintu malam itu, bertanya apakah Pak Sobirin sedang belajar ukulele. Pak Sobirin hanya tersenyum misterius.
+*   **Upgrade #2: Tanaman Anubias Peramal Cuaca Lokal (1500 KG):** Deskripsi: "Sinergi klorofil dan algoritma meteorologi partikel sub-ruang. Akurasi 87%. Bonus +5 KG/Jam."
+    Setelah dibeli, replika tanaman Anubias plastik di sudut akuarium mulai bergetar pelan setiap pagi. Di daun terbesarnya, muncul tulisan embun samar yang meramalkan cuaca hari itu dengan detail yang mengerikan. "Cerah berawan, potensi hujan gerimis lokal skala mikro di atas rak buku bagian fiksi ilmiah pukul 14:32. Suhu 28°C." Awalnya Pak Sobirin menganggapnya fitur lucu, lelucon pemrograman. Hingga suatu sore, tepat pukul 14:32, sebuah awan seukuran kepalan tangan terbentuk di atas rak bukunya dan menjatuhkan beberapa tetes air tepat mengenai koleksi novel Isaac Asimov-nya. Ia mulai merasa sedikit... khawatir. Tapi hei, +5 KG/Jam!
+*   **Upgrade #3: Pengganda Gelembung Partikel Subatomik (5000 KG):** Deskripsi: "Memanfaatkan fluktuasi kuantum untuk membelah setiap gelembung menjadi dua. Peringatan: dapat menyebabkan paradoks temporal skala kecil jika digunakan dekat lubang hitam mini."
+    Produksi gelembung Kapten Kerut kini tampak seperti air mendidih. KG/Jam melesat. Pak Sobirin merasa seperti raja industri gelembung. Ia mengabaikan peringatan lubang hitam mini, menganggapnya humor pengembang game.
+
+Fokus Pak Sobirin sepenuhnya pada angka KG, pada *game*. Ia hampir tidak menyadari bahwa setiap kali Kapten Kerut murung (yang mana sering terjadi, terutama saat lagu keroncong filter mencapai bagian paling menyayat hati), langit di luar jendelanya menjadi mendung kelabu. Ia juga mengabaikan getaran aneh pada perabotan rumahnya setiap kali Si Jambul Merona melakukan manuver kecepatan tinggi setelah menyantap PPGS-X. Semua itu hanyalah data latar, noise dalam sistem yang terpenting: akumulasi Koin Gelembung. Narator di kepalanya kini lebih sibuk menghitung potensi KG daripada mengomentari lipatan celana.
+
+## Harmonisasi Realitas dan Protes Udang Antar-Dimensi
+
+Keadaan mulai lepas kendali ketika Pak Sobirin, dalam puncak obsesinya, membeli upgrade termahal yang tersedia: **Harmonisator Realitas Akuatik (10.000 KG)**. Deskripsinya menjanjikan: "Menyelaraskan medan bio-energetik akuatik dengan matriks realitas lokal untuk peningkatan kejernihan warna ikan sebesar 15% dan bonus KG sporadis." Di bagian paling bawah, dengan huruf super kecil yang hanya bisa dibaca dengan kaca pembesar dan niat kuat, tertulis: *"Efek samping potensial: sinkronisasi parsial kondisi psiko-emosional fauna akuatik dengan lingkungan sekitar dalam radius 15 meter. Tanggung jawab ditanggung pengguna."*
+
+Pak Sobirin, tentu saja, hanya membaca bagian bonus KG dan peningkatan warna. Ia menekan tombol "Beli".
+
+Efeknya tidak langsung terasa pada warna ikan (Si Jambul Merona tetap flamboyan seperti biasa). Namun, efek sampingnya mulai merayap ke dalam realitas rumah Pak Sobirin. Saat Kapten Kerut sedang dalam fase pemurungan akut (mungkin karena teringat masa lalunya di Sungai Amazon, atau mungkin karena filter menyanyikan "Jembatan Merah" dengan nada fals), seluruh rumah terasa suram dan dingin, bahkan AC pun tampak bekerja lebih keras tanpa hasil. Sebaliknya, ketika Trio Kwek-Kwek berhasil melakukan formasi Bintang Daud yang kompleks (menghasilkan bonus 50 KG!), lampu-lampu di rumah berkedip gembira dan teko listrik Pak Sobirin mendidih sendiri.
+
+Bu Wati semakin curiga. Ia mulai mengamati rumah Pak Sobirin dari balik tirai jendela dapurnya, sesekali menggunakan teropong mainan anaknya yang berbentuk seperti wortel. Ia melaporkan adanya "cahaya disko ungu" dari akuarium dan "suara mirip paus terdampar sedang main keroncong" pada suaminya, Pak RT, yang hanya menyarankan Bu Wati untuk mengurangi konsumsi kopi.
+
+Puncaknya terjadi pada hari Sabtu sore. Trio Kwek-Kwek, mungkin karena dosis PPGS-X yang sedikit berlebih, melakukan manuver formasi paling gila yang pernah ada. Mereka berputar, melesat, dan membentuk sesuatu yang menyerupai diagram sirkuit yang rumit tepat di depan batu ungu. Ponsel Pak Sobirin berbunyi nyaring, bukan getaran biasa. Di layar muncul notifikasi: **"Upgrade Tersembunyi Terpicu: Portal Dimensi Saku Rasa Udang (Biaya: -500 KG. Status: AKTIF)."**
+
+Sebelum Pak Sobirin sempat memproses apa artinya, sudut akuarium tempat batu ungu berada mulai beriak seperti permukaan air yang diganggu. Udara di ruangan tiba-tiba dipenuhi aroma udang rebus yang sangat kuat, begitu pekat hingga mengalahkan bau kecap yang kadang masih tercium dari pabrik lama Pak Sobirin. Riakan itu kemudian terbuka, membentuk sebuah lubang oval kecil seukuran kepalan tangan, bersinar dengan cahaya oranye lembut, dan mengeluarkan lebih banyak lagi aroma udang.
+
+Tepat pada saat itu, bel pintu berbunyi. Bu Wati, dengan membawa sepiring onde-onde sebagai alasan kunjungan, masuk dengan senyum lebar yang langsung membeku ketika hidungnya menangkap aroma udang kosmik.
+"Pak Sobirin," katanya tergagap, matanya terpaku pada portal beriak di akuarium, "Sejak kapan Bapak beternak... udang dimensi lain?"
+
+Pak Sobirin tidak bisa menjawab. Dari dalam portal itu, terdengar suara-suara kecil bernada tinggi, seperti sekumpulan Alvin and the Chipmunks yang sedang berdebat sengit. Lalu, sesosok makhluk kecil muncul di tepi portal. Bentuknya seperti udang windu, tapi berdiri tegak dengan dua kaki kecil, mengenakan rompi biru lusuh dan topi kertas koran. Ia membawa spanduk mini yang terbuat dari daun selada layu, bertuliskan: **"UDANG BERSATU! TOLAK EKSPLOITASI GELEMBUNG! JAM KERJA LAYAK!"**
+
+Di belakangnya, muncul lebih banyak lagi udang berseragam, membawa spanduk-spanduk lain: "PPGS-X = PERBUDAKAN!", "KAMI BUKAN MESIN KOIN!", "MANA THR KAMI?". Rupanya, Pelet Peningkat Produktivitas Gelembung Super Ekstra dibuat oleh koloni udang cerdas dari dimensi lain yang diperbudak untuk menghasilkan bahan aktif peningkat gelembung. Dan batu ungu itu? Ternyata bukan penstabil pH kosmik, melainkan pemancar sinyal antar-dimensi yang secara tidak sengaja menginstal versi beta AquaIdle Tycoon ke akuarium Pak Sobirin sebagai bagian dari uji coba pemasaran viral yang gagal total. Harmonisator Realitas Akuatik telah memperkuat sinyal, memungkinkan para udang membuka portal protes mereka.
+
+Bu Wati menjerit pelan, lalu pingsan dengan anggun di atas sofa motif bunga Pak Sobirin, onde-ondenya berhamburan.
+
+## Deaktivasi Darurat dan Gema Obsesi
+
+Pak Sobirin panik. Di satu sisi, ia memiliki sekelompok udang antar-dimensi yang sedang melakukan demonstrasi di akuariumnya. Di sisi lain, Bu Wati terkapar tak sadarkan diri. Dan di sisi lain lagi (Pak Sobirin mulai merasa kamarnya memiliki terlalu banyak sisi), ponselnya masih menampilkan angka KG yang terus bertambah berkat kepanikan ikan-ikannya.
+
+"Bagaimana cara mematikannya?!" seru Pak Sobirin pada udang pemimpin demo.
+"Hancurkan Pemancarnya, wahai Penindas Berbasis Karbon!" pekik si udang, menunjuk ke arah batu ungu dengan capitnya. "Itu satu-satunya cara memutuskan koneksi eksploitatif ini!"
+
+Pak Sobirin ragu. Batu itu... batu itu juga memberikan bonus pasif +5 KG/Jam. Menghancurkannya berarti mengorbankan pendapatan gelembung yang stabil. Naluri akuntannya berperang melawan kepanikan dan aroma udang yang semakin menyesakkan.
+
+Namun, sebelum Pak Sobirin mengambil keputusan, intervensi datang dari sumber yang tak terduga. Kapten Kerut, yang tampaknya sudah muak dengan musik keroncong, ramalan cuaca yang selalu benar (membuatnya sulit merencanakan jadwal menempel di kaca), dan kini invasi udang beraroma kuat, tiba-tiba melesat dari tempat persembunyiannya di balik filter. Dengan kekuatan yang tak terduga dari seekor ikan sapu-sapu yang biasanya lesu, ia menabrakkan dirinya dengan keras ke batu ungu itu.
+
+*KRAK!*
+
+Batu ungu itu retak, lalu pecah berkeping-keping. Portal udang beriak hebat, lalu menyusut dan lenyap dalam kilatan cahaya oranye terakhir, meninggalkan keheningan dan aroma udang yang perlahan memudar. Filter berhenti menyanyikan keroncong. Tanaman Anubias kembali menjadi plastik bodoh. Ponsel Pak Sobirin menampilkan pesan: "Koneksi ke AquaIdle Tycoon terputus. Terima kasih telah bermain (dan mengeksploitasi?)." Angka KG membeku, lalu menghilang.
+
+Akuarium itu kembali normal. Tenang. Membosankan.
+
+Pak Sobirin menghela napas lega. Ia menepuk-nepuk pipi Bu Wati hingga ia siuman, meyakinkannya bahwa itu semua hanyalah mimpi buruk akibat onde-onde basi (meskipun onde-ondenya baru dibuat pagi itu). Setelah Bu Wati pulang dengan wajah bingung dan sedikit berbau udang, Pak Sobirin mulai membersihkan kekacauan itu.
+
+Saat ia mengumpulkan pecahan batu ungu, sebuah serpihan kecil di tangannya berkedip samar. Sangat samar, hampir tak terlihat. Bersamaan dengan itu, ponsel tuanya bergetar sekali lagi, sangat pelan. Di layarnya, muncul notifikasi singkat sebelum padam:
+
+**"AquaIdle Tycoon LITE Version activated. Basic Bubble Coin generation enabled (+0.1 KG/Hour). Connection unstable. Consider upgrading your dimensional transceiver?"**
+
+Pak Sobirin menatap serpihan batu di tangannya, lalu ke akuariumnya yang kini sunyi. Si Jambul Merona berenang malas, Kapten Kerut kembali menempel di kaca dengan ekspresi bosan, Trio Kwek-Kwek berenang acak. Normal. Tapi di mata Pak Sobirin, sebuah kilatan baru mulai tampak. Kilatan obsesi lama yang sulit padam. Mungkin... mungkin sedikit KG pasif tidak ada salahnya, bukan? Hanya untuk memantau...
+
+---
+**Illustration:** "An absurdly detailed scene inside a living room. An aquarium sits on a stand, but instead of just fish, a small, shimmering orange portal hovers in the corner of the tank. Tiny, shrimp-like creatures wearing protest vests and holding miniature signs ('Shrimp United!', 'Fair Wages for Bubbles!') are emerging from the portal. An elderly, neat man in pajamas (Pak Sobirin) looks horrified at the aquarium. Next to him, a middle-aged woman (Bu Wati) has fainted dramatically onto a floral sofa, scattering small round cakes (onde-onde). The fish inside the aquarium (a flamboyant guppy, a grumpy pleco, three neon tetras) look panicked. The filter in the aquarium vaguely resembles a tiny gramophone playing sad music. A plastic plant inside has faint glowing words 'Local Micro-Meteor Shower Alert' written on its leaf. The overall style is whimsical, slightly chaotic, and humorous."

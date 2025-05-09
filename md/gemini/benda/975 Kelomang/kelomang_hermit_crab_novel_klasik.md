@@ -1,0 +1,88 @@
+# Drama di Rak Miniatur
+
+## Bab I: Tragedi Seukuran Liliput di Lorong Sastra
+
+Perpustakaan Pustaka Fajar Senja bukanlah tempat yang biasanya diasosiasikan dengan intrik internasional, spionase antar-rak, atau bahkan sekadar kehilangan penjepit kertas yang signifikan. Perpustakaan ini adalah monumen agung untuk kebosanan yang terorganisir dengan baik, sebuah benteng pertahanan terakhir melawan kekacauan informasi digital yang hingar-bingar, dijaga ketat oleh Ibu Retno Widyastuti, seorang wanita yang formulir permohonan kartu anggotanya lebih tebal dari beberapa novel tipis di bagian fiksi remaja. Wangi debu buku berpadu harmonis dengan aroma samar cairan pembersih lantai beraroma pinus artifisial, menciptakan suasana yang hanya bisa digambarkan sebagai "menenangkan secara administratif."
+
+Namun, di tengah kedamaian birokratis inilah sebuah krisis mulai merebak, sebuah anomali yang mengganggu harmoni desimal Dewey dan mengancam tatanan katalog yang sudah susah payah dijaga Ibu Retno. Krisis ini tidak melibatkan manuskrip langka yang dicuri atau ensiklopedia edisi pertama yang dirusak. Tidak, masalahnya jauh lebih kecil, secara harfiah. Koleksi Novel Klasik Miniatur Perpustakaan Pustaka Fajar Senja—serangkaian mahakarya sastra dunia yang dicetak dalam ukuran yang pas untuk rumah boneka atau hamster yang sangat terpelajar—mulai menghilang satu per satu.
+
+Awalnya, Ibu Retno menganggapnya sebagai kesalahan inventarisasi. Mungkin *Moby Dick* mini terguling di belakang rak, atau *War and Peace* seukuran perangko terselip di antara bantal sofa ruang baca. Ia mengisi Formulir Pelaporan Kehilangan Aset Minor (rangkap tiga, tinta biru), melakukan pemeriksaan silang dengan Daftar Inventaris Barang Bergerak Perpustakaan (sub-seksi 7B: Barang Dekoratif Edukatif), dan bahkan mempertimbangkan untuk mengajukan Memo Permintaan Audit Internal Skala Kecil (setelah mendapat persetujuan Kepala Bagian Pelayanan Publik, tentu saja).
+
+Tetapi kemudian, *Pride and Prejudice* seukuran kuku jempol ikut lenyap. Disusul *Crime and Punishment* yang bahkan lebih kecil dari penghapus pensil. Pola mulai terbentuk, pola yang mengerikan dan membingungkan. Ini bukan kecerobohan. Ini adalah pencurian berantai yang disengaja, dilakukan dengan presisi dan, tampaknya, selera sastra yang cukup tinggi.
+
+"Ini tidak masuk akal, Gugun," keluh Ibu Retno kepada Pak Gugun, petugas kebersihan perpustakaan yang lebih banyak menghabiskan waktunya merenungkan misteri mengapa debu selalu memilih berkumpul di tempat yang paling sulit dijangkau daripada benar-benar membersihkannya. "Siapa yang mau mencuri novel sekecil ini? Apa gunanya? Terlalu kecil untuk dibaca tanpa mikroskop, terlalu rapuh untuk dijadikan ganjal pintu."
+
+Pak Gugun, sambil menyandarkan sapunya dengan gaya seorang filsuf yang baru saja menemukan makna kehidupan di ujung gagang kayu, mengangguk perlahan. "Mungkin," ujarnya dengan nada penuh rahasia, "ini bukan *siapa*, Bu Retno. Mungkin ini *apa*." Ia membungkuk sedikit, suaranya berbisik konspiratif. "Saya punya teori. Tungau debu. Tapi bukan sembarang tungau debu. Tungau debu yang telah berevolusi. Mereka mengembangkan kecerdasan kolektif dan, mungkin, apresiasi terhadap narasi kompleks."
+
+Ibu Retno menatap Pak Gugun dengan pandangan kosong selama beberapa detik, mencoba memproses informasi tersebut melalui filter logika birokratisnya. Otaknya gagal menemukan formulir yang sesuai untuk merespons teori tentang tungau debu cerdas pencinta Dostoevsky. Ia memutuskan untuk mengabaikannya. "Saya akan memasang kamera pengawas miniatur," gumamnya lebih pada dirinya sendiri. "Jika perlu, saya akan mengajukan anggaran khusus."
+
+## Bab II: Perkenalan dengan Sang Kolektor Eksentrik
+
+Pelaku utama dalam drama miniatur ini, meskipun belum diketahui oleh Ibu Retno dan Pak Gugun (yang masih sibuk mengembangkan hipotesis tentang preferensi genre tungau debu), adalah sesosok makhluk yang jauh lebih kompleks dan, bisa dibilang, lebih ambisius daripada tungau debu mana pun. Namanya, setidaknya dalam lingkaran sosialnya sendiri yang sebagian besar terdiri dari dirinya sendiri dan sesekali interaksi canggung dengan kerikil, adalah Kromo Sastrawan.
+
+Kromo adalah seekor kelomang. Bukan kelomang biasa yang puas dengan cangkang siput standar atau botol bekas yang terdampar di pantai. Kromo memiliki jiwa seorang seniman, seorang kurator, seorang… penikmat tekstur halus kertas berkualitas tinggi yang dicetak dengan mahakarya sastra. Cangkangnya saat ini adalah sebuah karya seni tersendiri—cangkang kerang laut yang cukup standar, tetapi dengan beberapa modifikasi aneh. Ada sedikit bekas lecet di dekat puncak spiralnya, sebuah cacat yang sangat mengganggu Kromo, dan ada juga sebotol kecil bekas cat kuku berwarna perak pudar yang entah bagaimana selalu terseret bersamanya, terikat oleh seutas serat rumput laut kering yang kuat. Botol itu bertuliskan merek yang hampir tak terbaca: "Kilau Abadi 5000".
+
+Kromo sering terlihat berkeliaran di sekitar Perpustakaan Pustaka Fajar Senja, terutama di dekat rak pajangan novel miniatur. Gerakannya lambat, penuh pertimbangan, seolah-olah setiap langkahnya adalah bagian dari sebuah esai filosofis tentang eksistensi krustasea di lingkungan urban. Ia akan berhenti di depan pajangan, mengamati deretan buku-buku kecil dengan intensitas yang biasanya hanya diperuntukkan bagi predator yang mengintai mangsa atau kritikus seni yang sedang mempersiapkan ulasan pedas. Capitnya yang kecil akan bergesekan perlahan, seolah sedang menimbang bobot naratif *Great Expectations* versus potensi aerodinamis *Don Quixote* jika diaplikasikan dengan benar.
+
+Tentu saja, Ibu Retno pernah melihat Kromo. Ia menganggapnya sebagai salah satu keanehan kecil yang harus ditoleransi dalam ekosistem perpustakaan, seperti pembaca yang tertidur sambil mendengkur di bagian referensi atau remaja yang mencoba menyelinapkan makanan ringan beraroma tajam. Ia pernah mencoba mengusir Kromo dengan sapu lidi (setelah mengisi Formulir Laporan Interaksi dengan Fauna Non-Standar), tetapi Kromo hanya mundur dengan kecepatan glasial sebelum kembali lagi beberapa jam kemudian, seolah tidak terjadi apa-apa. Keberadaan botol "Kilau Abadi 5000" yang selalu dibawanya dianggap Ibu Retno sebagai sampah kecil yang tak sengaja tersangkut—bukti lain dari ketidakpedulian pengunjung terhadap kebersihan.
+
+Apa yang tidak disadari Ibu Retno adalah bahwa Kromo bukan sekadar pengunjung. Ia adalah seorang kolektor, seorang alkemis sastra. Dan novel-novel miniatur itu bukanlah target pencurian biasa. Mereka adalah bahan baku.
+
+## Bab III: Investigasi yang Semakin Absurd
+
+Upaya Ibu Retno untuk mengungkap misteri hilangnya novel miniatur semakin intens dan, bisa ditebak, semakin birokratis. Kamera pengawas miniatur yang akhirnya berhasil ia dapatkan (setelah memenangkan pertempuran sengit dengan departemen pengadaan barang mengenai definisi "kebutuhan mendesak" versus "keinginan eksentrik") ternyata lebih banyak merekam getaran rak akibat langkah kaki Pak Gugun atau siluet kabur seekor lalat yang sedang mengalami krisis arah.
+
+Ia kemudian beralih ke metode yang lebih proaktif. Mengikuti saran samar dari buku panduan keamanan perpustakaan edisi 1987 yang ditemukannya di gudang, ia mencoba memasang "jebakan non-invasif." Ini termasuk menaburkan bubuk talk di sekitar rak miniatur (dengan harapan menangkap jejak kaki pelaku, meskipun ia tidak yakin jejak kaki seperti apa yang harus dicari), memasang benang tipis yang terhubung ke lonceng kecil (yang hanya berbunyi ketika Pak Gugun menyenggolnya saat mengepel), dan bahkan meninggalkan beberapa novel miniatur tiruan yang diolesi lem super (yang mengakibatkan jari telunjuk Ibu Retno sendiri menempel pada salinan mini *The Odyssey* selama dua jam).
+
+"Ini pasti ulah sindikat," gumam Ibu Retno sambil mencoba melepaskan jarinya dengan hati-hati, merujuk pada Formulir Pelaporan Insiden Terkait Perekat (Lampiran C: Cidera Petugas). "Sindikat pencuri barang-barang kecil. Mungkin mereka menjualnya di pasar gelap kolektor rumah boneka? Atau mungkin ini bagian dari konspirasi yang lebih besar? Bisa jadi mata-mata internasional menggunakan novel mini sebagai *dead drop* untuk mikrofilm?"
+
+Pak Gugun, yang kebetulan lewat sambil membawa ember berisi air keruh, berhenti sejenak. "Atau," katanya, matanya bersinar dengan keyakinan, "tungau debu itu sudah berhasil merekrut kecoa. Mereka membentuk aliansi antar-serangga. Kecoa punya kecepatan, tungau punya otak. Kombinasi mematikan, Bu."
+
+Sementara itu, Kromo Sastrawan melanjutkan proyek besarnya tanpa terganggu. Ia telah menyempurnakan tekniknya. Dengan capitnya yang gesit (gesit menurut standar kelomang), ia akan memilih sebuah novel mini, membawanya ke sudut terpencil di bawah rak majalah lama (zona yang jarang tersentuh sapu Pak Gugun), dan memulai proses transformasi.
+
+Prosesnya rumit dan membutuhkan kesabaran luar biasa. Pertama, ia akan dengan hati-hati merobek halaman-halaman buku. Kemudian, menggunakan capitnya yang lebih besar sebagai semacam alu dan permukaan lantai keramik sebagai lumpang, ia akan menggiling halaman-halaman itu menjadi bubuk halus berwarna. Debu *Anna Karenina* yang tragis, serpihan *Les Misérables* yang penuh perjuangan, partikel *Frankenstein* yang mengerikan—semua menjadi bagian dari paletnya.
+
+Langkah selanjutnya adalah bagian alkimia yang sesungguhnya. Ia akan membuka tutup botol "Kilau Abadi 5000" yang berharga itu, menuangkan sedikit cairan perak berkilauan ke atas tumpukan bubuk kertas sastra, dan mencampurnya dengan hati-hati menggunakan antenanya. Hasilnya adalah pasta kental berwarna-warni dengan kilau metalik yang aneh, beraroma samar seperti buku tua dan bahan kimia murah.
+
+Dan inilah tujuan akhirnya: pasta sastra berkilauan itu kemudian diaplikasikan dengan cermat ke bagian cangkangnya yang lecet. Kromo percaya—dengan keyakinan mutlak seekor krustasea yang logikanya terbentuk oleh arus laut dan kebutuhan akan perlindungan—bahwa dengan menyerap esensi fisik dari mahakarya sastra ini, cangkangnya tidak hanya akan diperbaiki tetapi juga ditingkatkan. *Moby Dick* akan memberikan ketahanan terhadap benturan hebat, *Pride and Prejudice* akan menambahkan lapisan pesona sosial yang tak terlihat, dan *War and Peace*… yah, itu untuk daya tahan keseluruhan dalam menghadapi kesulitan hidup yang tak terduga.
+
+## Bab IV: Pertemuan yang Tak Terhindarkan
+
+Hari itu tiba ketika kesabaran Ibu Retno habis bersamaan dengan persediaan formulir rangkap tiganya. Setelah menemukan bahwa edisi miniatur *A Tale of Two Cities* yang baru saja diletakkannya sebagai umpan telah lenyap dalam waktu kurang dari satu jam, ia memutuskan untuk melakukan pengintaian pribadi. Berbekal tekad baja, kacamata baca yang dipoles bersih, dan penggaris logam (untuk tujuan yang tidak sepenuhnya jelas, bahkan baginya), ia bersembunyi di balik rak Ensiklopedia Britannica edisi 1992 yang monumental.
+
+Ia menunggu. Keheningan perpustakaan hanya dipecah oleh detak jam dinding yang monoton dan sesekali suara dengkuran halus dari sudut ruang baca. Akhirnya, sesosok bayangan kecil bergerak perlahan menuju rak miniatur. Itu Kromo Sastrawan, bergerak dengan tujuan yang tak salah lagi. Di belakangnya, terseret botol "Kilau Abadi 5000" yang setia.
+
+Dengan gerakan lambat namun pasti, Kromo mendekati rak. Ia tampak menimbang-nimbang antara *The Great Gatsby* dan *Heart of Darkness*. Capitnya bergesekan. Akhirnya, ia memilih *The Great Gatsby*. Dengan hati-hati, ia mulai menarik buku kecil itu dari tempatnya.
+
+"AHA!" seru Ibu Retno, melompat keluar dari balik ensiklopedia dengan kecepatan yang mengejutkan bagi seseorang yang sebagian besar aktivitas fisiknya melibatkan stempel tanggal. Penggaris logam teracung seperti pedang. "Tertangkap basah kau, makhluk perusak literatur!"
+
+Kromo Sastrawan membeku. Ia menjatuhkan *The Great Gatsby* mini (yang mendarat tanpa suara di atas karpet tipis) dan perlahan berbalik menghadap Ibu Retno. Tidak ada rasa takut di matanya (jika kelomang bisa dibilang memiliki ekspresi di mata mereka), hanya semacam kebingungan tenang, seolah terganggu dari sebuah ritual sakral.
+
+"Jadi, kaulah biang keladinya!" lanjut Ibu Retno, mendekat perlahan. "Selama ini? Seekor… seekor kepiting? Mencuri harta karun sastra kita? Untuk apa? Apakah kau membangun sarang dari kertas? Atau apakah kau… jangan bilang kau memakannya?" Pikiran tentang kelomang yang menggerogoti Fitzgerald membuatnya bergidik.
+
+Kromo tidak menjawab dengan kata-kata, tentu saja. Ia melakukan serangkaian gerakan yang membingungkan. Ia menunjuk ke arah novel-novel miniatur yang tersisa dengan capitnya, lalu menunjuk ke cangkangnya, lalu menunjuk ke botol "Kilau Abadi 5000". Ia mengulangi urutan itu beberapa kali, disertai bunyi klik-klik pelan dari capitnya.
+
+Ibu Retno mengerutkan kening. "Apa maksudmu? Kau… kau ingin memoles buku-buku ini? Atau kau memoles cangkangmu dengan buku?" Logikanya mencoba menghubungkan titik-titik, tetapi gambar yang terbentuk terlalu absurd untuk diterima.
+
+Kromo, mungkin merasakan ketidakpahaman total dari lawannya, memutuskan untuk memberi demonstrasi. Ia mengambil sedikit debu dari tanah (mungkin sisa-sisa *A Tale of Two Cities*), mencampurnya dengan setetes cairan dari botol "Kilau Abadi 5000" yang berhasil ia buka dengan susah payah, dan mulai mengoleskan campuran itu ke bagian cangkangnya yang lecet dengan menggunakan capit kecilnya sebagai kuas.
+
+Dan saat itulah Ibu Retno melihatnya. Di bawah cahaya lampu neon perpustakaan yang sedikit berkedip, ia melihat kilauan aneh pada cangkang Kromo. Bukan hanya kilau perak dari cat kuku murah itu. Ada bintik-bintik warna lain—merah samar dari sampul *The Scarlet Letter* mini, biru tua dari *Moby Dick*, hijau dari *The Adventures of Huckleberry Finn*. Cangkang itu bukan sekadar cangkang; itu adalah mozaik sastra yang absurd.
+
+Botol "Kilau Abadi 5000" bukanlah sampah yang tersangkut. Itu adalah medium pengikat. Kelomang ini tidak mencuri buku untuk dibaca, dijual, atau dimakan. Ia menggunakannya sebagai… sebagai pigmen artistik untuk reparasi dan peningkatan cangkang.
+
+"Kau… kau menjadikan *War and Peace* sebagai… dempul?" bisik Ibu Retno, campuran antara ngeri dan kekaguman yang aneh memenuhi dirinya. Penggaris logam di tangannya terkulai lemas. Seluruh teori tentang sindikat, mata-mata, dan bahkan tungau debu cerdas runtuh seketika di hadapan kenyataan yang jauh lebih aneh.
+
+## Bab V: Resolusi Birokratis untuk Masalah Krustasea
+
+Keesokan harinya, suasana di Perpustakaan Pustaka Fajar Senja sedikit berbeda. Rak novel miniatur masih berdiri di tempatnya, tetapi ada tambahan baru di sebelahnya: sebuah kotak kecil dari kardus bekas dengan label tulisan tangan Ibu Retno yang rapi: "Sumbangan Material Peningkatan Cangkang Sastra (Khusus Pengguna Berkaki Sepuluh)". Di dalamnya terdapat potongan-potongan kertas berwarna dari sampul buku bekas, beberapa serpihan halaman yang rusak, dan—sebuah tindakan kemurahan hati yang mengejutkan—sebotol kecil cat kuku berwarna emas yang sudah kedaluwarsa.
+
+Ibu Retno telah mengambil keputusan eksekutif. Setelah mempertimbangkan kompleksitas mengisi Formulir Pelaporan Kejahatan Lintas Spesies dan kemungkinan harus menjelaskan situasi tersebut kepada dewan perpustakaan, ia memilih jalur yang lebih pragmatis. Kromo Sastrawan secara teknis tidak merusak properti (ia hanya… mentransmutasikannya) dan tujuannya, meskipun sangat aneh, tampak murni artistik. Jadi, ia menciptakan solusi birokratis: sebuah program donasi bahan baku.
+
+Kromo Sastrawan, setelah beberapa saat kebingungan awal, tampaknya memahami sistem baru ini. Ia terlihat sesekali mengambil beberapa potongan kertas dari kotak sumbangan, mencampurnya dengan sisa "Kilau Abadi 5000" miliknya (atau kadang-kadang dengan cat kuku emas sumbangan), dan melanjutkan proyek restorasi dan peningkatannya. Cangkangnya kini berkilauan dengan nuansa sastra yang lebih beragam, sebuah karya seni berjalan yang membingungkan sekaligus mengagumkan.
+
+Pak Gugun, tentu saja, punya penjelasan sendiri. "Lihat, Bu?" katanya kepada Ibu Retno sambil menunjuk ke arah Kromo yang sedang sibuk. "Tungau debu itu sudah pindah. Mungkin mereka sudah selesai membaca semua koleksi miniatur. Dan kelomang ini? Dia hanya bersih-bersih sisa kekacauan mereka. Alam memang punya cara kerja yang misterius."
+
+Ibu Retno hanya tersenyum tipis dan kembali menyortir kartu katalog. Beberapa misteri, ia putuskan, lebih baik dibiarkan tidak terpecahkan, terutama jika solusinya melibatkan formulir yang belum pernah ia lihat sebelumnya. Di Perpustakaan Pustaka Fajar Senja, kedamaian administratif telah kembali, meskipun sekarang dengan sedikit kilauan sastra ekstra di sudut ruangan. Dan Kromo Sastrawan, sang maestro kelomang, terus menyempurnakan mahakaryanya, satu serpihan novel klasik pada satu waktu.
+
+---
+**Illustration:** "A hermit crab named Kromo Sastrawan, with a slightly damaged shell now covered in shimmering, colorful speckles, is meticulously applying a paste made from ground-up miniature book paper and silvery nail polish onto its shell using one claw. It sits proudly next to a small cardboard box labeled 'Sumbangan Material Peningkatan Cangkang Sastra' filled with paper scraps, near a display of intact miniature classic novels inside a slightly dusty library. In the background, a librarian with glasses, Ibu Retno, watches with a resigned, slightly amused expression, holding a rubber stamp. Style: whimsical, absurdly detailed, warm lighting."

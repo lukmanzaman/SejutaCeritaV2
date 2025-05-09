@@ -1,0 +1,104 @@
+# Saga Kapuk Eksistensialis yang Menggeliat
+
+Prodjo Slamet bukanlah tipe orang yang Anda bayangkan akan terjun ke dunia e-commerce yang kejam dan penuh kilatan diskon. Karirnya yang paling gemilang—jika kata 'gemilang' bisa diterapkan pada seseorang yang menghabiskan lima belas tahun terbaik hidupnya di ruang bawah tanah berdebu sebuah perpustakaan daerah—adalah sebagai Pengindeks Senior Arsip Mikrofilm Perang Dunia Kedua. Pekerjaan ini berakhir secara mendadak dan agak memalukan ketika ia, dalam sebuah ledakan inspirasi yang dipicu oleh makan siang roti lapis keju basi dan secangkir teh melati yang terlalu kuat, memutuskan bahwa sistem pengarsipan berdasarkan tanggal dan subjek sangatlah ketinggalan zaman. Ia kemudian menghabiskan tiga minggu penuh kerja lembur, tanpa sepengetahuan siapa pun, untuk mengindeks ulang seluruh koleksi berdasarkan *aroma kertas* mikrofilm tersebut. Penjelasan resminya adalah "redundansi struktural", tetapi semua orang tahu itu karena Kepala Arsip tidak bisa lagi menemukan dokumen pendaratan Normandia yang kini terdaftar di bawah kategori "Papirus Beraroma Kapur Barus Samar dengan Nuansa Penyesalan".
+
+Kehilangan pekerjaan yang secara teknis nyaris tidak ada tersebut mendorong Prodjo ke persimpangan jalan eksistensial, atau setidaknya ke ujung gang buntu tempat ia biasanya memarkir sepedanya. Dengan pesangon yang cukup untuk membeli sekitar tujuh ratus bungkus mi instan rasa kari spesial dan sebuah topi fedora bekas, ia memutuskan untuk melakukan apa yang dilakukan banyak orang putus asa di era digital: memulai bisnis online.
+
+Namun, Prodjo bukanlah penjual biasa. Ia tidak tertarik pada casing ponsel bergambar kucing lucu atau tetes mata herbal yang menjanjikan penglihatan sinar-X. Ia ingin menjual sesuatu yang bermakna. Sesuatu yang revolusioner. Sesuatu yang, sejujurnya, tidak ada orang lain yang cukup waras untuk memikirkannya. Maka lahirlah "Gemulai Abadi"—Bantal Guling Multifungsi Kuantum.
+
+## Kelahiran Sebuah Legenda (atau Kesalahan Produksi Massal)
+
+Di apartemennya yang sempit, yang dindingnya lebih banyak ditutupi oleh bagan klasifikasi aroma kertas daripada cat, Prodjo merancang mahakaryanya. "Gemulai Abadi" bukanlah sekadar tabung kain berisi kapuk. Oh, bukan. Menurut deskripsi produk yang ditulis Prodjo dengan semangat membara di platform e-commerce "KlikKlikDeal!", bantal guling ini adalah puncak evolusi perlengkapan tidur.
+
+Fitur-fiturnya, seperti yang tertera di laman produk (disertai foto buram yang diambil dengan kamera ponsel retak), antara lain:
+
+1.  **Serat Kapuk Trans-Dimensi:** Dipanen secara etis dari Pohon Kapuk Bisikan (Gossypium susurrans), yang konon hanya berbuah saat terjadi gerhana bulan parsial di atas garis khatulistiwa imajiner sebuah planet tak berpenghuni di sistem bintang Proxima Centauri. (Catatan kaki kecil: Sebenarnya dibeli kiloan dari pemasok tekstil di Tanah Abang yang terkenal sering salah kirim barang).
+2.  **Kemampuan Menyanyikan Lagu Tidur:** Dilengkapi chip suara mikro yang ditenagai oleh listrik statis dari gesekan sarung bantal. Mampu menyanyikan repertoar lagu tidur dalam lima belas bahasa, termasuk bahasa Proto-Melayu dan, entah kenapa, dialek Klingon yang sangat arkais. (Catatan kaki kedua: Chip suara ini sebenarnya berasal dari kartu ucapan selamat ulang tahun gagal produksi yang bisa memainkan melodi "Selamat Ulang Tahun" dengan nada sumbang).
+3.  **Fungsi Periskop Darurat:** Dengan sedikit melipat dan menekan di titik-titik tertentu (instruksi disertakan dalam bentuk diagram membingungkan yang mirip peta sirkuit kereta api mainan), bantal dapat dikonfigurasi menjadi periskop sederhana, cocok untuk mengintip tetangga atau memeriksa apakah ada monster di bawah tempat tidur tanpa harus benar-benar turun.
+4.  **Resonansi Harmonik Positif:** Mengeluarkan getaran lembut yang selaras dengan frekuensi Schumann bumi, mempromosikan tidur nyenyak, mimpi indah tentang birokrasi yang efisien, dan kemungkinan kecil teleportasi spontan ke kedai kopi terdekat (belum teruji secara klinis, atau secara apa pun).
+5.  **Desain Aerodinamis:** Cocok untuk digunakan dalam pertarungan bantal berkecepatan tinggi atau sebagai pemberat kertas darurat saat angin topan mini melanda ruang tamu Anda.
+
+Dan yang paling penting, setiap bantal "Gemulai Abadi" dilengkapi dengan sarung bantal eksklusif berpola titik-titik kecil berwarna nila. Prodjo menggambarkannya sebagai "konstelasi kosmik acak yang dirancang untuk menenangkan pikiran sub-sadar." Kenyataannya, itu adalah hasil dari mesin jahit murahannya yang sering macet dan meninggalkan jejak benang yang tidak rata. Prodjo, dalam kejeniusan marketingnya, memutuskan bahwa itu bukan cacat, melainkan fitur. Detail kecil yang ia anggap remeh, sekadar pemanis estetika yang aneh.
+
+Toko online Prodjo, "Pojok Prodjo Penuh Produk Progresif", diluncurkan dengan kemeriahan yang setara dengan suara jangkrik batuk di tengah malam. Selama dua minggu, satu-satunya pengunjung laman produk "Gemulai Abadi" adalah bot perayap mesin pencari dan, mungkin, ibunya Prodjo sendiri (yang berkomentar, "Nak, apa tidak sebaiknya kamu cari kerja lagi saja? Toko kelontong depan rumah cari kasir.").
+
+## Pelanggan Pertama yang Tidak Disengaja
+
+Lalu, keajaiban terjadi. Atau lebih tepatnya, sebuah kesalahan klik yang monumental. Bu Ruminah Purwanti, seorang pensiunan guru tata boga yang kini mengabdikan masa tuanya untuk mengelola saluran YouTube berjudul "Harmoni Geometris Lemari Es Anda", sedang asyik mencari cetakan kue silikon berbentuk dodekahedron. Ia percaya bahwa menyajikan puding mangga dalam bentuk polihedron beraturan akan meningkatkan kandungan vitamin C-nya melalui "resonansi bentuk platonik".
+
+Di tengah pencariannya yang khusyuk di platform "KlikKlikDeal!", jempolnya yang terbiasa mengaduk adonan secara tidak sengaja tergelincir. Alih-alih memasukkan cetakan dodekahedron ke keranjang, ia malah mengklik tombol "Beli Sekarang dengan Sekali Sentuh" pada iklan pop-up yang menampilkan Bantal Guling "Gemulai Abadi". Iklan itu muncul karena algoritma platform yang canggih namun sering kali salah kaprah menyimpulkan bahwa seseorang yang tertarik pada geometri kompleks pasti juga tertarik pada bantal guling yang diklaim memiliki serat trans-dimensi.
+
+Bu Ruminah baru menyadari kesalahannya beberapa jam kemudian, ketika notifikasi email masuk memberitahukan bahwa pesanannya untuk "1x Bantal Guling Multifungsi Kuantum 'Gemulai Abadi'" telah dikirimkan melalui layanan kurir super cepat "Cepat Sampai Kemarin". Nama layanan kurir itu sendiri sudah cukup membingungkan, tetapi reputasi mereka lebih aneh lagi. Mereka terkenal karena entah bagaimana berhasil mengirimkan paket *sebelum* pelanggan selesai melakukan pemesanan, sebuah fenomena yang coba dijelaskan oleh para fisikawan teoritis dengan konsep *temporal loop* yang disebabkan oleh birokrasi internal perusahaan yang terlalu efisien.
+
+Benar saja, belum sempat Bu Ruminah menemukan tombol "Batalkan Pesanan" (yang tersembunyi dengan baik di bawah menu "Preferensi Pemberitahuan Langganan Email Promosi"), bel pintunya berbunyi. Di depan pintu berdiri seorang kurir bernama Guntur. Guntur adalah sosok misterius yang selalu mengenakan seragam kurir berwarna oranye menyala dan helm balap motor *full-face* berwarna perak, bahkan ketika berada di dalam ruangan atau, menurut rumor, saat tidur. Komunikasinya terbatas pada serangkaian dengungan melodik yang bervariasi dalam nada dan durasi. Ia menyerahkan sebuah paket berbentuk tabung panjang yang dibungkus plastik gelembung berwarna ungu, mendengung dengan nada yang menurut Bu Ruminah terdengar seperti kombinasi antara permintaan maaf dan nada tunggu telepon bank, lalu menghilang secepat ia muncul, meninggalkan sedikit aroma ozon dan kebingungan.
+
+## Ulasan yang Mengguncang (atau Hanya Mendengung)
+
+Bu Ruminah, sebagai pribadi yang teliti dan metodis (hasil bertahun-tahun mengajarkan cara membuat susunan buah parfait yang presisi secara struktural), memutuskan untuk memberikan kesempatan pada bantal guling yang tidak sengaja ia beli ini. Ia membuka paketnya dengan hati-hati. Bantal itu terasa... biasa saja. Seperti bantal guling pada umumnya, mungkin sedikit lebih padat dari yang ia suka. Sarung bantal berpola titik-titik nila itu memang agak aneh, tapi tidak terlalu mengganggu.
+
+Mengacu pada deskripsi produk yang masih terbuka di tabletnya, Bu Ruminah mencoba menguji fitur-fiturnya.
+*   **Serat Kapuk Trans-Dimensi:** Ia memeluk bantal itu erat-erat, mencoba merasakan getaran kosmik atau bisikan dari Proxima Centauri. Yang ia rasakan hanyalah bau samar kapuk dan sedikit statis di lengannya.
+*   **Lagu Tidur:** Ia menggosok-gosokkan sarung bantal ke lengannya, ke sofa, bahkan ke kucingnya yang bernama Pythagoras (yang hanya mendesis tidak setuju). Tidak ada lagu tidur yang terdengar, bahkan bukan "Selamat Ulang Tahun" yang sumbang.
+*   **Periskop Darurat:** Mengikuti diagram yang membingungkan, ia mencoba melipat dan menekan bantal. Hasilnya lebih mirip pretzel raksasa yang gagal daripada alat optik. Ia hampir terkilir pergelangan tangannya.
+*   **Resonansi Harmonik:** Ia meletakkan bantal di samping tempat tidurnya dan mencoba bermeditasi. Tidak ada teleportasi ke kedai kopi. Hanya dengkuran lembut dari Pythagoras di sudut ruangan.
+
+Merasa sedikit kecewa namun tetap ingin memberikan ulasan yang konstruktif (karena begitulah cara kerja pensiunan guru tata boga yang baik), Bu Ruminah menulis ulasannya di laman "Pojok Prodjo Penuh Produk Progresif":
+
+**Judul Ulasan:** *Produk yang Menarik, Meski Agak Membingungkan*
+**Rating:** *** (3 dari 5 bintang)***
+**Isi Ulasan:**
+"Saya menerima Bantal Guling Gemulai Abadi ini lebih cepat dari yang diharapkan, terima kasih kepada kurir berdengung yang efisien. Kemasannya baik (plastik gelembung ungu sangat meriah!). Bantalnya sendiri terasa cukup nyaman untuk ukuran standar. Pola titik-titik pada sarungnya unik, meskipun saya tidak yakin apakah itu disengaja atau tidak.
+
+Saya mencoba fitur-fitur yang disebutkan. Sayangnya, saya tidak dapat mendeteksi adanya serat trans-dimensi atau mendengar lagu tidur apa pun. Upaya mengubahnya menjadi periskop juga kurang berhasil dan hampir menyebabkan cedera ringan. Fungsi resonansi harmonik juga belum terasa dampaknya pada kualitas tidur saya atau lokasi geografis saya saat bangun tidur.
+
+Namun, ada satu hal yang menarik dan tidak disebutkan dalam deskripsi. Ketika saya tidak sengaja meletakkan bantal ini di atas microwave saat sedang memanaskan sisa rendang semalam, bantal ini mulai mengeluarkan suara dengungan rendah yang stabil, mirip suara lebah terjebak di dalam toples selai. Dengungan berhenti begitu microwave selesai. Saya tidak yakin apakah ini fitur tersembunyi atau hanya reaksi aneh terhadap gelombang mikro. Mungkin perlu ditambahkan ke deskripsi? Secara keseluruhan, bantal guling yang cukup oke, tapi mungkin klaimnya sedikit berlebihan. Cocok untuk penyangga punggung saat menonton tutorial menata ulang laci bumbu dapur."
+
+## Kepanikan Prodjo dan Perhatian yang Tidak Diinginkan
+
+Prodjo, yang memeriksa status tokonya setiap lima menit sekali dengan harapan panik seorang penjudi di putaran terakhir roulette, hampir tersedak mi instan sisa sarapannya ketika melihat notifikasi ulasan pertama. Jantungnya berdebar kencang. Ini dia! Momen pembuktian!
+
+Kemudian ia membaca ulasan Bu Ruminah. Antusiasmenya mengempis seperti balon udara yang ditusuk garpu. Tiga bintang? Klaim berlebihan? Dan apa-apaan ini soal dengungan microwave?
+
+Prodjo segera membalas ulasan tersebut dengan semangat defensif yang hanya bisa disaingi oleh seekor trenggiling yang dituduh mencuri stapler:
+
+**Balasan Penjual (Prodjo Slamet):**
+"Yth. Ibu Ruminah Purwanti, terima kasih atas ulasan Anda yang berharga! Kami senang Anda mengapresiasi kecepatan pengiriman dan keunikan desain kosmik sarung bantal kami (tentu saja disengaja!). Mengenai fitur-fitur lainnya, mungkin diperlukan 'penyelarasan frekuensi personal' yang lebih mendalam. Coba peluk bantal sambil memikirkan warna ungu lembayung selama 7 menit sebelum tidur.
+
+Ah, mengenai 'dengungan microwave'! Itu BUKAN reaksi aneh, Ibu! Itu adalah bukti nyata dari **Resonansi Harmonik Serat Kapuk Kuantum** yang kami sebutkan! Gelombang mikro rupanya bertindak sebagai katalisator sementara, mengaktifkan getaran sub-atomik dalam serat trans-dimensi! Ini penemuan yang luar biasa! Terima kasih telah secara tidak sengaja melakukan eksperimen ini! Ini membuktikan bahwa 'Gemulai Abadi' bahkan lebih canggih dari yang kami kira! Kami akan segera memperbarui deskripsi produk! Mungkin kami akan menaikkan harganya juga berkat penemuan Ibu! Hormat kami, Tim Pojok Prodjo!"
+
+Prodjo merasa sedikit lebih baik setelah menulis balasan itu, meskipun ia sama sekali tidak tahu apa arti "resonansi harmonik serat kapuk kuantum". Ia hanya menggabungkan kata-kata keren yang pernah ia dengar di dokumenter sains tengah malam.
+
+Namun, ulasan Bu Ruminah dan balasan panik Prodjo, terutama penyebutan "dengungan" dan "reaksi terhadap gelombang mikro", secara tidak sengaja memicu algoritma lain. Bukan algoritma e-commerce kali ini, melainkan algoritma yang jauh lebih tersembunyi, yang dijalankan pada superkomputer berpendingin nitrogen cair di ruang bawah tanah sebuah gedung perkantoran anonim yang menyamar sebagai perusahaan konsultan manajemen spesialisasi efisiensi alur kerja fotokopi.
+
+Algoritma ini dirancang untuk mendeteksi anomali teknologi, komunikasi terenkripsi yang tidak biasa, atau—seperti dalam kasus ini—benda sehari-hari yang menunjukkan sifat-sifat fisika yang tidak seharusnya. Kata kunci seperti "dengungan", "gelombang mikro", "trans-dimensi" (meskipun digunakan secara keliru oleh Prodjo), dan "pola titik-titik unik" (yang oleh algoritma ditandai sebagai potensi kode atau skema sirkuit mini) cukup untuk menandai transaksi Bantal Guling Gemulai Abadi sebagai "Peristiwa Anomali Tingkat Rendah-Menengah, Membutuhkan Investigasi Lapangan Segera".
+
+Beberapa hari kemudian, Bu Ruminah mulai memperhatikan hal-hal aneh di sekitar rumahnya. Seorang pria yang mengaku sebagai petugas sensus datang pada jam 9 malam, menanyakan pertanyaan-pertanyaan ganjil tentang jenis serat dalam tirainya dan apakah ia pernah menerima paket berbentuk tabung baru-baru ini. Keesokan harinya, tim pembasmi hama yang mengenakan pakaian hazmat lengkap muncul, meskipun Bu Ruminah tidak pernah melaporkan adanya hama. Mereka menghabiskan dua jam memindai dinding ruang tamunya dengan alat yang tampak seperti pengering rambut futuristik sebelum menyatakan rumahnya "bebas dari kutu buku intergalaksi" dan pergi.
+
+Bu Ruminah, yang terlalu sibuk menyempurnakan teknik melipat serbet makan menjadi bentuk origami angsa yang bisa menyeimbangkan telur puyuh di punggungnya, hanya menganggap semua itu sebagai bagian dari keanehan kehidupan kota modern. Ia sama sekali tidak menyadari bahwa bantal guling yang tergeletak manis di sofanya kini menjadi subjek perhatian dari setidaknya tiga agen rahasia berbeda (yang saling tidak menyadari keberadaan satu sama lain) dan satu kultus kecil penyembah geometri sakral yang percaya bantal itu adalah kunci untuk membuka "Dimensi Dodekahedron Murni".
+
+## Puncak Absurditas dan Fungsi yang Sebenarnya
+
+Prodjo, sementara itu, mulai melihat secercah harapan. Setelah ulasan Bu Ruminah (dan balasannya yang bombastis), beberapa penjualan lagi mulai masuk. Pembelinya aneh-aneh. Ada yang memesan dari alamat "Observatorium Bawah Tanah ke-3, di Bawah Patung Merpati Perunggu, Taman Kota". Ada lagi yang meminta pengiriman ke "Kotak Pos Rahasia 7B, di Belakang Mesin Penjual Otomatis Soda Rasa Timun di Stasiun Kereta Api Pusat". Prodjo tidak terlalu memikirkannya; ia terlalu senang melihat grafis penjualannya akhirnya bergerak naik dari nol. Ia bahkan mulai merencanakan ekspansi produk, mungkin "Sandal Jepit yang Bisa Memijat Refleksi Kaki Sambil Membacakan Puisi Haiku".
+
+Di rumahnya, Bu Ruminah sedang mencoba teknik yoga baru yang ia lihat di YouTube, yang melibatkan penggunaan bantal guling sebagai penyangga. Saat melakukan pose "Anjing Menghadap Bawah Sambil Merenungkan Makna Stoples Selai Kosong", ia secara tidak sengaja menekan kombinasi titik-titik nila pada sarung bantal dengan siku dan lututnya dalam urutan tertentu.
+
+Tiba-tiba, bantal guling "Gemulai Abadi" itu berhenti menjadi sekadar bantal.
+
+Tidak ada ledakan dramatis atau kilatan cahaya. Yang terjadi jauh lebih aneh. Dari ujung bantal yang satu, terproyeksi ke langit-langit ruang tamu Bu Ruminah sebuah peta bintang yang rumit dan berdenyut lembut. Bukan peta bintang biasa, tapi peta yang menunjukkan konstelasi yang belum pernah dilihat Bu Ruminah sebelumnya, dengan simbol-simbol aneh melayang di antara bintang-bintang. Di saat yang sama, dari ujung bantal yang lain, sebuah lubang kecil berwarna pelangi terbuka di udara, kira-kira seukuran lubang donat. Dari lubang itu, melayang keluar sebuah kaus kaki. Satu kaus kaki saja, berwarna hijau lumut, dengan motif bebek karet kecil. Diikuti oleh kaus kaki lain, bergaris merah putih. Lalu satu lagi, hitam polos dengan lubang di jempolnya.
+
+Bu Ruminah, bukannya panik, malah merasa tertarik. "Ah," gumamnya pada dirinya sendiri, "Jadi di sinilah semua kaus kaki ganjil itu berakhir. Menarik sekali. Perlu diatur berdasarkan warna dan bahan."
+
+Pola titik-titik nila pada sarung bantal itu, yang dianggap Prodjo sebagai cacat produksi dan oleh Bu Ruminah sebagai hiasan unik, ternyata adalah *antarmuka aktivasi*. Bukan untuk lagu tidur atau periskop, tapi untuk sesuatu yang jauh lebih... tak terduga. Bantal Guling "Gemulai Abadi" itu, entah bagaimana caranya (mungkin melibatkan serat kapuk dari pemasok yang salah kirim, chip suara dari kartu ucapan gagal, dan mesin jahit yang macet), secara tidak sengaja menjadi kombinasi proyektor peta navigasi antar-dimensi *dan* portal mini ke Limbo Kaus Kaki Hilang. Dengungan saat didekatkan ke microwave adalah efek samping dari sirkuit internalnya yang bereaksi terhadap radiasi elektromagnetik eksternal.
+
+## Epilog di Pojok Prodjo
+
+Prodjo Slamet tidak pernah tahu kebenaran tentang produk andalannya. Ia terus menerima pesanan dari alamat-alamat aneh, dikirimkan oleh Guntur sang kurir yang hanya mendengung setuju. Penjualan "Gemulai Abadi" meroket di kalangan komunitas tertentu yang sangat tertutup (terdiri dari agen rahasia, anggota kultus, fisikawan kuantum eksentrik, dan orang-orang yang putus asa mencari kaus kaki keberuntungan mereka yang hilang).
+
+Bu Ruminah, setelah beberapa kali dikejar oleh pria berjas hitam yang menanyakan tentang "artefak tabung berpola", akhirnya menukar bantal gulingnya dengan salah satu agen (yang menyamar sebagai penjual ensiklopedia keliling) demi satu set lengkap cetakan kue berbentuk semua bangun ruang platonik. Ia kini bahagia dengan cetakan barunya dan sesekali mengenang portal kaus kaki itu dengan sedikit nostalgia. Ia bahkan mulai mengembangkan teori tentang bagaimana mengatur kaus kaki berdasarkan potensi energi kinetiknya saat keluar dari portal.
+
+Para agen rahasia dan anggota kultus kini berebut untuk mereplikasi teknologi bantal tersebut, atau setidaknya mencari tahu cara menggunakan peta bintangnya. Hasilnya adalah serangkaian insiden internasional kecil yang melibatkan teleportasi tak disengaja ke konferensi filateli, hujan kaus kaki beraroma lavender di atas gedung PBB, dan beberapa teori konspirasi baru yang sangat rumit tentang hubungan antara kapuk, microwave, dan hilangnya peradaban Atlantis.
+
+Dan Prodjo? Ia baru saja meluncurkan produk terbarunya: "Keset Selamat Datang Sentient 3000", yang diklaim bisa mendeteksi suasana hati tamu dan memberikan saran gaya rambut yang dipersonalisasi (akurasi sekitar 4%, tergantung pada kelembaban udara dan fase bulan). Bisnisnya mulai berkembang, meskipun ia masih belum sepenuhnya yakin mengapa bantal guling pertamanya begitu laku keras. Ia hanya mengangkat bahu, menyesap teh melatinya, dan mulai memikirkan produk berikutnya. Mungkin tatakan gelas yang bisa menceritakan lelucon bapak-bapak? Potensinya tak terbatas di dunia e-commerce yang aneh ini.
+
+---
+**Illustration:** "An elderly Indonesian woman (Bu Ruminah) in a tidy living room, looking calmly intrigued as a small, swirling rainbow-colored portal hovers above a mundane bolster pillow ('Bantal Guling Gemulai Abadi') resting on her yoga mat. Single, mismatched socks are gently floating out of the portal one by one. On the ceiling above, a complex, glowing star map unknown to Earth is projected from the other end of the pillow. The pillow cover has a distinct pattern of small indigo dots. The overall mood is strangely domestic and absurdly calm amid the bizarre phenomena."

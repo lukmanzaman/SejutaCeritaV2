@@ -1,0 +1,74 @@
+# Perihal Belut Awetan dan Monokel Berkilauan
+
+Bambang Setiawan, seorang pria yang nasibnya seringkali lebih masam dari cuka tahu gejrot dagangannya sendiri, tidak pernah menyangka hidupnya akan berubah karena sebuah stoples acar bekas dan tiket lotre kedaluwarsa. Di kota Guling Kiri, di mana semua bangunan miring tujuh derajat ke arah barat daya dan penduduknya terbiasa berjalan sedikit condong agar tidak terjatuh, kejutan adalah menu sehari-hari. Tapi kejutan kali ini benar-benar di luar dugaan, bahkan untuk standar Guling Kiri yang terkenal eksentrik.
+
+Semua bermula di Pasar Loak Subuh, tempat Bambang mencari wadah baru untuk sambal kacangnya yang legendaris (legendaris karena pernah membuat seorang turis menangis selama tiga hari non-stop). Matanya tertuju pada sebuah stoples kaca berdebu di sudut lapak Pak Tua Berjenggot Ungu. Stoples itu berisi sesuatu yang tampak seperti... ular? Bukan, lebih mirip belut yang diawetkan dalam cairan keruh kekuningan, melingkar anggun di sekitar sebutir kelereng yang berkilau aneh. Di labelnya tertulis tangan dengan tinta luntur: "Spesimen 7B: Si Kilat Pembawa Keberuntungan?". Bambang, yang lebih tertarik pada stoplesnya daripada isinya, menawarnya dengan harga dua porsi tahu gejrot spesial pedas mampus. Pak Tua Berjenggot Ungu setuju sambil terkekeh, mengatakan bahwa stoples itu sudah ada di gudangnya sejak zaman kakek buyutnya masih suka bermain lompat tali dengan akar pohon beringin.
+
+Sesampainya di gerobak tahu gejrotnya yang juga miring mengikuti kontur kota, Bambang hendak mengosongkan stoples itu. Namun, saat menuang cairan pengawet (yang berbau seperti kombinasi jeruk purut dan kaus kaki basah), secarik kertas kecil ikut keluar. Kertas itu, yang ternyata tiket lotre "Undian Roda Keberuntungan Guling Kiri", tampak sangat tua. Iseng, Bambang mencocokkan nomornya dengan hasil undian bulan lalu yang ditempel di tiang listrik terdekat (tiang listriknya pun miring, tentu saja). Matanya membelalak. Jantungnya berdegup lebih kencang dari suara ulekan cabainya. Ia menang. Bukan sembarang menang. Ia memenangkan hadiah Tipe Zeta-7: cukup uang untuk membeli persis 777 monokel kristal kualitas premium dan pasokan bawang merah acar seumur hidup. Rejeki nomplok yang sangat, sangat spesifik.
+
+## ## Babak Baru: Monokel, Bawang, dan Penguntit Berpeci Bowler
+
+Hidup Bambang sontak berubah. Ia memang membeli 777 monokel itu dari satu-satunya toko optik di Guling Kiri, "Optik Mata Miring", yang dijalankan oleh sepasang kembar identik yang hanya bisa dibedakan dari arah poni rambut mereka. Monokel-monokel itu kini tergantung berderet-deret di dinding kontrakannya yang sempit, memantulkan cahaya lampu neon redup seperti ribuan mata kaca yang mengawasinya tidur. Urusan pasokan bawang merah acar seumur hidup ternyata lebih rumit; ia harus bernegosiasi dengan sindikat petani bawang bawah tanah yang bermarkas di gorong-gorong kota dan hanya menerima pembayaran dalam bentuk kupon diskon karaoke dangdut.
+
+Namun, bukan hanya tumpukan monokel dan truk pengiriman bawang acar mingguan yang menjadi perhatian Bambang. Sejak kemenangannya diumumkan (dengan cara yang khas Guling Kiri: lewat pengeras suara di puncak menara jam kota yang berdentang membawakan lagu "Cicak di Dinding" versi keroncong), ia merasa diikuti. Awalnya hanya bayangan sekilas di ujung gang atau bunyi langkah kaki aneh di belakangnya saat pulang larut malam. Tapi kemudian, ia mulai memperhatikan kehadiran merpati-merpati yang mengenakan peci bowler mini, sering hinggap di dekat gerobak tahu gejrotnya, seolah mengamati.
+
+Suatu sore, saat Bambang sedang meracik tahu gejrot super pedas untuk pelanggan setianya, Pak Lurah Mangkubawono (yang selalu memesan tanpa bawang putih karena alergi terhadap bentuk bulat sempurna), seekor merpati berpeci bowler mendarat mulus di atas tumpukan kerupuknya. Di kakinya terikat gulungan kertas kecil. Bambang mengambilnya dengan hati-hati. Isinya sebuah pesan yang ditulis dengan kaligrafi indah namun sedikit mengancam:
+
+*Kepada Yth. Pemegang Sementara Spesimen 7B,*
+*Kami, dari Perkumpulan Kolektor Keunikan Fauna Akuatik Paling Ganjil se-Guling Kiri (PKK FAPG s-GK), mengetahui keberadaan artefak berharga di tangan Anda. Spesimen belut listrik berpendar tersebut memancarkan Aura Hoki Kuantum yang sangat kami perlukan untuk eksperimen kalibrasi kompas keberuntungan kami. Kami menawarkan pertukaran yang adil: Spesimen 7B untuk koleksi lengkap perangko bergambar sayuran akar dari Republik Pisang Tropis (edisi terbatas).*
+*Hormat kami,*
+*Nyonya Sastro-Wereng, Ketua Umum PKK FAPG s-GK.*
+*(P.S.: Jangan coba-coba membuang spesimen itu. Belut itu sensitif terhadap niat buruk dan bisa menyebabkan cegukan berkepanjangan.)*
+
+Bambang menelan ludah. Jadi, bukan uang lotrenya yang mereka incar, melainkan si belut awetan di stoples acar bekas itu? Belut yang kini teronggok di sudut kontrakannya, diapit tumpukan monokel dan beberapa toples sampel bawang acar? Ia melirik stoples itu. Anehnya, kelereng di dalamnya tampak berkilau lebih terang dari biasanya.
+
+## ## Nyonya Sastro-Wereng dan Taktik Akuisisi Absurd
+
+Nyonya Sastro-Wereng bukanlah kolektor biasa. Wanita paruh baya dengan sanggul seberat buah nangka itu memimpin PKK FAPG s-GK dengan tangan besi—atau lebih tepatnya, dengan lengan prostetik kayu cendana yang bisa mengeluarkan teh melati hangat jika tuas tersembunyi di sikunya ditarik. Anggota perkumpulannya terdiri dari individu-individu paling eksentrik di Guling Kiri: seorang pensiunan pustakawan yang hanya berkomunikasi lewat siulan burung, seorang ahli pembuat jam saku yang terobsesi dengan mekanisme pencernaan ikan buntal, dan seorang mantan penari balet yang kini mengabdikan hidupnya untuk melatih kepiting berjalan mundur dalam formasi sinkron.
+
+Penolakan halus Bambang (yang disampaikan kembali lewat merpati yang sama, kali ini dengan catatan balasan yang ditulis di balik struk pembelian cabai rawit) tidak diterima dengan baik. PKK FAPG s-GK memulai serangkaian upaya "akuisisi" yang semakin hari semakin absurd.
+
+Pertama, mereka mencoba menyamar. Nyonya Sastro-Wereng datang ke gerobak Bambang berpakaian seperti turis dari Swedia (lengkap dengan topi Viking dari kertas karton dan aksen yang terdengar seperti orang berkumur air garam), memesan tahu gejrot tanpa pedas sama sekali (sebuah penghinaan di Guling Kiri) sambil terus melirik ke arah kontrakan Bambang. Upayanya gagal total ketika lengan kayu cendananya secara tidak sengaja menyemprotkan teh melati ke mangkuk tahu gejrotnya sendiri.
+
+Kedua, mereka mencoba perangkap elaborat. Suatu malam, Bambang menemukan sebuah trampolin besar ditempatkan tepat di bawah jendela kontrakannya, dengan lapisan selai jeruk di permukaannya dan sebuah jaring ikan tergantung di atasnya. Di dekatnya ada instruksi tertulis: "Lompatlah Menuju Keberuntungan Baru! (Spesimen 7B akan diamankan secara otomatis)". Bambang hanya menggelengkan kepala dan menggunakan trampolin itu untuk menjemur kerupuknya.
+
+Ketiga, mereka mencoba pendekatan artistik. Anggota mantan penari balet perkumpulan itu melakukan pertunjukan tari interpretatif di depan gerobak Bambang selama tiga jam penuh, menggambarkan "Penderitaan Belut yang Terjebak dan Kerinduan Akan Kolektor Sejati". Pertunjukan itu hanya berhasil menarik perhatian sekawanan kucing liar yang mengira gerakan meliuk-liuk sang penari adalah ajakan bermain.
+
+Selama semua kekacauan ini, Bambang mulai memperhatikan hal-hal aneh tentang Spesimen 7B. Belut awetan itu kadang-kadang mengeluarkan dengungan lembut, sangat pelan, seperti senandung melodi yang terlupakan. Dengungan ini tampak lebih kuat ketika ia sedang membakar terasi untuk bumbu tahu gejrotnya. Dan kelereng di dalam stoples? Benda itu bukan hanya berkilau. Ketika belut berdengung, kelereng itu berputar pelan dan memproyeksikan titik-titik cahaya kecil ke dinding kontrakannya, membentuk pola-pola yang menyerupai... konstelasi bintang? Tapi bukan konstelasi yang ia kenal. Ini lebih mirip rasi bintang berbentuk sendok garpu, teko, dan sandal jepit.
+
+## ## Rahasia Kelereng Disko dan Lomba Tatap Dinding
+
+Suatu pagi, saat sedang membersihkan salah satu monokelnya (ia memutuskan untuk memakai satu monokel berbeda setiap hari selama 777 hari ke depan), Bambang tak sengaja menyenggol stoples Spesimen 7B. Stoples itu terguling, tutupnya terbuka, dan cairan pengawet beserta belut dan kelerengnya tumpah ke lantai. Dalam kepanikannya, Bambang meraih kelereng itu. Anehnya, kelereng itu terasa hangat dan berdenyut pelan di tangannya.
+
+Tepat pada saat itu, radio butut di sudut ruangan menyiarkan pengumuman tentang acara tahunan terbesar di Guling Kiri: "Lomba Menatap Dinding Paling Intens Tingkat Kota". Hadiah utamanya? Sebuah plakat kehormatan dari walikota dan hak untuk memilih warna cat baru untuk menara jam miring kota. Bambang biasanya tidak tertarik, tapi kali ini, sebuah ide gila muncul di benaknya.
+
+Ia membersihkan kelereng itu. Ternyata benda itu bukan kelereng biasa. Permukaannya faset seperti bola disko mini. Dan ketika ia dekatkan ke stoples belut (yang sudah ia tegakkan kembali dan isi dengan air teh tawar sebagai pengganti cairan pengawet darurat), kelereng itu mulai berputar lebih cepat, memproyeksikan pola cahaya yang lebih kompleks dan berwarna-warni ke seluruh ruangan. Belut di dalam stoples pun tampak merespons, bergetar sedikit dan mengeluarkan dengungan yang lebih nyaring, hampir seperti musik dansa elektronik tempo lambat.
+
+"Jadi," gumam Bambang pada dirinya sendiri, sambil menatap pantulan cahaya disko di permukaan mengkilap monokelnya, "bukan belutnya... atau mungkin belut dan kelereng ini adalah satu paket?" Ia teringat label "Pembawa Keberuntungan". Mungkin keberuntungan itu bukan berupa uang, tapi sesuatu yang lain? Sesuatu yang... menghibur?
+
+Pada hari Lomba Menatap Dinding, alun-alun kota Guling Kiri (yang tentu saja permukaannya juga miring) dipenuhi peserta dan penonton. Para peserta duduk berjejer menghadap tembok besar balai kota, berusaha untuk tidak berkedip atau mengalihkan pandangan sedikit pun. Nyonya Sastro-Wereng dan anggota PKK FAPG s-GK juga hadir, duduk di barisan depan, jelas menunggu kesempatan untuk mendekati Bambang yang juga menjadi peserta (lebih karena ingin menghindari kejaran mereka di rumah daripada ambisi menatap dinding).
+
+Ketika lomba mencapai puncaknya, hanya tersisa Bambang dan seorang wanita tua yang terkenal bisa tidur dengan mata terbuka, ketegangan terasa memuncak. Nyonya Sastro-Wereng memberi isyarat kepada anak buahnya untuk bergerak mendekat. Saat itulah Bambang beraksi. Ia mengeluarkan stoples belut dari tasnya dan meletakkannya di tanah. Kemudian, ia mengeluarkan kelereng disko mini itu. Dengan sedikit gemetar, ia mengarahkan kelereng itu ke dinding balai kota yang sedang ditatap semua orang.
+
+Didorong oleh dengungan belut yang kini terdengar jelas (rupanya belut itu menyukai atmosfer kompetisi), kelereng itu mulai memproyeksikan cahaya. Bukan sekadar titik-titik konstelasi aneh, tapi pertunjukan cahaya psikedelik yang memukau. Pola-pola geometris berwarna-warni menari-nari di dinding, berputar, berubah bentuk, diiringi oleh melodi elektronik halus dari si belut.
+
+Seluruh alun-alun terdiam. Para peserta lomba, termasuk si wanita tua dan Bambang sendiri, tak bisa menahan diri untuk tidak mengalihkan pandangan dari dinding ke pertunjukan cahaya yang hipnotis itu. Mereka semua terdiskualifikasi. Tapi tak ada yang peduli. Mereka semua terpesona. Nyonya Sastro-Wereng dan anggota perkumpulannya berdiri terpaku, mulut mereka menganga. Lengan kayu cendana Nyonya Sastro-Wereng bahkan tanpa sadar mulai mengeluarkan teh melati ke sepatunya sendiri.
+
+## ## Museum Hal Aneh dan Takdir Baru Si Belut
+
+Peristiwa "Disko Dinding Dadakan" itu menjadi legenda di Guling Kiri. Lomba Menatap Dinding tahun itu dibatalkan, tapi tidak ada yang protes. Mereka malah meminta Bambang mengulang pertunjukan cahaya kelereng belutnya setiap malam minggu.
+
+Nyonya Sastro-Wereng, setelah terdiam selama dua hari penuh (hanya mengonsumsi teh melati dari lengannya), akhirnya mendekati Bambang lagi. Kali ini tanpa merpati berpeci atau perangkap selai. Ia tampak lebih tenang, bahkan sedikit... terinspirasi.
+
+"Anak muda," katanya dengan suara serak, "kami salah. Aura Hoki Kuantum itu... mungkin bentuknya tidak seperti yang kami bayangkan. Itu bukan untuk kalibrasi kompas keberuntungan. Itu... untuk kebahagiaan absurd kolektif."
+
+Setelah negosiasi yang melibatkan banyak teh melati dan beberapa porsi tahu gejrot (kali ini Nyonya Sastro-Wereng memesan yang pedas sedang), tercapai kesepakatan. Sebagian kecil dari sisa uang lotre Bambang (setelah dikurangi biaya pembelian 777 monokel dan kontrak bawang acar seumur hidup) digunakan untuk mendirikan sebuah museum kecil di bekas gudang garam miring di tepi kota. Namanya: "Museum Hal-Hal Aneh Tapi Lumayan Menarik Guling Kiri".
+
+Spesimen 7B, si belut awetan, dan Kelereng Disko Kosmiknya menjadi koleksi utama museum itu. Bambang Setiawan, mantan penjual tahu gejrot, diangkat menjadi kurator kepala sekaligus operator pertunjukan cahaya mingguan. Ia masih memakai monokel yang berbeda setiap hari, tapi kini dengan tujuan yang lebih mulia: memeriksa detail artefak aneh lainnya yang mulai berdatangan ke museum (termasuk sisir yang diklaim pernah dipakai oleh putri duyung pemalu dan koleksi tutup botol soda yang disusun berdasarkan tingkat kesedihannya).
+
+Nyonya Sastro-Wereng dan PKK FAPG s-GK menjadi donatur tetap museum, dan mereka menemukan objek obsesi baru: seekor teripang yang ditemukan di selokan dekat pabrik kerupuk, yang konon bisa menyanyikan lagu-lagu pop era 90-an jika dibujuk dengan benar.
+
+Bambang mungkin tidak lagi kaya raya dalam artian konvensional, tapi ia menemukan "rejeki nomplok" yang berbeda. Ia punya pekerjaan yang aneh tapi memuaskan, pasokan bawang acar yang tak terbatas, 776 monokel cadangan, dan sebuah belut awetan yang bisa mengubah dinding kusam menjadi pesta dansa antar-galaksi mini. Di kota Guling Kiri yang selalu miring, hidupnya akhirnya terasa... seimbang secara absurd. Dan tahu gejrotnya? Tetap jadi yang paling pedas dan paling dicari di seantero kota. Beberapa hal memang tidak perlu berubah.
+
+---
+**Illustration:** "A slightly tilted Indonesian street food stall ('Tahu Gejrot Bambang') at night. Bambang, a man wearing a ridiculously large, sparkling monocle, proudly tends to his stall. Next to the stall, leaning against it, is a large glass jar containing a preserved, iridescent electric eel coiled around a tiny, multi-faceted disco ball. The disco ball inside the jar is projecting colourful, whimsical constellations (shaped like forks, teapots, flip-flops) onto the tilted wall of a nearby building. A pigeon wearing a tiny bowler hat perches on the stall's roof, observing the scene."

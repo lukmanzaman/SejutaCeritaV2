@@ -1,0 +1,78 @@
+# Bahtera Berudara Aneh
+
+## Kemegahan yang Sedikit Mengapung
+
+SS *Kemegahan Semu* bukanlah sekadar kapal pesiar; ia adalah pernyataan. Pernyataan tentang berapa banyak kuningan bisa dipoles dalam satu waktu, seberapa empuk karpet bisa dibuat sebelum menelan penumpang kecil, dan seberapa mahal koktail bisa dijual sebelum hukum fisika atau ekonomi runtuh. Kapal ini baru, berkilauan, dan dirancang oleh komite yang anggotanya tampaknya berkomunikasi secara eksklusif melalui memo internal yang ditulis dengan buruk dan dibumbui ambisi pribadi yang saling bertentangan. Hasilnya adalah sebuah mahakarya arsitektur kelautan yang memiliki jumlah toilet per kapita tertinggi di belahan bumi selatan, namun sistem navigasinya cenderung menganggap Pulau Paskah sebagai tempat parkir yang ideal.
+
+Pelayaran perdananya adalah acara yang ditunggu-tunggu, dihadiri oleh campuran eklektik antara kaum kaya baru yang ingin memamerkan perhiasan mereka yang terlalu besar, kaum kaya lama yang ingin mengeluh tentang kaum kaya baru, dan beberapa akademisi yang entah bagaimana berhasil mendapatkan tiket gratis dengan berjanji akan menulis makalah tentang "Dinamika Sosiologis Kerang pada Lambung Kapal Mewah".
+
+Di antara kerumunan yang berkilauan itu adalah Esmeralda Flauntington-Smythe, seorang wanita yang kekayaannya hanya dilampaui oleh keyakinannya bahwa segala sesuatu yang tidak dia mengerti pastilah seni pertunjukan avant-garde. Ada juga Profesor Quentin Quibble, seorang pria yang memegang gelar doktor dalam tiga bidang berbeda (tak satu pun relevan dengan kelautan) dan memiliki kecenderungan untuk menjelaskan fenomena paling sederhana dengan persamaan yang melibatkan konstanta Planck dan jumlah rata-rata bintik pada seekor kumbang macan tutul.
+
+Dan tentu saja, ada awak kapal. Di pucuk pimpinan adalah Kapten Reginald Pumble, seorang pria yang karier maritimnya lebih banyak dihabiskan untuk mengkurasi koleksi sendok teh antiknya daripada benar-benar mengemudikan kapal. Di ruang mesin yang panas dan berisik, ada Barnaby "Barnacle" Jones, Kepala Teknisi, seorang pria yang memandang dunia melalui kacamata pesimisme tebal dan kecurigaan abadi terhadap apa pun yang memiliki lebih dari dua bagian bergerak. "Ini bukan kapal," gumamnya pada pipa uap yang mendesis, "ini adalah serangkaian bencana yang menunggu giliran."
+
+Perjalanan dimulai dengan kemeriahan yang dipaksakan. Sampanye mengalir (meskipun sedikit terlalu hangat), canapé disajikan (meskipun bentuknya agak ambigu), dan orkestra memainkan versi waltz dari lagu tema serial detektif populer. Semua tampak normal, dalam artian normal yang sangat mahal dan sedikit aneh. Fokus semua orang tertuju pada kemewahan, pada siapa mengenakan apa, dan pada pertanyaan abadi: apakah kaviar itu benar-benar sepadan dengan harganya? Tak seorang pun memperhatikan desisan halus dari ventilasi udara, atau bau samar ozone yang bercampur dengan parfum mahal. Ini adalah pengalihan fokus (*misdirection*) yang sempurna, dirancang oleh ketidaktahuan kolektif dan obsesi pada hal-hal sepele.
+
+## Gejala Awal atau Hanya Senin?
+
+Keanehan pertama muncul secara halus, seperti tamu tak diundang di pesta kebun yang sopan. Beberapa penumpang mulai mengeluh sakit kepala ringan, yang dengan cepat mereka kaitkan dengan sampanye murahan (padahal sampanye itu sangat mahal, hanya saja disajikan hangat). Yang lain melaporkan perasaan ringan yang aneh, seolah-olah gravitasi sedang mengambil cuti singkat.
+
+Di dek Lido, saat sesi aerobik pagi, instruktur yang terlalu antusias, bernama Zippo, tiba-tiba mulai berbicara dengan suara dua oktaf lebih tinggi, seperti tupai yang terlalu banyak minum kopi. Para peserta, kebanyakan wanita paruh baya dengan pakaian olahraga desainer, menganggapnya sebagai bagian dari rutinitas baru yang "menyegarkan". Esmeralda Flauntington-Smythe bahkan bertepuk tangan dengan anggun, menggumamkan sesuatu tentang "penggunaan pita suara sebagai metafora kerapuhan borjuis".
+
+Sementara itu, di anjungan, Kapten Pumble sedang asyik memoles sendok teh kesayangannya dari era Ratu Victoria ketika Perwira Pertama melaporkan penampakan lumba-lumba. "Lumba-lumba?" ulang Kapten Pumble, matanya berkaca-kaca sejenak. "Ah, ya. Mamalia laut yang terkenal karena kecenderungannya... untuk... eksis. Lanjutkan dengan kecepatan... hmm... pelan tapi pasti. Seperti siput kosmik yang merenungkan arti semesta." Perwira Pertama, seorang pemuda bernama Kevin yang baru lulus akademi kelautan dan masih percaya pada prosedur operasi standar, hanya bisa mengangguk bingung, mencatat dalam log kapal: "Kapten menunjukkan minat filosofis pada fauna laut."
+
+Di kedalaman perut kapal, Barnaby "Barnacle" Jones mulai curiga. Bukan hanya karena mesin mengeluarkan suara batuk kering yang biasanya hanya terdengar dari pamannya yang perokok berat, tetapi karena alat pengukur komposisi udara di ruang kontrol terus menunjukkan hasil yang tidak masuk akal. "Argon 15%? Neon 5%? Helium? Sejak kapan kita memasang balon udara di sistem ventilasi?" gerutunya pada dirinya sendiri. Dia memeriksa manual operasi kapal, sebuah dokumen setebal batu nisan yang ditulis dalam bahasa birokrasi yang begitu padat sehingga bisa digunakan untuk menambal lubang hitam kecil. Tidak ada bagian yang menyebutkan penggunaan gas mulia sebagai pengganti udara. "Pemotongan anggaran," desisnya. "Mereka pasti mengganti filter udara standar dengan tabung gas sisa dari pesta ulang tahun direktur."
+
+Dia mencoba melaporkan temuannya ke anjungan, tetapi komunikatornya hanya mengeluarkan suara statis yang aneh, diselingi oleh apa yang terdengar seperti versi opera dari lagu iklan deterjen. Barnaby menghela napas. Ini akan menjadi hari Selasa yang panjang.
+
+## Teori Profesor dan Sendok Teh Kapten
+
+Keesokan harinya, suasana di SS *Kemegahan Semu* telah bergeser dari kemewahan yang sedikit aneh menjadi keanehan yang sedikit mengancam. Orang-orang tidak hanya berbicara dengan suara tinggi; beberapa mulai melayang sedikit ketika mereka melompat. Tidak benar-benar terbang, lebih seperti jatuh dengan gaya yang tertunda. Di Grand Ballroom, selama acara minum teh sore, sebuah insiden kecil terjadi ketika Duchess von Puffen-Hosen, setelah tertawa terbahak-bahak pada lelucon yang tidak lucu, melayang perlahan ke langit-langit dan harus diturunkan menggunakan pengait gorden oleh dua pelayan yang tampak bingung.
+
+Esmeralda menganggap ini sebagai puncak pertunjukan. "Brilian! Penggunaan ruang vertikal yang berani! Ini pasti kritik terhadap stratifikasi sosial!" serunya, sambil menyesap tehnya (yang terasa agak metalik).
+
+Profesor Quentin Quibble, bagaimanapun, punya penjelasan lain. Berdiri di tengah kerumunan yang kebingungan di lobi utama, ia mulai menjelaskan teorinya. "Fenomena ini," katanya dengan nada penting, sambil menyesuaikan kacamatanya yang tebal, "jelas merupakan hasil dari interaksi kompleks antara ionosfer lokal, medan magnet lambung kapal yang unik, dan, kemungkinan besar, frekuensi resonansi yang tidak biasa dari paduan titanium yang digunakan dalam sendok garpu di ruang makan kelas satu. Saya menyebutnya Efek Kuantum Sendok-Garpu."
+
+Kerumunan mengangguk-angguk, tidak mengerti sepatah kata pun tetapi terkesan oleh istilah-istilah ilmiahnya. Barnaby, yang kebetulan lewat setelah gagal meyakinkan siapa pun bahwa masalahnya ada di udara, hanya bisa memutar matanya begitu keras hingga dia hampir bisa melihat otaknya sendiri.
+
+Sementara itu, Kapten Pumble tampaknya telah mencapai tingkat pencerahan baru, atau mungkin hanya keracunan Xenon ringan. Dia mulai mengeluarkan perintah dalam bentuk teka-teki dan perumpamaan. "Arahkan haluan kita," katanya kepada Kevin, si Perwira Pertama yang semakin putus asa, "menuju ufuk di mana harapan menari seperti flamingo berkaki satu di atas kue tar nanas. Kecepatan: cukup untuk membuat angin berbisik rahasia pada layar, tetapi tidak cukup keras untuk membangunkan Kraken yang sedang tidur siang."
+
+Kevin mencoba menerjemahkan ini menjadi koordinat dan knot, tetapi komputernya terus menampilkan pesan kesalahan yang berbunyi: "LOGIKA TIDAK DITEMUKAN. SARAN: MINUM TEH CHAMOMILE."
+
+Di tengah semua ini, detail-detail kecil yang aneh mulai muncul, hampir tidak kentara. Sebuah sekrup longgar di panel ventilasi di koridor dek 7. Catatan teknis yang hilang dari log pemeliharaan sistem HVAC. Seorang petugas kebersihan yang bersumpah melihat seekor marmut mengenakan topi teknisi kecil berlari di lorong servis. Tapi semua ini tenggelam dalam kebisingan umum kegilaan yang perlahan-lahan menyelimuti kapal. Seseorang, atau sesuatu, tampaknya selalu selangkah lebih maju, mengacaukan sistem dengan cara yang hampir tak terlihat (*The Invisible Hand*).
+
+## Sebuah Sabotase, Mungkin? Atau Hanya Hari Selasa?
+
+Barnaby Jones, didorong oleh campuran kafein, pesimisme, dan keinginan murni untuk membuktikan bahwa dia benar, memutuskan untuk menyelidiki sendiri. Berbekal kunci inggris serbaguna (yang juga berfungsi sebagai pembuka botol dan alat pemukul lalat darurat) dan senter yang kedip-kedip, ia menyusuri lorong-lorong servis yang remang-remang di perut kapal.
+
+Di sini, jauh dari kemewahan dek atas, udara terasa lebih pekat, lebih aneh. Lampu neon di langit-langit berkedip dengan ritme yang tidak menentu, sesekali menerangi grafiti aneh di dinding pipa: "Argon untuk Rakyat!" dan "Xenon Membuatmu Bebas!". Ini jelas bukan coretan kru biasa yang biasanya berkisar pada keluhan tentang gaji atau kualitas kopi di kantin.
+
+Dia akhirnya menemukan apa yang tampak seperti pusat kendali sekunder untuk sistem ventilasi, tersembunyi di balik tumpukan peti berlabel "Dekorasi Es Darurat (Jangan Dibekukan)". Panel kontrolnya tampak telah dimodifikasi. Kabel-kabel berwarna cerah disambungkan ke tempat yang tidak seharusnya, dan sebuah perangkat aneh, tampak seperti pemanggang roti yang dimodifikasi dengan antena parabola kecil, terhubung ke saluran udara utama. Di sebelah perangkat itu, ada remah-remah biskuit dan catatan kecil yang ditulis dengan cakar ayam: "Eksperimen Fase 2 berjalan sesuai rencana. Subjek menunjukkan peningkatan daya apung dan apresiasi terhadap humor slapstick. Marmut #7 sedikit pusing tapi optimis. - Dr. K."
+
+"Dr. K?" gumam Barnaby. "Marmut #7?" Dia merasa sakit kepala datang. Ini lebih buruk dari pemotongan anggaran. Ini adalah sabotase. Sabotase yang dilakukan oleh seseorang (atau sesuatu) dengan selera humor yang sangat aneh dan akses ke pasokan gas mulia industri.
+
+Dia mencoba menonaktifkan perangkat pemanggang roti aneh itu, tetapi begitu dia menyentuhnya, alarm berbunyi – bukan alarm kapal yang standar, melainkan suara klakson badut yang keras dan berulang-ulang. Lampu mulai berkedip lebih liar, dan dari ventilasi di atasnya, semburan kecil gas Kripton menyembur keluar, membuat kunci inggris di tangannya bersinar hijau redup.
+
+"Hebat," desah Barnaby. "Sekarang aku punya kunci inggris radioaktif. Pasti ini hari Selasa." Dia tahu dia harus kembali ke anjungan, tetapi jalan keluarnya sekarang terhalang oleh sekelompok penumpang yang sedang melakukan tarian polka spontan di koridor, tubuh mereka sedikit bersinar dalam cahaya redup. Tampaknya efek gas Neon mulai bekerja.
+
+## Pendaratan yang Tidak Begitu Mulia
+
+Situasi di SS *Kemegahan Semu* mencapai titik kritis. Kapten Pumble, dalam keadaan euforia yang disebabkan Xenon, memutuskan bahwa tujuan mereka bukanlah pulau tropis yang dijanjikan dalam brosur, melainkan "Konstelasi Teko Teh Besar", yang menurutnya terletak tepat di belakang awan kumulonimbus yang tampak mencurigakan di depan.
+
+Profesor Quibble, setelah teorinya tentang sendok garpu kuantum gagal menjelaskan mengapa beberapa penumpang sekarang bisa menempel di langit-langit, telah beralih ke hipotesis baru yang melibatkan "resonansi harmonik antar-dimensi yang disebabkan oleh pola pada taplak meja". Esmeralda, sementara itu, sedang mencoba mengatur "Instalasi Seni Performa Mengambang" di kolam renang utama, yang sebagian besar melibatkan melemparkan pelampung berbentuk flamingo ke udara dan melihat berapa lama mereka melayang.
+
+Barnaby akhirnya berhasil melewati kerumunan penari polka yang bersinar (dengan menyuap mereka menggunakan sebungkus biskuit yang ditemukannya) dan mencapai anjungan. Dia mencoba menjelaskan tentang sabotase, Dr. K, dan marmut yang mungkin terlibat, tetapi kata-katanya tenggelam dalam kekacauan. Kevin, si Perwira Pertama, sedang sibuk mencoba memecahkan teka-teki terbaru Kapten Pumble ("Jika kapal adalah metafora jiwa, dan laut adalah teh yang tak terbatas, di mana kita meletakkan kantong teh bekas?"), sementara sistem navigasi sekarang menampilkan peta konstelasi alih-alih grafik laut.
+
+Dalam keputusasaan, Barnaby melakukan satu-satunya hal yang masuk akal dalam situasi yang sama sekali tidak masuk akal: dia mematikan daya utama ke perangkat pemanggang roti Dr. K menggunakan akses darurat dari panel teknisi di anjungan (yang untungnya tidak dijaga karena semua orang terlalu sibuk melayang atau berfilsafat).
+
+Ada keheningan sesaat. Suara klakson badut berhenti. Lampu berhenti berkedip. Orang-orang yang melayang perlahan turun kembali ke lantai dengan bunyi gedebuk lembut. Suara Kapten Pumble kembali normal, meskipun dia tampak sangat bingung mengapa dia memegang sextant terbalik dan mencoba mengukur ketinggian sendok tehnya.
+
+Namun, mematikan perangkat itu juga mematikan sistem ventilasi utama. Udara di kapal dengan cepat menjadi pengap dan tidak nyaman. Mereka harus mendarat, dan segera. Pulau terdekat, menurut peta (yang untungnya kembali normal setelah Barnaby menendang konsol navigasi beberapa kali), adalah sebuah atol kecil tak berpenghuni yang secara ironis bernama Pulau Harapan Sirna.
+
+Pendaratan itu sendiri adalah urusan yang kacau balau, melibatkan manuver yang lebih mirip parkir paralel yang gagal daripada pendekatan pelabuhan yang anggun. Tapi akhirnya, SS *Kemegahan Semu*, sedikit penyok dan sangat bingung, berlabuh di laguna Pulau Harapan Sirna.
+
+Para penumpang dan awak kapal terhuyung-huyung keluar ke pantai, menghirup udara segar yang membosankan dan bebas gas mulia. Tidak ada yang tahu pasti apa yang telah terjadi. Cerita resmi yang dirilis perusahaan kapal pesiar kemudian berbicara tentang "anomali atmosfer sementara yang disebabkan oleh aktivitas matahari yang tidak biasa".
+
+Barnaby tidak pernah menemukan siapa Dr. K. Satu-satunya petunjuk adalah jejak kaki kecil berlumpur di dekat sekoci penyelamat yang hilang, dan sebuah wortel yang setengah dimakan tergeletak di dek observasi. Misteri *The Invisible Hand* tetap tak terpecahkan. Apakah itu ilmuwan gila? Sabotase perusahaan? Atau hanya seekor marmut laboratorium yang sangat cerdas dan sedikit nakal yang bosan dengan diet peletnya? Mungkin dunia tidak akan pernah tahu. Yang jelas, perjalanan perdana SS *Kemegahan Semu* akan dikenang bukan karena kemewahannya, tetapi sebagai pelayaran di mana semua orang, untuk sesaat, menjadi sedikit lebih ringan dan jauh lebih aneh. Dan Barnaby? Dia mengambil cuti panjang dan bersumpah hanya akan bepergian melalui darat di masa depan. Mungkin dengan sepeda.
+
+---
+**Illustration:** "A dimly lit cruise ship engine room. Barnaby 'Barnacle' Jones, a grumpy middle-aged technician in greasy overalls, stares in disbelief at a bizarre contraption wired into the ventilation system: a toaster modified with a small satellite dish and blinking colorful wires. Next to the toaster is a tiny note and some biscuit crumbs. Barnaby's adjustable wrench is glowing with a faint, eerie green light from Krypton gas puffing out of a nearby vent. The overall atmosphere is absurdly technical yet comical."

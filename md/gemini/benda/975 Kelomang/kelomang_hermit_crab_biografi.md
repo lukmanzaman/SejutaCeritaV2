@@ -1,0 +1,114 @@
+# Kisah Spiral Seorang Penghuni Rumah Bekas
+
+## Kelahiran Seorang Legenda (Menurut Beberapa Sumber yang Mungkin Keliru)
+
+Di hamparan luas dan, terus terang saja, agak monoton yang dikenal oleh penghuninya sebagai Wilayah Pasir Agung – sebuah area yang bagi pengamat berkaki dua mungkin hanya tampak seperti petak taman belakang yang kurang terawat – lahirlah sesosok makhluk yang ditakdirkan, setidaknya menurut pamflet biografi anumerta yang dicetak secara swadaya oleh keponakannya yang ketiga dari pihak capit kanan, untuk mengubah jalannya sejarah… atau setidaknya, sejarah sudut spesifik dari Wilayah Pasir Agung tersebut. Makhluk ini adalah Gremblok Pincukadi.
+
+Tanggal pasti kelahirannya, seperti banyak detail penting dalam kehidupan tokoh-tokoh besar, diselimuti misteri dan perdebatan sengit di antara para ahli krustasea amatir. Ada yang bilang ia menetas tepat saat gerhana matahari parsial yang kebetulan bertepatan dengan diskon besar-besaran selai kacang di supermarket terdekat. Yang lain bersikeras ia muncul dari telur bersamaan dengan episode terakhir sinetron paling populer di kalangan semut rangrang, "Asmara di Gundukan Gula". Narator ini, setelah riset mendalam (membaca ulang pamflet keponakan tadi sambil mengunyah keripik kentang), cenderung percaya pada teori selai kacang, karena kedengarannya lebih… bermartabat.
+
+Gremblok muda memulai hidup tanpa beban yang seharusnya menyertai eksistensi seekor kelomang: tanpa rumah. Sebuah kondisi yang, jika menimpa spesies lain, mungkin dianggap tragis. Namun bagi kelomang, ini adalah kanvas kosong, sebuah undangan untuk berpetualang di pasar properti paling kompetitif di dunia invertebrata. Masa kecil Gremblok, menurut sumber yang sama (keponakannya tampaknya sangat produktif), ditandai dengan kecerdasan dini dan kepekaan artistik yang luar biasa. Dikatakan bahwa ia mampu membedakan dua puluh tiga nuansa warna krem pada sebutir pasir hanya dengan sentuhan antenanya, sebuah bakat yang, sejujurnya, tidak terlalu berguna dalam kehidupan sehari-hari seekor kelomang, tapi terdengar mengesankan di atas kertas.
+
+Pencarian cangkang pertamanya adalah sebuah epik tersendiri. Sementara kelomang lain seusianya puas dengan serpihan cangkang kerang yang membosankan atau tutup botol soda bekas yang norak, Gremblok muda memiliki visi. Ia mendambakan sesuatu dengan *karakter*. Selama berminggu-minggu (atau mungkin hanya beberapa jam, skala waktu kelomang agak fleksibel dan sulit dikonfirmasi tanpa wawancara langsung, yang sayangnya terhalang oleh keengganan subjek untuk berbicara dan, yah, fakta bahwa ia sudah tiada), Gremblok menjelajahi lanskap Wilayah Pasir Agung. Ia melewati reruntuhan kastil pasir yang dibangun oleh entitas raksasa berkaki dua (yang ia anggap sebagai fenomena alam aneh, seperti gunung berapi yang bisa muncul dan menghilang dalam semalam), menghindari ranjau darat berupa kotoran kucing (sebuah bahaya yang selalu ada dalam geopolitik taman belakang), dan mengamati dengan saksama setiap potensi kediaman.
+
+Dalam perjalanannya inilah Gremblok pertama kali menemukan objek yang kelak, tanpa sepengetahuannya, akan memainkan peran penting dalam babak akhir hidupnya yang penuh gejolak. Terselip di antara akar-akar tanaman dandelion yang keras kepala, berkilauan samar di bawah cahaya matahari sore yang redup, adalah sebuah kelereng. Bukan kelereng biasa, pikiran Anda. Kelereng ini berwarna biru kehijauan yang aneh, dengan pusaran-pusaran perak di dalamnya, seolah-olah galaksi mini yang mabuk terjebak dalam kaca. Gremblok, dengan rasa ingin tahu khasnya, menyentuhnya dengan capitnya. Dingin. Tidak bisa dimakan. Terlalu bulat dan licin untuk dijadikan rumah. Ia mengangkat bahu metaforisnya dan melanjutkan pencarian, sama sekali tidak menyadari bahwa nasib, dalam caranya yang sering kali membingungkan dan tidak praktis, baru saja menanam sebuah petunjuk.
+
+Akhirnya, setelah penjelajahan yang melelahkan (dan mungkin sedikit dibumbui oleh narator demi efek dramatis), Gremblok menemukan rumah pertamanya. Itu bukanlah cangkang siput laut yang megah atau kerang mutiara yang eksotis. Itu adalah cangkang bekas keong sawah biasa, sedikit retak di bagian bibir dan dengan warna cokelat lumpur yang tidak menarik. Tapi bagi Gremblok, itu adalah istana. Ia masuk, merasakan ruang interior yang pas (agak sempit di bagian belakang, tapi siapa yang butuh ruang kaki?), dan mendeklarasikan dirinya sebagai pemilik properti yang bangga. Era Gremblok Pincukadi telah dimulai. Setidaknya, di dalam cangkang keong sawah itu.
+
+## Krisis Perumahan dan Filsafat Capit
+
+Kehidupan dalam cangkang pertama, meskipun awalnya memuaskan, segera memunculkan tantangan baru. Gremblok tumbuh. Ini adalah fakta biologis yang tak terhindarkan, seperti pajak atau keinginan tiba-tiba untuk makan acar pada jam tiga pagi. Cangkang yang dulunya pas kini terasa sesak, seperti mencoba memakai kaus kaki sebagai topi. Kebutuhan akan rumah baru menjadi mendesak. Inilah yang memicu apa yang oleh para sejarawan kelomang (lagi-lagi, keponakannya dan mungkin beberapa teman minumnya) disebut sebagai "Periode Pengembaraan Besar Gremblok".
+
+Selama fase ini, Gremblok menjadi penjelajah ulung, seorang nomad arsitektural, selalu mencari struktur yang lebih baik, lebih besar, lebih *Gremblok*. Ia mencoba berbagai macam cangkang: cangkang kerang remis yang ramping tapi agak rapuh, cangkang siput taman yang lapang tapi terlalu mencolok (menurut seleranya yang konservatif), bahkan sempat mempertimbangkan sebuah tutup spidol bekas yang ditinggalkan oleh Raksasa Dua Kaki, tapi kemudian mengurungkannya karena interiornya berbau tinta permanen yang memusingkan.
+
+Pencarian ini membawanya ke berbagai penjuru Wilayah Pasir Agung. Ia menyaksikan pasang surut genangan air hujan yang ia anggap sebagai laut pedalaman yang misterius. Ia bersembunyi dari mesin pemotong rumput yang menggelegar, yang ia yakini sebagai dewa kemarahan yang mengunyah dunia. Ia bahkan pernah secara tidak sengaja menghadiri pertemuan klub buku para kutu daun di bawah daun lobak, meskipun ia tidak mengerti satu kata pun dari diskusi mereka tentang "metafora dalam embun pagi".
+
+Dalam pengembaraannya, ia bertemu dengan tokoh-tokoh lain yang akan mewarnai narasi hidupnya. Salah satunya adalah Mbah Ngorok, seorang kelomang tua yang bijaksana (atau mungkin hanya sangat lelah) yang menghuni cangkang konk besar yang tertutup lumut di bawah semak azalea. Gremblok sering mendatanginya untuk meminta nasihat, mengajukan pertanyaan-pertanyaan mendalam tentang makna hidup, pilihan cangkang, dan mengapa pasir selalu masuk ke tempat-tempat yang paling tidak diinginkan. Mbah Ngorok biasanya hanya akan mengeluarkan suara mendengkur pelan dari dalam cangkangnya sebagai jawaban. Gremblok, dalam kebijaksanaannya yang unik (atau mungkin kepolosannya), selalu menafsirkan dengkuran ini sebagai nasihat filosofis yang mendalam, meskipun kemungkinan besar Mbah Ngorok hanya sedang tidur siang.
+
+"Ah, jadi begitu," gumam Gremblok setelah sesi konsultasi yang panjang dan satu arah. "Intinya adalah menerima ketidaksempurnaan inheren dari semua struktur pelindung dan menemukan kedamaian dalam kerapuhan sementara eksistensi kita di tengah arus properti yang terus berubah. Terima kasih, Mbah!" Ia akan pergi, merasa tercerahkan, sementara Mbah Ngorok terus mendengkur, mungkin bermimpi tentang plankton.
+
+Figur penting lainnya adalah Snirfeli Kutilanggas. Jika Gremblok adalah pahlawan cerita ini (setidaknya menurut narator yang jelas-jelas bias ini), maka Snirfeli adalah antagonisnya, musuh bebuyutannya, Moriarty bagi Sherlock Holmes-nya Gremblok, jika Moriarty terobsesi dengan cangkang kosong dan Sherlock terus-menerus tersandung kakinya sendiri. Snirfeli adalah kelomang yang ambisius, licik, dan memiliki selera cangkang yang, menurut Gremblok, sangat buruk (cenderung ke arah warna-warna cerah dan bentuk-bentuk yang tidak praktis).
+
+Persaingan mereka dimulai karena hal sepele: sepotong kecil alga kering yang lezat yang ditemukan keduanya secara bersamaan. Alih-alih berbagi, mereka malah terlibat dalam duel capit yang lambat dan canggung, yang lebih mirip tarian artritis daripada pertarungan epik. Tidak ada yang benar-benar menang, tapi sejak saat itu, benih permusuhan telah ditanam. Setiap kali Gremblok menemukan cangkang yang menarik, entah bagaimana Snirfeli selalu muncul, menginspeksi properti dengan udara kritis, atau bahkan mencoba merebutnya.
+
+"Hmm, bagus sekali, Gremblok," kata Snirfeli suatu hari, mengitari sebuah cangkang berbentuk kerucut yang baru saja ditemukan Gremblok. "Sedikit... *umum*, mungkin? Aku sendiri lebih suka sesuatu dengan sedikit *pizzazz*. Seperti, katakanlah, cangkangku saat ini." Snirfeli memamerkan cangkang siput berwarna oranye terang dengan garis-garis ungu neon – jelas-jelas hasil modifikasi buatan manusia, mungkin bekas mainan anak-anak.
+
+Gremblok hanya mendengus (suara yang sulit dibedakan dari suara pasir bergeser). Seleramu payah, pikirnya dalam hati. Cangkang itu terlihat seperti badut yang mengalami kecelakaan di pabrik cat.
+
+Persaingan ini, yang seringkali dipicu oleh kesalahpahaman dan kecemburuan sepihak (kebanyakan dari pihak Snirfeli, tentu saja, menurut narator ini), akan mencapai puncaknya dalam peristiwa yang mengguncang fondasi Wilayah Pasir Agung. Tapi sebelum itu, penting untuk memahami sedikit tentang filosofi capit, sebuah subjek yang sering diremehkan.
+
+*Pengalihan Fokus Narator:* Tunggu sebentar. Filosofi capit? Ya, mengapa tidak? Capit kelomang, pembaca budiman, bukan sekadar alat untuk menjepit atau berkelahi karena alga kering. Itu adalah perpanjangan dari jiwa kelomang, sebuah instrumen untuk berinteraksi dengan dunia, sebuah pernyataan gaya. Ada capit kanan yang dominan, biasanya lebih besar dan kuat, digunakan untuk pertahanan dan tugas-tugas berat seperti membuka kaleng khayalan atau mengesankan kelomang betina (meskipun efektivitasnya masih diperdebatkan). Lalu ada capit kiri, lebih kecil dan cekatan, digunakan untuk menyuap makanan, membersihkan antena, dan melakukan gerakan-gerakan halus seperti, misalnya, mencoba membuka kunci pintu rumah boneka (sebuah proyek sampingan Gremblok yang tidak pernah berhasil). Bentuk, ukuran, dan bahkan warna capit (meskipun biasanya hanya variasi cokelat atau krem) dapat mengungkapkan banyak hal tentang kepribadian seekor kelomang. Snirfeli, misalnya, memiliki capit kanan yang besar tapi agak tumpul, menunjukkan ambisi besar yang tidak didukung oleh kecerdasan praktis. Gremblok, di sisi lain, memiliki capit yang proporsional dan terawat baik (ia sering membersihkannya dengan pasir halus), menandakan pendekatan hidup yang seimbang dan perhatian terhadap detail. Mbah Ngorok? Capitnya hampir selalu tersembunyi di dalam cangkang, sebuah misteri yang menambah aura kebijaksanaannya (atau kemalasannya). Sungguh, studi tentang kapitologi kelomang adalah bidang yang kaya dan menjanjikan, meskipun sayangnya kekurangan dana penelitian dan sering dicemooh oleh komunitas ilmiah yang lebih tertarik pada hal-hal membosankan seperti DNA atau perilaku kawin lumba-lumba. Kembali ke cerita utama.
+
+## Revolusi Pot Geranium dan Pencarian Mahkota Terakhir
+
+Kehidupan Gremblok terus berlanjut dalam siklus pencarian cangkang, menghindari bahaya, dan sesekali bertukar pandang penuh permusuhan dengan Snirfeli. Wilayah Pasir Agung, meskipun tampak tenang bagi pengamat luar, adalah kancah intrik dan drama yang konstan di tingkat mikro. Salah satu peristiwa paling signifikan dalam periode ini adalah apa yang kemudian dikenal sebagai "Revolusi Pot Geranium".
+
+Semua dimulai ketika Raksasa Dua Kaki, dalam kegiatan berkebun mereka yang tak terduga dan seringkali destruktif, menempatkan sebuah pot geranium besar dan berat di tepi Wilayah Pasir Agung. Bagi kelomang, ini adalah struktur kolosal, sebuah monolit misterius yang mengubah lanskap secara drastis. Pot ini, secara kebetulan, menghalangi salah satu rute utama yang biasa digunakan Gremblok untuk mencari makan.
+
+Gremblok, yang tidak dikenal karena kesabarannya dalam menghadapi perubahan tata ruang yang tiba-tiba, menghabiskan beberapa hari mencoba mencari jalan memutar. Ia mencoba memanjat sisi pot yang licin, hanya untuk tergelincir kembali. Ia mencoba menggali di bawahnya, tapi tanahnya terlalu padat. Frustrasi, ia melakukan apa yang biasa dilakukan kelomang ketika frustrasi: ia mendorong sesuatu dengan capitnya. Dalam hal ini, ia mendorong dasar pot geranium itu.
+
+Tentu saja, kekuatan seekor kelomang tidak seberapa dibandingkan massa pot tanah liat berisi tanah dan tanaman. Namun, secara kebetulan yang luar biasa (nasib sepertinya punya selera humor yang aneh), pot itu sudah agak tidak stabil, diletakkan di permukaan yang sedikit miring. Dorongan kecil Gremblok, yang dilakukan pada titik yang tepat dan pada saat yang tepat (mungkin dibantu oleh getaran dari truk sampah yang lewat di jalan), sudah cukup. Dengan suara berderak yang mengerikan, diikuti oleh bunyi gedebuk yang memuaskan, pot geranium itu terguling, menumpahkan tanah dan tanamannya ke Wilayah Pasir Agung.
+
+Bagi Gremblok, itu adalah momen kemenangan pribadi. Jalan terbuk! Ia merayakannya dengan memakan sepotong akar geranium yang patah. Namun, bagi narator ini (dan keponakan penulis pamflet itu), ini adalah tindakan revolusioner. Gremblok Pincukadi, sang Pembebas, telah meruntuhkan tirani Pot Geranium, membuka era baru kebebasan bergerak bagi rakyat kelomang! Pamflet-pamflet (imajiner) dicetak, lagu-lagu (tak terdengar) digubah. Snirfeli, yang kebetulan berada di dekat situ dan hampir tertimpa pot, hanya bisa melongo, tidak mengerti mengapa semua orang tiba-tiba memandang Gremblok dengan penuh kekaguman (atau mungkin hanya kebingungan).
+
+Peristiwa ini semakin meningkatkan status Gremblok (setidaknya di mata narator), tetapi juga memperdalam jurang antara dia dan Snirfeli. Snirfeli menjadi semakin iri dan bertekad untuk mengungguli Gremblok dalam segala hal, terutama dalam hal perumahan.
+
+Pencarian Gremblok akan cangkang yang sempurna terus berlanjut. Ia kini mencari sesuatu yang tidak hanya nyaman, tetapi juga mencerminkan status barunya sebagai "pahlawan" (yang tidak disengaja). Ia menginginkan sebuah Mahkota, sebuah kediaman definitif yang akan mengakhiri pengembaraannya.
+
+Dan kemudian, ia menemukannya. Tergeletak di dekat pagar belakang, berkilauan di bawah sinar matahari, adalah sebuah cangkang yang belum pernah ia lihat sebelumnya. Itu bukan cangkang alami. Bentuknya spiral sempurna, warnanya perak metalik dengan aksen emas pudar di bibirnya. Itu adalah tutup botol parfum mewah yang dibuang, mungkin merek "Eau de Posh" atau semacamnya. Ukurannya tampak pas. Desainnya... unik. Agak mencolok, mungkin, tapi jelas berbeda. Gremblok terpikat.
+
+Ia mendekat, menginspeksi calon rumah barunya dengan hati-hati. Interiornya bersih, meskipun ada sedikit aroma bunga-bungaan sintetis yang samar. Ini dia, pikir Gremblok. Mahkota-nya.
+
+Tapi saat ia hendak masuk, sesosok bayangan muncul. Snirfeli Kutilanggas, tentu saja. Dengan cangkang oranye-ungu neonnya yang norak, ia berdiri menghalangi jalan Gremblok.
+
+"Menemukan sesuatu yang menarik, Gremblok?" tanya Snirfeli dengan nada manis yang dibuat-buat. Matanya yang bertangkai melirik ke arah tutup botol parfum itu dengan penuh minat. "Agak... *berkilau*, bukan? Mungkin terlalu mencolok untuk selera sederhana sepertimu."
+
+Gremblok mengencangkan capitnya. "Minggir, Snirfeli. Ini milikku."
+
+"Oh, benarkah? Aku tidak melihat namamu tertulis di atasnya," balas Snirfeli, maju selangkah. "Sepertinya hukum 'siapa cepat dia dapat' berlaku di sini. Dan kebetulan, aku juga sedang mencari *upgrade*."
+
+Konfrontasi tak terhindarkan. Perebutan Mahkota Perak akan segera dimulai. Udara (yang berbau tanah lembap dan sedikit pupuk kandang) terasa tegang.
+
+## Pertarungan Epik di Dekat Pagar dan Warisan Sebuah Kelereng
+
+Pertarungan antara Gremblok dan Snirfeli untuk memperebutkan tutup botol parfum perak bukanlah duel anggar yang elegan atau baku hantam brutal. Itu lebih mirip dua perabot rumah tangga yang canggung mencoba saling mendorong dari atas meja kopi. Mereka saling mengitari tutup botol itu, capit teracung, antena berkedut waspada.
+
+"Cangkang itu terlalu bagus untukmu, Gremblok!" seru Snirfeli, mencoba melakukan manuver flanking yang kikuk. "Kau akan terlihat konyol di dalamnya!"
+
+"Setidaknya tidak sekonyol kau dalam kostum badutmu itu!" balas Gremblok, menangkis dorongan capit Snirfeli. Pertukaran verbal mereka sama sengitnya (dan sama lambatnya) dengan gerakan fisik mereka.
+
+Pertarungan berlanjut selama beberapa menit (atau mungkin detik, sulit untuk mengatakannya dengan pasti). Mereka saling mendorong, saling menjepit (tanpa banyak efek karena cangkang mereka yang keras), dan sesekali berhenti untuk mengatur napas (atau apa pun yang dilakukan kelomang untuk mengatur napas). Keunggulan berpindah-pindah. Sebentar Gremblok berhasil mendorong Snirfeli mundur, sebentar kemudian Snirfeli berhasil membuat Gremblok kehilangan keseimbangan.
+
+Di tengah kekacauan inilah takdir (atau kebetulan bodoh) memutuskan untuk memainkan kartunya. Saat Gremblok didorong mundur oleh serangan Snirfeli yang mendadak bersemangat, capit belakangnya menyentuh sesuatu yang bulat dan licin di pasir. Ia melirik ke bawah. Itu adalah kelereng biru kehijauan dengan pusaran perak – kelereng yang sama yang ia temukan bertahun-tahun (atau mungkin beberapa minggu) lalu.
+
+Sebuah ide (atau mungkin hanya refleks acak) muncul di benak Gremblok. Dengan gerakan capit kirinya yang lebih kecil dan cekatan, ia menyendok kelereng itu. Snirfeli, yang sedang bersiap untuk serangan terakhir, berhenti sejenak, bingung melihat tindakan lawannya.
+
+"Apa yang kau lakukan sekarang?" ejek Snirfeli. "Mau main kelereng?"
+
+Gremblok tidak menjawab. Dengan ayunan capit yang mengejutkan (mungkin didorong oleh adrenalin atau hanya kepanikan), ia melemparkan kelereng itu. Tujuannya tidak jelas – mungkin ke arah Snirfeli, mungkin hanya ke udara.
+
+Namun, lintasan kelereng itu ternyata sempurna secara kebetulan. Kelereng itu terbang melengkung dan mendarat tepat di bibir cangkang oranye-ungu neon Snirfeli. Dengan bunyi 'plink' kecil, kelereng itu masuk ke dalam cangkang Snirfeli.
+
+Reaksi Snirfeli langsung terasa. Ia tersentak. Ia bergoyang. Ia mencoba mengeluarkan benda asing yang mengganggu itu dari rumahnya, menggeliat-geliat dengan panik. Kelereng itu, meskipun kecil, jelas sangat mengganggu kenyamanannya.
+
+"Apa ini?! Keluarkan! Gatal!" teriak Snirfeli (atau setidaknya mengeluarkan suara mendesis yang bisa diartikan seperti itu). Kehilangan fokus dan keseimbangan, ia tersandung kakinya sendiri dan terguling ke samping dengan canggung, cangkangnya menghadap ke atas, capit dan kakinya menggapai-gapai udara dengan sia-sia. Ia terjebak, seperti kura-kura yang terbalik.
+
+Gremblok menatap lawannya yang tak berdaya. Ia melihat ke arah tutup botol parfum perak yang kini tak terbantahkan lagi menjadi miliknya. Ia melihat ke arah Snirfeli yang masih menggeliat dan menggerutu tentang kelereng penyusup.
+
+Dan kemudian, Gremblok Pincukadi melakukan sesuatu yang tak terduga, sesuatu yang bahkan narator ini (yang biasanya selalu memihaknya) tidak mengantisipasi. Ia tidak merebut Mahkota Perak itu. Sebaliknya, ia berjalan perlahan ke arah Snirfeli yang terbalik. Dengan hati-hati, menggunakan capit besarnya, ia mendorong cangkang Snirfeli, membantunya kembali berdiri tegak.
+
+Snirfeli, setelah berhasil kembali ke posisi normal, menatap Gremblok dengan campuran kebingungan dan keterkejutan. Kelereng itu masih mengganggunya di dalam, tapi penghinaan karena dikalahkan lebih besar.
+
+Gremblok tidak berkata apa-apa. Ia hanya berbalik dan berjalan menjauh dari tutup botol parfum perak itu, kembali ke cangkang keong sawahnya yang lama dan sederhana, yang meskipun agak sempit dan tidak glamor, terasa seperti *rumah*. Mungkin, pikirnya (atau mungkin narator ini hanya berfantasi), kemewahan dan status bukanlah segalanya. Mungkin kenyamanan dan keakraban memiliki nilainya sendiri. Atau mungkin ia hanya tidak suka bau parfum sintetis. Siapa yang tahu pasti isi pikiran seekor kelomang?
+
+Snirfeli, setelah beberapa saat terdiam, akhirnya berhasil mengeluarkan kelereng itu dari cangkangnya dengan sentakan keras. Ia melihat ke arah Gremblok yang menjauh, lalu ke arah tutup botol perak yang mengkilap. Ia ragu-ragu sejenak, lalu dengan angkuh masuk ke dalam Mahkota Perak itu. Terlihat agak konyol, persis seperti yang diprediksi Gremblok.
+
+Dan begitulah akhir dari persaingan besar itu. Gremblok Pincukadi, sang pahlawan revolusi pot geranium, sang filsuf capit (menurut interpretasi Mbah Ngorok), telah memilih kesederhanaan daripada kemegahan. Sebuah tindakan yang, tentu saja, oleh keponakannya dalam pamflet biografi edisi revisi, dipuji sebagai puncak kerendahan hati dan kebijaksanaan spiritual.
+
+Apa yang terjadi pada Gremblok setelah itu? Sumber-sumber (pamflet itu lagi) menjadi agak kabur. Beberapa mengatakan ia pensiun ke sudut taman yang tenang, hidup damai di cangkang lamanya, sesekali masih berkonsultasi dengan Mbah Ngorok (yang masih mendengkur). Yang lain mengklaim ia memulai perjalanan baru, mencari makna hidup di luar batas Wilayah Pasir Agung, mungkin menuju tempat misterius yang disebut "tong sampah daur ulang". Ada juga teori liar bahwa ia diculik oleh alien (mungkin Raksasa Dua Kaki yang sama yang menjatuhkan tutup botol parfum).
+
+Narator ini lebih suka percaya bahwa Gremblok hanya... menghilang. Seperti banyak tokoh besar, ia meninggalkan panggung ketika kisahnya selesai, meninggalkan warisan berupa pot geranium yang terguling, seekor Snirfeli yang menghuni rumah perak yang agak bau, dan sebuah kelereng biru kehijauan yang mungkin masih tergeletak di suatu tempat di Wilayah Pasir Agung, menunggu kelomang berikutnya yang kebetulan lewat.
+
+Kehidupan Gremblok Pincukadi adalah bukti bahwa kepahlawanan bisa ditemukan di tempat-tempat yang paling tidak terduga, bahkan jika kepahlawanan itu sebagian besar adalah hasil dari kesalahpahaman, kebetulan, dan narasi yang sangat tidak bisa diandalkan. Ia adalah legenda, sebuah ikon, seekor kelomang yang (mungkin secara tidak sengaja) menyentuh kehidupan (atau setidaknya properti) orang lain. Dan itu, dalam buku (atau pamflet) siapa pun, adalah sesuatu yang patut diingat. Atau setidaknya, sesuatu yang cukup aneh untuk diceritakan.
+
+---
+**Illustration:** "An absurdly heroic hermit crab named Gremblok, wearing a simple mud-snail shell, stands triumphantly beside a dramatically overturned terracotta geranium pot in a messy backyard garden. Nearby, his rival, Snirfeli, struggles comically inside a ridiculously flashy neon orange and purple shell, trying to dislodge a small, iridescent blue-green marble that has fallen inside. The scene has a mock-epic, humorous tone."

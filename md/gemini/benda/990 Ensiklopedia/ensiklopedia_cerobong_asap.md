@@ -1,0 +1,72 @@
+# Perihal Ensiklopedia Yang Tertukar Dengan Manual Perapian
+
+Di Kota Asapmenjulang, sebuah metropolis yang arsitekturnya didominasi oleh cerobong-cerobong asap dengan berbagai ukuran dan gaya—mulai dari gaya Gotik flamboyan hingga minimalis Skandinavia yang meragukan—hiduplah seorang cendekiawan bernama Profesor Alibabarot. Beliau dikenal bukan karena kontribusinya pada fisika kuantum (yang ironisnya ia klaim ditemukan saat mengamati pola jelaga di langit-langit dapurnya), melainkan karena dedikasinya yang nyaris fanatik pada penyusunan *Ensiklopedia Asapologi Komprehensif*, sebuah karya monumental yang bertujuan mendokumentasikan segala hal yang, secara langsung maupun tidak langsung, berhubungan dengan asap, jelaga, dan tentu saja, cerobong. Masalahnya, ensiklopedia ini lebih banyak berisi spekulasi liar dan anekdot pribadi Profesor daripada fakta yang dapat diverifikasi secara ilmiah, seperti entri tentang "Jenis-jenis Batuk Akibat Terlalu Banyak Membaca di Ruangan Berasap" atau "Filsafat di Balik Arah Kepulan Asap Pabrik Sosis".
+
+## Bab Satu: Misteri Volume C yang Hilang dan Aroma Roti Panggang
+
+Kota Asapmenjulang memiliki keunikan tersendiri. Cerobong-cerobongnya tidak hanya mengeluarkan asap hasil pembakaran batu bara atau kayu bakar berkualitas meragukan. Kadang-kadang, dari cerobong tertentu, tercium aroma roti panggang mentega yang sempurna, di lain waktu terdengar alunan musik gamelan yang sayup-sayup, dan pada hari Selasa ketiga setiap bulan ganjil, cerobong Balai Kota akan mengeluarkan gelembung sabun berwarna pelangi. Fenomena ini dianggap normal oleh penduduk kota, sama normalnya dengan membayar pajak properti yang perhitungannya didasarkan pada volume asap tahunan per rumah tangga.
+
+Profesor Alibabarot percaya bahwa *Ensiklopedia Asapologi Komprehensif* miliknya memegang kunci untuk memahami fenomena aneh ini. Namun, ada satu kendala besar: Volume 'C', yang seharusnya berisi entri krusial tentang 'Cerobong Asap' (Chimney), 'Cuaca Berkabut Akibat Industri Rumahan Acar Timun', dan 'Cokelat Panas Ideal untuk Dinikmati di Dekat Perapian', telah hilang secara misterius. Beberapa berspekulasi volume itu dicuri oleh sindikat kolektor buku langka yang fokus pada huruf C, sementara yang lain menduga Profesor Alibabarot sendiri yang secara tidak sengaja menggunakannya sebagai pengganjal pintu perpustakaannya yang miring.
+
+Di tengah kebingungan ini, muncullah Doktor Klemensia Pipa, seorang akademisi saingan Profesor Alibabarot. Doktor Pipa, yang selalu tampil necis dengan syal berbahan serat jelaga daur ulang, dengan tegas menolak teori Profesor. Menurutnya, fenomena cerobong asap itu sederhana saja: itu adalah hasil dari program rahasia pemerintah kota untuk meningkatkan moral warga melalui aromaterapi skala besar, dengan fokus utama pada aroma roti panggang. "Ini semua tentang *comfort food*," ujarnya dalam sebuah seminar yang dihadiri tiga orang dan seekor kucing belang yang tampak bosan. "Ensiklopedia Profesor Alibabarot itu? Omong kosong berbumbu jelaga!"
+
+Teori Doktor Pipa, meskipun terdengar masuk akal dalam konteks kewarasan standar, gagal menjelaskan mengapa kadang-kadang cerobong mengeluarkan simfoni Beethoven atau, dalam satu insiden yang terkenal, ribuan kaus kaki sebelah kiri.
+
+## Bab Dua: Penemuan Tak Sengaja Tukimin Pengumpul Jelaga
+
+Tukimin Pengumpul Jelaga bukanlah seorang ilmuwan. Profesinya, seperti namanya, adalah mengumpulkan jelaga dari cerobong-cerobong di seluruh Kota Asapmenjulang. Jelaga ini kemudian dijual ke pabrik pembuatan tinta kualitas rendah atau sebagai bahan dasar untuk cat hitam artistik yang ironisnya sering digunakan untuk melukis pemandangan kota yang penuh asap.
+
+Suatu hari, saat membersihkan cerobong raksasa di atas Pabrik Biskuit 'Krenyes Abadi', Tukimin menemukan sesuatu yang aneh tersangkut di saringan jelaga tingkat tiga. Benda itu keras, pipih, dan tampak seperti... wafel Belgia yang telah mengalami proses fosilisasi selama berabad-abad. Yang lebih aneh lagi, di permukaan wafel fosil tersebut terukir simbol-simbol aneh dan beberapa baris teks dalam bahasa yang tidak dikenalinya. Tukimin, yang literasinya terbatas pada membaca label peringatan bahaya di karung jelaga, memutuskan untuk membawa temuan itu ke satu-satunya orang di kota yang mungkin tertarik pada benda aneh: Profesor Alibabarot.
+
+Profesor Alibabarot, setelah memeriksa wafel fosil itu di bawah mikroskop buatannya sendiri (yang lensanya terbuat dari dasar botol soda bekas), terbelalak. "Ini... ini luar biasa!" serunya, nyaris menjatuhkan toples berisi koleksi abu rokok langka miliknya. "Ini bukan sekadar wafel! Ini adalah fragmen dari... sesuatu yang penting! Lihat ukiran ini?"
+
+Ia menunjuk pada serangkaian simbol yang memang tampak rumit. "Menurut analisis awal saya, ini adalah diagram aerodinamika kepulan asap dalam kondisi angin barat daya dengan kelembaban relatif 73%, yang secara teori hanya terjadi saat planet Jupiter berada dalam posisi oposisi sempurna dengan konstelasi Panci Gosong!"
+
+Tukimin hanya mengangguk pelan, mencoba memahami mengapa posisi planet nun jauh di sana bisa memengaruhi asap dari Pabrik Biskuit 'Krenyes Abadi'. "Jadi... ini ada hubungannya sama Volume C yang hilang itu, Prof?"
+
+"Mungkin! Mungkin juga tidak!" jawab Profesor dengan antusiasme yang membingungkan. "Bisa jadi ini petunjuk, bisa jadi ini hanya sarapan alien yang terjatuh. Tapi yang jelas," ia menatap wafel itu dengan sorot mata penuh tekad, "ini jauh lebih menarik daripada teori roti panggang Doktor Pipa!"
+
+## Bab Tiga: Ensiklopedia Sebagai Peta Menuju Absurditas
+
+Profesor Alibabarot mulai mempelajari wafel fosil itu dengan saksama, membandingkan ukirannya dengan ilustrasi-ilustrasi aneh dalam volume-volume *Ensiklopedia Asapologi Komprehensif* yang masih dimilikinya. Ia menemukan korespondensi yang ganjil. Simbol pada wafel cocok dengan diagram pada entri 'Angin Aneh' di Volume A, yang sebelumnya dianggap sebagai coretan iseng asisten risetnya yang sering mengantuk. Teksnya, setelah melalui proses dekripsi yang melibatkan mencocokkannya dengan pola jelaga di langit-langit perpustakaan Profesor (sebuah metode yang ia sebut 'jelagagrafi'), ternyata adalah resep kuno untuk membuat semur jengkol antigravitasi.
+
+"Ini semakin aneh," gumam Profesor. "Resep semur jengkol? Diukir di wafel fosil dari cerobong pabrik biskuit? Apa hubungannya dengan Volume C?"
+
+Sementara itu, Doktor Klemensia Pipa tidak tinggal diam. Mendengar penemuan Tukimin, ia meluncurkan kampanye tandingan, mengklaim bahwa wafel fosil itu tak lain adalah prototipe gagal dari produk biskuit baru Pabrik 'Krenyes Abadi' yang sengaja dibuang melalui cerobong untuk menghindari pajak limbah industri. "Profesor Alibabarot hanya mencari sensasi," cibir Doktor Pipa dalam wawancara dengan stasiun radio lokal 'Suara Cerobong FM'. "Fokuslah pada hal yang nyata: aroma roti panggang yang menenangkan jiwa kita!"
+
+Namun, fenomena aneh dari cerobong-cerobong Kota Asapmenjulang semakin menjadi-jadi. Suatu pagi, cerobong di distrik perbankan mulai menghujani koin-koin cokelat emas, menyebabkan kekacauan kecil di pasar saham lokal. Di lain hari, cerobong perpustakaan kota mengeluarkan bisikan-bisikan berisi kutipan-kutipan filsafat yang membingungkan, membuat para pustakawan mempertanyakan makna pekerjaan mereka. Teori roti panggang Doktor Pipa mulai terdengar kurang meyakinkan, bahkan bagi pendukung setianya (yang jumlahnya kini menyusut menjadi dua orang dan seekor hamster peliharaan).
+
+Profesor Alibabarot, dibantu oleh Tukimin yang kini didapuk sebagai 'Asisten Lapangan Spesialis Artefak Wafel', terus menelusuri petunjuk. Mereka menyadari bahwa entri-entri dalam ensiklopedia itu, yang tadinya dianggap acak dan tidak relevan, sebenarnya saling terkait. Entri 'Debu Kosmik di Cerobong Tua' (Volume D) ternyata memberikan konteks pada resep semur jengkol antigravitasi (dari wafel fosil), yang kemudian terhubung dengan diagram 'Formasi Awan Berbentuk Teko' (Volume F). Semuanya tampak seperti potongan-potongan teka-teki raksasa yang dirancang oleh seseorang dengan selera humor yang sangat aneh.
+
+"Saya mulai curiga," kata Profesor pada suatu sore yang berkabut asap tipis, "bahwa ensiklopedia ini bukanlah deskripsi tentang dunia, melainkan... semacam manual instruksi. Manual untuk mengoperasikan sesuatu. Tapi apa?"
+
+Tukimin, yang sedang membersihkan jelaga dari kacamata Profesor menggunakan saputangan bermotif cerobong, menimpali, "Mungkin manual buat cerobongnya sendiri, Prof?"
+
+Profesor Alibabarot terdiam. Ide itu begitu sederhana, begitu lugas, namun sekaligus begitu absurd. Manual instruksi untuk cerobong asap? Untuk apa? Untuk mengatur aroma roti panggang, hujan koin cokelat, atau alunan musik gamelan?
+
+## Bab Empat: Kebenaran yang Tersembunyi di Balik Jelaga dan Metafora
+
+Pencerahan datang dari sumber yang tak terduga. Saat sedang menyusun ulang koleksi sampel jelaganya berdasarkan tingkat kekilauan, Profesor Alibabarot tanpa sengaja menemukan sebuah catatan kaki kecil di Volume J (untuk 'Jelaga Analitis'). Catatan kaki itu, yang ditulis dengan tinta nyaris pudar, berbunyi: *Untuk instruksi pengoperasian cerobong tingkat lanjut, silakan rujuk pada manual terpisah yang secara keliru dijilid sebagai Volume C Ensiklopedia Asapologi Komprehensif.*
+
+"Astaga!" pekik Profesor. "Jadi Volume C itu bukan hilang! Ia... ia adalah manualnya! Manual pengoperasian cerobong-cerobong Kota Asapmenjulang!"
+
+Pertanyaannya sekarang adalah, di mana manual itu? Jika tidak hilang atau digunakan sebagai pengganjal pintu, di mana ia berada? Jawabannya ternyata ada di depan mata mereka selama ini.
+
+Tukimin, saat mengingat-ingat kembali hari ketika ia menemukan wafel fosil, teringat sesuatu yang lain. Di dekat saringan jelaga tingkat tiga, ada sebuah ceruk kecil di dinding bagian dalam cerobong. Di dalamnya, ia sempat melihat tumpukan kertas tebal yang tampak tua dan rapuh, terbungkus plastik kedap asap. Saat itu ia mengabaikannya, mengira itu hanya sampah lama atau insulasi yang terlepas.
+
+Dengan semangat baru, Profesor Alibabarot dan Tukimin—dengan izin khusus dari manajemen Pabrik Biskuit 'Krenyes Abadi' yang lebih tertarik pada potensi publisitas daripada kebersihan cerobong mereka—memanjat kembali cerobong raksasa itu. Dan benar saja, di ceruk yang dimaksud Tukimin, tersembunyi di balik lapisan jelaga tebal, terdapat sebuah buku berjilid kulit imitasi murahan dengan huruf 'C' besar tercetak di sampulnya. Isinya bukanlah entri ensiklopedia biasa, melainkan diagram-diagram rumit, tuas-tuas imajiner, dan instruksi langkah demi langkah tentang cara 'Mengkalibrasi Output Aromatik', 'Mengatur Frekuensi Hujan Objek Acak', dan 'Memprogram Ulang Sekuens Musikal Cerobong'.
+
+Ternyata, cerobong-cerobong Kota Asapmenjulang bukanlah sekadar saluran pembuangan asap. Mereka adalah bagian dari sebuah sistem instalasi seni publik raksasa yang sangat kompleks dan absurd, yang dirancang oleh arsitek kota pertama yang eksentrik (dan kemungkinan besar sangat bosan). Sistem ini dimaksudkan untuk 'menyuntikkan sedikit ketidakpastian puitis ke dalam kehidupan urban yang monoton'. Ensiklopedia Profesor Alibabarot, kecuali Volume C, sebenarnya adalah catatan pengamatan sang arsitek terhadap karyanya sendiri, yang ia samarkan sebagai studi ilmiah.
+
+Profesor Alibabarot merasa sedikit kecewa karena ensiklopedianya ternyata bukan kunci ilmu pengetahuan universal, tetapi juga sangat terhibur. Ia kini memegang manual untuk mengatur 'ketidakpastian puitis' di seluruh kota. Doktor Klemensia Pipa, ketika dihadapkan pada bukti ini, hanya bisa bergumam tentang konspirasi besar yang melibatkan industri roti panggang dan produsen wafel fosil, sebelum akhirnya memutuskan untuk pindah ke kota lain yang cerobongnya hanya mengeluarkan asap biasa.
+
+## Bab Lima: Simfoni Asap dan Wafel di Pagi Hari
+
+Dengan Volume C—alias Manual Pengoperasian Cerobong Absurd—di tangan, Profesor Alibabarot dan Tukimin menjadi duo yang paling berpengaruh di Kota Asapmenjulang, setidaknya dalam hal fenomena atmosfer lokal. Mereka tidak menyalahgunakan kekuatan baru mereka. Sebaliknya, mereka menggunakannya dengan bijaksana (dan sedikit iseng).
+
+Pada hari Senin pagi, cerobong-cerobong kini serempak mengeluarkan aroma kopi segar dan melodi jazz lembut untuk membantu warga memulai minggu kerja. Pada akhir pekan, kadang-kadang ada hujan confetti yang bisa dimakan atau gelembung sabun beraroma lavender. Aroma roti panggang masih muncul sesekali, sebagai penghormatan kepada teori Doktor Pipa yang gigih namun keliru. Wafel fosil temuan Tukimin kini dipajang di Museum Kota, di sebelah koleksi tutup botol langka dan patung walikota yang terbuat dari jelaga padat.
+
+Profesor Alibabarot akhirnya menyelesaikan *Ensiklopedia Asapologi Komprehensif*, menambahkan Volume C yang asli (manual) sebagai apendiks rahasia dan menulis ulang beberapa entri agar terdengar sedikit lebih ilmiah, meskipun ia tetap mempertahankan entri favoritnya tentang filsafat kepulan asap pabrik sosis. Kota Asapmenjulang tetap menjadi kota yang aneh, tetapi sekarang keanehannya terasa lebih terarah, lebih disengaja, seolah-olah seluruh kota adalah sebuah pertunjukan seni yang terus berlangsung, diatur oleh seorang profesor pelupa dan seorang pengumpul jelaga yang jeli, menggunakan ensiklopedia yang sebagian besar isinya omong kosong dan sebuah manual yang menyamar. Dan terkadang, jika angin bertiup dari arah yang tepat saat Jupiter beroposisi dengan Panci Gosong, samar-samar tercium aroma semur jengkol antigravitasi dari salah satu cerobong tertinggi di kota.
+
+---
+**Illustration:** "A whimsical cityscape dominated by bizarrely shaped, tall chimneys of various styles (Gothic, minimalist, etc.). From one large, ornate chimney, instead of smoke, a cascade of colorful teacups and several pairs of single socks are gently floating down. In the foreground, Professor Alibabarot, a disheveled scholar with thick glasses, excitedly points at the chimney while holding a thick, dusty encyclopedia volume labeled 'J'. Beside him, Tukimin, wearing soot-covered overalls, holds up a fossilized Belgian waffle with strange symbols carved on it, looking confused but intrigued. The sky is a muted grey, typical of the city, but with faint rainbow-colored soap bubbles drifting from another chimney in the distance."

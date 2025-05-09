@@ -1,0 +1,86 @@
+# Operasi Optimalisasi Oktahedron Optik
+
+## Kiamat Kecil di Ruang Rapat Cendrawasih
+
+Bambang Sulistyawan, Manajer Divisi Sinergi Interdepartemental PT. Progres Lambat Jaya, sedang mengalami apa yang oleh para filsuf jalanan disebut sebagai "hari yang buruk" dan oleh para ahli meteorologi mental disebut sebagai "tekanan rendah akut yang berpotensi menyebabkan hujan air mata di area pelipis". Timnya, sebuah kumpulan individu yang tampaknya dipilih berdasarkan kemampuan unik mereka untuk menatap layar kosong dengan intensitas seorang elang yang sedang mempertimbangkan pilihan menu makan malamnya, berada di ambang kehancuran produktivitas. Deadline proyek "Integrasi Data Kuantum Kopi Tubruk" sudah mengintai seperti hiu lapar di kolam renang anak-anak, dan satu-satunya "sinergi" yang terlihat adalah kesepakatan tak tertulis untuk sama-sama menghela napas setiap tujuh menit.
+
+Dalam keputusasaannya, yang berbatasan dengan wilayah di mana orang mulai mempertimbangkan karier sebagai penata lumut profesional, Bambang melakukan sesuatu yang drastis. Ia membuka direktori konsultan eksternal perusahaan, sebuah dokumen digital yang lebih tebal dari buku telepon kota metropolitan yang dihuni oleh orang-orang yang sangat suka menelepon satu sama lain, dan jarinya berhenti pada sebuah nama yang aneh: Profesor Agripa Tempurung. Spesialisasinya? "Optimalisasi Alur Kerja Melalui Kontemplasi Temporal Reptilia".
+
+Rumor tentang Profesor Agripa beredar liar di lorong-lorong PT. Progres Lambat Jaya. Ada yang bilang dia bisa memperlambat waktu hanya dengan tatapannya. Ada yang bilang cangkangnya terbuat dari meteorit yang mengandung kebijaksanaan alam semesta. Ada juga yang lebih pragmatis, mengatakan dia hanyalah kura-kura tua yang entah bagaimana berhasil mendapatkan gelar doktor filsafat dari universitas online yang berbasis di palung mariana. Yang pasti, tarifnya setara dengan biaya membeli pulau kecil di Karibia, atau setidaknya cukup untuk membeli persediaan kopi tubruk selama setahun untuk seluruh gedung. Tapi Bambang sudah tidak peduli. Dia butuh keajaiban, atau setidaknya sesuatu yang cukup aneh untuk mengalihkan perhatian manajemen atas dari grafiknya yang menyedihkan. Dia juga ingat pernah melihat brosur Profesor Agripa yang menampilkan testimonial samar dari sebuah perusahaan manufaktur penjepit kertas yang mengklaim "produktivitas meningkat 0.001% setelah sesi yang mengubah hidup". Itu sudah cukup baginya.
+
+Persetujuan dari bagian keuangan datang setelah serangkaian memo, formulir rangkap tujuh berwarna pelangi pucat, dan sebuah rapat darurat yang membahas implikasi fiskal dari konsultasi reptilia antarspesies. Akhirnya, hari itu tiba. Ruang Rapat Cendrawasih, yang biasanya menjadi saksi bisu presentasi PowerPoint yang mematikan jiwa, kini dihiasi dengan semangkuk selada Romaine organik di sudut (permintaan khusus Profesor Agripa, nomor item 34b dalam kontrak) dan sekelompok karyawan yang memasang ekspresi campuran antara kebingungan dan harapan samar akan adanya camilan gratis.
+
+## Kedatangan Sang Maestro Kelambatan
+
+Pukul sembilan pagi tepat, pintu Ruang Rapat Cendrawasih terbuka. Bukan dengan ledakan antusiasme, melainkan dengan derit pelan yang berlangsung selama kurang lebih tiga menit. Kemudian, muncul sesosok makhluk yang membuat konsep "lambat" tampak seperti balapan Formula 1. Profesor Agripa Tempurung tiba.
+
+Dia adalah seekor kura-kura Sulcata yang mengesankan, cangkangnya sebesar nampan saji ukuran sedang, dengan pola heksagonal yang tampak kuno dan bijaksana. Kepalanya yang keriput bergerak dengan kecepatan glasial, matanya yang kecil dan hitam menatap sekeliling dengan ekspresi yang bisa diartikan sebagai ketenangan mendalam atau kebosanan ekstrem. Dia tidak datang sendiri. Di belakangnya, mendorong sebuah troli beroda yang berderit tak kalah menyedihkan, adalah asistennya, seorang pemuda kurus bernama Komet Purnomo yang wajahnya memancarkan aura seseorang yang telah menghabiskan terlalu banyak waktu merenungkan arti keberadaan sambil menunggu majikannya selesai mengunyah sehelai daun. Di atas troli itu terdapat sebuah benda yang tampak seperti persilangan antara proyektor slide antik, mesin jahit tua, dan sesuatu yang mungkin ditemukan di reruntuhan peradaban alien yang sangat menyukai bentuk geometris aneh. Benda itu berdengung pelan dengan nada yang tidak meyakinkan. Di samping proyektor, tergeletak sebuah tas kanvas kecil yang mengeluarkan aroma samar tanah lembap dan, jika Bambang tidak salah mengendus, selada Romaine.
+
+Perjalanan dari pintu ke depan ruangan, jarak sekitar sepuluh meter, memakan waktu dua puluh tujuh menit. Setiap langkah Profesor Agripa adalah sebuah studi dalam gerakan minimalis. Komet Purnomo, sang asisten, tampak sudah terbiasa; dia mengisi waktu dengan merajut sesuatu yang tampak seperti penutup teko berbentuk bintang laut. Bambang merasakan kedutan di mata kirinya mulai berirama dengan derit roda troli. Timnya sudah mulai gelisah. Dewi Laksmiwati, spesialis pencatatan notulen yang terkenal dengan antusiasmenya yang terkadang salah arah, sudah mengisi setengah halaman buku catatannya dengan deskripsi detail tentang pola debu di lantai.
+
+"Selamat... pagi..." Suara Profesor Agripa terdengar, serak dan sangat pelan, seperti kerikil yang digulingkan di atas beludru tua. Setiap suku kata dipisahkan oleh jeda yang cukup lama untuk menyeduh secangkir teh atau mempertimbangkan kembali semua pilihan hidup Anda. "Kita... akan... memulai... sesi... Optimalisasi... Alur... Kerja... sebentar... lagi..."
+
+"Sebentar lagi" dalam kamus Profesor Agripa ternyata berarti tiga puluh lima menit berikutnya, yang dihabiskan untuk prosesi pemasangan proyektor. Komet dengan hati-hati menurunkan mesin aneh itu ke atas meja. Profesor Agripa kemudian mengeluarkan sebuah kompas antik yang jarumnya tampak terbuat dari tulang ikan kecil dan mulai menyelaraskan proyektor dengan apa yang dia gumamkan sebagai "garis ley energi produktif ruangan". Proses ini melibatkan banyak putaran lambat, gumaman pelan tentang "resonansi kuantum" dan "interferensi medan selada", serta sesekali Profesor Agripa akan mengetuk-ngetuk cangkangnya sendiri seolah sedang mencari sinyal. Bambang merasa tekanan darahnya mulai menyaingi harga properti di pusat kota. Dia melirik jam. Hampir waktu makan siang.
+
+## Simfoni Cahaya dan Keheningan
+
+Akhirnya, dengan sebuah klik lembut yang hampir tidak terdengar, proyektor menyala. Bukan gambar grafik penjualan atau diagram alur kerja yang muncul di layar putih di depan ruangan. Bukan pula kutipan motivasi dengan latar belakang matahari terbenam. Yang muncul hanyalah sebuah bidang cahaya putih terang yang solid. Tidak ada apa-apa lagi. Hanya putih.
+
+Keheningan memenuhi ruangan, hanya dipecahkan oleh dengungan rendah proyektor dan suara Dewi Laksmiwati yang mencatat dengan cepat: "Cahaya putih murni. Metafora potensi tak terbatas? Kanvas kosong untuk inovasi?"
+
+Profesor Agripa memandang layar dengan puas, lalu perlahan menoleh ke arah audiensnya yang terpaku. "Esensi... produktivitas..." dia memulai, jeda di antara kata-katanya kini terasa semakin panjang, seolah waktu sendiri ikut melambat di hadapannya. "...bukanlah... kecepatan..." (jeda sepuluh detik) "...melainkan... kedalaman..." (jeda lima belas detik, cukup lama bagi Joko, programmer junior, untuk menyelesaikan satu level game di ponselnya). "...kedalaman... pemahaman... akan... struktur... fundamental... dari... ketiadaan..."
+
+Bambang menatap cahaya putih itu. Apakah ini lelucon? Apakah ini semacam tes kesabaran? Dia melirik timnya. Sebagian besar tampak sama bingungnya, kecuali Dewi yang mengangguk-angguk penuh pengertian, dan Agus di bagian pemasaran yang sudah jelas tertidur pulas dengan kepala terkulai di atas meja.
+
+"Proyektor... ini..." lanjut Profesor Agripa, kini menunjuk ke mesin aneh itu dengan cakarnya yang bersisik. "...bukan... sekadar... alat... visual..." (jeda dua puluh detik, di mana seekor lalat masuk ke ruangan dan mulai berdengung mengelilingi lampu neon, langsung menjadi pusat perhatian semua orang kecuali sang profesor). "...ia... adalah... resonator... temporal... Model... Oktahedron... Optik... Mark... II... yang... dimodifikasi..." Dia berhenti sejenak, seolah sedang mengagumi kreasinya sendiri. "...ia... memproyeksikan... bukan... gambar... tapi... potensi... keheningan... produktif..."
+
+Jam berikutnya berlalu dalam kabut surealisme. Profesor Agripa terus berbicara, atau lebih tepatnya, mengucapkan serangkaian kata yang dipisahkan oleh jurang keheningan. Dia membahas "pola fraktal dalam efisiensi", "hubungan antara siklus tidur reptilia dan target kuartalan", serta "pentingnya mengunyah setiap tugas secara menyeluruh, seperti sehelai selada pilihan". Cahaya putih di layar sesekali berkedip samar, atau berubah menjadi warna putih yang sedikit berbeda – krem pucat, lalu putih gading, lalu kembali ke putih cemerlang. Komet Purnomo, setelah menyelesaikan rajutan bintang lautnya, mulai mengeluarkan selada dari tas kanvas dan menatanya dengan hati-hati di piring kecil, seolah sedang mempersiapkan persembahan sakral. Profesor Agripa sesekali akan mengambil sehelai dengan gerakan lambat dan mengunyahnya dengan konsentrasi penuh selama beberapa menit, yang dia sebut sebagai "jeda kalibrasi bio-energi".
+
+Tim Bambang bereaksi dengan cara yang beragam. Ada yang mulai saling melempar gumpalan kertas saat Profesor Agripa sedang dalam salah satu jeda panjangnya. Ada yang mencoba bermeditasi, meniru ekspresi tenang sang kura-kura, namun gagal total dan malah terlihat seperti sedang menahan sakit perut. Ada yang secara terbuka membaca novel di bawah meja. Dewi Laksmiwati, bagaimanapun, tetap teguh. Buku catatannya kini penuh dengan diagram panah yang menghubungkan kata-kata seperti "Keheningan", "Potensi", "Selada", dan "Oktahedron", membentuk sesuatu yang tampak seperti peta pikiran seorang filsuf yang tersesat di toko bahan makanan.
+
+## Gesekan Temporal dan Tombol Ungu Misterius
+
+Bambang merasa batas kesabarannya menipis seperti lapisan ozon di atas pabrik deodoran. Dia harus melakukan sesuatu. Proyek Kopi Tubruk tidak akan selesai dengan menatap cahaya putih dan merenungkan filosofi selada.
+
+"Profesor," sela Bambang, berusaha menjaga nada suaranya tetap sopan meskipun otot rahangnya berkedut hebat. "Dengan segala hormat, kami sangat menghargai wawasan Anda tentang... eh... keheningan produktif. Tapi bisakah kita mungkin... sedikit lebih... fokus pada... strategi implementasi praktis?"
+
+Profesor Agripa menoleh ke arah Bambang dengan kecepatan yang mengejutkan. Matanya yang kecil menyipit. "Praktis?" ulangnya, kata itu terdengar seperti hinaan. "Anak... muda... kau... terlalu... terobsesi... dengan... 'melakukan'... daripada... 'menjadi'..." Dia menghela napas panjang, suara desis pelan keluar dari lubang hidungnya. "Struktur... waktu... tidak... bisa... dipaksa... Ia... harus... dipahami... dirasakan... seperti... tekstur... cangkang... ini..." Dia mengetuk cangkangnya lagi.
+
+Cahaya putih di layar tiba-tiba berkedip liar, lalu berubah menjadi pola heksagonal samar yang memang mirip dengan pola di cangkang Profesor Agripa. Dengungan proyektor berubah menjadi suara geraman rendah.
+
+"Profesor, proyektornya..." kata Bambang cemas.
+
+"Ah..." Profesor Agripa tersenyum tipis (jika gerakan sepersekian milimeter di sudut mulutnya bisa disebut senyuman). "Sinkronisasi... cangkang-matriks... dimulai... Ini... adalah... fase... krusial..."
+
+Pada saat itulah, Komet Purnomo, yang sedang berusaha meraih sehelai selada Romaine yang jatuh di dekat proyektor, secara tidak sengaja menyenggol sebuah tombol berwarna ungu terang yang menonjol di sisi mesin Oktahedron Optik tersebut – tombol yang sebelumnya luput dari perhatian semua orang karena tertutup bayangan tumpukan selada.
+
+Sebuah bunyi 'BZZZT' keras terdengar. Proyektor bergetar hebat. Pola heksagonal di layar mulai berputar liar, berubah warna dari hijau keemasan menjadi merah marun, lalu biru elektrik. Ruangan mulai berbau seperti ozon dan sedikit aroma mentimun panggang.
+
+"Komet!" seru Profesor Agripa, kali ini dengan kecepatan bicara yang hampir normal, nadanya campuran antara panik dan kesal. "Jangan... sentuh... Tombol... Disrupsi... Krono-Sinklastik!"
+
+Tapi sudah terlambat. Proyektor mengeluarkan suara letupan kecil, seperti popcorn yang sangat besar dan terbuat dari logam. Dari lensanya, bukan lagi cahaya atau pola yang keluar, melainkan semburan debu glitter berwarna hijau zamrud yang memenuhi udara. Debu itu melayang perlahan, berkilauan di bawah lampu neon, melapisi meja, kursi, rambut karyawan, dan secangkir kopi Bambang yang sudah dingin.
+
+## Kesimpulan yang Berkilauan (dan Mahal)
+
+Keheningan total menyelimuti ruangan, kali ini bukan keheningan kontemplatif, melainkan keheningan penuh kebingungan dan partikel berkilauan. Tim Bambang menatap sekeliling dengan mata terbelalak, beberapa mencoba meniup glitter dari wajah mereka. Agus terbangun dengan kaget, mengira hujan uang kertas baru saja terjadi. Dewi Laksmiwati dengan sigap mencatat: "Manifestasi fisik transformasi? Partikel metaforis kesuksesan?"
+
+Tepat pada saat kekacauan berkilauan itu mencapai puncaknya, pintu ruang rapat terbuka lagi. Kali ini, yang masuk adalah Bapak Purnomo Wibisono, CEO PT. Progres Lambat Jaya, seorang pria bertubuh besar dengan kegemaran memakai dasi kupu-kupu bergambar origami bangau dan berbicara dalam kiasan yang membingungkan. Dia berhenti di ambang pintu, matanya menyapu ruangan yang dipenuhi glitter, Profesor Agripa yang tampak sedikit kesal, Komet yang membeku ketakutan, dan Bambang yang wajahnya kini menyerupai topeng tragedi Yunani yang ditaburi hiasan kue.
+
+Bambang menahan napas, menunggu ledakan amarah atau surat pemecatan instan.
+
+Namun, Pak Purnomo malah tersenyum lebar. "Luar biasa, Bambang! Luar biasa!" serunya, melangkah masuk dan mengagumi glitter yang melayang. "Presentasi yang sungguh... *berkilau*! Aku bisa merasakan energinya! Ini pasti metafora untuk 'melepaskan potensi terpendam' dan 'menaburkan inovasi' ke seluruh departemen, bukan? Pendekatan yang segar! Revolusioner!"
+
+Dia menepuk punggung Bambang cukup keras hingga beberapa glitter rontok dari bahunya. "Aku baru saja membaca memo ringkasan dari Dewi," katanya, mengacu pada notulen yang entah bagaimana sudah sampai ke mejanya dalam sekejap (Dewi memang efisien dalam hal tertentu). "Konsep 'keheningan produktif' dan 'resonansi kuantum selada'... jenius! Ini persis seperti struktur organisasi baru berbasis jaringan jamur mycelium yang sedang kupikirkan!"
+
+Bambang hanya bisa melongo.
+
+Profesor Agripa, tampaknya merasakan perubahan angin keberuntungan (atau mungkin hanya ingin segera pulang), perlahan menarik kepalanya keluar dari cangkangnya. "Sesi... selesai..." gumamnya. "Transformasi... telah... dimulai..." Dia mengangguk ke arah Komet, yang segera mulai mengemasi proyektor yang kini diam dan sedikit berasap, serta sisa-sisa selada.
+
+"Terima kasih banyak, Profesor!" kata Pak Purnomo antusias, menjabat cakar Profesor Agripa dengan hati-hati. "Anda benar-benar membuka mata kami... atau setidaknya, menaburinya dengan sesuatu yang menarik!"
+
+Profesor Agripa hanya mengangguk pelan, lalu menyerahkan sebuah amplop tebal kepada Bambang. Itu adalah tagihannya, dengan tambahan biaya untuk "Disrupsi Krono-Sinklastik Tak Terduga" dan "Layanan Taburan Partikel Motivasi". Jumlahnya membuat mata Bambang berkunang-kunang lebih terang dari glitter di ruang rapat.
+
+Saat Profesor Agripa dan Komet perlahan meninggalkan ruangan (perjalanan keluar yang memakan waktu sama lamanya), Pak Purnomo menoleh ke Bambang. "Kerja bagus, Bambang! Teruslah berpikir di luar kotak... atau di luar cangkang, dalam kasus ini!" Dia tertawa terbahak-bahak karena leluconnya sendiri, lalu pergi, meninggalkan Bambang berdiri sendirian di tengah ruangan berkilauan, timnya yang masih bingung, dan perasaan campur aduk antara lega, bingung, dan kebutuhan mendesak untuk mandi glitter. Proyek Kopi Tubruk mungkin belum selesai, tapi setidaknya, untuk saat ini, pekerjaannya aman. Dan mungkin, hanya mungkin, sedikit keheningan reptilia dan taburan glitter adalah apa yang benar-benar dibutuhkan PT. Progres Lambat Jaya. Atau mungkin juga tidak. Sulit untuk memastikannya di tengah semua kilauan itu.
+
+---
+**Illustration:** "An absurdly slow, large tortoise wearing a tiny professor's mortarboard hat (Profesor Agripa Tempurung) stands beside an antique, bizarrely modified projector (Oktahedron Optik Mark II). The projector is emitting a cloud of sparkling green glitter that fills a modern, boring office meeting room. A stressed middle-aged manager in a suit (Bambang Sulistyawan) stares in horror with glitter on his face and hair. Other office workers look bewildered, some sleeping, one excitedly taking notes (Dewi Laksmiwati). A thin assistant (Komet Purnomo) nervously tries to pack the malfunctioning projector amidst scattered Romaine lettuce leaves. The overall style is brightly lit, slightly surreal, capturing the chaotic yet strangely calm moment after the 'Chrono-Synclastic Disruption'. Cartoonish realism, humorous detail."

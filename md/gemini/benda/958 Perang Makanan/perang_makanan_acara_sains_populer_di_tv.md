@@ -1,0 +1,122 @@
+# Insiden Viskositas Tinggi di Studio Empat
+
+## Selamat Datang di Arena Intelektual Kuliner
+
+Di sudut alam semesta yang secara kebetulan dihuni oleh stasiun televisi lokal dengan ambisi global yang tidak proporsional, terdapat sebuah acara yang mencoba melakukan hal mustahil: membuat fisika kuantum terasa relevan bagi pemirsa yang lebih peduli pada gosip selebriti terbaru atau cara merebus telur yang sempurna. Acara itu bernama "Nalar di Piring Anda", dan dipandu oleh sosok yang sama mustahilnya, Profesor Quentin Quibble.
+
+Profesor Quibble bukanlah ilmuwan biasa. Dulu, ia adalah bintang yang sedang naik daun di bidang teori dawai超高維 (ultradimensional string theory), sampai sebuah insiden yang melibatkan akselerator partikel, satu sendok teh selai kacang kadaluwarsa, dan pemahaman fundamental tentang konstanta kosmologis memaksanya untuk mencari jalur karir yang sedikit kurang… meledak-ledak. Ia menemukan pelipur lara dalam dunia kuliner, bukan pada rasanya, tentu saja tidak, melainkan pada prinsip-prinsip fisika fundamental yang mengatur mengapa souffle mengembang atau mengapa saus tomat menolak untuk keluar dari botol kecuali jika Anda memukul bagian bawahnya dengan kekuatan yang cukup untuk meretakkan piring makan warisan nenek Anda.
+
+Studio Empat, tempat "Nalar di Piring Anda" direkam, adalah perpaduan aneh antara laboratorium sains canggih dan dapur acara memasak yang terlalu bersemangat. Di satu sisi, ada layar plasma raksasa yang menampilkan persamaan kompleks tentang dinamika fluida non-Newtonian. Di sisi lain, ada tumpukan pai krim yang tampak mencurigakan dan sebuah tangki berisi sesuatu yang menyerupai spageti dalam skala industri.
+
+"Selamat datang kembali, para pencari pencerahan perut!" seru Profesor Quibble ke kamera, senyumnya sedikit terlalu lebar dan jas labnya sedikit terlalu putih bersih, tanda bahwa kekacauan belum benar-benar dimulai. Rambutnya berdiri tegak di beberapa tempat, seolah-olah baru saja melakukan percakapan sengit dengan stopkontak listrik. "Hari ini, kita akan menyelami salah satu fenomena sosial paling menarik dan, jujur saja, paling lengket: perang makanan!"
+
+Di sampingnya berdiri Bartholomew "Barty" Buttercup, asisten lab Quibble yang tampak permanen lelah. Barty adalah tipe orang yang menerima pekerjaan sebagai asisten ilmuwan TV dengan harapan glamor dan mungkin bertemu koki selebriti, hanya untuk menemukan dirinya menghabiskan sebagian besar waktunya membersihkan sisa-sisa eksperimen gelatin yang gagal atau mencoba mencari tahu cara menghilangkan noda bit dari langit-langit studio. Hari ini, ekspresinya lebih muram dari biasanya. "Dan ketika Profesor bilang 'menyelami'," gumam Barty pelan, cukup keras untuk ditangkap mikrofon kerahnya, "dia seringkali bersungguh-sungguh secara harfiah."
+
+Quibble mengabaikannya dengan keanggunan seorang pria yang terbiasa mengabaikan hukum termodinamika kedua sesekali. "Bergabung dengan kita hari ini adalah pakar terkemuka di bidang kimia koloid dan, saya dengar, seorang pelempar puding yang cukup handal di masa kuliahnya, Dr. Esmeralda Pesto!"
+
+Dr. Pesto melangkah ke sorotan lampu, memancarkan aura kompetensi dingin yang kontras dengan antusiasme Quibble yang nyaris histeris. Dia adalah seorang wanita dengan tatapan setajam pisau bedah dan senyum yang bisa membekukan nitrogen cair. Ada sejarah antara dia dan Quibble, sejarah yang melibatkan makalah penelitian yang disengketakan tentang sifat reologi saus keju dan tuduhan plagiarisme terselubung mengenai diagram fase mayones. Ketegangan di antara mereka cukup tebal untuk diiris dengan spatula laser (sebuah alat yang, sayangnya, tidak tersedia di studio saat itu).
+
+"Senang berada di sini, Quentin," kata Dr. Pesto, nadanya menyiratkan bahwa dia lebih suka berada di konferensi internasional tentang jamur lendir. "Saya harap demonstrasi hari ini akan lebih… *terkontrol* daripada eksperimen 'gunung berapi soda kue' Anda tahun lalu yang mengakibatkan evakuasi tiga blok kota."
+
+"Ah, ya, kenangan indah!" Quibble terkekeh, tampaknya tidak menyadari sarkasme itu. "Tapi jangan khawatir, Esmeralda! Tema hari ini adalah 'Balistik Santapan: Menjelajahi Fisika Perang Makanan'. Kita akan menggunakan proyektil yang sepenuhnya aman dan dapat dimakan." Dia menunjuk ke arah tumpukan pai krim. "Dan untuk memastikan semua berjalan lancar, saya membawa mainan terbaru saya!"
+
+Dengan bangga, Quibble mengangkat sebuah perangkat aneh yang tampak seperti persilangan antara pengering rambut era disko dan gurita logam. Benda itu berdengung pelan dan memancarkan cahaya hijau lembut. "Ini adalah Stabilisator Gelatin Mark IV! Sebuah keajaiban teknologi miniatur yang menggunakan medan kuantum terkendali untuk memastikan konsistensi molekuler gelatin tetap sempurna, bahkan dalam menghadapi anomali gravitasi lokal atau, Anda tahu, lemparan yang sangat antusias." Dia meletakkannya di meja samping di antara setumpuk kartu catatan dan semangkuk zaitun tak bertuan. Benda itu tampak sangat tidak pada tempatnya, namun begitu khas Quibble sehingga tidak ada yang terlalu memperhatikannya. Itu hanya salah satu dari banyak keanehan yang menjadi latar belakang acara ini.
+
+## Eksperimen Pai dan Ketidakstabilan Awal
+
+"Baiklah!" Quibble bertepuk tangan, menggosok-gosoknya seolah-olah akan memulai reaksi fusi dingin. "Eksperimen pertama: lintasan proyektil pai krim klasik! Barty, siapkan Peluncur Pai Presisi!"
+
+Barty menghela napas panjang dan mendekati sebuah mesin rumit yang tampak seperti ketapel abad pertengahan yang dirancang oleh insinyur yang terlalu banyak minum kopi. Mesin itu memiliki lengan pegas, beberapa tombol yang membingungkan, dan tempat untuk meletakkan pai. "Profesor, saya tidak yakin ini sudah dikalibrasi sepenuhnya setelah... 'insiden spageti' minggu lalu," kata Barty hati-hati.
+
+"Omong kosong, Barty! Sedikit ketidakpastian hanya menambah keseruan ilmiah!" balas Quibble. "Sekarang, perhatikan baik-baik, pemirsa. Menurut persamaan standar gerak parabola, dengan memperhitungkan hambatan udara yang disebabkan oleh viskositas krim kocok dan massa jenis kerak pai..." Quibble mulai menulis rumus-rumus rumit di papan tulis elektronik dengan antusiasme yang biasanya diperuntukkan bagi penemuan partikel subatom baru.
+
+Sementara Quibble tenggelam dalam kalkulusnya, Dr. Pesto mendekati Peluncur Pai Presisi dengan tatapan kritis. "Quentin, pendekatanmu terlalu sederhana," katanya, menyilangkan tangan. "Kau mengabaikan efek Magnus pada rotasi pai saat diluncurkan, belum lagi interaksi aerodinamis yang kompleks antara permukaan krim dan turbulensi udara mikro di studio ini."
+
+"Efek Magnus? Pada pai krim?" Quibble berbalik, kapur digitalnya berhenti di tengah-tengah integral yang tampak mengerikan. "Esmeralda, itu konyol! Kita berbicara tentang hidangan penutup, bukan bola golf!"
+
+"Justru!" sergah Dr. Pesto. "Struktur non-homogen dari isian krim menciptakan gradien kepadatan yang tidak dapat diabaikan, yang mengarah pada..."
+
+Perdebatan mereka dengan cepat meningkat dari diskusi ilmiah menjadi pertengkaran akademis yang penuh dendam pribadi terselubung. Mereka saling melempar istilah-istilah seperti "tegangan permukaan", "angka Reynolds", dan "analisis tensor orde keempat" seolah-olah itu adalah hinaan pribadi. Barty, terjebak di antara dua raksasa intelektual yang berdebat tentang fisika pai, mencoba menyelinap pergi untuk memeriksa kabel Peluncur Pai yang tampak sedikit berjumbai.
+
+Di sinilah versi kejadian mulai berbeda secara drastis.
+
+Menurut Profesor Quibble (seperti yang kemudian dia ceritakan dengan penuh semangat kepada tim investigasi internal stasiun TV yang tampak sangat bosan), Dr. Pesto, dalam puncak kemarahannya, dengan sengaja menggerakkan tangannya saat menunjuk ke arah Peluncur Pai, menyenggol tombol 'Luncurkan Sekarang Dengan Antusiasme Maksimal'. Mesin itu berputar dengan bunyi 'TRANG!' yang keras, dan sebuah pai krim stroberi melesat melintasi studio dengan kecepatan yang mengkhawatirkan, tepat mengenai wajah Profesor Quibble dengan bunyi 'SPLUTCH!' yang memuaskan (bagi beberapa orang).
+
+Menurut Dr. Pesto (yang memberikan kesaksiannya dengan ketenangan seorang martir ilmiah), Profesor Quibble, dalam gestikulasi liarnya saat menjelaskan teori yang jelas-jelas salah tentang elastisitas kerak, secara tidak sengaja menendang dasar mesin, menyebabkannya tidak berfungsi dan meluncurkan pai ke arahnya sendiri sebagai bentuk keadilan kosmik instan.
+
+Menurut Barty Buttercup (yang kesaksiannya diberikan sambil mencoba membersihkan krim dari telinganya), dia sedang mencoba menyambungkan kembali kabel yang berjumbai ketika dia tiba-tiba bersin—reaksi alergi terhadap bubuk kayu manis eksotis yang digunakan Dr. Pesto dalam salah satu demonya. Bersin itu, menurut Barty, memiliki kekuatan yang cukup untuk mengguncang mesin dan memicu peluncuran. Dia bersumpah dia melihat hamster lab Quibble, Schrödinger, yang seharusnya berada di kandangnya di belakang panggung, mengintip dari balik tumpukan kabel sesaat sebelum peluncuran, tetapi bagian ini umumnya diabaikan sebagai halusinasi akibat stres.
+
+Apapun penyebab pastinya, hasilnya tidak dapat disangkal: Profesor Quibble berdiri di tengah studio, tertutup lapisan tebal krim stroberi, ekspresinya campuran antara keterkejutan, kemarahan ilmiah, dan sedikit rasa lapar. Kamera terus merekam, menangkap setiap momen absurditas ini untuk dinikmati (atau dikhawatirkan) oleh pemirsa di rumah.
+
+Ada jeda singkat, keheningan yang hanya dipecahkan oleh suara dengungan samar dari Stabilisator Gelatin Mark IV di meja samping dan suara tetesan krim dari hidung Profesor Quibble. Kemudian, dengan raungan yang lebih primitif daripada ilmiah, Quibble meraup segenggam besar spageti dingin dari tangki demo dan melemparkannya dengan presisi mengejutkan ke arah Dr. Esmeralda Pesto. Perang Makanan di Studio Empat telah resmi dimulai.
+
+## Eskalasi Tak Terhindarkan dan Kekacauan Berkembang
+
+Spageti itu mengenai Dr. Pesto tepat di dada jas labnya yang bersih, meninggalkan pola seperti karya seni abstrak yang gagal. Untuk sesaat, Dr. Pesto tampak membeku, matanya melebar karena tidak percaya. Kemudian, ekspresi ketidakpercayaan itu digantikan oleh kilatan baja di matanya. Tanpa sepatah kata pun, dia meraih sesuatu dari tas labnya yang tampak biasa saja. Benda itu ternyata adalah meriam saus tomat mini bertenaga CO2, sebuah prototipe yang, menurutnya kemudian, "hanya untuk tujuan demonstrasi viskositas, tentu saja."
+
+Dengan bidikan yang mantap, dia menembakkan aliran saus tomat kental berwarna merah cerah ke arah Profesor Quibble. Quibble, yang masih agak dibutakan oleh krim, mencoba menghindar tetapi hanya berhasil terpeleset di genangan spageti, jatuh terduduk dengan bunyi 'GEDEBUK!' yang tidak elegan.
+
+"Viskositas yang luar biasa!" teriak Quibble dari lantai, bahkan di tengah penghinaan, naluri ilmiahnya mengambil alih. "Perhatikan bagaimana saus mempertahankan bentuk parabolanya meskipun ada hambatan udara! Ini membuktikan teori saya tentang..."
+
+Pencerahannya terputus oleh rentetan kacang polong beku yang ditembakkan dari selang udara terkompresi yang entah bagaimana berhasil dimodifikasi oleh Barty, yang tampaknya telah memutuskan bahwa jika dia tidak bisa menghentikan kekacauan, dia setidaknya bisa menikmatinya. "Maaf, Profesor!" teriak Barty dari balik barikade darurat yang terbuat dari loyang muffin raksasa. "Momentum sudut kacang polong ini tak tertahankan!"
+
+Studio Empat dengan cepat berubah menjadi zona perang kuliner. Apa yang dimulai sebagai pertikaian antara dua ilmuwan eksentrik dengan cepat menyebar seperti wabah puding yang antusias. Kru kamera, awalnya hanya merekam kekacauan, segera menemukan diri mereka dalam baku tembak. Seorang juru kamera menggunakan tutup lensa sebagai perisai darurat melawan serangan acar bawang. Penata suara mencoba membelokkan lemparan telur busuk dengan mikrofon boom-nya, hanya untuk menciptakan semprotan kuning telur yang spektakuler namun tidak menyenangkan.
+
+Reginald Rotini, kepala keamanan studio yang bertubuh gempal dan berkumis lebat, akhirnya tiba di tempat kejadian. Reginald adalah pria yang percaya pada aturan, regulasi, dan penggunaan kekuatan minimal yang proporsional. Senjata pilihannya dalam situasi seperti ini adalah pistol air besar berisi air soda. Dia percaya bahwa kesegaran yang tiba-tiba dan sedikit rasa sakit dari karbonasi akan cukup untuk menyadarkan para perusuh.
+
+"Berhenti! Hentikan kekonyolan ini atas nama Formulir Insiden 7B-Paragraf 3!" raung Reginald, menyemprotkan air soda tanpa pandang bulu. Sayangnya, efek utamanya adalah membuat lantai studio yang sudah licin oleh krim, saus, dan spageti menjadi lebih berbahaya. Beberapa anggota kru terpeleset dan jatuh, menciptakan efek domino yang melibatkan tumpukan donat dan sebuah model skala tata surya yang terbuat dari buah-buahan. Pluto, yang terbuat dari blueberry kecil, ditemukan beberapa hari kemudian di dalam ventilasi udara.
+
+Penonton studio, yang awalnya hanya ternganga ngeri, mulai terbagi menjadi faksi-faksi. Beberapa berteriak mendukung Profesor Quibble, yang lain meneriakkan nama Dr. Pesto. Beberapa yang lebih berani mulai melemparkan popcorn dan bungkus permen mereka sendiri ke dalam arena. Seorang wanita paruh baya terlihat mencoba meluncurkan roti lapis keju panggangnya menggunakan tas tangannya sebagai ketapel darurat. Kekacauan itu total, absurd, dan disiarkan langsung ke ribuan rumah tangga yang mungkin hanya ingin tahu cara membuat saus bechamel yang tidak menggumpal.
+
+## Senjata Kuliner, Teori Konspirasi, dan Termodinamika Sup
+
+Perang makanan berkecamuk tanpa henti. Logika dan nalar telah meninggalkan gedung, mungkin untuk mencari secangkir teh yang tenang di kafe seberang jalan. Meja properti makanan, yang tadinya ditata rapi untuk demonstrasi, kini menjadi gudang senjata improvisasi yang kacau balau.
+
+Seseorang (kemungkinan besar Barty) telah menemukan cara untuk memodifikasi alat pembuat es krim menjadi peluncur mortir es krim vanila. Proyektil dingin ini sangat efektif untuk sementara waktu, sampai seseorang menyadari bahwa menjilat amunisi adalah taktik pertahanan diri yang valid. Dr. Pesto, menunjukkan kecerdikan taktis yang menakutkan, mengarahkan beberapa anggota kru untuk membangun barikade dari roti tawar raksasa, memperkuatnya dengan lapisan selai kacang sebagai perekat struktural. Profesor Quibble, sementara itu, terlihat mencoba mengubah pengocok telur listrik menjadi semacam granat kejut sonik, meskipun hasilnya lebih mirip suara kucing yang sangat tidak bahagia terjebak dalam blender.
+
+Narator, yang suaranya tetap tenang dan berwibawa meskipun kekacauan visual yang terpampang di layar, mulai berspekulasi tentang akar penyebab sebenarnya dari konflik ini. "Mungkinkah ini lebih dari sekadar persaingan akademis yang memanas?" suara itu bertanya dengan nada ingin tahu. "Sumber-sumber anonim di dalam stasiun telah membisikkan kemungkinan sabotase dari acara masak pesaing, 'Dapur Drama', yang dikenal karena taktik peringkatnya yang kejam. Atau mungkinkah ini bagian dari konspirasi yang lebih besar oleh Lobi Produsen Serbet Internasional, yang akan mendapat untung besar dari pembersihan pasca-insiden ini?" Spekulasi-spekulasi ini, meskipun liar, entah bagaimana terasa masuk akal dalam konteks kegilaan yang sedang berlangsung, mengalihkan perhatian dari pemicu sebenarnya yang jauh lebih aneh.
+
+Di tengah hujan saus apel dan rentetan zaitun, Profesor Quibble dan Dr. Pesto menemukan diri mereka berlindung di balik model DNA heliks ganda yang terbuat dari marshmallow dan licorice. Alih-alih merencanakan gencatan senjata, mereka justru kembali terlibat dalam perdebatan sengit.
+
+"Entropi sistem ini meningkat secara eksponensial, Esmeralda!" seru Quibble, sambil mengelap saus pesto dari kacamatanya. "Ini adalah demonstrasi sempurna dari hukum termodinamika kedua!"
+
+"Omong kosong, Quentin!" balas Dr. Pesto, sambil mengisi ulang meriam saus tomat mininya. "Fokusmu pada entropi mengabaikan transfer energi kinetik yang jelas terlihat pada proyektil sup panas itu! Kau melupakan hukum pertama!" Dia menunjuk ke arah Reginald Rotini, yang baru saja terkena semangkuk sup tomat panas dan kini melompat-lompat sambil mengipasi bagian belakang celananya.
+
+Barty, dari posisi amannya di balik benteng donat berlapis gula, menyaksikan semuanya dengan campuran antara geli dan putus asa. Dia telah menemukan bahwa donat cokelat memiliki sifat balistik yang mengejutkan ketika dilempar dengan putaran yang tepat. Sesekali, dia meluncurkan telur mentah ke arah titik-titik strategis, lebih karena bosan daripada karena kesetiaan pada pihak mana pun. Dia juga diam-diam menyelipkan beberapa donat ke dalam saku jas labnya untuk nanti. Perang makanan ternyata bisa membangkitkan selera makan.
+
+Di suatu tempat di dalam kekacauan itu, di saku jas lab Barty yang menggembung karena donat curian, seekor hamster kecil bernama Schrödinger merasakan getaran pertempuran dan memutuskan bahwa ini adalah saat yang tepat untuk melakukan eksplorasi.
+
+## Stabilisator Mengambil Alih dan Patung-Patung Gelatin
+
+Schrödinger si hamster, makhluk kecil berbulu dengan rasa ingin tahu yang tak terbatas dan rasa takut yang minimal, berhasil keluar dari penjara kainnya. Matanya yang kecil berbinar melihat pemandangan di hadapannya: lanskap surealis dari makanan yang beterbangan, manusia yang berteriak, dan genangan saus yang berkilauan. Bagi seekor hamster, ini mungkin tampak seperti surga atau neraka, tergantung pada preferensi pribadinya terhadap kekacauan terorganisir.
+
+Dalam kepanikannya yang tiba-tiba (atau mungkin didorong oleh keinginan untuk mencicipi pai krim yang tercecer), Schrödinger berlari melintasi lantai studio yang licin, menghindari rentetan makaroni keju dan lemparan brokoli dengan kelincahan yang mengesankan. Tujuannya tampak acak, tetapi takdir (atau mungkin aroma samar gelatin dari perangkat aneh di atas meja) membimbing langkah kecilnya.
+
+Hamster itu melompat ke atas meja samping, tempat Stabilisator Gelatin Mark IV masih berdengung pelan, sebagian besar terlupakan di tengah hiruk-pikuk. Mungkin tombol merah besar yang berkedip tampak menarik, atau mungkin dia hanya terpeleset pada setetes minyak zaitun liar. Apapun alasannya, cakarnya yang mungil menekan tombol aktivasi utama perangkat tersebut.
+
+Stabilisator Gelatin Mark IV, yang dirancang oleh Profesor Quibble dalam salah satu momen inspirasi larut malamnya yang didorong oleh kafein dan kebosanan, tidak pernah benar-benar diuji dalam skala penuh. Teorinya adalah bahwa medan kuantum yang dipancarkannya akan memperkuat ikatan antarmolekul dalam struktur berbasis gelatin apa pun dalam radius efektifnya, membuatnya menjadi sangat padat dan stabil. Sangat, sangat padat.
+
+Dengan dengungan yang meningkat menjadi rengekan bernada tinggi, perangkat itu melepaskan gelombang energi hijau zamrud yang tak terlihat namun kuat ke seluruh Studio Empat. Gelombang itu menyapu bersih kekacauan, tidak dengan membersihkannya, tetapi dengan menghentikannya secara tiba-tiba.
+
+Setiap benda yang mengandung bahkan sedikit gelatin—pai krim di udara, puding cokelat yang baru saja akan dilempar Dr. Pesto, jeli buah warna-warni yang digunakan sebagai model atom dalam demo sebelumnya, gumpalan agar-agar di rambut Reginald Rotini, bahkan beberapa permen gummy bear yang mungkin ada di saku penonton—seketika mengeras. Bukan hanya mengeras seperti jeli yang terlalu lama di kulkas, tetapi mengeras dengan kepadatan dan kekakuan batu granit.
+
+Efeknya seketika dan dramatis. Orang-orang yang sedang dalam proses melempar atau terkena proyektil gelatin membeku di tempat, persis seperti patung. Profesor Quibble membeku dalam posisi setengah membungkuk, segumpal jeli jeruk nipis yang mengeras menempel di ujung hidungnya seperti permata aneh, ekspresinya campuran antara keterkejutan ilmiah dan sedikit kesal. Dr. Pesto terabadikan dalam pose melempar yang gagah berani, puding cokelat raksasa di tangannya kini menjadi beban padat yang mengancam akan menariknya jatuh jika gravitasi masih peduli.
+
+Barty Buttercup terjebak di balik barikade donatnya, sebagian tertutup oleh semprotan gelatin raspberry yang kini sekeras kaca patri. Ekspresinya adalah salah satu kebingungan ringan, seolah-olah dia baru saja menyadari bahwa dia mungkin lupa mematikan setrika di rumah. Reginald Rotini membeku saat mencoba mengipasi celananya, satu kaki terangkat, pistol air sodanya menetes tanpa daya. Kru kamera dan beberapa penonton yang kurang beruntung juga menjadi bagian dari pameran seni instalasi dadakan ini, membeku dalam berbagai pose kepanikan, kebingungan, atau sekadar mencoba melindungi diri dengan loyang kue.
+
+## Setelah Keheningan Lengket
+
+Keheningan yang tiba-tiba menyelimuti Studio Empat terasa lebih aneh daripada kebisingan sebelumnya. Satu-satunya suara adalah dengungan samar Stabilisator Gelatin Mark IV, yang kini berdenyut puas, dan suara tetesan air soda terakhir dari pistol Reginald Rotini yang membeku. Lantai studio adalah mosaik surealis dari makanan yang berceceran, kini diselingi oleh patung-patung manusia berlapis gelatin yang berkilauan di bawah lampu studio.
+
+Schrödinger si hamster, penyebab tak disengaja dari gencatan senjata aneh ini, duduk di atas tumpukan kamera yang tertutup saus tomat, membersihkan kumisnya seolah-olah tidak ada yang terjadi. Dia tampak cukup puas dengan hasil karyanya.
+
+Reginald Rotini, yang secara ajaib berhasil menghindari semua proyektil gelatin (mungkin karena gerak kakinya yang panik atau karena keberuntungan belaka), perlahan-lahan menurunkan kakinya yang terangkat. Dia menatap pemandangan di sekelilingnya, dari Quibble yang berjeli hijau hingga Pesto yang memegang puding batu, dengan ekspresi kebingungan total yang melampaui apa pun yang pernah dia temui dalam manual pelatihan keamanannya. Dia memeriksa pistol air sodanya, seolah berharap itu bisa menjelaskan sesuatu. Tidak bisa.
+
+Di ruang kontrol, produser acara, seorang wanita bernama Brenda Bicarbonat yang biasanya setenang gunung es, hanya bisa menatap monitor dengan mulut ternganga sebelum akhirnya berhasil menekan tombol untuk memotong siaran. Pemirsa di rumah tiba-tiba disuguhi pemandangan yang sangat kontras: sebuah dokumenter yang sangat tenang tentang pola reproduksi siput laut di Palung Mariana.
+
+Nasib para patung gelatin di Studio Empat tetap menjadi subjek spekulasi yang intens. Apakah efek Stabilisator itu permanen? Apakah Profesor Quibble, Dr. Pesto, Barty, dan yang lainnya selamanya terperangkap dalam monumen absurditas kuliner mereka sendiri? Atau apakah ada tombol 'cairkan' pada perangkat aneh itu? Teori konspirasi bermunculan seperti jamur setelah hujan (atau mungkin seperti jamur lendir Dr. Pesto). Beberapa mengklaim itu adalah aksi publisitas yang rumit. Yang lain bersikeras itu adalah intervensi alien dengan selera humor yang aneh. Kesaksian dari mereka yang akhirnya (konon) berhasil 'dicairkan' sangat bervariasi dan seringkali saling bertentangan, hanya menambah lapisan misteri (dan menunjukkan betapa tidak dapat diandalkannya saksi mata ketika otak mereka baru saja direndam dalam medan kuantum gelatin).
+
+Ironisnya, di tengah semua kekacauan dan pembekuan mendadak itu, satu hal tetap utuh dan tidak terganggu di sudut meja properti yang terlupakan: sebotol acar bawang buatan Profesor Quibble, resep rahasia keluarga yang dia jaga lebih ketat daripada rahasia fisika partikel. Mungkin, pada akhirnya, acar bawanglah pemenang sesungguhnya dari perang makanan ini. Atau mungkin itu hanya hamster. Alam semesta bekerja dengan cara yang misterius dan seringkali agak lengket.
+
+---
+**Illustration:** "An incredibly chaotic TV studio kitchen-lab hybrid. In the center, a man in a lab coat (Professor Quibble) is frozen mid-fall, covered in cream and with a large, hardened green jelly glob stuck to his nose. Another scientist (Dr. Pesto) is frozen mid-throw, holding a giant, rock-hard chocolate pudding. An assistant (Barty) is peeking from behind a barricade of donuts, partially encased in hardened pink jelly. A security guard (Reginald) is frozen trying to fan his pants. Food (spaghetti, pies, sauces) is splattered everywhere. In the foreground, a small hamster (Schrödinger) sits triumphantly atop a sauce-covered camera, cleaning its whiskers. A strange, glowing green metallic octopus-like device (the Gelatin Stabilizer) sits on a side table, humming."

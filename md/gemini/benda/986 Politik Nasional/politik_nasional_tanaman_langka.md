@@ -1,0 +1,128 @@
+# Keajaiban Florikultura Dalam Kepentingan Nasional Tertentu
+
+Di jantung ibu kota, di gedung yang lebih menyerupai tumpukan beton kelabu yang secara tidak sengaja dijatuhkan dari ketinggian daripada sebuah pusat pemerintahan yang berfungsi, bersemayamlah Kementerian Pertanian, Pangan, Perkebunan, dan Hal-Hal Lain yang Berfotosintesis (KPPP&HLBB). Menteri yang memimpin lembaga monumental ini adalah Wiranto Jumantara, seorang pria yang karier politiknya dibangun di atas fondasi senyum lebar, jabat tangan erat, dan kemampuan luar biasa untuk menghindari jawaban langsung terhadap pertanyaan apapun. Ambisinya sebesar lingkar pinggangnya, yang terus berkembang seiring popularitasnya yang fluktuatif.
+
+Suatu pagi yang cerah, ketika matahari dengan enggan menyinari jendela kantor menteri yang dilapisi film anti-intip kualitas meragukan, sebuah berita mengguncang rutinitas Wiranto yang biasanya diisi dengan meninjau kliping koran tentang dirinya sendiri dan berlatih ekspresi wajah prihatin di depan cermin. Berita itu datang dalam bentuk memo internal berwarna magenta pucat, jenis warna yang hanya bisa dipilih oleh birokrat dengan selera humor yang sangat kering atau tidak punya selera sama sekali. Memo itu, yang ditulis dengan font Comic Sans ukuran 14 (sebuah keputusan desain yang akan diperdebatkan sengit oleh para sejarawan tipografi di masa depan), mengabarkan penemuan botanikal yang luar biasa.
+
+## Penemuan Yang Menggemparkan (Dan Berpotensi Meningkatkan Elektabilitas)
+
+Dr. Seruni Puspita, seorang ahli botani dengan reputasi secemerlang kacamata berlensa tebalnya dan eksentrisitas yang hanya bisa disaingi oleh koleksi pot bonsainya yang bisa menyanyikan lagu daerah jika disiram dengan air kelapa murni pada malam bulan purnama (klaim yang belum terverifikasi secara ilmiah, namun Dr. Seruni bersikeras), telah menemukan spesies tanaman baru di pedalaman hutan Kalimantan yang bahkan belum pernah dipetakan oleh Google Maps. Tanaman ini, yang untuk sementara diberi nama *Amorphophallus politikopsis var. kejujuranensis* (sebuah nama yang, menurut Dr. Seruni, "mengalir begitu saja dari ujung lidah ilmiah saya"), memiliki penampilan yang, terus terang, agak ofensif. Bayangkan persilangan antara brokoli raksasa yang sedang mengalami krisis identitas, bonggol bunga bangkai yang malu-malu, dan bola disko murahan dari era 80-an. Kuncupnya berwarna ungu berbintik-bintik oranye neon, dan mengeluarkan aroma samar yang digambarkan Dr. Seruni dalam laporannya sebagai "campuran antara kaus kaki basah yang dilupakan di tas gym selama seminggu, vanila kualitas rendah, dan sedikit aroma harapan palsu."
+
+Namun, bukan penampilannya yang aneh atau baunya yang membingungkan yang membuat memo magenta itu sampai ke meja Menteri Wiranto. Menurut catatan awal Dr. Seruni yang terlampir – ditulis tangan dengan kerapian yang mencurigakan di atas kertas grafik – tanaman ini memiliki properti yang sangat, sangat menarik, setidaknya dari sudut pandang politik. Tanaman ini, ketika mekar penuh (sebuah peristiwa yang tampaknya dipicu oleh tingkat kelembaban udara yang spesifik dan keberadaan setidaknya tiga jenis serangga bersayap transparan dalam radius lima meter), mengeluarkan spora tak terlihat yang memiliki efek sementara namun signifikan pada korteks prefrontal mamalia di dekatnya: ia menonaktifkan filter sosial dan kemampuan untuk berbohong atau bahkan sekadar berbasa-basi. Singkatnya, tanaman itu membuat orang menjadi jujur secara brutal dan tanpa tedeng aling-aling.
+
+Wiranto Jumantara, setelah membaca ulang bagian itu tiga kali sambil mengernyitkan dahi (sebuah ekspresi yang belum pernah ia latih), tiba-tiba tersenyum lebar. Bukan senyum pencitraan standarnya, tapi senyum tulus seorang penjudi yang baru saja melihat kartu As muncul di tangannya saat bermain cangkulan. Ini bukan sekadar tanaman langka; ini adalah tiket emas. Ini adalah alat publisitas. Ini adalah... yah, sesuatu yang bisa dieksploitasi demi kepentingan nasional, yang secara kebetulan seringkali beririsan dengan kepentingan pribadinya.
+
+"Agus!" panggil Wiranto, suaranya menggema di kantor luas yang didominasi oleh potret dirinya dalam berbagai pose heroik (termasuk satu yang sedang menanam padi dengan sepatu pantofel mengkilap).
+
+Agus Prasetiya, staf ahli menteri yang masih muda, penuh semangat, dan naif hingga batas yang mengkhawatirkan, segera masuk. Rambutnya sedikit acak-acakan, pertanda ia baru saja berjuang melewati labirin birokrasi Departemen Pengadaan Alat Tulis Kantor untuk mendapatkan stapler baru.
+
+"Ya, Pak Menteri?" sahut Agus, berusaha terlihat sigap meski matanya sedikit berkedut karena kurang tidur dan terlalu banyak kafein murahan dari mesin kopi kantor.
+
+"Agus," kata Wiranto, nadanya penuh semangat yang dibuat-buat. "Kita punya... proyek baru. Proyek besar. Proyek yang akan menempatkan kementerian kita... dan saya... di peta!" Ia melambaikan memo magenta itu di udara. "Kita akan mengadakan Pameran Akbar Florikultura Nasional! Dan bintang utamanya adalah..." Wiranto menyipitkan mata, mencoba membaca nama Latin yang rumit itu lagi. "...tanaman aneh dari Kalimantan ini!"
+
+Agus menelan ludah. Pengalamannya dengan 'proyek besar' Pak Menteri sebelumnya melibatkan upaya mempopulerkan selai durian rasa keju asap dan program 'Satu Rumah Satu Kambing Etawa' yang berakhir dengan kekacauan logistik dan protes dari asosiasi pecinta kucing. "Pameran... tanaman, Pak?"
+
+"Bukan sembarang tanaman, Agus! Tanaman *revolusioner*! Bayangkan tajuk beritanya! 'Menteri Wiranto Persembahkan Tanaman Kejujuran untuk Bangsa!' Ini akan luar biasa!" Mata Wiranto berbinar. Ia sudah membayangkan dirinya berdiri di podium, bermandikan cahaya lampu kilat, dengan tanaman aneh itu di sampingnya sebagai simbol... sesuatu. Transparansi? Akuntabilitas? Atau mungkin hanya sebagai pengalih perhatian dari laporan anggaran kementerian yang baru saja diaudit dengan hasil yang kurang menggembirakan.
+
+"Tapi, Pak," Agus memberanikan diri, teringat catatan Dr. Seruni. "Memo ini menyebutkan efek samping... spora... kejujuran brutal..."
+
+Wiranto mengibaskan tangannya. "Detail kecil, Agus! Detail teknis yang bisa diatur. Mungkin efeknya dilebih-lebihkan. Lagipula, sedikit kejujuran tidak ada salahnya, kan? Membangun kepercayaan!" Ia menepuk bahu Agus. "Sekarang, tugasmu: atur semuanya. Lokasi, undangan, keamanan, katering... pastikan ada lumpia udang, saya suka lumpia udang. Dan hubungi Dr. Seruni itu. Kita perlu membawa tanaman itu ke ibu kota. Dengan *sangat* hati-hati."
+
+Agus hanya bisa mengangguk pasrah. Perasaannya mengatakan ini akan menjadi minggu yang sangat panjang. Ia belum tahu betapa benarnya firasat itu. Di sakunya, tanpa ia sadari, terselip sebuah brosur seminar tentang 'Manajemen Stres di Lingkungan Kerja Absurd' yang ia ambil dari papan pengumuman, sebuah benda kecil yang mungkin akan sangat ia butuhkan nanti.
+
+## Persiapan Penuh Intrik (Dan Aroma Kaus Kaki Basah)
+
+Membawa *Amorphophallus politikopsis* dari kedalaman hutan Kalimantan ke pusat ibu kota terbukti menjadi sebuah opera komedi logistik tersendiri. Tanaman itu, yang ternyata berukuran sebesar lemari es dua pintu dan memiliki temperamen seburuk penampilannya (ia akan layu jika mendengar musik dangdut koplo dan hanya mau disiram dengan air embun pagi yang dikumpulkan dari daun talas pilihan), membutuhkan perlakuan khusus.
+
+Dr. Seruni Puspita, yang mengawal langsung 'anak emas'-nya, bersikeras pada daftar persyaratan yang membuat Agus Prasetiya ingin mencabuti rambutnya helai demi helai. Tanaman itu harus diangkut dengan helikopter khusus berpendingin udara, diterbangkan hanya pada malam hari ("Cahaya matahari langsung membuatnya gugup," jelas Dr. Seruni), dan pilotnya harus bersumpah untuk tidak memikirkan hal-hal negatif selama penerbangan. Di darat, tanaman itu ditempatkan di sebuah van lapis baja yang dimodifikasi, dilengkapi dengan sistem penyiraman otomatis yang menyanyikan lagu nina bobo berbahasa Latin dan pengawal pribadi yang terdiri dari mantan pegulat sumo yang kini beralih profesi menjadi penjaga keamanan botani.
+
+"Ini berlebihan, Dok," keluh Agus saat mengawasi pemindahan tanaman di landasan udara militer yang dirahasiakan lokasinya. Bau samar kaus kaki basah dan vanila kini mulai tercium, bercampur dengan aroma kerosin.
+
+"Agus, anak muda," sahut Dr. Seruni, mengelap kacamatanya dengan kain mikrofiber bergambar tabel periodik. "Anda tidak mengerti. *Politikopsis* ini sensitif. Jiwanya halus. Satu getaran salah, satu pikiran buruk dari pilot, bisa membuatnya stres dan menolak mekar. Dan jika tidak mekar, tidak ada spora kejujuran. Pameran Menteri Anda akan jadi pameran brokoli ungu raksasa yang bau."
+
+Argumen itu, meskipun absurd, cukup efektif. Agus menyerah dan menandatangani formulir permintaan dana tambahan untuk 'kebutuhan psikologis flora langka'.
+
+Sementara itu, berita tentang 'Tanaman Kejujuran' mulai menyebar, dibumbui oleh imajinasi liar para jurnalis dan netizen. Ada yang bilang tanaman itu bisa membaca pikiran, ada yang mengklaim ia bisa menyembuhkan kebotakan jika ekstraknya dioleskan ke kulit kepala (klaim ini segera memicu lonjakan harga brokoli di pasar). Menteri Wiranto tentu saja menikmati publisitas ini, memberikan wawancara eksklusif sambil berpose di depan foto tanaman yang buram, berbicara tentang era baru transparansi yang akan segera dimulai berkat inisiatif briliannya.
+
+Namun, tidak semua orang senang. Di markas besar Partai Oposisi Rasional (POROS – sebuah nama yang ironis mengingat manuver mereka seringkali jauh dari rasional), Bambang Supriono, ketua umum partai yang memiliki senyum sekaku papan setrikaan dan ambisi membara untuk menggulingkan Wiranto, melihat tanaman ini bukan sebagai simbol kejujuran, tapi sebagai ancaman. Atau mungkin, peluang.
+
+"Tanaman yang membuat orang jujur?" dengus Bambang dalam rapat internal partainya. Ruangan itu dipenuhi asap rokok kretek dan aura ketidakpuasan yang kental. "Ini bencana! Bayangkan jika Wiranto berhasil menggunakannya untuk membersihkan citranya! Atau lebih buruk, bayangkan jika tanaman itu benar-benar bekerja dan... *kita* yang terkena efeknya saat berkunjung ke pameran!" Wajah beberapa anggota partai langsung pucat pasi membayangkan skenario itu.
+
+"Kita harus menghentikannya, Pak Ketua!" seru salah satu anggota, seorang pria gempal dengan kumis melintang yang tampak panik. "Atau... bisakah kita mencurinya? Bayangkan jika *kita* yang mengendalikannya!"
+
+Bambang Supriono mengetuk-ngetukkan jarinya di meja mahoni yang penuh goresan. Mencuri tanaman sebesar lemari es yang dijaga pegulat sumo terdengar rumit. Tapi menyabotase pameran? Itu lebih mungkin. "Kita tidak perlu mencurinya," kata Bambang licik. "Kita hanya perlu memastikan tanaman itu tidak berfungsi. Atau lebih baik lagi, membuatnya jadi bumerang bagi Wiranto." Fokus mereka pun beralih: bagaimana cara membuat tanaman itu layu sebelum waktunya, atau bagaimana cara menyebarkan rumor bahwa tanaman itu sebenarnya beracun atau membawa kutukan politik. Perhatian dialihkan dari sifat asli tanaman ke plot sabotase murahan.
+
+Di sisi lain, Agus Prasetiya berjibaku dengan persiapan pameran di Gedung Serbaguna Nasional, sebuah bangunan megah dengan akustik yang buruk dan sejarah sering menjadi tuan rumah acara-acara yang dilupakan orang keesokan harinya. Ia harus berurusan dengan vendor dekorasi yang bersikeras menggunakan balon gas berbentuk sayuran ("Ini tematik, Pak!"), tim keamanan yang lebih sibuk bermain game online di ponsel mereka, dan permintaan mendadak dari Menteri Wiranto untuk memasang layar raksasa yang akan menampilkan *live polling* tingkat kepuasan publik terhadap dirinya selama acara berlangsung.
+
+Di tengah kekacauan itu, Dr. Seruni Puspita sibuk di sudut ruangan yang dijadikan laboratorium sementara, berbicara dengan *Amorphophallus politikopsis*. "Kau harus kuat, sayang," bisiknya sambil menyemprotkan cairan misterius dari botol bertuliskan 'Eliksir Motivasi Flora'. "Malam besarmu akan segera tiba. Jangan dengarkan politisi itu. Fokus saja pada... yah, pada apa pun yang kau fokuskan di dalam sana." Tanaman itu hanya bergoyang sedikit, mengeluarkan aroma vanila dan kaus kaki basah yang kini semakin kuat.
+
+Agus, yang kebetulan lewat, mendengar percakapan itu. "Dok, Anda yakin soal efek tanaman ini?" tanyanya, sedikit ragu. "Maksud saya, sejujur apa? Level 'lupa ulang tahun istri' atau level 'mengaku menggelapkan dana bansos'?"
+
+Dr. Seruni menoleh, ekspresinya sulit dibaca di balik lensa tebalnya. "Sejujurnya, Agus," katanya pelan, "Skala kejujurannya... agak bervariasi. Tergantung pada individu, tingkat paparan spora, dan mungkin fase bulan. Saya masih mengumpulkan data. Tapi intinya, filter akan hilang. Apa yang ada di pikiran, itu yang keluar. Tanpa sensor." Ia berhenti sejenak, lalu menambahkan dengan nada hampir berbisik, "Saya sarankan Anda menyiapkan beberapa permintaan maaf tertulis, untuk berjaga-jaga."
+
+Peringatan itu, yang seharusnya menjadi alarm bahaya bagi Agus, tenggelam dalam kebisingan persiapan. Ia terlalu sibuk memastikan pasokan lumpia udang cukup dan layar *live polling* berfungsi dengan baik. Toh, pikirnya, seberapa buruk dampaknya? Sedikit kejujuran di kalangan politisi mungkin justru menyegarkan. Ia tidak menyadari bahwa 'sedikit' adalah kata yang sangat relatif ketika berhadapan dengan *Amorphophallus politikopsis var. kejujuranensis*.
+
+Di suatu tempat di sudut ruangan, tersembunyi di balik tumpukan brosur pameran yang salah cetak, sebuah kaleng semprotan anti-alergi khusus milik Menteri Wiranto – yang ia gunakan untuk mengatasi alergi langka terhadap serbuk sari bunga matahari dan, anehnya, bau jeruk nipis – tergeletak tanpa sengaja. Kaleng itu mengeluarkan desisan samar, isinya bereaksi perlahan terhadap spora tak terlihat yang mulai memenuhi udara ruangan. Detail kecil yang terlupakan dalam hiruk pikuk persiapan.
+
+## Malam Pameran Akbar (Dan Terlalu Jujur)
+
+Malam Pameran Akbar Florikultura Nasional tiba dengan segala kemegahan dan kekonyolan yang bisa diharapkan dari acara yang digagas oleh Menteri Wiranto Jumantara. Gedung Serbaguna Nasional dihiasi dengan rangkaian bunga aneka rupa, balon gas berbentuk wortel raksasa (vendor dekorasi berhasil memenangkan argumen), dan spanduk-spanduk besar bertuliskan slogan-slogan seperti "Menuju Bangsa yang Lebih Berbunga!" dan "Florikultura: Akar Kemakmuran!". Para tamu undangan, terdiri dari pejabat tinggi, duta besar negara sahabat (yang tampak bingung), selebriti kelas B, dan tentu saja, awak media yang haus berita sensasional, mulai berdatangan.
+
+Di pusat perhatian, di atas panggung yang diterangi lampu sorot menyilaukan, berdiri *Amorphophallus politikopsis*. Tanaman itu tampak lebih besar dan lebih ungu dari sebelumnya, bintik-bintik oranye neonnya berdenyut pelan seolah memiliki detak jantung sendiri. Aroma khasnya – kaus kaki basah, vanila, dan harapan palsu – kini memenuhi seluruh ruangan, cukup kuat untuk membuat beberapa tamu mulai mengernyitkan hidung dan saling pandang dengan curiga.
+
+Menteri Wiranto, mengenakan setelan batik sutra termahalnya dan senyum selebar Sungai Amazon, tampak berseri-seri. Ia mondar-mandir di belakang panggung, sesekali menyemprotkan sesuatu dari kaleng perak kecil ke udara di sekitarnya. "Semprotan anti-alergi," gumamnya pada Agus yang tampak tegang. "Untuk jaga-jaga. Kau tahu, serbuk sari dan sebagainya. Dan bau jeruk nipis dari minuman selamat datang itu agak mengganggu." Agus hanya mengangguk, terlalu gugup untuk memikirkan komposisi kimia semprotan itu.
+
+Sementara itu, tim sabotase dari POROS, dipimpin oleh Bambang Supriono sendiri yang menyamar sebagai petugas katering (lengkap dengan topi koki miring dan nampan berisi pastel basi), mencoba mendekati panggung. Rencana mereka: menyiram tanaman dengan larutan cuka pekat yang disembunyikan di teko stainless steel. Namun, upaya mereka terhalang oleh barikade keamanan yang lebih ketat dari perkiraan dan kehadiran Dr. Seruni Puspita yang berjaga di dekat tanaman seperti induk elang melindungi sarangnya.
+
+"Misi dibatalkan sementara," bisik Bambang ke walkie-talkie mainan yang ia selundupkan. "Terlalu berisiko. Kita tunggu kesempatan lain." Perhatian mereka terfokus pada upaya sabotase fisik, mengabaikan bahaya yang jauh lebih subtil yang sudah mulai bekerja.
+
+Acara dimulai dengan pidato sambutan dari beberapa pejabat eselon rendah yang membuat sebagian besar hadirin tertidur pulas. Kemudian, tiba saat yang ditunggu-tunggu: pidato utama dari Menteri Wiranto Jumantara. Dengan langkah tegap (yang sedikit goyah karena sepatu barunya terlalu sempit), ia naik ke podium, tepat di sebelah *Amorphophallus politikopsis*.
+
+"Hadirin sekalian, Bapak-bapak, Ibu-ibu, rekan-rekan seperjuangan, dan tanaman yang terhormat!" Wiranto memulai pidatonya, suaranya menggelegar melalui pengeras suara. Layar raksasa di belakangnya menampilkan wajahnya dan grafik *live polling* kepuasan publik yang angkanya mulai naik perlahan.
+
+Ia berbicara tentang pentingnya pertanian, keindahan flora nasional, dan tentu saja, inisiatif briliannya dalam menemukan dan memamerkan tanaman langka ini. Awalnya, pidatonya berjalan lancar, penuh dengan kalimat-kalimat klise dan janji-janji manis yang sudah ia hafal di luar kepala. Namun, semakin lama ia berdiri di dekat tanaman itu, semakin kuat aroma kaus kaki basah dan vanila yang ia hirup, bercampur dengan partikel halus dari semprotan anti-alerginya sendiri. Sesuatu mulai berubah di dalam dirinya. Filter sosialnya mulai terkikis.
+
+"...dan tanaman ini," lanjut Wiranto, matanya sedikit berkaca-kaca – entah karena terharu atau karena iritasi spora, "adalah simbol... yah, terus terang, saya harap ini bisa menaikkan elektabilitas saya setidaknya lima persen sebelum pemilu sela. Laporan audit terakhir agak... buruk, jujur saja."
+
+Hening sejenak. Para hadirin saling pandang, tidak yakin apakah mereka salah dengar atau Menteri baru saja membuat lelucon yang sangat aneh. Wiranto sendiri tampak sedikit terkejut dengan kata-katanya, tetapi ia tidak bisa berhenti. Spora *politikopsis*, yang tampaknya bereaksi secara eksplosif dengan bahan kimia dalam semprotan anti-alerginya, kini bekerja dengan kekuatan penuh.
+
+"Dan Pameran Akbar ini," sambungnya, suaranya kini lebih cepat dan nadanya lebih tinggi, "Sebenarnya idenya muncul saat saya sedang bosan di rapat anggaran. Saya pikir, 'Apa ya yang bisa bikin heboh tapi tidak perlu kerja terlalu keras?' Lalu memo magenta itu datang! Kebetulan sekali!"
+
+Di barisan penonton, Bambang Supriono menjatuhkan teko cukanya. Ini lebih baik dari sabotase manapun!
+
+"Saya bahkan tidak terlalu suka tanaman!" seru Wiranto, kini tampak panik tapi tidak bisa mengendalikan mulutnya. "Saya alergi serbuk sari! Dan brokoli ungu ini baunya seperti kaus kaki kotor! Tapi tim humas bilang ini bagus untuk citra! Citra itu penting, tahu! Lebih penting dari... yah, dari banyak hal!"
+
+Kekacauan mulai pecah. Beberapa wartawan mulai mencatat dengan panik, yang lain tertawa terbahak-bahak. Para pejabat tinggi berusaha menyembunyikan wajah mereka. Duta besar negara sahabat saling berbisik dalam bahasa yang tidak dimengerti Agus.
+
+Efek spora kini menyebar ke seluruh ruangan. Seorang pejabat senior tiba-tiba berdiri dan berteriak, "Saya tidak pernah membaca laporan yang Anda kirim, Wiranto! Terlalu tebal!"
+
+Seorang selebriti kelas B mengaku bahwa ia datang hanya demi makanan gratis.
+
+Seorang diplomat asing dengan sopan memberitahu tuan rumah bahwa dasi yang dikenakannya "sungguh mengerikan".
+
+Agus Prasetiya, yang berdiri di tepi panggung, merasakan dorongan aneh untuk mengumumkan kepada semua orang bahwa ia sebenarnya lebih suka bekerja di toko buku daripada menjadi staf ahli menteri. Ia berhasil menahannya dengan menggigit bibirnya kuat-kuat.
+
+Dr. Seruni Puspita, satu-satunya orang yang tampak tenang (atau mungkin hanya menikmati kekacauan ilmiah ini), mendekati Agus. "Sudah kubilang, kan?" bisiknya, ada sedikit senyum di wajahnya. "Variabilitas skala kejujuran. Tampaknya semprotan anti-alergi Pak Menteri bertindak sebagai katalisator. Sungguh penemuan yang menarik!"
+
+Di atas panggung, Wiranto Jumantara masih berbicara, kini meracau tentang ketakutannya pada badut, kecurangannya saat bermain golf dengan kolega, dan pendapat jujurnya tentang gaya rambut Ibu Negara. Layar *live polling* di belakangnya menunjukkan angka kepuasan publik yang terjun bebas seperti batu.
+
+Pameran Akbar Florikultura Nasional telah berubah menjadi Pesta Kejujuran Brutal Nasional. Dan bintang utamanya, *Amorphophallus politikopsis var. kejujuranensis*, berdiri megah di tengah kekacauan, seolah-olah sangat puas dengan hasil kerjanya.
+
+## Akibat Yang Tidak Terduga (Dan Kesimpulan Yang Agak Antiklimaks)
+
+Keesokan paginya, ibu kota terbangun dengan sakit kepala kolektif dan rasa malu yang mendalam. Berita tentang "Malam Kejujuran Nasional" mendominasi setiap media, lengkap dengan transkrip pengakuan dosa Menteri Wiranto dan kutipan-kutipan memalukan dari para tamu penting lainnya. Tagar #JujurAlaWiranto menjadi trending topic dunia.
+
+Anehnya, efek spora *politikopsis* ternyata hanya berlangsung beberapa jam. Begitu orang-orang meninggalkan Gedung Serbaguna Nasional dan menghirup udara malam yang (relatif) bersih, filter sosial mereka perlahan kembali berfungsi, meninggalkan mereka dengan ingatan samar tentang kejujuran brutal yang baru saja mereka alami atau saksikan.
+
+Nasib Menteri Wiranto Jumantara menjadi topik perdebatan sengit. Banyak yang menduga karier politiknya tamat. Namun, dalam putaran takdir yang hanya mungkin terjadi di dunia politik yang absurd, popularitasnya justru meroket. Publik, yang muak dengan basa-basi politisi, entah bagaimana menganggap ledakan kejujurannya sebagai hal yang menyegarkan dan "otentik". Ia mendadak menjadi ikon anti-kemapanan, dipuja oleh kelompok-kelompok yang mendambakan "pemimpin yang apa adanya" (meskipun "apa adanya" dalam kasus Wiranto termasuk pengakuan bahwa ia tidak tahu bedanya gandum dan jelai). Ia bahkan ditawari menjadi bintang iklan obat kumur kejujuran (produk fiktif yang langsung diciptakan oleh departemen pemasaran yang gesit). Semprotan anti-alerginya, yang terbukti sebagai katalisator bencana (atau keberuntungan, tergantung sudut pandang), kini menjadi artefak yang dicari kolektor barang-barang aneh.
+
+Agus Prasetiya, yang berhasil menahan diri untuk tidak mengumumkan preferensi kariernya malam itu (berkat gigitan bibir yang menyakitkan dan brosur manajemen stres yang ia baca ulang tiga kali), secara tak terduga mendapat promosi. Atasannya, yang juga hadir di acara itu dan secara tidak sengaja mengaku menggelapkan dana perjalanan dinas untuk membeli konsol game edisi terbatas, segera dinonaktifkan. Agus dianggap sebagai pahlawan karena berhasil "menjaga situasi tetap terkendali" (sebuah deskripsi yang sangat murah hati untuk tindakannya yang sebagian besar terdiri dari berdiri terpaku dengan mulut ternganga). Ia kini menjabat sebagai Kepala Biro Urusan Krisis Florikultura dan Kejujuran Tak Disengaja.
+
+Dr. Seruni Puspita kembali ke laboratoriumnya dengan data yang melimpah. Ia menerbitkan makalah berjudul "*Studi Awal tentang Interaksi Spora Amorphophallus Politikopsis dengan Aerosol Anti-Alergen Komersial dalam Memodulasi Kejujuran Verbal pada Primata Tingkat Tinggi di Lingkungan Sosial Formal*", yang langsung memenangkan Penghargaan Ig Nobel bidang Botani Politik. Ia kini sibuk mengembangkan varian baru tanaman itu, yang diharapkan memiliki efek kejujuran yang lebih terkontrol ("Mungkin hanya untuk hal-hal positif," renungnya, "seperti memuji masakan istri atau mengakui kehebatan tim sepak bola lawan").
+
+Bambang Supriono dan Partai Oposisi Rasional merasa sangat kesal. Upaya sabotase mereka gagal total, dan ironisnya, ledakan kejujuran Wiranto justru memperkuat posisinya. Mereka kini kembali ke strategi lama: menyebarkan desas-desus dan mencari skandal lain, sebuah siklus politik yang tampaknya akan terus berulang tak peduli seberapa aneh tanaman yang terlibat.
+
+Dan *Amorphophallus politikopsis var. kejujuranensis*? Setelah insiden itu, tanaman itu dinyatakan sebagai Aset Nasional Berisiko Tinggi dan dipindahkan ke lokasi rahasia – bunker bawah tanah bekas perang dingin yang kini dijaga oleh unit khusus Tentara Nasional Indonesia yang dilatih untuk menahan keinginan mengatakan apa yang sebenarnya mereka pikirkan tentang seragam kamuflase baru mereka. Ada rumor bahwa pemerintah berencana menggunakannya sebagai alat interogasi, atau mungkin hanya sebagai penyegar udara di ruang rapat kabinet. Apapun nasibnya, tanaman aneh dari Kalimantan itu telah meninggalkan jejaknya dalam sejarah politik nasional, sebuah pengingat bahwa di dunia yang sudah cukup absurd, kadang-kadang hanya dibutuhkan satu brokoli ungu raksasa yang bau kaus kaki untuk membuat segalanya menjadi lebih aneh lagi. Dan mungkin, hanya mungkin, sedikit lebih jujur – meskipun tidak ada yang benar-benar menginginkannya.
+
+---
+**Illustration:** "A panicked, sweating politician in an expensive batik suit (Wiranto Jumantara) standing at a podium next to a bizarre, giant, purple-and-orange-spotted plant resembling a mix between a broccoli and a disco ball (*Amorphophallus politikopsis*). He's blurting out embarrassing truths, hands flailing. Behind him, a giant screen shows a plummeting public satisfaction poll. In the audience, diplomats look shocked, journalists scribble furiously, and another politician in a chef's hat (Bambang Supriono) drops a teapot in astonishment. The overall atmosphere is chaotic, absurd, and brightly lit under stage lights. Style: Humorous, slightly surreal cartoon."

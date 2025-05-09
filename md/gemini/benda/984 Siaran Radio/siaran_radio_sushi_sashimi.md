@@ -1,0 +1,98 @@
+# Frekuensi Amis Menggema
+
+Kota Gerimis, sebuah tempat yang namanya dipilih oleh komite perencanaan kota yang tampaknya lebih tertarik pada ironi daripada meteorologi (karena kota itu hampir selalu bermandikan sinar matahari yang menyengat), adalah rumah bagi banyak keanehan. Ada patung walikota pertama yang memegang spatula alih-alih kunci kota, ada tradisi tahunan Lomba Lari Mundur Membawa Semangka, dan yang paling penting bagi narasi kita, ada Stasiun Radio Gulita FM 88.9 – Mengudara dari Palung Terdalam Selera Anda!
+
+Gulita FM bukanlah stasiun radio biasa. Studionya terletak di lantai tiga sebuah bangunan yang dulunya pabrik acar bawang bombay, dan aroma samar cuka masih sering tercium di lorong-lorong, bersaing sengit dengan bau amis yang lebih baru dan dominan. Antena pemancarnya, yang menjulang gagah di atap, tidak seperti antena biasa. Atas desakan manajer stasiun yang eksentrik dan kini telah pensiun untuk beternak ubur-ubur darat, antena itu dibentuk menyerupai sepasang sumpit kayu raksasa yang sedang menjepit sepotong tuna *akami* merah delima berukuran masif, terbuat dari fiberglass dan dicat dengan detail yang mengganggu. Benda aneh ini, sering disalahartikan sebagai iklan restoran yang gagal total, adalah sumber dari banyak keluhan burung merpati lokal dan, seperti yang akan kita lihat, mungkin lebih dari itu.
+
+## Sang Maestro Mika dan Obsesinya
+
+Penyiar primadona Gulita FM, jantung dan jiwa dari frekuensi 88.9 yang berdenyut aneh, adalah Guntur Gulpitak. Seorang pria paruh baya dengan rambut klimis yang dipomade hingga tampak seperti helm sepeda hitam mengkilap, Guntur memiliki semangat yang meluap-luap, terutama ketika menyangkut satu hal: sushi. Program andalannya, "Gema Samudera Rasa," yang mengudara setiap Selasa dan Kamis malam tepat setelah segmen "Ramalan Cuaca Berdasarkan Pola Keriput Kucing Tetangga," adalah sebuah ode absurd untuk seni kuliner Jepang tersebut.
+
+Studio siaran Guntur adalah kuil pribadinya. Mikrofon kondensornya yang besar dan berlapis krom dimodifikasi secara khusus; busa pelindungnya diganti dengan sesuatu yang menyerupai *gunkan maki* ikura (sushi gulung telur ikan salmon), lengkap dengan butiran-butiran oranye palsu yang berkilauan di bawah lampu studio. Dindingnya dipenuhi poster-poster infografis anatomi ikan tuna, kaligrafi Jepang yang kemungkinan besar dibelinya dari toko suvenir bandara dengan arti "Toilet di Sebelah Kiri," dan foto-foto Guntur berpose canggung dengan koki sushi dari berbagai restoran yang meragukan. Di mejanya, di antara tumpukan skrip, CD jingle promosi, dan mug kopi bertuliskan "Wasabi? Lebih Seperti Wasa-bae!", selalu ada sepiring sushi atau sashimi segar – atau setidaknya, yang diklaim segar oleh Guntur.
+
+"Selamat malam, para penyelam rasa di lautan siaran!" Suara Guntur menggelegar dari radio-radio di seluruh Kota Gerimis, nadanya sehalus amplas nomor 80. "Anda kembali bersama saya, Guntur Gulpitak, kapten kapal selam selera Anda, di 'Gema Samudera Rasa'! Malam ini, kita akan mengarungi kedalaman filosofis nigiri salmon, mempertanyakan tekstur eksistensial gurita rebus, dan mungkin, hanya mungkin, memecahkan misteri mengapa jahe acar selalu terasa lebih enak jika dicuri dari piring teman Anda!"
+
+Programnya adalah campuran aneh antara ulasan restoran sushi (yang seringkali bias karena Guntur akan memuji restoran mana pun yang memberinya diskon atau membiarkannya mengambil sumpit gratis), wawancara dengan "pakar" yang meragukan, segmen telepon interaktif, dan perenungan Guntur sendiri tentang makna hidup melalui lensa sepotong *unagi* panggang. Kadang-kadang, di sela-sela antusiasme Guntur yang meluap-luap atau suara kunyahannya yang terlalu jelas saat mencicipi "barang bukti" di udara, terdengar suara statis aneh. Bukan desisan putih biasa, tapi lebih seperti suara berderak ritmis, hampir seperti... kertakan gigi ikan paus yang sedang kesal atau kode morse yang dikirim oleh udang mabuk. Guntur biasanya mengabaikannya, menganggapnya sebagai gangguan atmosferik biasa atau "roh leluhur tuna yang mencoba berkomunikasi." Tidak ada yang menganggapnya serius. Kesalahan besar.
+
+## Pakar Pipa dan Pendengar Resah
+
+Narasumber tetap di "Gema Samudera Rasa" adalah Bronto Samosir, yang diperkenalkan Guntur sebagai "Maestro Misologi Molekuler dan Duta Besar Dunia Persushian." Kenyataannya, Pak Bronto adalah pensiunan tukang ledeng yang pernah sekali memperbaiki wastafel bocor di sebuah restoran Jepang ternama dan sejak itu menganggap dirinya sebagai otoritas tertinggi dalam segala hal berbau ikan mentah. Teorinya semakin lama semakin liar.
+
+"Jadi, Pak Bronto," Guntur bertanya pada suatu malam, suaranya penuh kekaguman palsu yang nyaris tidak meyakinkan, "minggu lalu Anda membahas tentang bagaimana bentuk nasi pada nigiri dapat mempengaruhi medan kuantum di sekitarnya. Bisa dielaborasi lagi?"
+
+"Tentu, Guntur, anak muda!" sahut Pak Bronto dari ujung telepon, suaranya serak seperti kerikil di dalam kaleng. "Begini, gelombang radio dari stasiun Anda ini, terutama dari antena sumpit raksasa itu, berinteraksi dengan molekul air dalam nasi sushi. Ini menciptakan resonansi harmonik, semacam... *sushi-sonansi*, kalau boleh saya ciptakan istilahnya. Hal ini, pada gilirannya, mempengaruhi kesadaran kolektif pendengar, membuat mereka lebih... selaras dengan frekuensi ikan!"
+
+Guntur manggut-manggut di studio, meskipun pendengar tidak bisa melihatnya. "Luar biasa! Jadi, teori Anda, semakin sering orang mendengarkan 'Gema Samudera Rasa', semakin mereka... menjadi ikan?"
+
+"Secara metaforis, Guntur! Secara metaforis! Atau mungkin... sedikit literal? Siapa tahu? Sains itu misterius!" Pak Bronto terbatuk, suara gemericik air samar terdengar di latar belakang teleponnya. Mungkin pipa di rumahnya bocor lagi.
+
+Segmen favorit lainnya adalah "Keluh Kesah Kecap Asin," di mana pendengar bisa menelepon dan berbagi masalah mereka, yang kemudian akan coba diselesaikan oleh Guntur dengan analogi sushi yang dipaksakan. Telepon yang paling sering masuk adalah dari Ibu Rumbai Asmara, seorang wanita paruh baya dengan suara melengking dan masalah hidup yang tampaknya tak ada habisnya.
+
+"Halo, Guntur? Ini Rumbai lagi," suara Ibu Rumbai terdengar panik. "Kucing saya, si Manis, tidak mau makan makanan kucingnya lagi! Dia hanya menatap dinding dengan tatapan kosong! Ini seperti... seperti dia kehilangan *umami*-nya, Guntur! Apa yang harus saya lakukan? Apakah ini pertanda alam semesta bahwa saya harus mencoba *tamago* di restoran baru dekat pasar itu?"
+
+Guntur berdeham, mengambil jeda dramatis. "Ibu Rumbai, masalah Anda ini mengingatkan saya pada dilema klasik dalam memilih antara *maguro* dan *toro*. Kucing Anda, si Manis, mungkin sedang mengalami krisis identitas kuliner. Dia tidak yakin apakah dia seekor predator darat atau mendambakan kesegaran laut dalam. Saran saya? Coba sajikan makanannya di atas piring berbentuk perahu sushi kecil. Presentasi adalah kunci! Dan ya, coba saja *tamago* itu, siapa tahu itu adalah kunci pencerahan kucing Anda!"
+
+Anehnya, program ini sangat populer. Rating Gulita FM meroket setiap Selasa dan Kamis malam. Restoran sushi di Kota Gerimis melaporkan peningkatan penjualan yang signifikan. Orang-orang mulai menggunakan istilah seperti "tekstur hidupku agak alot seperti *ika*" atau "semoga harimu secerah tobiko" dalam percakapan sehari-hari. Guntur, dalam narasinya yang semakin bersemangat (sebagai narator cerita ini, saya, Guntur, merasa ini adalah puncak evolusi budaya kota kami!), melihat ini sebagai kemenangan total. Kota Gerimis akhirnya memahami kebijaksanaan mendalam yang terkandung dalam sepotong ikan mentah di atas segumpal nasi.
+
+## Gelombang Aneh dan Perilaku Amis
+
+Namun, sesuatu yang lebih aneh mulai terjadi. Ini dimulai secara halus. Orang-orang tidak hanya *mengidam* sushi; mereka mulai *berperilaku* aneh. Pak Pos mulai menyortir surat dengan gerakan cepat dan menyentak seperti udang membersihkan antenanya. Rapat dewan kota terhenti karena salah satu anggota dewan bersikeras duduk bersila di atas meja rapat, menata map-map dokumen seperti sajian sashimi platter. Sekelompok anak muda terlihat mencoba berenang gaya dada di air mancur alun-alun, meskipun airnya hanya setinggi mata kaki.
+
+Di supermarket, terjadi peningkatan misterius dalam pembelian cuka beras, rumput laut nori, dan pasta hijau pedas yang diklaim sebagai wasabi (meskipun para ahli, yaitu Guntur, tahu itu hanyalah lobak pedas yang diwarnai). Seorang wanita dilaporkan mencoba membayar tagihan listriknya dengan tiga potong nigiri salmon. Petugas loket, alih-alih bingung, malah bertanya apakah salmonnya cukup segar.
+
+Guntur, tentu saja, menyiarkan semua ini dengan antusiasme yang tak tergoyahkan. "Luar biasa, para pendengar!" serunya di siaran berikutnya. "Kota Gerimis sedang mengalami transformasi! Kita melepaskan belenggu keterbatasan darat kita dan merangkul jiwa bahari kita! Ini bukan kegilaan massal, ini adalah... *sushi-fikasi* kesadaran! Terima kasih, tentu saja, untuk 'Gema Samudera Rasa' dan, saya curiga, teori brilian dari Pak Bronto Samosir!"
+
+Pak Bronto, ketika dihubungi lagi, terdengar lebih bersemangat dari sebelumnya. "Sudah saya bilang, Guntur! *Sushi-sonansi*! Gelombang radio itu, dipancarkan dari antena sumpit kosmik Anda, sedang menyetel ulang frekuensi biologis kota! Kita sedang berevolusi! Mungkin sebentar lagi kita akan menumbuhkan insang! Saya sedang mengerjakan prototipe filter udara berbasis nori!"
+
+Suara statis aneh di radio semakin sering terdengar sekarang, lebih keras dan lebih ritmis. Kadang-kadang, selama jeda siaran, beberapa pendengar bersumpah mendengar suara samar seperti... nyanyian pelaut yang sangat fals, atau mungkin hanya suara Guntur yang bersenandung sambil melap kecap asin dari mikrofon *gunkan maki*-nya.
+
+## Persaingan Frekuensi dan Reporter Skeptis
+
+Kesuksesan fenomenal Gulita FM tak pelak menarik perhatian kompetitor. Radio Sonora Senja 99.7, yang biasanya memutar lagu-lagu nostalgia dan tips berkebun, tiba-tiba meluncurkan program tandingan: "Harmoni Hamachi." Dipandu oleh seorang DJ wanita bernama Desi Dengung yang suaranya semanis madu tapi dengan nada sarkasme tersembunyi, program ini mencoba merebut pendengar Guntur dengan pendekatan yang lebih "ilmiah" (mengundang ahli biologi kelautan sungguhan yang terdengar sangat bosan) dan jingle yang sangat mirip dengan "Gema Samudera Rasa," hanya mengganti kata "sushi" dengan "sashimi."
+
+Perang udara pun dimulai. Guntur menuduh Sonora Senja melakukan "plagiarisme rasa" dan "pembajakan frekuensi amis." Desi Dengung membalas dengan menyebut Guntur "raja rol California palsu" dan menantangnya untuk debat publik tentang perbedaan filosofis antara *maki* dan *temaki*. Kota Gerimis terpecah menjadi dua kubu: Tim Gulita dan Tim Sonora.
+
+Di tengah hiruk-pikuk ini, muncullah Warta Wiguna, satu-satunya reporter investigasi (dan mungkin satu-satunya staf penuh waktu) dari koran lokal yang nyaris bangkrut, "Suara Knalpot Pagi." Warta adalah pria kurus berkacamata tebal dengan kecenderungan melihat konspirasi di balik setiap pot bunga yang layu. Dia mencium ada sesuatu yang amis – secara harfiah dan kiasan – di balik kegilaan sushi yang melanda kota.
+
+Warta mencoba mewawancarai Guntur, tapi Guntur terlalu sibuk menjelaskan mengapa *wasabi* asli berwarna hijau pucat, bukan hijau neon seperti pasta gigi mint. Dia mencoba berbicara dengan Pak Bronto, tetapi teleponnya hanya dijawab oleh suara gemericik air dan tawa serak yang menyeramkan. Dia bahkan mencoba menyusup ke studio Gulita FM, menyamar sebagai petugas pengantar jahe acar, tetapi diusir oleh Guntur karena "getaran auranya tidak cukup harmonis dengan chi ikan kod."
+
+Warta mulai curiga pada antena sumpit raksasa itu. Dia menghabiskan berjam-jam mengamatinya dari kafe seberang jalan, membuat catatan-catatan tak jelas tentang sudut kemiringannya dan bagaimana burung-burung merpati tampak menghindarinya seolah-olah antena itu memancarkan radiasi penolak unggas. Dia bahkan mencoba mengukur "gelombang sushi" menggunakan detektor logam tua yang dimodifikasi dengan garpu tala, sebuah usaha yang hanya membuatnya ditertawakan oleh anak-anak sekolah yang lewat. Kegigihannya, bagaimanapun, patut diacungi jempol, meskipun arahnya salah total.
+
+## Puncak Kekacauan: Festival Sushi Spontan
+
+Klimaks terjadi pada suatu Selasa malam yang gerah. Guntur sedang berada di tengah-tengah siaran spesial "Malam Meditasi Maki," membimbing pendengar melalui visualisasi mendalam tentang menjadi sebutir nasi sushi yang sempurna. Suara statis aneh itu kini bukan lagi statis, melainkan suara dengungan rendah yang konstan, hampir seperti... dengungan lemari es raksasa yang berisi ikan paus.
+
+Tiba-tiba, laporan mulai masuk. Di alun-alun kota, tepat di bawah tatapan kosong patung walikota berspatula, kerumunan besar mulai berkumpul secara spontan. Dipicu oleh dengungan aneh dari radio mereka dan suara hipnotis Guntur, orang-orang mulai menata diri. Beberapa berbaring berjajar membentuk persegi panjang raksasa – jelas meniru sepotong *tamago*. Yang lain meringkuk dalam formasi melingkar seperti *maki roll*. Sekelompok orang yang membawa payung hijau membukanya dan berdiri diam, menyerupai gundukan wasabi. Yang lain lagi membawa botol-botol air mineral dan menuangkannya ke tanah, menciptakan "parit" kecap asin. Itu adalah Festival Sushi Massal Spontan, sebuah karya seni pertunjukan absurd yang tidak direncanakan oleh siapa pun, namun terjadi begitu saja.
+
+Di studio, Guntur menangis terharu. "Lihat! Lihat apa yang telah kita capai!" serunya ke mikrofon *gunkan maki*-nya, air mata mengalir di pipinya, mungkin sedikit membasahi butiran telur ikan palsu. "Kita adalah sushi! Kita adalah kesatuan rasa! Ini... ini lebih indah dari *otoro* paling segar!"
+
+Pada saat yang sama, di atap gedung, antena sumpit raksasa mulai bergetar hebat. Lampu merah kecil di ujung tuna fiberglassnya berkedip-kedip tak menentu. Warta Wiguna, yang akhirnya berhasil menyelinap ke atap dengan menyuap petugas kebersihan menggunakan kupon diskon ramen, menyaksikan dengan ngeri. Dia yakin antena itu akan meledak atau memanggil monster laut dari dimensi lain. Dia mencengkeram detektor logam-garpu talanya, siap menghadapi apa pun.
+
+## Resolusi yang Mengecewakan (Tapi Lucu)
+
+Getaran semakin kencang. Dengungan semakin keras. Orang-orang di alun-alun mulai bergoyang mengikuti ritme. Guntur mencapai puncak khotbah sushinya. Dan kemudian... *PLOP*.
+
+Dengan suara antiklimaks yang menyedihkan, salah satu "sumpit" raksasa di antena itu sedikit miring, dan potongan tuna fiberglass raksasa itu terlepas, jatuh dengan bunyi gedebuk lembut ke tumpukan karung goni berisi pupuk kandang yang entah kenapa diletakkan di atap oleh petugas kebersihan yang sama yang disuap Warta.
+
+Seketika, dengungan berhenti. Suara statis lenyap. Di alun-alun, orang-orang berhenti bergoyang, saling memandang dengan bingung, seolah baru saja terbangun dari mimpi aneh tentang menjadi bagian dari baki makanan raksasa. Festival Sushi Spontan bubar dengan canggung, menyisakan genangan air mineral dan beberapa payung hijau yang ditinggalkan.
+
+Apa yang terjadi? Ternyata, penyebab semua kekacauan itu bukanlah *sushi-sonansi*, gelombang radio mistis, atau invasi jiwa ikan. Itu jauh lebih sederhana dan bodoh.
+
+Beberapa minggu sebelumnya, saat badai kecil melanda Kota Gerimis (sebuah peristiwa langka yang membuat komite penamaan kota merasa sedikit dibenarkan), sambaran petir kecil mengenai antena sumpit raksasa itu. Tidak ada kerusakan berarti, kecuali satu hal: sambaran itu secara tidak sengaja telah menyolder salah satu kabel internal pemancar ke... pemutar kaset tua di ruang teknisi yang berisi satu-satunya kaset milik nenek almarhum Guntur. Kaset itu berisi rekaman neneknya menyenandungkan lagu daerah sambil membuat resep rahasia acar jahe miliknya, diselingi dengan suara *chopping* dan *grinding* yang ritmis saat dia menyiapkan bahan.
+
+Entah bagaimana, frekuensi rendah dari senandung nenek dan suara dapur yang ritmis itu termodulasi ke dalam sinyal radio utama Gulita FM, menciptakan suara "statis" aneh dan dengungan yang, melalui kebetulan psikologis massal dan kekuatan sugesti dari siaran Guntur yang obsesif, secara tidak sadar memicu keinginan sushi dan perilaku aneh pada pendengar yang mudah dipengaruhi di Kota Gerimis. Ketika tuna fiberglass itu jatuh, kabel yang tersolder longgar itu akhirnya terputus, mengakhiri siaran subliminal acar jahe tersebut. Kebenaran ini terungkap bukan oleh investigasi Warta, tetapi oleh teknisi radio paruh waktu yang sedang mencari sumber dengungan dan menemukan kaset nenek Guntur masih berputar di pemutar kaset tua itu, terhubung ke kabel yang mengarah ke pemancar utama. Detail ini, suara statis dan antena aneh itu, selalu ada di sana, petunjuk tersembunyi di depan mata (atau telinga).
+
+## Epilog Amis
+
+Guntur Gulpitak, sang Maestro Mika, dipecat keesokan harinya, bukan karena menyebabkan histeria massal, tetapi karena secara tidak sengaja menghapus rekaman jingle iklan pupuk kandang terbaru saat mencoba memutar ulang kaset neneknya. Dia kini memulai podcast sushi independen dari garasi rumahnya yang berantakan, berjudul "Bisikan Bawah Tanah Bonito," yang hanya didengarkan oleh tiga orang (termasuk ibunya).
+
+Bronto Samosir menghilang. Rumor mengatakan dia akhirnya berhasil memperbaiki pipa bocor di rumahnya dan menemukan portal ke dimensi lain di dalam saluran pembuangan, atau mungkin dia hanya pindah ke kota lain untuk memulai karir baru sebagai konsultan feng shui akuarium.
+
+Ibu Rumbai Asmara menelepon ke acara pengganti "Gema Samudera Rasa" (sebuah program tentang merajut penutup teko), melaporkan bahwa kucingnya, si Manis, sudah kembali normal setelah dia tidak sengaja menjatuhkan sepotong acar jahe (dari resep nenek Guntur yang bocor di koran lokal) ke dalam mangkuk makanannya. Dia sekarang yakin acar jahe adalah kunci kebahagiaan universal.
+
+Warta Wiguna menulis artikel panjang dan berbelit-belit tentang "Konspirasi Gelombang Otak Acar Jahe," yang membuatnya memenangkan penghargaan jurnalistik lokal kategori "Cerita Paling Tidak Mungkin Tapi Paling Gigih." Koran "Suara Knalpot Pagi" mendapat sedikit lonjakan sirkulasi selama seminggu.
+
+Kota Gerimis perlahan kembali normal, meskipun orang-orang kadang masih saling menyapa dengan anggukan kepala ala ikan atau secara refleks menata belanjaan mereka di kasir seperti bento box. Antena sumpit raksasa itu tidak pernah diperbaiki; potongan tuna fiberglassnya tetap tergeletak di tumpukan karung pupuk, menjadi tempat nongkrong favorit baru bagi kucing liar. Dan di udara Kota Gerimis, kadang-kadang, jika angin bertiup ke arah yang benar dari garasi Guntur, orang bersumpah masih bisa mendengar gema samar suara seseorang yang bersemangat menjelaskan perbedaan filosofis antara *ikura* dan *tobiko*, sebuah pengingat abadi akan masa ketika frekuensi amis pernah menggema begitu kuat.
+
+---
+**Illustration:** "An eccentric radio DJ, Guntur Gulpitak, with overly slicked-back hair resembling a black helmet, is broadcasting emotionally into a large microphone shaped like a salmon roe gunkan maki sushi roll inside a cluttered, slightly grimy radio studio. Sushi platters and soy sauce bottles are scattered amidst vintage radio equipment. Outside the studio window, the town square below shows people awkwardly dispersing from bizarre formations resembling a giant sushi platter; some dropped green umbrellas litter the ground like wasabi mounds. On the building's roof, a giant wooden chopstick antenna is visible, now missing its giant fiberglass tuna piece, which lies comically fallen onto some sacks nearby. The style is absurdist humor, detailed, slightly chaotic."

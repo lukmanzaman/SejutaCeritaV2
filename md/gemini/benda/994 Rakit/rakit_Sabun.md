@@ -1,0 +1,106 @@
+# Petualangan Higienis di Atas Bambu Apung
+
+## Ambisi Berbusa Seorang Kolektor
+
+Prambudi Gusman bukanlah tipe orang yang mudah terkesan oleh hal-hal remeh seperti matahari terbit, panorama samudera luas, atau bahkan kelangsungan hidupnya sendiri di atas sepetak kayu apung reyot. Yang benar-benar bisa membuat jantungnya berdebar kencang, pupil matanya melebar penuh gairah, dan hidungnya mengembang seperti balon udara mini adalah prospek menemukan sebatang sabun baru. Bukan sembarang sabun, tentu saja. Prambudi adalah seorang kolektor, seorang *connoisseur*, seorang misionaris kebersihan pribadi yang mendedikasikan hidupnya untuk Sabun, dengan 'S' besar.
+
+Obsesinya yang paling mutakhir, yang kini mendorongnya terapung di atas sesuatu yang dengan murah hati ia sebut "Kapal Pesiar Minimalis Higienis 'Buih Samudra'", adalah Sabun Legendaris Atlantis Pemutih Segalanya. Legenda yang ia rangkai sendiri dari brosur produk pembersih antik, mimpi demam setelah kebanyakan mencium aroma lavender, dan interpretasi sangat liberal terhadap coretan di dinding toilet umum sebuah terminal bus antarkota. Sabun ini, menurut keyakinan Prambudi yang tak tergoyahkan, tidak hanya mampu membersihkan kotoran fisik, tetapi juga noda moral, catatan kredit buruk, dan mungkin, jika digunakan dengan benar, kenangan memalukan saat mencoba memakai celana jins dari masa kuliah.
+
+'Buih Samudra' sendiri adalah sebuah mahakarya improvisasi yang meragukan. Dibangun dari tiga tong bekas acar lobak ukuran industri (yang aromanya masih samar-samar tercium saat angin bertiup dari arah yang salah), beberapa papan reklame pasta gigi merek 'Senyum Semringah' yang sudah pudar warnanya, dan diikat dengan tambang jemuran bekas serta harapan. Di tengah-tengah struktur goyah ini, Prambudi telah mendirikan semacam altar kecil untuk koleksi sabun portabelnya. Ada Sabun Zaitun Perawan dari Kreta (yang ia curigai keperawanannya), Sabun Susu Kambing Etawa Organik dari lereng Gunung Kidul (yang sedikit berbau prengus saat lembab), dan sebuah spesimen yang agak aneh, Sabun Cap Tapir Berkilau dengan aroma durian samar yang nyaris tak terdeteksi, hadiah dari bibi jauh yang selera humornya sama membingungkannya dengan komposisi kimia sabun tersebut. Prambudi menyimpannya lebih karena rasa penasaran daripada penghargaan estetika; tapir berkilau di sampulnya tampak memiliki sorot mata yang terlalu menghakimi untuk sebuah produk kebersihan. Benda kecil ini, yang tampak tak berarti di antara koleksi lainnya, tergeletak begitu saja di sudut kotak kayu lapuk.
+
+Dunia, bagi Prambudi, adalah kanvas raksasa yang menunggu untuk dibersihkan. Setiap riak air adalah potensi sumber mineral pembersih baru, setiap awan adalah gumpalan busa kosmik yang menunggu dipanen. Ia menatap cakrawala bukan dengan kekaguman seorang pelaut, melainkan dengan perhitungan seorang ahli kimia sabun. "Hmm," gumamnya sambil menjulurkan jari ke dalam air, lalu menjilatnya sekilas sebelum meludahkannya kembali dengan ekspresi jijik. "Terlalu basa. Kadar salinitasnya juga tidak cocok untuk saponifikasi yang optimal. Jelas bukan perairan yang diberkahi oleh Dewi Higiena." Narasi internalnya, yang berjalan hampir tanpa henti, selalu kembali pada satu tema: kebersihan, sabun, dan betapa kotornya alam semesta ini tanpa intervensi produk yang tepat.
+
+## Penumpang Tak Diundang dan Teori Gelembung
+
+Ketenangan kontemplatif Prambudi tentang kondisi higienis perairan antah berantah ini tiba-tiba terusik oleh dua elemen yang sama sekali tidak ia rencanakan, dan jelas-jelas melanggar standar kebersihan pribadinya. Yang pertama adalah Jelita Pongkeng, seorang wanita yang penampilannya di atas rakit sama janggalnya seperti flamingo di tengah rapat dewan direksi. Mengenakan gaun malam berbahan satin warna magenta, lengkap dengan stola bulu imitasi (yang kini agak lepek karena percikan air) dan kacamata hitam berbingkai permata palsu sebesar kepalan tangan bayi, Jelita lebih tampak seperti sedang menuju pesta amal yang salah alamat daripada ekspedisi survival. Ia berhasil meyakinkan dirinya sendiri (dan Prambudi, dalam momen kelemahan yang disebabkan oleh aroma sabun melati yang terlalu kuat) bahwa ekspedisi mencari Sabun Legendaris ini sebenarnya adalah misi rahasia untuk menjalin kontak pertama dengan peradaban bawah air berbasis silikon yang berkomunikasi melalui pola gelembung sabun.
+
+"Pram, lihat!" seru Jelita, menunjuk ke arah kumpulan buih yang tertinggal di belakang rakit. "Itu pasti kode! Lingkaran besar diikuti tiga kecil... mungkin mereka menawarkan diskon untuk teknologi propulsi gelembung?"
+
+Prambudi hanya mendesah. "Itu hanya surfaktan dari sabun cuci piring yang tumpah tadi pagi, Jelita. Dan tolong jangan terlalu dekat dengan koleksi saya dengan gaun itu, serat satinnya bisa mengkontaminasi pH."
+
+Penumpang tak diundang kedua, yang kehadirannya lebih merupakan hasil dari kesialan birokratis daripada ambisi antar-gelembung, adalah Pak Lurah Sembiring. Seorang pria paruh baya dengan kumis melintang yang selalu tampak khawatir dan kemeja safari yang sedikit terlalu ketat, Pak Lurah sedang melakukan kegiatan favoritnya – inspeksi mendadak batas wilayah Rukun Tetangga 07 – persis di tepi sungai ketika 'Buih Samudra', yang baru saja diluncurkan Prambudi, menyenggol tepian dan membawanya serta dalam arus yang tak terduga. Yang lebih tragis, Pak Lurah berhasil membawa serta aset terpentingnya: sebuah tas kulit imitasi berisi stempel kelurahan, bantalan tinta yang bocor, dan tumpukan formulir kosong untuk segala keperluan, mulai dari izin mendirikan bangunan hingga surat keterangan tidak mampu mengapung.
+
+"Menurut Prosedur Standar Operasional (SOP) Evakuasi Darurat Jalur Air Tidak Terencana nomor 17B ayat 3," ujar Pak Lurah dengan suara gemetar, mencoba memegang teguh martabat birokrasinya sambil berpegangan pada tong acar, "kita seharusnya segera membentuk Tim Koordinasi Tanggap Darurat Rakit Apung Sementara, atau TKTD RAS. Saya usulkan Saudara Prambudi sebagai Ketua Bidang Sanitasi dan Navigasi, Nona Jelita sebagai Humas dan Komunikasi Antar-Spesies..."
+
+"Antar-Gelembung, Pak Lurah," koreksi Jelita dengan sopan.
+
+"...dan saya sendiri akan bertindak sebagai Sekretaris merangkap Bendahara, sambil menunggu instruksi lebih lanjut dari kantor kecamatan... jika kita berhasil menemukan sinyal." Pak Lurah mengeluarkan sebuah formulir Pendaftaran Anggota TKTD RAS dan mencoba mencari permukaan datar untuk membubuhkan stempelnya, yang berakhir dengan cap basah bergambar garuda pancasila di atas permukaan air yang beriak.
+
+Dialog di atas 'Buih Samudra' menjadi simfoni absurditas. Prambudi mengeluhkan standar kebersihan global, Jelita menerjemahkan letupan gelembung sebagai pesan kosmik tentang harga deterjen, dan Pak Lurah Sembiring dengan gigih mencoba menerapkan tata kelola pemerintahan desa di tengah perairan yang bahkan tidak terdaftar di peta kelurahan manapun.
+
+## Protokol Kebersihan di Perairan Antah Berantah
+
+Hari-hari berlalu dalam rutinitas yang aneh. Prambudi menetapkan jadwal mandi wajib dua kali sehari menggunakan sistem penjatahan sabun yang rumit, yang melibatkan penimbangan sabun sebelum dan sesudah pakai untuk menghitung tingkat abrasi. Setiap pagi, ia akan melakukan "analisis kualitas air harian" dengan mencelupkan strip lakmus dan mencicipi setetes air (selalu diikuti dengan kumur antiseptik). "Hari ini cenderung asam," lapornya pada penumpang lain yang tidak terlalu peduli. "Mungkin ada pengaruh dari emisi pabrik acar di hulu, atau sekadar ikan pari yang sedang mengalami gangguan pencernaan."
+
+Jelita, di sisi lain, menghabiskan waktunya dengan meniup gelembung menggunakan sedotan dan sisa sabun cuci piring, mencoba mengirimkan pesan balasan kepada "Konfederasi Antar-Gelembung". Pesannya bervariasi dari pertanyaan tentang mode terbaru di galaksi Andromeda hingga permintaan resep rahasia agar gelembung tidak mudah pecah. Sesekali, ia akan menunjuk seekor ikan terbang yang melintas. "Lihat! Kurir antar-gelembung! Dia pasti membawa balasan!"
+
+Pak Lurah Sembiring, tak kenal lelah, mencoba menyusun "Tata Tertib Kehidupan Bersama di Atas Sarana Transportasi Air Non-Permanen 'Buih Samudra'". Pasal-pasalnya mencakup jam malam (meskipun tidak ada jam), larangan membuang sampah sembarangan (yang agak ironis mengingat mereka terapung di atas sampah daur ulang), dan kewajiban melaporkan setiap penampakan fauna air tak dikenal menggunakan Formulir Laporan Penampakan Fauna Air Mencurigakan (FLPFAM) rangkap empat. Ia bahkan mencoba mengadakan rapat evaluasi mingguan, lengkap dengan notulen yang ditulis di belakang brosur pasta gigi menggunakan pensil alis Jelita.
+
+Perairan tempat mereka terombang-ambing sama anehnya dengan penghuni rakit itu sendiri. Airnya terkadang beraroma samar bedak bayi, di lain waktu seperti air bekas cucian beras. Ikan-ikan memiliki sisik berwarna pelangi dan tampak berenang mengikuti pola geometris yang membingungkan. Pernah suatu sore, mereka melewati sebuah area di mana udara dipenuhi aroma pelembut pakaian varian "angin surga", dan ombak-ombak kecil meninggalkan residu licin seperti kondisioner di permukaan rakit. Prambudi, dalam narasinya yang semakin bias, menganggap semua ini sebagai pertanda. "Aroma bedak bayi ini," gumamnya sambil mencatat di buku jurnalnya yang tahan air, "jelas indikasi keberadaan mata air mineral purba yang kaya akan emolien alami. Kita semakin dekat dengan sumber Sabun Legendaris!" Padahal, kemungkinan besar itu hanya tumpahan dari kapal kargo pengangkut produk bayi yang karam beberapa kilometer di hulu.
+
+## Insiden Internasional Sabun Batangan
+
+Konflik pertama yang benar-benar menguji kohesi trio absurd ini, tentu saja, berpusat pada sabun. Persediaan mulai menipis. Bagi Jelita dan Pak Lurah, ini hanya ketidaknyamanan kecil. Bagi Prambudi, ini adalah krisis eksis... eh, krisis higienis tingkat tertinggi. Kepanikan mulai merayapinya. Pupil matanya bergerak liar, tangannya gemetar saat menimbang sisa Sabun Zaitun Perawan yang kini hanya seukuran kerikil.
+
+"Kita harus melakukan penghematan drastis!" umum Prambudi dalam rapat darurat yang ia adakan (Pak Lurah dengan sigap mencatat notulen). "Mandi hanya diperbolehkan setiap dua hari sekali. Penggunaan sabun dibatasi maksimal 0.5 gram per orang per sesi mandi! Pelanggaran akan dikenai sanksi pemotongan jatah air bersih!"
+
+Jelita memprotes. "Bagaimana aku bisa menjaga penampilanku untuk menyambut delegasi antar-gelembung jika aku tidak bisa keramas setiap hari? Mereka sangat peduli pada kebersihan rambut!"
+
+Pak Lurah mencoba menengahi. "Mungkin kita bisa mengajukan proposal bantuan logistik sabun darurat ke..." ia berhenti, menyadari ketiadaan alamat tujuan. "...ke pihak yang berwenang di perairan ini. Saya akan siapkan Formulir Permohonan Bantuan Logistik Mendesak."
+
+Situasi memanas ketika mereka secara tak terduga bertemu dengan rakit lain. Rakit ini tampak lebih primitif, terbuat dari lumpur kering yang diikat dengan akar-akaran, dan dihuni oleh sekelompok orang berpakaian kulit binatang yang tampak sangat... tidak higienis menurut standar Prambudi. Mereka adalah penganut aliran "Kembali ke Alam", yang percaya bahwa sabun adalah konspirasi industri untuk menjauhkan manusia dari mikroorganisme tanah yang bermanfaat.
+
+Pertemuan ini segera berubah menjadi konfrontasi filosofis. Prambudi, dengan sisa sabun terakhirnya yang berharga di tangan, berdebat sengit tentang manfaat surfaktan dan pH seimbang. Pemimpin kelompok lumpur, seorang pria berjanggut lebat yang memperkenalkan diri sebagai "Gumpalan Tanah", membalas dengan argumen tentang kekuatan penyembuhan bakteri kompos.
+
+"Sabunmu itu merusak lapisan minyak alami kulit!" seru Gumpalan Tanah. "Lumpur adalah pembersih sejati!"
+
+"Omong kosong!" balas Prambudi. "Lumpur itu penuh patogen! Kau tahu berapa indeks kuman per sentimeter persegi di lumpur sungai rata-rata?"
+
+Jelita, tentu saja, punya interpretasi sendiri. "Mereka pasti alien penyamar! Fase lumpur adalah bentuk kamuflase klasik di Sektor Gamma-7!" Ia mencoba berkomunikasi dengan mereka menggunakan bahasa gelembung yang lebih kompleks, yang hanya dibalas dengan tatapan bingung dan lemparan segumpal lumpur.
+
+Pak Lurah, melihat potensi konflik antar-komunitas terapung, dengan sigap mengeluarkan Formulir Penyelesaian Sengketa Antar-Rakit (FPSAR). "Mohon tenang, Bapak-bapak! Mari kita selesaikan ini secara musyawarah mufakat sesuai peraturan yang berlaku... atau peraturan yang akan segera saya buat!"
+
+Perdebatan sengit tentang keunggulan sabun versus lumpur ini menjadi fokus utama, mengalihkan perhatian semua orang dari riak-riak aneh yang mulai muncul di sekitar kedua rakit. Mereka terlalu sibuk mempertahankan prinsip kebersihan (atau kekotoran) masing-masing untuk menyadari bahaya yang sebenarnya tengah mendekat.
+
+## Ubur-Ubur Berbentuk Spons dan Aroma Durian Penyelamat
+
+Riak-riak itu semakin besar, membentuk pusaran kecil yang mengeluarkan suara seperti spons basah diperas. Dari kedalaman air yang beraroma bedak bayi, muncullah makhluk-makhluk yang membuat bulu kuduk Prambudi (yang selalu bersih sempurna) berdiri. Mereka tampak seperti ubur-ubur raksasa, namun tubuh transparan mereka memiliki tekstur dan pori-pori seperti spons mandi alami ukuran jumbo. Tentakel mereka bukan menyengat, melainkan menggosok dengan gerakan memutar yang aneh, seolah mencoba membersihkan lambung rakit. Mereka adalah Ubur-ubur Loofah, predator higienis yang tertarik pada aroma sabun.
+
+Kepanikan melanda 'Buih Samudra'. Ubur-ubur Loofah mulai 'menggosok' sisi rakit dengan antusiasme yang mengkhawatirkan, menyebabkan struktur reyot itu bergoyang hebat. Rakit lumpur di sebelah mereka juga diserang, namun tampaknya makhluk-makhluk ini lebih tertarik pada sisa-sisa aroma sabun di 'Buih Samudra'.
+
+"Mereka mencoba membersihkan kita sampai hancur!" jerit Prambudi, ngeri membayangkan prospek digosok hingga larut.
+
+Jelita, dalam momen keberanian (atau delusi) yang tiba-tiba, mencoba bernegosiasi. "Wahai entitas spons agung! Kami datang dengan damai! Apakah kalian bagian dari Konfederasi Antar-Gelembung Divisi Eksfoliasi?" Ia meniupkan serangkaian gelembung rumit ke arah ubur-ubur terbesar, yang hanya dibalas dengan gosokan tentakel yang lebih kuat.
+
+Pak Lurah, meskipun pucat pasi, tetap berpegang pada protokol. "Segera isi Formulir Laporan Serangan Fauna Air Agresif Tak Dikenal!" serunya sambil mencoba menjaga keseimbangan dan mencari formulir yang tepat di tasnya yang basah. "Kita perlu dokumentasi untuk klaim asuransi perjalanan dinas!"
+
+Di tengah kekacauan, mata Prambudi tertuju pada satu benda di altar sabunnya: Sabun Cap Tapir Berkilau. Sabun aneh dengan aroma durian samar yang selama ini ia abaikan. Dalam keputusasaan yang didorong oleh naluri mempertahankan koleksi sabunnya yang berharga (dan mungkin nyawanya sendiri), sebuah ide gila melintas. Mungkin... mungkin saja...
+
+Dengan tangan gemetar, ia meraih sabun tapir itu. Baunya, yang biasanya nyaris tak tercium, kini terasa lebih kuat di udara yang lembab dan penuh kepanikan. Tanpa pikir panjang, Prambudi melemparkan sabun itu sekuat tenaga ke arah ubur-ubur loofah terbesar yang sedang asyik menggosok salah satu tong acar.
+
+Efeknya instan dan tak terduga. Begitu Sabun Cap Tapir Berkilau menyentuh air di dekat ubur-ubur itu, makhluk tersebut seolah tersengat listrik. Ia menggeliat hebat, tubuh sponsnya berkerut jijik, dan dengan kecepatan yang mengejutkan, ia melesat pergi ke kedalaman, diikuti oleh seluruh kawanannya. Aroma durian samar, yang tampaknya sangat ofensif bagi indera penciuman ubur-ubur loofah, menyebar tipis di permukaan air. Rakit itu selamat. Sabun yang tampak tak berguna, hadiah dari bibi dengan selera humor aneh, ternyata menjadi penyelamat mereka.
+
+## Pendaratan yang Licin dan Birokrasi Pantai
+
+Setelah insiden ubur-ubur loofah, perjalanan 'Buih Samudra' menjadi relatif tenang, meskipun diwarnai perdebatan filosofis antara Prambudi (yang kini memandang Sabun Cap Tapir sebagai artefak suci) dan Jelita (yang yakin aroma durian adalah frekuensi sonik pengusir alien spons). Pak Lurah sibuk menyusun laporan insiden rangkap lima, lengkap dengan lampiran sketsa ubur-ubur loofah yang lebih mirip gumpalan kapas basah.
+
+Akhirnya, setelah berhari-hari terapung tanpa tujuan yang jelas (selain mencari Sabun Legendaris yang semakin terasa seperti mitos), 'Buih Samudra' terdampar di sebuah pantai. Bukan pantai biasa dengan pasir keemasan atau putih. Pantai ini tertutup oleh kerikil-kerikil halus berwarna pastel – merah muda, biru bayi, hijau mint – yang anehnya terasa sedikit licin saat diinjak, seolah dilapisi lapisan tipis... sabun?
+
+Mereka disambut oleh seorang pria berseragam khaki kaku yang identitasnya terpampang di lencana nama: "Petugas Registrasi Kedatangan Darurat Pantai Kerikil Wangi (Sektor 7G), Divisi Pengawasan Tepi Laut & Formulir Terkait – Barn... eh, maksud saya, Burhanuddin". Ia membawa clipboard yang lebih tebal dari kamus dan ekspresi wajah yang menunjukkan bahwa senyum terakhirnya terjadi sekitar era Pangea.
+
+"Selamat datang... atau lebih tepatnya, selamat terdampar di Pantai Kerikil Wangi," kata Burhanuddin datar. "Sesuai Peraturan Daerah Nomor 808/PKW/IX/2023 tentang Pendaratan Tidak Sah dan Prosedur Pendataan Warga Apung Sementara, Anda diwajibkan mengisi Formulir Kedatangan Darurat (F-KD), Formulir Identifikasi Sarana Apung (F-ISA), Formulir Deklarasi Barang Bawaan Higienis dan Non-Higienis (F-DBBHNH), dan Formulir Pernyataan Tidak Membawa Ubur-Ubur Loofah Ilegal (F-PTMULI). Masing-masing rangkap tujuh, bermaterai cukup."
+
+Pak Lurah Sembiring seketika merasa seperti menemukan surga birokrasi. Matanya berbinar. "Rangkap tujuh? Luar biasa! Di kelurahan kami maksimal hanya rangkap lima! Bolehkah saya melihat contoh formatnya? Apakah font-nya sudah sesuai standar ISO 9001:2015 tentang Tata Naskah Dinas Pesisir?" Keduanya langsung terlibat dalam diskusi mendalam tentang efisiensi formulir, sistem penomoran arsip, dan urgensi pembentukan sub-komite verifikasi cap stempel basah.
+
+Jelita, mengamati kerikil berwarna pastel dan petugas berseragam kaku, langsung menyimpulkan. "Ini pasti pos terdepan peradaban antar-gelembung! Kerikil ini adalah unit penyimpanan data mereka! Pak Petugas, di mana stasiun transmisi terdekat? Saya perlu mengirim laporan tentang insiden spons agresif!" Burhanuddin hanya menatapnya dengan tatapan kosong sebelum menyodorkan Formulir Permohonan Informasi Publik (F-PIP).
+
+Dan Prambudi? Ia berdiri di tepi pantai, memegang Sabun Cap Tapir Berkilau yang sudah sedikit penyok. Ia tidak menemukan Atlantis, tidak juga Sabun Legendaris Pemutih Segalanya. Tapi, ia memandang sabun tapir di tangannya dengan penuh hormat baru. "Mungkin," pikirnya, sementara indranya menangkap aroma samar mint dan lavender dari kerikil di bawah kakinya, "legenda itu bukan tentang menemukan sabun *baru*, tapi tentang memahami kekuatan sabun yang *sudah ada*." Ia mulai membayangkan sebuah museum sabun interaktif di pantai ini, dengan Sabun Cap Tapir sebagai pusat pamerannya. Atau mungkin toko sabun keliling menggunakan sisa-sisa 'Buih Samudra'. Ya, itu ide yang lebih higienis.
+
+## Catatan Kaki Higienis
+
+Nasib akhir ketiganya tetap mengapung dalam ketidakpastian seabsurd perjalanan mereka. Pak Lurah Sembiring dikabarkan terakhir terlihat sedang mengikuti pelatihan intensif tentang "Optimalisasi Penggunaan Stapler dalam Kondisi Kelembaban Tinggi" di kantor administrasi Pantai Kerikil Wangi, dan dirumorkan akan diangkat menjadi Kepala Seksi Pengarsipan Formulir Kedatangan Basah. Jelita Pongkeng mendirikan sebuah kelompok meditasi kecil di pantai, mencoba mengajarkan teknik komunikasi antar-gelembung kepada kepiting-kepiting hermit, dengan hasil yang bisa ditebak.
+
+Prambudi Gusman, sang narator kita yang tak bisa sepenuhnya dipercaya ini, akhirnya membuka kios kecil bernama "Buih Berkah Tapir" di sudut pantai, menjual sabun-sabun aneh yang ia temukan atau buat sendiri dari bahan-bahan lokal (seperti ekstrak kerikil wangi). Dalam jurnalnya, ia menulis catatan terakhir tentang petualangan itu: "Secara retrospektif, aku tidak sepenuhnya yakin makhluk itu benar-benar ubur-ubur loofah. Bisa jadi hanya halusinasi kolektif yang disebabkan oleh paparan berlebihan terhadap aroma acar lobak dan pasta gigi mint selama berhari-hari. Atau mungkin aku salah ambil sabun waktu itu? Sabun Susu Kambing Etawa juga punya potensi pengusir yang belum teruji... Ah, sudahlah. Yang penting, standar kebersihan di pantai ini cukup memuaskan." Dan dengan itu, ia mulai menggosok papan nama kiosnya hingga berkilau membutakan.
+
+---
+**Illustration:** "An absurd, rickety raft made of old pickle barrels and faded toothpaste billboards ('Senyum Semringah') floating on bizarrely calm, pastel-colored water. On the raft: a man obsessed with soap (Prambudi) frantically clutching a bar of soap with a shiny tapir logo, a glamorous woman in a tacky magenta satin dress (Jelita) blowing bubbles with a straw towards giant, sponge-textured jellyfish ('loofah jellyfish') attacking the raft, and a flustered bureaucrat (Pak Lurah) trying to stamp official forms on the water. The style should be whimsical, slightly chaotic, and reminiscent of humorous science fiction illustrations."

@@ -1,0 +1,70 @@
+# Tentang Kegagalan Spektakuler Rencana Teh Sore
+
+Akademi Kegelapan Absolut, atau yang lebih sering disingkat AkaKA oleh para penghuninya yang cenderung pragmatis (dan sedikit malas), adalah sebuah institusi pendidikan tinggi yang reputasinya jauh melampaui penampilannya. Dari luar, bangunannya memang menyerupai kastil drakula yang sedang mengalami krisis paruh baya: menara-menara runcing yang tampak lelah, jendela-jendela melengkung yang menganga seperti mulut ompong, dan parit kering yang kini lebih berfungsi sebagai tempat pembuangan akhir brosur seminar motivasi yang gagal. Namun, di balik fasad suram tersebut, tersembunyi sebuah realitas yang jauh lebih… biasa. Koridor-koridornya lebih mirip kantor kelurahan yang kekurangan dana, diterangi lampu neon yang berkedip-kedip dengan ritme yang mengganggu, dan dihiasi karpet berwarna beже tak tentu yang menyimpan peta noda misterius dari dekade-dekade sebelumnya.
+
+Di sinilah para calon supervillain masa depan ditempa. Bukan melalui siksaan epik atau ritual gelap yang melibatkan pengorbanan kambing (serikat pencinta hewan lokal sangat militan), melainkan melalui kurikulum yang anehnya berfokus pada aspek-aspek administratif dan domestik dari menjadi penjahat profesional. Mata pelajaran seperti "Manajemen Sarang Rahasia dan Peraturan Zonasi", "Etiket Gloating yang Efektif tapi Tidak Bertele-tele", dan "Dasar-dasar Akuntansi untuk Hasil Rampokan Skala Kecil" adalah menu harian. Kehidupan di AkaKA, ironisnya, berjalan dengan santai yang membosankan. Puncak drama mingguan biasanya berkisar pada siapa yang menghabiskan susu kedelai terakhir di kafetaria atau mengapa mesin fotokopi di perpustakaan selalu macet saat dibutuhkan untuk menyalin cetak biru senjata pemusnah massal (versi miniatur, tentu saja, untuk latihan).
+
+Klaudius Von Grumblesole, atau Klaud sebagaimana ia lebih suka dipanggil (karena Von Grumblesole terdengar seperti merek obat pencahar), adalah perwujudan sempurna dari semangat AkaKA yang santai ini. Ia bukanlah siswa yang jahat secara intrinsik; ia lebih ke arah apatis kronis dengan bakat alami untuk mengeluh secara puitis tentang segala hal, mulai dari kualitas udara di ruang kelas ("Seperti menghirup kaus kaki bekas pakai seekor troll gunung") hingga font yang digunakan dalam buku teks ("Serifnya terlalu agresif, membuat mataku ingin mengajukan gugatan hukum"). Ambisinya dalam hidup adalah lulus dengan nilai minimal yang diperlukan, menemukan pekerjaan paruh waktu sebagai antek rendahan di organisasi kriminal yang menawarkan tunjangan kesehatan gigi yang baik, dan kemudian pensiun dini untuk fokus pada hobinya: mengoleksi label instruksi pencucian dari berbagai negara.
+
+## Tugas yang Tidak Perlu dan Obsesi Stapler
+
+Hari itu dimulai seperti hari-hari biasa lainnya di AkaKA: dengan pengumuman melalui interkom sekolah yang suaranya serak seperti robot yang sedang flu berat, mengingatkan semua siswa tentang pentingnya memisahkan sampah organik dan anorganik di tempat sampah berlabel "Ancaman Ekologis Minor" dan "Bahan Berbahaya (Kertas Kusut)". Namun, bagi Klaud, pagi itu membawa beban baru dalam bentuk tugas dari Profesor Eugenia Bekicot, pengajar mata kuliah "Aplikasi Praktis Kemurungan Minor".
+
+Profesor Bekicot adalah wanita paruh baya dengan tatapan tajam yang bisa membuat susu segar langsung basi dalam radius lima meter. Ia terobsesi dengan efisiensi birokrasi dan kerapian yang nyaris patologis. Jubah mengajarnya selalu licin sempurna, disetrika dengan standar militer, dan ia dikenal mampu mendeteksi sebutir debu dari jarak dua puluh langkah. Peliharaannya adalah seekor siput lapis baja bernama Guntur, yang sering ia bawa ke kelas dan diletakkan di atas meja sebagai pengingat visual tentang "ketahanan dan kemajuan yang lambat namun pasti menuju tujuan jahat."
+
+Tugas terbaru dari Profesor Bekicot, yang diumumkan dengan nada datar yang menyiratkan bahwa ketidakpatuhan akan dihukum dengan tugas mengisi formulir rangkap tujuh belas, adalah: "Rancang dan (secara hipotetis, tentu saja, demi alasan hukum dan anggaran) laksanakan sebuah 'Gangguan Skala Lingkungan yang Sopan Namun Efektif'. Fokus pada dampak psikologis minimal pada korban, namun memaksimalkan gangguan pada rutinitas harian mereka. Kreativitas dihargai, pemborosan sumber daya akan dikenakan penalti nilai."
+
+Klaud mendengus. "Gangguan sopan? Apa selanjutnya? Merampok bank sambil mengucapkan 'permisi' dan 'terima kasih'?" gumamnya pada dirinya sendiri, sambil mencoret-coret gambar monster spaghetti di buku catatannya.
+
+Di sisi lain kelas, Melinda 'Mel' Senggol Maut praktis bergetar karena antusiasme. Mel adalah antitesis Klaud: ambisius, energik, dan selalu berusaha terlalu keras hingga seringkali menyebabkan bencana kecil yang tidak disengaja. Namanya, 'Senggol Maut', bukan karena kemampuan bertarungnya, melainkan karena kecenderungannya untuk secara tidak sengaja menyenggol benda-benda penting (seperti tuas "Jangan Ditarik Kecuali Kiamat Sudah Dekat" di laboratorium kimia) saat sedang bersemangat menjelaskan rencananya.
+
+"Aku punya ide brilian!" bisik Mel pada teman sebangkunya, seorang pemuda pendiam bernama Gorp yang spesialisasinya adalah menyamar menjadi perabot rumah tangga. "Aku akan melatih pasukan merpati pos untuk mengirimkan pesan-pesan yang sedikit mengganggu ke seluruh pejabat kota! Pesan seperti 'Kaos kakimu tidak cocok hari ini' atau 'Apakah kamu yakin sudah mematikan keran air?' Bayangkan kekacauan psikologisnya!"
+
+Klaud hanya memutar bola matanya. Merpati. Selalu saja ada yang melibatkan unggas dalam rencana-rencana ambisius ini. Ia memutuskan pendekatan yang lebih minimalis. Mungkin ia akan memindahkan keset selamat datang di depan pintu rumah seseorang beberapa senti ke kiri. Itu cukup sopan, cukup mengganggu, dan yang terpenting, membutuhkan usaha minimal.
+
+Sementara itu, Profesor Bekicot kembali ke mejanya, tatapannya menyapu kelas sebelum berhenti pada satu titik kosong di sudut mejanya. Alisnya berkerut. Stapler kesayangannya, sebuah model antik "Staplex Annihilator 3000" berwarna krom yang ia warisi dari kakek buyutnya (seorang akuntan pajak yang sangat ditakuti), telah hilang. Ini adalah pelanggaran keteraturan yang tidak bisa ditoleransi. Sebuah riak kecil kekacauan di lautan ketertibannya. Tanpa disadari siapa pun, hilangnya stapler ini akan menjadi pemicu rangkaian peristiwa yang jauh lebih absurd daripada rencana merpati Mel atau kemalasan Klaud.
+
+## Kekacauan Merpati dan Efek Domino Pot Bunga
+
+Beberapa hari kemudian, AkaKA berdengung dengan energi pra-penilaian yang aneh. Mel Senggol Maut tampak sibuk di halaman belakang sekolah, mencoba memberikan pengarahan terakhir kepada skuadron merpati posnya. Burung-burung itu tampak lebih tertarik pada remah-remah roti basi yang Mel gunakan sebagai umpan daripada instruksi rumit tentang rute pengiriman pesan dan teknik penghindaran radar burung camar.
+
+"Ingat, Merpati 007," kata Mel dengan serius pada seekor merpati yang tampak sangat bosan, "Targetmu adalah jendela kantor Walikota. Pesannya: 'Kopimu pagi ini terlihat agak mencurigakan.' Ini akan menanam benih keraguan!" Merpati itu hanya berkedip lambat, seolah mempertimbangkan eksistensi kopi itu sendiri.
+
+Di dalam gedung, Klaud sedang melaksanakan bagian "praktis" dari tugasnya. Ia telah memilih target: sebuah pot bunga berisi tanaman hias yang tampak murung di koridor dekat kantor administrasi. Rencananya sederhana: geser pot itu sepuluh sentimeter ke kanan. Ia melakukannya dengan satu dorongan setengah hati, lalu menguap dan kembali ke ruang rekreasi untuk melanjutkan tidurnya yang tertunda. Ia sama sekali tidak menyadari bahwa tindakannya yang sepele itu telah memicu serangkaian konsekuensi yang tak terduga.
+
+Pot bunga yang baru saja ia pindahkan kini menghalangi sebagian kecil dari salah satu ventilasi udara yang terkenal buruk di AkaKA. Sistem ventilasi sekolah adalah sebuah labirin pipa dan saluran yang dirancang oleh seseorang yang tampaknya percaya bahwa udara segar adalah konsep borjuis yang berlebihan. Akibatnya, udara di dalam gedung seringkali beredar dengan cara yang aneh dan tidak terduga. Pergeseran pot bunga Klaud menyebabkan aliran udara dari laboratorium botani (tempat siswa sedang mempraktikkan "Pemuliaan Tanaman Karnivora Rumahan yang Tidak Terlalu Agresif") dialihkan secara halus menuju kantor Profesor Bekicot.
+
+Sementara itu, di luar, rencana Mel mulai berantakan secara spektakuler. Merpati 007, alih-alih terbang ke balai kota, malah memutuskan untuk mengunjungi kantin sekolah, tampaknya tertarik oleh aroma misterius dari "Sup Kejutan Hari Ini". Merpati-merpati lain mengikuti, menyebabkan kepanikan kecil di antara siswa yang sedang mengantre makan siang. Dalam kekacauan itu, Mel, yang mencoba mengumpulkan kembali pasukannya, secara tidak sengaja menumpahkan sebotol besar selai kacang (bagian dari rencana cadangannya yang melibatkan "membuat gagang pintu lengket secara strategis"). Koridor utama kini dilapisi lapisan selai kacang yang licin dan lengket.
+
+Di tengah kekacauan selai kacang, Profesor Bekicot muncul, wajahnya lebih kaku dari biasanya. Ia sedang dalam misi mencari stapler kesayangannya. Saat itulah ia melihatnya. Di sudut koridor, terjebak dalam genangan selai kacang, seekor merpati panik mengepak-ngepakkan sayapnya. Dan diikatkan dengan kikuk ke salah satu kakinya, berkilauan samar di bawah cahaya neon, adalah Staplex Annihilator 3000 miliknya. Rupanya, Mel, dalam kepanikannya, menggunakan stapler itu sebagai pemberat darurat untuk salah satu pesan merpatinya.
+
+## Penilaian Tak Terduga dan Keajaiban Ventilasi
+
+Hari penilaian tiba. Suasana di kelas Profesor Bekicot tegang, meskipun ketegangan itu lebih disebabkan oleh bau samar klorin dari upaya pembersihan selai kacang semalam daripada antisipasi akademis. Mel Senggol Maut duduk dengan lesu, masih sedikit lengket, reputasinya sebagai dalang merpati kini hancur. Gorp, teman sebangkunya, menyamar sebagai tempat sampah kertas di sudut ruangan, mungkin untuk menghindari kontak mata.
+
+Profesor Bekicot berdiri di depan kelas, Staplex Annihilator 3000 kesayangannya kini kembali dengan selamat di mejanya, meskipun sedikit berbau merpati. "Baiklah, mari kita evaluasi hasil 'Gangguan Skala Lingkungan yang Sopan Namun Efektif'," katanya, nadanya kering seperti gurun Sahara saat musim kemarau.
+
+Ia membahas beberapa upaya siswa lain: ada yang mencoba mengganti semua pulpen biru di kantor pajak dengan pulpen merah ("Terlalu mencolok," komentar Profesor Bekicot), ada yang menyetel ulang semua jam microwave di satu blok apartemen menjadi satu menit lebih cepat ("Kurang dampak jangka panjang"). Kemudian, ia sampai pada Mel.
+
+"Melinda Senggol Maut," kata Profesor Bekicot, tatapannya sedingin es. "Rencana Anda melibatkan unggas, selai kacang, dan penyalahgunaan properti staf pengajar. Hasilnya adalah kekacauan, pemborosan sumber daya, dan koridor yang membutuhkan dekontaminasi profesional. Nilai: Gagal. Anda mendapat tugas tambahan membersihkan kandang Guntur selama sebulan." Mel hanya bisa menunduk pasrah.
+
+Lalu, Profesor Bekicot beralih ke Klaud, yang hampir tertidur di kursinya. "Klaudius Von Grumblesole. Laporan Anda hanya menyatakan: 'Memindahkan pot bunga sepuluh sentimeter ke kanan'. Sangat... minimalis."
+
+Klaud mengangkat bahu. "Saya fokus pada efisiensi, Profesor."
+
+Profesor Bekicot terdiam sejenak, tampak merenung. "Biasanya, saya akan menganggap ini sebagai kemalasan belaka," lanjutnya. "Namun, sebuah kebetulan yang menarik terjadi. Pemindahan pot bunga Anda, Tuan Grumblesole, secara tidak sengaja mengubah aliran udara dari sistem ventilasi kita yang terkenal tidak efisien."
+
+Kelas menjadi hening. Bahkan Gorp sedikit berdesir di dalam penyamarannya sebagai tempat sampah.
+
+"Aliran udara yang berubah itu," Profesor Bekicot menjelaskan, "mengarahkan aroma samar namun persisten dari spesimen *Nepenthes Grotesqua Minor* dari laboratorium botani langsung ke ruang rapat dewan pengawas sekolah. Akibatnya, rapat penting tentang pemotongan anggaran kantin – yang akan menghilangkan menu puding tapioka favorit saya – harus dibatalkan karena para anggota dewan mengeluh mual dan pusing."
+
+Ia menatap Klaud dengan ekspresi yang sulit diartikan. Mungkin sedikit kekaguman, mungkin juga hanya kebingungan. "Secara teknis, Anda telah menyebabkan gangguan yang signifikan pada rutinitas pejabat tinggi sekolah, dengan dampak psikologis minimal (selain mual ringan), dan menggunakan sumber daya yang nyaris nol. Ini adalah contoh efisiensi kejahatan tingkat rendah yang... mengejutkan."
+
+Ia mengambil pena. "Nilai Anda: Cukup. Anda lulus."
+
+Klaud mengerjap. Ia lulus? Karena memindahkan pot bunga? Dunia memang tempat yang aneh. Ia memutuskan untuk merayakannya dengan tidur siang ekstra panjang.
+
+Mel, sementara itu, mulai menghitung berapa banyak kotoran siput yang harus ia bersihkan selama sebulan. Kehidupan santai di Akademi Kegelapan Absolut terus berjalan, penuh dengan kekacauan kecil, birokrasi yang membosankan, dan kesadaran bahwa terkadang, tindakan paling malas pun bisa membawa hasil yang paling tak terduga, terutama jika sistem ventilasi sekolah dirancang oleh orang gila. Profesor Bekicot memandang staplernya, lalu ke arah Guntur yang merayap lambat di mejanya. Mungkin ia perlu menulis memo tentang standar keamanan stapler. Itu akan membutuhkan formulir baru.
+
+---
+**Illustration:** "A chaotic school hallway resembling a run-down government office. In the foreground, a frantic teenage girl (Mel) covered in peanut butter tries to catch several rebellious pigeons flying around erratically. One pigeon has a shiny chrome stapler awkwardly tied to its leg. In the background, a bored-looking teenage boy (Klaud) is yawning widely, leaning against a locker. A stern-looking middle-aged woman in a perfectly ironed dark robe (Professor Bekicot) is inspecting the recovered stapler with suspicion, ignoring the surrounding chaos. The lighting is dim, flickering fluorescent tubes."

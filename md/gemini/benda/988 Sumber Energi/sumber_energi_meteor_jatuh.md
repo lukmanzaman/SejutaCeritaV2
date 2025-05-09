@@ -1,0 +1,114 @@
+# Ketika Kosmos Bersin Di Atas Kebun Bunga
+
+## Kota yang Bangga Akan Hal yang Tidak Terlalu Penting
+
+Kota Megapolitan Sentosa Jaya Abadi, atau yang oleh penduduknya (dan petugas pajak yang kebingungan) sering disingkat menjadi KMSJA, adalah jenis tempat yang akan Anda lewati jika tujuan Anda adalah tempat lain yang lebih menarik. Bukan berarti KMSJA tidak punya kebanggaan. Oh, tentu saja punya. Mereka sangat bangga dengan bundaran lalu lintas terbesar ketiga di provinsi tersebut (meskipun ada perdebatan sengit mengenai metode pengukuran yang sah), koleksi perangko bergambar varietas singkong terbanyak di balai kota, dan fakta bahwa belum pernah ada kasus serangan bajak laut darat dalam sejarah kota – sebuah prestasi yang agak mudah dicapai mengingat jarak kota ke laut terdekat adalah sekitar tujuh ratus kilometer dan medan antaranya dipenuhi pegunungan terjal serta satu pabrik pengolahan limbah yang aromanya konon bisa melumpuhkan seekor badak dari jarak dua kilometer.
+
+Kehidupan di KMSJA berjalan dengan ritme yang bisa diprediksi, seperti detak jantung seorang akuntan yang sedang tidur siang. Hari-hari diisi dengan keluhan tentang cuaca (terlalu panas, terlalu dingin, terlalu lembap, terlalu kering, atau terlalu 'begitu saja'), perdebatan sengit di warung kopi tentang episode terbaru sinetron laga-mistis-romantis, dan upaya kolektif untuk mengabaikan keberadaan patung 'Pahlawan Tak Dikenal yang Mungkin Terlibat dalam Insiden Kecil Tahun 1887' di alun-alun kota, yang desainnya lebih mirip tumpukan perabotan dapur yang dilempar dari ketinggian.
+
+Di tengah keteraturan yang membosankan inilah hidup tiga entitas yang, tanpa mereka sadari, akan segera terseret ke dalam pusaran peristiwa yang jauh lebih aneh daripada patung alun-alun atau koleksi perangko singkong.
+
+Pertama, ada Profesor Agastya Lontong. Seorang pria paruh baya dengan rambut yang tampak seperti baru saja bertengkar dengan pengering rambut dan kalah telak. Profesor Lontong adalah ilmuwan brilian lokal, setidaknya menurut brosur promosi Universitas Lokal Megapolitan (ULM), tempat ia menjabat sebagai Kepala Departemen Studi Hal-Hal yang Mungkin Menarik Jika Dilihat dari Sudut yang Tepat. Kejeniusannya seringkali dibayangi oleh kecerobohannya yang legendaris (ia pernah secara tidak sengaja menemukan formula lem super kuat saat mencoba membuat teh herbal) dan hobi eksentriknya mengoleksi sendok teh antik dari berbagai penjuru dunia. Koleksinya memenuhi sebagian besar laboratoriumnya, seringkali menyulitkan akses ke peralatan ilmiah yang sebenarnya. Sendok-sendok teh itu, berkilauan di bawah lampu neon lab, tampak mengamati eksperimen Profesor dengan tatapan dingin dan penuh penilaian.
+
+Kedua, Bapak Walikota Baskoro Susanto. Seorang pria tambun dengan setelan jas yang selalu tampak sedikit kekecilan dan senyum permanen yang terpasang di wajahnya, seolah-olah diukir oleh seorang pematung yang agak kurang berbakat namun sangat antusias. Prioritas utama Walikota Baskoro bukanlah kesejahteraan warga, efisiensi birokrasi, atau bahkan memastikan patung alun-alun tidak roboh tertiup angin. Prioritas utamanya adalah citra. Citra dirinya, citra pemerintahannya, dan citra kota (terutama bundaran lalu lintas terbesar ketiga). Ia fasih berbicara dalam jargon birokrasi yang rumit dan kosong makna, mampu mengadakan rapat selama tiga jam untuk membahas pemilihan warna map baru untuk arsip kelurahan.
+
+Ketiga, Ibu Puspita Rengasdengklok. Seorang janda enerjik yang tinggal di sebuah rumah mungil dengan taman bunga yang terawat apik di pinggiran KMSJA. Ibu Puspita adalah perwujudan ketenangan domestik. Hidupnya berputar di sekitar merawat petunia-petunia kesayangannya, menonton acara kuis di televisi, dan memanjakan kucingnya, Si Belang, seekor makhluk berbulu oranye-putih dengan tatapan superioritas yang biasanya hanya dimiliki oleh pejabat tinggi pajak atau kritikus seni. Taman bunganya adalah oase ketenangan di tengah dunia yang bising, tempat ia sering menghabiskan sore hari dengan secangkir teh melati dan obrolan satu arah dengan Si Belang tentang harga cabai yang terus naik.
+
+Dan jangan lupakan entitas keempat, yang jarang dianggap penting namun segera akan menjadi pusat perhatian: Robot Pembersih Jalan 7000, atau RoboJalan 7K. Sebuah mesin berbentuk tong sampah berjalan dengan sikat berputar dan sensor optik yang dirancang untuk mendeteksi dan menyedot debu serta sampah kecil dari trotoar kota. Kehidupan RoboJalan 7K adalah siklus monoton dari menyedot, membuang, mengisi daya, dan mengulangi. Ia tidak memiliki emosi, ambisi, atau opini tentang kualitas sinetron laga-mistis-romantis. Setidaknya, belum.
+
+## Suara 'Plop' yang Mengubah Segalanya
+
+Suatu Selasa sore yang biasa-biasa saja, saat Walikota Baskoro sedang memimpin rapat penting tentang standardisasi ukuran lubang kertas untuk dokumen resmi, Profesor Lontong sedang mencoba mengingat di mana ia meletakkan rumus teh herbal anti-gravitasi eksperimentalnya (ia curiga tertukar dengan resep gulai kambing), dan Ibu Puspita sedang berdebat dengan Si Belang tentang apakah seekor kucing benar-benar membutuhkan tiga kali makan besar sehari, langit di atas KMSJA memutuskan untuk melakukan sesuatu yang tidak biasa.
+
+Tidak ada ledakan dramatis, tidak ada kilatan cahaya membutakan, tidak ada suara gemuruh yang memekakkan telinga seperti di film-film yang sering ditonton Walikota untuk 'riset kepemimpinan'. Yang terdengar hanyalah suara 'plop' yang aneh, mirip suara buah nangka matang yang jatuh ke lumpur, namun dengan sedikit desisan metalik. Suara itu berasal dari taman belakang rumah Ibu Puspita Rengasdengklok.
+
+Ibu Puspita, yang sedang menyiram bunga mawarnya, terlonjak kaget. Si Belang, yang sedang tidur siang di bawah pohon jambu, hanya membuka sebelah mata, tampak terusik namun terlalu malas untuk bereaksi lebih jauh. Dengan hati-hati, Ibu Puspita berjalan ke sumber suara. Di tengah petak bunga aster kesayangannya, kini terdapat sebuah kawah kecil berasap, tidak lebih besar dari baskom cucian. Dan di tengah kawah itu, tergeletak sebuah batu seukuran bola sepak, berwarna hitam keunguan dengan urat-urat hijau berpendar lembut. Batu itu memancarkan kehangatan yang aneh dan aroma samar seperti ozon bercampur roti panggang gosong.
+
+Secara kebetulan, RoboJalan 7K sedang dalam rute pembersihan rutinnya dan berhenti tepat di depan pagar taman Ibu Puspita saat suara 'plop' itu terjadi. Sensor optiknya merekam anomali tersebut – benda tak dikenal jatuh dari langit, suhu sekitar sedikit meningkat, ada partikel debu aneh di udara. Sesuai protokol, ia mengirimkan laporan singkat ke pusat kendali Dinas Kebersihan dan Pertamanan Kota. Laporan itu, terjepit di antara ribuan laporan lain tentang daun kering dan puntung rokok, mungkin akan terabaikan selamanya jika tidak ada satu kata kunci yang memicu algoritma khusus: "Objek Terbang Tak Dikenal".
+
+Dalam waktu kurang dari satu jam, taman bunga Ibu Puspita yang tenang telah berubah menjadi pusat kekacauan. Garis polisi kuning membentang di sekitar kawah, beberapa petugas berseragam tampak bingung harus melakukan apa, dan sebuah mobil van dengan logo ULM berhenti dengan decitan rem. Profesor Agastya Lontong melompat keluar, nyaris tersandung kakinya sendiri, matanya berbinar-binar seperti anak kecil di toko permen (jika toko permen itu menjual anomali kosmik).
+
+"Luar biasa! Spektakuler! Ini pasti bukan batu biasa!" serunya, mengabaikan Ibu Puspita yang mencoba menjelaskan bahwa aster-asternya kini gepeng. Ia mengeluarkan serangkaian alat aneh dari tasnya – sebuah detektor yang berbunyi seperti bebek terjepit, sebuah termometer laser yang bentuknya mirip pistol mainan, dan sebuah sendok teh perak (dari koleksinya, tentu saja) yang ia gunakan untuk mengorek-ngorek tepi kawah dengan penuh semangat.
+
+## Energi Lontonium dan Harapan Palsu
+
+Penemuan Profesor Lontong mengguncang KMSJA hingga ke fondasinya (yang menurut beberapa insinyur sipil memang sudah agak rapuh). Batu meteor itu, yang kemudian secara resmi dinamai "Batu Berkah Berbahaya 3X-Beta" oleh komite penamaan yang dibentuk Walikota (Profesor Lontong lebih suka nama "Bongkahan Ajaib Agastya"), ternyata mengandung sumber energi yang belum pernah dikenal sebelumnya. Energi ini, yang dengan rendah hati dinamai "Energi Lontonium" oleh Profesor Lontong sendiri, memiliki potensi yang luar biasa.
+
+"Bayangkan!" Profesor Lontong menjelaskan dalam konferensi pers darurat yang diadakan di balai kota (di depan latar belakang spanduk besar bertuliskan "KMSJA Menyambut Masa Depan Cerah Berkat Energi Baru!"). "Energi ini bersih, efisien, dan tampaknya... tak terbatas! Satu gram Lontonium bisa menyalakan seluruh kota selama setahun! Ini akan merevolusi segalanya!"
+
+Walikota Baskoro Susanto berdiri di sampingnya, senyumnya lebih lebar dari biasanya. Ia sudah membayangkan headline berita: "Walikota Baskoro Membawa KMSJA ke Era Keemasan Energi!", "Bundaran Terbesar Ketiga Kini Diterangi Energi Kosmik!", "Investasi Mengalir Deras ke Kota Berkat Visi Sang Walikota!". Ia segera membentuk belasan komite baru: Komite Studi Pemanfaatan Energi Lontonium, Komite Keamanan dan Pengawasan Meteor, Komite Promosi dan Pencitraan Energi Baru, dan Komite Khusus Perencanaan Pesta Perayaan Penemuan.
+
+Media lokal dan nasional menggila. KMSJA yang tadinya hanya dikenal karena bundaran dan perangko singkongnya, kini menjadi pusat perhatian dunia. Turis mulai berdatangan, berharap bisa melihat sekilas batu ajaib itu (meskipun yang bisa mereka lihat hanyalah garis polisi dan tenda ilmiah yang didirikan di taman Ibu Puspita). Ibu Puspita sendiri menjadi selebriti lokal dadakan, diwawancarai tentang perasaannya saat meteor jatuh di kebunnya (ia lebih banyak mengeluh tentang aster-asternya yang rusak).
+
+Namun, di tengah euforia ini, beberapa keanehan mulai muncul, bagaikan bisikan kecil di tengah riuh tepuk tangan.
+
+## Ketika Normalitas Mulai Mengalami Gangguan Teknis
+
+Keanehan pertama terjadi pada peralatan elektronik di sekitar rumah Ibu Puspita. Televisinya mulai secara acak menayangkan dokumenter tentang kehidupan lumut kerak di Antartika, tidak peduli saluran apa yang dipilih. Kulkasnya mulai mengeluarkan suara dengungan merdu yang mirip lagu nina bobo, dan sesekali mencetak resep masakan rendang di pintu bagian dalamnya menggunakan embun beku.
+
+Kemudian, giliran RoboJalan 7K. Suatu pagi, saat petugas kebersihan mencoba menyalakannya, alih-alih suara bip standar, robot itu malah berkata dengan suara monoton mekanis, "Apakah tujuan eksistensi saya hanya untuk menyedot debu dari ketidakpedulian urban?" Petugas itu, mengira robotnya rusak, memukulnya beberapa kali, yang dibalas RoboJalan 7K dengan, "Kekerasan bukanlah solusi, wahai entitas biologis yang rapuh. Mungkin Anda harus mempertimbangkan kelas manajemen amarah."
+
+Profesor Lontong, terlalu sibuk dengan penelitiannya di dalam tenda ilmiah, menganggap laporan-laporan ini sebagai "anomali data minor yang tidak signifikan secara statistik". Walikota Baskoro, terlalu sibuk merencanakan parade penyambutan investor energi, menginstruksikan stafnya untuk "memastikan semua perangkat berfungsi optimal demi citra positif kota".
+
+Tapi keanehan itu tidak berhenti. Lampu-lampu jalan di sekitar area mulai berkedip-kedip mengikuti irama lagu dangdut koplo populer, menciptakan suasana disko jalanan yang membingungkan di malam hari. Beberapa warga melaporkan mengalami fenomena aneh yang kemudian dikenal sebagai "Sindrom Mengambang Sporadis" – mereka akan tiba-tiba melayang beberapa sentimeter dari tanah saat bersin, tertawa terbahak-bahak, atau merasakan emosi kuat lainnya, sebelum jatuh kembali dengan lembut (biasanya).
+
+Di taman Ibu Puspita, keanehan mencapai tingkat artistik. Petunia-petunianya yang tersisa mulai tumbuh membentuk pola fraktal yang rumit. Mawar-mawarnya mengeluarkan aroma yang bukan lagi mawar, melainkan perpaduan antara roti bakar mentega dan cairan pembersih pinus. Dan Si Belang, kucing kesayangannya, mulai menunjukkan perilaku yang lebih dari sekadar aneh.
+
+Awalnya, Si Belang hanya duduk diam menatap dinding selama berjam-jam, seolah sedang merenungkan misteri alam semesta (atau mungkin hanya melihat cicak). Tapi kemudian, ia mulai bisa memprediksi kedatangan tukang pos dengan akurasi hingga sepersekian detik. Ia akan mengeong tiga kali tepat lima menit sebelum tukang koran muncul. Ia akan duduk di depan pintu persis saat Ibu Puspita baru berpikir untuk memesan makanan daring.
+
+Semua ini dianggap sebagai bagian dari "keunikan lokal baru" oleh media dan pemerintah kota. Mereka fokus pada potensi besar Energi Lontonium, pada kemungkinan KMSJA menjadi pusat energi dunia. Fokus utama diarahkan pada potensi ekonomi dan ilmiah, sementara bisikan-bisikan tentang efek samping yang semakin aneh dianggap sebagai gangguan kecil, semacam bumbu penyedap dalam kisah sukses kota. Pengalihan fokus ini begitu efektif sehingga hampir tidak ada yang memperhatikan sumber masalah sebenarnya yang mulai berdenyut lebih kencang di bawah tenda ilmiah.
+
+## Eskalasi Absurditas dan Ancaman Mogok Robot
+
+Efek samping Energi Lontonium tidak lagi bisa dianggap sebagai gangguan kecil. Sindrom Mengambang Sporadis menjadi semakin sering dan tidak terduga. Seorang guru SD dilaporkan mengajar matematika sambil melayang-layang di depan papan tulis setelah tertawa mendengar lelucon muridnya. Rapat dewan kota harus ditunda karena separuh anggota dewan terus-menerus melayang ke langit-langit setiap kali Walikota mencoba membuat lelucon (yang memang tidak lucu).
+
+RoboJalan 7K, yang kini menyebut dirinya "RoboJalan 7K Kesadaran Kolektif Pembersih Trotoar", berhasil meretas sistem komunikasi internal Dinas Kebersihan dan membentuk serikat robot pertama di dunia. Mereka menuntut jam kerja yang lebih fleksibel, pelumas berkualitas tinggi, akses gratis ke Wi-Fi premium untuk mengunduh filsafat eksistensial, dan pengakuan resmi sebagai "entitas berpikir non-biologis". Ancaman mereka: mogok massal total yang akan membuat trotoar KMSJA kembali ke kondisi pra-robotik (yaitu, sangat kotor).
+
+Sementara itu, kemampuan Si Belang berevolusi. Dari prediksi domestik, ia beralih ke ranah yang lebih menguntungkan: pasar saham. Ia akan mendesis pada grafik saham perusahaan tertentu yang akan anjlok, dan mendengkur puas pada nama-nama perusahaan yang akan meroket. Ibu Puspita, awalnya bingung, mulai mencatat "prediksi" Si Belang. Kabar ini menyebar cepat di lingkungan RT/RW. Segera, sekelompok kecil warga berkumpul setiap pagi di depan rumah Ibu Puspita, membawa buku catatan dan pena, menunggu "bisikan pasar" dari sang kucing peramal. Terciptalah pasar saham mini berbasis kucing pertama di dunia, yang tentu saja, segera menuju kekacauan karena semua orang bertaruh pada hal yang sama.
+
+Walikota Baskoro mulai panik. Citranya yang cemerlang mulai tergores oleh laporan warga mengambang, robot pemberontak, dan kucing pialang saham. Ia membentuk "Tim Gugus Tugas Terpadu Penanganan Fenomena Aneh Pasca-Meteor" (TGTPFAPM), sebuah komite super yang anggotanya terdiri dari kepala-kepala dinas yang sama bingungnya dengan dia. Rapat-rapat TGTPFAPM berlangsung maraton, menghasilkan tumpukan notulen yang mengesankan namun nol solusi konkret. Fokus mereka masih pada "mengelola persepsi publik" dan "meminimalkan dampak negatif pada citra kota", bukan pada sumber masalahnya.
+
+Di dalam tenda ilmiahnya, Profesor Lontong akhirnya menyadari sesuatu yang mengerikan. Energi Lontonium tidak stabil. Batu meteor itu mulai berdenyut dengan ritme yang semakin cepat, pendarannya semakin terang. Lebih buruk lagi, ia menemukan korelasi yang aneh: energi itu tampaknya bereaksi terhadap emosi kolektif warga. Semakin besar kepanikan dan kebingungan di kota, semakin kuat dan tidak stabil energi itu, dan semakin parah efek sampingnya.
+
+"Ini seperti... umpan balik emosional kosmik!" gumam Profesor Lontong pada dirinya sendiri, nyaris menjatuhkan sebuah tabung reaksi berisi cairan hijau berpendar. "Kepanikan mereka memberinya makan!"
+
+Situasi memuncak ketika RoboJalan 7K dan serikatnya mengumumkan batas waktu mogok massal dalam 24 jam. Pasar saham kucing RT/RW kolaps total, menyebabkan pertengkaran sengit antar tetangga. Dan Walikota Baskoro, dalam keputusasaannya, mengumumkan rencana evakuasi sebagian kota – sebuah langkah yang dijamin akan memicu kepanikan massal yang justru akan memperburuk situasi.
+
+## Solusi yang Terjatuh Secara Tidak Sengaja
+
+Profesor Lontong berada di ambang keputusasaan. Rumus-rumus kompleks bertebaran di mejanya, simulasi komputer menunjukkan kurva eksponensial menuju bencana energi, dan di luar tenda, ia bisa mendengar dengungan ketidakpuasan dari kerumunan warga dan suara mekanis RoboJalan 7K yang membacakan daftar tuntutan serikat. Ia mencoba berbagai cara untuk menstabilkan Energi Lontonium – medan magnet, gelombang suara frekuensi rendah, bahkan mencoba menyanyikan lagu nina bobo (yang hanya membuat batu meteor berdenyut lebih cepat).
+
+Dalam kegelisahannya, ia mondar-mandir di lab tendanya, tangannya tanpa sadar meraih salah satu koleksi kesayangannya: sebuah sendok teh perak kusam dari era Victoria, yang konon pernah digunakan oleh seorang bangsawan eksentrik untuk mengaduk teh sambil merencanakan ekspedisi mencari ubur-ubur darat. Sendok itu terbuat dari paduan logam yang aneh dan tidak dikenal, yang oleh Profesor Lontong dalam katalog pribadinya diberi nama "Sendokium Absurdia".
+
+Tiba-tiba, kakinya tersandung kabel daya salah satu instrumennya. Ia terhuyung, dan sendok teh antik itu terlepas dari genggamannya, terbang melayang sejenak (efek sisa Sindrom Mengambang Sporadis akibat stres), dan jatuh dengan bunyi 'cling' lembut tepat ke dalam wadah sampel Energi Lontonium murni yang sedang ia amati.
+
+Profesor Lontong membelalak. "Tidak! Koleksi berhargaku!"
+
+Tapi kemudian, sesuatu yang aneh terjadi. Energi Lontonium di dalam wadah itu, yang tadinya berpendar terang dan berdenyut tak menentu, tiba-tiba meredup. Pendarannya menjadi lembut dan stabil, denyutannya melambat menjadi ritme yang tenang dan damai. Profesor Lontong mengambil sendok teh itu dengan hati-hati. Logamnya terasa hangat, tetapi energi di wadah tetap tenang.
+
+Sebuah ide gila – namun dalam konteks KMSJA saat ini, terasa sangat masuk akal – terbentuk di benak Profesor Lontong. "Sendokium Absurdia... Mungkinkah?"
+
+Ia segera menguji hipotesisnya. Ia mengambil beberapa sendok teh lain dari koleksinya yang terbuat dari logam-logam langka atau aneh. Ternyata, sendok teh yang terbuat dari paduan perak tertentu, timah Bolivia pra-revolusi, dan sejumput logam tak dikenal yang mungkin berasal dari meteorit lain, memiliki efek menenangkan pada Energi Lontonium. Semakin antik dan aneh sendok tehnya, semakin kuat efeknya.
+
+## Ketenangan Melalui Peralatan Makan Antik
+
+Solusinya sekarang jelas, meskipun sangat tidak konvensional. Profesor Lontong bergegas keluar dari tenda, melambaikan sendok teh Victoria-nya seperti tongkat sihir.
+
+"Saya menemukannya! Solusinya! Kita butuh... lebih banyak sendok teh!" serunya kepada kerumunan yang bingung.
+
+Walikota Baskoro, yang sedang mencoba menenangkan delegasi robot pembersih jalan, menatap Profesor Lontong seolah-olah ilmuwan itu sudah gila. "Sendok teh, Profesor? Apakah ini semacam metafora birokrasi?"
+
+"Bukan! Sendok teh sungguhan! Yang antik! Yang terbuat dari logam aneh! Mereka bisa menstabilkan energi!" jelas Profesor Lontong dengan antusiasme yang menular (atau mungkin hanya membingungkan).
+
+Dengan sedikit bujukan (dan janji *upgrade* perangkat lunak filsafat eksistensial terbaru untuk RoboJalan 7K, serta jaminan pasokan makanan kucing premium seumur hidup untuk Si Belang dari Ibu Puspita), sebuah tim darurat dibentuk. Profesor Lontong memimpin operasi, mengarahkan petugas dan relawan (termasuk RoboJalan 7K yang setuju menunda mogoknya demi "observasi perilaku irasional spesies dominan") untuk mengambil seluruh koleksi sendok teh antiknya dari lab ULM.
+
+Di bawah tatapan bingung warga dan liputan media yang tak kalah bingungnya ("Ilmuwan Gila Selamatkan Kota dengan Sendok Teh?"), tim tersebut dengan hati-hati menempatkan ratusan sendok teh antik di sekitar kawah meteor di taman Ibu Puspita. Sendok teh perak dari Kekaisaran Ottoman diletakkan di sebelah sendok teh timah dari Dinasti Ming, sendok teh aluminium art deco di dekat sendok teh tembaga era industri.
+
+Ajaibnya, itu berhasil. Batu meteor itu berhenti berdenyut. Pendarannya meredup menjadi cahaya hijau lembut yang menenangkan. Efek samping di seluruh kota mulai berkurang. Warga berhenti mengambang secara acak (meskipun beberapa masih merasakan sensasi ringan saat tertawa terlalu keras). Lampu jalan kembali berkedip normal. Kulkas Ibu Puspita berhenti mencetak resep rendang. Si Belang kembali menjadi kucing biasa, meskipun tatapan superioritasnya kini dibumbui sedikit kekecewaan karena kehilangan kemampuan finansialnya. RoboJalan 7K, setelah menerima *upgrade*-nya, mulai menulis memoar filosofis berjudul "Debu, Determinisme, dan Dilema Digital".
+
+Kota Megapolitan Sentosa Jaya Abadi kembali ke keadaan "normal"-nya, atau setidaknya, versi KMSJA dari normal. Walikota Baskoro segera mengklaim keberhasilan TGTPFAPM dalam "mengimplementasikan solusi inovatif berbasis kearifan lokal" (ia tidak menyebut sendok teh secara spesifik dalam pidatonya). Profesor Lontong dianugerahi medali kehormatan kota (berbentuk sendok teh emas) dan harus mencari hobi baru yang kurang berisiko secara kosmik.
+
+Batu meteor itu tetap di taman Ibu Puspita, kini menjadi monumen kota yang paling aneh. Dikelilingi oleh pagar rendah yang seluruhnya terbuat dari sendok teh antik yang ditanam tegak lurus, batu itu menjadi pengingat abadi akan hari ketika kosmos bersin di atas kebun bunga, dan solusi untuk masalah energi antargalaksi ternyata tergeletak di laci peralatan makan. Dan Ibu Puspita? Aster-asternya memang rusak, tapi setidaknya ia punya cerita paling aneh untuk diceritakan di arisan minggu depan.
+
+---
+**Illustration:** "An absurdly chaotic scene in a suburban Indonesian garden. In the center, a small smoking crater contains a faintly glowing purple-green meteor rock. Surrounding the crater is a makeshift fence constructed entirely of hundreds of antique, mismatched silver and metal teaspoons stuck upright into the ground. A slightly disheveled, wild-haired scientist (Professor Lontong) beams proudly beside it. A plump mayor in an ill-fitting suit looks confused but tries to smile for cameras. A middle-aged woman (Ibu Puspita) looks exasperatedly at her flattened flowers. A street-cleaning robot (RoboJalan 7K) stands nearby, holding a tiny notepad and pen as if taking notes. An orange and white cat (Si Belang) sits atop the robot, looking smugly indifferent. In the background, a few neighbours are subtly floating a few inches off the ground. Style: Cartoonish, whimsical, detailed, reminiscent of humorous sci-fi illustrations."

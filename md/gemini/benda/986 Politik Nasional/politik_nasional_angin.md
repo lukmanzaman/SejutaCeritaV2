@@ -1,0 +1,118 @@
+# Hembusan Nasib di Gedung Dewan Perwakilan Angin
+
+Anginopolis adalah kota yang dibangun di atas kesalahpahaman mendasar tentang aerodinamika dan optimisme berlebihan. Para pendirinya, sekelompok visioner yang mungkin lebih banyak menghabiskan waktu membaca pamflet motivasi daripada buku fisika, memutuskan bahwa lokasi terbaik untuk ibu kota baru adalah di puncak Ngarai Melolong, sebuah formasi geologis yang terkenal karena satu hal: angin. Bukan sekadar angin sepoi-sepoi basa-basi, tapi angin sungguhan, angin yang punya opini, angin yang tampaknya memiliki jadwal pribadi yang tidak pernah sinkron dengan jadwal siapa pun, terutama jadwal politik nasional.
+
+Dan kini, Anginopolis berada di tengah krisis yang, sejujurnya, sudah bisa diprediksi sejak batu pertama diletakkan: krisis angin. Bukan krisis kekurangan angin, oh tidak, angin selalu berlimpah ruah seperti janji kampanye. Ini adalah krisis *kualitas* angin. Angin Besar Misterius, demikian media menjulukinya dengan kreativitas yang hanya bisa ditandingi oleh produsen nama cat tembok, telah melanda kota selama berbulan-bulan. Angin ini tidak seperti angin biasa yang sekadar menerbangkan topi atau membuat rok tersingkap pada momen yang paling tidak tepat. Angin Besar Misterius memiliki agenda. Ia meniup dokumen rahasia keluar jendela rapat kabinet, memutarbalikkan arah bendera partai saat upacara penting, dan pernah, dalam sebuah insiden yang sangat disesalkan, menerbangkan wig Ketua Mahkamah Konstitusi tepat ke dalam mangkuk sup Perdana Menteri saat jamuan makan malam kenegaraan.
+
+Narator kita dalam kisah penuh hembusan ini, jika boleh saya memperkenalkan diri, adalah Guntur Kilat. Ya, nama yang bombastis, pemberian orang tua yang jelas punya harapan besar atau selera humor yang aneh. Saya adalah jurnalis politik junior di Harian Angin Ribut, media terkemuka yang oplahnya naik turun seiring kecepatan angin. Tugas saya? Meliput Kementerian Urusan Angin dan Cuaca Tak Menentu, sebuah lembaga yang keberadaannya saja sudah merupakan bukti keputusasaan birokrasi. Dan tokoh sentral dalam liputan saya, mau tak mau, adalah sang menteri sendiri: Bapak Purnomo Gelombang.
+
+## Sang Menteri dan Perangko Lempapnya
+
+Bapak Purnomo Gelombang adalah definisi berjalan dari kata 'pasrah'. Rambutnya yang mulai menipis tampak selalu berantakan, seolah baru saja lolos dari pertarungan sengit dengan pengering rambut yang bermusuhan. Jasnya sedikit kedodoran, dasinya miring, dan ekspresi wajahnya permanen seperti orang yang baru saja diberitahu bahwa persediaan kopi di kantor habis untuk selamanya. Sebelum terjun ke dunia politik angin yang bergejolak, beliau adalah seorang filatelis yang disegani, kurator di Museum Perangko Nasional yang damai dan jarang berangin. Penunjukannya sebagai Menteri Angin lebih karena misinterpretasi CV-nya (seseorang mengira 'ahli dalam perekat langka' berarti dia bisa 'merekatkan' angin) daripada kualifikasi sebenarnya.
+
+Kantor Bapak Purnomo adalah sebuah oasis kekacauan di tengah badai birokrasi. Tumpukan dokumen bersaing memperebutkan ruang dengan katalog perangko dari seluruh dunia, beberapa di antaranya tampak sedikit lembap karena rembesan misterius di langit-langit. Satu-satunya benda yang tampak rapi adalah sebuah etalase kaca berisi koleksi perangko bertema 'Bencana Alam yang Diabadikan Secara Keliru'. Dan di sudut mejanya, teronggok sebuah artefak aneh: kipas angin meja antik dari logam kusam, dengan baling-baling yang tampak macet dan lapisan debu tebal. Yang paling mencolok adalah sebuah tombol kecil berwarna ungu pudar di bagian dasarnya, terpisah dari tombol kecepatan biasa yang sudah hilang entah ke mana ditiup angin. Benda itu tampak sama sekali tidak berguna, peninggalan era kakek buyutnya yang mungkin lebih mengerti mesin daripada politik. Saya pernah bertanya tentang kipas itu sekali, dan Pak Purnomo hanya bergumam, "Oh, itu? Kenang-kenangan. Lebih bisa diandalkan daripada ramalan cuaca." Komentar yang, menurut saya saat itu, menunjukkan betapa tidak seriusnya beliau menangani jabatannya. Betapa naifnya saya.
+
+Pagi itu, Angin Besar Misterius kembali beraksi. Kali ini targetnya adalah pidato kenegaraan tahunan Presiden Proklamator Ke-VII. Tepat saat beliau mencapai bagian paling patriotik tentang "semangat persatuan yang tak tergoyahkan", hembusan dahsyat menyapu podium, menerbangkan naskah pidato lembar demi lembar ke kerumunan wartawan, dan menggantinya dengan brosur diskon toko furnitur terdekat yang kebetulan melayang lewat. Kekacauan pun terjadi. Presiden, seorang pria bertubuh gempal dengan kumis melintang yang impresif, tampak kehilangan kata-kata, sesuatu yang jarang terjadi.
+
+Telepon di meja Bapak Purnomo berdering nyaring, memecah keheningan kantor yang hanya diisi suara desau angin di luar jendela dan gemerisik halaman katalog perangko. Dari seberang telepon, terdengar suara serak penuh amarah yang hanya bisa dimiliki oleh ajudan presiden yang baru saja menyaksikan atasannya dipermalukan oleh selebaran sofa tiga dudukan.
+
+"Purnomo! Presiden murka! Angin itu sudah keterlaluan! Lakukan sesuatu!" bentak suara itu.
+
+Bapak Purnomo menghela napas panjang, suara yang terdengar seperti ban kempes yang menyerah pada nasib. "Baik, Pak Ajudan. 'Sesuatu'. Akan saya masukkan dalam daftar prioritas. Mungkin setelah saya selesai menyortir seri perangko Vatikan edisi Paskah 1978 ini." Tentu saja, bagian terakhir itu hanya diucapkannya dalam hati. "Segera, Pak. Kami akan segera rapat koordinasi," jawabnya dengan nada datar.
+
+## Rapat Koordinasi Para Eksentrik
+
+Rapat koordinasi darurat diadakan di Ruang Badai, sebuah ruangan tanpa jendela di lantai basement gedung kementerian, konon dirancang untuk tahan dari hembusan terkuat sekalipun (meskipun AC-nya seringkali menciptakan angin internalnya sendiri yang tak kalah mengganggu). Hadir dalam rapat itu, selain Bapak Purnomo yang tampak lebih tertarik pada noda kopi di taplak meja, adalah dua tokoh kunci lainnya dalam perang melawan angin ini.
+
+Yang pertama adalah Dr. Aurora Semilir, Kepala Badan Meteorologi, Klimatologi, dan Geofisika Angin Partikelir (BMKGAP). Dr. Aurora adalah seorang wanita dengan rambut putih acak-acakan yang diikat model sanggul tidak simetris, kacamata tebal melorot di hidungnya, dan selalu membawa seruling bambu raksasa yang diklaimnya sebagai 'alat komunikasi inter-aerologis'. Teorinya tentang Angin Besar Misterius melibatkan medan energi kuantum, lempeng tektonik yang sedang emosional, dan kemungkinan adanya 'kesadaran kolektif angin' yang sedang protes karena kurangnya festival layang-layang berkualitas. Bagi saya, sebagai jurnalis yang haus akan berita sensasional, Dr. Aurora adalah sumber kutipan emas. Setiap kalimatnya adalah potensi *headline*.
+
+Yang kedua adalah Jenderal Badai Laut, Panglima Angkatan Bersenjata Udara Divisi Pengendalian Angin (ABU-DPA). Berlawanan dengan Dr. Aurora yang etereal dan teoritis, Jenderal Badai adalah perwujudan testosteron militeristik. Seragamnya kaku, sepatunya mengkilat, dan tatapan matanya setajam ujung bayonet. Baginya, angin adalah musuh yang harus ditaklukkan, didisiplinkan, dan jika perlu, ditembak jatuh dari langit. Solusinya selalu melibatkan teknologi berat: meriam sonik, jaring serat karbon raksasa, atau usulan terbarunya, 'Mesin Penyedot Angin Skala Kota' (yang prototipenya pernah secara tidak sengaja menyedot seluruh pasokan puding mangga dari kafetaria parlemen).
+
+"Situasi ini tidak bisa ditolerir lagi!" gelegar Jenderal Badai, menggebrak meja hingga gelas air Bapak Purnomo bergetar. "Angin ini telah mengganggu stabilitas nasional! Ini adalah tindakan subversif! Saya usulkan kita kerahkan Skuadron Jet Penangkal Angin dan lakukan operasi 'Senyap Hembusan'!"
+
+Dr. Aurora mendengus pelan, membetulkan letak kacamatanya. "Pendekatan kekerasan tidak akan berhasil, Jenderal. Anda tidak bisa mengebom sesuatu yang tidak kasat mata dan selalu berpindah tempat. Angin ini bukan musuh, ia hanya... disalahpahami. Saya yakin, jika kita bisa membuka dialog menggunakan frekuensi harmonik yang tepat melalui Seruling Langit saya..."
+
+"Dialog? Dengan angin?" Jenderal Badai menatap Dr. Aurora seolah baru saja mengusulkan negosiasi damai dengan badai petir. "Yang benar saja, Doktor! Kita butuh tindakan nyata, bukan konser bambu!"
+
+Bapak Purnomo, yang sedari tadi tampak asyik mengamati pola serat kayu di meja, tiba-tiba mengangkat kepala. "Mungkin," ujarnya pelan, "kita bisa coba... bertanya baik-baik pada anginnya?"
+
+Keheningan canggung menyelimuti ruangan. Jenderal Badai dan Dr. Aurora menatap sang menteri dengan ekspresi campuran antara tidak percaya dan kasihan. Saya sendiri, Guntur Kilat, mencatat dalam buku notes saya: "Menteri Purnomo usulkan diplomasi angin, tunjukkan kepemimpinan visioner." Ya, mungkin saya sedikit bias saat itu. Saya masih muda dan penuh harapan pada sistem.
+
+"Begini saja," lanjut Pak Purnomo, merasakan tatapan kedua bawahannya. "Dr. Aurora, silakan lanjutkan penelitian Anda tentang 'komunikasi angin'. Jenderal, siapkan proposal detail untuk 'Senyap Hembusan', tapi *jangan* lakukan apa-apa dulu sebelum ada perintah. Sementara itu, saya akan... melakukan observasi lapangan."
+
+'Observasi lapangan' ala Bapak Purnomo biasanya berarti beliau akan duduk di taman kota terdekat dengan payung terbaliknya, mengamati orang-orang yang berjuang melawan angin sambil diam-diam membandingkan perangko di sakunya. Tapi kali ini, entah kenapa, ada nada berbeda dalam suaranya. Mungkin keputusasaan, mungkin juga secercah ide gila yang hanya bisa muncul dari pikiran seorang filatelis yang dipaksa mengurus cuaca.
+
+## Observasi Lapangan dan Seruling Bambu Raksasa
+
+Beberapa hari berikutnya, Anginopolis menjadi laboratorium raksasa bagi teori-teori aneh. Dr. Aurora, dengan dana riset darurat yang entah bagaimana berhasil disetujui (kemungkinan karena formulirnya tertiup ke tumpukan 'Setuju' oleh angin), mendirikan stasiun pemantauan di atap gedung BMKGAP. Stasiun itu terdiri dari berbagai antena parabola yang dimodifikasi, penangkal petir yang dibengkokkan menyerupai garpu tala, dan tentu saja, Seruling Langit raksasanya yang membutuhkan tiga asisten untuk memegangnya. Setiap sore, saat angin biasanya paling kencang, Dr. Aurora akan berdiri di atap, meniupkan nada-nada melankolis yang lebih mirip suara paus terdampar daripada upaya komunikasi antar-spesies. Hasilnya? Burung-burung camar tampak bingung, beberapa antena TV tetangga mulai menangkap siaran opera berbahasa Swedia, tapi Angin Besar Misterius tetap bertiup sesuka hatinya.
+
+Sementara itu, Jenderal Badai Laut menggelar latihan kesiapan di lapangan udara pinggir kota. Demonstrasi 'Jaring Angin Anti-Politik Mk. III', sebuah jaring raksasa yang terbuat dari campuran sutra laba-laba rekayasa genetika dan kabel fiber optik, berakhir dengan bencana kecil ketika jaring itu malah menangkap sebuah pesawat latih Cessna yang sedang melintas dan sebuah truk es krim yang kebetulan parkir terlalu dekat. Pilot dan penjual es krim selamat, tapi reputasi ABU-DPA semakin tercoreng. Saya meliput kedua peristiwa ini dengan antusiasme yang sama, mencoba mencari sudut pandang heroik dalam setiap kegagalan. Artikel saya berjudul "Dr. Aurora Membuka Tabir Komunikasi Angin" dan "Jenderal Badai Uji Coba Teknologi Pertahanan Udara Mutakhir". Mungkin sedikit melebih-lebihkan.
+
+Dan Bapak Purnomo? Beliau benar-benar melakukan 'observasi lapangan'. Namun, bukan di taman kota. Saya, dengan insting jurnalisme investigatif (atau lebih tepatnya, rasa penasaran akut), berhasil membuntutinya. Beliau tidak pergi ke pusat keramaian atau lokasi-lokasi yang sering dilanda Angin Besar Misterius. Sebaliknya, beliau mengunjungi toko-toko barang antik, pasar loak, dan perpustakaan tua. Beliau tidak bertanya tentang angin, tapi tentang sejarah Anginopolis, tentang teknologi-teknologi lama, dan terutama, tentang kakek buyutnya, seorang insinyur eksentrik bernama Profesor Anggara Bayu, yang konon menghilang secara misterius puluhan tahun lalu setelah mengklaim menemukan cara 'menyetel' cuaca.
+
+Di sebuah toko buku bekas yang pengap dan berdebu, saya melihat Pak Purnomo menemukan sebuah buku catatan tua bersampul kulit yang tampak usang. Wajahnya yang biasanya datar menunjukkan sedikit percikan minat. Beliau membayar buku itu dengan beberapa lembar uang lusuh dan segera pergi, menyembunyikan buku itu di balik jasnya seolah itu adalah dokumen negara paling rahasia. Tentu saja, saya mencatat ini sebagai "Menteri Purnomo lakukan riset mendalam terkait akar historis fenomena angin".
+
+Dan kipas angin antik di kantornya? Benda itu masih di sana, teronggok diam, mengumpulkan debu. Sesekali, sekretaris Pak Purnomo, seorang wanita paruh baya bernama Ibu Larasati Bayu (yang secara mencurigakan memiliki nama belakang sama dengan Profesor Anggara), akan mengelap debunya dengan setengah hati. Saya masih menganggapnya sebagai rongsokan tak berarti. Sebuah detail kecil yang tidak penting dalam drama besar politik angin ini.
+
+## Insiden Kertas Suara dan Tombol Ungu
+
+Pemilihan umum tinggal beberapa minggu lagi. Ketegangan politik di Anginopolis sudah mencapai tingkat yang membuat barometer para pengamat politik nyaris pecah. Pemerintah memutuskan untuk mengadakan simulasi pemungutan suara skala penuh di Lapangan Merdeka Angin, lengkap dengan bilik suara tiruan, kotak suara transparan (agar angin tidak bisa dituduh curang dari dalam), dan ribuan kertas suara contoh. Tujuannya adalah untuk menguji ketahanan sistem pemilu terhadap potensi gangguan Angin Besar Misterius.
+
+Hasilnya? Bisa ditebak. Tepat ketika proses simulasi dimulai, hembusan angin dahsyat yang bahkan lebih kuat dari biasanya melanda lapangan. Bilik-bilik suara terlempar seperti mainan, kotak-kotak suara bergulingan tak tentu arah, dan ribuan kertas suara contoh beterbangan ke langit, menciptakan badai kertas putih yang membingungkan. Beberapa kertas suara mendarat di kantor kedutaan negara tetangga, memicu insiden diplomatik kecil. Yang lain tersangkut di baling-baling helikopter berita. Kekacauan total. Media menyebutnya "Pilkada Terbang".
+
+Berita tentang simulasi yang gagal sampai ke telinga Presiden dalam hitungan menit. Kali ini, bukan ajudan yang menelepon Bapak Purnomo. Presiden sendiri yang menelepon, suaranya terdengar tegang dan berbahaya.
+
+"Purnomo," kata Presiden, nadanya dingin menusuk. "Ini bukan lagi soal topi atau pidato. Ini soal integritas demokrasi kita! Jika angin bisa membatalkan pemilu, negara ini akan runtuh! Saya beri Anda waktu 24 jam. Hentikan angin itu. Apapun caranya. Atau Anda yang akan saya 'hentikan'." Klik. Telepon ditutup.
+
+Bapak Purnomo terduduk lemas di kursinya. Wajahnya lebih pucat dari biasanya. Di luar jendela, angin melolong mengejek. Beliau menatap tumpukan dokumen, katalog perangko, lalu pandangannya jatuh pada kipas angin antik di sudut mejanya. Kipas peninggalan kakek buyutnya, Profesor Anggara Bayu. Beliau teringat buku catatan tua yang ditemukannya. Di salah satu halaman terakhir, ada diagram skematik kipas angin itu, dengan panah menunjuk ke tombol ungu dan sebuah catatan samar: "Regulator Atmosfer Lokal Tipe Gama. Aktivasi darurat. Gunakan hanya jika harmoni udara terganggu secara signifikan. P.S.: Jangan sampai basah."
+
+Harmoni udara jelas sudah terganggu. Sangat signifikan. Didorong oleh keputusasaan dan ultimatum presiden, Bapak Purnomo bangkit, berjalan ragu ke arah kipas itu. Tangannya gemetar. Ini gila. Ini tidak mungkin berhasil. Ini hanya kipas angin tua. Tapi apa lagi pilihannya? Diplomasi angin? Meriam sonik? Seruling bambu?
+
+Dengan jari gemetar, Bapak Purnomo Gelombang, Menteri Urusan Angin dan Cuaca Tak Menentu, menekan tombol ungu misterius di kipas angin antik itu.
+
+Tidak ada suara ledakan. Tidak ada kilatan cahaya. Hanya ada bunyi 'klik' kecil yang nyaris tak terdengar. Baling-baling kipas itu berputar pelan beberapa kali, mengeluarkan desahan lelah, lalu berhenti lagi. Sepertinya tidak terjadi apa-apa. Bapak Purnomo menghela napas kecewa. Tentu saja tidak berhasil. Itu hanya omong kosong seorang kakek eksentrik.
+
+Tapi kemudian, sesuatu yang aneh terjadi. Sangat aneh. Perlahan, tapi pasti, suara lolongan angin di luar jendela mulai mereda. Tirai jendela yang tadinya berkibar hebat kini menggantung lemas. Pohon-pohon di luar berhenti bergoyang. Bendera di tiang depan gedung kementerian terkulai lunglai. Dalam beberapa menit, Anginopolis, kota yang selalu hidup dengan hembusan, menjadi sunyi senyap. Tidak ada angin sama sekali. Keheningan itu begitu total, begitu absolut, hingga terasa memekakkan telinga.
+
+## Keheningan yang Memekakkan dan Kebenaran yang Absurd
+
+Keheningan itu berlangsung selama satu jam. Awalnya, orang-orang bersorak. Akhirnya! Angin Besar Misterius telah pergi! Mereka keluar rumah, menikmati udara tenang yang langka. Anak-anak mencoba menerbangkan layang-layang, hanya untuk melihatnya jatuh lemas ke tanah. Para politisi menghela napas lega, topi dan wig mereka aman untuk sementara waktu.
+
+Namun, kelegaan itu berumur pendek. Tanpa angin, Anginopolis terasa pengap. Udara menjadi berat dan lembap. Asap knalpot dari lalu lintas yang selalu padat mulai menggantung rendah, membentuk kabut kelabu yang menyesakkan. Burung-burung tampak kebingungan, terbang dalam pola-pola aneh, tak tahu arah tanpa bantuan arus udara. Pasar gelap 'angin kemasan' tiba-tiba kebanjiran pesanan.
+
+Di kantor kementerian, kepanikan baru melanda. Telepon berdering tanpa henti. Kali ini keluhan bukan tentang angin yang terlalu kencang, tapi tentang ketiadaan angin. Para petani di pinggir kota melaporkan kincir angin mereka berhenti berputar. Pembangkit listrik tenaga bayu lumpuh total. Departemen Kesehatan melaporkan lonjakan kasus sesak napas.
+
+Bapak Purnomo menatap kipas angin antik itu dengan campuran antara ngeri dan takjub. Benda itu benar-benar bekerja. Kakek buyutnya bukan orang gila. Dia adalah seorang jenius... atau mungkin penyihir teknologi. Buku catatan itu tidak berbohong. Regulator Atmosfer Lokal Tipe Gama. Alat yang bisa menghentikan angin. Tapi bagaimana cara menyalakannya lagi? Tidak ada tombol lain.
+
+Saat itulah Ibu Larasati Bayu, sekretarisnya yang pendiam, mendekat. Wajahnya tampak tegang. "Pak Menteri," ujarnya pelan, "Saya rasa saya tahu sesuatu tentang kipas itu."
+
+Ternyata, Ibu Larasati adalah cucu dari Profesor Anggara Bayu. Beliau menyimpan rahasia keluarga selama bertahun-tahun. Kipas itu bukan sekadar regulator, tapi juga 'penyetel'. Tombol ungu itu adalah tombol 'reset' darurat. Untuk mengaktifkan kembali atau mengatur angin, diperlukan 'kunci' khusus – sebuah peluit ultrasonik kecil yang disembunyikan di dalam salah satu perangko langka koleksi Pak Purnomo sendiri, perangko Vatikan edisi Paskah 1978 yang sedang disortirnya tadi pagi! Profesor Anggara, dengan kejeniusannya yang eksentrik, menyembunyikan kunci pengendali cuaca di dalam hobi cucunya di masa depan. Sebuah langkah keamanan yang absurd tapi efektif.
+
+Sementara itu, Dr. Aurora dan Jenderal Badai tiba di kantor Pak Purnomo, wajah mereka penuh kebingungan atas fenomena baru ini.
+
+"Anginnya berhenti total, Menteri!" seru Dr. Aurora, serulingnya tergenggam erat. "Medan energinya datar! Ini belum pernah terjadi sebelumnya! Mungkinkah anginnya... bermeditasi?"
+
+"Omong kosong!" bentak Jenderal Badai. "Ini pasti sabotase! Musuh telah menggunakan senjata pengendali cuaca! Saya perintahkan siaga satu!"
+
+Bapak Purnomo, dengan bantuan Ibu Larasati, menjelaskan penemuan mereka tentang kipas angin antik dan peluit tersembunyi. Reaksi keduanya bisa ditebak. Dr. Aurora terpesona, mulai mengoceh tentang 'resonansi frekuensi harmonik' dan 'teknologi leluhur'. Jenderal Badai tampak skeptis, tapi ultimatum Presiden masih terngiang di telinganya.
+
+Dengan hati-hati, Pak Purnomo mengambil perangko Vatikan itu, menemukan kompartemen rahasia kecil di baliknya, dan mengeluarkan peluit logam mungil. Sesuai instruksi samar di buku catatan ("Tiup tiga kali pendek untuk angin sepoi-sepoi, satu kali panjang untuk angin normal"), beliau meniup peluit itu sekali panjang ke arah kipas angin.
+
+Ada bunyi 'wusss' lembut dari kipas itu. Perlahan, angin mulai bertiup lagi di luar jendela. Awalnya hanya sepoi-sepoi, lalu berangsur-angsur kembali ke kecepatan normal Anginopolis – cukup kuat untuk membuat topi terbang, tapi tidak cukup untuk menerbangkan naskah pidato Presiden. Angin Besar Misterius yang kacau tidak kembali. Yang ada hanyalah angin biasa yang sudah dikenal warga Anginopolis.
+
+## Normalitas Baru yang Tetap Aneh
+
+Krisis angin berakhir secepat dimulainya. Pemerintah mengumumkan bahwa 'anomali cuaca sementara' telah berhasil diatasi berkat 'upaya terkoordinasi antar lembaga' (tanpa menyebut kipas angin antik atau peluit perangko). Pemilu berjalan lancar, meskipun beberapa surat suara masih tertiup ke tempat yang salah, tapi itu dianggap normal di Anginopolis.
+
+Bapak Purnomo Gelombang dipuji sebagai pahlawan secara tidak sengaja. Presiden memberinya medali kehormatan (yang hampir tertiup angin saat upacara). Beliau menerima pujian itu dengan kebingungan yang sama seperti saat beliau menerima jabatannya. Kipas angin antik itu kini disimpan di bawah meja kerjanya, sesekali digunakan untuk menciptakan angin sepoi-sepoi saat cuaca terlalu pengap, atau saat beliau ingin sedikit iseng meniup tumpukan kertas di meja Ibu Larasati. Peluit ultrasonik itu kembali disembunyikan di dalam perangko Vatikan.
+
+Dr. Aurora Semilir menulis makalah ilmiah setebal 500 halaman tentang 'Potensi Komunikasi Aerologis Melalui Artefak Tekno-Mistis', yang langsung ditolak oleh semua jurnal ilmiah terkemuka tapi menjadi bestseller di kalangan penggemar teori konspirasi.
+
+Jenderal Badai Laut, meskipun kecewa tidak bisa menggunakan meriam soniknya, mengklaim bahwa kesiapan pasukannya telah 'memberikan efek gentar' pada angin, yang entah bagaimana berkontribusi pada solusi. Beliau mulai merancang 'Perisai Angin Elektromagnetik Miniatur' untuk melindungi wig para pejabat tinggi.
+
+Dan saya, Guntur Kilat? Saya menulis artikel investigasi mendalam berjudul "Di Balik Badai: Kisah Heroik Sang Menteri Filatelis Menjinakkan Angin". Artikel itu memenangkan Penghargaan Jurnalisme Angin Puyuh Emas kategori 'Liputan Paling Kreatif Mengabaikan Fakta Sebenarnya'. Tentu saja, saya tidak pernah benar-benar tahu seluruh kebenaran tentang kipas angin itu. Narasi saya, seperti angin itu sendiri, penuh dengan hembusan interpretasi dan lubang-lubang ketidaktahuan. Tapi hei, itu cerita yang bagus, bukan?
+
+Anginopolis kembali ke normalitasnya yang aneh. Angin tetap bertiup, politik tetap bergejolak, dan Bapak Purnomo tetap lebih peduli pada cacat cetak di perangko Mauritius Biru daripada arah angin hari itu. Kehidupan terus berjalan, dihembuskan oleh ketidakpastian dan absurditas, persis seperti yang disukai kota itu. Dan kipas angin ungu itu? Tetap menjadi rahasia kecil di jantung pemerintahan, sebuah pengingat bahwa solusi paling aneh terkadang datang dari tempat yang paling tidak terduga, atau dari tombol yang salah tekan.
+
+---
+**Illustration:** "An overly enthusiastic, slightly naive young journalist with a ridiculously large press hat labeled 'Guntur Kilat - Harian Angin Ribut', excitedly interviewing an eccentric female scientist (Dr. Aurora Semilir) who is attempting to communicate with the wind using a giant bamboo flute on a chaotic city rooftop in Anginopolis. Papers fly everywhere, antenna dishes spin wildly, and a military general (Jenderal Badai Laut) in the background facepalms while looking at a giant net that has accidentally captured an ice cream truck."

@@ -1,0 +1,106 @@
+# Kisah Aliran yang Sedikit Menyamping
+
+Di Desa Tari Air, sebuah pemukiman yang berkerumun nyaman di tepi Sungai Mengalir Mundur yang legendaris—dinamai demikian karena, yah, alirannya secara konsisten menentang hukum fisika dan arah mata angin—kehidupan berjalan dengan ritme yang aneh. Masalah tidak diselesaikan dengan musyawarah atau debat sengit, melainkan melalui Tarian Interpretatif. Dari menentukan harga cabai di pasar hingga memutuskan siapa yang mendapat giliran terakhir menggunakan satu-satunya mesin pembuat es serut di desa, semuanya diekspresikan melalui liukan tubuh, hentakan kaki, dan tatapan penuh makna yang kadang sedikit meleset interpretasinya. Inti dari semua ini adalah keyakinan bahwa sungai mistis mereka merespons—atau setidaknya, terhibur—oleh upaya koreografi mereka.
+
+## Babak Satu: Kejanggalan di Warung Kopi dan Hilangnya Palu Gong
+
+Pagi itu dimulai seperti biasa di Warung Kopi "Gerak Abstrak". Bu Rumi Mengendap, sang pemilik sekaligus barista-penari tunggal, sedang mengekspresikan ramalan cuaca hari itu melalui gerakan menuang kopi tubruk ke dalam cangkir-cangkir seng. Gerakan pergelangan tangannya yang tiba-tiba kaku menandakan kemungkinan hujan lokal di sore hari, sementara busa kopi yang ia bentuk menjadi spiral kecil mengindikasikan tingkat kelembapan yang cukup untuk membuat kerupuk melempem lebih cepat dari biasanya.
+
+Namun, ada yang berbeda. Pak Sutopo Aliran, tetua desa dan maestro tari interpretatif—yang gerakannya sering disalahartikan sebagai gejala encok stadium lanjut—duduk dengan ekspresi yang lebih muram dari biasanya. Ia tidak menanggapi tarian kopi Bu Rumi. Alih-alih, ia sedang mencoba mengekspresikan kekesalannya tentang hilangnya palu gong pusaka desa melalui serangkaian gerakan tangan yang patah-patah dan dengusan ritmis. Sayangnya, sebagian besar pelanggan mengira ia sedang menirukan seekor ayam yang mencoba membuka kaleng biskuit.
+
+"Bukan!" seru Pak Sutopo, menghentikan gerakannya yang membingungkan. "Ini adalah representasi abstrak dari kekosongan! Kehilangan! Palu gong keramat! Hilang!" Ia mencoba lagi, kali ini dengan gerakan melompat kecil yang diakhiri dengan pose membeku menatap langit-langit warung yang dihiasi jaring laba-laba artistik.
+
+Mbak Lestari Gemulai, penari muda yang progresif dan penuh semangat—yang percaya bahwa tarian interpretatif bahkan bisa digunakan untuk menegosiasikan ulang suku bunga KPR—mendekat. "Pak Topo," katanya lembut, sambil melakukan gerakan tangan mengalir yang melambangkan 'pemahaman simpatik' (meskipun kadang terlihat seperti sedang mengusir lalat). "Mungkin kita harus mencoba pendekatan baru. Tarian kolektif? Menggunakan properti? Saya menemukan beberapa tutup botol limun yang menarik di tepi sungai kemarin."
+
+Pak Sutopo mendengus, sebuah suara yang dalam tradisi tari desa bisa berarti 'ide bagus', 'ide buruk sekali', atau 'saya baru saja menelan seekor lalat'. "Tradisi!" ia menggeram, kali ini disertai hentakan kaki yang membuat cangkir-cangkir di meja bergetar. "Kita harus melakukan Tarian Pencarian Benda Hilang versi klasik! Dengan penekanan pada gerakan lutut yang menyakitkan!"
+
+Sebelum perdebatan koreografi ini bisa berkembang menjadi duel tari penuh, perhatian mereka teralih ke pintu masuk warung. Profesor Arus Bolak-balik, seorang ilmuwan hidrologi (atau mungkin spesialisasi yang lebih niche: hidro-koreologi) dari kota besar, berdiri canggung di ambang pintu. Ia datang ke Desa Tari Air dengan misi sederhana: memahami mengapa Sungai Mengalir Mundur mengalir mundur. Ia membawa tas penuh peralatan canggih: meteran arus sonik, tabung sampel air, dan sebuah alat yang tampak mencurigakan seperti pemanggang roti yang dimodifikasi untuk mengukur pH sungai.
+
+"Permisi," kata Profesor, suaranya datar dan tidak memiliki kualitas tarian sedikit pun. "Saya mencari informasi mengenai anomali hidrodinamika sungai setempat."
+
+Bu Rumi menanggapinya dengan menuangkan kopi dengan gerakan lambat dan penuh teka-teki, yang menurut Profesor mungkin berarti "Selamat datang" atau "Toiletnya di belakang". Mbak Lestari tersenyum lebar dan melakukan gerakan 'selamat datang' yang melibatkan putaran anggun dan sedikit lompatan, yang hampir membuatnya menabrak meja. Pak Sutopo hanya mengerang dan kembali ke perenungan tarinya tentang palu gong yang hilang. Kunjungan Profesor Bolak-balik ke desa yang berkomunikasi lewat gerak ini sepertinya akan menjadi sebuah studi tentang kesalahpahaman lintas disiplin.
+
+## Babak Dua: Sungai Mulai Berulah (Dengan Gaya)
+
+Hari-hari berikutnya, Profesor Bolak-balik mencoba menerapkan metode ilmiahnya pada Sungai Mengalir Mundur. Ia memasang sensor di sepanjang tepi sungai, mencoba mengukur kecepatan arus, suhu, dan tingkat sedimen. Namun, setiap kali ia mendekat dengan peralatannya, penduduk desa akan berkumpul dan mulai menari. Mereka mengira sensornya adalah semacam totem modern yang membutuhkan persembahan gerak.
+
+"Data fluktuasi arus ini tidak masuk akal," gumam Profesor pada buku catatannya suatu sore, sambil mengamati grafik yang lebih mirip seismograf saat gempa daripada data aliran sungai. "Setiap jam 3 sore, ada lonjakan turbulensi yang tidak dapat dijelaskan di titik ini."
+
+Tepat jam 3 sore, Pak Sutopo muncul di tepi sungai. Ia sedang melakukan Tarian Meratapi Cucian yang Belum Kering, sebuah karya klasik yang melibatkan banyak gerakan mengibas dan ekspresi putus asa. Gerakan hentakan kakinya yang kuat di tanah dekat sensor Profesor rupanya menyebabkan getaran aneh yang terekam sebagai lonjakan turbulensi.
+
+"Ah, mungkin ini semacam resonansi seismik lokal yang dipicu oleh... aktivitas tektonik mikro?" Profesor mencatat, sama sekali tidak menyadari sumber sebenarnya.
+
+Sementara Profesor sibuk dengan teorinya, sungai itu sendiri tampaknya mulai bosan atau terinspirasi oleh tarian yang terus-menerus. Alirannya yang biasanya hanya sekadar mengalir mundur dengan tenang, kini menjadi lebih... ekspresif. Kadang-kadang, ia akan membentuk pusaran air kecil yang secara misterius memuntahkan benda-benda aneh ke tepian: kaus kaki sebelah kiri yang terlipat rapi, bidak catur kuda dari bahan gading imitasi, sendok teh dengan ukiran inisial 'SR', dan bahkan sesekali sebuah buku resep masakan vegetarian yang sudah agak basah.
+
+"Sungai sedang mencoba berkomunikasi!" seru Mbak Lestari dengan antusias, mengumpulkan benda-benda aneh itu. "Ini adalah properti! Kita harus menggunakannya dalam tarian kita untuk memahami pesannya!"
+
+Pak Sutopo tidak setuju. "Omong kosong! Sungai tidak memberikan properti. Sungai memberikan inspirasi untuk gerakan murni! Ini pasti ulah siluman buaya putih penunggu tikungan!" ia menyatakan, sambil memulai gerakan tari interpretatif yang menggambarkan pertarungannya melawan buaya imajiner, yang lebih mirip orang sedang bergulat dengan mesin cuci rusak.
+
+Ketegangan antara pendekatan tradisional Pak Sutopo dan visi progresif Mbak Lestari semakin terasa. Desa terbelah. Setengah penduduk mencoba menerjemahkan makna kaus kaki yang dimuntahkan sungai melalui gerakan-gerakan baru yang aneh, sementara separuh lainnya tetap setia pada Tarian Klasik Mengusir Pertanda Buruk (yang ironisnya sering menyebabkan pertanda buruk kecil seperti terkilir atau menabrak jemuran).
+
+Di tengah kebingungan ini, Profesor Bolak-balik terus mengumpulkan data yang semakin tidak masuk akal. Ia mulai curiga bahwa hukum fisika mungkin mengambil cuti panjang di sekitar Desa Tari Air. Ia bahkan sempat mempertimbangkan hipotesis liar bahwa tarian penduduk desa entah bagaimana mempengaruhi viskositas air sungai melalui gelombang bio-kinetik. Tentu saja, ia tidak berani menyuarakan teori ini karena takut dianggap kurang waras, ironisnya di desa di mana kewarasan adalah konsep yang sangat cair.
+
+Suatu sore, saat sedang mencoba menenangkan sensornya yang terus-menerus berbunyi bip tanpa alasan jelas, Mbak Lestari menemukan sebuah batu kerikil yang tidak biasa di tepi sungai. Batu itu berwarna hijau lumut kusam, dengan bentuk agak lonjong dan terasa anehnya padat di tangannya. Tidak ada yang istimewa secara visual, tapi entah kenapa, Mbak Lestari merasa batu itu 'penting'. Ia menyelipkannya ke dalam sakunya, berpikir mungkin bisa digunakan sebagai fokus dalam tarian meditasinya nanti. Batu kerikil itu, sebuah detail kecil di tengah kekacauan koreografi, menunggu saatnya untuk berperan.
+
+## Babak Tiga: Pesan dari Seberang dan Es Krim yang Mengkhawatirkan
+
+Kabar tentang keanehan Sungai Mengalir Mundur dan tarian interpretatif Desa Tari Air rupanya sampai ke desa tetangga di hilir, Desa Tepuk Tangan Meriah (dinamai demikian karena warganya berkomunikasi utamanya lewat berbagai jenis tepukan tangan). Masalahnya, karena Sungai Mengalir Mundur semakin 'ekspresif' dan arusnya semakin tidak terduga (terkadang bahkan menyedot air kembali ke hulu untuk 'pertunjukan encore' yang tidak diminta), pasokan air ke Desa Tepuk Tangan Meriah menjadi tidak menentu.
+
+Suatu pagi, serangkaian bendera semaphore berwarna-warni muncul di seberang sungai, dikibarkan oleh perwakilan dari Desa Tepuk Tangan Meriah. Mereka mencoba mengirim pesan protes yang mendesak: "AIR KAMI BERKURANG STOP ALIRAN ANEH STOP KIRIM BANTUAN ATAU KAMI KIRIM PROTES LEBIH KERAS STOP".
+
+Namun, di Desa Tari Air, seni membaca semaphore sudah lama hilang, tergantikan oleh interpretasi gerak. Pak Sutopo, setelah mengamati kibaran bendera dengan saksama sambil melakukan beberapa gerakan pemanasan leher yang dramatis, mengumumkan interpretasinya: "Mereka menantang kita! Sebuah duel tari! Lihat gerakan bendera merah itu? Jelas sekali itu simbol tantangan api semangat kompetisi!"
+
+Mbak Lestari sedikit ragu. "Pak, bukankah itu lebih mirip gerakan 'berhenti' atau 'bahaya'?" ia mencoba menyela, sambil melakukan gerakan kecil 'keraguan intelektual' dengan jari telunjuknya.
+
+"Nonsense!" balas Pak Sutopo. "Ini adalah ajakan untuk Festival Tarian Sedimen Tahunan! Mereka ingin berpartisipasi! Kita harus mempersiapkan koreografi balasan yang menunjukkan keunggulan artistik kita!"
+
+Maka, alih-alih mengatasi masalah pasokan air, Desa Tari Air mulai sibuk mempersiapkan tarian kolosal untuk 'menyambut tantangan' desa tetangga. Energi desa yang seharusnya difokuskan untuk memahami sungai kini terpecah untuk latihan formasi tari yang rumit dan perdebatan sengit tentang kostum apa yang paling efektif menyampaikan 'superioritas estetika tanpa kata-kata'. Profesor Bolak-balik hanya bisa menggelengkan kepala dan mencatat anomali sosial ini dalam jurnalnya di bawah judul: "Diskomunikasi Antar-Desa Berbasis Seni Pertunjukan: Studi Kasus Kegagalan Diplomasi Koreografi."
+
+Sementara itu, Bu Rumi di Warung Kopi "Gerak Abstrak" mulai menyajikan kopi dengan cara yang semakin aneh. Ia akan menuangkan air panas dengan gerakan zig-zag tajam, mengaduk gula dengan gerakan memutar yang lambat dan penuh arti, dan menyajikan cangkir dengan hentakan tiba-tiba yang hampir menumpahkan isinya. Ia mencoba menyampaikan sesuatu yang penting tentang sungai, tentang batu kerikil yang ditemukan Lestari (yang ia lihat secara tidak sengaja), dan tentang kesalahpahaman pesan semaphore. Sayangnya, pelanggannya hanya mengira Bu Rumi sedang bereksperimen dengan gaya tari baru yang terinspirasi dari mesin pembuat es serut yang mulai rewel.
+
+Oh, ya, mesin pembuat es serut satu-satunya di desa itu memang mulai menunjukkan tanda-tanda kelelahan mekanis. Suaranya menjadi lebih serak, dan es yang dihasilkan terkadang memiliki bentuk-bentuk yang mengkhawatirkan, menyerupai organ dalam hewan kecil atau simbol-simbol kuno yang tidak menyenangkan. Tentu saja, penduduk desa mencoba mengatasi masalah ini dengan Tarian Perbaikan Mesin, yang sejauh ini hanya menghasilkan lebih banyak suara serak dari mesin dan beberapa penari yang jarinya terjepit.
+
+Di tengah persiapan 'duel tari' yang salah kaprah dan mesin es serut yang semakin meresahkan, Sungai Mengalir Mundur terus berulah. Kini, ia tidak hanya memuntahkan benda-benda kecil, tapi juga mulai mengeluarkan suara-suara aneh: gemericik yang terdengar seperti tawa tertahan, atau desahan panjang yang membuat bulu kuduk berdiri. Profesor Bolak-balik merekam suara-suara ini dan mencoba menganalisisnya dengan perangkat lunak canggih, yang hasilnya menunjukkan bahwa suara itu paling mirip dengan rekaman suara ikan paus bungkuk yang sedang mencoba menyanyikan lagu keroncong. Hipotesis bio-kinetiknya semakin menguat, bercampur dengan kemungkinan adanya fauna air tawar yang belum teridentifikasi dengan selera musik yang unik.
+
+Mbak Lestari, yang merasa semakin frustrasi dengan fokus desa pada 'duel tari' imajiner, memutuskan untuk melakukan pendekatannya sendiri. Setiap sore, ia pergi ke tepi sungai, memegang batu kerikil hijau lumut itu, dan mencoba menari 'bersama' sungai. Ia meniru gerakan pusaran air, menafsirkan suara gemericik, dan bahkan mencoba meniru cara sungai memuntahkan benda-benda aneh dengan melemparkan daun-daun kering ke udara. Gerakannya aneh, tidak konvensional, dan sering membuat Pak Sutopo (yang kadang mengintip dari balik semak-semak) menggelengkan kepala sambil melakukan Tarian Ketidaksetujuan Tradisional. Namun, Lestari merasa ada sesuatu yang mulai terhubung. Batu di tangannya terasa sedikit bergetar selaras dengan arus sungai saat ia melakukan gerakan tertentu.
+
+## Babak Empat: Klimaks Koreografi dan Batu Kerikil Beraksi
+
+Festival Tarian Sedimen Tahunan—yang kini secara keliru dianggap sebagai ajang duel tari antar-desa—semakin dekat. Suasana di Desa Tari Air menjadi tegang, bukan hanya karena persiapan festival, tetapi juga karena Sungai Mengalir Mundur mencapai puncak keekspresifannya. Airnya bergolak hebat, membentuk pusaran-pusaran besar yang sesekali melontarkan lumpur dan ikan lele yang tampak bingung ke udara. Aliran mundurnya menjadi sangat kuat sehingga perahu-perahu kecil yang ditambatkan di tepi sungai tertarik ke hulu dengan kecepatan yang mengkhawatirkan.
+
+Profesor Bolak-balik panik. Peralatannya menyala-nyala seperti pohon Natal yang mengalami korsleting. Sensornya mendeteksi anomali energi yang tidak bisa dijelaskan, yang dalam grafiknya tampak seperti tanda tangan raksasa yang ditulis dengan tinta simpati. "Ini melampaui pemahaman hidrodinamika konvensional!" serunya pada buku catatannya. "Mungkin ada hubungannya dengan medan magnet lokal? Atau... atau mungkin tarian itu benar-benar berpengaruh?!"
+
+Di panggung utama festival—sebuah panggung bambu reyot yang didirikan di dekat tikungan sungai paling bergolak—Pak Sutopo dan Mbak Lestari akhirnya berhadapan. Bukan untuk duel tari melawan desa tetangga (yang masih menunggu jawaban atas pesan semaphore mereka tentang kekurangan air), melainkan sebuah debat tari internal tentang bagaimana cara menenangkan sungai.
+
+Pak Sutopo memulai dengan Tarian Kebijaksanaan Leluhur Menghadapi Amukan Alam. Gerakannya agung, kaku, penuh hentakan kaki yang membuat panggung berderit. Ia menggambarkan kekuatan tradisi, stabilitas, dan pentingnya mengikuti pakem yang sudah teruji waktu (meskipun bukti menunjukkan pakem itu tidak bekerja).
+
+Mbak Lestari merespons dengan tarian yang sama sekali berbeda. Ia tidak melawan arus, melainkan mengalir bersamanya. Gerakannya cair, meniru pusaran air, gemericik, bahkan cara sungai memuntahkan benda. Ia menggunakan seluruh panggung, berputar, melompat, dan sesekali berhenti untuk melakukan gerakan kecil dan aneh yang terinspirasi dari properti sungai—kaus kaki terlipat, bidak catur. Di tangannya, ia menggenggam erat batu kerikil hijau lumut itu.
+
+Penonton terbagi. Setengah bertepuk tangan dengan ritme tradisional untuk Pak Sutopo, setengah lagi mencoba meniru gerakan mengalir Mbak Lestari, beberapa di antaranya hampir jatuh dari tepi panggung. Profesor Bolak-balik, melupakan sejenak data ilmiahnya, terpesona oleh kontras kedua gaya itu. Ia bahkan tanpa sadar mulai mengetuk-ngetukkan penanya mengikuti irama tarian Lestari.
+
+Saat tarian mencapai puncaknya, Mbak Lestari melakukan gerakan yang terinspirasi dari cara Bu Rumi menuang kopi dengan penuh teka-teki pagi itu—sebuah gerakan menyapu rendah di atas permukaan panggung sambil mengayunkan lengan yang memegang batu kerikil. Tepat ketika batu itu berada di titik terendah ayunannya, dekat tepi panggung yang paling dekat dengan pusaran air terbesar, sesuatu terjadi.
+
+Bukan ledakan magis atau cahaya surgawi. Hanya sebuah perubahan halus. Batu kerikil itu, dengan densitasnya yang unik dan posisi spesifiknya dalam gerakan tari Lestari, secara tidak sengaja menciptakan resonansi frekuensi rendah yang sangat lokal. Resonansi ini merambat melalui tanah lembap dan berinteraksi dengan konfigurasi batuan spesifik di dasar sungai tepat di bawah pusaran air. Interaksi ini sedikit menggeser titik konvergensi arus bawah air yang selama ini menyebabkan turbulensi abnormal.
+
+Akibatnya, pusaran air terbesar mulai melambat. Golakan air mereda. Suara gemericik aneh berubah menjadi suara aliran sungai yang lebih tenang—meskipun masih mengalir mundur, tentu saja. Sebagai tanda terakhir 'ekspresinya', sungai dengan lembut mendorong satu benda lagi ke tepian: palu gong pusaka desa yang hilang, sedikit berlumut tapi utuh.
+
+Keheningan menyelimuti panggung dan penonton. Pak Sutopo membeku di tengah pose dramatisnya. Mbak Lestari berdiri tegak, terengah-engah, menatap batu di tangannya dengan bingung. Profesor Bolak-balik menjatuhkan penanya. "Interferensi gelombang... resonansi mekanis... dipicu oleh... koreografi?" gumamnya tak percaya. "Ini... ini tidak ada di buku teks!"
+
+## Babak Lima: Aliran Kembali Normal (Secara Relatif)
+
+Keheningan pecah oleh tepuk tangan—bukan dari Desa Tepuk Tangan Meriah (yang masih menunggu air), melainkan dari penduduk Desa Tari Air sendiri. Mereka mungkin tidak mengerti fisika di baliknya, tapi mereka mengerti hasilnya. Sungai telah tenang, palu gong telah kembali.
+
+Pak Sutopo, setelah beberapa saat terdiam (yang ia klaim sebagai jeda dramatis dalam penampilannya), mendekati Mbak Lestari. Ia tidak mengatakan apa-apa, tetapi melakukan gerakan membungkuk singkat yang dalam tradisi tari desa berarti 'pengakuan enggan atas metode yang tidak ortodoks namun efektif'.
+
+Festival Tarian Sedimen dilanjutkan, bukan sebagai duel, tetapi sebagai perayaan. Tarian menjadi lebih harmonis, menggabungkan elemen tradisional dan gerakan baru yang terinspirasi dari sungai dan kopi Bu Rumi. Bahkan Profesor Bolak-balik ikut serta dengan canggung, mencoba meniru beberapa gerakan dasar yang ia amati, yang lebih mirip robot yang sedang mengalami korsleting ringan.
+
+Sungai Mengalir Mundur kembali ke alirannya yang tenang namun tetap melawan arah. Ia berhenti memuntahkan benda-benda aneh, meskipun sesekali masih terdengar suara desahan samar dari arusnya, mungkin mengenang masa-masa ekspresifnya. Pasokan air ke Desa Tepuk Tangan Meriah berangsur normal, meskipun mereka tidak pernah menerima permintaan maaf atau penjelasan—hanya serangkaian tarian perayaan dari Desa Tari Air yang mereka tafsirkan sebagai 'ekspresi kegembiraan yang tidak relevan'.
+
+Profesor Arus Bolak-balik kembali ke kota dengan data yang akan membuatnya menjadi bahan tertawaan atau legenda di konferensi hidrologi berikutnya. Ia mulai menulis makalah berjudul: "Studi Pendahuluan tentang Pengaruh Koreografi Interpretatif terhadap Dinamika Fluida Non-Newtonian di Sistem Sungai Anomali: Sebuah Pendekatan Hidro-Kinetik."
+
+Di Desa Tari Air, kehidupan kembali ke absurditas normalnya. Masalah sehari-hari kembali diselesaikan melalui tarian, meskipun kini dengan repertoar gerakan yang sedikit lebih luas dan penerimaan yang lebih besar terhadap properti tak terduga. Mbak Lestari menjadi figur yang dihormati, meski Pak Sutopo masih bersikeras bahwa Tarian Ayam Membuka Kaleng Biskuit versinya memiliki kedalaman filosofis yang belum dipahami. Batu kerikil hijau lumut itu disimpan sebagai pusaka desa yang baru, ditempatkan di sebelah palu gong, sebagai pengingat bahwa terkadang solusi paling aneh datang dari tempat yang paling tidak terduga—atau setidaknya, dari gerakan tari yang tepat pada waktu yang tepat.
+
+Di Warung Kopi "Gerak Abstrak", Bu Rumi Mengendap tersenyum tipis. Ia menuangkan kopi pagi itu dengan gerakan yang halus dan memuaskan, sebuah tarian kecil yang mengatakan, "Sudah kubilang." Dan untuk sekali ini, mungkin, beberapa pelanggannya benar-benar mengerti.
+
+---
+**Illustration:** "A slightly chaotic scene by a riverbank in an Indonesian village setting. In the foreground, a young woman (Mbak Lestari) is mid-dance, holding a dull green pebble, her movements fluid and mimicking swirling water. Nearby, an older man (Pak Sutopo) strikes a rigid, dramatic pose like a startled heron. Behind them, a river (Sungai Mengalir Mundur) flows visibly *upstream*, spitting out a random assortment of objects like a single sock, a chess piece, and a rubber chicken onto the bank. A confused-looking scientist (Profesor Bolak-balik) in a lab coat stands awkwardly nearby, holding a bizarre scientific instrument resembling a modified toaster with antennae, looking utterly perplexed by the dancing and the river's behavior. The overall mood is brightly lit, vibrant, and comically absurd."

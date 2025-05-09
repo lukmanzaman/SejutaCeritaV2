@@ -1,0 +1,118 @@
+# Balada Pompadour Pemberontak di Arena Senggol
+
+## Epidemi Estetika Kuncir Kencana
+
+Kota Kuncir Kencana, sebuah anomali geografis yang terjepit di antara pabrik pengolahan acar lobak raksasa dan suaka margasatwa khusus marmut pemarah, memiliki obsesi yang agak tidak sehat. Bukan pada acar lobak, bukan pula pada manajemen kemarahan hewan pengerat, melainkan pada rambut. Lebih spesifik lagi, pada *gaya* rambut. Dan lebih spesifik lagi, pada *ketahanan* gaya rambut tersebut saat mengalami guncangan hebat setara gempa lokal berskala kecil yang terkendali.
+
+Obsesi ini mencapai puncaknya setahun sekali dalam sebuah acara yang dikenal sebagai *Festival Rambut Rontok Ria*—sebuah nama yang dipilih oleh komite pariwisata dengan selera humor yang tampaknya sekering roti panggang tiga hari. Puncak festival ini, acara yang ditunggu-tunggu dengan napas tertahan (dan semprotan *hairspray* ekstra kuat), adalah *Derbi Destruksi Dandan*. Sebuah kontes adu bumper cars yang brutal, di mana pemenangnya bukanlah yang paling banyak menabrak, melainkan yang gaya rambutnya paling utuh dan paling mendekati kondisi semula setelah bel penutup berbunyi nyaring, mengalahkan dentuman logam dan jeritan penonton yang histeris.
+
+Di kota inilah Pangarso Purbakala menjalani hidupnya dengan ketenangan seorang pustakawan yang dipaksa bekerja di tengah konser heavy metal. Sebagai Kepala Arsiparis Kota Kuncir Kencana, Pangarso adalah pria yang menyukai keheningan, keteraturan, dan debu arsip yang mengendap dengan damai. Kebisingan, kekacauan, dan terutama sekali, produk penataan rambut yang lengket adalah antitesis dari keberadaannya. Ironisnya, Pangarso dianugerahi oleh alam—atau mungkin oleh kutukan leluhur yang kurang kerjaan—sebuah *pompadour* alami berwarna hitam legam yang menjulang angkuh, menentang gravitasi dan logika mode modern. Rambut itu, tanpa bantuan gel, wax, atau doa-doa khusus, просто berdiri tegak seolah memiliki harga diri sendiri yang sangat tinggi.
+
+Tahun ini, nasib buruk, dalam bentuk peraturan kota yang baru direvisi (Pasal 7 Ayat 3b, sub-bagian iv, mengenai "Partisipasi Wajib Berdasarkan Digit Terakhir Nomor Pokok Wajib Rambut"), memutuskan bahwa Pangarso, yang nomor induk kependudukannya secara sial berakhir dengan angka keramat 7, harus ikut serta dalam Derbi Destruksi Dandan. Protesnya yang disampaikan melalui surat resmi setebal 12 halaman, lengkap dengan catatan kaki dan bibliografi tentang efek negatif kebisingan pada artefak kertas, ditolak mentah-mentah oleh Bapak Waluyo Wiguno, Kepala Dinas Pariwisata dan Perawatan Kulit Kepala. Penolakan itu datang dalam bentuk memo satu baris di kertas berwarna magenta menyilaukan: "Peraturan adalah peraturan. Selamat bersenang-senang merusak tatanan rambut Anda demi kejayaan komunal!"
+
+Pangarso menatap memo itu dengan perasaan ngeri yang biasanya hanya ia rasakan saat menemukan rayap di koleksi surat kabar pra-kemerdekaan. Dunianya yang tenang dan terstruktur kini terancam oleh mesin penyok bertenaga listrik dan ancaman gel rambut murahan.
+
+## Aliansi Aneh dan Konspirasi Pelumas
+
+Putus asa mencari jalan keluar yang tidak melibatkan penyamaran sebagai marmut pemarah dan melarikan diri ke suaka margasatwa, Pangarso mendapati dirinya secara tidak sengaja tersandung—secara harfiah, karena trotoar di Kuncir Kencana tampaknya dirancang oleh seseorang yang membenci pergelangan kaki—ke sebuah bengkel bumper cars yang kumuh di pinggir kota. Bengkel itu beraroma oli mesin, karet terbakar, dan samar-samar seperti ambisi yang gagal. Pemiliknya adalah seorang wanita bertubuh kecil dengan overall penuh noda oli dan kacamata las bertengger di dahinya, yang memperkenalkan dirinya sebagai Juminten Jambul.
+
+"Ah, Tuan Pangarso Purbakala, sang Arsiparis Legendaris!" seru Juminten, menyeka tangannya yang berminyak ke overallnya, meninggalkan jejak baru. "Saya mengenali *pompadour* itu dari foto di buletin kota edisi 'Tokoh Inspiratif Bulan Ini' tiga tahun lalu. Sungguh struktur folikel yang mengagumkan! Tahan angin topan lokal, saya yakin."
+
+Pangarso, sedikit terkejut karena dikenali dan lebih terkejut lagi oleh analisis spontan struktur folikelnya, hanya bisa tergagap. "Eh, ya. Itu... rambut saya. Saya di sini karena... masalah bumper car."
+
+Mata Juminten berbinar di balik kacamata lasnya. "Masalah? Atau *peluang*?" Dia menepuk badan sebuah bumper car berwarna hijau lumut yang penyok di sana-sini. "Mesin-mesin ini bukan sekadar kendaraan, Tuan Pangarso. Mereka adalah kanvas untuk kehancuran… atau, dalam kasus Anda, mungkin kanvas untuk *konservasi*."
+
+Juminten ternyata bukan sekadar mekanik. Dia adalah seorang filsuf bumper car, seorang ahli teori konspirasi, dan penggemar berat pelumas multiguna. Dia percaya bahwa Derbi Destruksi Dandan bukan sekadar kompetisi gaya rambut, tapi medan pertempuran rahasia antara kekuatan-kekuatan tak terlihat. "Ini semua ulah 'Big Hair', Tuan Pangarso!" bisiknya, matanya melirik liar ke sekeliling seolah dinding bengkel punya telinga (yang, mengingat arsitektur aneh Kuncir Kencana, bukan tidak mungkin). "Sindikat penata rambut internasional! Mereka mengendalikan segalanya! Harga *hairspray*, tren belahan pinggir, bahkan hasil derbi ini!"
+
+Pangarso mencoba memproses informasi ini sambil berusaha tidak menghirup terlalu banyak uap pelumas. "Big Hair?"
+
+"Ya! Mereka tidak suka dengan rambut alami yang kuat seperti milik Anda. Mengancam bisnis mereka! Ingat insiden tahun lalu? Juara bertahan, Gondo Gondrong, dengan gaya 'Air Mancur Merana'-nya yang spektakuler? Rambutnya tiba-tiba *meleleh* seperti lilin murahan tepat lima meter sebelum garis finis! Meleleh! Panitia bilang itu karena panas mesin, tapi saya tahu! Itu sabotase! Saya melihat bayangan mencurigakan dekat panel kontrol listrik malam sebelumnya! Membawa sesuatu yang berkilau!" Juminten berhenti sejenak, menyipitkan mata. "Atau mungkin itu hanya petugas kebersihan dengan ember pelnya. Ingatan saya agak kabur malam itu, terlalu banyak menghirup asap solder."
+
+Meskipun detail kesaksian Juminten agak meragukan—dan kecenderungannya untuk menyalahkan segala sesuatu pada konspirasi Big Hair terasa sedikit berlebihan—Pangarso mulai melihat secercah harapan, atau setidaknya, secercah keanehan yang mungkin bisa membantunya. Juminten, dengan pengetahuannya tentang mesin dan obsesinya pada stabilitas (meskipun dalam konteks yang aneh), mungkin bisa membantunya bertahan hidup di arena neraka itu.
+
+"Baiklah, Nona Juminten," kata Pangarso, menghela napas pasrah. "Bisakah Anda... membantu saya membuat bumper car ini... tidak terlalu merusak gaya rambut saya?"
+
+Juminten menyeringai lebar, memperlihatkan gigi yang sedikit ternoda oli. "Tentu saja! Kita akan buat 'Si Pompadour Perkasa' ini menjadi benteng pertahanan folikel! Suspensi kepala berlapis jeli lidah buaya! Sistem pendingin kulit kepala darurat! Dan mungkin... sedikit modifikasi pada klakson agar bunyinya seperti dengkuran kucing yang menenangkan."
+
+Saat mereka mulai bekerja, di tengah tumpukan suku cadang dan kaleng pelumas kosong, Juminten merogoh saku overallnya yang tampaknya tak berdasar. Dia mengeluarkan sebuah objek kecil dan menekannya ke tangan Pangarso. Itu adalah sisir antik kecil, terbuat dari bahan aneh berwarna ungu pudar, dengan beberapa gigi yang hilang.
+
+"Ini," kata Juminten dengan nada serius. "Milik nenek buyut saya. Dia adalah penata rambut pertama di Kuncir Kencana, sebelum Big Hair mengambil alih. Katanya ini membawa keberuntungan. Atau setidaknya, bisa untuk menggaruk kalau gatal di bawah helm. Simpan saja di saku Anda."
+
+Pangarso menatap sisir itu. Terasa aneh dan dingin di tangannya. Entah kenapa, dia memasukkannya ke saku dalam jaket arsiparisnya yang sedikit kekecilan, di antara pena bocor dan kartu perpustakaan yang sudah kedaluwarsa. Benda itu terasa janggal, namun entah mengapa, Pangarso merasa sedikit lebih tenang. Atau mungkin itu hanya efek uap pelumas yang akhirnya bekerja.
+
+## Sang Ratu Sasak dan Babak Penyisihan Brutal
+
+Sementara Pangarso dan Juminten sibuk mengubah bumper car hijau lumut menjadi kepompong pelindung kepala, di sisi lain kota, di sebuah salon megah bernama "Mahkota Menjulang", sang juara bertahan, Sisilia Sasak, sedang mempersiapkan mahakarya terbarunya. Sisilia adalah legenda hidup di Kuncir Kencana. Penata rambut avant-garde yang karyanya lebih mirip instalasi seni kinetik daripada gaya rambut. Setiap tahun, dia muncul dengan kreasi yang semakin menentang hukum fisika dan selera umum.
+
+Tahun ini, mahakaryanya adalah "Menara Babel Berkilau"—sebuah struktur menjulang tinggi yang terbuat dari kepang rumit, ekstensi rambut yak sintetis berwarna pelangi, jepit bertatahkan berlian imitasi, dan, menurut rumor yang beredar, kerangka internal dari kawat jemuran titanium ringan. Gaya rambut itu begitu tinggi sehingga Sisilia harus sedikit membungkuk saat melewati pintu standar.
+
+Sisilia memandang rendah foto Pangarso Purbakala di buletin kota yang diberikan oleh asistennya yang gemetar (yang rambutnya sendiri ditata seperti sarang burung puyuh minimalis). "Jadi, ini si Arsiparis dengan *pompadour* purba itu?" desis Sisilia, suaranya setajam gunting cukur. "Rambut alami yang membosankan. Tapi... kokoh. Terlalu kokoh. Dia bisa menjadi gangguan." Matanya menyipit. "Pastikan 'kejutan kecil' untuk para pesaing sudah siap. Terutama untuk si Pustakawan Kaku ini."
+
+Babak penyisihan Derbi Destruksi Dandan adalah sebuah simfoni kekacauan yang terorganisir dengan buruk. Arena dipenuhi dua puluh bumper cars, masing-masing dengan pengemudi yang sama gugupnya dengan rambut mereka. Komentator acara, seorang pria bernama Bambang Badai dengan suara melengking dan dasi kupu-kupu yang berputar, meneriakkan deskripsi hiperbolis melalui pengeras suara yang berdengung.
+
+"DAN MEREKA MELUNCUR! Lihat Manuver 'Mohawk Melintir' dari Rudi Rontok! OH TIDAK! Tabrakan langsung dengan 'Keriting Kiamat' milik Wati Wig! Jepit rambut beterbangan seperti konfeti kesedihan! Sungguh pemandangan yang memilukan bagi para pecinta estetika rambut!"
+
+Pangarso, mencengkeram kemudi 'Si Pompadour Perkasa' (nama yang dia benci tapi Juminten bersikeras) dengan buku-buku jari memutih, hanya berusaha untuk *menghindari* tabrakan. Dia memutar kemudi dengan panik, mengerem mendadak, dan secara tidak sengaja melakukan beberapa manuver menghindar yang tampak ahli bagi penonton yang tidak tahu bahwa dia sebenarnya hanya ketakutan setengah mati. Ironisnya, taktik defensif ini bekerja. Sementara bumper car lain saling menghantam dengan semangat barbar, Pangarso berhasil menjaga jarak. Setiap kali tabrakan nyaris terjadi, suspensi kepala berlapis jeli buatan Juminten menyerap sebagian besar guncangan, membuat *pompadour*-nya hanya bergoyang sedikit seperti pohon palem dalam angin sepoi-sepoi.
+
+Sisilia Sasak, di sisi lain, melaju dengan keanggunan predator. Bumper car-nya, 'Ratu Kejut', berwarna emas mawar dan bergerak dengan kecepatan dan presisi yang menakutkan. Dia tidak hanya menabrak; dia 'mengoreksi' gaya rambut lawan dengan benturan strategis. Sebuah senggolan ringan di sudut yang tepat, dan gaya rambut 'Afro Api' milik seorang pesaing kempes seperti souffle yang dikejutkan.
+
+Namun, Sisilia mulai memperhatikan Pangarso. Arsiparis itu, dengan caranya yang kikuk dan menghindar, secara ajaib berhasil mempertahankan *pompadour*-nya yang menjengkelkan itu. Ini tidak bisa dibiarkan. Di putaran terakhir penyisihan, saat Pangarso sedang sibuk menghindari bumper car yang berputar tak terkendali (pengemudinya tampaknya pingsan karena aroma *hairspray*-nya sendiri), Sisilia melihat kesempatannya. Dia meluncur mendekat dan, dengan senyum tipis, menekan tombol rahasia di dasbornya. Nosel kecil di bagian belakang 'Ratu Kejut' menyemprotkan lapisan tipis minyak zaitun extra virgin tepat di jalur Pangarso.
+
+Roda 'Si Pompadour Perkasa' kehilangan traksi. Mobil itu meluncur tak terkendali, berputar beberapa kali sebelum menabrak dinding pembatas dengan bunyi 'KRANG!' yang memuakkan. Kepala Pangarso terbentur sandaran kepala berjeli. Untuk sesaat, dunia berputar. Ketika pandangannya fokus kembali, dia melihat pantulan dirinya di kaca spion yang retak. *Pompadour*-nya sedikit miring ke kiri, seperti menara Pisa yang sedang merajuk, tapi secara ajaib, masih utuh.
+
+Bel berbunyi, menandakan akhir babak penyisihan. Pangarso, secara luar biasa, berhasil lolos ke final. Sisilia mendengus kesal. Arsiparis ini ternyata lebih liat dari perkiraannya. Final akan membutuhkan tindakan yang lebih... *permanen*.
+
+## Formula Final, Formulir, dan Folikel Fatal
+
+Suasana di arena final Derbi Destruksi Dandan begitu tegang hingga Anda bisa memotongnya dengan gunting rambut tumpul. Hanya lima finalis yang tersisa, termasuk Pangarso dan Sisilia. Pesaing lainnya tampak babak belur, rambut mereka menyerupai korban selamat dari ledakan di pabrik sapu ijuk. Bapak Waluyo Wiguno berdiri di podium tengah, memegang mikrofon dan setumpuk formulir yang mengkhawatirkan.
+
+"Para Hadirin, Pecinta Folikel, dan Warga Kuncir Kencana yang Terhormat!" suara Bapak Waluyo menggema, sedikit teredam oleh akustik arena yang buruk. "Kita telah menyaksikan demonstrasi ketahanan kapiler yang luar biasa! Sebuah bukti semangat kota kita! Semangat yang mengatakan, 'Meskipun dunia menabrak kita dari segala arah, gaya rambut kita akan tetap bertahan!' Atau setidaknya, berusaha sebaik mungkin."
+
+Dia berhenti sejenak, tampaknya kehilangan alur pidatonya saat mencoba membaca catatannya sendiri. "Sekarang, sebelum kita memulai babak final yang menentukan ini, saya ingin mengingatkan semua finalis untuk mengisi Formulir Pernyataan Pasca-Penyisihan F-78/b, yang menyatakan bahwa setiap kerusakan struktural pada tatanan rambut Anda adalah risiko yang Anda tanggung sendiri dan bukan merupakan kelalaian pihak penyelenggara, kecuali jika dapat dibuktikan melalui minimal tiga saksi independen dan satu sampel rambut yang tidak rusak untuk analisis laboratorium..."
+
+Pidato Bapak Waluyo berlanjut selama sepuluh menit yang terasa seperti keabadian, membahas sub-klausa tentang kerusakan akibat produk penataan rambut ilegal dan prosedur banding jika terjadi 'insiden jepit rambut katastropik'. Penonton mulai gelisah. Para finalis bertukar pandang cemas. Pangarso hanya ingin ini semua berakhir.
+
+Akhirnya, dengan enggan, Bapak Waluyo menyelesaikan pidatonya ("...dan semoga folikel terbaik yang menang!"), dan bendera start diayunkan.
+
+Final dimulai dengan intensitas yang berbeda. Ini bukan lagi sekadar tabrakan acak; ini adalah perburuan. Sisilia Sasak, dengan Menara Babel Berkilau-nya yang bergoyang angkuh, langsung mengincar Pangarso. 'Ratu Kejut' melesat melintasi arena seperti peluru emas mawar.
+
+Pangarso, mengingat pengalaman minyak zaitun, menjadi lebih waspada. Dia mengemudi dengan campuran antara kepanikan terkendali dan naluri bertahan hidup yang baru ditemukan. Dia membelok, meliuk, bahkan sesekali melakukan tabrakan defensif kecil untuk mengganggu laju Sisilia. Juminten, dari pinggir arena, meneriakkan instruksi yang campur aduk antara saran teknis ("Gunakan rem tangan untuk drift anti-sasak!") dan teori konspirasi ("Awas! Dia mungkin menggunakan gelombang sonik untuk mengendurkan akar rambutmu!").
+
+Tabrakan tak terhindarkan. 'Ratu Kejut' menghantam sisi 'Si Pompadour Perkasa'. Logam beradu, percikan api beterbangan. Pangarso merasakan guncangan menjalari tulang punggungnya, tapi suspensi jeli dan helmnya (yang sekarang sedikit penyok) melakukan tugasnya. *Pompadour*-nya tetap berdiri, meskipun sekarang miring sekitar 15 derajat.
+
+Namun, Sisilia belum selesai. Dia punya senjata pamungkas. Saat kedua mobil berdampingan setelah tabrakan, dia mengaktifkan sistem semprotan lain. Kali ini bukan minyak zaitun. Kali ini adalah formula rahasia yang dia kembangkan sendiri: "Lem Fosil Folikel"—cairan super lengket berwarna bening yang dirancang untuk mengeras seketika saat kontak dengan udara dan keratin, mengubah gaya rambut apapun menjadi patung permanen yang mengerikan.
+
+Sebuah jet cairan bening melesat dari nosel tersembunyi di 'Ratu Kejut', mengarah langsung ke kepala Pangarso. Namun, sepersekian detik sebelum cairan itu mengenai *pompadour*-nya, Pangarso melakukan manuver menghindar panik lainnya. Cairan itu meleset dari rambutnya, tetapi mengenai bagian dada jaket arsiparisnya yang kekecilan—tepat di saku tempat sisir ungu antik pemberian Juminten tersimpan.
+
+Sesuatu yang aneh terjadi. Sangat aneh. Saat Lem Fosil Folikel mengenai sisir itu, tidak ada ledakan dramatis. Tidak ada suara keras. Hanya desisan pelan dan bau samar seperti ozon dan... lavender? Sisir ungu itu mulai bersinar dengan cahaya lembut. Dan kemudian, medan energi tipis berwarna ungu samar muncul di sekitar Pangarso dan 'Si Pompadour Perkasa', berdenyut lembut.
+
+Sisilia, tidak menyadari fenomena fisika aneh yang baru saja dia picu, melihat ini sebagai kesempatan emas. Dengan Pangarso tampak terpaku (sebenarnya dia terpana oleh cahaya ungu), Sisilia mengarahkan 'Ratu Kejut' untuk tabrakan terakhir yang akan menghancurkan *pompadour* sialan itu sekali dan untuk selamanya.
+
+Dia menekan pedal gas. 'Ratu Kejut' melaju kencang. Tapi saat bemper emas mawarnya hendak menghantam 'Si Pompadour Perkasa', mobil itu justru *terpental* ke belakang seolah menabrak dinding tak terlihat. Medan anti-statik—atau apa pun itu—yang dihasilkan oleh reaksi kimia antara lem super dan material sisir misterius (yang belakangan, setelah analisis spektral yang membingungkan oleh laboratorium kota, diidentifikasi sebagai *Keratinodon Purba*, sejenis reptil prasejarah yang sisiknya memiliki sifat piezoelektrik aneh) telah menolak serangan itu.
+
+Pantulan itu begitu kuat sehingga mengirimkan gelombang kejut melalui kerangka 'Ratu Kejut'. Dan yang lebih penting, melalui kerangka kawat jemuran titanium ringan di dalam Menara Babel Berkilau. Dengan erangan logam yang terpelintir dan desisan *hairspray* yang kalah, mahakarya Sisilia runtuh. Kepang terurai, ekstensi rambut yak beterbangan, jepit berlian imitasi menghujani lantai arena. Gaya rambut Sisilia yang megah kini menyerupai tumpukan kompos yang sangat mahal.
+
+Pada saat yang hampir bersamaan, keanehan lain terjadi. Tiba-tiba, semua bumper car lain di arena—kecuali milik Pangarso yang masih diselimuti cahaya ungu samar—mulai melambat. Mesin mereka tergagap, dan asap tipis berbau manis yang tidak menyenangkan mulai mengepul dari bawah kap mesin mereka. Baunya seperti... kembang gula basi?
+
+"ITU DIA! SABOTASE GULA-GULA!" jerit Juminten dari pinggir arena, melompat-lompat kegirangan karena teorinya terbukti (setidaknya sebagian). "SAMA SEPERTI TAHUN LALU! ADA YANG MENUKAR LARUTAN ELEKTROLIT BUMPER CAR DENGAN SIRUP JAGUNG FRUKTOSA TINGGI! AKU MELIHATNYA! PELAKUNYA..." Dia berhenti, menyipitkan mata, lalu dengan yakin menunjuk ke arah patung perunggu Pendiri Kota Kuncir Kencana (yang terkenal karena penemuan sisir berbahan bakar uap) di ujung arena. "Itu dia! Patung itu melakukannya!"
+
+Tidak ada yang benar-benar memperhatikan tuduhan Juminten yang tidak masuk akal itu. Semua mata tertuju pada Pangarso Purbakala, yang duduk di bumper car-nya yang berasap tipis (karena efek medan energi, bukan gula-gula), dengan *pompadour*-nya yang miring 15 derajat tapi secara struktural masih utuh, sementara di sekelilingnya terhampar pemandangan kehancuran rambut dan bumper car yang mogok.
+
+## Akibat yang Lengket dan Sisir yang Berdengung
+
+Bel akhir berbunyi dengan nada antiklimaks di tengah kekacauan. Setelah beberapa menit perdebatan sengit antara juri (yang melibatkan pemeriksaan mikroskopis pada beberapa helai rambut yang tercecer dan konsultasi darurat dengan manual perawatan bumper car edisi revisi), keputusan diumumkan. Pangarso Purbakala, Arsiparis Kota Kuncir Kencana, secara teknis dinyatakan sebagai pemenang Derbi Destruksi Dandan. Rambutnya, meskipun sedikit miring dan mungkin trauma secara psikologis, adalah yang paling 'selamat' dari bencana estetika tersebut.
+
+Pangarso sama sekali tidak terlihat senang. Dia menerima piala berbentuk sisir emas raksasa (yang terlalu berat untuk diangkat dengan nyaman) dan sertifikat pasokan *hairspray* seumur hidup (yang langsung dia rencanakan untuk disumbangkan ke departemen pemadam kebakaran sebagai bahan tahan api eksperimental) dengan ekspresi seseorang yang baru saja dipaksa memakan kamus.
+
+Arena berubah menjadi TKP yang absurd. Bapak Waluyo Wiguno berlarian dengan panik, mencoba membuat semua orang mengisi Formulir Laporan Insiden Berlapis Tujuh (dengan karbon rangkap untuk arsip antar-departemen). Sisilia Sasak mengamuk, menyalahkan kualitas lem rambutnya, standar kawat jemuran internasional, dan kemungkinan adanya medan magnet bumi anomali di bawah arena. Dia didiskualifikasi karena penggunaan 'zat penata rambut non-regulasi dengan potensi adhesif permanen'.
+
+Juminten Jambul masih sibuk menjelaskan teorinya tentang sabotase gula-gula kepada siapa saja yang mau (atau tidak mau) mendengarkan, sekarang melibatkan kartel produsen permen lokal dan kemungkinan konspirasi yang melibatkan pemanis buatan. Investigasi resmi kemudian menyimpulkan bahwa sabotase gula-gula itu kemungkinan besar dilakukan oleh sekelompok remaja iseng yang bosan, meskipun tidak ada bukti kuat yang ditemukan. Misteri insiden Gondo Gondrong tahun lalu tetap tak terpecahkan (dan Juminten tetap yakin itu Big Hair).
+
+Pangarso Purbakala kembali ke keheningan arsipnya, bersumpah untuk tidak pernah lagi membiarkan rambutnya tumbuh lebih dari satu sentimeter. Gaya rambut *pompadour*-nya yang legendaris kini disembunyikan di bawah topi fedora permanen saat di luar ruangan. Dia mencoba melupakan seluruh pengalaman traumatis itu, mengubur dirinya dalam katalogisasi mikrofilm dan restorasi dokumen rapuh.
+
+Namun, beberapa minggu setelah Derbi, sesuatu yang aneh mulai terjadi di apartemen Pangarso yang tenang. Sisir ungu antik pemberian Juminten, yang dia simpan di laci meja kerjanya di antara penjepit kertas dan penghapus usang, mulai bersinar samar di malam hari. Cahaya ungu lembut yang sama seperti di arena. Dan jika Pangarso mendekatkan telinganya, dia bisa mendengar suara dengungan yang sangat pelan, hampir tak terdengar. Seolah-olah sisir itu... sedang mengisi daya.
+
+Pangarso menutup laci itu dengan cepat. Dia memutuskan bahwa itu mungkin hanya efek samping dari terlalu banyak menghirup debu kertas tua. Atau mungkin, hanya mungkin, warisan aneh dari Kota Kuncir Kencana dan obsesinya pada rambut baru saja dimulai. Dia menambahkan catatan kaki mental untuk menyelidiki lebih lanjut nanti, setelah dia selesai mengindeks koleksi perangko bertema acar lobak. Prioritas tetaplah prioritas, bahkan di kota paling absurd sekalipun.
+
+---
+**Illustration:** "An absurdist scene in a bumper car arena. In the center, a man (Pangarso) with a slightly tilted but intact black pompadour sits in a battered green bumper car enveloped in a faint, pulsating purple energy field. His expression is one of utter bewilderment and exhaustion. Nearby, a glamorous woman (Sisilia) stands beside her crashed, rose-gold bumper car, her incredibly tall, elaborate hairstyle ('Tower of Babel') collapsing in a messy heap of braids, extensions, and fake jewels. In the background, other bumper cars are emitting smoke smelling faintly of candy, and a small woman in greasy overalls (Juminten) is frantically pointing towards a bronze statue of a city founder holding a teapot, accusing it of sabotage. The arena floor is littered with hairpins and debris. Style: Whimsical, detailed, slightly chaotic, reminiscent of illustrations for humorous sci-fi."

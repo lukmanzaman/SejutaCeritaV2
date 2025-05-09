@@ -1,0 +1,98 @@
+# Akar Masalah Rambut Pak Jatmiko
+
+Kota Aprikot adalah tempat di mana logika seringkali mengambil cuti panjang tanpa pamit, dan akal sehat lebih merupakan saran daripada aturan. Bangunannya sedikit miring, seolah-olah mereka baru saja mendengar lelucon yang sangat lucu dan belum bisa berhenti tertawa. Transportasi publik utamanya adalah jaringan gondola rumit yang, menurut rumor yang paling bisa dipercaya, ditenagai oleh ribuan hamster yang berlari serempak di roda-roda raksasa di bawah tanah – sebuah sistem yang secara mengejutkan efisien, kecuali saat musim kawin hamster tiba. Di kota inilah tren terbaru dalam dunia tata rambut sedang merebak seperti jamur di musim hujan, atau lebih tepatnya, seperti tauge di atas kapas basah: gaya potongan "Tauge Aerodinamis".
+
+Jatmiko Sumringah, seorang pria paruh baya yang antusiasmenya terhadap tren terbaru hanya dilampaui oleh ketidakmampuannya untuk benar-benar memahaminya, tentu saja tidak mau ketinggalan. Ia merasa gaya rambut tauge ini adalah tiketnya menuju puncak kekinian, sebuah pernyataan berani yang akan membuatnya menonjol di antara kerumunan para pengguna gaya rambut konvensional yang membosankan seperti "Cepak Tentara" atau "Belah Pinggir Rapi Jali". Masalahnya, hanya ada satu orang di seluruh Kota Aprikot yang memiliki keahlian (dan mungkin kewarasan yang dipertanyakan) untuk mengeksekusi mahakarya hortikultural ini: Profesor Agripinus Ponggawa, pemilik salon avant-garde "Klorofil Kuts".
+
+Sebagai persiapan, Jatmiko tidak membawa uang. Profesor Ponggawa terkenal hanya menerima pembayaran dalam bentuk barter barang-barang aneh dan obskur. Setelah riset mendalam (membaca tiga pamflet berbeda yang tertempel di tiang lampu yang juga miring), Jatmiko datang dengan membawa aset paling berharganya saat ini: sekantong penuh biji kacang hijau varietas langka "Super Nova", yang konon hanya tumbuh di bawah sinar bulan purnama ketiga setelah titik balik musim semi, dan hanya jika dinyanyikan lagu nina bobo dalam tiga bahasa berbeda. Kantong biji itu terasa sedikit hangat di tangannya, seolah berdenyut dengan potensi yang belum terungkap. Narator cerita ini, yang mungkin adalah Jatmiko sendiri beberapa tahun kemudian mencoba mengingat kembali kegilaan ini (atau mungkin hanya lalat di dinding salon yang kebetulan bisa menulis), harus mengakui bahwa seluruh konsep ini terdengar konyol sejak awal. Tapi di Kota Aprikot, konyol adalah mata uang sosial.
+
+## Kunjungan ke Laboratorium Hijau
+
+Memasuki "Klorofil Kuts" lebih terasa seperti memasuki rumah kaca eksperimental daripada salon rambut. Udara terasa lembap dan beraroma campuran kompos segar, tanah basah, dan sesuatu yang samar-samar seperti ozon setelah badai petir. Dindingnya dipenuhi rak-rak berisi tanaman dalam pot-pot aneh – beberapa bersinar redup, yang lain mengeluarkan dengungan halus, dan satu tanaman kaktus di sudut tampak sedang asyik membaca koran lokal (meskipun mungkin itu hanya efek pencahayaan yang aneh). Alih-alih kursi salon biasa, terdapat kursi-kursi modifikasi yang terlihat seperti persilangan antara kursi dokter gigi dan singgasana raja hutan, lengkap dengan selang-selang irigasi mini dan lampu UV yang menggantung di atasnya.
+
+Di tengah semua kehijauan itu, berdirilah Profesor Agripinus Ponggawa. Ia tidak mengenakan celemek salon, melainkan jubah laboratorium putih bersih yang sedikit ternoda tanah. Rambutnya sendiri ditata menyerupai bonsai juniper yang terawat baik, lengkap dengan beberapa kerikil kecil yang tampaknya sengaja ditempelkan di dekat telinganya. Matanya berbinar liar di balik kacamata berlensa tebal saat melihat kantong biji Super Nova yang dibawa Jatmiko.
+
+"Ah, Tuan Sumringah! Akhirnya!" seru Profesor Ponggawa, suaranya bergema sedikit di antara dedaunan. "Saya sudah merasakan kedatangan energi laten varietas ini sejak Anda masih di tikungan jalan! Super Nova, bukan? Spesimen yang luar biasa!"
+
+Jatmiko, sedikit terintimidasi oleh antusiasme Profesor dan tanaman kaktus yang tampak mengawasinya, hanya bisa mengangguk gugup sambil menyodorkan kantong biji.
+
+"Jadi... Tauge Aerodinamis, Profesor?" tanya Jatmiko, mencoba terdengar santai.
+
+"Aerodinamis? Oh, itu hanya istilah pemasaran untuk kaum awam!" Profesor Ponggawa tertawa kecil, suara tawanya seperti kerikil yang digulingkan dalam kaleng. "Ini lebih dari sekadar aerodinamika, Tuan Sumringah! Ini adalah... *simbiosis*! Sebuah dialog antara kulit kepala Anda dan kekuatan purba pertumbuhan! Manifesto vegetal di kanvas kranial Anda!"
+
+Profesor mengambil kantong biji itu dengan hati-hati, seolah menerima artefak suci. "Dengan biji Super Nova ini," lanjutnya, matanya berkilat lagi, "kita tidak hanya akan mencapai aerodinamika, kita akan mencapai... *fotosintesis personal*!"
+
+Jatmiko tidak yakin apa artinya itu, tapi kedengarannya sangat modern. "Baiklah, Profesor. Saya siap untuk... fotosintesis personal."
+
+Prosedur dimulai. Kepala Jatmiko pertama-tama dilapisi dengan lapisan tebal lumpur berwarna hijau zamrud yang berbau seperti hutan setelah hujan dan pupuk kandang berkualitas tinggi. Kemudian, Profesor Ponggawa, dengan pinset perak yang tampak antik, mulai menanam biji Super Nova satu per satu ke dalam lumpur di kulit kepala Jatmiko, sambil menggumamkan sesuatu tentang "orientasi optimal terhadap medan magnet bumi" dan "resonansi kuantum klorofil".
+
+Setelah semua biji tertanam, Profesor mengeluarkan alat pamungkasnya: sebuah benda yang tampak seperti gunting rambut besar yang terbuat dari logam berkilauan yang aneh, dengan kabel-kabel halus yang terhubung ke sebuah kotak berdengung di ikat pinggangnya. "Ini," Profesor mengumumkan dengan bangga, "adalah Gunting Sonik Stimulator 5000! Teknologi ini menggunakan getaran frekuensi ultra-rendah untuk membangkitkan potensi laten dalam setiap benih, mendorong perkecambahan yang harmonis dan pertumbuhan yang sinkron." Gunting itu mengeluarkan dengungan rendah yang membuat gigi Jatmiko terasa sedikit ngilu. Profesor kemudian mengarahkan gunting itu beberapa sentimeter di atas kepala Jatmiko, dan dengungan itu semakin intens, membuat lumpur di kepalanya terasa bergetar lembut. Jatmiko merasa geli sekaligus sedikit khawatir. Fokus utama saat itu adalah betapa konyolnya dia terlihat dengan kepala penuh lumpur dan biji, sementara sebuah gunting aneh berdengung di atasnya. Dia belum tahu bahwa kekonyolan ini hanyalah puncak gunung es dari keanehan yang akan datang.
+
+## Tunas-Tunas Mulai Tumbuh
+
+Beberapa hari pertama dengan "rambut" barunya terasa... menarik, dalam artian yang paling luas. Kecambah mulai tumbuh dengan kecepatan yang mengkhawatirkan. Dalam semalam, kepala Jatmiko berubah dari hamparan biji menjadi karpet hijau muda yang lembut. Perawatannya cukup unik: dia harus menyiram kepalanya dua kali sehari dengan air mineral murni (Profesor Ponggawa bersikeras air keran akan "mengganggu medan energetik kecambah") dan sesekali memberinya sedikit pupuk cair organik yang berbau seperti kaus kaki lama yang difermentasi.
+
+Di luar rutinitas penyiraman, kehidupan menjadi serangkaian kejadian canggung. Burung-burung dara di taman kota tampaknya menganggap kepalanya sebagai prasmanan gratis. Rekan-rekan kerjanya di kantor Akuntan Publik "Hitung Mundur & Rekan" bereaksi dengan campuran antara kekaguman yang dipaksakan ("Wow, Jatmiko, sangat... *hijau*!") dan kebingungan total. Bosnya, Pak Baskoro yang selalu tegang, hanya menatapnya kosong selama rapat mingguan sebelum bertanya apakah Jatmiko berencana untuk mulai menghasilkan oksigen sendiri untuk menghemat biaya listrik kantor.
+
+Namun, di balik ketidaknyamanan sosial dan logistik penyiraman, sesuatu yang lebih aneh mulai terjadi. Kulit kepala Jatmiko terasa... hidup. Bukan hanya gatal biasa, tapi seperti ada ribuan antena kecil yang terus-menerus bergerak, merasakan udara, cahaya, dan mungkin... pikiran? Awalnya dia mengabaikannya sebagai efek samping dari pupuk aneh atau iritasi kulit biasa. Narator (yang mungkin Jatmiko sendiri, mencoba merasionalisasi pengalaman traumatis ini) meyakinkan dirinya bahwa itu semua hanya imajinasinya, mungkin dia sedikit stres karena tenggat waktu audit atau terlalu banyak makan acar lobak semalam.
+
+Kemudian, desiran halus itu dimulai. Saat hening, terutama di malam hari, Jatmiko mulai mendengar suara seperti angin sepoi-sepoi yang bertiup melalui dedaunan mini di kepalanya. Awalnya samar, lama-lama menjadi lebih jelas, seperti bisikan kolektif yang tidak bisa dipahami bahasanya. Rasanya seperti berada di tengah kerumunan yang bergumam pelan, tepat di dalam tengkoraknya.
+
+"Ini pasti tinnitus," Jatmiko meyakinkan dirinya sendiri sambil menuangkan lebih banyak air mineral ke kepalanya. "Atau mungkin efek samping dari biji Super Nova itu. Profesor bilang mereka punya 'energi laten', mungkin ini bagian dari itu?"
+
+Teman-temannya mulai memperhatikan kebiasaan barunya yang aneh. Dia sering terlihat berdiri terpaku di dekat jendela kantor, mencondongkan kepalanya ke arah matahari seperti panel surya organik. Dia mulai mengumpulkan sisa kulit pisang dan ampas kopi dari pantry kantor dengan dalih "membuat kompos untuk tanaman hiasnya di rumah" (dia tidak punya tanaman hias). Suatu kali, istrinya memergokinya sedang berbicara lembut pada rambutnya sendiri di cermin kamar mandi, menanyakan apakah mereka "cukup mendapat sinar hari ini".
+
+Narator (masih berusaha keras untuk tetap rasional, meskipun bukti menunjukkan sebaliknya) mencatat bahwa semua ini bisa dijelaskan: mungkin Jatmiko hanya terlalu mendalami perannya sebagai "pria berambut tauge", atau mungkin pupuk cair itu mengandung halusinogen ringan. Fokus cerita, setidaknya bagi Jatmiko, masih pada bagaimana mengatasi pandangan aneh orang-orang dan rasa gatal yang semakin menjadi-jadi. Dia belum menyadari bahwa dia bukan lagi sekadar memakai gaya rambut; dia telah menjadi ekosistem berjalan.
+
+## Invasi Vegetatif Skala Mikro
+
+Minggu kedua adalah saat segalanya benar-benar lepas kendali. Kecambah Super Nova itu tumbuh dengan kecepatan eksponensial, melampaui semua perkiraan Profesor Ponggawa (yang, ketika dihubungi Jatmiko via telepon-genggam-berbentuk-lobak miliknya, hanya terdengar cekikikan dan berkata "Fase pertumbuhan dipercepat! Luar biasa! Catat semua gejalanya!"). Kepala Jatmiko kini lebih mirip semak belukar kacang hijau yang lebat daripada gaya rambut. Kecambahnya mulai menjuntai melewati telinga dan lehernya, beberapa bahkan mencoba merambat ke alisnya.
+
+Bisikan di kepalanya tidak lagi samar. Mereka telah berevolusi menjadi serangkaian dorongan dan keinginan yang jelas, meskipun masih non-verbal. Sensasi kuat untuk mencari *lebih banyak cahaya*. Kebutuhan mendesak akan *nutrisi spesifik* – bukan hanya air mineral, tapi sesuatu yang lebih kaya, lebih... *primal*. Dan yang paling mengganggu, perasaan konstan bahwa dia tidak sendirian di dalam kepalanya sendiri. Kesadaran kolektif kecambah itu tampaknya semakin kuat, seperti jaringan jamur bawah tanah yang menyebar di otaknya.
+
+Jatmiko mulai bertingkah semakin aneh, seringkali tanpa menyadarinya sampai setelah kejadian. Suatu sore, dia ditemukan oleh satpam kantor sedang mencoba memanjat tiang lampu di luar gedung, bergumam tentang "mencapai sudut matahari yang optimal". Di lain waktu, dia tertangkap basah sedang menggali tanah di taman kota dengan panik menggunakan sendok sup yang dibawanya dari rumah, mencari "jenis cacing tanah yang tepat".
+
+Dia mencoba melawan. Dia mencoba meyakinkan dirinya bahwa ini semua hanyalah stres berat. Narator (yang kini terdengar sedikit panik dan tidak koheren, mungkin karena Jatmiko sendiri sudah mulai kehilangan pegangan pada realitas) mulai mencampuradukkan detail. Apakah Jatmiko benar-benar berbicara dengan rambutnya, atau apakah rambutnya yang kini berbicara *melalui* dia? Apakah dia lupa membayar tagihan listrik, atau apakah kecambah di kepalanya menyerap semua energi mentalnya? Ingatannya tentang beberapa hari terakhir terasa kabur, penuh dengan kilasan hijau dan desisan konstan.
+
+Di tengah kebingungannya, satu dorongan menjadi semakin kuat: kembali ke Klorofil Kuts. Sebagian dari dirinya berharap Profesor Ponggawa bisa menghentikan ini. Bagian lain – bagian yang terasa asing dan hijau – *menginginkan* sesuatu dari salon itu. Sesuatu yang berhubungan dengan dengungan aneh dari Gunting Sonik Stimulator 5000. Alat itu, entah bagaimana, terasa seperti kunci. Entah kunci untuk menghentikan kegilaan ini, atau kunci untuk membuka potensi penuh... *mereka*. Dia juga mulai terobsesi dengan deskripsi pupuk langka yang pernah disinggung Profesor – pupuk yang terbuat dari jamur bulan yang difermentasi dan guano kelelawar albino – merasakan kebutuhan visceral untuk menemukannya. Otaknya, atau apa pun yang sekarang menghuni ruang di antara telinganya, menginginkannya.
+
+## Penyingkapan di Rumah Kaca
+
+Dengan kepala yang kini menyerupai bola lumut raksasa yang gelisah, Jatmiko menerobos masuk ke Klorofil Kuts. Bau kompos dan klorofil terasa lebih kuat dari sebelumnya, hampir menyesakkan. Tanaman-tanaman di dalam salon tampak lebih hidup, lebih... *waspada*. Kaktus di sudut kini tampaknya sedang memegang remot kontrol TV.
+
+Profesor Ponggawa sedang menyenandungkan lagu opera pada tanaman Venus Flytrap raksasa saat Jatmiko masuk. Dia menoleh, dan senyum lebar merekah di wajahnya saat melihat kondisi Jatmiko. Tidak ada keterkejutan, hanya kepuasan ilmiah yang murni.
+
+"Ah, Tuan Sumringah! Anda kembali! Pertumbuhannya bahkan lebih spektakuler dari yang saya proyeksikan!" seru Profesor, mengelilingi Jatmiko seperti seorang seniman yang mengagumi karyanya. "Lihat vitalitasnya! Kekuatan hidupnya! Ini melampaui Tauge Aerodinamis, ini sudah masuk ranah... *Mahkota Klorofil*!"
+
+"Hentikan ini, Profesor!" pekik Jatmiko, suaranya sedikit serak karena bisikan konstan di kepalanya. "Mereka... mereka mengambil alih! Aku mendengar mereka! Aku melakukan hal-hal aneh!"
+
+Profesor Ponggawa mengangkat alisnya yang lebat. "Mengambil alih? Bukan, Tuan Sumringah. Ini adalah *integrasi*. Simbiosis yang sempurna! Biji Super Nova ini bukan biji biasa. Mereka membawa cetak biru kesadaran kolektif nabati purba. Saya hanya... memfasilitasi koneksi."
+
+"Memfasilitasi?!" Jatmiko hampir berteriak. "Kepalaku terasa seperti rapat umum partai sayuran! Aku tidak bisa berpikir jernih!"
+
+"Pikiran rasional terlalu dibesar-besarkan," kata Profesor dengan santai, sambil memoles lensa kacamatanya dengan daun pakis. "Yang Anda alami adalah kebijaksanaan kolektif flora. Mereka hanya ingin tumbuh, berkembang biak, mencapai potensi penuh mereka." Dia menunjuk ke arah Gunting Sonik Stimulator 5000 yang tergeletak di meja kerja. "Alat itu? Bukan sekadar gunting. Itu adalah amplifier resonansi bio-sonik. Setiap kali digunakan, ia memperkuat jaringan komunikasi antar kecambah, mempercepat evolusi kesadaran mereka. Dan biji Super Nova Anda? Mereka adalah katalisatornya, Tuan Sumringah. Kunci untuk membuka potensi penuh spesies ini."
+
+Saat itulah Jatmiko menyadari kebenaran yang mengerikan. Fokusnya selama ini salah. Masalahnya bukan gaya rambut yang aneh atau efek samping pupuk. Masalahnya adalah dia secara sukarela telah menjadi inkubator berjalan untuk spesies tanaman semi-cerdas dengan ambisi yang tidak diketahui, dibantu oleh seorang ahli botani gila yang lebih tertarik pada data eksperimen daripada kesejahteraan pelanggannya. Gunting itu bukan alat styling, itu adalah alat kontrol, atau mungkin alat pemanggilan. Dan biji Super Nova itu? Mereka adalah pasukan invasi pertama.
+
+## Pertarungan Melawan Selada Pikiran
+
+Kecambah di kepala Jatmiko bereaksi terhadap pengungkapan Profesor. Desisan menjadi lebih keras, dorongan menjadi lebih kuat. Jatmiko merasakan keinginan yang luar biasa untuk merebut Gunting Sonik Stimulator itu dan mengarahkannya ke kepalanya sendiri, untuk menyelesaikan "integrasi". Dia juga merasakan dorongan aneh untuk mulai menyanyikan lagu tentang manfaat kompos.
+
+"Tidak!" Jatmiko berteriak, lebih pada dirinya sendiri daripada pada Profesor. Dia mencengkeram kepalanya, mencoba melawan gelombang hijau yang mengancam menenggelamkan kesadarannya. Dia membayangkan hal-hal yang membosankan: formulir pajak, laporan audit yang monoton, warna cat krem di kantornya. Apapun untuk melawan panggilan liar dari dunia tumbuhan.
+
+Profesor Ponggawa mengamatinya dengan minat klinis. "Fase resistensi. Menarik. Menurut perhitungan saya, kesadaran dominan Anda seharusnya sudah terasimilasi sekarang."
+
+Pertarungan internal berkecamuk di benak Jatmiko. Satu sisi ingin menyerah pada kedamaian hijau yang dijanjikan bisikan itu. Sisi lain, sisi manusia yang masih tersisa, berteriak ngeri membayangkan menghabiskan sisa hidupnya sebagai pot bunga berjalan.
+
+Apa yang terjadi selanjutnya agak kabur dalam ingatan narator (yang kini hampir sepenuhnya menyerah untuk mencoba terdengar objektif dan hanya bisa melaporkan kekacauan). Ada pergulatan. Profesor mencoba menyuntikkan sesuatu berwarna hijau neon ke leher Jatmiko. Jatmiko, dalam kepanikan, menyambar botol semprot berisi cairan bening dari meja kerja terdekat – yang dia kira air mineral – dan menyemprotkannya membabi buta ke arah Profesor dan ke kepalanya sendiri.
+
+Cairan itu ternyata bukan air. Itu adalah formula herbisida eksperimental super kuat yang sedang dikembangkan Profesor untuk "mengendalikan spesies invasif minor".
+
+Efeknya instan dan dramatis. Kecambah di kepala Jatmiko menjerit (secara mental, tentu saja, tapi cukup keras untuk membuat Jatmiko pingsan sejenak) sebelum layu dan rontok dalam hitungan detik, meninggalkan kulit kepala Jatmiko yang merah, iritasi, dan botak total. Profesor Ponggawa, yang terkena semprotan di jubah labnya, mulai bersin tak terkendali saat jubahnya perlahan larut menjadi bubur hijau berserat.
+
+Ketika Jatmiko sadar kembali, salon itu sunyi. Profesor Ponggawa tidak terlihat, hanya ada tumpukan kecil bubur hijau di lantai tempat dia berdiri. Gunting Sonik Stimulator 5000 tergeletak diam, dengungannya berhenti. Kepala Jatmiko terasa anehnya ringan dan sunyi untuk pertama kalinya dalam beberapa minggu. Dia botak, tapi dia bebas. Atau begitukah? Narator tidak sepenuhnya yakin. Apakah Profesor hanya larut? Atau dia melarikan diri? Dan bagaimana dengan biji Super Nova lainnya yang mungkin masih ada di luar sana? Akhir cerita ini terasa... belum selesai.
+
+Beberapa bulan kemudian, Jatmiko Sumringah terlihat bekerja paruh waktu di sebuah toko hewan peliharaan kecil di pinggiran Kota Aprikot. Dia tampak lebih tenang, meskipun sedikit pucat dan selalu memakai topi beanie, bahkan di dalam ruangan. Dia sangat efisien dalam membersihkan kandang hamster, tetapi akan gemetar tak terkendali setiap kali pelanggan meminta untuk membeli selada sebagai pakan kelinci. Dia tidak pernah membicarakan pengalamannya di Klorofil Kuts. Sementara itu, di pot tanaman hias di lobi kantor Walikota Aprikot, sebatang kecambah kecil yang tampak anehnya familiar mulai tumbuh subur, daunnya berkilauan samar di bawah cahaya lampu neon.
+
+---
+**Illustration:** "An absurdist scene in a bizarre botanical hair salon called 'Klorofil Kuts'. A middle-aged man, Jatmiko Sumringah, sits in a dentist-chair-like throne, his head covered in a dense, unruly bush of bright green bean sprouts that cascade down his shoulders. He looks panicked. Standing beside him is the eccentric Professor Agripinus Ponggawa, wearing a lab coat over gardening clothes, holding a strange, large, buzzing sonic-powered pair of scissors (the 'Sonic Stimulator 5000') above Jatmiko's sprout-covered head with a look of mad scientific glee. Strange, glowing plants fill the background, and a cactus in the corner appears to be reading a newspaper. The overall style is humorous, slightly unsettling, and reminiscent of vintage sci-fi book covers."

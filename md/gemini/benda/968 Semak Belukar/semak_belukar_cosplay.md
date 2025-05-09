@@ -1,0 +1,95 @@
+# Pergelaran Flora Fantastis Warung Bu Juju
+
+Kelurahan Randu Alas bukanlah tempat yang Anda temukan di peta wisata kuliner, arsitektur bersejarah, atau bahkan peta layanan darurat standar. Tempat ini lebih sering muncul di catatan kaki laporan entomologi urban atau sebagai contoh kasus dalam seminar "Manajemen Konflik Tetangga Akibat Pohon Mangga yang Terlalu Produktif". Namun, setahun sekali, Randu Alas menjadi pusat perhatian—setidaknya bagi segelintir warganya yang memiliki pemahaman sangat liberal tentang konsep "busana" dan "alam"—saat perhelatan akbar "Kompetisi Kamuflase Alami Terbaik" digelar di taman kelurahan yang luasnya setara dengan tiga lapangan voli pantai yang diletakkan berdampingan secara canggung.
+
+Hadiah utamanya? Sebuah kupon emas mengkilap (sebenarnya kertas karton kuning yang dilaminating dengan buruk) bertuliskan: "Voucher Makan Gratis Sepuasnya Selama Setahun Penuh di Warung Legendaris Bu Juju". Bagi warga Randu Alas, ini lebih prestisius daripada memenangkan lotre nasional atau menemukan kunci Inggris yang hilang seminggu lalu. Warung Bu Juju bukan sekadar warung; itu adalah institusi, sebuah kuil bagi penyembah nasi rames porsi kuli dan es teh manis yang tingkat kemanisannya bisa membuat diabetes melambaikan bendera putih.
+
+## Para Ksatria Ranting dan Ratu Duri
+
+Di antara para pejuang flora yang paling ditakuti tahun ini adalah Gunawan Perkasa, seorang pria paruh baya dengan antusiasme berlebih terhadap robot Jepang dan defisiensi akut dalam hal kesadaran spasial. Nama panggungnya: "Gundam Semak". Kostumnya adalah mahakarya ambisius yang terbuat dari ranting jambu biji kering yang diikat rumit dengan serat pelepah pisang, diperkuat dengan lempengan kulit batang mahoni bekas tebangan liar ilegal (jangan bilang siapa-siapa), dan dihiasi lumut kerak pilihan yang ia kumpulkan dengan hati-hati dari tembok belakang kantor kelurahan saat tidak ada yang melihat. Detail helmnya, yang meniru kepala robot anime generik, dibuat dari batok kelapa yang dipahat susah payah dan dihiasi dua antena dari tangkai daun singkong. Setiap langkahnya diiringi bunyi gemerisik epik dan ancaman konstan bahwa salah satu "armor bahu"-nya (seikat besar daun talas) akan copot dan menimpa pejalan kaki yang tidak curiga.
+
+Saingan terberatnya, tak lain dan tak bukan, adalah Melati Sutisna, seorang ibu rumah tangga dengan bakat terpendam dalam merangkai bunga dan tatapan mata setajam duri mawar liar. Ia mengusung tema "Melur Manis Berduri". Kostumnya adalah gaun anggun yang seluruhnya terbuat dari kelopak bunga bugenvil berwarna magenta menyala, ditenun dengan kesabaran seorang pertapa di atas kerangka rotan. Yang membuatnya berbahaya adalah aksesorisnya: mahkota, gelang, dan bahkan ujung sepatunya dihiasi duri-duri salak pondoh pilihan yang runcingnya konon bisa menembus ban sepeda. Penampilannya memancarkan keanggunan sekaligus peringatan "jangan macam-macam atau Anda butuh plester".
+
+Persiapan mereka berlangsung sengit. Gunawan menghabiskan tiga malam berturut-turut di garasinya, ditemani suara gerinda mini dan aroma lem kayu yang menyengat, sesekali berteriak "Rasakan kekuatan Ranting Keadilan!" pada tumpukan daun kering. Melati, di sisi lain, bekerja di beranda belakang rumahnya, jarinya penuh luka kecil akibat tertusuk duri, sambil menyenandungkan lagu-lagu pop lawas dengan lirik yang ia gubah ulang menjadi ode untuk fotosintesis.
+
+Namun, ada awan kelabu tipis yang menggantung di atas kemeriahan persiapan ini. Pak Slamet, tukang kebun kelurahan yang legendaris karena ketelitiannya memangkas rumput hingga presisi milimeter dan kemampuannya mengidentifikasi tujuh belas jenis kutu daun hanya dari pola gigitannya, telah menghilang tanpa jejak selama empat hari terakhir. Biasanya, Pak Slamet adalah bagian tak terpisahkan dari lanskap taman, selalu terlihat membungkuk di atas petak bunga atau menggerutu pada sistem irigasi otomatis yang sering ngadat. Kepergiannya meninggalkan kekosongan—dan beberapa petak rumput yang mulai terlihat tidak rapi, sebuah pemandangan yang hampir menghujat di Randu Alas.
+
+## Teknologi Pemusnah Gulma yang Mencurigakan
+
+Satu-satunya jejak Pak Slamet yang tersisa adalah sebuah benda misterius yang terparkir di sudut terjauh taman, tertutup terpal biru pudar yang compang-camping. Benda itu adalah akuisisi terbarunya, kebanggaannya, sebuah mesin yang dipesannya dari katalog belanja online bernama 'TeknoTani Futuristik Halal & Barokah'. Namanya: HerbiMaster 9000X-Turbo. Ini bukan sekadar penyemprot gulma biasa. Menurut brosur (yang sering dibanggakan Pak Slamet pada siapa saja yang mau mendengarkan, termasuk seekor tupai yang kebetulan lewat), HerbiMaster 9000X-Turbo dilengkapi dengan Kecerdasan Artifisial (KA) adaptif, sensor gerak biomimetik, pemindai klorofil spektrum nano, dan nosel penyemprot presisi yang mampu menargetkan sel tumbuhan individual dari jarak dua puluh meter.
+
+Masalahnya, KA adaptifnya tampaknya terlalu adaptif. Pernah suatu kali ia menyemprot habis petunia kesayangan Bu RT karena warnanya dianggap "terlalu mencolok dan berpotensi mengganggu keseimbangan ekosistem mikro". Di lain waktu, ia mencoba "memusnahkan" bayangan Pak Lurah yang jatuh di atas hamparan rumput, menganggapnya sebagai "invasi flora gelap non-fotosintetik". Sejak saat itu, Pak Slamet lebih sering mengoperasikannya secara manual atau hanya mengaktifkan mode patroli otomatis di malam hari, ketika satu-satunya "gulma" yang bergerak adalah kucing liar atau sesekali, remaja yang mencoba mencari sinyal Wi-Fi gratis. Kini, mesin itu teronggok diam, mengumpulkan debu dan daun kering, sebuah monumen bisu bagi ambisi teknologi pertanian yang sedikit kebablasan dan tukang kebun yang entah ada di mana.
+
+## Hari Penghakiman Berdaun
+
+Hari perlombaan tiba dengan langit biru cerah yang ironisnya sama sekali tidak cocok dengan tema kamuflase sebagian besar peserta. Taman kelurahan telah disulap menjadi arena peragaan busana paling organik di dunia. Spanduk bertuliskan "SELAMAT DATANG DI PERGELARAN FLORA FANTASTIS WARUNG BU JUJU KE-7" (nama acara ini tampaknya berubah setiap tahun tergantung sponsor utama) terbentang di antara dua pohon beringin tua.
+
+Juri tahun ini adalah kombinasi yang menarik, mencerminkan prioritas unik komunitas Randu Alas. Pertama, Bapak RT 03, Pak Karyo, seorang pria berperut buncit yang kriteria penilaian utamanya tampaknya berkorelasi langsung dengan ketersediaan kue lapis legit di meja juri. Kedua, Ibu Ratna, pensiunan guru Biologi SMA yang membawa kaca pembesar dan buku taksonomi tumbuhan tebal, siap menguliti setiap kontestan yang salah menempelkan daun mahkota pada posisi putik. Ketiga, dan ini yang paling penting, adalah Oyen, seekor kucing liar berwarna jingga belang-belang dengan reputasi sebagai penilai estetika ulung. Konon, jika Oyen mendekat dan menggesekkan badannya pada sebuah kostum, itu pertanda persetujuan ilahi. Jika ia mendesis atau kabur, tamatlah riwayat kontestan tersebut.
+
+Panggung darurat yang dibuat dari palet kayu bekas mulai dipenuhi para kontestan. Selain Gunawan "Gundam Semak" dan Melati "Melur Manis Berduri", ada juga:
+*   Agus "Manusia Pakis Lembab" Santoso, yang seluruh tubuhnya tertutup pakis haji basah kuyup, meninggalkan jejak air ke mana pun ia pergi dan terus-menerus mengeluh kedinginan.
+*   Siti "Ent Raksasa dari Pohon Nangka" Maemunah, yang kostumnya begitu besar dan berat (terbuat dari kulit batang nangka asli) sehingga ia membutuhkan dua asisten hanya untuk membantunya berdiri tegak. Setiap gerakannya menghasilkan bunyi 'krek' yang mengkhawatirkan.
+*   Joko "Venus Flytrap Genit" Purnomo, seorang pemuda kurus yang mengenakan kostum mekanisme perangkap serangga raksasa berwarna hijau cerah dan merah muda, lengkap dengan "mulut" yang bisa membuka dan menutup secara manual dengan tali tersembunyi. Ia terus mencoba "menjebak" lalat imajiner dengan efek suara 'caplok!' yang ia buat sendiri.
+
+## Parade Absurditas Organik
+
+Penampilan dimulai. Gunawan melangkah maju dengan gaya robotik kaku yang lebih disebabkan oleh ketidakfleksibelan kostum rantingnya daripada penghayatan peran. Ia hampir terjungkal dua kali karena tersandung "akar" sepatunya sendiri (akar sulur pohon karet). Saat ia mencoba melakukan pose ikonik Gundam, seikat lumut dari helm batok kelapanya jatuh tepat di atas gelas es teh Pak Karyo. Pak Karyo, bukannya marah, malah memungut lumut itu dan mengunyahnya perlahan, bergumam, "Hmm, ada sedikit rasa tanah. Kurang gurih."
+
+Giliran Melati. Ia meluncur anggun ke tengah panggung, kelopak bugenvilnya berkilauan tertimpa sinar matahari. Ia melakukan putaran elegan yang memamerkan setiap detail kostumnya. Namun, saat ia membungkuk hormat kepada juri, salah satu duri salak di ujung gaunnya tanpa sengaja menyangkut di lengan kemeja batik Pak Karyo. Pak Karyo menjerit kaget, lebih karena kaget daripada sakit, lalu mencoba melepaskan duri itu sambil mengomel tentang bahaya laten flora eksotis. Ibu Ratna justru sibuk mencatat, "Spesies *Salacca zalacca*, varietas Pondoh Super. Duri primer menunjukkan formasi kitin yang sangat baik." Oyen si kucing hanya menatap Melati dengan tatapan bosan, lalu kembali menjilati kakinya.
+
+Penampilan berlanjut dengan tingkat keanehan yang terus meningkat. "Manusia Pakis Lembab" meninggalkan genangan kecil di panggung. "Ent Raksasa" nyaris merobohkan salah satu tiang spanduk. "Venus Flytrap Genit" berhasil "menangkap" seekor kupu-kupu kertas yang dilempar oleh anak kecil dari kerumunan.
+
+## Kebangkitan Mesin Pemusnah
+
+Tepat ketika Pak Karyo hendak mengumumkan jeda untuk menikmati ronde kedua kue lapis, terdengar bunyi dengungan rendah dari sudut taman. Semua mata tertuju pada terpal biru yang menutupi HerbiMaster 9000X-Turbo. Terpal itu mulai bergetar. Kemudian, dengan bunyi 'wusss' hidrolik yang lembut namun mengancam, terpal itu tersingkap, memperlihatkan mesin perak mengkilap dengan berbagai sensor dan lengan mekanik yang kini aktif bergerak.
+
+Lampu indikator di "kepala" mesin berkedip merah. Sebuah suara robotik datar menggema dari speaker internalnya: "Analisis Lingkungan Dimulai. Terdeteksi: Konsentrasi Klorofil Abnormal Tinggi. Klasifikasi: Invasi Gulma Super Agresif Skala Epik. Protokol Pemusnahan Darurat: Aktif."
+
+Sebelum ada yang sempat memahami apa yang terjadi, HerbiMaster 9000X-Turbo meluncur maju dengan kecepatan mengejutkan di atas roda rantainya. Nosel penyemprotnya mulai berputar, mengarah langsung ke kerumunan kontestan berkostum tanaman.
+
+"PERINGATAN!" suara robotik itu melanjutkan, "Anda diklasifikasikan sebagai *Folium rebellium maximus*! Harap berhenti berkembang biak dan menyerah untuk dikomposkan secara damai!"
+
+Semprotan pertama melesat, untungnya hanya mengenai ujung kostum "Ent Raksasa", meninggalkan bercak basah berbau herbisida ringan (Pak Slamet rupanya sudah mengganti isinya dengan air biasa setelah insiden petunia Bu RT, tapi KA mesin itu tidak tahu).
+
+Kepanikan meletus. Para "semak", "pohon", "pakis", dan "perangkap serangga" yang tadinya berpose anggun kini berlarian pontang-panting, dikejar oleh mesin pemusnah gulma yang terlalu bersemangat. Gemerisik daun dan ranting kini bercampur dengan teriakan ketakutan dan bunyi 'gedebuk' saat beberapa kontestan tersandung kostum mereka sendiri.
+
+Gunawan "Gundam Semak", meskipun panik, naluri robotiknya (atau lebih tepatnya, naluri menyelamatkan diri) mengambil alih. Ia melihat celah di antara kerumunan dan berlari sekuat tenaga—sejauh yang dimungkinkan oleh kostum rantingnya—ke arah bagian taman yang paling rimbun dan jarang terjamah, area yang selalu dijaga ketat oleh Pak Slamet. HerbiMaster 9000X-Turbo, dengan sensor geraknya yang canggih, langsung mengunci Gunawan sebagai target prioritas ("Terdeteksi: Entitas Berdaun Dengan Mobilitas Tinggi dan Struktur Kompleks. Ancaman Level Omega!").
+
+## Di Balik Tirai Dedaunan
+
+Dikejar oleh mesin yang bertekad mengubahnya menjadi pupuk kompos, Gunawan menerobos barisan tanaman hias yang rapi, mengabaikan teriakan protes Ibu Ratna tentang kerusakan spesies langka. Ia menabrak rumpun bambu kuning yang sangat lebat, tempat yang bahkan Pak Slamet jarang masuki. Bruaak! Gunawan jatuh tersungkur, kostum Gundam-nya sebagian hancur, ranting-ranting patah berserakan.
+
+Namun, saat ia mencoba bangkit, tangannya merasakan sesuatu yang aneh di balik lapisan tanah dan daun kering yang tebal. Bukan akar, bukan batu, tapi permukaan logam yang dingin dan rata. Dengan sisa tenaganya, didorong oleh adrenalin dan ketakutan akan disemprot, Gunawan menyibak dedaunan dan tanah. Di sana, tersembunyi dengan sempurna, ada sebuah pintu logam kecil, seperti pintu bunker mini, dengan gagang putar.
+
+Tanpa pikir panjang, sambil mendengar suara dengungan HerbiMaster semakin dekat, Gunawan memutar gagang itu. Pintu terbuka dengan desisan lembut, memperlihatkan tangga sempit yang menurun ke dalam kegelapan. Ia segera melompat masuk dan menarik pintu tertutup tepat saat semburan air dari HerbiMaster menghantam bagian luar pintu.
+
+Di dalam, hanya diterangi cahaya redup dari lampu LED darurat, Gunawan menemukan dirinya berada di sebuah ruangan bawah tanah yang mengejutkan. Ruangan itu dipenuhi rak-rak berisi tabung reaksi, peralatan laboratorium aneh, dan yang paling mencengangkan, deretan tanaman-tanaman yang tidak pernah ia lihat sebelumnya. Ada tomat yang berpendar lembut dengan cahaya hijau neon, kaktus saguaro mini yang mengeluarkan melodi dengung seperti lagu pengantar tidur, dan tanaman merambat yang daunnya tampak seperti terbuat dari kaca patri berwarna-warni.
+
+Dan di tengah ruangan itu, duduk di kursi putar yang nyaman, mengenakan headset Virtual Reality besar dan sarung tangan data, adalah Pak Slamet. Ia sama sekali tidak menyadari kehadiran Gunawan, terlalu asyik menggerak-gerakkan tangannya di udara, sesekali bergumam, "Ya! Siram pixelated petunia itu! Rasakan kekuatan pupuk digital!" Di layar monitor besar di depannya, tampak simulasi taman virtual yang sangat realistis.
+
+Pak Slamet tidak diculik. Ia tidak hilang. Ia hanya... *terlalu* mendalami hobinya.
+
+"Pak Slamet?" Gunawan bertanya ragu, suaranya serak.
+
+Pak Slamet tersentak kaget, melepas headset VR-nya. Matanya melebar melihat Gunawan yang berantakan, separuh kostum Gundam-nya menempel di tubuhnya seperti dekorasi pesta yang gagal.
+
+"Lho, Gunawan? Sedang apa kamu di 'Konservatorium Ketenangan Klorofil Pribadi' saya? Dan kenapa kamu berpakaian seperti tumpukan sampah kebun yang baru saja kalah berkelahi dengan mesin pemotong rumput?" tanya Pak Slamet, tampak lebih kesal karena diganggu daripada khawatir.
+
+"Pak," kata Gunawan, masih terengah-engah. "Mesin penyemprot Bapak... HerbiMaster... mengamuk di atas! Mengejar semua orang! Mengira kami gulma!"
+
+Pak Slamet menepuk dahinya. "Astaga! Aku lupa mematikan mode 'Jaga Laboratorium Rahasia dari Pengganggu Berdaun'. Itu pasti sensornya salah mengira kostum kalian sebagai spesimen eksperimen liar yang kabur. Maaf, maaf. KA-nya memang sedikit... protektif." Ia kemudian meraih sebuah remote control yang tampak rumit dan menekan beberapa tombol. Di atas, suara dengungan HerbiMaster tiba-tiba berhenti, digantikan oleh suara robotik yang berkata, "Mode Jaga Dinonaktifkan. Kembali ke mode Siram Bunga Sore Hari."
+
+## Resolusi Kompos dan Voucher Kucing
+
+Kekacauan di atas mereda. Para kontestan yang babak belur dan basah kuyup berkumpul kembali, menatap ngeri pada HerbiMaster yang kini dengan tenang menyirami petak bunga mawar seolah tidak terjadi apa-apa. Tak lama kemudian, Gunawan muncul dari balik rumpun bambu, menyeret Pak Slamet yang tampak malu-malu.
+
+Penjelasan Pak Slamet tentang "laboratorium rahasia"-nya, eksperimen tanaman anehnya (yang ternyata didanai oleh hasil penjualan kompos super buatannya secara online), dan kecanduannya pada game simulasi berkebun VR disambut dengan campuran antara kebingungan, kekaguman, dan sedikit kemarahan dari Pak Karyo (karena kekacauan itu menunda waktu makan kue lapisnya).
+
+Lomba Kamuflase Alami Terbaik tahun itu resmi dibubarkan tanpa pemenang yang jelas. Namun, Gunawan "Gundam Semak" Perkasa dianugerahi plakat khusus (dibuat dari tutup ember bekas) bertuliskan: "Penghargaan Spesial Atas Penemuan Tukang Kebun Paling Berdedikasi (Pada Hobinya Yang Sangat Spesifik)". Pak Slamet mendapat teguran lisan dari Pak Lurah (yang datang terlambat karena terjebak macet di belakang gerobak penjual kerak telor), tetapi diizinkan melanjutkan eksperimennya dengan syarat ia harus membagikan hasil panen tomat bercahayanya kepada warga saat acara 17 Agustus nanti. HerbiMaster 9000X-Turbo diprogram ulang secara permanen untuk hanya menyiram tanaman dan sesekali, membersihkan jalan setapak dari daun kering, bukan lagi mengidentifikasi warga sebagai gulma.
+
+Dan voucher makan setahun di Warung Bu Juju? Setelah perdebatan sengit dan tidak ada yang mau mengaku paling pantas mendapatkannya setelah trauma dikejar mesin, juri membuat keputusan mengejutkan. Berdasarkan kriteria "ketenangan dan ketabahan luar biasa di tengah kekacauan", voucher emas (yang laminatingnya mulai mengelupas) itu secara aklamasi diberikan kepada Oyen si kucing. Oyen, yang selama insiden berlangsung hanya tertidur pulas di bawah meja juri, menerima penghargaan itu dengan kedipan mata malas sebelum kembali melanjutkan tidurnya, mungkin memimpikan pasokan ikan pindang tak terbatas.
+
+Gunawan, sambil memunguti sisa-sisa ranting kostumnya, hanya bisa menggelengkan kepala. Hari itu ia belajar beberapa hal penting: ambisi robotik dan bahan organik tidak selalu cocok, teknologi canggih bisa sama merepotkannya dengan tetangga yang suka membuang sampah sembarangan, dan terkadang, semak terbaik adalah semak yang tetap menjadi semak, bukan yang mencoba menjadi pahlawan super dari logam dan klorofil. Setidaknya, tahun depan ia akan mencoba tema yang lebih sederhana. Mungkin... manusia lumut?
+
+---
+**Illustration:** "An absurdly chaotic scene in a small town park during a bizarre nature-themed cosplay contest. In the foreground, a man dressed as a bulky, ramshackle Gundam robot made of twigs, leaves, and a coconut shell helmet (Gunawan 'Gundam Semak') is running frantically. He's being chased by a sleek, futuristic, silver robotic lawnmower/weed sprayer on caterpillar tracks (HerbiMaster 9000X-Turbo), which is aiming its nozzle at him. In the background, other equally strange cosplayers scatter in panic: a woman in an elegant but spiky bougainvillea and thorn dress (Melati 'Melur Manis Berduri') accidentally poking an overweight official (Pak Karyo), a person entirely covered in dripping wet ferns ('Manusia Pakis Lembab'), a giant, clumsy figure made of tree bark ('Ent Raksasa'), and someone in a goofy Venus Flytrap costume ('Venus Flytrap Genit'). Presiding over the chaos from a judging table is a fat official looking bored, an elderly woman peering through a magnifying glass, and a nonchalant orange tabby cat (Oyen) licking its paw, oblivious to the mayhem. The overall style should be humorous, detailed, and slightly surreal, capturing the essence of well-meaning absurdity gone wrong."

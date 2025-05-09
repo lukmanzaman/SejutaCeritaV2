@@ -1,0 +1,90 @@
+# Peraturan Baru Zebra Cross Galaksi Gergasi
+
+Basuki Pandomo memiliki hubungan yang rumit dengan trotoar. Bukan hubungan romantis, tentu saja, itu akan sangat aneh dan tidak higienis. Lebih seperti hubungan seorang kurator museum yang terlalu bersemangat dengan artefak yang sangat spesifik dan sering diabaikan: garis-garis putih penyeberangan jalan. Bagi Basuki, seorang staf rendahan di Divisi Penanggulangan Benang Kusut Perkotaan (sebuah departemen yang keberadaannya sering dipertanyakan bahkan oleh pegawainya sendiri), zebra cross adalah puncak peradaban urban, benteng terakhir akal sehat di tengah lautan aspal dan ketidaksabaran pengendara.
+
+Setiap pagi, perjalanannya ke kantor adalah sebuah ritual sakral observasi penyeberangan. Ia akan berdiri di tepi jalan, bukan hanya menunggu lampu hijau bagi pejalan kaki (jika ada, yang seringkali merupakan kemewahan utopis di kota ini), tetapi juga menganalisis sudut garis, kepekatan cat putih, jarak antar garis, dan yang paling penting, kepatuhan sesama pejalan kaki dan pengendara terhadap zona aman tersebut. Pelanggaran sekecil apa pun—sepeda motor yang berhenti *di atas* garis, pejalan kaki yang menyeberang dua meter *di samping* zebra cross—akan memicu serangkaian kertakan gigi dan gumaman tidak senang dari Basuki, yang dicatatnya dengan cermat dalam buku saku kecil berjudul "Observasi Pelanggaran Marka Jalan Vol. XVII".
+
+Obsesinya ini, tentu saja, membuatnya menjadi sosok yang agak… terisolasi. Rekan kerjanya di Divisi Penanggulangan Benang Kusut lebih sibuk dengan teka-teki silang atau memikirkan cara agar tumpukan benang kusut di gudang terlihat lebih artistik daripada fungsional. Obrolan makan siang Basuki tentang urgensi kampanye "Zebra Cross Adalah Sahabatmu" seringkali disambut dengan tatapan kosong atau saran halus untuk mencoba hobi baru, seperti mengumpulkan tutup botol atau merajut.
+
+## Kabar dari Langit dan Kegelisahan di Bumi
+
+Suatu Selasa pagi yang biasa-biasa saja, ketika Basuki sedang khusyuk mengukur lebar garis zebra cross ketiga dari ujung dengan meteran lipatnya (sebuah tindakan yang membuatnya mendapat tatapan curiga dari seorang pedagang kaki lima yang menjual obat kuat herbal), dunia memutuskan untuk menambahkan lapisan kerumitan baru ke dalam hidupnya. Kabar itu datang bukan melalui memo resmi atau pengumuman pemerintah yang jelas, melainkan melalui riak-riak percakapan di warung kopi langganannya, "Warung Kopi Seduh Semesta Pak Gembul".
+
+"Kau dengar soal Bintang Kejora mau meledak?" tanya Pak Gembul sambil menyodorkan segelas kopi hitam pekat yang aromanya bisa membangunkan mumi Firaun. Pak Gembul adalah pria gempal dengan kumis melintang yang tampaknya memiliki teori untuk segala hal, mulai dari kenapa harga bawang merah naik hingga dugaan adanya jaringan mata-mata tupai di taman kota.
+
+Basuki, yang sedang mencatat temuan terbarunya ("Garis ketiga dari utara, lebar menyusut 0.7cm, indikasi erosi cat dini atau pemuaian aspal musiman?"), mendongak dengan kening berkerut. "Bintang Kejora? Bukankah itu planet Venus, Pak Gembul? Dan planet tidak meledak, setidaknya tidak dalam jadwal waktu geologis yang relevan dengan kopi pagi kita."
+
+"Ah, bukan Bintang Kejora yang itu, Bas!" seru Pak Gembul, mengibaskan lap kotornya seolah mengusir ketidaktahuan Basuki. "Ini bintang lain! Namanya… uh… Betel-sesuatu? Beta-Jus? Pokoknya bintang raksasa merah di rasi Orion. Katanya bakal jadi supernova!"
+
+Seorang pelanggan lain, seorang pria kurus dengan kacamata tebal yang selalu membaca koran kemarin, menimpali, "Betelgeuse, Pak Gembul. Dan ya, saya baca di kolom astrologi kemarin. Katanya energinya akan membawa perubahan besar… mungkin diskon besar-besaran di mal?"
+
+Basuki menghela napas. Supernova. Peristiwa kosmik dahsyat yang melibatkan kematian bintang masif. Skalanya begitu besar, begitu jauh, sehingga terasa sama sekali tidak relevan dengan masalah mendesak di depan matanya: trotoar yang retak, pengendara motor yang menerobos lampu merah, dan cat zebra cross yang mulai pudar di Jalan Protokol Utama.
+
+"Supernova itu jaraknya ratusan tahun cahaya, Tuan-tuan," kata Basuki dengan nada sedikit menggurui. "Cahayanya memang akan terlihat terang, mungkin seperti bulan purnama kedua, tapi dampaknya pada kehidupan sehari-hari kita, terutama pada keselamatan penyeberangan jalan, kemungkinan besar nol." Ia kembali fokus pada buku sakunya, menggumamkan sesuatu tentang perlunya audit kualitas cat marka jalan se-kecamatan.
+
+Namun, dalam beberapa hari berikutnya, "supernova Beta-Jus" (nama yang tampaknya lebih populer daripada Betelgeuse) menjadi topik hangat. Berita di televisi menampilkan seorang ilmuwan bernama Dr. Nebula Bintoro, seorang wanita dengan rambut ditata menyerupai galaksi spiral dan kacamata berbentuk bintang. Penjelasannya, meskipun dimaksudkan untuk menenangkan, justru terdengar lebih membingungkan.
+
+"Ya, pemirsa sekalian," ujar Dr. Bintoro dengan senyum lebar yang sedikit terlalu antusias, "Betelgeuse memang menunjukkan tanda-tanda akan segera… yah, kita sebut saja 'mengalami transformasi energetik spektakuler'. Tapi jangan khawatir! Jaraknya aman. Efek utama di Bumi hanyalah pertunjukan cahaya kosmik yang luar biasa indah selama beberapa minggu. Anggap saja ini kembang api gratis dari alam semesta! Mungkin akan ada sedikit gangguan pada siaran sinetron favorit Anda atau sinyal Wi-Fi saat puncak ledakan, tapi Departemen Pariwisata sudah menyiapkan paket tur 'Menyaksikan Kelahiran Nebula' di titik-titik pandang terbaik!"
+
+Penjelasan ini, alih-alih menenangkan, justru memicu gelombang absurditas baru di kota. Pedagang kaki lima mulai menjajakan "Kacamata Anti-Radiasi Supernova" (yang tampak mencurigakan seperti kacamata hitam mainan). Muncul sekte-sekte kecil yang percaya supernova adalah pertanda kedatangan alien atau akhir dari era diskon daring. Harga jahe merah tiba-tiba melonjak karena rumor bahwa jahe dapat menangkal "gelombang kosmik negatif".
+
+Bagi Basuki, semua ini adalah distraksi massal yang berbahaya. Semakin banyak orang membicarakan bintang yang sekarat jutaan kilometer jauhnya, semakin sedikit perhatian yang mereka berikan pada bahaya nyata di depan hidung mereka: menyeberang jalan tanpa melihat kiri-kanan.
+
+"Mereka menatap langit mencari ledakan, padahal ledakan sesungguhnya bisa terjadi kapan saja di bawah hidung mereka jika sebuah bemo kehilangan rem!" keluh Basuki pada suatu sore di kantor, sambil mencoba mengurai benang layangan berwarna pelangi yang secara misterius tersangkut di kipas angin langit-langit. Rekan kerjanya hanya mengangguk samar, lebih tertarik pada pola rumit yang dibentuk benang itu di dinding.
+
+Kegelisahan Basuki memuncak ketika ia menemukan selebaran baru yang ditempel di tiang lampu dekat zebra cross favoritnya. Selebaran itu dikeluarkan oleh Dinas Perhubungan Kota, berjudul: "Panduan Singkat Menyeberang Jalan Selama Periode Aktivitas Supernova Tinggi". Isinya adalah campuran saran yang membingungkan dan tidak berguna, seperti "Hindari menatap langsung cahaya supernova saat berada di tengah jalan" dan "Jika terjadi gangguan sinyal lalu lintas akibat fluktuasi neutrino, gunakan penilaian terbaik Anda dan lambaikan tangan dengan sopan kepada pengendara".
+
+"Ini gila!" gumam Basuki, meremas selebaran itu. "Mereka lebih peduli neutrino daripada memastikan cat zebra cross terlihat jelas di malam hari!" Di sakunya, sebuah benda logam kecil terasa dingin: peluit kuningan model lama, hadiah dari almarhum kakeknya, seorang Pensiunan Ahli Peniup Peluit Profesional Antar-RT (sebuah profesi yang legitimasinya juga sering dipertanyakan). Peluit itu memiliki suara yang unik, melengking tinggi dan sedikit parau, tidak seperti peluit standar. Basuki jarang menggunakannya, tapi selalu membawanya sebagai semacam jimat keselamatan pejalan kaki. Ia tidak tahu betapa relevannya jimat itu akan segera menjadi.
+
+## Malam Pertunjukan Cahaya dan Kekacauan Marka Jalan
+
+Hari yang diperkirakan sebagai puncak kecerahan supernova Betelgeuse tiba dengan suasana antisipasi yang aneh. Langit sore berwarna jingga kemerahan, meskipun matahari sudah lama terbenam. Pemerintah kota, dalam semangat pariwisata kosmik yang digalakkan Dr. Nebula Bintoro, memasang layar-layar raksasa di beberapa alun-alun dan persimpangan utama untuk "menyiarkan" peristiwa tersebut, meskipun pada dasarnya orang hanya perlu mendongak.
+
+Basuki, tentu saja, tidak tertarik pada pertunjukan langit. Ia justru merasa cemas luar biasa. Pulang kerja sore itu adalah mimpi buruk. Jalanan dipenuhi orang-orang yang berjalan sambil menatap ke atas, tersandung trotoar, atau berhenti mendadak di tengah jalan untuk mengambil foto langit dengan ponsel mereka. Pengendara mobil dan motor sama kacaunya, melaju pelan sambil melirik ke langit, sesekali membunyikan klakson pada pejalan kaki yang tidak waspada (atau pada bintang itu sendiri, mungkin).
+
+Ia harus melewati persimpangan Jalan Protokol Utama, tempat sebuah layar raksasa telah dipasang. Kerumunan sudah berkumpul, mata mereka terpaku pada titik cahaya redup di langit yang perlahan-lahan mulai bertambah terang. Di tengah kerumunan, Basuki melihat tetangganya, Ibu Retno, melambai-lambaikan tas belanja dengan antusias. "Diskonnya mulai, Bas! Lihat sorot lampunya!" teriaknya, jelas salah mengira cahaya awal supernova sebagai lampu sorot promosi mal.
+
+Di sudut persimpangan, berdiri Sersan Kelip, petugas lalu lintas yang terkenal lebih peduli pada kilap sepatunya daripada arus kendaraan. Saat ini, ia sedang sibuk menggosok lencananya dengan kain mikrofiber, sesekali melirik ke langit dengan ekspresi bosan, seolah supernova adalah gangguan rutin seperti kemacetan jam pulang kerja.
+
+Basuki menarik napas dalam-dalam, menggenggam erat peluit kuningan di sakunya. Ia harus menyeberang. Zebra cross di depannya tampak seperti medan perang potensial. Ia menunggu lampu pejalan kaki menyala hijau (sebuah keajaiban kecil di tengah kekacauan), lalu melangkah dengan hati-hati ke atas garis-garis putih itu.
+
+Tepat ketika ia berada di tengah jalan, langit meledak dalam cahaya putih kebiruan yang hening namun intens. Kerumunan orang bersorak. Cahaya itu begitu terang hingga bayangan benda-benda menjadi tajam dan jelas seperti siang hari bolong. Basuki menyipitkan mata, mencoba tetap fokus pada tujuannya: trotoar di seberang.
+
+Lalu, sesuatu yang aneh terjadi. Sesuatu yang tidak ada dalam penjelasan Dr. Nebula Bintoro tentang "gangguan sinyal Wi-Fi minor". Terdengar bunyi *klik* serentak dari semua pengatur lampu lalu lintas di persimpangan, diikuti keheningan total. Lampu merah, kuning, hijau—semuanya padam. Serentak, semua klakson mobil modern yang bergantung pada elektronik terdiam. Hanya suara gumaman kerumunan dan desisan samar dari langit yang terdengar.
+
+Namun, bukan itu bagian teranehnya. Di bawah kakinya, zebra cross mulai bereaksi terhadap cahaya supernova. Garis-garis putih itu mulai bersinar dengan cahaya putih keperakan yang lembut, semakin lama semakin terang. Dan kemudian, suara itu dimulai. Dengungan harmonis yang aneh, bernada tinggi dan merdu, tampaknya berasal dari cat marka jalan itu sendiri.
+
+Seluruh persimpangan terdiam. Kerumunan yang tadinya menatap langit kini terpaku pada zebra cross yang bersinar dan berdengung. Cahayanya indah, suaranya membius. Orang-orang mulai mendekat, mata mereka terpaku pada garis-garis bercahaya itu, seolah terhipnotis oleh nyanyian sirene dari aspal. Sersan Kelip menjatuhkan kain mikrofibernya, mulutnya sedikit terbuka, matanya memantulkan cahaya aneh dari zebra cross.
+
+Basuki merasa pusing. Dengungan itu menusuk telinganya, membuatnya ingin menutup telinga, tetapi tangannya masih mencengkeram peluit di saku. Ia melihat sekeliling dengan panik. Semua orang—pejalan kaki, pengendara yang keluar dari mobil mereka—terpaku pada zebra cross.
+
+Dan saat itulah ia melihatnya. Dari ujung jalan yang agak gelap, sebuah truk es krim tua berwarna merah muda dengan gambar badut tersenyum yang menyeramkan melaju dengan kecepatan sedang. Tidak terlalu cepat, tapi jelas tidak terkendali. Sopirnya, seorang pria gemuk berkumis, juga menatap nanar ke arah zebra cross yang bersinar, tangannya terkulai lemas di setir. Truk itu melaju lurus ke arah kerumunan yang terhipnotis.
+
+Tidak ada klakson. Tidak ada teriakan peringatan. Hanya dengungan harmonis yang membius dan cahaya putih kebiruan dari langit.
+
+Naluri Basuki mengambil alih. Bukan naluri kepahlawanan kosmik, tapi naluri sederhana seorang pengamat setia keselamatan zebra cross. Ia tahu apa yang harus dilakukan. Dengan tangan gemetar, ia mengeluarkan peluit kuningan tua dari sakunya, menarik napas dalam-dalam, dan meniupnya sekuat tenaga.
+
+Suara yang keluar bukanlah siulan polisi standar. Itu adalah lengkingan parau yang menusuk, nada tinggi yang pecah dan tidak harmonis, seperti jeritan burung logam yang sedang sakit gigi. Suara itu merobek keheningan dan memecah harmoni dengungan zebra cross.
+
+Efeknya instan. Orang-orang tersentak seolah terbangun dari mimpi. Dengungan zebra cross tergagap, cahayanya berkedip tidak menentu. Sopir truk es krim mengerjap, matanya melebar ngeri melihat kerumunan di depannya, dan membanting rem sekuat tenaga. Truk berhenti mendadak dengan decitan ban yang memekakkan telinga, hanya beberapa meter dari tepi kerumunan. Es krim cone raksasa di atap truk bergoyang hebat dan jatuh dengan bunyi gedebuk tumpul.
+
+Keheningan jatuh lagi, kali ini dipenuhi ketegangan dan kebingungan. Semua mata kini tertuju pada Basuki Pandomo, yang masih berdiri di tengah zebra cross yang kini cahayanya mulai meredup, peluit kuningan tergenggam di tangannya.
+
+## Akibat dari Cahaya dan Suara Aneh
+
+Kekacauan pasca-supernova dan insiden truk es krim butuh beberapa jam untuk mereda. Zebra cross perlahan berhenti bersinar dan berdengung saat efek cahaya aneh dari supernova memudar. Sistem lalu lintas tetap mati total, memaksa polisi (yang akhirnya muncul setelah Sersan Kelip berhasil menemukan kembali kain mikrofibernya) untuk mengatur lalu lintas secara manual dengan gaya yang tampak kikuk dan ketinggalan zaman.
+
+Basuki Pandomo, sang staf rendahan Divisi Penanggulangan Benang Kusut, mendadak menjadi pahlawan lokal. Bukan karena ia menatap supernova dengan berani atau memahami fisika neutrino, tetapi karena ia, dengan peluit warisan kakeknya yang bersuara mengerikan, telah menyelamatkan puluhan orang dari ancaman nyata sebuah truk es krim yang lepas kendali akibat hipnotis marka jalan.
+
+Wawancara singkat muncul di berita lokal. "Saya hanya melakukan apa yang harus dilakukan setiap pejalan kaki yang bertanggung jawab," kata Basuki, tampak sedikit bingung dengan perhatian itu, sambil tanpa sadar mengelap peluitnya dengan saputangan. "Yang terpenting adalah waspada di area penyeberangan. Zebra cross, Anda tahu, bisa sangat tidak terduga."
+
+Dr. Nebula Bintoro muncul lagi di televisi nasional malam itu, kali ini dengan model tata rambut nebula kepiting yang lebih kompleks. "Fenomena zebra cross bercahaya dan berdengung itu?" ia menjelaskan dengan antusiasme yang sama. "Ah, ya! Tim kami menyimpulkan itu adalah kasus klasik resonansi kuantum temporer antara pigmen titanium dioksida dalam cat marka jalan standar ISO 345b dan fluktuasi neutrino sub-harmonik yang dilepaskan selama fase pendinginan cepat pasca-ledakan Betelgeuse. Sangat menarik! Tentu saja, tidak berbahaya secara inheren, kecuali jika Anda kebetulan mengemudikan truk es krim pada saat itu." Penjelasannya disambut dengan kebingungan kolektif di seluruh negeri.
+
+Kehidupan Basuki Pandomo perlahan kembali normal, atau setidaknya, senormal mungkin bagi seseorang yang bekerja mengurai benang kusut dan terobsesi pada zebra cross. Ia kembali ke rutinitas paginya, mengukur garis putih, mencatat pelanggaran di buku saku Vol. XVIII. Namun, ada sesuatu yang berubah. Ia membawa peluit kuningan itu dengan rasa hormat baru, sesekali mengeluarkannya dari saku dan menatapnya dengan campuran antara bangga dan sedikit ngeri.
+
+Pemerintah kota, dalam kebijaksanaannya yang tak terbatas, memutuskan bahwa solusi terbaik untuk mencegah "insiden resonansi kuantum cat marka jalan" di masa depan adalah dengan mengganti semua cat zebra cross di kota dari putih standar menjadi warna… magenta pudar. Keputusan ini, tentu saja, memicu protes keras dari Asosiasi Pelukis Garis Jalan Nasional dan kelompok lobi baru yang misterius bernama "Front Pembela Kemurnian Warna Putih Zebra Cross".
+
+Basuki hanya bisa menghela napas melihat perkembangan baru ini. Magenta pudar? Bagaimana ia bisa mengukur tingkat kepudaran cat dengan benar jika warna dasarnya sudah pudar? Dan apakah magenta pudar akan cukup terlihat oleh pengendara di malam berkabut? Ini adalah masalah baru, tantangan baru bagi seorang penjaga setia keselamatan penyeberangan jalan. Supernova mungkin telah berlalu, tetapi perjuangan untuk trotoar yang aman dan marka jalan yang masuk akal terus berlanjut. Dan Basuki Pandomo, bersenjatakan buku saku dan peluit bersuara anehnya, siap untuk menghadapi apa pun yang dilemparkan oleh alam semesta—atau birokrasi kota—padanya.
+
+---
+**Illustration:** "An absurdly chaotic city intersection at night, illuminated by the eerie blue-white light of a distant supernova in the sky. Below, the white stripes of a zebra crossing are glowing brightly and emitting visible musical notes. A crowd of hypnotized people are staring blankly at the glowing stripes. In the middle of the zebra crossing stands a nervous, middle-aged man in slightly rumpled office attire (Basuki Pandomo), blowing fiercely into an old-fashioned brass whistle that emits jagged, discordant sound waves. An out-of-control, pink ice cream truck with a creepy smiling clown logo is screeching to a halt just inches from the mesmerized crowd. A police officer (Sersan Kelip) nearby is ignoring the chaos, intensely polishing his badge. The overall style is comical, slightly surreal, with exaggerated character expressions."

@@ -1,0 +1,110 @@
+# Operasi Penyelamatan Ikan Mas yang Keliru
+
+## Prolog di Tepi Air yang Mencurigakan Tenang
+
+Desa Tirta Menguap bukanlah tempat yang akan Anda temukan di peta wisata mana pun, kecuali mungkin peta yang digambar oleh seorang kartografer yang sedang mengalami krisis paruh baya dan memutuskan bahwa garis pantai yang berliku-liku adalah metafora yang pas untuk jalan hidupnya yang penuh penyesalan. Desa ini terletak di lekukan danau yang begitu luas hingga cakrawalanya tampak malu-malu untuk menunjukkan diri, diselimuti kabut pagi yang persisten seolah danau itu sendiri baru bangun tidur dan belum sempat menyikat gigi. Sumber nama "Tirta Menguap" sendiri hilang ditelan waktu, atau mungkin hanya dilupakan karena penduduknya terlalu sibuk memikirkan hal-hal yang lebih mendesak, seperti mengapa harga pakan ikan naik lagi atau apakah suara gemericik aneh dari balik rumpun bambu itu sekadar angin atau, seperti yang diyakini Bu Lilis, arwah penunggu danau yang sedang berkumur.
+
+Di tepian danau inilah, di antara hamparan eceng gondok yang ambisius dan dermaga kayu reyot yang lebih mirip susunan puzzle yang menyerah pada gravitasi, Pak Sobirin menjalani hidupnya. Pak Sobirin adalah seorang pria yang mendekati usia di mana punggungnya lebih sering berbunyi daripada ponselnya. Profesinya adalah peternak ikan keramba, sebuah pekerjaan yang menuntut kesabaran tingkat tinggi, toleransi terhadap bau amis yang abadi, dan kemampuan untuk berdebat sengit dengan burung bangau tentang hak kepemilikan ikan.
+
+Keramba-keramba Pak Sobirin, jalinan jaring dan bambu yang mengapung dengan gaya gravitasi yang unik, adalah rumah bagi ratusan ikan nila, patin, dan, yang paling utama, ikan mas. Di antara ikan mas tersebut, ada satu individu yang menonjol, seekor ikan mas koki bernama Blorok. Blorok, menurut keyakinan teguh Pak Sobirin yang tak tergoyahkan oleh skeptisisme siapa pun (termasuk Blorok sendiri, yang sejauh ini belum menunjukkan tanda-tanda kesadaran diri apalagi kejeniusan), adalah ikan terpintar di seluruh cekungan danau. Pak Sobirin sering mengklaim Blorok bisa memprediksi cuaca berdasarkan gelembung udara yang dikeluarkannya, atau bahwa Blorok sengaja berenang membentuk pola tertentu untuk mengingatkannya agar tidak lupa membeli kopi. Tentu saja, tidak ada bukti ilmiah yang mendukung klaim ini, tetapi di Desa Tirta Menguap, bukti ilmiah sering kali dianggap sebagai gangguan yang tidak perlu terhadap narasi pribadi yang jauh lebih menarik.
+
+Selain ikan-ikannya, Pak Sobirin juga berbagi pekarangannya dengan makhluk lain: Kartono. Kartono adalah seekor kura-kura air tawar yang ditemukan Pak Sobirin bertahun-tahun lalu, tersangkut di jaring ikan dengan ekspresi yang bisa diartikan sebagai kebingungan ringan atau kontemplasi mendalam tentang sifat fana dari keberadaan jaring ikan. Sejak saat itu, Kartono tumbuh menjadi spesimen yang mengesankan, tempurungnya sebesar nampan hajatan dan gerakannya begitu lambat sehingga membuat siput terlihat seperti atlet sprinter. Pak Sobirin umumnya menganggap Kartono sebagai perabot hidup yang sesekali perlu diberi makan selada. Ia lamban, pendiam, dan memiliki hobi aneh mengumpulkan benda-benda kecil mengkilap yang ditemukannya di sekitar pekarangan. Pak Sobirin tidak pernah terlalu memikirkannya; baginya, Kartono hanyalah bagian dari lanskap, seperti halnya eceng gondok atau keluhan Bu Lilis tentang persendiannya.
+
+Ah, Bu Lilis. Tetangga terdekat Pak Sobirin, seorang janda dengan rambut disanggul ketat seolah menahan segudang teori konspirasi dan keyakinan takhayul. Baginya, setiap kejadian yang sedikit saja di luar kebiasaan—daun jatuh dengan pola aneh, kucing bersin tiga kali berturut-turut, atau Pak Sobirin lupa menyapa—adalah pertanda dari alam gaib atau akibat dari kelalaian ritual tertentu. Baru beberapa minggu lalu, Bu Lilis kehilangan bros kupu-kupu imitasi kesayangannya, sebuah perhiasan plastik berkilauan yang menurutnya memiliki kekuatan untuk menangkal energi negatif (dan lalat buah). Kehilangannya menjadi topik pembicaraan selama berhari-hari, diselingi spekulasi tentang jin pencuri perhiasan atau kemungkinan bros itu telah bertransformasi menjadi capung ajaib. Pak Sobirin hanya mengangguk sopan, diam-diam menduga bros itu mungkin berakhir di dasar danau atau tersapu angin ke provinsi sebelah. Sedikit yang ia tahu, benda berkilauan murahan itu akan segera memainkan peran dalam drama absurd yang siap membentang di depan mata.
+
+## Fenomena Ikan Terbang dan Sepatu Bot Misterius
+
+Semua dimulai pada suatu Selasa pagi yang cerah namun mencurigakan. Matahari bersinar terlalu antusias, seolah mencoba mengkompensasi sesuatu. Pak Sobirin, bersenjatakan ember pakan dan optimisme pagi yang belum terkikis oleh realitas, berjalan menuju kerambanya. Ia bersiul pelan, sebuah melodi tanpa nada yang hanya dipahami oleh dirinya sendiri dan mungkin beberapa ikan patin yang kurang diskriminatif.
+
+Namun, siulannya terhenti mendadak. Sesuatu yang ganjil menarik perhatiannya. Di atap gubuk penyimpan jaringnya, bertengger dengan canggung seolah sedang mempertimbangkan karier baru sebagai penangkal petir, adalah seekor ikan nila berukuran sedang. Ikan itu tampak sama bingungnya dengan Pak Sobirin.
+
+"Lho?" gumam Pak Sobirin, mengucek matanya. Mungkin sisa kopi semalam terlalu kuat. Ia mendekat, memastikan. Benar, seekor ikan nila, lengkap dengan sisik yang berkilauan di bawah sinar matahari pagi, terdampar di genteng seng. Bagaimana mungkin? Apakah burung bangau sekarang memiliki selera humor yang aneh? Atau apakah ini bentuk protes baru dari para ikan terhadap kualitas pakan?
+
+Pak Sobirin mengambil tangga, dengan hati-hati menurunkan ikan malang itu (yang untungnya masih hidup, meskipun jelas-jelas mengalami hari yang buruk), dan mengembalikannya ke keramba dengan sedikit ceramah tentang bahaya terbang tanpa lisensi. Ia mencoba mengabaikan kejadian itu sebagai anomali tunggal, sebuah cegukan kosmik dalam rutinitas hariannya yang biasanya dapat diprediksi.
+
+Namun, keesokan harinya, anomali itu berkembang biak. Seekor ikan patin ditemukan meringkuk di dalam sepatu bot karet Pak Sobirin yang diletakkan di teras. Sepatu bot itu kering kerontang. Bagaimana ikan itu bisa masuk ke sana tanpa meninggalkan jejak basah sedikit pun? Pak Sobirin mulai merasa sedikit resah. Ini bukan lagi sekadar anomali; ini mulai terasa seperti lelucon rumit yang dimainkan oleh alam semesta, atau lebih buruk lagi, oleh Bu Lilis.
+
+"Pasti ada hubungannya dengan bros kupu-kupu itu!" seru Bu Lilis ketika mendengar kabar tersebut, matanya berbinar dengan keyakinan seorang nabi yang baru saja menerima wahyu melalui secangkir teh basi. "Penunggu danau marah karena perhiasan kesayangannya hilang! Ikan-ikan ini adalah peringatan! Sebentar lagi, mungkin giliran ayam-ayam kita yang ditemukan sedang bermain catur di balai desa!"
+
+Pak Sobirin berusaha keras untuk tidak memutar bola matanya. "Bu Lilis," katanya dengan sabar, "ikan tidak bisa bermain catur. Dan saya cukup yakin penunggu danau punya urusan yang lebih penting daripada mengurus bros imitasi." Tapi Bu Lilis tak tergoyahkan. Ia mulai menyebarkan teorinya ke seluruh desa, menambahkan detail-detail dramatis tentang bayangan hitam di permukaan air dan suara tawa cekikikan di malam hari. Desa Tirta Menguap, yang selalu haus akan sedikit drama untuk memecah monoton, menyambut teori ini dengan antusiasme yang mengkhawatirkan.
+
+Dalam beberapa hari berikutnya, "migrasi" ikan yang aneh ini terus berlanjut. Seekor ikan mas ditemukan di dalam kaleng kerupuk kosong di warung kopi Pak Jeje, posisinya seolah sedang asyik membaca koran bekas yang tergeletak di sebelahnya (ini adalah interpretasi Pak Sobirin, tentu saja; kemungkinan besar ikan itu hanya kebetulan mendarat di sana dengan posisi yang sugestif). Dua ekor nila kecil ditemukan tersangkut di antena televisi rumah Pak RT. Dan puncaknya, Blorok, ikan mas koki jenius kesayangan Pak Sobirin, menghilang dari kerambanya.
+
+Ini adalah titik kritis bagi Pak Sobirin. Kehilangan nila dan patin itu menyebalkan, tapi kehilangan Blorok adalah bencana pribadi, sebuah tragedi perikanan skala epik. Kepanikan mulai mencengkeramnya. Ia memeriksa jaring keramba berkali-kali. Tidak ada lubang. Tidak ada tanda-tanda predator. Hanya kekosongan berbentuk Blorok di hatinya (dan di kerambanya). Teori Bu Lilis tentang penunggu danau yang murka mulai terdengar... yah, tidak masuk akal, tapi setidaknya *sesuatu*.
+
+Di tengah kepanikannya, ia melihat Kartono si kura-kura. Makhluk lamban itu sedang berjemur di tepi kolam kecilnya, tampak sama sekali tidak terpengaruh oleh krisis perikanan yang sedang berlangsung. Di dekatnya, tergeletak di atas batu, ada sesuatu yang berkilauan tertimpa sinar matahari. Pak Sobirin menyipitkan mata. Tampak seperti... bros? Bros kupu-kupu? Ah, mungkin hanya pantulan cahaya atau salah satu sampah mengkilap yang biasa dikumpulkan Kartono. Ia terlalu sibuk memikirkan Blorok untuk memberikan perhatian lebih. Sebuah kelalaian yang akan segera ia sesali.
+
+## Inspektur Jatmiko dan Formulir Berlapis Tujuh
+
+Kabar tentang ikan-ikan yang berperilaku eksentrik di Desa Tirta Menguap akhirnya sampai ke telinga pihak berwenang, atau lebih tepatnya, ke meja seorang birokrat tingkat menengah di Dinas Perikanan Kabupaten yang kebetulan sedang mencari alasan untuk melakukan perjalanan dinas ke luar kota. Maka, datanglah Inspektur Jatmiko.
+
+Inspektur Jatmiko tiba dengan mobil dinas berwarna biru pudar yang bunyinya seperti sedang menderita asma kronis. Ia adalah seorang pria berperawakan sedang, berkacamata tebal, dan membawa sebuah tas kerja yang menggembung mencurigakan, seolah berisi bukan hanya dokumen, tapi juga ambisi birokrasi yang belum terwujud dan mungkin beberapa bekal roti lapis.
+
+"Selamat siang, Bapak Sobirin," sapanya dengan nada datar yang menyiratkan bahwa 'selamat' adalah konsep relatif yang tunduk pada peraturan dan formulir yang berlaku. "Saya Inspektur Jatmiko dari Dinas Perikanan. Saya di sini untuk menyelidiki laporan mengenai... *checks notes*... 'anomali perilaku fauna akuatik non-standar'."
+
+Pak Sobirin, yang mengharapkan bantuan praktis atau setidaknya simpati, hanya bisa melongo. "Anomali perilaku fauna akuatik non-standar?" ulangnya. "Maksud Anda ikan saya yang tiba-tiba hobi panjat atap dan baca koran?"
+
+Inspektur Jatmiko mengabaikan sarkasme halus itu. Ia membuka tas kerjanya dan mengeluarkan setumpuk formulir yang tampak lebih tebal dari kamus besar. "Pertama-tama, kita perlu mengisi Formulir Laporan Awal Kejadian Luar Biasa Perikanan, kode FLAKLBP-01A. Mohon sebutkan nama lengkap, NIK, jenis kelamin ikan yang pertama kali menunjukkan anomali, perkiraan waktu kejadian, kondisi cuaca saat itu, dan apakah Bapak memiliki riwayat alergi terhadap plankton."
+
+Interaksi selanjutnya adalah sebuah simfoni absurditas birokrasi. Inspektur Jatmiko menanyakan pertanyaan-pertanyaan yang semakin tidak relevan ("Apakah ikan nila di atap menunjukkan preferensi terhadap genteng jenis tertentu?", "Apakah ikan patin di sepatu bot mengeluarkan opini verbal mengenai kenyamanan alas kaki tersebut?"), sementara Pak Sobirin berusaha menjelaskan situasi dengan bahasa sederhana, yang selalu dijawab Inspektur Jatmiko dengan permintaan untuk mengisi sub-formulir baru (Formulir Deskripsi Lokasi Penemuan Non-Akuatik, FDLPNA-03C; Formulir Analisis Potensi Motivasi Migrasi Vertikal Fauna, FAPMMVF-07B).
+
+Bu Lilis, tentu saja, tidak mau ketinggalan. Ia mendekati Inspektur Jatmiko dengan penuh semangat, memaparkan teorinya tentang penunggu danau dan bros kupu-kupu yang hilang. Inspektur Jatmiko mendengarkan dengan saksama, lalu dengan tenang mengeluarkan Formulir Laporan Dugaan Intervensi Entitas Metafisik dalam Ekosistem Perairan, kode FLDIEMEP-11X. "Mohon deskripsikan wujud entitas, frekuensi penampakan, dan apakah entitas tersebut memiliki NPWP," katanya tanpa ekspresi. Bu Lilis mundur perlahan, menyadari bahwa birokrasi mungkin lebih menakutkan daripada hantu.
+
+Selama beberapa jam berikutnya, Inspektur Jatmiko melakukan "investigasi lapangan". Ini sebagian besar melibatkan pengukuran suhu air dengan termometer digital yang sering error, pengambilan sampel lumpur yang ia masukkan ke dalam kantong plastik berlabel rumit, dan wawancara formal dengan Kartono si kura-kura.
+
+"Subjek K," catat Inspektur Jatmiko dalam formulirnya, mengamati Kartono yang hanya diam menatapnya. "Menunjukkan tingkat kooperasi yang rendah. Tidak memberikan respons verbal terhadap pertanyaan standar. Teramati adanya akumulasi objek reflektif non-organik di habitat subjek. Merekomendasikan observasi lebih lanjut dan pengisian Formulir Evaluasi Potensi Keterlibatan Reptilia dalam Insiden Perikanan, kode FEPKRIP-05G."
+
+Pak Sobirin menyaksikan semua ini dengan campuran antara putus asa dan geli. Ia melihat Inspektur Jatmiko mengamati bros kupu-kupu imitasi yang tergeletak di dekat Kartono. "Itu," kata Pak Sobirin, "mungkin punya Bu Lilis. Hilang beberapa minggu lalu."
+
+Inspektur Jatmiko mengambil bros itu dengan pinset steril. "Objek artifisial berbentuk serangga lepidoptera," gumamnya. "Berpotensi menjadi vektor kontaminasi atau... *memeriksa formulir*... alat pemicu respons akuatik tak terduga. Akan dilampirkan sebagai Barang Bukti BB-Kupu01." Ia memasukkan bros itu ke dalam kantong plastik lain.
+
+Pak Sobirin menggelengkan kepala. Jelas Inspektur ini tidak akan menemukan Blorok. Ia harus mengambil tindakan sendiri. Malam itu, ia memutuskan, ia akan berjaga di dekat keramba.
+
+## Pengintaian Malam dan Wahyu Berkaki Empat
+
+Malam turun di Desa Tirta Menguap seperti selimut beludru yang sedikit lembab. Suara jangkrik bersaing dengan dengkuran lembut dari rumah Pak RT dan sesekali, suara batuk mobil dinas Inspektur Jatmiko yang diparkir di dekat balai desa. Pak Sobirin, berbekal senter, kopi pahit dalam termos, dan tekad baja seorang peternak yang kehilangan ikan kesayangannya, menyelinap ke dekat kerambanya. Ia bersembunyi di balik rumpun talas yang cukup besar untuk menyembunyikan seekor kerbau kecil, atau setidaknya seorang pria paruh baya yang sedang menjalankan misi pengintaian rahasia.
+
+Keheningan hanya dipecah oleh suara riak air yang lembut dan detak jantung Pak Sobirin sendiri yang terasa lebih keras dari biasanya. Ia menunggu. Satu jam berlalu. Lalu dua jam. Kantuk mulai menyerang, membisikkan rayuan tentang kasur empuk dan mimpi tentang Blorok memenangkan kontes kecantikan ikan tingkat kabupaten.
+
+Tepat ketika Pak Sobirin hampir menyerah pada kantuk, ia mendengar suara. Bukan suara gemericik biasa. Ini lebih seperti... gesekan pelan di tepi keramba. Ia menajamkan pandangannya, menyipitkan mata menembus kegelapan.
+
+Dan kemudian ia melihatnya. Sosok gelap dan rendah bergerak perlahan di tepi keramba. Awalnya ia mengira itu adalah biawak besar atau mungkin sejenis makhluk air malam yang belum terklasifikasi oleh Inspektur Jatmiko. Tapi saat sosok itu bergerak ke area yang sedikit diterangi cahaya bulan sabit, Pak Sobirin menahan napas.
+
+Itu Kartono.
+
+Kura-kura raksasa itu berada tepat di tepi keramba. Gerakannya yang biasanya lamban kini tampak memiliki tujuan yang aneh. Dan di mulutnya... di mulutnya terjepit sesuatu yang berkilauan samar di bawah cahaya bulan.
+
+Pak Sobirin memicingkan mata lagi. Itu... bros kupu-kupu! Bros imitasi milik Bu Lilis yang tadi siang disita Inspektur Jatmiko sebagai barang bukti! Bagaimana bisa ada pada Kartono sekarang? Apakah Inspektur Jatmiko ceroboh? Atau apakah Kartono memiliki bakat terpendam sebagai pencuri barang bukti?
+
+Yang lebih aneh lagi adalah apa yang dilakukan Kartono dengan bros itu. Ia mencondongkan kepalanya ke atas air di dekat jaring keramba, menggerakkan bros itu naik turun dengan gerakan yang sangat familiar. Gerakan yang sama persis seperti yang dilakukan Pak Sobirin setiap pagi saat menaburkan pakan ikan, gerakan yang selalu menarik perhatian ikan-ikan untuk berkumpul.
+
+Dan berhasil! Beberapa ikan mas mendekat ke permukaan, tertarik oleh kilauan bros dan gerakan ritmis itu. Dengan ketangkasan yang mengejutkan untuk makhluk seukurannya, Kartono menggunakan moncongnya untuk dengan lembut mendorong salah satu ikan mas (bukan Blorok, syukurlah) melewati tepi jaring keramba yang sedikit kendur di satu sisi (yang luput dari pemeriksaan Pak Sobirin dan Inspektur Jatmiko). Ikan itu jatuh dengan bunyi 'plop' lembut ke dalam genangan air kecil di darat.
+
+Kemudian, dengan hati-hati, Kartono mulai mendorong ikan itu dengan moncongnya, menggiringnya menjauh dari keramba menuju... entah ke mana.
+
+Pak Sobirin terpaku di tempat persembunyiannya, otaknya berusaha memproses pemandangan absurd di depannya. Kartono. Si lamban, si pengumpul barang rongsokan. Ternyata dialah dalang di balik hilangnya ikan-ikan? Tapi mengapa? Dan bagaimana dia mendapatkan bros itu lagi?
+
+Saat itulah sebuah ingatan melintas di benak Pak Sobirin. Beberapa minggu lalu, sebelum bros itu hilang, Bu Lilis pernah meminjamkannya kepada Pak Sobirin untuk dipakai ke acara hajatan di desa sebelah (Pak Sobirin merasa penampilannya kurang "meriah"). Sepulangnya, dalam keadaan sedikit lelah dan linglung, ia melepas bros itu dan meletakkannya di meja kecil dekat kolam Kartono. Ia benar-benar lupa mengembalikannya sampai Bu Lilis mulai heboh mencarinya. Pasti saat itulah Kartono menemukannya dan menambahkannya ke koleksi benda mengkilapnya.
+
+Dan gerakan memberi makan itu... Kartono pasti sering melihat Pak Sobirin melakukannya setiap hari. Kura-kura itu, dalam logikanya yang reptilia dan mungkin sedikit membingungkan, meniru gerakan itu. Bukan karena kecerdasan tersembunyi atau niat jahat, tapi mungkin karena... kebiasaan? Atau mungkin, dalam pikirannya yang sederhana, ia melihat keramba sebagai penjara dan mencoba "menyelamatkan" teman-teman bersisiknya dengan memindahkan mereka ke tempat yang dianggapnya lebih baik – atap, sepatu bot, kaleng kerupuk. Sebuah operasi penyelamatan filantropis yang sangat, sangat keliru.
+
+## Epilog: Keseimbangan Baru dan Laporan Akhir
+
+Pak Sobirin keluar dari persembunyiannya, tidak marah, hanya... bingung tak terkira. "Kartono?" panggilnya pelan.
+
+Kura-kura itu berhenti mendorong ikan mas di darat. Ia menoleh perlahan, bros kupu-kupu masih terjepit di mulutnya, matanya yang kecil tampak kosong seperti biasa. Tidak ada tanda-tanda rasa bersalah atau pemahaman. Ia hanya seekor kura-kura yang melakukan sesuatu yang menurut logikanya sendiri masuk akal.
+
+Dengan lembut, Pak Sobirin mengambil ikan mas itu dan mengembalikannya ke keramba. Ia kemudian mengambil bros kupu-kupu dari mulut Kartono. Kura-kura itu tidak melawan, hanya mengedipkan matanya perlahan.
+
+Keesokan paginya, Pak Sobirin mengembalikan bros itu kepada Bu Lilis, dengan penjelasan yang disederhanakan tentang bagaimana Kartono "menemukannya". Bu Lilis, tentu saja, langsung menyimpulkan bahwa ini adalah campur tangan arwah baik yang mengembalikan barang hilang melalui perantara seekor kura-kura bijaksana.
+
+Inspektur Jatmiko, setelah diberitahu (lagi-lagi, versi yang disederhanakan) tentang peran Kartono, tampak sedikit kecewa karena teorinya tentang medan magnetik dan intervensi metafisik tidak terbukti. Namun, ia dengan cepat beradaptasi. Laporan akhirnya, setebal buku telepon kota kecil, menyimpulkan bahwa insiden tersebut disebabkan oleh "Fenomena Relokasi Fauna Akuatik Spontan Terinduksi Refleksi Cahaya Artifisial melalui Agen Reptilia Non-Malevolen dalam Konteks Disorientasi Habitat Temporer". Atau semacam itulah. Intinya, kasus ditutup. Bagaimana bros itu kembali dari kantong barang bukti ke mulut Kartono tidak pernah dijelaskan secara memuaskan; Inspektur Jatmiko hanya bergumam tentang "anomali prosedur penyimpanan barang bukti minor".
+
+Dan Blorok? Ikan mas koki jenius itu ditemukan beberapa jam kemudian, dalam kondisi baik-baik saja, berenang dengan gembira di dalam teko teh porselen milik Inspektur Jatmiko yang tertinggal di meja warung kopi Pak Jeje. Bagaimana ia bisa sampai di sana tetap menjadi misteri kecil yang menambah daftar keanehan Desa Tirta Menguap. Pak Sobirin, tentu saja, mengklaim Blorok sengaja menyelinap ke sana untuk memprotes kualitas teh sang Inspektur.
+
+Kehidupan di Desa Tirta Menguap kembali normal, atau setidaknya, kembali ke tingkat keanehan yang biasa. Pak Sobirin memperbaiki bagian jaring keramba yang kendur dan memasang pagar kecil di sekeliling kolam Kartono, bukan untuk menghukum, tapi lebih sebagai saran lembut agar sang kura-kura mencari hobi baru selain filantropi reptilia. Kartono tampak menerima perubahan itu dengan ketenangan yang sama seperti biasanya, kini fokus mengumpulkan tutup botol soda bekas.
+
+Pak Sobirin, narator kita yang tidak sepenuhnya bisa dipercaya ini, masih sesekali melirik curiga ke arah danau saat kabut tebal turun, bertanya-tanya apakah Bu Lilis mungkin ada benarnya sedikit. Ia tidak pernah lagi memandang Kartono sebagai sekadar perabot hidup. Ada semacam rasa hormat baru di sana, atau mungkin hanya kewaspadaan yang lebih tinggi. Karena di Desa Tirta Menguap, Anda tidak pernah tahu kapan seekor kura-kura memutuskan untuk memulai misi penyelamatan lagi, atau kapan seekor ikan mas memutuskan untuk menulis opini di koran lokal. Dan sejujurnya, mungkin memang begitu seharusnya. Sedikit absurditas membuat hidup di tepi danau yang tenang ini jauh lebih menarik. Setidaknya, itu yang dikatakan Pak Sobirin pada dirinya sendiri saat ia menaburkan pakan, kali ini memastikan tidak ada benda berkilauan di sakunya.
+
+---
+**Illustration:** "An absurdly large, slow-looking giant tortoise (Kartono) awkwardly balancing a single goldfish on its shell, while holding a cheap, sparkly butterfly brooch in its mouth. The tortoise is standing near floating fish farm nets (keramba) under a crescent moon. Peeking from behind a large taro plant bush nearby is a middle-aged Indonesian man (Pak Sobirin) with a flashlight, his face a mask of utter bewildered confusion. The overall style is whimsical, slightly surreal, and humorous."

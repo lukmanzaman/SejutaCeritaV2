@@ -1,0 +1,73 @@
+# Balada Tempurung Oranye Keplerius
+
+Kisah ini dimulai, seperti kebanyakan kisah penting, dengan seekor kura-kura yang terjepit di dalam sebuah wortel raksasa. Bukan situasi yang ideal, tentu saja, tetapi Kura-Kura Keplerius, sang protagonis malang kita, mencoba melihat sisi baiknya: setidaknya pemandangannya oranye dan pencahayaannya cukup bagus untuk membaca pamflet keselamatan penerbangan umbi-umbian yang entah kenapa selalu ia bawa di kantong cangkangnya.
+
+## Terjebak dalam Ambisi Karoten
+
+Keplerius bukanlah kura-kura biasa. Sementara saudara-saudaranya puas dengan berjemur di atas Batu Apung Kubis atau mengikuti kursus merajut serat lobak, Keplerius memiliki ambisi yang lebih tinggi—secara harfiah. Ia adalah seorang astronom amatir, spesialis dalam kartografi konstelasi wortel yang terlihat dari permukaan Pulau Kentang Apung Utama, tempat tinggalnya di Kepulauan Umbi Apung. Dedikasinya begitu besar hingga ia membangun observatorium mini di punggungnya, lengkap dengan teleskop lipat yang terbuat dari batang seledri pilihan dan lensa dari getah bawang bombay yang dikristalkan secara hati-hati.
+
+Masalahnya dimulai ketika Keplerius mendengar desas-desus tentang Wortel Raksasa Prime, sebuah umbi legendaris yang melayang sendirian di sektor paling terpencil kepulauan itu. Konon, dari *dalam* wortel inilah pemandangan terbaik menuju Nebula Lobak Merah Muda dapat terlihat, sebuah fenomena langit yang hanya terjadi sekali setiap siklus panen bit. Tentu saja, gagasan ini didukung oleh argumen ilmiah yang sangat meragukan, sebagian besar melibatkan refraksi cahaya aneh melalui lapisan karoten padat, tetapi bagi Keplerius, ini adalah kesempatan emas. Terlebih lagi, rival abadinya, Profesor Bit Merah—seorang akademisi bit yang terkenal sombong dan selalu mengkritik teori Keplerius tentang "Lubang Hitam Ubi Jalar"—juga mengincar pengamatan fenomena yang sama dari observatoriumnya yang mewah di Pulau Lobak Bangga.
+
+Maka, didorong oleh semangat ilmiah dan sedikit rasa ingin pamer, Keplerius memulai ekspedisinya. Ia menyewa seekor Belalang Kurir Antar-Pulau yang agak pemalas bernama Kaki-Panjang Karjo untuk mengantarnya ke lokasi Wortel Raksasa Prime. Perjalanan itu sendiri penuh dengan kejadian absurd, termasuk serangan singkat oleh sekawanan lalat buah militan yang mengira teleskop Keplerius adalah meriam gula raksasa, dan perdebatan sengit dengan Karjo mengenai apakah awan berbentuk brokoli benar-benar pertanda akan datangnya hujan jus tomat atau hanya imajinasi kolektif yang dipicu oleh kebosanan.
+
+Setibanya di Wortel Raksasa Prime, yang memang benar-benar raksasa—seukuran tiga paus biru dewasa yang dijejerkan dan diberi warna oranye menyala—Keplerius merasa takjub sekaligus gentar. Permukaan wortel itu halus dan berkilauan, dengan aroma manis tanah yang anehnya menenangkan. Dengan menggunakan peralatan panjat mini yang dirancangnya sendiri (pengait dari duri kaktus mini, tali dari serat nanas terkuat), ia mulai mendaki. Tujuannya: sebuah lubang alami di dekat ujung atas wortel, yang menurut perhitungannya akan memberikan sudut pandang sempurna.
+
+Di sinilah segalanya mulai berjalan tidak sesuai rencana. Lubang itu ternyata lebih sempit dari perkiraannya. Dengan optimisme khas seorang ilmuwan yang mengabaikan data fisik yang jelas, Keplerius mencoba memasukinya. Bagian depan tubuhnya berhasil masuk, bersama dengan observatorium mininya (yang untungnya bisa dilipat). Namun, cangkangnya yang kokoh dan agak lebar—warisan dari garis keturunan kura-kura pemecah batu—tersangkut tepat di tengah. Ia mendorong. Ia menarik. Ia menggoyangkan pinggulnya dengan gerakan yang ia pelajari dari kelas aerobik selada air (kelas yang ia ikuti secara ironis, tentu saja). Tidak berhasil. Ia terjebak. Setengah di dalam, setengah di luar, menggantung di sisi wortel raksasa di tengah kehampaan antarpulau umbi-umbian.
+
+"Yah," gumam Keplerius pada dirinya sendiri, mencoba menenangkan degup jantungnya yang sekencang detak jamur kuping dalam percepatan spora. "Setidaknya aku punya waktu untuk merenungkan sifat fana dari ambisi ilmiah." Dan, tentu saja, membaca pamflet keselamatan penerbangan umbi-umbian itu lagi. Mungkin ada petunjuk tersembunyi di bagian cara menggunakan masker oksigen rebung.
+
+## Eksplorasi Interior Oranye
+
+Setelah beberapa jam meratapi nasibnya (dan menyelesaikan teka-teki silang di halaman belakang pamflet), Keplerius memutuskan bahwa berdiam diri tidak akan membawanya ke mana-mana, kecuali mungkin menjadi santapan burung pelikan pemakan sayur yang kebetulan lewat. Ia perlu menjelajahi bagian dalam wortel sejauh yang ia bisa capai. Mungkin ada jalan keluar lain, atau setidaknya sesuatu yang menarik untuk dicatat dalam jurnal ilmiahnya.
+
+Dengan susah payah, ia merogoh kantong cangkangnya dan mengeluarkan senter mini bertenaga kunang-kunang. Cahaya lembutnya menerangi interior wortel yang ternyata jauh lebih kompleks daripada yang terlihat dari luar. Dindingnya tidak padat, melainkan berongga dengan jaringan terowongan dan ruang-ruang kecil, mirip sarang semut raksasa versi vegetarian. Udara di dalamnya hangat dan lembap, beraroma manis seperti sirup maple yang dicampur dengan tanah basah setelah hujan.
+
+Keplerius mulai merangkak maju, menyeret bagian cangkangnya yang tidak terjepit. Jalurnya berkelok-kelok, terkadang menyempit hingga ia harus benar-benar meratakan tubuhnya, terkadang melebar menjadi gua-gua kecil yang langit-langitnya dihiasi kristal gula oranye berkilauan. Di beberapa tempat, cairan kental berwarna jingga menetes dari langit-langit, membentuk genangan kecil yang lengket. Keplerius mencicipinya sedikit (demi ilmu pengetahuan, tentu saja) dan mendapati rasanya seperti jus wortel pekat dengan sedikit rasa pedas lada hitam. Aneh, tapi tidak tidak enak.
+
+Semakin dalam ia merangkak, semakin aneh pula pemandangan yang ia temui. Ia melewati formasi batuan wortel yang menyerupai patung-patung abstrak—ada yang mirip angsa sedang minum teh, ada yang seperti mesin tik yang meleleh. Di satu ruangan besar, ia menemukan apa yang tampak seperti sungai kecil berisi cairan oranye yang mengalir perlahan, membawa serta gumpalan-gumpalan serat wortel yang berpendar lembut. Ia menamakannya "Sungai Karoten Cair" dalam catatannya.
+
+Hal yang paling menarik adalah suara-suara aneh yang bergema di dalam terowongan. Bukan gema biasa, melainkan semacam dengungan rendah berirama, diselingi bunyi klik-klik lembut dan sesekali desahan panjang yang terdengar seperti seseorang sedang meniup botol kosong raksasa. Apakah wortel ini hidup? Atau setidaknya memiliki semacam sistem internal yang kompleks? Keplerius mulai curiga bahwa Wortel Raksasa Prime bukanlah sekadar umbi besar biasa.
+
+Ia mencatat semua pengamatannya dengan cermat di buku catatan tahan airnya (terbuat dari daun talas yang diawetkan), sesekali berhenti untuk menggambar sketsa formasi aneh atau mengukur tingkat kelembapan dengan higrometer buatannya (dari kulit bawang putih dan sehelai rambut tupai). Meskipun terjebak, jiwa ilmuwannya tetap berkobar. Mungkin penemuan terbesarnya bukanlah Nebula Lobak Merah Muda, melainkan anatomi internal wortel raksasa yang semi-sadar ini.
+
+## Fenomena Aneh dan Lumut Berpendar
+
+Petualangan Keplerius di dalam perut wortel membawanya ke sebuah ruangan yang sangat besar, hampir seukuran lapangan sepak bola mini untuk para kumbang. Di tengah ruangan ini, tumbuh struktur kristal oranye raksasa yang berdenyut dengan cahaya lembut, mirip jantung sayuran kosmik. Dengungan rendah yang ia dengar sebelumnya paling kuat di sini. Di sekitar kristal itu, beterbangan makhluk-makhluk kecil mirip capung dengan sayap transparan berwarna jingga dan mata majemuk yang berkilauan. Mereka tampak sibuk mengumpulkan serbuk sari bercahaya yang dilepaskan oleh kristal tersebut.
+
+"Luar biasa," bisik Keplerius, teleskopnya terpasang di mata, mengamati capung-capung aneh itu. "Ekosistem internal! Simbiosis antara kristal energi karoten dan serangga pemakan serbuk sari wortel!" Ia buru-buru membuat catatan, merasa seperti David Attenborough versi reptil yang terdampar di tempat paling aneh.
+
+Saat sedang asyik mengamati, ia merasakan sesuatu yang aneh di cangkangnya. Sedikit gatal dan hangat. Ia menoleh ke belakang sejauh lehernya bisa menjangkau dan melihat sesuatu yang mengejutkan. Lumut Fosfor Langka yang tumbuh di bagian belakang cangkangnya—lumut yang biasanya hanya memancarkan cahaya hijau redup saat malam sangat gelap—kini berpendar terang dengan cahaya oranye keemasan yang kuat. Seolah-olah lumut itu bereaksi terhadap energi di dalam wortel.
+
+Ini adalah Lumut Fosfor Langka, sejenis flora mini yang sangat jarang ditemukan, hanya tumbuh di cangkang kura-kura tua yang sering bermeditasi di bawah cahaya bulan purnama ungu (fenomena langka lainnya di Kepulauan Umbi Apung). Keplerius tidak pernah terlalu memikirkannya; ia menganggapnya hanya sebagai hiasan biologis yang sedikit unik. Tapi sekarang, lumut itu tampak berinteraksi dengan lingkungan barunya. Cahayanya berdenyut selaras dengan kristal raksasa di tengah ruangan.
+
+Tiba-tiba, sebuah ide gila muncul di benak Keplerius. Bagaimana jika energi wortel ini bisa dimanfaatkan? Bagaimana jika lumut di cangkangnya bisa bertindak sebagai semacam konduktor atau amplifier energi? Ia teringat pada teori Profesor Bit Merah (yang biasanya ia abaikan) tentang "Resonansi Bio-Elektrik Umbi-umbian Minor"—teori yang menyatakan bahwa organisme tertentu dapat berinteraksi dengan medan energi sayuran dalam kondisi tertentu. Mungkinkah Profesor Bit yang menyebalkan itu benar?
+
+Keplerius mendekati salah satu dinding ruangan. Ia menempelkan bagian cangkangnya yang berlumut ke permukaan wortel yang hangat. Seketika, cahaya lumut itu semakin terang, dan ia merasakan getaran halus menjalar melalui cangkangnya. Dinding wortel di depannya mulai beriak, seolah-olah menjadi lunak.
+
+"Eureka!" seru Keplerius, meskipun tidak ada orang lain di sana untuk mendengarnya kecuali mungkin capung-capung wortel yang tampak tidak peduli. "Atau lebih tepatnya... Wortel-ka!"
+
+Ia mencoba mendorong dinding yang melunak itu. Ajaibnya, tangannya berhasil menembusnya sedikit, seolah-olah mendorong lapisan jeli tebal. Ini dia! Ini mungkin jalan keluarnya! Jika ia bisa memfokuskan energi dari kristal melalui lumutnya, mungkin ia bisa melunakkan dinding wortel di sekitar tempat ia terjepit dan membebaskan dirinya.
+
+Ini adalah pertaruhan besar. Jika salah perhitungan, ia bisa saja melelehkan sebagian cangkangnya atau memicu reaksi berantai aneh di dalam wortel. Tapi pilihan lainnya adalah tetap terjebak, menunggu pamflet keselamatan berikutnya muncul secara misterius. Keplerius memutuskan untuk mengambil risiko. Ia mulai merangkak kembali menuju pintu masuk/jebakan, lumut di punggungnya berpendar seperti lampu disko sayuran.
+
+## Operasi Pembebasan Karotenoid
+
+Kembali ke titik di mana ia terjepit terasa lebih lama, mungkin karena antisipasi atau karena ia harus berhati-hati agar tidak mengganggu capung-capung pekerja yang sepertinya sedang dalam shift malam pengumpulan serbuk sari. Sesampainya di sana, ia bisa melihat cahaya sore dari dunia luar menyinari bagian belakang cangkangnya yang terbuka. Ia bisa mendengar suara angin lembut dan sesekali teriakan jauh Belalang Kurir Kaki-Panjang Karjo yang mungkin masih menunggunya (atau mungkin sudah menyerah dan mulai memakan daun-daun di permukaan wortel).
+
+Keplerius mengambil posisi. Ia menempelkan bagian cangkangnya yang berlumut sekuat tenaga ke dinding wortel di sekeliling titik jepitannya. Ia berkonsentrasi, mencoba 'mengarahkan' energi yang ia rasakan mengalir dari kedalaman wortel melalui lumutnya. Ini bukan ilmu pasti; lebih terasa seperti mencoba meyakinkan seekor kucing keras kepala untuk masuk ke dalam keranjang cucian.
+
+Lumutnya berpendar semakin terang, kini memancarkan cahaya oranye yang begitu intens hingga menyilaukan. Udara di sekitarnya menjadi panas, dan aroma wortel panggang mulai tercium. Dinding wortel di sekitar cangkangnya mulai bergetar hebat, kemudian perlahan-lahan melunak, berubah menjadi substansi seperti pasta kental berwarna oranye terang.
+
+"Berhasil!" pekik Keplerius dalam hati. Ia mulai menggoyangkan tubuhnya maju mundur, mencoba melepaskan diri dari cengkeraman wortel yang melunak. Perlahan, sedikit demi sedikit, ia merasa cangkangnya mulai bergerak. Dengan satu dorongan terakhir yang melibatkan semua kekuatan otot kura-kuranya yang tidak seberapa, ia berhasil! Ia meluncur keluar dari lubang wortel dan jatuh beberapa meter ke permukaan wortel yang lebih landai di bawahnya, mendarat dengan bunyi 'gedebuk' yang agak basah karena sisa-sisa pasta wortel yang menempel di tubuhnya.
+
+Ia terbaring di sana sejenak, terengah-engah, tertutup lendir oranye, tapi bebas. Lumut di punggungnya perlahan meredup kembali ke cahaya hijaunya yang biasa. Di atasnya, langit mulai gelap, dan bintang-bintang pertama mulai berkelip—termasuk gugusan bintang favoritnya, Konstelasi Wortel Parut.
+
+"Keplerius! Kau masih hidup!" Suara serak Karjo si Belalang Kurir terdengar dari dekat. Rupanya ia tidak pergi. "Aku hampir saja menggunakan cangkangmu sebagai mangkuk salad darurat! Apa yang terjadi padamu? Kau bau seperti sup wortel basi!"
+
+Keplerius hanya tersenyum lelah. "Ceritanya panjang, Karjo. Melibatkan fisika umbi-umbian tingkat tinggi, lumut ajaib, dan sedikit kecerobohan pribadi." Ia melihat ke arah Nebula Lobak Merah Muda yang mulai terlihat samar di cakrawala. Ia memang melewatkan pengamatan terbaiknya. Tapi entah kenapa, ia tidak merasa terlalu kecewa. Petualangan di dalam wortel itu sendiri sudah merupakan penemuan yang jauh lebih menarik.
+
+Ia menepuk cangkangnya yang masih sedikit hangat dan lengket. Mungkin ia tidak akan pernah melihat wortel dengan cara yang sama lagi. Dan mungkin, hanya mungkin, ia akan mengirim kartu pos kepada Profesor Bit Merah, memberitahukan bahwa teorinya tentang resonansi bio-elektrik ternyata ada benarnya juga. Itu pasti akan membuat sang profesor bit semakin menyebalkan, tapi setidaknya itu adalah kebenaran ilmiah. Dan bagi Kura-Kura Keplerius, itulah yang terpenting.
+
+---
+
+**Illustration:** "A detailed, whimsical illustration of Kura-Kura Keplerius, a turtle covered in glowing orange goo, triumphantly sliding out of a narrow hole in a colossal, planet-sized orange carrot floating in space amongst smaller floating islands shaped like potatoes and cabbages. Keplerius wears a tiny, foldable brass telescope strapped to his shell, and a patch of rare, glowing green moss on his back is faintly visible. Tiny, insect-like creatures with orange wings fly around the giant carrot. The style should be detailed yet slightly cartoonish and absurd."

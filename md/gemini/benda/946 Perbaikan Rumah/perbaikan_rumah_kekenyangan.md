@@ -1,0 +1,220 @@
+# Rak Goyah dan Simfoni Perut Penuh
+
+## Prolog: Bencana Gastronomi Sebelum Bencana Struktural
+
+Eustatius Plonggor sedang tidak dalam kondisi prima. Sejujurnya, kata 'prima' bahkan tidak berada di galaksi yang sama dengan kondisi Eustatius saat ini. Ia lebih mirip balon udara meteorologi yang salah mengisi bahan bakar, terombang-ambing di lapisan stratosfer antara keinginan luhur untuk melaporkan cuaca dan dorongan mendesak untuk mendarat darurat di ladang jagung terdekat. Penyebabnya tergeletak—atau lebih tepatnya, bergolak dengan intensitas tektonik—di dalam perutnya: sisa-sisa legendaris dari hidangan yang dikenal sebagai 'Nasi Goreng Tujuh Samudra dengan Taburan Debu Komet Opsional (Sangat Opsional, Sebaiknya Jangan)'.
+
+Restoran "Warung Dimensi Rasa", sebuah tempat makan sederhana yang terjepit di antara toko binatu yang berspesialisasi pada noda eksotis dan kantor agen perjalanan yang hanya menjual tiket satu arah ke pulau-pulau yang tidak ada di peta, terkenal dengan interpretasi mereka yang sangat liberal terhadap konsep 'porsi makan manusia' dan 'batas aman konsumsi asam lambung'. Nasi goreng itu sendiri bukan sekadar makanan; itu adalah sebuah pernyataan geografis dan kuliner. Nasi yang dimasak dengan kaldu yang dikabarkan disuling dari air mata duyung yang sedang patah hati, dicampur dengan udang windu yang ukurannya menyaingi lobster kecil, cumi-cumi yang teksturnya menyiratkan kehidupan lampau sebagai filsuf kelautan, potongan daging rendang yang dimasak menggunakan metode *sous-vide* panas bumi selama tiga siklus bulan merah, dan—ini bagian yang menentukan nasib Eustatius—acar lobak fermentasi super langka dari lereng curam gunung Andes, yang menurut legenda urban restoran tersebut, hanya bisa dipanen oleh kolibri albino yang dilatih khusus dalam seni bela diri dan berbicara tiga bahasa kuno. Eustatius, dalam momen kelemahan kuliner yang bisa dibilang heroik atau bodoh, telah menandaskan semuanya. Termasuk debu komet opsional yang, setelah diteliti lebih lanjut, terasa sangat mirip campuran parutan keju parmesan basi dan serbuk gergaji halus.
+
+Akibatnya, Eustatius kini terduduk, atau lebih tepatnya, terdampar, di sofa ruang tamunya yang mulai usang. Ia merasakan gelombang pasang surut internal yang membuat siklus pasang surut Teluk Fundy terlihat seperti genangan air kecil. Setiap tarikan napas adalah negosiasi yang rumit antara kebutuhan oksigen dan ruang terbatas yang tersisa di rongga dadanya. Setiap kedipan mata terasa membutuhkan upaya setara mengangkat mobil sedan. Pandangannya memiliki vignet ungu samar di tepian, seolah ia sedang melihat dunia melalui kacamata hitam murahan yang terbuat dari jeli anggur. Dan ia bisa bersumpah, jika diminta bersumpah di bawah ancaman hukuman memakan seporsi lagi Nasi Goreng Tujuh Samudra, bahwa ia mendengar suara dengungan harmonis yang rendah, seperti paduan suara katak pohon yang sangat kecil dan baru saja menyelesaikan kursus menyanyi Gregorian, berasal dari area sekitar diafragma.
+
+Dan seolah alam semesta, dengan selera humornya yang seringkali kejam, merasa penderitaannya belum cukup, pada saat itulah matanya yang sedikit berkabut tertuju pada rak buku di sudut ruangan. Rak buku itu, sebuah warisan dari kakek buyutnya yang seorang penemu eksentrik (penemuannya yang paling terkenal adalah 'Mesin Pengupas Kentang Bertenaga Emosi' yang sayangnya lebih sering menangis daripada mengupas), tampak lebih miring daripada politisi yang mencoba menjelaskan anggaran belanja yang membengkak. Salah satu sisinya terangkat beberapa sentimeter dari lantai, membuat koleksi bukunya—ensiklopedia lengkap tentang pola migrasi jamur lendir antarbenua, serangkaian novel roman picisan berlatar belakang dunia serangga, dan panduan definitif untuk merajut sweter bagi gurita—terlihat seperti sedang melakukan latihan evakuasi darurat yang sangat tidak terkoordinasi.
+
+"Oh, tidak," erang Eustatius, suara yang keluar lebih mirip rekaman suara paus bungkuk yang diputar dengan kecepatan setengah dan sedikit serak. "Tidak sekarang. Tolonglah, wahai entitas kosmik yang bertanggung jawab atas furnitur reyot, jangan sekarang."
+
+Rak buku itu, seolah memiliki pendengaran selektif untuk keluhan manusia yang sedang menderita gangguan pencernaan, menjawab dengan deritan pelan dan panjang. Itu bukan derit kayu tua yang wajar karena usia atau kelembaban. Itu adalah derit yang terdengar penuh sarkasme, seolah berkata, "Tentu saja sekarang, wahai mamalia bipedal yang baru saja menelan setara dengan Produk Domestik Bruto sebuah negara kepulauan kecil. Kapan lagi waktu yang lebih tepat untuk menguji kesabaran dan kemampuan pertukanganmu yang meragukan?"
+
+Eustatius tahu dia harus melakukan sesuatu. Membiarkan rak buku dalam kondisi genting seperti itu bertentangan dengan setiap neuron obsesif-kompulsif di otaknya (dan saat ini, neuron-neuron itu sedang berjuang keras untuk mendapatkan pasokan darah yang cukup, karena sebagian besar sedang dialihkan ke operasi pencernaan skala besar di perutnya). Tapi berdiri? Bergerak? Melakukan aktivitas fisik yang lebih berat daripada mengunyah? Itu tampak seperti tantangan logistik dan fisiologis yang setara dengan mencoba menyelenggarakan olimpiade di permukaan bulan menggunakan peralatan pinjaman.
+
+Namun, visi buku-buku berharganya (terutama edisi kolektor bertanda tangan dari "Seni Zen Memelihara Lumut Karang") terjun bebas ke lantai keramik yang dingin dan tak kenal ampun sudah cukup untuk menyuntikkan sedikit adrenalin ke dalam sistemnya yang sedang melambat. Dengan susah payah, mengerahkan kekuatan tekad yang biasanya ia simpan untuk menolak tawaran perpanjangan garansi barang elektronik, Eustatius memulai manuver kompleks untuk bangkit dari sofa. Proses itu sendiri, jika direkam dan diputar ulang, akan terlihat seperti film dokumenter time-lapse tentang evolusi amfibi purba yang mencoba keluar dari air untuk pertama kalinya, diiringi serangkaian bunyi gemuruh internal yang bisa dengan mudah disalahartikan sebagai aktivitas seismik minor oleh lembaga geofisika terdekat.
+
+Akhirnya, setelah apa yang terasa seperti tiga era geologis singkat, ia berhasil berdiri tegak. Atau setidaknya, berdiri dengan sudut kemiringan yang sedikit kurang dramatis daripada rak bukunya. Ia terhuyung sedikit, perutnya bergolak seperti lautan dalam miniatur yang sedang dilempari batu oleh dewa-dewa iseng. "Baiklah, rak kayu yang menyebalkan," gumamnya, menatap tajam ke arah furnitur yang tampak semakin miring sebagai respons. "Kau dan aku. Dan sisa-sisa Nasi Goreng Tujuh Samudra. Mari kita selesaikan perselisihan struktural ini. Tapi mungkin... mungkin setelah aku... melepaskan sedikit tekanan gas internal."
+
+Sendawa yang menyusul kemudian bukanlah sekadar pelepasan udara dari perut. Itu adalah sebuah peristiwa sonik, sebuah deklarasi, sebuah opera miniature dalam satu nada bass yang bergetar. Sendawa itu membawa jejak aroma kompleks dari perjalanannya melalui sistem pencernaan Eustatius: sedikit udang, sedikit rendang, sedikit filsafat cumi-cumi, dan tentu saja, aroma tajam yang khas dari acar lobak fermentasi Andes. Sendawa itu menggema di ruangan kecil itu, membuat tirai jendela sedikit bergetar dan mungkin menyebabkan beberapa debu di langit-langit mempertimbangkan kembali pilihan hidup mereka.
+
+## Kedatangan Seorang Ahli (Yang Kompetensinya Diragukan Secara Ilmiah dan Akal Sehat)
+
+Tepat ketika Eustatius sedang merenungkan apakah hukum fisika Newton berlaku secara berbeda pada objek yang baru saja terpapar sendawa beraroma lobak Andes, bel pintu berbunyi. Bunyinya bukan nada ding-dong yang ramah, melainkan serangkaian bunyi *'plonk-kwack-boing'* yang mengingatkan pada simfoni yang dimainkan oleh orkestra bebek karet yang sedang mogok kerja.
+
+"Siapa pula yang berani mengganggu penderitaan pencernaanku..." gerutu Eustatius, menyeret kakinya melintasi ruangan menuju pintu. Perjalanan sejauh lima meter itu terasa seperti ekspedisi melintasi Gurun Sahara saat jam makan siang, tanpa topi dan dengan sepatu yang terbuat dari puding.
+
+Di ambang pintu berdiri Serundeng Gandasuli, tetangga sebelah rumahnya, yang keberadaannya adalah bukti hidup bahwa alam semesta memiliki selera humor yang sangat, sangat aneh. Serundeng adalah perwujudan antusiasme yang meluap-luap yang seringkali diarahkan pada hal yang salah, dikombinasikan dengan keyakinan teguh pada solusi praktis yang kepraktisannya hanya ada dalam dimensi alternatif. Ia mengenakan daster batik bermotif nebula spiral yang secara astronomis tidak akurat, kacamata baca berbingkai kulit penyu imitasi bertengger di ujung hidungnya (meskipun objek terdekat yang bisa dibaca adalah pola abstrak di keset pintu), dan di bahunya, seperti epaulet hidup, duduk dengan tenang Reginald. Reginald adalah iguana peliharaan Serundeng, seekor reptil dengan tatapan stoik yang seolah-olah telah melihat terlalu banyak episode sinetron dan kini menilai seluruh umat manusia dengan campuran kebosanan dan sedikit rasa jijik.
+
+"Eustatius, sayangku yang malang!" seru Serundeng, suaranya memiliki kualitas nyaring yang bisa memecahkan gelas anggur kristal murahan dari jarak sepuluh meter. "Aku dengar suara gemuruh yang dahsyat! Kupikir ada retakan di lempeng tektonik lokal, atau mungkin seekor badak sedang mencoba belajar bermain tuba di saluran pembuanganmu!"
+
+"Itu hanya... simfoni internal saya, Bu Serundeng," jawab Eustatius datar, masih merasakan gema dari sendawa besarnya bergetar di tulang rusuknya. "Dan mungkin ada sedikit... insiden furnitur."
+
+Mata Serundeng berbinar di balik lensa kacamatanya yang sedikit berembun. Kata 'insiden' baginya adalah undangan terbuka untuk ikut campur dengan niat baik namun hasil yang seringkali kacau. "Insiden furnitur? Oh, itu adalah bidang keahlian terpendam Reginald! Dia memiliki indra keenam yang luar biasa untuk mendeteksi ketidakseimbangan struktural dan aura negatif pada benda-benda kayu. Katakan padaku, apakah raknya menunjukkan tanda-tanda melankolia pasca-modernis atau hanya sekadar kemiringan fisik biasa?"
+
+Reginald, sang iguana yang dituduh memiliki keahlian diagnostik furnitur, mengedipkan salah satu matanya dengan gerakan lambat dan disengaja. Menurut interpretasi Serundeng yang selalu optimis, ini adalah tanda analisis mendalam dan pertimbangan filosofis. Menurut Eustatius, itu mungkin hanya kelilipan atau refleks reptilian biasa.
+
+Eustatius menghela napas panjang, yang secara tidak sengaja melepaskan gelombang kedua aroma acar lobak yang lebih halus. "Saya rasa lebih ke kemiringan fisik biasa, Bu. Salah satu kakinya tampaknya kehilangan... cengkeramannya pada realitas. Dan pada lantai."
+
+"Kehilangan cengkeraman!" Serundeng tampak tergetar oleh drama itu. Ia melangkah masuk, secara efektif mendorong Eustatius kembali ke ruang tamu, Reginald bergoyang sedikit di bahunya seperti kapten kapal di tengah badai kecil. "Reginald, amati fenomena ini!"
+
+Maka, terbentuklah trio yang aneh: Eustatius, yang perutnya terasa seperti medan perang saudara antara nasi dan lauk; Serundeng, yang antusiasmenya bisa menyalakan kota kecil selama seminggu; dan Reginald, yang tampaknya lebih tertarik pada pola retakan di langit-langit daripada krisis furnitur di depannya. Mereka bertiga berdiri mengelilingi rak buku yang miring itu seperti para ilmuwan yang mengamati anomali kosmik yang membingungkan. Serundeng mengitari rak itu, sesekali berhenti untuk mengetuk-ngetuk kayu mahoni dengan buku jarinya, seolah mencoba berkomunikasi dalam kode Morse dengan jiwa kayu tersebut.
+
+"Hmm, ya, ya," gumam Serundeng, nadanya serius seperti dokter yang memeriksa pasien dengan penyakit langka. "Aku bisa merasakan getaran ketidakselarasan di sini. Kayunya merindukan... koneksi. Mungkin ia merasa kesepian? Apakah kau sudah mencoba memutarkan musik klasik yang menenangkan untuknya? Bach sangat bagus untuk mahoni, kau tahu."
+
+"Saya hanya ingin membuatnya berdiri tegak lagi, Bu Serundeng," kata Eustatius dengan nada lelah yang mendalam, suara yang menyiratkan bahwa ia telah menyerah pada harapan akan solusi normal. "Mungkin perlu beberapa paku tambahan. Atau sekrup. Sesuatu yang... material."
+
+"Paku? Sekrup?" Serundeng memandangnya seolah ia baru saja menyarankan menggunakan selotip untuk memperbaiki mesin jet. "Oh, Eustatius, itu pendekatan yang sangat... Newtonian. Sangat mekanistik dan kurang sentuhan spiritual. Kita harus mendekati masalah ini secara holistik, dengan mempertimbangkan kesejahteraan emosional rak tersebut. Reginald setuju denganku." Reginald, mungkin merasakan getaran suara Serundeng, kembali mengedipkan mata. Bagi Serundeng, ini adalah konfirmasi mutlak atas teorinya.
+
+"Langkah pertama," lanjut Serundeng, mengeluarkan sebuah kantong kain beludru berwarna ungu kusam dari salah satu saku dasternya yang tampaknya memiliki kapasitas penyimpanan tak terbatas, mirip tas milik penyihir terkenal. "Kita perlu menenangkan medan energi di sekitar rak ini. Aku membawa campuran *potpourri* eksklusif, dibuat dari bunga lavender yang dipetik di lereng gunung Himalaya saat bulan purnama gerhana, dicampur dengan serbuk gergaji dari pohon cedar suci yang hanya tumbuh di biara terpencil dan telah diberkati secara pribadi oleh seorang dukun cuaca yang juga ahli dalam memperbaiki keran bocor."
+
+Eustatius menatap kantong ungu itu dengan ekspresi campuran antara ketidakpercayaan dan rasa ingin tahu yang mengerikan. "Dan... campuran itu akan membuat kakinya kembali menempel?"
+
+"Tidak secara langsung, tentu saja," Serundeng mengakui dengan santai, seolah itu adalah detail kecil yang tidak penting. "Tapi itu akan menciptakan atmosfer yang lebih kondusif untuk penyembuhan struktural. Kau tidak bisa begitu saja memaksa furnitur untuk sembuh, Eustatius. Kau harus membujuknya dengan lembut, seperti membujuk kucing pemalu untuk keluar dari bawah tempat tidur."
+
+Sementara Serundeng mulai melakukan ritual kecil menaburkan *potpourri* beraroma lavender-cedar-dukun di sekitar kaki-kaki rak (yang segera memicu serangan bersin hebat dari Eustatius, yang pada gilirannya menyebabkan gelombang seismik kecil lainnya di perutnya dan membuat Reginald sedikit terlonjak), Eustatius memutuskan bahwa pendekatan metafisik ini mungkin membutuhkan waktu terlalu lama. Ia memutuskan untuk mengambil jalur yang lebih... terukur. Ia beringsut menuju kotak peralatannya, sebuah peti harta karun peninggalan ayahnya yang berisi artefak-artefak pertukangan dari berbagai zaman, kebanyakan tampak lelah, sedikit berkarat, dan mungkin menyimpan dendam pribadi terhadap pemiliknya.
+
+Ia berhasil mengeluarkan sebuah palu—palu tua dengan gagang kayu yang bentuknya sedikit tidak ergonomis dan kepala logam yang memiliki ekspresi permanen seperti sedang menahan sakit gigi. Ia juga menemukan sebuah kaleng biskuit tua yang entah bagaimana telah berubah fungsi menjadi tempat penyimpanan paku berbagai ukuran dan tingkat ke-bengkok-an.
+
+"Baiklah, mari kita lihat sumber masalah sebenarnya," gumam Eustatius pada dirinya sendiri, mencoba membungkuk untuk memeriksa area kaki rak yang goyah. Gerakan membungkuk, bahkan sedikit saja, ternyata merupakan kesalahan strategis yang fatal. Perutnya yang penuh sesak memprotes dengan keras, mengirimkan sensasi seperti ada sekawanan belut listrik yang sedang berlatih tarian Haka di dalam ususnya. Dunia berputar sejenak, vignet ungu di pandangannya semakin pekat, dan ia harus berpegangan pada dinding terdekat untuk menjaga keseimbangan.
+
+"Nah, kau lihat sendiri kan?" kata Serundeng dengan nada penuh kemenangan, seolah pusing dan mual Eustatius adalah bukti empiris yang tak terbantahkan dari teorinya tentang energi furnitur yang terganggu. "Rak ini secara aktif menolak pendekatanmu yang kurang peka! Cobalah minta maaf padanya. Atau mungkin, nyanyikan lagu nina bobo?"
+
+Eustatius memilih untuk mengabaikan saran tersebut demi menjaga kewarasannya yang tersisa. Ia mencoba lagi, kali ini dengan gerakan yang lebih lambat dan hati-hati, seperti seorang penjinak bom yang mendekati perangkat yang sangat tidak stabil dan beraroma acar. Ia berhasil melihat masalahnya dengan lebih jelas: salah satu kaki penyangga kayu kecil di bagian depan telah terlepas sebagian dari rangka utama rak. Di tempat di mana seharusnya ada sekrup panjang yang kokoh menahannya, kini hanya ada lubang menganga yang gelap, seperti mulut kecil yang menguap karena bosan.
+
+"Aha!" serunya, merasa sedikit bangga karena berhasil melakukan diagnosis di tengah kabut kekenyangan dan saran-saran aneh. "Ternyata hanya perlu sekrup baru! Masalah sederhana!" Optimismenya, seperti gelembung sabun di tengah badai, muncul sejenak sebelum diancam oleh realitas situasi.
+
+## Upaya Perbaikan Pertama: Palu Cemberut, Sekrup Keras Kepala, dan Intervensi Reptilian
+
+Menemukan sekrup yang tepat di dalam kaleng biskuit yang merangkap sebagai kotak peralatan Eustatius adalah sebuah ekspedisi tersendiri. Itu lebih mirip melakukan penggalian arkeologi di situs peradaban perkakas yang peradabannya runtuh karena perselisihan internal tentang ukuran ulir sekrup standar. Di dalamnya ada sekrup yang kehilangan kepalanya, mur yang merindukan bautnya, paku payung yang jelas-jelas sedang menyamar menjadi paku beton, beberapa kancing kemeja misterius, dan sesuatu yang tampak mencurigakan seperti fosil trilobita mini yang terbuat dari kuningan (Eustatius memutuskan lebih baik tidak menyelidiki asal-usulnya lebih lanjut).
+
+Setelah beberapa menit yang terasa seperti jam geologis, diiringi komentar latar dari Serundeng tentang pentingnya menyelaraskan chakra alat pertukangan sebelum digunakan ("Obeng yang chakranya tidak seimbang cenderung memutar ke arah yang salah, kau tahu"), Eustatius akhirnya menemukan kandidat yang menjanjikan: sebuah sekrup kayu panjang dengan kepala bintang, tampak sedikit ternoda oleh waktu tapi secara umum masih terlihat memiliki integritas struktural.
+
+"Ini dia!" umum Eustatius, memegang sekrup itu tinggi-tinggi seolah baru saja menemukan Cawan Suci Pertukangan.
+
+Sekarang datang bagian yang lebih rumit: memasangnya ke dalam lubang yang menganga itu. Prospek membungkuk lagi masih terasa menakutkan. Eustatius mencoba pendekatan alternatif: berlutut. Namun, sendi lututnya mengeluarkan serangkaian bunyi *krek-krok* yang mengkhawatirkan, dan perutnya bergolak sebagai protes atas kompresi mendadak. Akhirnya, setelah beberapa kali mencoba posisi yang berbeda, ia menemukan konfigurasi yang paling tidak menyiksa (meskipun tetap sangat tidak elegan): berbaring miring di lantai, seperti seorang filsuf Romawi yang sedang bersantai di triclinium tapi lupa membawa bantal, satu tangan menopang kepalanya yang terasa berat, tangan lainnya mencoba mengarahkan sekrup dan obeng ke sasaran. Posisi ini membuatnya terlihat seperti sedang mencoba melakukan gerakan yoga baru yang disebut "Pose Tukang Kayu yang Kekenyangan".
+
+Serundeng mengamatinya dengan kombinasi antara rasa ingin tahu ilmiah dan keprihatinan seorang ibu. Sesekali ia menawarkan saran yang tidak diminta. "Mungkin kau harus mencoba memutar obengnya berlawanan arah jarum jam tiga kali dulu, untuk membingungkan serat kayunya?" Atau, "Reginald baru saja mengedip dua kali, yang dalam bahasa iguana berarti 'coba gunakan lebih banyak tekanan siku, bukan pergelangan tangan'."
+
+Eustatius, dengan tekad baja yang lahir dari keputusasaan dan keinginan untuk segera kembali ke posisi horizontal di sofa, mengabaikan semua itu. Ia memfokuskan seluruh sisa energi mentalnya pada tugas di tangan. Dengan hati-hati, ia berhasil memasukkan ujung sekrup ke dalam lubang kayu. Langkah pertama berhasil. Sekarang tinggal memutarnya hingga kencang. Ia menekan ujung obeng bintang ke kepala sekrup dan mulai memutar searah jarum jam. Sekrup itu masuk beberapa milimeter dengan mulus, memberikan harapan palsu, lalu berhenti total seolah menabrak dinding baja yang tak terlihat. Macet.
+
+"Ayolah, dasar benda logam keras kepala," gerutu Eustatius di antara giginya, mengerahkan lebih banyak tenaga putaran. Otot bisepnya yang jarang digunakan menegang, wajahnya mulai memerah—kombinasi antara usaha fisik dan tekanan internal dari Nasi Goreng Tujuh Samudra. Sekrup itu tidak bergeming. Tidak satu nanometer pun.
+
+"Dia melawan!" seru Serundeng dengan nada dramatis, seolah menyaksikan pertarungan epik antara kebaikan dan kejahatan dalam bentuk sekrup dan kayu. "Sekrup ini memiliki kemauan yang kuat! Mungkin dia merasa tidak cocok secara astrologis dengan rak buku ini. Apakah kau sudah memeriksa bagan kelahiran mereka?"
+
+Eustatius mencoba lagi, kali ini dengan putaran yang lebih bertenaga dan sedikit putus asa. Tiba-tiba, terdengar suara *krek!* yang tajam dan tidak menyenangkan. Bukan berasal dari sekrup atau kayu, melainkan dari ujung obengnya. Logam berkualitas rendah itu menyerah pada tekanan, ujung bintangnya tergelincir dari kepala sekrup dengan mulus, dan tangan Eustatius, yang kehilangan tumpuan mendadak, membentur lantai keramik dengan bunyi *gedebuk* yang menyakitkan.
+
+"Aduh!" seru Eustatius, lebih karena egonya yang terluka dan frustrasinya yang memuncak daripada rasa sakit fisik yang sebenarnya (meskipun itu juga cukup terasa).
+
+"Sudah kubilang!" kata Serundeng, mengambil keuntungan dari momen kelemahan Eustatius. "Kekerasan bukanlah jawaban! Pendekatan agresifmu ini hanya membuat sekrupnya semakin defensif! Mungkin kita perlu sedikit... diplomasi cair? Pelumas?" Ia mulai merogoh-rogoh lagi di dalam kantong beludru ungunya yang ajaib. "Aku punya sedikit minyak ular asli dari Kairo, sangat bagus untuk engsel pintu yang berderit dan persendian yang kaku. Atau mungkin ekstrak lidah buaya yang telah difermentasi dengan air mata kebahagiaan?"
+
+Eustatius menatap nanar pada sekrup yang kini tertancap setengah jalan, menonjol dari kayu seperti monumen kecil untuk kegagalannya. Ia mencoba menariknya keluar dengan tang, tapi sekrup itu sekarang tertanam dengan kokoh, menolak untuk maju ataupun mundur. Ia terjebak dalam limbo pertukangan, sebuah purgatorium antara kondisi rusak dan kondisi diperbaiki yang tampaknya tidak dapat dicapai.
+
+"Mungkin... mungkin jalan terakhir?" usul Eustatius dengan suara ragu-ragu, matanya melirik ke arah palu berwajah cemberut yang tergeletak di dekatnya. "Mungkin sedikit... persuasi perkusi?"
+
+"Memukulnya?" Serundeng tampak ngeri, seolah Eustatius baru saja menyarankan untuk menggunakan granat tangan untuk membuka toples selai. "Itu tindakan yang sangat barbar, Eustatius! Seperti mencoba menyelesaikan argumen filosofis dengan adu panco! Tapi... jika kau benar-benar bersikeras pada metode abad pertengahan ini..."
+
+Eustatius meraih palu itu. Gagang kayunya terasa aneh di tangannya yang sedikit berkeringat, seolah memiliki denyut nadi sendiri yang lemah dan tidak teratur. Atau mungkin itu hanya tangannya yang gemetar karena kombinasi kekenyangan, frustrasi, dan prospek melakukan kekerasan pada benda mati. Ia mengarahkan kepala palu yang tampak masam itu ke arah kepala sekrup yang menonjol.
+
+"Hati-hati, Eustatius," bisik Serundeng dengan nada memperingatkan, seolah ia sedang memberikan instruksi untuk menjinakkan singa sirkus yang sedang bad mood. "Bayangkan kau sedang menepuk lembut pipi seorang duta besar yang sangat mudah tersinggung."
+
+Eustatius menarik napas dalam-dalam (sebuah tindakan yang segera ia sesali karena memicu gelombang baru aktivitas seismik di perutnya), mengangkat palu sedikit, dan memukul kepala sekrup itu dengan ketukan percobaan. Tidak terlalu keras, lebih seperti salam perkenalan yang canggung.
+
+*Ting!*
+
+Suara logam beradu logam menggema dengan aneh di ruangan yang sunyi itu. Sekrup itu tidak bergerak. Sama sekali. Palu itu, sebaliknya, terasa seperti sedikit memantul kembali dari permukaan sekrup dengan cara yang hampir bisa diartikan sebagai... ejekan.
+
+Eustatius mengerutkan kening. Ia mencoba lagi, kali ini dengan sedikit lebih banyak keyakinan. *Ting!* Hasilnya sama. Sekrup itu tetap angkuh di tempatnya.
+
+"Ini benar-benar tidak masuk akal!" seru Eustatius, rasa frustrasinya kini mencapai titik didih. "Ini hanya sekrup biasa! Ini hanya kayu mahoni! Ini seharusnya tidak serumit ini!"
+
+Ia mengangkat palu lebih tinggi, kali ini benar-benar berniat untuk memberikan pukulan yang lebih meyakinkan, pukulan yang akan mengajarkan sekrup itu tentang hukum fisika dan siapa bosnya. Tapi tepat saat ia mengayunkan palu itu ke bawah dengan kekuatan yang didorong oleh kekesalan dan sisa-sisa Nasi Goreng Tujuh Samudra, sesuatu yang tak terduga dan sangat tidak tepat waktu terjadi. Perutnya, yang telah bergolak pelan selama ini, tiba-tiba memutuskan untuk melakukan pemberontakan besar-besaran. Sebuah tekanan gas kolosal, produk sampingan dari fermentasi acar lobak Andes dan entah apa lagi, melonjak naik dari kedalaman sistem pencernaannya. Sebuah sendawa monumental, sendawa yang membawa warisan geologis dan kuliner dari perjalanannya, meletus darinya tanpa peringatan, tanpa bisa dikendalikan.
+
+*BROOOOAAAARRRPPP-GURGLE-PLONK!*
+
+Sendawa itu bukan sekadar suara; itu adalah sebuah kekuatan alam. Getarannya begitu kuat hingga sedikit mengguncang tubuh Eustatius, mengganggu koordinasi mata-tangannya pada saat yang paling krusial. Ayunan palunya yang tadinya ditujukan dengan presisi (yang meragukan) pada kepala sekrup, kini meleset beberapa sentimeter dan malah menghantam tepi rak kayu yang sudah rapuh itu dengan kekuatan penuh.
+
+*DUK-KRAAAAKKK!*
+
+Rak buku itu bergetar hebat seolah baru saja disambar petir kecil. Buku-buku di atasnya bergoyang-goyang panik seperti penonton konser rock yang terlalu bersemangat. Dan kemudian, dengan suara erangan kayu yang panjang, menyedihkan, dan final, sisi rak yang sudah miring itu menyerah sepenuhnya. Kaki penyangga yang tadinya hanya goyah kini patah bersih dari rangkanya. Dalam gerakan lambat yang mengerikan, seluruh sisi rak itu ambruk ke lantai. Buku-buku ensiklopedia jamur lendir, novel roman serangga, dan panduan merajut gurita tumpah ruah ke lantai dalam longsoran kertas, debu, dan mimpi-mimpi pertukangan yang hancur.
+
+Keheningan yang pekat menyelimuti ruangan, hanya dipecah oleh suara napas terengah-engah Eustatius (yang kini bercampur dengan aroma acar lobak yang sangat kuat) dan suara *kriuk-kriuk* pelan dan berirama saat Reginald, yang tampaknya tidak terpengaruh oleh bencana furnitur di depannya, mulai mengunyah sehelai *potpourri* lavender Himalaya yang jatuh di dekat cakarnya.
+
+"Nah," kata Serundeng setelah beberapa saat hening yang canggung, memecah keheningan dengan nada ceria yang tidak pada tempatnya. "Setidaknya sekarang kita punya diagnosis yang lebih jelas. Masalahnya ternyata lebih serius dari sekadar sekrup yang keras kepala. Ini membutuhkan pendekatan yang lebih... fundamental."
+
+Eustatius hanya bisa menatap nanar pada reruntuhan rak bukunya, puing-puing mimpinya untuk sore yang tenang. Perutnya masih terasa seperti gunung berapi yang aktif. Aroma acar lobak kini memenuhi udara seperti parfum ruangan yang sangat aneh. Ia merasa seperti baru saja bertanding tinju melawan sepotong furnitur dan sistem pencernaannya sendiri. Dan ia kalah telak di kedua ronde.
+
+## Intermezzo: Filosofi Lobak Fermentasi, Teori Konspirasi Lem Kayu, dan Harapan yang Berbau Asam
+
+"Jangan berkecil hati, Eustatius!" Serundeng menepuk-nepuk punggungnya dengan gerakan yang dimaksudkan untuk menghibur tetapi malah hampir memicu reaksi berantai di sistem pencernaan Eustatius. "Ingat pepatah lama: 'Setiap reruntuhan adalah fondasi untuk bangunan baru!' Atau setidaknya, kesempatan untuk bereksperimen dengan perekat yang tidak konvensional! Anggap saja ini seperti konsep *kintsugi* Jepang, memperbaiki yang rusak dengan emas... hanya saja kita mungkin akan menggunakan lem kayu dan harapan."
+
+Eustatius mengerang pelan, suara yang mirip ban kempes. "Masalahnya, Bu Serundeng, saya bahkan tidak yakin punya lem kayu yang masih cair. Yang terakhir saya lihat sepertinya sudah berubah menjadi sebongkah amber prasejarah dengan kuas yang terperangkap di dalamnya."
+
+"Ah, lem kayu!" Mata Serundeng kembali berbinar dengan cahaya ide-ide aneh. "Kau tahu, ada teori konspirasi yang sangat menarik beredar di forum-forum pertukangan bawah tanah tentang lem kayu. Beberapa aktivis anti-kemapanan percaya bahwa perusahaan-perusahaan lem kayu raksasa secara sengaja merancang formula mereka agar sedikit kurang permanen dari yang seharusnya. Tujuannya? Agar furnitur kita lebih cepat rusak dan kita harus terus membeli produk mereka! Mereka diduga berkolusi dengan sindikat produsen paku bengkok dan sekrup berulir ganjil untuk melanggengkan siklus konsumerisme perbaikan rumah yang tak ada habisnya!"
+
+"Saya... saya hanya perlu sesuatu yang bisa merekatkan dua potong kayu mahoni, Bu Serundeng," kata Eustatius dengan nada memohon, mencoba mengarahkan percakapan kembali dari dunia teori konspirasi ke realitas rak bukunya yang hancur. Kepalanya mulai terasa pusing lagi, mungkin karena penurunan kadar oksigen akibat perutnya yang memonopoli pasokan darah, atau mungkin karena mencoba memproses logika bengkok tetangganya.
+
+"Tentu, tentu, merekatkan kayu," kata Serundeng, melambaikan tangannya seolah itu adalah detail sepele. "Tapi *bagaimana* cara merekatkannya, itu pertanyaannya. Jenis lem itu krusial, Eustatius. Ada lem berbasis air yang lembut dan pemaaf, lem berbasis pelarut yang kuat tapi agak pemarah, lem poliuretan yang mengembang seperti ego politisi... masing-masing memiliki kepribadian dan preferensi energinya sendiri. Kau harus memilih lem yang getaran molekulnya selaras dengan frekuensi resonansi rak bukumu. Ini sains, tapi juga seni."
+
+Eustatius memijat pelipisnya, merasakan denyut nadi kecil di sana. "Apakah... apakah minyak ular Kairo Anda tadi mungkin bisa berfungsi sebagai lem darurat?" tanyanya, tingkat keputusasaannya kini mencapai level baru.
+
+Serundeng tampak merenungkan kemungkinan ini dengan serius sejenak, kepalanya sedikit miring. "Secara teknis, daya rekatnya mungkin tidak sekuat lem epoksi, tapi kandungan mistisnya mungkin bisa membujuk serat-serat kayu untuk berdamai dan bersatu kembali. Tapi tunggu! Aku punya ide yang jauh lebih... organik! Lebih selaras dengan alam!" Ia mencondongkan tubuhnya lebih dekat, suaranya turun menjadi bisikan konspiratif yang penuh semangat. "Bagaimana jika kita memanfaatkan... kekuatan yang sudah ada di dalam dirimu?"
+
+Alis Eustatius terangkat. "Maksud Anda... saya harus mencoba mengangkat rak ini dengan kekuatan pikiran? Saya ragu konsentrasi saya cukup kuat saat ini."
+
+"Bukan, bukan kekuatan pikiran!" Serundeng terkekeh geli. "Maksudku sesuatu yang lebih... kimiawi. Lebih... visceral. Ingat acar lobak Andes super langka yang kau santap dengan gagah berani tadi?"
+
+Eustatius tersentak kaget. "Bagaimana Anda bisa tahu detail spesifik itu?"
+
+"Oh, aromanya cukup distingtif," kata Serundeng dengan santai, mengendus udara seolah sedang mencicipi anggur langka. "Ada nuansa tanah vulkanik, sedikit aroma kaus kaki pendaki gunung yang terfermentasi, dan jejak samar penyesalan eksistensial. Sangat Andes. Tapi bukan itu intinya! Intinya adalah, lobak itu difermentasi, kan? Proses fermentasi itu menghasilkan asam-asam organik dan, yang lebih penting, gas! Karbon dioksida, mungkin sedikit metana, siapa tahu apa lagi yang diproduksi oleh mikroba eksotis itu."
+
+Ia berhenti sejenak untuk efek dramatis, matanya berkilat. "Nah, pikirkan ini: bagaimana jika... bagaimana jika asam dari sisa-sisa acar itu bisa sedikit melunakkan permukaan kayu yang patah, membuatnya lebih reseptif terhadap penyatuan kembali? Atau mungkin... mungkin gas sisa fermentasinya bisa menciptakan semacam tekanan mikro atau efek pelumasan yang... entahlah, melakukan sesuatu yang ajaib dan bermanfaat bagi proses perbaikan?"
+
+Ini, tanpa diragukan lagi, adalah ide paling absurd, paling tidak ilmiah, paling gila yang pernah didengar Eustatius sepanjang hidupnya. Menggunakan produk sampingan pencernaan acar eksotis untuk memperbaiki furnitur mahoni antik? Logika menjerit. Akal sehat mengemasi tasnya dan pergi berlibur. Namun, di sisi lain... semua upayanya yang rasional dan konvensional telah berakhir dengan bencana total. Palu gagal. Sekrup macet. Obeng menyerah. Mungkin, hanya mungkin, dalam situasi yang sudah sangat tidak logis ini, solusi yang paling tidak logis adalah satu-satunya yang akan berhasil? Dan perutnya memang masih terasa seperti laboratorium kimia skala kecil yang sedang melakukan eksperimen tak terkendali.
+
+"Anda... Anda serius mengusulkan ini?" tanya Eustatius, suaranya campuran antara ketidakpercayaan, geli, dan sedikit rasa ngeri.
+
+"Seserius serangan kutu pada koloni penguin!" sahut Serundeng dengan keyakinan penuh. "Lagipula, apa ruginya mencoba sekarang? Raknya sudah menyerupai karya seni instalasi modern tentang kerapuhan eksistensi material. Kita tidak bisa membuatnya lebih buruk lagi!" Reginald di bahunya mengeluarkan suara mendesis pelan, yang segera diartikan oleh Serundeng sebagai, "Argumen yang tak terbantahkan. Lanjutkan dengan eksperimen gastrologi-pertukangan ini."
+
+Eustatius ragu-ragu, menimbang-nimbang antara kewarasan dan keputusasaan. Ide itu sinting. Benar-benar di luar nalar. Tapi ia teringat sensasi... aktif... dari acar itu saat meluncur turun ke kerongkongannya. Ada sesuatu yang... kuat... tentangnya. Mungkin ada percikan kebenaran gila dalam teori Serundeng? Mungkin hukum fisika dan kimia standar mengambil cuti ketika berhadapan dengan furnitur warisan dan pencernaan ekstrem?
+
+"Baiklah," kata Eustatius akhirnya, merasa seperti sedang menandatangani pakta dengan dewa kekacauan. "Saya menyerah pada logika konvensional. Di mana saya bisa mendapatkan... residu acar lobak Andes?"
+
+"Tidak perlu repot-repot mencari!" seru Serundeng dengan senyum penuh kemenangan. "Sumber daya berharga itu ada bersamamu! Secara harfiah! Di dalam sistem internalmu!"
+
+Mata Eustatius membelalak ngeri. "Anda tidak menyarankan saya untuk... melakukan... regurgitasi terkontrol, kan?"
+
+"Oh, astaga, tidak, tidak!" Serundeng tertawa terbahak-bahak, membuat Reginald sedikit kehilangan keseimbangan di bahunya. "Tentu saja tidak! Itu akan sangat tidak higienis dan mungkin melanggar beberapa peraturan kesehatan dan keselamatan furnitur. Maksudku... potensi sisa gasnya! Produk sampingan fermentasi yang masih mungkin beredar! Coba... coba fokuskan energimu. Panggil kembali memori rasa acar itu. Dan kemudian... coba... arahkan sendawa berikutnya secara strategis ke arah area patahan kayu itu?"
+
+Eustatius menatap Serundeng, lalu ke rak yang kini terbaring menyedihkan di lantai, lalu merasakan gejolak samar namun pasti di perutnya. Ini adalah titik terendah baru dalam karir perbaikan rumahnya yang memang tidak cemerlang. Bersendawa pada furnitur sebagai metode perbaikan struktural. Kakek buyutnya yang eksentrik, yang percaya bahwa kursi malasnya memiliki opini politik, mungkin akan menganggap ini sebagai puncak pencapaian keluarga. Atau mungkin ia akan menelepon layanan darurat psikiatri.
+
+"Saya tidak yakin... saya bisa memproduksi sendawa sesuai permintaan seperti itu," kata Eustatius, merasa sangat konyol.
+
+"Konsentrasi adalah kuncinya!" perintah Serundeng dengan nada seorang guru yoga yang sangat tidak konvensional. "Kosongkan pikiranmu dari keraguan! Pikirkan tentang rasa asam yang tajam itu! Visualisasikan gelembung-gelembung gas CO2 yang menari-nari! Salurkan chi pencernaanmu ke arah target!"
+
+Eustatius menutup matanya, mencoba mengabaikan absurditas situasi. Ia mencoba dengan susah payah untuk mengingat kembali sensasi rasa acar lobak Andes itu: tajam, sedikit bersoda, dengan aftertaste tanah yang aneh. Ia merasakan tekanan mulai terbentuk lagi di suatu tempat antara lambung dan kerongkongannya. Ini dia. Kesempatannya untuk... melakukan sesuatu yang akan ia ceritakan kepada cucu-cucunya (jika ia berani).
+
+Dengan hati-hati, ia membungkuk (kali ini memastikan perutnya tidak tertekan terlalu keras) ke arah patahan kayu yang bergerigi di kaki rak yang patah. Ia membuka mulutnya sedikit, berkonsentrasi sekuat tenaga pada gejolak internalnya, mencoba mengarahkan energi yang akan datang. Dan kemudian...
+
+*Burp.*
+
+Itu bukan sendawa epik yang menggetarkan bumi seperti sebelumnya. Lebih seperti letupan kecil yang agak basah, sebuah pernyataan singkat namun tegas dari sistem pencernaannya. Sendawa itu membawa aroma lobak fermentasi yang tak salah lagi, kini terasa lebih terkonsentrasi. Sedikit kabut tipis, nyaris tak terlihat, tampak keluar dari mulutnya dan menyelimuti area patahan kayu selama sepersekian detik sebelum menghilang ke udara ruangan.
+
+Keheningan tegang menyelimuti mereka bertiga—Eustatius, Serundeng, dan Reginald—saat mereka menatap kayu yang baru saja 'diberkati' itu dengan napas tertahan. Selama beberapa detik, tidak terjadi apa-apa. Tentu saja tidak terjadi apa-apa. Itu hanya sendawa, bukan mantra sihir.
+
+"Yah," kata Serundeng, nadanya sedikit diwarnai kekecewaan. "Mungkin konsentrasi gasnya kurang kuat. Atau mungkin rak ini membutuhkan jenis asam yang berbeda..."
+
+Tapi kemudian, sesuatu yang sangat aneh, bahkan menurut standar sore itu, terjadi. Sekrup yang tadi macet setengah jalan di lubang lain pada rangka rak—sekrup yang sama yang menolak untuk maju atau mundur, yang telah menahan putaran obeng dan pukulan palu—tiba-tiba mengeluarkan suara *plink!* kecil yang nyaring. Dan kemudian, dengan gerakan yang mulus dan nyaris tanpa gesekan, sekrup itu meluncur masuk sepenuhnya ke dalam kayu dengan sendirinya, berhenti tepat saat kepalanya rata dengan permukaan kayu, seolah-olah baru saja dilumasi dengan minyak ajaib terbaik di alam semesta.
+
+Eustatius dan Serundeng saling pandang, mata mereka melebar karena tak percaya. Mulut Eustatius sedikit terbuka.
+
+"Apakah... apakah itu... barusan... karena...?" Eustatius tidak sanggup menyelesaikan kalimatnya, otaknya mencoba memproses apa yang baru saja disaksikannya.
+
+"Gas Acar Andes!" bisik Serundeng dengan nada penuh kemenangan dan pembenaran diri. "Aku tahu itu! Aku tahu ada sesuatu di sana! Asamnya mungkin tidak cukup kuat untuk merekatkan kayu secara langsung, tapi jelas gas fermentasinya bertindak sebagai pelumas super efektif untuk logam! Ini penemuan yang revolusioner! Kita harus mempublikasikannya di jurnal pertukangan alternatif!"
+
+Reginald sang iguana, mungkin merasakan perubahan atmosfer atau hanya meregangkan lehernya, mengeluarkan suara *krik-krik* pelan dari tenggorokannya, yang dalam konteks saat itu, terdengar sangat mirip tepuk tangan reptilian yang sopan.
+
+## Epilog: Keseimbangan Baru, Aroma yang Tertinggal, dan Keterampilan yang Tidak Terduga
+
+Perbaikan sisa rak buku itu, setelah momen epifani 'pelumasan gastrik', berjalan dengan cara yang anehnya lancar dan efisien, meskipun tetap diwarnai absurditas. Sekrup-sekrup lain yang awalnya tampak enggan untuk masuk, kini meluncur mulus ke tempatnya setelah menerima 'perlakuan gas acar' singkat dari Eustatius. Ia kini, dengan sedikit latihan, telah mengembangkan kemampuan yang tidak pernah ia bayangkan akan ia kuasai: seni bersendawa sesuai permintaan dengan target dan tujuan tertentu. Ini adalah keterampilan yang mungkin tidak akan tercantum di CV-nya, tetapi terbukti sangat berguna sore itu.
+
+Adapun untuk menyambung kembali kaki rak yang patah, Serundeng, yang kini merasa terinspirasi oleh keberhasilan metode non-konvensional, menciptakan solusi perekat ad-hoc yang sama anehnya. Ia mencampurkan sisa lem kayu standar (yang secara misterius ia temukan masih dalam kondisi cair di dasar kantong beludru ungunya) dengan sejumput *potpourri* lavender Himalaya ("untuk menyeimbangkan energi yin dan yang pada titik patah," jelasnya dengan serius) dan sedikit taburan debu komet opsional yang berhasil ia kikis dari piring kotor Eustatius ("untuk menambahkan daya rekat kosmik dan sedikit kilauan").
+
+Ajaibnya, atau mungkin karena alam semesta memutuskan bahwa Eustatius sudah cukup menderita untuk satu hari, campuran aneh itu bekerja dengan sangat baik. Setelah didiamkan selama beberapa waktu (diiringi lantunan mantra improvisasi oleh Serundeng dan tatapan skeptis dari Reginald), kaki rak itu menempel kembali dengan kokoh. Rak buku itu kini berdiri tegak sekali lagi di sudut ruangan. Mungkin sedikit miring ke arah barat laut jika diukur dengan waterpas yang sangat presisi saat bulan baru, tapi setidaknya tidak lagi mengancam akan melakukan longsoran literatur secara spontan. Buku-buku telah ditata kembali dengan hati-hati, meskipun Eustatius bersumpah bahwa ensiklopedia jamur lendir kini tampak sedikit lebih... berdenyut... dari sebelumnya. Mungkin hanya efek cahaya. Atau mungkin efek *potpourri*.
+
+Serundeng Gandasuli, merasa sangat puas dengan perannya sebagai konsultan perbaikan holistik dan pelopor metode gastrologi-pertukangan, akhirnya berpamitan untuk kembali ke rumahnya, mungkin untuk menulis makalah ilmiah tentang penemuannya atau sekadar memberi makan Reginald. Sebelum menghilang di balik pintu, Reginald memberikan satu kedipan mata terakhir pada Eustatius, sebuah gestur ambigu yang bisa diartikan sebagai apa saja mulai dari "Kerja bagus dalam memanfaatkan gas internalmu" hingga "Kalian manusia benar-benar spesies yang aneh."
+
+Eustatius merosot kembali ke sofanya, kali ini dengan jenis kelelahan yang berbeda. Bukan hanya kelelahan fisik akibat kekenyangan ekstrem, tetapi juga kelelahan mental dan spiritual karena telah melalui rollercoaster absurditas sore itu. Perutnya masih terasa penuh, tetapi gejolak hebatnya telah mereda, digantikan oleh rasa damai yang aneh dan sedikit berbau asam. Ia menatap rak buku yang baru diperbaiki itu. Di bawah cahaya lampu ruangan yang temaram, rak itu tampak berdiri dengan semacam... kepuasan yang tenang. Atau mungkin itu hanya imajinasinya yang terlalu aktif, efek samping jangka panjang dari Nasi Goreng Tujuh Samudra.
+
+Ia bersandar di sofa, memejamkan matanya, dan tanpa sengaja mengeluarkan sendawa kecil terakhir. Kali ini, tidak ada aroma acar lobak Andes yang tajam dan khas. Hanya hembusan udara biasa yang netral. Mungkin kekuatan magis acar itu bersifat sementara dan sudah habis. Atau mungkin rak buku itu sudah cukup 'dilumasi' dan 'ditenangkan' untuk saat ini.
+
+Sebuah pikiran iseng melintas di benaknya yang lelah: mungkin ia harus benar-benar mempertimbangkan untuk mematenkan metode perbaikan furnitur dengan menggunakan gas hasil pencernaan. "Plonggor's Patented Gastric Gluing & Lubrication System (Paten Tertunda)"? Kedengarannya memiliki cincin yang menarik dan sedikit berbahaya. Tapi kemudian ia membayangkan harus mendemonstrasikan prosesnya di depan dewan penilai paten yang serius. Tidak, mungkin lebih bijaksana untuk menyimpan penemuan revolusioner ini sebagai rahasia keluarga yang aneh.
+
+Dunia, ia menyimpulkan, mungkin belum siap untuk menerima keajaiban perbaikan rumah yang bersumber dari sistem pencernaan manusia. Setidaknya, belum untuk saat ini. Tapi Eustatius Plonggor tahu kebenarannya. Dan setiap kali ia melirik ke arah rak bukunya yang kini berdiri kokoh (atau setidaknya, cukup kokoh), ia akan selalu diingatkan pada kekuatan tak terduga yang tersembunyi di dalam semangkuk nasi goreng yang ambisius, segenggam acar lobak eksotis, dan sendawa yang dilepaskan pada saat dan tempat yang tepat. Sebuah simfoni perut penuh, yang awalnya merupakan sumber penderitaan, ternyata telah menyelamatkan harinya—dan furniturnya—dengan cara yang paling tidak terduga dan berbau asam.
+
+---
+**Illustration:** "A quirky, slightly exaggerated scene: Eustatius, a man looking extremely bloated with a faint greenish aura around his stomach, is awkwardly bending over a broken wooden bookshelf lying on the floor. He's aiming a visible, cartoonish burp cloud (smelling faintly of pickled radishes, suggested by subtle wavy lines) towards a snapped wooden leg. Next to him, Serundeng, an eccentric woman in a wildly patterned dress and glasses, watches with intense scientific curiosity, holding a velvet bag. On her shoulder, Reginald the iguana stares cynically at the burp cloud. Scattered books and tools litter the floor. The style is reminiscent of slightly absurd cartoon realism, capturing the humor and strangeness of the situation."

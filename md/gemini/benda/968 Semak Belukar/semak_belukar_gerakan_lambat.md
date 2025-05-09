@@ -1,0 +1,93 @@
+# Kompetisi Mematung di Tengah Pertumbuhan
+
+Di sudut dunia yang tampaknya sengaja dilupakan oleh para pembuat peta yang terburu-buru dan para dewa pengatur lalu lintas waktu, terhamparlah Kota Pelan-Pelan. Nama ini bukanlah sekadar julukan puitis atau strategi pemasaran pariwisata yang gagal; itu adalah deskripsi faktual yang menyedihkan sekaligus membanggakan bagi warganya. Di Pelan-Pelan, waktu tidak sekadar berjalan, ia merayap, menyeret kakinya seperti seorang pegawai negeri sipil yang enggan mendekati jam pulang kantor pada hari Jumat sore yang cerah sempurna untuk memancing. Jam dinding di balai kota, misalnya, terkenal karena hanya berdetak sekali setiap tujuh belas menit, dan itupun sering dianggap terlalu gegabah oleh beberapa anggota dewan kota yang lebih konservatif.
+
+Puncak dari kalender sosial dan, bisa dibilang, satu-satunya penanda bahwa tahun memang berganti di Pelan-Pelan, adalah Kejuaraan Pangkas Semak Belukar Terlambat Sedunia. Acara ini, yang diselenggarakan setiap empat tahun sekali (karena butuh waktu selama itu untuk menyelesaikan rapat perencanaan dan menyetujui anggaran konsumsi teh dan biskuit), adalah perayaan agung atas dua hal yang paling dihargai di kota itu: vegetasi yang tumbuh liar dan keengganan absolut untuk melakukan apa pun dengan kecepatan yang mendekati efisien.
+
+Tahun ini, antisipasi (yang, tentu saja, berkembang dengan kecepatan glasial) mencapai puncaknya. Semak belukar yang menjadi pusat perhatian, yang secara kolektif dan penuh kasih sayang (atau mungkin kepasrahan) dikenal sebagai 'Si Bandel', tampak lebih lebat, lebih kusut, dan lebih menantang dari sebelumnya. Si Bandel bukanlah semak belukar biasa. Legenda setempat (yang membutuhkan waktu tiga generasi untuk diceritakan sepenuhnya) mengklaim bahwa ia tumbuh dari biji yang secara tidak sengaja dijatuhkan oleh seorang ahli botani antargalaksi yang sedang mencari tempat parkir yang teduh untuk piring terbangnya yang kepanasan, meskipun penjelasan yang lebih mungkin melibatkan tumpahan misterius dari truk pengangkut pupuk eksperimental beberapa dekade lalu. Yang jelas, Si Bandel memiliki reputasi tumbuh dengan kecepatan yang, dalam konteks Pelan-Pelan, bisa dianggap setara dengan kecepatan cahaya.
+
+## Komite Agung Kelambanan dan Ritual Persiapan
+
+Mengawasi keseluruhan prosesi yang khidmat ini adalah Komite Penyelenggara Kejuaraan Pangkas Semak Belukar Terlambat Sedunia (KPKSBTS), sebuah badan yang terdiri dari individu-individu yang dipilih bukan karena keahlian hortikultura mereka, tetapi karena kemampuan bawaan mereka untuk memperpanjang tugas sederhana menjadi proyek multi-generasi. Ketua komite saat ini adalah Purnomo Kelambatan, seorang pria yang gerakannya begitu terukur sehingga burung-burung sering mencoba membangun sarang di lipatan jasnya yang tak pernah tergesa-gesa.
+
+Purnomo memandang kelambanan bukan sebagai kekurangan, tetapi sebagai bentuk tertinggi dari kehati-hatian dan pertimbangan matang. "Terburu-buru," ia pernah berpidato dalam sebuah rapat komite yang berlangsung selama enam minggu hanya untuk menyetujui jenis kertas yang akan digunakan untuk notulen, "adalah induk dari semua penyesalan dan noda kopi di dokumen penting."
+
+Persiapan untuk kejuaraan tahun ini, seperti biasa, merupakan sebuah mahakarya birokrasi yang bergerak lambat. Peraturan lomba, yang dicetak pada gulungan perkamen sepanjang dua puluh meter (karena keputusan tentang penggunaan kertas standar masih tertunda di sub-komite percetakan), dibacakan selama tiga hari penuh oleh seorang narator yang dibayar per suku kata dan memiliki kecenderungan untuk berhenti sejenak guna merenungkan makna filosofis dari kata sambung.
+
+Beberapa peraturan penting termasuk:
+1.  Setiap kontestan wajib menggunakan gunting pangkas manual yang telah disetujui oleh Sub-Komite Peralatan Tangan Tradisional dan Tidak Efisien. Gunting listrik atau apa pun yang berbau kemajuan dilarang keras.
+2.  Setiap potongan dahan atau ranting harus didahului oleh periode "kontemplasi pra-pangkas" selama minimal lima menit, di mana kontestan diharapkan merenungkan dampak estetika dan ekologis dari tindakannya.
+3.  Kecepatan gerakan tangan saat memangkas tidak boleh melebihi 0,5 sentimeter per detik. Pelanggaran akan dihukum dengan penalti waktu berupa keharusan duduk diam selama satu jam ekstra.
+4.  Setiap lima potongan, kontestan wajib berhenti untuk sesi "apresiasi inter-pangkas" selama lima belas menit, idealnya diisi dengan menyesap teh herbal dingin dan menulis puisi pendek tentang keindahan bentuk semak yang belum terjamah.
+5.  Juri, yang terdiri dari tiga anggota komite senior (termasuk Purnomo) dan seekor siput kebun bernama Profesor Lambanisti (yang keputusannya dianggap final dalam hal penilaian tekstur daun), akan menilai berdasarkan "keanggunan gerakan, kedalaman kontemplasi, dan keharmonisan keseluruhan antara pemangkas dan yang dipangkas," bukan sekadar jumlah dahan yang dipotong.
+
+Di tengah semua kerumitan ini, sebuah detail kecil nyaris luput dari perhatian. Beberapa bulan sebelumnya, selama proyek perbaikan trotoar yang berjalan sangat lambat di dekat alun-alun kota (tempat Si Bandel tumbuh), sebuah drum kecil berisi pupuk eksperimental berlabel "SuperGro Maksimal: Hasil Instan Dijamin! (Peringatan: Dapat Menyebabkan Pertumbuhan Agresif Tak Terkendali)" secara tidak sengaja terguling dan isinya merembes ke tanah dekat akar Si Bandel. Petugas kebersihan yang menyaksikannya, Pak Sutrisno Nggliyeng, berniat melaporkannya, tetapi formulir laporan insiden lingkungan minor (Formulir 7B-Lampiran Omega) begitu panjang dan rumit sehingga ia memutuskan untuk menundanya sampai setelah Kejuaraan. Lagi pula, pikirnya, apa bahayanya sedikit tambahan pupuk?
+
+## Para Ksatria Gunting: Pertemuan Dua Filosofi
+
+Dua kontestan utama tahun ini mewakili dua kutub ekstrem dalam dunia pemangkasan lambat. Di satu sisi adalah Gesit Waluyo, seorang pemuda (dalam standar Pelan-Pelan, usianya yang baru 50 tahun dianggap sangat muda dan penuh semangat) yang, ironisnya, memiliki ambisi membara untuk menjadi pemangkas *tercepat* dalam sejarah Kejuaraan Terlambat. Gesit berlatih keras, mencoba mengoptimalkan gerakan tangannya agar tepat berada di batas 0,5 cm/detik, mencari celah dalam peraturan untuk mengurangi waktu kontemplasi, dan bahkan mengembangkan teknik pernapasan khusus untuk menahan rasa frustrasinya. Baginya, kejuaraan ini adalah batu loncatan untuk karier yang lebih dinamis, mungkin di kota tetangga, Cukup Cepat.
+
+Di sisi lain adalah sang juara bertahan, Santoso Adagio. Usianya tidak diketahui secara pasti, tetapi beberapa orang bersumpah ia sudah mengikuti kejuaraan ini sejak pertama kali diadakan, kemungkinan sebagai kontestan remaja. Santoso adalah perwujudan filsafat Pelan-Pelan. Gerakannya bukan sekadar lambat; mereka nyaris tak terlihat. Ia bisa menghabiskan satu jam penuh untuk 'berkomunikasi' dengan satu dahan sebelum memutuskan sudut potongan yang paling harmonis. Gunting pangkasnya adalah pusaka keluarga, terbuat dari logam aneh berwarna keperakan yang, menurut Santoso, "bernyanyi dalam frekuensi yang hanya bisa didengar oleh tumbuhan yang tercerahkan." Ia tidak pernah terlihat terburu-buru atau frustrasi. Baginya, memangkas Si Bandel bukanlah kompetisi, melainkan sebuah dialog suci, sebuah tarian kosmik antara manusia, alat, dan alam. Gunting pusakanya itu, yang tampak kusam di bawah cahaya biasa, kadang-kadang seperti memancarkan kilau redup saat ia mendekati tanaman tertentu, sebuah detail yang sering dianggap sebagai efek cahaya atau imajinasi oleh para penonton yang kurang sabar (yaitu, semua orang kecuali Santoso dan mungkin Profesor Lambanisti).
+
+Narator resmi kejuaraan, seorang pustakawan paruh baya bernama Ibu Lento Suarabayu, yang dipilih karena kemampuannya membaca dengan nada monoton yang menenangkan namun juga mampu membuat kopi mendingin sebelum sempat diminum, memulai komentarnya saat kedua kontestan mengambil posisi:
+
+"Dan... di... sini... kita... lihat... kedua... maestro... pangkas... kita... Tuan... Gesit... Waluyo... tampak... tegang... seperti... senar... biola... yang... ditarik... terlalu... kencang... oleh... musisi... yang... agak... ceroboh... Sementara... itu... Tuan... Santoso... Adagio... memancarkan... ketenangan... seorang... batu... besar... yang... sedang... bermeditasi... di... dasar... sungai... yang... mengalir... sangat... sangat... pelan... sekali..."
+
+## Perlombaan Dimulai: Simfoni Kelambanan dan Pertumbuhan Tak Terduga
+
+Peluit dimulainya lomba (yang ditiup oleh Purnomo dengan satu tarikan napas panjang yang memakan waktu tiga menit) akhirnya terdengar, lebih mirip desahan lelah daripada sinyal antusiasme. Gesit langsung bergerak, tangannya meluncur dengan kecepatan maksimum yang diizinkan, 0,5 cm/detik, memotong dahan pertama setelah periode kontemplasi minimum lima menit yang terasa seperti selamanya baginya. Keringat (yang juga tampak bergerak lambat) mulai membasahi dahinya.
+
+Santoso, sebaliknya, masih berdiri diam. Ia memejamkan mata, satu tangan memegang gunting pusakanya, tangan lainnya terulur lembut ke arah Si Bandel, seolah sedang merasakan medan energi semak itu. Setelah sepuluh menit, ia membuka mata, mengangguk pelan (sebuah gerakan yang memakan waktu tiga puluh detik), dan baru mulai mengangkat guntingnya.
+
+Hari pertama lomba berlalu dengan sangat lambat. Penonton (yang terdiri dari warga Pelan-Pelan yang membawa bekal makan siang untuk tiga hari dan beberapa turis yang tersesat dan kini terjebak dalam ketidakpercayaan eksistensial) menyaksikan dengan tingkat kesabaran yang hanya bisa dicapai melalui latihan seumur hidup dalam menghadapi birokrasi lokal. Gesit berhasil memotong tujuh dahan. Santoso baru saja menyelesaikan potongan pertamanya menjelang matahari terbenam, tetapi potongan itu, harus diakui, memiliki keanggunan artistik yang membuat para juri (kecuali Profesor Lambanisti, yang tertidur di atas daun selada) mengangguk-angguk setuju selama beberapa menit.
+
+Namun, pada hari kedua, sesuatu yang aneh mulai terjadi. Dahan-dahan yang kemarin dipotong oleh Gesit tampak sudah tumbuh kembali, bahkan sedikit lebih panjang dari sebelumnya. Awalnya, semua orang mengira itu hanya ilusi optik atau efek dari teh herbal kontemplasi yang terlalu kuat. Tetapi pada hari ketiga, tidak ada keraguan lagi: Si Bandel tumbuh. Dan ia tumbuh dengan kecepatan yang, dalam skala Pelan-Pelan, benar-benar mengerikan.
+
+"Ketua Purnomo," bisik seorang anggota komite dengan nada panik yang sangat terkontrol, "Saya... rasa... ada... sedikit... anomali... pertumbuhan... pada... spesimen... kompetisi..."
+
+Purnomo, yang sedang sibuk memverifikasi cap jempol pada formulir persetujuan jeda minum teh sore, mengangkat alisnya dengan gerakan yang memakan waktu satu menit penuh. "Anomali pertumbuhan? Jelaskan secara rinci dalam memo tiga rangkap, lampirkan diagram jika perlu, dan ajukan ke Sub-Komite Urusan Vegetasi Tak Terduga. Kita akan membahasnya dalam rapat pleno bulan depan."
+
+"Tapi, Ketua," desak anggota komite itu, "pertumbuhannya... sekarang! Ia tumbuh lebih cepat dari kecepatan pangkas Tuan Gesit!"
+
+Kenyataan pahit itu mulai meresap, bahkan melalui lapisan tebal kelambanan birokrasi. Si Bandel, yang mungkin terpicu oleh kombinasi stres dipangkas dan efek SuperGro Maksimal yang akhirnya aktif, kini tumbuh dengan kecepatan beberapa sentimeter per jam. Bagi Pelan-Pelan, ini setara dengan ledakan supernova.
+
+Gesit mulai panik. Setiap kali ia selesai memotong satu dahan setelah melalui semua ritual kontemplasi dan gerakan lambat, tiga dahan baru muncul di tempat lain. Ia merasa seperti Sisifus yang dihukum mendorong batu ke atas bukit, hanya saja batunya terbuat dari daun dan ranting yang terus bertambah banyak, dan bukitnya adalah peraturan lomba yang absurd.
+
+"Ini gila!" teriak Gesit, lupa sejenak pada aturan menjaga ketenangan. "Semak ini mengejek kita! Bagaimana bisa kita menang melawan... ini?!" Gerakannya menjadi sedikit lebih cepat dari 0,5 cm/detik.
+
+Sebuah pengeras suara berderit. Suara Purnomo terdengar, lebih lambat dari biasanya karena beratnya situasi. "Peringatan... untuk... Kontestan... Waluyo... Pelanggaran... batas... kecepatan... Penalti... satu... jam... duduk... diam... dan... merenungkan... konsekuensi... dari... ketergesa-gesaan..."
+
+Gesit mengerang dan menjatuhkan guntingnya (dengan gerakan lambat yang dipaksakan).
+
+## Klimaks Hening dan Resolusi yang Tak Terhindarkan
+
+Sementara Gesit menjalani penaltinya dalam keputusasaan yang membatu, semua mata (yang bergerak sangat lambat) tertuju pada Santoso Adagio. Ia tampak tidak terpengaruh oleh pertumbuhan eksplosif Si Bandel. Ia masih bergerak dengan ketenangan yang sama, seolah-olah semak yang mengamuk itu hanyalah bagian dari tarian kosmik yang lebih besar.
+
+Ia mendekati pusat Si Bandel, tempat dahan-dahan tumbuh paling lebat dan agresif. Gunting pusakanya di tangannya kini tampak bersinar lebih terang, memancarkan cahaya keperakan lembut yang seolah menenangkan udara di sekitarnya. Ia tidak mencoba memotong banyak dahan. Sebaliknya, ia hanya berdiri di sana, gunting terangkat, matanya menatap tajam ke dalam jantung semak belukar itu.
+
+Narator, Ibu Lento, mencoba menggambarkan momen itu: "Dan... kini... Tuan... Santoso... tampaknya... sedang... terlibat... dalam... sebuah... percakapan... non-verbal... yang... mendalam... dengan... entitas... vegetal... di... hadapannya... Mungkin... ia... sedang... menegosiasikan... gencatan... senjata... atau... sekadar... bertukar... resep... kompos... yang... baik..."
+
+Tidak ada yang tahu persis apa yang terjadi dalam 'percakapan' itu. Mungkin logam meteorit pada gunting Santoso bereaksi dengan pupuk SuperGro, menetralkannya. Mungkin Santoso, melalui kekuatan Zen-nya yang luar biasa, berhasil meyakinkan Si Bandel untuk sedikit lebih kooperatif. Atau mungkin, seperti yang kemudian dispekulasikan oleh beberapa anggota komite dalam rapat evaluasi yang berlangsung selama setahun, semak itu hanya bosan tumbuh begitu cepat dan memutuskan untuk kembali ke ritme Pelan-Pelan yang lebih santai.
+
+Yang jelas, setelah beberapa menit keheningan yang menegangkan (yang terasa seperti beberapa dekade), Santoso melakukan satu gerakan. Dengan keanggunan balerina yang bergerak di bawah air dalam sirup maple, ia melakukan satu potongan simbolis pada sebuah dahan kecil di dekat pusat semak. Potongan itu bersih, nyaris tanpa suara.
+
+Dan kemudian, keajaiban (atau keanehan) terjadi. Pertumbuhan Si Bandel yang mengamuk itu melambat. Bukan berhenti total, tetapi kembali ke kecepatan normalnya yang masih cukup mengesankan untuk ukuran semak biasa, namun kini terasa sangat terkendali dibandingkan kegilaan beberapa jam sebelumnya.
+
+Kerumunan (yang masih terjaga) menghela napas lega (secara kolektif dan sangat perlahan).
+
+Komite Penyelenggara segera mengadakan rapat darurat di tempat (yang berlangsung selama sisa hari itu dan sepanjang malam). Akhirnya, menjelang fajar hari keempat, Purnomo Kelambatan muncul di podium, memegang sebuah dokumen yang baru saja selesai dicap dengan susah payah.
+
+"Setelah... melalui... pertimbangan... yang... sangat... sangat... mendalam... dan... beberapa... kali... jeda... teh... Komite... dengan... ini... mengumumkan..." jeda dramatis yang berlangsung lima menit, "...pemenang... Kejuaraan... Pangkas... Semak... Belukar... Terlambat... Sedunia... tahun... ini... adalah..." jeda lagi, kali ini untuk menyeka kacamata dengan kain lap yang bergerak sangat lambat, "...Tuan... Santoso... Adagio!"
+
+Riuh rendah tepuk tangan (yang terdengar seperti hujan gerimis di atap seng yang jauh) menyambut pengumuman itu.
+
+"Alasan... keputusan... ini," lanjut Purnomo, "bukan... didasarkan... pada... kuantitas... potongan... yang... secara... statistik... dimenangkan... oleh... Tuan... Waluyo... sebelum... insiden... penalti... tetapi... pada... kualitas... interaksi... Tuan... Adagio... dengan... flora... Demonstrasi... 'Harmonisasi... Estetika... Interspesies'-nya... dianggap... luar... biasa... dan... sepenuhnya... sesuai... dengan... semangat... kelambanan... dan... pemahaman... mendalam... yang... dijunjung... tinggi... oleh... Kejuaraan... ini."
+
+Gesit Waluyo, yang baru saja selesai menjalani penaltinya, hanya bisa menggelengkan kepala (dengan gerakan lambat penuh kekalahan). Ia tahu protes tidak ada gunanya; formulir pengajuan banding resmi (Formulir 9Z-Sub-bagian Keluhan Minor) saja tebalnya dua ratus halaman dan membutuhkan tiga saksi notaris yang semuanya sedang cuti panjang.
+
+Santoso Adagio menerima piala (sebuah patung siput emas yang sangat berat dan butuh dua orang untuk mengangkatnya perlahan) dengan senyum tipis dan anggukan kepala yang nyaris tak terlihat. Ia kemudian membungkuk dalam-dalam kepada Si Bandel, yang tampaknya sedikit menganggukkan dahan-dahannya sebagai balasan (atau mungkin hanya tertiup angin pagi yang juga bergerak sangat lambat).
+
+Saat matahari pagi mulai menghangatkan alun-alun Kota Pelan-Pelan, Purnomo Kelambatan sudah kembali ke mejanya di kantor Komite. Dengan khidmat, ia mengambil pena dan selembar formulir baru yang bersih. Di bagian atas tertulis: "Formulir Perencanaan Awal – Kejuaraan Pangkas Semak Belukar Terlambat Sedunia – Edisi Berikutnya". Ia mulai mengisi kolom pertama: "Tanggal Rapat Pembukaan Pembahasan Tema Rapat..." Proses ini, ia perkirakan, akan memakan waktu beberapa bulan. Siklus absurditas yang indah dan tak terhindarkan di Kota Pelan-Pelan terus berputar, selambat mungkin. Dan di tengah alun-alun, Si Bandel, kini tenang namun tetap subur, menunggu dengan sabar (atau mungkin tidak sabar, siapa yang tahu?) tantangan berikutnya.
+
+---
+**Illustration:** "An absurdist scene in the town square of 'Kota Pelan-Pelan'. An immensely overgrown, slightly menacing bush ('Si Bandel') dominates the center. In extreme slow-motion, the serene contestant Santoso Adagio, holding ornate, faintly glowing silver shears, makes a single symbolic cut. Nearby, the frustrated contestant Gesit Waluyo sits rigidly still, serving a time penalty, looking utterly defeated. The head judge, Purnomo Kelambatan, an elderly bureaucrat, observes with painstaking slowness from a podium, about to announce the winner. On the podium next to him sits a large garden snail wearing a tiny judge's wig ('Professor Lambanisti'). The overall atmosphere is one of glacial slowness mixed with bizarre urgency due to the bush's previous rapid growth. Humorous, detailed illustration style reminiscent of quirky editorial cartoons."

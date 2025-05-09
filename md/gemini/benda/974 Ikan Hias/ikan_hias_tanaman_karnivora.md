@@ -1,0 +1,78 @@
+# Riwayat Ganjil Seputar Fauna Akuatik dan Flora Pemangsa Serangga
+
+Kampung Kembang Goyang hidup dalam harmoni yang agak ganjil, terbelah dua oleh fanatisme yang nyaris setara tingkat absurditasnya: separuh warga mengabdikan hidup pada keelokan ikan hias, sementara separuh lainnya tergila-gila pada pesona mematikan tanaman karnivora. Saya? Ah, perkenalkan, saya Nepenthes Rex Magnificus III, biasa dipanggil Nepo. Saya adalah tanaman kantong semar yang cukup senior di kampung ini, dan dari sudut teras rumah Pak Bronto, saya menyaksikan semuanya dengan kesabaran fotosintesis dan sedikit rasa superioritas. Anda tahu, mengamati manusia itu hobi yang menarik, hampir semenarik menunggu lalat gemuk yang lengah.
+
+## Bab I: Akuarium Berbisik dan Jebakan Berdendang
+
+Di Blok Akuatik, pusat semesta adalah akuarium raksasa milik Ibu Rembulan. Bukan sembarang akuarium, ini adalah Istana Kaca Megah tempat bersemayamnya Aurelius, seekor ikan mas koki dengan sirip selembut sutra dan pandangan mata yang menyimpan kebijaksanaan seekor filsuf yang terlalu banyak minum air filter. Ibu Rembulan mengklaim bisa berkomunikasi dengan Aurelius melalui pola gelembung udara yang rumit. "Dia bilang, filter airnya kurang berkarakter hari ini," ujarnya suatu pagi pada Pak Dibyo, tetangga netral yang malang. Pak Dibyo hanya mengangguk sopan, menggenggam erat teko kesayangannya yang bersiul tanpa henti, seolah menyuarakan kebingungan kolektif alam semesta.
+
+Teko Pak Dibyo ini bukan teko biasa. Ia bersiul nada-nada aneh yang berubah sesuai suasana hati kampung. Saat damai, siulannya merdu seperti seruling bambu ditiup angin sepoi-sepoi. Saat ada gosip baru, nadanya jadi minor dan penuh tanda tanya. Dan saat ketegangan memuncak antara Blok Akuatik dan Blok Karnivora, siulannya melengking seperti klakson truk tronton kehilangan rem. Benda itu, saya akui (meski saya tanaman), cukup mengganggu konsentrasi mencerna seekor kumbang tanduk yang malang.
+
+Sementara itu, di Blok Karnivora, bintangnya adalah Callas, Venus Flytrap milik Pak Bronto. Callas bukan sekadar tanaman; ia adalah diva. Setiap kali berhasil menjebak serangga, daunnya akan menutup dengan gerakan dramatis yang oleh Pak Bronto disebut sebagai "ekspresi kemenangan ala opera." Pak Bronto bahkan melatih Callas untuk "berdendang" – yang sebenarnya hanya suara jepitan daun yang timing-nya diatur sedemikian rupa hingga menyerupai irama mars pemakaman serangga. "Lihat Nepo," kata Pak Bronto pada saya suatu sore, "Callas baru saja menyelesaikan *aria* lalat buahnya. Sungguh mengharukan." Saya hanya bisa menggoyangkan kantong saya sedikit, tanda apresiasi ala tanaman. Sulit untuk bertepuk tangan jika Anda tidak punya tangan.
+
+Persaingan antara kedua blok ini mencapai puncaknya menjelang Pameran Tahunan Kampung Kembang Goyang. Acara ini adalah ajang pembuktian supremasi: apakah keindahan pasif ikan lebih unggul, ataukah keindahan aktif nan mematikan tanaman karnivora? Taruhannya? Hak untuk menentukan tema dekorasi gapura kampung selama setahun penuh. Tahun lalu, Blok Akuatik menang, dan gapura dihiasi replika sisik ikan mas raksasa dari kertas perak yang menyilaukan mata setiap pagi. Blok Karnivora bersumpah tahun ini giliran mereka; mereka sudah merancang gapura berbentuk mulut Venus Flytrap raksasa yang bisa membuka-tutup. Ide yang, terus terang, agak mengerikan bahkan bagi saya.
+
+## Bab II: Filosofi Guppy dan Konspirasi Fotosintesis
+
+Di sudut lain Blok Akuatik, di sebuah akuarium yang lebih sederhana milik Pak Tejo Si Tukang Pos, hiduplah seekor guppy bernama Plato Kecil. Berbeda dengan Aurelius yang agung, Plato Kecil lebih merenung. Ia sering terlihat menatap dinding kaca akuariumnya, seolah mempertanyakan hakikat realitas. "Apakah gelembung ini nyata?" tanyanya suatu hari (menurut interpretasi Ibu Rembulan yang kebetulan lewat dan menangkap "pola gelembung eksistensial"). "Atau hanya ilusi yang diciptakan oleh Aerator Agung?"
+
+Pemikiran Plato Kecil sering dianggap aneh bahkan oleh sesama ikan. Seekor ikan sapu-sapu bernama Debu berkomentar (melalui getaran insang yang ditafsirkan oleh seorang anak kecil yang kebetulan sedang melamun di dekat akuarium), "Untuk apa memikirkan Aerator Agung? Kerikil di dasar ini jauh lebih nyata dan... bisa dimakan." Filosofi pragmatis yang menyedihkan, jika Anda bertanya pada saya.
+
+Sementara itu, di Blok Karnivora, kami para tanaman punya cara komunikasi sendiri. Bukan dengan gelembung atau getaran insang, tentu saja. Kami menggunakan jaringan akar bawah tanah yang kompleks dan, untuk pesan jarak jauh, kurir serangga yang kami tangkap dan paksa membawa pesan terenkripsi dalam serbuk sari. Ada rumor (yang saya mulai sendiri, untuk menambah keseruan) bahwa kami sedang merencanakan "Revolusi Klorofil," sebuah kudeta damai untuk mengambil alih pasokan pupuk NPK di kampung. Tentu saja ini tidak benar. Kami hanya ingin diskon pupuk.
+
+Pak Bronto, pemilik saya, sering berbicara pada Callas dan saya seolah kami adalah anggota dewan penasihatnya. "Menurutmu, Nepo," tanyanya sambil menyiram saya dengan air hujan yang sudah diendapkan selama tiga purnama (ritual anehnya), "haruskah kita menambahkan elemen kejutan dalam penampilan Callas tahun ini? Mungkin... confetti dari sayap kupu-kupu?" Saya hanya bisa berharap dia tidak serius. Itu akan sangat tidak higienis dan, terus terang, pemborosan makanan.
+
+Ketegangan semakin terasa. Teko Pak Dibyo mulai bersiul dengan nada-nada sumbang yang membuat gigi ngilu. Ada laporan tentang seekor ikan cupang aduan bernama "Si Petir Ungu" yang tiba-tiba menjadi pasifis setelah diduga diberi makan pelet rasa tahu sutra oleh oknum tak dikenal dari Blok Karnivora. Sebaliknya, sebuah tanaman Drosera (Sundew) milik Bu Laksmi tiba-tiba menolak menangkap nyamuk dan hanya mau memakan semut rangrang impor dari Ciamis, sebuah tuntutan kuliner yang jelas didalangi oleh Blok Akuatik yang ingin menguras anggaran pupuk Blok Karnivora.
+
+## Bab III: Latihan Intensif dan Sabotase Halus
+
+Menjelang Pameran, kedua blok meningkatkan intensitas latihan mereka. Ibu Rembulan terlihat melatih Aurelius dan pasukan ikan mas lainnya untuk melakukan formasi renang sinkron yang rumit. "Gerakan Piramida Sirip Terbalik!" serunya sambil mengetuk-ngetuk kaca akuarium dengan batang anggrek (ironisnya, anggrek itu hadiah dari Pak Bronto saat gencatan senjata singkat tahun lalu). Para ikan, dengan mata bulat mereka yang kosong, berusaha mengikuti instruksi sebisanya, menghasilkan pola renang yang lebih mirip sekelompok manik-manik emas tumpah di air daripada formasi artistik.
+
+Di sisi lain, Pak Bronto melatih Callas dan koleksi tanaman karnivora lainnya untuk "Perburuan Orkestra." Idenya adalah agar setiap tanaman menangkap serangga secara berurutan, menciptakan simfoni jepitan dan suara cairan pencernaan yang (menurut Pak Bronto) indah. Latihannya melibatkan pelepasan lalat buah yang dibius ringan ke dalam terarium raksasa. Hasilnya? Kekacauan. Beberapa Venus Flytrap terlalu bersemangat dan menutup sebelum lalat mendekat, sementara tanaman kantong semar seperti saya cenderung lebih sabar, menunggu mangsa yang lebih besar dan lebih bodoh. Callas, sang diva, menolak "manggung" jika lalatnya tidak cukup gemuk. "Dia punya standar," bela Pak Bronto.
+
+Sabotase halus mulai terjadi. Akuarium Ibu Rembulan suatu pagi dipenuhi glitter warna-warni yang sulit dibersihkan dan membuat Aurelius bersin (atau setidaknya mengeluarkan gelembung dengan pola yang mirip orang bersin). Sebaliknya, koleksi Sarracenia (Pitcher Plant Amerika) Pak Bronto ditemukan terisi air soda rasa sarsaparila, yang membuat mereka sedikit mabuk dan mengeluarkan suara sendawa aneh saat angin bertiup.
+
+Pak Dibyo, dengan teko bersiulnya yang kini mengeluarkan nada-nada panik mirip soundtrack film kejar-kejaran murahan, mencoba menengahi. Ia mengundang Ibu Rembulan dan Pak Bronto untuk minum teh di teras rumahnya. Usaha yang mulia, namun gagal total. Ibu Rembulan menuduh tanaman Pak Bronto sengaja memancarkan "vibrasi negatif" yang membuat Aurelius stres. Pak Bronto membalas dengan mengatakan bahwa ikan Ibu Rembulan berkonspirasi meniupkan spora jamur patogen ke arah tanamannya. Diskusi berakhir ketika teko Pak Dibyo mencapai nada tertinggi yang pernah ada, membuat kaca jendela bergetar dan seekor cicak jatuh pingsan dari langit-langit.
+
+Plato Kecil si guppy, dari akuariumnya, terus merenung. "Jika glitter itu nyata," pikirnya (menurut tafsiran Bu Laksmi yang kebetulan sedang menjenguk), "apakah ia bagian dari desain agung Sang Aerator, atau hanya kecelakaan kosmik yang berkilauan?" Pertanyaan yang bagus, Plato Kecil. Pertanyaan yang bagus. Sayangnya, tidak ada yang benar-benar peduli karena semua orang terlalu sibuk mempersiapkan Pameran.
+
+## Bab IV: Hari-H Pameran dan Pertunjukan Absurditas
+
+Hari Pameran Kampung Kembang Goyang akhirnya tiba. Udara dipenuhi aroma persaingan, pupuk kandang, dan pelet ikan kualitas premium. Gapura selamat datang belum diputuskan, jadi untuk sementara hanya ada spanduk bertuliskan "Selamat Datang di Pameran! Semoga Blok Anda Menang (Tapi Blok Kami Lebih Baik Sih)". Sangat diplomatis.
+
+Pak Dibyo bertugas sebagai pembawa acara, didampingi teko setianya yang kini bersiul melodi yang terdengar seperti gabungan lagu dangdut koplo dan mars militer. "Selamat siang, warga Kampung Kembang Goyang yang terhormat!" seru Pak Dibyo, suaranya sedikit bergetar, mungkin karena efek siulan teko. "Mari kita sambut kontingen pertama, perwakilan dari Blok Akuatik, dengan penampilan spektakuler: Renang Sinkron 'Harmoni Gelembung Kehidupan'!"
+
+Akuarium raksasa Ibu Rembulan didorong ke tengah lapangan oleh empat pemuda kekar. Di dalamnya, Aurelius dan pasukannya mencoba melakukan formasi. Harus diakui, ada peningkatan. Mereka berhasil membuat bentuk lingkaran... sebentar, sebelum salah satu ikan tertarik pada kilauan kancing baju Pak Dibyo dan merusak formasi. Ibu Rembulan, dari pinggir lapangan, memberi instruksi dengan bahasa isyarat yang melibatkan banyak kibasan selendang. Para penonton dari Blok Akuatik bertepuk tangan meriah. Penonton dari Blok Karnivora terlihat sopan, tapi jelas tidak terkesan. Saya bisa melihat Pak Bronto mendengus pelan.
+
+Giliran Blok Karnivora. Terarium raksasa mereka, yang diberi nama "Arena Pencernaan Artistik," didorong ke tengah lapangan. Pak Bronto, dengan tongkat konduktor di tangan, memberi aba-aba. Lalat-lalat (kali ini tidak dibius, untuk tantangan ekstra) dilepaskan. Pertunjukan dimulai. Sebuah Venus Flytrap menjepret dengan anggun. Sebuah Drosera melilitkan tentakel lengketnya pada seekor nyamuk. Callas menunggu momennya, lalu *jep!* – menangkap lalat terbesar dengan presisi mematikan. Penonton Blok Karnivora bersorak. Blok Akuatik membalas dengan batuk-batuk kecil yang dibuat-buat.
+
+Kompetisi berlangsung sengit. Ada lomba "Sirip Terindah" (dimenangkan oleh seekor Guppy Endler bernama Bling-Bling karena ekornya yang warna-warni seperti diskotik mini), dan "Jebakan Paling Efisien" (dimenangkan oleh seekor Nepenthes (bukan saya, sepupu jauh) yang berhasil menangkap tiga tawon sekaligus dalam satu kantong). Suasana semakin tegang. Teko Pak Dibyo bersiul semakin keras dan sumbang.
+
+Puncak acara adalah "Kolaborasi Harmonis" – tantangan di mana kedua blok harus bekerja sama menciptakan sesuatu yang indah. Ide yang bagus di atas kertas, bencana dalam praktek. Blok Akuatik mencoba membuat air mancur mini menggunakan gelembung dari aerator, sementara Blok Karnivora mencoba membuat patung dari daun-daun kering yang diikat dengan lendir Drosera. Hasilnya adalah kekacauan basah dan lengket yang membingungkan.
+
+Tiba-tiba, di tengah kekacauan, teko Pak Dibyo mencapai puncaknya. Siulannya begitu melengking hingga memecahkan kaca salah satu akuarium kecil di pinggir lapangan. Air tumpah, membawa serta penghuninya: Plato Kecil si guppy filosofis. Ia terdampar di atas daun salah satu tanaman Nepenthes (milik Bu Laksmi, untungnya bukan yang paling agresif).
+
+Semua orang terdiam. Blok Akuatik menahan napas, cemas akan nasib Plato Kecil. Blok Karnivora menahan napas, penasaran apakah tanaman itu akan... yah, Anda tahu. Pak Dibyo panik, tekonya akhirnya diam karena kehabisan uap.
+
+## Bab V: Epifani Seekor Guppy dan Gencatan Senjata Aroma Teh
+
+Plato Kecil, terengah-engah di atas daun yang lembab, menatap ke langit biru untuk pertama kalinya tanpa penghalang kaca. Ia melihat awan, burung terbang, dan wajah-wajah cemas manusia yang menatapnya. Lalu ia melihat tanaman Nepenthes yang menjadi alasnya. Ia tidak melihat predator, tapi... permukaan lain. Realitas lain.
+
+"Jadi... ini di luar akuarium," pikir Plato Kecil (menurut interpretasi bersama Pak Dibyo dan Ibu Rembulan yang tiba-tiba merasa bisa memahami guppy dalam situasi darurat). "Tidak ada filter, tidak ada aerator... hanya... udara?"
+
+Tanaman Nepenthes milik Bu Laksmi, mungkin bingung oleh makhluk kecil yang tidak berbau seperti serangga ini, tidak melakukan apa-apa. Ia hanya bergoyang sedikit tertiup angin.
+
+Momen itu, momen absurd seekor guppy terdampar di atas tanaman karnivora tanpa dimakan, entah bagaimana memecah ketegangan. Seseorang dari Blok Akuatik tertawa kecil. Lalu seseorang dari Blok Karnivora ikut tertawa. Ibu Rembulan dan Pak Bronto saling pandang, lalu mengangkat bahu hampir bersamaan.
+
+Pak Dibyo, dengan sigap, mengambil Plato Kecil dengan hati-hati menggunakan sendok teh (yang selalu dibawanya untuk keadaan darurat teh) dan mengembalikannya ke dalam toples berisi air yang segera disediakan.
+
+"Mungkin," kata Pak Dibyo, suaranya terdengar jelas tanpa diiringi siulan teko, "keindahan itu ada di mana-mana. Di dalam air, maupun di atas daun."
+
+Kata-kata sederhana itu, ditambah dengan insiden Plato Kecil, entah mengapa terasa sangat mendalam bagi warga Kampung Kembang Goyang. Pameran berakhir tanpa pemenang yang jelas. Mereka memutuskan untuk mendekorasi gapura bersama: setengah bagian dihiasi motif sisik ikan berkilauan, setengah lagi dihiasi siluet tanaman karnivora yang elegan. Aneh, tapi entah kenapa cocok.
+
+Sejak hari itu, persaingan antara kedua blok sedikit mereda. Masih ada perdebatan sengit tentang jenis pupuk terbaik atau suhu air ideal, tapi dilakukan sambil minum teh bersama di teras Pak Dibyo. Tekonya? Ajaibnya, setelah insiden itu, teko Pak Dibyo mulai bersiul nada-nada yang jauh lebih harmonis, campuran melodi lembut yang menenangkan. Kadang-kadang, jika didengarkan baik-baik, siulannya terdengar seperti... tawa kecil seekor guppy yang baru saja memahami sesuatu tentang alam semesta.
+
+Saya, Nepo, masih di sini, di sudut teras Pak Bronto. Saya masih menangkap lalat, masih mencerna kumbang, masih mengamati manusia dengan kesabaran fotosintesis. Kampung Kembang Goyang tetaplah tempat yang aneh. Tapi setidaknya sekarang, keanehannya sedikit lebih... harmonis. Dan Plato Kecil? Dia masih filosofis, tapi sekarang pertanyaannya lebih kompleks: "Jika aku pernah berada di luar akuarium, apakah akuarium ini sekarang terasa lebih kecil, atau justru tak terbatas karena aku tahu ada 'luar'?" Pertanyaan bagus, Plato Kecil. Teruslah bertanya. Setidaknya itu lebih menarik daripada menunggu lalat.
+
+---
+**Illustration:** "A slightly confused guppy fish named Plato Kecil lying precariously on the wide, slippery green leaf of a large, elegant Nepenthes pitcher plant. Around them, a crowd of eccentric Indonesian villagers (half dressed in fish-themed batik, half in plant-themed attire) look on with mixed expressions of shock, amusement, and concern. In the background, an old man holds a steaming, ornate metal kettle that seems to have stopped whistling mid-note."

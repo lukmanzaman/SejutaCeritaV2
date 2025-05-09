@@ -1,0 +1,92 @@
+# Deklarasi Darurat Mentega Nasional
+
+## Prolog: Pencerahan Berminyak Seorang Politisi
+
+Bapak Sastro Pangaribuan, seorang tokoh yang namanya seringkali lebih panjang dari daftar prestasinya di kancah perpolitikan nasional, sedang mengalami apa yang disebutnya sebagai 'Pencerahan Berminyak'. Ini bukan istilah resmi dalam kamus politik mana pun, melainkan diagnosis pribadi setelah tiga minggu penuh dedikasi melahap alpukat seolah nyawanya bergantung pada buah tersebut, menenggak kopi yang lebih banyak mengandung mentega daripada kafein, dan memandang karbohidrat dengan tatapan curiga yang biasanya ia tujukan pada lawan politik dari fraksi seberang. Singkat kata, Bapak Sastro sedang menjalani diet ketogenik.
+
+Alasannya, seperti kebanyakan keputusan besar dalam hidup Bapak Sastro, agak kabur dan kemungkinan besar lahir dari kombinasi antara kebosanan, artikel daring yang dibaca setengah, dan keinginan mendalam untuk terlihat lebih 'tajam' dalam debat parlemen mendatang. "Ketajaman pikiran datang dari keton, Joko!" serunya suatu pagi pada staf ahlinya yang malang, Joko Kliring, sambil mengunyah sepotong keju cheddar berusia lima tahun dengan semangat penemu benua baru. "Bukan dari nasi uduk laknat itu!"
+
+Joko Kliring, seorang pemuda yang cita-citanya menjadi diplomat ulung kini tereduksi menjadi pencatat kadar keton urine atasannya dan pencari resep 'bakso tanpa tepung tapi tetap bulat sempurna', hanya bisa mengangguk pasrah. Ia curiga 'ketajaman' yang dimaksud lebih mirip efek samping kurang tidur akibat bolak-balik ke kamar kecil di malam hari, efek diuretik dari diet tinggi lemak yang terkenal itu. Tapi siapa Joko untuk membantah seorang negarawan yang sedang tercerahkan oleh kekuatan trigliserida rantai menengah?
+
+Obsesi baru Bapak Sastro ini bermula setelah ia secara tidak sengaja menonton seminar daring berdurasi empat jam oleh sosok karismatik bernama Dokter Purbawisesa. Dokter Purbawisesa, yang penampilannya lebih mirip pesulap panggung daripada ahli gizi—lengkap dengan jas beludru ungu dan senyum yang memancarkan keyakinan absolut pada supremasi lemak—berhasil meyakinkan Bapak Sastro bahwa kunci sukses politik modern terletak pada optimalisasi mitokondria melalui pembatasan glukosa. Seminar itu penuh dengan grafik rumit yang tampak ilmiah (meskipun sumbu Y seringkali hanya diberi label "Tingkat Kehebatan"), testimoni dari orang-orang yang mengaku bisa melihat masa depan setelah seminggu tanpa roti, dan janji-janji terselubung tentang peningkatan karisma politik hingga 300%. Bapak Sastro langsung terpikat.
+
+Sejak saat itu, kantor Bapak Sastro mulai beraroma aneh, campuran antara minyak kelapa murni, kaldu tulang yang direbus berjam-jam, dan keputusasaan ringan dari Joko Kliring. Di mejanya, tumpukan draf undang-undang bersaing ruang dengan stoples kacang macadamia, sebotol cuka apel organik, dan yang paling mencolok, sebuah termos baja tahan karat berukuran jumbo dengan ukiran laser bergambar badak bercula satu yang sedang menyeimbangkan sebatang mentega di culanya. Termos ini, hadiah dari Dokter Purbawisesa untuk 'murid keto paling berdedikasi bulan ini', berisi ramuan sakti yang disebut Bapak Sastro sebagai 'Kopi Badak Juara' – kopi hitam pekat dicampur mentega tawar murni, minyak MCT, dan sejumput bubuk kolagen rasa vanila yang, menurut Joko, membuatnya terasa seperti minum lilin cair beraroma. Bapak Sastro tak pernah lepas dari termos itu, menenggaknya di rapat, di mobil, bahkan saat sedang memberikan pidato (yang belakangan ini cenderung melantur tentang indeks glikemik kebijakan fiskal).
+
+## Rapat Komisi dan Aroma Kelapa yang Mengganggu
+
+Kekacauan sesungguhnya dimulai pada rapat Komisi III yang membahas revisi krusial Kitab Undang-Undang Hukum Pidana. Suasana tegang. Para anggota dewan berdebat sengit tentang pasal karet, pasal makar, dan pasal-pasal lain yang berpotensi menjerat siapa saja yang kebetulan salah menginjak trotoar di depan gedung parlemen. Di tengah panasnya perdebatan, Bapak Sastro Pangaribuan tampak tenang, bahkan sedikit melamun, sambil sesekali menyesap isi Termos Badak Bercula Satu miliknya.
+
+"Bapak Sastro, bagaimana pandangan fraksi Anda mengenai Pasal 21 Ayat 3b tentang penghinaan terhadap lembaga negara melalui metafora kuliner?" tanya pimpinan rapat, seorang politisi gaek dengan kumis melintang yang tampak lelah dengan kehidupan.
+
+Bapak Sastro mengerjap, seolah baru dibangunkan dari mimpi tentang padang rumput luas yang terbuat dari keju gouda. "Ah, ya, Pasal 21 Ayat 3b," ujarnya dengan suara serak khas orang yang baru saja menelan satu sendok makan minyak kelapa. "Menurut kajian mendalam fraksi kami, yang terpenting bukanlah metaforanya, Pak Ketua, melainkan dampak metaboliknya."
+
+Ruangan hening seketika. Bahkan jangkrik di sudut ruangan (yang entah bagaimana berhasil lolos dari petugas pest control gedung parlemen) berhenti berderik.
+
+"Dampak... metabolik?" ulang pimpinan rapat, alisnya terangkat membentuk huruf V terbalik.
+
+"Tepat sekali!" seru Bapak Sastro, semangatnya berkobar. "Jika metafora kuliner tersebut menggunakan bahan tinggi karbohidrat, seperti 'kebijakan semanis gula aren' atau 'janji sepahit pare rebus', maka jelas ini merupakan serangan terstruktur terhadap keseimbangan glikemik bangsa! Ini bukan sekadar penghinaan, ini adalah sabotase biokimia! Ini bisa memicu lonjakan insulin kolektif yang berbahaya bagi stabilitas nasional!"
+
+Joko Kliring, yang duduk di belakang Bapak Sastro, merasakan dorongan kuat untuk menyelipkan kepalanya di antara kedua lututnya dan berpura-pura menjadi bagian dari karpet. Ia bisa merasakan tatapan puluhan pasang mata tertuju padanya, seolah ia adalah penerjemah resmi untuk bahasa 'Ketogenik Politik' yang baru saja diciptakan bosnya.
+
+"Namun," lanjut Bapak Sastro, tidak menyadari kebingungan massal yang ditimbulkannya, "Jika metaforanya berbasis lemak sehat, misalnya 'argumen sekokoh tulang sumsum' atau 'visi sejelas minyak ikan kod', maka ini justru harus kita apresiasi sebagai kontribusi positif terhadap diskursus publik yang kaya nutrisi!" Ia mengakhiri argumennya dengan menenggak Kopi Badak Juara-nya dengan penuh kemenangan, meninggalkan aroma vanila-mentega yang samar di udara.
+
+Di seberang ruangan, Ibu Ratmi Gumilang, rival politik abadi Bapak Sastro, tersenyum tipis. Senyumnya adalah jenis senyum yang biasanya muncul di wajah seekor kucing yang baru saja melihat seekor tikus gemuk terjebak dalam perangkap keju buatannya sendiri. Ibu Ratmi dikenal sebagai politisi cerdik yang selalu bisa memanfaatkan kelemahan lawan. Dan kelemahan Bapak Sastro saat ini tampak sebesar gunung mentega yang mungkin sedang diimpikannya. Ibu Ratmi sendiri diam-diam adalah pengikut diet lain yang tak kalah aneh – diet berbasis jeli dan rumput laut – tetapi ia cukup pintar untuk tidak membahasnya di rapat komisi.
+
+## Konspirasi Lemak Jenuh dan Lobi Alpukat Nasional
+
+Berita tentang 'pandangan metabolik' Bapak Sastro menyebar lebih cepat dari gosip artis terbaru. Para wartawan mengerubunginya setiap kali ia keluar dari ruang rapat, bukan untuk bertanya tentang RUU, melainkan tentang resep 'rendang tanpa santan tapi tetap gurih' atau tips menghindari 'keto flu' saat sidang paripurna. Bapak Sastro, yang merasa mendapat panggung baru, dengan senang hati meladeni, seringkali memberikan jawaban yang semakin membingungkan.
+
+"Kunci stabilitas politik adalah stabilitas gula darah!" katanya pada seorang wartawan TV nasional yang tampak bingung harus menulis berita apa. "Jika semua pejabat negara mengganti sarapan bubur ayamnya dengan telur dadar mentega alpukat, saya jamin indeks korupsi kita akan turun seiring dengan kadar trigliserida mereka!"
+
+Di balik layar, kekuatan-kekuatan lain mulai bergerak. Industri minyak kelapa murni tiba-tiba menggelar seminar besar-besaran di hotel bintang lima dengan tema "Membangun Bangsa dari Lemak yang Tepat". Asosiasi Petani Alpukat Nasional (APANAS) mulai melobi anggota dewan untuk menetapkan alpukat sebagai 'Buah Strategis Pertahanan Pangan Nasional', lengkap dengan usulan subsidi silang dari anggaran pendidikan. Dan yang paling misterius, Dokter Purbawisesa semakin sering terlihat keluar-masuk gedung parlemen, meskipun tidak ada yang tahu persis siapa yang ditemuinya atau apa agendanya. Ia selalu membawa tas kulit buaya yang tampak berat, dan beberapa staf mengklaim pernah mencium aroma samar *bacon* asap dari ventilasi ruang kerja beberapa anggota dewan berpengaruh setelah kunjungan Dokter Purbawisesa.
+
+Joko Kliring merasa ada yang tidak beres. Obsesi keto bosnya tampak dimanfaatkan oleh pihak-pihak tertentu. Ia mencoba memperingatkan Bapak Sastro, tetapi atasannya terlalu sibuk menghitung rasio makronutrien dalam menu katering rapat kabinet. "Joko, jangan picik!" tegur Bapak Sastro saat Joko menunjukkan artikel investigasi tentang hubungan Dokter Purbawisesa dengan konglomerat produsen mentega impor. "Dokter Purbawisesa itu visioner! Ia hanya ingin bangsa ini sehat dan cerdas. Apa salahnya sedikit mentega dalam prosesnya?"
+
+Kecurigaan Joko semakin kuat ketika ia menemukan draf revisi anggaran negara yang aneh di meja Bapak Sastro. Ada pos anggaran baru yang diberi kode 'Program Peningkatan Kinerja Kognitif Aparatur Sipil Negara Melalui Intervensi Nutrisi Strategis (PPKKASNMINS)' dengan alokasi dana yang fantastis. Rinciannya samar, hanya menyebut 'pengadaan suplemen ketogenik esensial' dan 'pelatihan adaptasi lemak'. Draf itu memiliki catatan kecil di pojok kanan bawah: "Disetujui prinsipnya oleh DP." DP? Dokter Purbawisesa?
+
+Joko juga memperhatikan bahwa Termos Badak Bercula Satu milik Bapak Sastro tampak selalu penuh, bahkan ketika ia yakin bosnya sudah menenggak isinya berkali-kali. Seolah-olah ada pasokan tak terbatas Kopi Badak Juara yang entah bagaimana caranya selalu mengisi ulang termos itu. Suatu kali, ketika Bapak Sastro sedang di toilet (aktivitas yang semakin sering dilakukannya), Joko memberanikan diri membuka termos itu. Isinya memang kopi kental berminyak seperti biasa, tetapi di dasar termos, ia melihat endapan halus berwarna keperakan yang tidak tampak seperti ampas kopi atau bubuk kolagen. Ia mencoleknya sedikit. Rasanya... aneh. Sedikit getir, sedikit manis, dan meninggalkan sensasi kesemutan ringan di ujung lidahnya. Ia buru-buru menutup termos itu saat mendengar suara langkah kaki Bapak Sastro mendekat. Detail kecil ini, endapan keperakan aneh itu, terasa penting, tetapi Joko belum tahu mengapa.
+
+## Hari H: Sidang Paripurna RUU Subsidi Mentega
+
+Puncak dari segala kekacauan ini adalah Sidang Paripurna pengesahan RUU Subsidi Mentega Nasional (RUU SMN). RUU ini diusulkan oleh koalisi partai yang secara mengejutkan dipimpin oleh faksi Bapak Sastro, dengan argumen bahwa mentega adalah 'komoditas strategis untuk ketahanan energi mental bangsa'. Penolakan datang dari berbagai pihak, termasuk Kementerian Kesehatan (yang khawatir akan epidemi kolesterol nasional), Kementerian Pertanian (yang merasa subsidi lebih baik untuk kedelai lokal), dan tentu saja, Ibu Ratmi Gumilang beserta fraksinya.
+
+Gedung Paripurna 'Pencerahan Lemak' (nama baru yang diusulkan Bapak Sastro dalam rapat internal, untungnya belum disetujui) penuh sesak. Suasana tegang. Bapak Sastro duduk di barisan depan, tampak lebih pucat dari biasanya, tetapi matanya berkilat-kilat aneh. Ia memegang erat Termos Badak Bercula Satu-nya, sesekali menyesap isinya dengan cepat. Joko Kliring, duduk di belakangnya, merasa perutnya mulas. Ia yakin endapan keperakan di dasar termos itu ada hubungannya dengan kondisi bosnya.
+
+Debat berlangsung alot. Argumen pro dan kontra saling bersahutan. Ibu Ratmi Gumilang tampil memukau, membongkar data-data tentang dampak negatif konsumsi lemak jenuh berlebihan dan menuduh ada 'mafia mentega' yang bermain di balik RUU ini. Pidatonya logis, terstruktur, dan didukung bukti kuat. Semua mata tertuju pada Bapak Sastro, menunggu bantahannya.
+
+Ketika giliran Bapak Sastro berbicara, ia berjalan ke podium dengan langkah sedikit limbung. Ia meletakkan termosnya di mimbar, lalu menatap ke seluruh ruangan dengan tatapan kosong.
+
+"Saudara-saudara sebangsa dan setanah air... dan se-lemak jenuh!" mulainya, suaranya bergema aneh. "Hari ini... kita tidak sedang membahas mentega. Tidak!"
+
+Ia berhenti sejenak, menyesap lagi dari termosnya.
+
+"Kita sedang membahas... takdir! Takdir metabolik bangsa! Ibu Ratmi... beliau tidak mengerti. Beliau masih terjebak dalam paradigma glukosentris usang! Beliau takut pada kekuatan... keton!"
+
+Ia mulai berbicara semakin cepat, melompat dari satu topik ke topik lain dengan kecepatan yang membingungkan. Ia membahas konspirasi industri gula global, hubungan antara karbohidrat dan kemalasan birokrasi, potensi alpukat sebagai sumber energi terbarukan, dan mengapa badak bercula satu adalah hewan ketogenik paling inspiratif. Pidatonya menjadi semakin surealis.
+
+"Mentega bukan sekadar lemak!" serunya, matanya melebar. "Mentega adalah... portal! Portal menuju dimensi kesadaran yang lebih tinggi! Di mana ide-ide cemerlang mengalir seperti... seperti... minyak MCT murni!"
+
+Tiba-tiba, ia tersandung kabel mikrofon. Tubuhnya oleng, tangannya menyambar udara, dan secara tidak sengaja menyenggol Termos Badak Bercula Satu kesayangannya. Termos itu jatuh dengan bunyi dentang keras, tutupnya terbuka, dan isinya – Kopi Badak Juara yang kental dan berminyak – tumpah ruah mengenai tumpukan dokumen RUU SMN di atas mimbar.
+
+Cairan coklat kehitaman itu menyebar cepat, meresap ke dalam kertas-kertas penting. Tapi bukan itu yang menarik perhatian. Endapan keperakan yang pernah dilihat Joko kini terlihat jelas, berkilauan di bawah lampu sorot ruang sidang, membentuk pola-pola aneh di atas kertas yang basah.
+
+Seorang petugas keamanan yang sigap maju untuk membersihkan tumpahan itu, tetapi ia berhenti mendadak. Matanya terpaku pada dokumen yang basah. "Ini..." gumamnya, cukup keras untuk terdengar di keheningan yang tiba-tiba. "Ini bukan kopi biasa. Ini... ini tinta tak terlihat!"
+
+Benar saja. Cairan dari termos itu bereaksi dengan jenis kertas khusus yang digunakan untuk dokumen RUU, memunculkan tulisan-tulisan halus berwarna perak yang sebelumnya tersembunyi di antara pasal-pasal resmi. Tulisan itu bukan bagian dari RUU SMN. Itu adalah serangkaian instruksi rumit, skema aliran dana ke rekening-rekening luar negeri, dan nama-nama pejabat tinggi – termasuk beberapa nama dari fraksi Ibu Ratmi sendiri – yang tercatat menerima 'donasi apresiasi lemak'. Ada juga catatan kecil di bagian bawah: "Proyek 'Mentega Emas'. Koordinator Lapangan: Dr. P."
+
+Ruang sidang meledak dalam kekacauan. Teriakan, tuduhan, dan suara kursi digeser memenuhi udara. Bapak Sastro berdiri terpaku di podium, wajahnya pucat pasi, kini bukan karena ketosis, melainkan karena kaget dan bingung. Ia menatap termosnya yang tergeletak, lalu ke dokumen yang kini menampilkan peta konspirasi besar.
+
+## Epilog: Setelah Badai Mentega
+
+RUU Subsidi Mentega Nasional gagal total hari itu, bukan karena argumen kesehatan atau ekonomi, melainkan karena terungkapnya skandal 'Mentega Emas' yang melibatkan politisi dari berbagai faksi, yang didalangi oleh sosok misterius 'Dr. P' – yang semua orang kini yakini adalah Dokter Purbawisesa. Sang dokter menghilang tanpa jejak, meninggalkan jejak aroma *bacon* asap dan banyak pertanyaan.
+
+Bapak Sastro Pangaribuan, secara ironis, dianggap sebagai pahlawan tak disengaja. Meskipun pidatonya kacau balau dan ia jelas tidak tahu apa-apa tentang konspirasi itu, tindakannya menumpahkan 'kopi' dari Termos Badak Bercula Satu (yang ternyata berisi campuran kopi, mentega, minyak MCT, dan tinta tak terlihat reaktif panas yang diaktifkan oleh suhu tubuhnya dan panas lampu sorot) dianggap sebagai tindakan berani membongkar kejahatan. Ia mendapat liputan luas sebagai 'Negarawan Anti Korupsi Berbasis Keton'. Popularitasnya meroket, meskipun ia sendiri masih belum sepenuhnya paham apa yang terjadi. Ia memutuskan untuk berhenti diet keto ("Terlalu banyak drama," katanya pada Joko) dan beralih ke diet jus seledri, yang membuatnya lebih sering ke toilet tapi setidaknya tidak melibatkan tinta tak terlihat.
+
+Ibu Ratmi Gumilang mengalami kemunduran politik sementara karena beberapa nama di fraksinya terseret skandal, meskipun ia berhasil meyakinkan publik bahwa ia tidak terlibat secara pribadi. Ia bersumpah akan membalas dendam pada industri mentega dan siapa pun yang berani menggunakan lemak jenuh untuk tujuan politik.
+
+Joko Kliring, secara tak terduga, mendapat promosi menjadi Kepala Biro Analisis Risiko Kuliner Politik di Sekretariat Negara – sebuah posisi baru yang diciptakan setelah insiden Mentega Emas. Tugasnya adalah memastikan tidak ada lagi kebijakan negara yang dipengaruhi oleh tren diet ekstrem atau bahan makanan yang bisa digunakan sebagai medium tinta tak terlihat. Ia masih sering merasa mulas jika mencium aroma mentega atau minyak kelapa, tetapi setidaknya ia tidak perlu lagi mencatat kadar keton urine siapa pun.
+
+Dan Termos Badak Bercula Satu? Benda itu disita sebagai barang bukti, menjadi legenda di kalangan staf parlemen. Beberapa bersumpah bahwa pada malam-malam tertentu, jika angin bertiup dari arah yang benar, mereka masih bisa mencium aroma samar kopi, mentega, vanila, dan konspirasi politik tingkat tinggi dari gudang barang bukti. Logika di balik semua ini? Mungkin tidak banyak. Tapi di dunia politik nasional yang sudah cukup absurd, menambahkan sedikit kekacauan ketogenik ternyata bisa mengubah segalanya, atau setidaknya membuatnya sedikit lebih berminyak. Narator cerita ini, yang mungkin saja adalah salah satu jangkrik di sudut ruang sidang yang menyaksikan semuanya, hanya bisa menyimpulkan bahwa kebenaran, seperti halnya mentega yang baik, seringkali licin dan sulit dipegang.
+
+---
+**Illustration:** "A chaotic parliamentary session. In the center, a flustered, slightly overweight politician in a suit (Sastro Pangaribuan) stands at a podium, having just knocked over a large, ornate metal thermos shaped vaguely like a rhinoceros balancing butter on its horn. Dark, oily liquid spills onto official documents on the podium, revealing hidden silvery text and complex diagrams. Other politicians in the background react with shock, confusion, and outrage. The overall style should be detailed, slightly satirical, and capture the absurdity of the moment, with a faint whiff of coconut oil and political intrigue in the air. Douglas Adams-esque visual humor."

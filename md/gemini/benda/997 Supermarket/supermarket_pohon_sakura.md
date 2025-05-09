@@ -1,0 +1,170 @@
+# Insiden Mekar di Lorong Empat
+
+Baiklah, mari kita luruskan satu hal. Saya, Lilis Lembayung, kasir teladan (menurut standar saya sendiri, yang sejujurnya cukup rendah dan fleksibel tergantung tingkat kafein dalam darah), tidak pernah secara eksplisit maupun implisit menyatakan persetujuan untuk terlibat dalam drama hortikultura skala supermarket. Tidak ada satu klausul pun dalam kontrak kerja saya—dokumen yang tebalnya bisa menyaingi tumpukan formulir pajak yang belum diisi dan sama-sama memicu keinginan untuk tidur siang berkepanjangan—yang menyinggung kemungkinan interaksi profesional dengan flora yang tumbuh secara spontan dan mencolok di departemen yang didedikasikan untuk produk hasil perahan kelenjar susu mamalia. Namun, inilah kenyataan pahitnya: kami, para martir ritel di Swalayan Serba-Lumayan cabang Kluster Melati Residen nomor 7 (sebuah nama yang menjanjikan ketenangan suburban namun lebih sering menyajikan kekacauan diskon), sedang berhadapan dengan sebuah anomali botanikal yang cukup untuk membuat Sir David Attenborough sendiri tergagap dan mempertimbangkan ulang narasi tentang keajaiban alam.
+
+## Selasa yang Tidak Biasa di Produk Dingin
+
+Semua ini berawal pada suatu Selasa pagi. Selasa, seperti biasa, datang dengan aura kelembapan tropis yang lengket dan aroma khas campuran antara cairan pembersih beraroma pinus artifisial yang terlalu bersemangat dan harapan pelanggan yang perlahan menguap saat mencari yogurt Yunani diskon 50% yang sudah habis sejak Senin sore. Saya sedang khusyuk mempraktikkan seni memindai kode batang dengan kecepatan supersonik pada sebungkus keripik singkong rasa gulai otak (produk inovatif lain dari tim Riset dan Pengembangan kami yang tampaknya memiliki terlalu banyak waktu luang dan akses tak terbatas ke bumbu dapur aneh), ketika Pak Gumbreg Sastrowardoyo, manajer cabang kami yang hidup dalam kondisi permanen antara senyum korporat yang dipaksakan dan ambang serangan jantung, menyerbu area kasir seperti banteng yang terlambat rapat.
+
+"Lilis! Lilis! Situasi darurat kode magenta!" pekiknya, terengah-engah seolah baru saja lari maraton sambil dikejar auditor internal. Dasi kupu-kupu andalannya, barometer akurat tingkat stresnya, miring nyaris vertikal. Ini bukan sekadar kode merah; ini magenta, warna yang dicadangkan untuk insiden yang melibatkan lebih dari tiga jenis keju impor dan/atau penampakan selebriti lokal di lorong makanan beku.
+
+Saya mengangkat sebelah alis dengan gerakan lambat yang telah saya latih bertahun-tahun untuk menunjukkan ketidakpedulian profesional. "Darurat magenta, Pak? Apakah mesin kopi di ruang istirahat meledak lagi dan menyemprotkan ampas ke laporan penjualan bulanan?" Itu insiden magenta terakhir, meninggalkan noda abstrak yang oleh Pak Gumbreg coba diklaim sebagai seni kontemporer.
+
+"Lebih parah dari itu, Lilis!" Pak Gumbreg mencengkeram tepi konter kasir, buku-buku jarinya memutih. "Jauh, jauh lebih parah! Ada... entitas... di lorong empat!"
+
+Lorong empat. Sanctum sanctorum susu segar, surga yogurt probiotik, nirwana keju lembaran. Secara umum dianggap sebagai zona paling tidak menarik di seluruh penjuru swalayan, sebuah oasis ketenangan beige di tengah hiruk-pikuk diskon. Apa gerangan 'entitas' yang bisa muncul di sana yang lebih mengganggu dari sekumpulan karton susu kedaluwarsa yang berkonspirasi? Apakah mentega mulai bernyanyi opera? Apakah keju mozzarella membentuk pemerintahan sendiri?
+
+Aku menghela napas, jenis helaan napas yang hanya bisa dihasilkan oleh jiwa yang telah menyaksikan terlalu banyak perang harga antar merek deterjen. "Entitas seperti apa, Pak? Hantu pelanggan yang tidak puas karena tidak kebagian promo 'Beli 1 Gratis 1 Roti Tawar'? Atau mungkin jamur raksasa yang tumbuh dari tumpahan susu organik?"
+
+"Bukan, Lilis! Ini... ini vegetasi!" Suara Pak Gumbreg bergetar seperti jeli rasa leci. "Tumbuhan! Pohon! Tumbuh begitu saja, Lilis! Tepat di depan rak susu UHT rasa cokelat malt favorit saya! Dan... dan yang paling tidak masuk akal... dia berbunga!"
+
+Oke, ini memang di luar dugaan. Bahkan melampaui insiden ketika robot penyedot debu otomatis kami mencoba membentuk serikat pekerja. Saya meninggalkan pos kasir saya (antrean masih lengang, hanya dihuni oleh Profesor Ardi Purbakala yang sedang khusyuk mendekripsi komposisi bahan pada sekaleng sarden impor seolah itu adalah naskah Laut Mati versi kalengan) dan membuntuti Pak Gumbreg yang setengah berlari menuju lokasi kejadian perkara botanikal.
+
+Dan di sanalah ia berdiri. Sebuah pohon. Bukan miniatur plastik menyedihkan atau tanaman hias merana yang biasa ditaruh di sudut untuk menutupi noda di dinding. Ini adalah pohon sejati, dengan batang kokoh berwarna cokelat kayu manis, menjulang setidaknya setinggi dua meter di bawah sorotan lampu neon yang kejam. Cabang-cabangnya yang ramping terulur canggung, menyelinap di antara label harga diskon 'Turun Harga Gila-Gilaan!' dan poster ceria bergambar sapi kartun yang mengenakan kacamata hitam. Dan, memang benar, pohon itu sedang dalam puncak kemekarannya. Bunga-bunga berwarna pink lembut, seperti perona pipi malaikat yang malu-malu, menghiasi setiap dahan, sebuah pemandangan surealis yang berbenturan keras dengan lantai linoleum abu-abu kusam dan dengungan monoton lemari pendingin. Pohon sakura. Di lorong empat. Diapit oleh susu skim dan yogurt rendah lemak.
+
+"Ini muncul kapan?" tanyaku, nada suaraku datar, mencoba mempertahankan selubung kewarasan di tengah absurditas yang mekar ini.
+
+"Saya tidak tahu!" Pak Gumbreg tampak seperti akan mencabuti sisa rambutnya satu per satu. "Demi semua struk belanja yang hilang! Semalam waktu kami tutup, lorong ini bersih seperti reputasi saya sebelum insiden spanduk diskon terbalik itu! Pak Bejo juga bersumpah tidak melihat apa-apa waktu dia bersih-bersih subuh tadi!"
+
+Pak Bejo, petugas kebersihan kami yang memiliki kecenderungan filosofis dan sering terlibat percakapan mendalam dengan alat pelnya, muncul dari balik rak keju cheddar. Dia mengangguk dengan khidmat. "Faktanya demikian, Mbak Lilis. Yang saya temukan subuh tadi hanyalah genangan kecil cairan berwarna... yah, pink cerah yang mencurigakan, dekat tumpukan yogurt Yunani rasa madu. Saya langsung bersihkan pakai cairan pembersih super baru kita, yang namanya agak bombastis itu, 'Sakura Fantasi Pembasmi Realita'. Aromanya memang, jujur saja, cukup menusuk hidung, seperti parfum nenek-nenek yang mencoba terlalu keras."
+
+Keningku berkerut. Cairan pembersih baru? Samar-samar aku teringat sebuah memo internal tentang hal itu, terkubur di bawah tumpukan instruksi tentang prosedur evakuasi kebakaran yang melibatkan penggunaan troli belanja sebagai sekoci darurat dan pengumuman tentang 'Hari Apresiasi Pelanggan dengan Kostum Sayuran'. Aku mengabaikannya saat itu, berasumsi itu hanyalah varian lain dari aroma kimiawi yang sama yang menjanjikan kebersihan steril tapi hanya meninggalkan residu lengket.
+
+"Mungkin ini ulah iseng? Ada yang menyelinap masuk dan menanamnya semalam?" usulku, meskipun gagasan itu terasa lebih tipis dari irisan daging asap paling ekonomis kami. Logistiknya saja sudah rumit. Siapa yang mau repot-repot membawa pohon setinggi dua meter, lengkap dengan tanah dan pot (meskipun potnya tidak terlihat), melewati keamanan (yang terdiri dari satu satpam paruh baya yang lebih tertarik pada teka-teki silang daripada patroli) hanya untuk menanamnya di depan produk susu?
+
+"Tidak mungkin!" Pak Gumbreg bersikeras, menunjuk dengan gemetar ke arah kamera CCTV di sudut langit-langit. Kamera itu, yang terakhir kali berfungsi optimal mungkin saat dinosaurus masih menjelajahi bumi, kini lebih mirip dekorasi retro daripada alat pengawas, lensanya tertutup lapisan debu tebal dan beberapa sarang laba-laba yang tampak nyaman. "Ini pasti... konspirasi! Ya! Serangan biologis terencana dari Swalayan Saingan Seberang Jalan! Mereka pasti iri dengan keberhasilan program loyalitas 'Kumpulkan Poin, Dapatkan Gantungan Kunci Berbentuk Terong' kita!"
+
+Tiba-tiba, Profesor Purbakala sudah berada di samping kami, kacamatanya yang tebal melorot hingga ke ujung hidung mancungnya. "Konspirasi? Ah, tidak, tidak, Manajer yang terhormat," ujarnya dengan nada seorang dosen yang menjelaskan konsep rumit pada mahasiswa yang mengantuk. "Ini jelas merupakan kasus klasik *arborogenesis spontanea intra-aedificium*. Fenomena yang sangat langka, dipicu oleh resonansi kuantum antara medan energi rendah yang dipancarkan oleh unit pendingin komersial, frekuensi harmonik dari pemindai kode batang, dan, saya berhipotesis, komposisi polimer unik dari lantai linoleum ini." Beliau menepuk lantai dengan ujung sepatunya seolah itu adalah artefak berharga.
+
+Aku melirik Pak Bejo. Dia hanya mengangkat bahu dengan ekspresi 'sudah kubilang lantai ini spesial'.
+
+## Kepanikan, Kupon, dan Komite Khusus Kajian Keajaiban
+
+Berita tentang pohon sakura misterius di lorong empat menyebar di dalam swalayan lebih cepat daripada diskon kilat minyak goreng. Dalam hitungan menit, lorong yang biasanya sepi itu berubah menjadi pusat perhatian dadakan, menyaingi popularitas stan sampel gratis sosis koktail. Pelanggan yang tadinya sibuk membandingkan harga selai kacang kini berbondong-bondong datang, mengeluarkan ponsel mereka untuk mengabadikan keajaiban botanikal ini dalam bentuk selfie dengan berbagai filter. Yang lebih mengkhawatirkan bagi Pak Gumbreg, beberapa pelanggan mulai bertindak lebih jauh: mereka memetik bunga-bunga pink lembut itu.
+
+"Tolong jangan dipetik! Mohon hargai properti perusahaan!" seru Pak Gumbreg, mencoba mengendalikan massa dengan lambaian tangan yang lebih mirip orang mengusir lalat daripada menegakkan ketertiban. Upayanya sama efektifnya seperti mencoba menghentikan tsunami dengan saringan teh. Ibu Warungsi, pelanggan veteran kami yang memiliki kemampuan ensiklopedis tentang harga per gram setiap produk dan selalu membawa tas belanja berukuran masif, sudah berhasil mengumpulkan segenggam penuh kelopak seolah itu adalah hadiah undian.
+
+"Ini bagus lho, Pak Manajer," katanya dengan senyum lebar, menunjukkan hasil 'panen'-nya. "Kata orang di grup WhatsApp arisan, rendaman bunga sakura bisa bikin awet muda dan melancarkan rezeki. Siapa tahu?"
+
+"Tapi itu bukan sakura biasa, Ibu Warungsi!" Pak Gumbreg terdengar putus asa. "Itu... itu sakura yang tumbuh di sebelah yogurt! Mungkin terkontaminasi probiotik!"
+
+Situasi menjadi semakin absurd ketika salah satu kelopak yang jatuh ke lantai dan hampir terinjak oleh sepatu hak tinggi seorang sosialita pemburu diskon, ternyata memiliki sesuatu yang tercetak di baliknya. Pak Bejo, dengan mata setajam elang terlatih, memungutnya. Itu bukan noda atau kotoran. Itu adalah tulisan kecil dan rapi: 'Kupon Diskon! Potongan 7.5% untuk Semua Varian Susu Pasteurisasi (Minimal Pembelian 2 Liter)'.
+
+Dalam sekejap, suasana berubah drastis dari kekaguman menjadi keserakahan murni. Orang-orang tidak lagi hanya berfoto, mereka mulai mengguncang-guncang pohon dengan harapan hujan kupon akan turun. Beberapa bahkan mencoba memanjatnya. Pak Gumbreg mencengkeram dadanya, wajahnya pucat pasi. Aku, dari benteng pertahanan kasirku, hanya bisa mengamati medan perang ritel ini sambil menghitung potensi kerugian akibat transaksi yang dibatalkan dan kemungkinan klaim asuransi akibat terpeleset kelopak bunga diskon.
+
+"Ini malapetaka total!" keluh Pak Gumbreg beberapa jam kemudian, di rapat darurat super-rahasia yang diadakan di ruang istirahat karyawan. Ruangan itu, yang biasanya beraroma campuran kopi instan murah, pengharum ruangan beraroma laut artifisial, dan keputusasaan Senin pagi, kini terasa lebih sesak dan tegang. "Memang benar, penjualan susu dan produk terkait melonjak 350%! Tapi keluhan pelanggan tentang alergi serbuk sari meningkat! Biaya kebersihan membengkak karena kelopak bunga lengket ini! Dan departemen hukum baru saja menelepon menanyakan tentang 'tanggung jawab produk atas kupon yang tumbuh secara organik'!"
+
+"Sudah saya katakan, Pak Manajer," sela Profesor Purbakala, yang entah bagaimana selalu berhasil menyusup ke rapat-rapat penting seperti ini, mungkin menggunakan kamuflase akademis atau sekadar berjalan masuk dengan percaya diri. "Ini adalah fenomena ilmiah yang signifikan. Kita tidak seharusnya panik, kita harus membentuk gugus tugas! Saya mengusulkan pembentukan Komite Tetap Investigasi Vegetasi Anomalistik Supermarket, disingkat KOTIVAS."
+
+Pak Gumbreg, seorang pria yang memiliki kelemahan inheren terhadap akronim yang terdengar resmi dan birokratis, langsung mengangguk setuju. Matanya berbinar sejenak, mungkin membayangkan presentasi PowerPoint dengan logo KOTIVAS yang megah. "Brilian, Profesor! Ide yang sangat proaktif! Anda akan memimpin KOTIVAS! Dan Lilis," ia menoleh padaku, "Anda akan menjadi notulen merangkap bendahara komite."
+
+Aku hanya bisa mengeluarkan suara dengusan samar yang bisa diartikan sebagai persetujuan enggan atau gangguan pencernaan. Notulen Komite Pohon Aneh. Sungguh sebuah lompatan karier yang gemilang.
+
+## Teori Lilis dan Warisan Sakura Fantasi
+
+Hari-hari berikutnya bergulir dalam serangkaian peristiwa yang semakin menyerupai episode serial komedi situasi yang ditulis oleh penulis naskah yang sedang mabuk berat. Komite KOTIVAS mengadakan rapat marathon setiap dua jam, menghasilkan tumpukan kertas berisi jargon ilmiah campur aduk dan diagram alir yang membingungkan, namun gagal menghasilkan kesimpulan konkret selain fakta bahwa "pohon itu masih eksis dan tampaknya menikmati perhatian". Profesor Purbakala menjadi pemandangan umum di lorong empat, sibuk mengukur tingkat kelembapan udara di sekitar pohon dengan higrometer antik, mengumpulkan sampel kelopak untuk analisis spektroskopi (yang dilakukannya menggunakan aplikasi ponsel pintar dan filter Instagram), dan sesekali mencoba berkomunikasi dengan pohon menggunakan seruling bambu.
+
+Pak Gumbreg, di sisi lain, mencoba pendekatan manajemen krisis yang lebih tradisional (baca: panik dan tidak efektif). Dia memerintahkan pemasangan barikade pita kuning polisi di sekitar pohon (barikade itu bertahan kurang dari sepuluh menit sebelum dilanggar oleh gerombolan ibu-ibu pemburu kupon yang gigih). Dia menyewa dua petugas keamanan tambahan bertubuh kekar (yang dalam waktu satu jam sudah terlihat asyik mengumpulkan kelopak bunga diskon untuk istri mereka). Dia bahkan mencoba metode manajemen konflik non-konfrontatif dengan membacakan manual prosedur operasional standar swalayan setebal 500 halaman di depan pohon, berharap membuatnya bosan hingga layu. Hasilnya nihil, kecuali beberapa pelanggan yang tertidur di troli mereka.
+
+Sementara hiruk-pikuk ini berlangsung, aku mulai merajut teori alternatif di benakku. Teori yang, tentu saja, tidak aku suarakan dalam rapat KOTIVAS yang didominasi oleh perdebatan sengit tentang apakah pohon itu lebih merespons musik klasik atau dangdut koplo. Ingatanku terus kembali pada komentar Pak Bejo tentang genangan pink misterius dan cairan pembersih super bernama 'Sakura Fantasi Pembasmi Realita'. Aku ingat pernah sekilas melihat Pak Bejo menggunakan cairan itu dengan antusiasme yang agak berlebihan di dekat lorong empat beberapa hari sebelum fenomena pohon ini dimulai. Mungkinkah ada korelasi kausal?
+
+Didorong oleh rasa ingin tahu (dan kebosanan akut), aku melakukan ekspedisi rahasia ke gudang penyimpanan bahan kimia pembersih – sebuah tempat yang aromanya bisa melumpuhkan seekor badak. Aku menemukan jeriken besar berisi cairan 'Sakura Fantasi' itu. Warnanya memang pink neon yang hampir menyakitkan mata, dan aromanya... oh, aromanya adalah serangan kimiawi terhadap indra penciuman. Bayangkan seribu bunga sakura plastik direndam dalam pemutih industri dan ditambahi sedikit aroma permen karet, lalu diperkuat sepuluh kali lipat. Di label belakang, di antara simbol-simbol bahaya yang tampak digambar oleh anak TK, terdapat serangkaian peringatan dalam huruf cetak mikroskopis: "Jauhkan dari jangkauan anak-anak, hewan peliharaan, dan ahli logika. Jangan dicampur dengan produk pembersih lain, terutama yang mengandung amonia atau akal sehat. Hindari kontak dengan mata, kulit, dan realitas objektif. Penggunaan berlebihan dapat menyebabkan iritasi ringan, pusing, dan/atau munculnya ekosistem tak terduga di area aplikasi."
+
+Bingo! "Ekosistem tak terduga"! Tentu saja ditulis dengan font ukuran 4pt, tersembunyi di balik instruksi cara membuang kemasan yang ramah lingkungan (dengan membakarnya di bawah bulan purnama, tampaknya). Para produsen licik ini! Mereka pasti tahu potensi efek samping aneh dari ramuan kimia mereka. Tapi referensi tentang "realitas objektif"? Itu agak mengkhawatirkan, bahkan untuk standar produk yang dijual di sebelah deterjen yang mengklaim bisa mencuci dosa masa lalu.
+
+Namun, bagian "ekosistem tak terduga"? Itu adalah benang merahnya. Penjelasan yang paling rasional (dalam kerangka irasionalitas situasi ini) adalah bahwa tumpahan cairan pembersih super potent ini, yang ironisnya memiliki nama dan aroma sakura, entah bagaimana telah bermutasi atau bereaksi dengan sesuatu di lantai linoleum (mungkin sisa-sisa yogurt Yunani, seperti yang disinggung Pak Bejo?) dan memicu pertumbuhan aberasi botanikal ini.
+
+Apakah aku segera berlari ke Pak Gumbreg dengan penemuan ini? Tentu saja tidak. Di mana serunya kalau begitu? Sebagian dari diriku, bagian yang lelah memindai harga barang dan mendengarkan keluhan tentang antrean panjang, diam-diam menikmati sirkus absurd ini. Menyaksikan kepanikan terstruktur Pak Gumbreg, antusiasme ilmiah Profesor Purbakala yang meluap-luap, dan perburuan kupon yang mirip adegan film zombie versi ritel... semua itu jauh lebih menghibur daripada rutinitas harian. Aku memutuskan untuk menyimpan kartu as ini sejenak. Biarkan narasi ini berkembang. Mungkin aku bukan pahlawan dalam cerita ini, tapi aku bisa menjadi narator yang licik dan penuh penangguhan.
+
+## Eskalasi Floral dan Cahaya Diskon
+
+Pohon itu, yang tampaknya tidak peduli pada kepanikan manusia di sekitarnya, terus melanjutkan agendanya sendiri: tumbuh. Batangnya menebal, dan tingginya kini telah menembus langit-langit palsu lorong empat, memaksa Pak Gumbreg dengan enggan memanggil tim pemeliharaan untuk membuat lubang darurat di plafon agar sang pohon bisa terus meraih cita-citanya (atau setidaknya, lampu neon di langit-langit yang lebih tinggi). Cabang-cabangnya yang paling ambisius mulai merayap ke lorong lima, wilayah kekuasaan sereal sarapan dan selai impor, menyebabkan gelombang kepanikan baru ketika seorang pelanggan menemukan kelopak bunga sakura asli di dalam kotak sereal jagung berlapis gulanya, menggantikan mainan plastik murahan berbentuk dinosaurus yang dijanjikan.
+
+Perkembangan yang lebih membingungkan terjadi pada bunga-bunga yang baru mekar. Warnanya masih dominan pink, tetapi kini dihiasi dengan bintik-bintik emas halus yang berkilauan di bawah cahaya supermarket. Dan ketika malam tiba dan lampu utama diredupkan (sebagai bagian dari program penghematan energi yang ambigu), bunga-bunga itu mulai memancarkan cahaya lembut mereka sendiri, mengubah lorong empat menjadi pemandangan yang mirip instalasi seni avant-garde atau klub malam peri hutan.
+
+"Bioluminesensi adaptif!" seru Profesor Purbakala dalam rapat KOTIVAS berikutnya, matanya berbinar di balik lensa tebalnya. "Ini fenomenal! Pohon ini tidak hanya menunjukkan *arborogenesis spontanea*, tetapi juga mengembangkan fotofor endogen! Kemungkinan besar sebagai respons adaptif terhadap defisit foton spektrum penuh di lingkungan artifisial ini! Kita harus mempublikasikannya di jurnal internasional!"
+
+Pak Gumbreg tampak kurang terkesan dengan jargon ilmiah itu. "Bagus sekali, Profesor. Jadi sekarang kita punya pohon sakura raksasa yang bersinar dalam gelap, menarik lebih banyak ngengat (dan pelanggan aneh), dan masih menghalangi akses ke rak yogurt probiotik premium kita yang margin keuntungannya paling tinggi. Adakah solusi praktis dalam hipotesis Anda?"
+
+"Solusi?" Profesor Purbakala tampak tersinggung. "Manajer yang baik, ini bukan masalah yang butuh solusi, ini adalah keajaiban yang butuh konservasi! Mungkin kita bisa membangun biosfer mini di sekelilingnya? Dengan kontrol suhu dan kelembapan?"
+
+"Dan bagaimana pelanggan setia kita, Nyonya Hartati yang membeli enam botol susu setiap hari, mengambil produknya? Menggunakan lengan robot?" Sarkasme Pak Gumbreg mulai terdengar lelah.
+
+Sementara perdebatan sengit antara pragmatisme ritel dan antusiasme ilmiah berkecamuk, aku memperhatikan detail lain yang luput dari perhatian mereka. Kupon diskon yang kini berjatuhan dari bunga-bunga bercahaya itu telah berevolusi. Bukan lagi sekadar potongan persentase umum. Kini kuponnya bertuliskan hal-hal seperti 'Gratis Satu Bungkus Keju Mozzarella Parut Setiap Pembelian Pasta Jenis Apapun' atau 'Diskon 15% Khusus Untuk Semua Produk Mentega Asin Impor dari Normandia'. Promonya menjadi semakin spesifik, semakin menguntungkan, dan semakin aneh. Kerumunan di lorong empat kini membawa peralatan yang lebih canggih: jaring penangkap kupu-kupu berukuran industri, tangga lipat teleskopik, bahkan ada yang membawa pogo stick untuk mencoba meraih dahan yang lebih tinggi.
+
+Pak Bejo, saat menyapu lautan kelopak bercahaya (yang kini meninggalkan jejak debu emas di lantai), berbisik kepada gagang pel kesayangannya, "Pohon ini sepertinya tahu persis apa yang kita inginkan, ya? Mungkin dia harusnya jadi manajer pemasaran."
+
+Aku tersenyum simpul. Komentar Pak Bejo, seperti biasa, mengandung lebih banyak kebenaran daripada presentasi PowerPoint Pak Gumbreg selama satu jam. Mungkin pohon ini lebih dari sekadar produk sampingan pembersih lantai yang terlalu bersemangat. Mungkin ada semacam... kecerdasan... di balik kelopak-kelopak bercahaya itu.
+
+## Klimaks Trofi Troli dan Pengakuan Tak Terhindarkan
+
+Klimaks dari opera sabun botanikal ini terjadi pada hari yang oleh departemen pemasaran secara kreatif dinamai "Jumat Ceria Belanja Hemat" (yang secara kebetulan jatuh pada hari Rabu, karena kalender promosi kami tampaknya beroperasi dalam zona waktu alternatif). Pohon itu, yang kini puncaknya telah menembus atap seng swalayan dan cabang-cabangnya melambai malas ke arah mobil-mobil di tempat parkir, mulai memproduksi sesuatu yang sama sekali baru. Bukan bunga, bukan kupon. Buah.
+
+Tetapi ini bukan buah ceri kemerahan seperti yang diharapkan dari pohon sakura normal (jika kata 'normal' masih relevan dalam konteks ini). Buah-buah yang menggantung di antara bunga-bunga bercahaya itu kecil, berwarna perak metalik, dan berbentuk persis seperti... miniatur troli belanja. Lengkap dengan roda-roda kecil yang bisa berputar. Ketika salah satu buah troli perak itu jatuh dengan bunyi 'ting' yang nyaring di lantai linoleum, buah itu pecah dan isinya tumpah keluar. Bukan biji atau daging buah. Melainkan sebuah kunci kecil berwarna kuningan. Kunci loker.
+
+Pak Gumbreg, yang kebetulan berada paling dekat, memungut kunci itu dengan tangan gemetar. Dia memeriksanya sejenak, lalu wajahnya menjadi lebih pucat dari selembar keju cottage rendah lemak. "Ini... demi semua diskon yang pernah ada... ini kunci loker saya!"
+
+Seketika, suasana menjadi gaduh. Semua karyawan yang berada dalam radius pendengaran segera memeriksa buah-buah troli perak lain yang mulai berjatuhan seperti hujan meteor aneh. Dan memang benar. Setiap buah berisi kunci loker unik milik salah satu staf Swalayan Serba-Lumayan. Aku bahkan menemukan buah troli dengan kunci lokerku sendiri di dalamnya, nomor 137.
+
+Kepanikan kolektif melanda para karyawan. Apa artinya ini? Apakah pohon ini sedang melakukan audit internal secara acak? Apakah ini semacam ancaman terselubung? Atau, seperti yang disuarakan oleh salah satu staf gudang yang gemar membaca teori konspirasi online, apakah pohon ini adalah entitas alien yang mencoba mengasimilasi kita melalui kunci loker? Teori-teori liar berkembang biak lebih cepat daripada jamur di kamar mandi umum.
+
+Di tengah kekacauan eksistensial (ups, hampir saja) ini, aku merasa momenku telah tiba. Cukup sudah aku berperan sebagai pengamat sinis dari balik mesin kasir. Cukup sudah menikmati drama absurd ini sebagai penonton pasif. Sudah waktunya narator turun tangan. Aku melangkah maju, berdeham sekeras mungkin untuk menembus hiruk-pikuk (suatu prestasi yang sulit dicapai ketika orang-orang dewasa saling sikut untuk berebut buah berbentuk troli).
+
+"Pak Gumbreg," kataku, berusaha menjaga suaraku tetap tenang dan berwibawa, seperti suara narator film dokumenter tentang kehidupan liar di sabana Afrika, hanya saja ini tentang kehidupan liar di lorong supermarket. "Profesor. Rekan-rekan sekalian. Saya pikir... saya punya penjelasan."
+
+Semua aktivitas terhenti. Puluhan pasang mata menatapku. Bahkan pohon itu sendiri tampak sedikit merendahkan dahannya yang tertinggi, seolah memasang telinga (atau klorofilnya).
+
+"Semua ini," aku memulai, sambil perlahan mengeluarkan botol sampel 'Sakura Fantasi Pembasmi Realita' dari saku apronku yang multifungsi, "bermula dari sini. Cairan pembersih lantai."
+
+Aku membacakan dengan lantang peringatan mikroskopis di label belakang, menekankan frasa kunci: "munculnya ekosistem tak terduga". Gumaman kaget dan pemahaman perlahan menyebar di antara kerumunan.
+
+Pak Gumbreg menatap botol di tanganku, lalu ke pohon raksasa yang menjulang di atas kami, lalu kembali ke botol, seolah mencoba menghubungkan titik-titik kosmik. "Jadi... Anda mengatakan... seluruh kekacauan ini... disebabkan oleh... produk kebersihan?"
+
+"Secara teknis, ya," jawabku. "Tapi saya pikir ada lebih dari itu."
+
+Aku sengaja berhenti sejenak, membiarkan ketegangan menggantung di udara seperti aroma durian matang. Ini adalah bagian favoritku dalam bercerita. "Saya tidak berpikir pohon ini hanya sekadar tumbuh secara acak karena reaksi kimia. Saya pikir... dia belajar. Berevolusi."
+
+Profesor Purbakala mengangguk dengan antusiasme seorang ilmuwan yang menemukan spesies baru. "Hipotesis yang sangat menarik, Lilis! Elaborasi!"
+
+"Lihat polanya," lanjutku. "Awalnya hanya bunga biasa. Lalu bunga dengan kupon diskon umum, mungkin merespons 'keinginan kolektif' pelanggan akan harga murah. Kemudian bunganya mulai bercahaya, beradaptasi dengan lingkungan minim cahaya alami. Lalu kuponnya menjadi semakin spesifik, seolah dia 'mendengarkan' percakapan atau mungkin... mengakses data penjualan? Dan sekarang... buah kunci loker. Dia mengenali kita secara individual. Dia mengakses informasi personal kita."
+
+"Database HRD?" celetuk seorang kasir dari barisan belakang.
+
+"Atau dia hanya pengamat yang sangat baik?" tambah petugas bagian sayuran.
+
+"Atau," kataku dengan nada lebih pelan, menatap lurus ke dahan tertinggi pohon itu yang kini tampak berkilauan misterius, "dia mencoba berkomunikasi dengan cara yang dia bisa. Memberikan kembali sesuatu yang personal, sesuatu yang menjadi milik kita."
+
+Keheningan yang aneh menyelimuti lorong empat. Satu-satunya suara adalah dengungan konstan lemari pendingin, detak jantung kolektif kami yang gugup, dan sesekali bunyi 'pluk' lembut saat buah troli perak lainnya mendarat di lantai.
+
+Pak Gumbreg tampak sedang melakukan kalkulasi mental yang rumit. Wajahnya menunjukkan pergulatan antara potensi bencana PR dan kemungkinan peluang pemasaran yang belum pernah ada sebelumnya.
+
+"Jadi," akhirnya dia angkat bicara, suaranya serak, "apa... apa yang harus kita lakukan sekarang?"
+
+Aku mengangkat bahu, sebuah gerakan yang merangkum seluruh absurditas situasi ini. "Entahlah, Pak. Mungkin... kita bisa coba bertanya padanya? Dengan sopan?"
+
+Itu mungkin adalah saran paling tidak logis yang pernah keluar dari mulutku sepanjang karier ritelku. Tapi di Swalayan Serba-Lumayan, di bawah bayang-bayang pohon sakura bercahaya yang tumbuh dari pembersih lantai, logika konvensional sudah lama check-out.
+
+## Resolusi (Semacam) dan Masa Depan Floral
+
+Ternyata, memulai percakapan dengan pohon sakura raksasa hasil mutasi kimiawi tidak ada dalam manual pelatihan karyawan mana pun. Kami mencoba berbagai pendekatan. Pak Gumbreg mencoba negosiasi formal, menawarkan 'paket kompensasi berupa pupuk premium dan lokasi premium di dekat jendela'. Profesor Purbakala mencoba memutar rekaman frekuensi suara lumba-lumba yang katanya universal. Beberapa karyawan mencoba bernyanyi lagu-lagu pop terbaru, berharap selera musik pohon itu sesuai tren. Hasilnya? Pohon itu hanya bergoyang sedikit lebih energik, yang bisa jadi karena hembusan AC atau dia sedang menikmati musiknya.
+
+Solusi, seperti seringkali terjadi dalam situasi pelik, datang dari sumber yang tak terduga: Pak Bejo. Sambil dengan tenang menyapu tumpukan kunci loker yang kini berserakan di lantai, dia bergumam, "Kalau tanaman biasa kurang subur, kan disiram pupuk. Mungkin pohon ini juga butuh 'pupuk'-nya sendiri? Kenapa tidak kita coba semprotkan sedikit lagi cairan Sakura Fantasi itu? Mungkin dia haus 'rasa rumah'?"
+
+Ide itu terdengar sangat berisiko, seperti mencoba memadamkan api dengan bensin. Tapi kami sudah di titik di mana mencoba sesuatu yang gila terasa lebih rasional daripada tidak melakukan apa-apa. Dengan tingkat kehati-hatian setara penjinak bom, Pak Bejo mengambil botol semprot berisi cairan pink beraroma menusuk itu dan menyemprotkan sedikit kabut halus ke arah pangkal batang pohon yang mencuat dari retakan lantai linoleum.
+
+Semua menahan napas. Selama beberapa detik yang terasa seperti keabadian ritel, tidak ada yang terjadi. Lalu, salah satu cabang tertinggi pohon itu bergetar hebat, seolah tersedak atau bersin. Selembar kelopak bunga berukuran luar biasa besar, sebesar nampan saji, terlepas dan melayang turun dengan anggun, mendarat tepat di depan kaki Pak Gumbreg. Di permukaan kelopak pink bercahaya itu, tertulis dengan jelas menggunakan getah berwarna hijau zamrud:
+
+**"PERMINTAAN RESMI: IMPLEMENTASIKAN SEGERA DISKON 50% UNTUK SEMUA JENIS KEJU GOUDA TUA DAN TAMBAHKAN LEBIH BANYAK VARIAN TEH HERBAL DI LORONG DUA. TERIMA KASIH ATAS PERHATIANNYA."**
+
+Keheningan pecah oleh suara kolektif orang ternganga. Pohon itu tidak hanya bisa menulis, tapi juga memiliki preferensi keju yang spesifik dan peduli pada ассортимент teh herbal.
+
+Pak Gumbreg adalah yang pertama pulih dari keterkejutan. Wajahnya yang tadinya pucat kini berseri-seri seperti lampu sorot stadion. "Diskon keju Gouda! Tentu saja! Ide yang cemerlang! Dan teh herbal! Sangat sejalan dengan tren gaya hidup sehat! Lilis! Segera buat memo internal! Umumkan di pengeras suara! Pasang spanduk raksasa! Pohon Pelindung Swalayan kita telah memberikan rekomendasi bisnis strategis!"
+
+Dan begitulah, kurang lebih, bagaimana kami mencapai status quo baru yang aneh. Pohon sakura itu, yang secara resmi dinamai "Florianus Marketingus Prime" oleh Profesor Purbakala setelah perdebatan sengit di komite (nama usulan Pak Gumbreg, "Pohon Duit", ditolak mentah-mentah), tetap menjadi fitur permanen dan atraksi utama Swalayan Serba-Lumayan cabang Kluster Melati Residen nomor 7. Secara berkala, biasanya setiap Selasa pagi, ia akan menjatuhkan kelopak raksasa berisi permintaan promosi baru, saran penataan ulang produk, atau sesekali komplain tentang suhu AC yang terlalu dingin. Sebagai imbalannya, ia terus menghasilkan kupon diskon yang kini lebih terstruktur (dan dicetak di atas kertas daur ulang, atas permintaannya sendiri) serta sesekali buah-buahan kejutan lainnya (minggu lalu ia menghasilkan serangkaian gantungan kunci berbentuk brokoli yang bisa menyala dalam gelap).
+
+Aku? Aku masih di sini, di pos kasir nomor tiga, memindai kode batang dan sesekali memberikan konsultasi singkat kepada Pak Gumbreg tentang cara terbaik menanggapi permintaan Florianus untuk "meningkatkan kualitas musik latar dengan menambahkan lebih banyak lagu jazz era 70-an". Hidup tidak banyak berubah secara fundamental, hanya saja kini deskripsi pekerjaanku secara tidak resmi mencakup "Perantara Komunikasi Lintas Kingdom Plantae-Retail". Pak Gumbreg sangat gembira karena angka penjualan kini menembus langit-langit (secara harfiah, dalam kasus pohon itu). Profesor Purbakala sedang dalam proses mendapatkan dana penelitian besar untuk mempelajari "Implikasi Sosio-Ekonomi dari Entitas Botanikal Berkesadaran dalam Konteks Ritel Modern". Pak Bejo masih sering terlihat bercakap-cakap dengan Florianus saat membersihkan lantai di sekitarnya, bertukar gosip tentang pelanggan atau mengeluhkan harga pupuk organik.
+
+Apakah ini akhir yang bahagia? Sulit dikatakan. Terlalu absurd untuk dikategorikan dengan label emosi manusia yang sederhana. Tapi satu hal yang pasti: hidup di Swalayan Serba-Lumayan tidak pernah membosankan lagi. Dan ya, aku masih menyimpan sebotol kecil cairan 'Sakura Fantasi Pembasmi Realita' di lokerku. Bukan untuk membersihkan lantai, tentu saja. Tapi lebih sebagai pengingat bahwa di sudut paling biasa sekalipun, seperti lorong produk susu di supermarket pinggiran kota, keajaiban (atau setidaknya, keanehan kimiawi) bisa saja mekar. Dan mungkin, hanya mungkin, sedikit pertumbuhan vegetasi tak terduga adalah apa yang kita semua butuhkan sesekali.
+
+---
+**Illustration:** "A hyper-realistic, absurdly large cherry blossom tree, glowing with soft pink and gold bioluminescent light, has burst through the ceiling and roof of a brightly lit, generic supermarket aisle clearly marked 'DAIRY & CHILLED GOODS'. Milk cartons and yogurt tubs are scattered around its base. The tree's upper branches are visible outside against a twilight sky. Tiny, detailed silver shopping cart-shaped fruits hang amidst the glowing blossoms. Below, a comically flustered middle-aged supermarket manager in a severely crooked bow tie (Pak Gumbreg) is nervously offering a large wheel of Gouda cheese towards the tree trunk. Beside him, a female cashier with a deadpan, cynical expression (Lilis) leans against her checkout counter, observing the scene with detached amusement. An elderly, academic-looking man with very thick glasses (Professor Purbakala) is excitedly measuring the tree trunk with a tape measure. The floor is littered with glowing petals, some of which clearly show discount coupon text. The overall mood is bizarre, humorous, and slightly chaotic, echoing a Douglas Adams novel cover."

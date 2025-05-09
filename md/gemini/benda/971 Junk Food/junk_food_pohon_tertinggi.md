@@ -1,0 +1,72 @@
+# Ambisi Berminyak di Grimsby-on-the-Wold
+
+## Kota yang Lengket dan Pohon yang Lebih Lengket Lagi
+
+Grimsby-on-the-Wold bukanlah jenis tempat yang akan Anda temukan di brosur pariwisata yang mengilap, kecuali mungkin di bagian belakang, dicetak dengan tinta yang hampir habis, di bawah kategori "Tempat yang Mungkin Anda Lewati Jika Rem Mobil Blong". Kota itu memiliki pesona yang unik, jenis pesona yang biasanya Anda kaitkan dengan noda kopi permanen di taplak meja atau bau samar kubis rebus yang entah bagaimana meresap ke dalam tirai. Namun, Grimsby-on-the-Wold memiliki satu klaim ketenaran, satu monumen yang menjulang di atas atap-atap gentengnya yang sedikit melengkung: Pohon Gumdrop Raksasa.
+
+Pohon ini, yang secara botani merupakan anomali total dan kemungkinan besar hasil dari insiden industri yang melibatkan banyak gula dan sedikit radiasi gamma sisa, adalah pohon tertinggi sejauh mata memandang, dan mungkin sedikit lebih jauh lagi. Kulit kayunya berkilauan seperti permen keras di bawah sinar matahari (yang jarang muncul di Grimsby), dan daunnya, ketika digoreng dengan benar oleh Nyonya Higgins di kedai pojok, menghasilkan keripik yang renyah dengan rasa yang membingungkan antara brokoli dan vanila. Fitur paling terkenal, bagaimanapun, adalah getahnya: cairan kental berwarna ungu cerah yang, setelah disaring melalui kaus kaki bersih (standar kebersihan di Grimsby agak fleksibel), memiliki rasa yang identik dengan soda anggur merek generik.
+
+Pemerintah kota, yang dipimpin oleh Walikota Quentin Quibble – seorang pria yang keyakinan politiknya tampak berfluktuasi berdasarkan pola cuaca dan kondisi mesin faksimili kantornya – melihat Pohon Gumdrop bukan sebagai keajaiban alam, tetapi sebagai potensi sumber pendapatan. Setelah gagal menarik investor untuk pabrik sumpit sekali pakai berbahan dasar lumut dan menolak ide membangun museum sendok teh terbesar di belahan bumi selatan (karena kurangnya sendok teh yang signifikan), mereka menetapkan solusi yang brilian sekaligus sedikit berminyak: "Festival Santap Sedap Samping Sirung". Acara tahunan ini adalah perayaan segala sesuatu yang digoreng, dilapisi gula, dan umumnya tidak direkomendasikan oleh ahli jantung manapun, dengan puncak acara berupa lomba makan junk food kolosal. Hadiahnya? Kehormatan abadi (dan plakat kuningan berukir yang cenderung lengket) untuk memanjat Pohon Gumdrop Raksasa dan menancapkan bendera sponsor utama, "Krekes Kremes: Lebih Renyah dari Janji Politisi!", di cabang tertingginya.
+
+## Sang Akuntan dan Ratu Perut Baja
+
+Di antara kerumunan yang berkumpul di alun-alun kota yang agak miring, di bawah bayang-bayang Pohon Gumdrop yang menjulang, berdirilah Barnaby Buttondown. Barnaby adalah seorang akuntan junior di firma "Cekak, Cekik & Rekan", seorang pria yang hidupnya begitu teratur sehingga jadwal buang air kecilnya pun tercatat dalam spreadsheet berkode warna. Keberadaannya di festival itu adalah produk dari serangkaian kesialan birokratis yang melibatkan formulir pengembalian pajak PPh 21, formulir pendaftaran lomba makan, dan sistem pengarsipan kantor walikota yang tampaknya didasarkan pada prinsip kekacauan acak dan lemparan dadu. Barnaby tidak menyukai junk food; ia menganggap pizza sebagai ancaman geometris dan burger sebagai tantangan struktural yang tidak perlu. Lebih buruk lagi, ia memiliki fobia akut terhadap burung dara, yang ia yakini sebagai agen rahasia pemerintah yang menyamar, mengumpulkan data melalui kotoran mereka yang ditempatkan secara strategis.
+
+Di seberang meja panjang yang sarat dengan tumpukan burger lembek, gunung kentang goreng dingin, dan galon minuman bersoda berwarna neon, duduklah Brenda Blurp. Brenda adalah legenda lokal, juara bertahan tiga kali Festival Santap Sedap Samping Sirung. Desas-desus mengatakan perutnya dilapisi dengan bahan yang sama yang digunakan NASA untuk pelindung panas pesawat ulang-alik, dan metabolismenya bekerja dengan efisiensi mesin industri Jerman. Dia memandang tumpukan makanan di depannya bukan sebagai tantangan, tetapi sebagai pemanasan.
+
+*(Sudut Pandang Brenda Blurp):* Ah, aroma kemenangan yang berminyak! Plakat kuningan tahun ini akan terlihat sempurna di sebelah koleksi mug peringatan pernikahan kerajaan dan patung porselen kucing bermain biola. Barnaby siapa itu? Kelihatannya seperti baru saja menelan kamus dan sekarang menyesalinya. Remeh. Fokus, Brenda, fokus. Ada Krekes Kremes rasa acar bawang bombay fermentasi yang harus dimenangkan.*
+
+Lonceng gereja St. Melania yang Serak berdentang (meskipun agak fals di nada G), menandakan dimulainya lomba. Brenda langsung melahap tiga burger dalam satu gerakan cair yang menentang hukum fisika dan kesopanan. Barnaby, sebaliknya, menatap burger pertamanya dengan ekspresi seseorang yang baru saja diminta untuk menjelaskan teori string menggunakan bahasa isyarat dan boneka kaus kaki.
+
+## Kekacauan Saus Keju dan Munculnya Tiran Berkaki Empat
+
+Lomba berlangsung dengan hiruk-pikuk yang bisa diprediksi. Penonton bersorak, terbatuk karena asap penggorengan, dan sesekali mengelak dari percikan saus tomat yang salah sasaran. Minuman bersoda "Sendawa Senja" (yang terkenal menyebabkan sendawa berwarna jingga dan ungu) diminum dalam jumlah yang mengkhawatirkan. Lalu, muncullah Saus Keju Emas Murni™ dari "Dapur Kejutan Kevin". Saus ini bukan saus keju biasa. Warnanya terlalu kuning, terlalu berkilauan, dan mengeluarkan dengungan samar yang hanya bisa didengar oleh anjing dan orang-orang yang sangat gugup.
+
+Ketika para kontestan mulai mencelupkan kentang goreng mereka ke dalam cairan vulkanik ini, hal-hal aneh mulai terjadi. Pak Grumbles, pensiunan pustakawan, mulai mengucapkan lirik lagu disko tahun 70-an secara terbalik. Nona Periwinkle, guru sekolah minggu, tiba-tiba yakin bahwa ia bisa berkomunikasi dengan pot geranium di dekatnya. Barnaby, setelah dengan enggan mencicipi sedikit, mendapati bahwa semua angka dalam pikirannya sementara berubah menjadi gambar alpaka menari. Brenda, tampaknya kebal, hanya menggerutu bahwa sausnya kurang asin.
+
+Di tengah kekacauan yang disebabkan oleh keju, gangguan lain muncul dari tempat sampah yang meluap di sudut alun-alun. Itu adalah Cyril, seekor bajing abu-abu yang luar biasa besar dan tampak pemarah, yang memerintah taman kota dengan cakar besi dan tatapan menghina. Cyril bukan bajing biasa. Dia cerdas, licik, dan memiliki obsesi yang tidak sehat terhadap Krekes Kremes, terutama rasa acar bawang bombay fermentasi. Dia melihat festival bukan sebagai perayaan, tetapi sebagai prasmanan pribadi yang secara kasar diganggu oleh manusia-manusia berisik.
+
+*(Sudut Pandang Cyril):* Manusia bodoh. Berisik, lengket, dan membuang-buang Krekes Kremes yang berharga. Acar bawang bombay fermentasi itu milikku! Pohon itu wilayahku! Mereka pikir bisa memanjat seenaknya? Akan kuberikan mereka pelajaran tentang gravitasi dan kemurkaan hewan pengerat.*
+
+Cyril, dengan kelincahan yang mengejutkan untuk ukurannya, mulai melancarkan serangan gerilya. Dia mencuri kentang goreng dari piring kontestan yang lengah, mengunyah kabel mikrofon MC (menyebabkan suara Walikota Quibble tiba-tiba terdengar seperti tikus terjepit), dan membangun barikade kecil dari bungkus burger kosong di sekitar kaki meja Brenda.
+
+## Puncak yang Licin dan Kebenaran yang Lebih Licin Lagi
+
+Lomba mencapai tahap akhir. Hanya Barnaby dan Brenda yang tersisa, meskipun Barnaby lebih terlihat seperti korban selamat daripada pesaing. Tumpukan makanan di depannya hampir tidak tersentuh, sementara Brenda sedang menyelesaikan ember terakhir "Puding Misteri Pelangi" (bahan-bahannya dirahasiakan, demi kesehatan mental publik).
+
+Walikota Quibble, setelah berhasil merebut kembali mikrofon dari seekor merpati yang kebingungan (yang mungkin atau mungkin tidak dikirim oleh Cyril), mengumumkan tantangan terakhir: Menghabiskan satu kantong besar Krekes Kremes rasa acar bawang bombay fermentasi.
+
+Mata Brenda berbinar. Ini adalah keahliannya. Dia merobek kantong itu dan mulai memasukkan keripik ke mulutnya dengan kecepatan yang membuat mesin penghancur kertas terlihat lamban. Barnaby menatap kantongnya dengan putus asa. Dia tidak bisa. Perutnya sudah bergolak seperti lautan badai setelah mencicipi Saus Keju Emas Murni™. Pikirannya masih dipenuhi gambar alpaka.
+
+Tiba-tiba, sebuah ide muncul di benaknya, sebuah ide yang begitu absurd sehingga mungkin saja berhasil. Dia ingat sesuatu yang dia lihat di kantor walikota saat salah mengambil formulir pajaknya: mesin fotokopi baru yang canggih, model "Teatime 5000", yang diklaim bisa menyeduh teh celup sambil menyalin dokumen. Mesin itu berdiri dengan bangga di sudut kantor, berdengung pelan. Dan di sebelahnya, ada setumpuk dokumen tentang… Pohon Gumdrop.
+
+Sementara perhatian semua orang tertuju pada Brenda yang hampir selesai dengan keripiknya, Barnaby menyelinap pergi dari meja lomba. Dia berlari tergopoh-gopoh menuju kantor walikota, mengabaikan tatapan aneh dari warga kota yang masih terpengaruh saus keju. Dia harus tahu. Mengapa pohon itu begitu tinggi? Mengapa getahnya rasa soda anggur?
+
+Dia sampai di kantor walikota yang kosong (semua orang ada di festival, tentu saja). Mesin Teatime 5000 berdengung menyambutnya. Dia menemukan tumpukan dokumen berlabel "Proyek Peninggian Pohon: Sangat Rahasia (Jangan Sampai Nyonya Higgins Tahu)". Dia memasukkan lembar pertama ke mesin fotokopi, dan secara naluriah, menekan tombol "Seduh Teh" juga.
+
+Mesin itu berderak, mendesis, lalu mengeluarkan secangkir teh chamomile yang mengepul dan salinan dokumen. Barnaby membaca salinan itu dengan mata terbelalak. Ternyata, Pohon Gumdrop tidak tumbuh secara alami. Tingginya adalah hasil dari proyek rahasia dewan kota beberapa dekade lalu untuk memenangkan taruhan antar-kota tentang siapa yang memiliki pohon tertinggi. Mereka secara ilegal menyuntikkan pupuk super eksperimental (produk sampingan dari pabrik permen yang gagal) dan, secara tidak sengaja, limbah dari pabrik soda anggur terdekat ke akarnya. Getah dan daun aneh itu adalah efek sampingnya. Mereka terus menyuntiknya secara diam-diam setiap tahun.
+
+Tiba-tiba, Barnaby mendengar sorakan dari alun-alun. Brenda pasti sudah menang. Tapi kemudian, dia mendengar suara lain: jeritan, diikuti oleh tawa jahat bernada tinggi yang tidak mungkin berasal dari manusia.
+
+## Konsekuensi Kacang dan Akhir yang Belum Selesai
+
+Barnaby berlari kembali ke alun-alun, secangkir teh dan dokumen rahasia di tangannya. Pemandangan yang menyambutnya sungguh kacau. Brenda memang telah menghabiskan keripiknya, tetapi sebelum Walikota Quibble bisa menyerahkan plakat kuningan yang lengket, Cyril si bajing – kini mengenakan mahkota darurat dari tutup botol soda – telah merebut plakat itu dan melesat ke atas Pohon Gumdrop Raksasa.
+
+Brenda, marah karena kemenangannya dirampas oleh seekor hewan pengerat, mencoba memanjat pohon itu, tetapi getah ungu yang licin membuatnya terus tergelincir. Cyril, dari ketinggian, mengejeknya dengan suara mencicit dan melemparkan kulit kacang ke kerumunan di bawah.
+
+Di sinilah fobia Barnaby muncul. Dia melihat Cyril, makhluk kecil berbulu yang bergerak cepat di ketinggian, dan otaknya yang dipenuhi alpaka dan teh chamomile langsung menerjemahkannya sebagai: Burung Dara Super Cerdas Dengan Dendam Pribadi. Rasa takut irasionalnya mengalahkan rasa mualnya. Dia harus melakukan sesuatu.
+
+Dia melihat ke dokumen di tangannya, lalu ke teh chamomile yang menenangkan. Sebuah ide gila lainnya terbentuk. Dia berlari ke dasar pohon, menghindari getah yang menetes, dan mulai membacakan dokumen rahasia itu dengan suara keras. "Pohon ini palsu! Tingginya karena pupuk permen dan limbah soda!"
+
+Kerumunan terdiam, lalu bergumam kaget. Walikota Quibble menjadi pucat pasi. Cyril, yang tampaknya mengerti (atau mungkin hanya kesal karena pidato Barnaby mengganggu momen kemenangannya), berhenti melemparkan kacang dan menatap Barnaby.
+
+Barnaby, didorong oleh kepanikan dan kafein teh, melanjutkan, "Dan getah ini... mungkin bisa dinetralkan dengan... teh chamomile?" Dia tidak yakin, tapi kedengarannya masuk akal dalam logika Grimsby yang bengkok. Dia melemparkan sisa tehnya ke batang pohon. Anehnya, getah di area itu tampak sedikit kurang licin.
+
+Saat itulah Brenda, melihat kesempatannya, berhasil mendapatkan pijakan dan mulai memanjat dengan tekad baru. Cyril, melihat ancaman mendekat dan rahasianya (dan keripiknya) terancam, menjerit marah dan bersiap untuk mempertahankan bentengnya.
+
+Cerita tidak berakhir di sana, tentu saja. Pertarungan antara Brenda Blurp yang didorong oleh ambisi plakat dan Cyril si bajing yang didorong oleh obsesi Krekes Kremes di cabang-cabang lengket Pohon Gumdrop Raksasa menjadi legenda di Grimsby-on-the-Wold. Tidak ada yang benar-benar ingat siapa yang akhirnya mendapatkan plakat itu (beberapa mengatakan Cyril menukarnya dengan pasokan Krekes Kremes seumur hidup, yang lain mengatakan plakat itu jatuh dan menancap di topi Walikota Quibble).
+
+Barnaby Buttondown? Dia kembali ke pekerjaannya menghitung angka, meskipun sekarang dia sesekali melihat alpaka menari di margin spreadsheet-nya dan menyimpan persediaan teh chamomile darurat di lacinya. Dia tidak pernah lagi salah mengisi formulir pajak. Dan dia mengembangkan rasa hormat yang baru, meskipun masih gugup, terhadap hewan pengerat yang terlalu cerdas. Grimsby-on-the-Wold tetap menjadi kota yang lengket dan sedikit aneh, sekarang dengan rahasia pohon yang terbuka dan legenda bajing juara yang baru. Mesin Teatime 5000? Mesin itu dipromosikan menjadi Wakil Walikota Urusan Minuman Panas dan Fotokopi.
+
+---
+**Illustration:** "A comically chaotic eating contest scene. In the center, a skinny, nervous man in an ill-fitting suit (Barnaby Buttondown) looks nauseated staring at a pile of greasy burgers. Opposite him, a large, determined woman (Brenda Blurp) is ferociously stuffing her face with fries. Behind a bin overflowing with fast food wrappers, a large, grumpy-looking squirrel wearing a tiny, makeshift crown made of bottle caps (Cyril) is hoarding a bag of potato chips labeled 'Krekes Kremes'. In the background, a bizarrely tall, Candyland-like tree (Pohon Gumdrop Raksasa) with purple dripping sap looms over the slightly dilapidated town square of Grimsby-on-the-Wold. Absurdist humor style, detailed, slightly exaggerated features."

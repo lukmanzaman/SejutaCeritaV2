@@ -1,0 +1,52 @@
+# Pertaruhan Folikel Nasional
+
+## Episentrum Krisis di Atas Kepala
+
+Perdana Menteri Wimbuh Prakoso adalah sosok yang, terus terang saja, lebih sering diasosiasikan dengan tatanan rambutnya daripada kebijakan ekonominya. Bukan karena kebijakannya buruk—meskipun beberapa ekonom berpendapat bahwa mengganti dana infrastruktur jalan tol dengan program "Istana Lompat Ceria Nasional" mungkin bukan langkah fiskal paling bijak—tetapi karena rambutnya. Oh, rambut itu. Tebal, hitam legam dengan kilau yang menentang hukum fisika pencahayaan studio, dan volume yang seolah menyimpan rahasia negara atau setidaknya beberapa roti lapis darurat.
+
+Masalahnya, semua orang tahu itu bukan rambut asli Wimbuh. Setidaknya, *sebagian besar* orang tahu. Wimbuh sendiri bersikeras itu adalah warisan genetik dari buyutnya yang konon pernah bergulat dengan anoa di Sulawesi hanya dengan menggunakan tatapan tajam dan sisir tulang. Tapi gosip di lorong-lorong kekuasaan berbisik lain. Mereka menyebutnya "Mahkota Lumut", bukan karena warnanya, tapi karena daya tahannya yang luar biasa dan kemampuannya tumbuh subur di bawah sorotan kamera yang paling panas sekalipun.
+
+Krisis meletus bukan saat RUU Bouncy Castle disahkan, melainkan saat debat nasional yang disiarkan langsung. Di tengah argumen sengit tentang subsidi pupuk kompos cacing tanah versus pupuk kotoran kelelawar impor, kepala Perdana Menteri Wimbuh sedikit miring terlalu tajam. Dan Mahkota Lumut—rambut palsu kesayangannya—bergeser sepersekian milimeter ke kiri. Hanya sedikit, nyaris tak kentara. Tapi di era siaran definisi tinggi dan obsesi publik terhadap detail remeh, itu sudah cukup. Internet meledak. Tagar #WigWimbuhWobbly menjadi trending topic dunia, mengalahkan berita tentang perjanjian damai antar dua negara yang sudah berperang selama tiga abad hanya karena rebutan resep acar mentimun.
+
+## Operasi Intelijen Rambut Kusut
+
+Gandewa Sastrajingga, pemimpin oposisi yang sarkasmenya sekering kerupuk tiga hari, melihat peluang emas. Bukan untuk mengkritik kebijakan Istana Lompat atau pupuk aneh itu, tentu saja tidak. Itu terlalu… substantif. Gandewa mencium konspirasi yang jauh lebih menarik.
+
+"Itu bukan sekadar rambut palsu," desis Gandewa dalam konferensi pers darurat yang diadakan di depan sebuah gerobak siomay (lokasi konferensi pers partainya selalu dipilih berdasarkan kualitas sambal kacang terdekat). "Itu adalah alat mata-mata! Sebuah antena parabola mini yang menyamar! Mungkin buatan negara antah-berantah yang ingin mencuri resep rahasia sambal kacang nasional kita!"
+
+Teori Gandewa, meskipun absurd, menyebar lebih cepat dari gosip tentang artis yang ketahuan makan nasi bungkus di pinggir jalan. Tim investigasi khusus dibentuk oleh partai oposisi, terdiri dari tiga mantan detektif swasta yang dipecat karena kasus salah tangkap (mereka pernah menggerebek pesta ulang tahun hamster karena dikira sindikat perjudian ilegal) dan seorang peretas remaja yang keahlian utamanya adalah mengganti nada dering ponsel pejabat dengan suara bebek kejepit.
+
+Misi mereka: membuktikan bahwa Mahkota Lumut adalah perangkat spionase canggih. Bukti pertama mereka adalah foto buram resolusi rendah dari debat TV, yang dilingkari merah pada bagian yang mereka klaim sebagai "pemancar mikro". Analis independen (yang sebenarnya adalah penjual lensa kacamata bekas) menyatakan itu lebih mirip ketombe atau mungkin remah biskuit.
+
+Upaya selanjutnya lebih nekat. Mereka mencoba "mengganggu sinyal" wig tersebut saat PM Wimbuh meresmikan patung lobak raksasa di alun-alun kota. Operasi melibatkan penggunaan pengering rambut industri, antena TV bekas yang dimodifikasi dengan garpu tala, dan seekor merpati pos yang dilatih (secara buruk) untuk menjatuhkan bubuk cabai ke arah kepala PM. Hasilnya: pengering rambut menyebabkan korsleting listrik lokal, antena TV hanya menangkap siaran telenovela Venezuela, dan merpati itu malah menjatuhkan bubuk cabai ke topi seorang duta besar negara sahabat yang kebetulan alergi paprika. Insiden diplomatik kecil pun tak terhindarkan, namun Gandewa tetap yakin dia di jalur yang benar. Ini semua pengalihan isu, pikirnya. Wig itu jelas memancarkan medan pelindung anti-merpati-cabai.
+
+## Suara dari Laboratorium Bathtub
+
+Sementara Gandewa sibuk dengan teori konspirasi berteknologi tinggi (atau rendah, tergantung kualitas komponen bekas yang dia gunakan), suara lain mencoba menawarkan penjelasan yang berbeda, meskipun sama sekali tidak lebih normal. Dr. Lembayung Senja, seorang ahli trikologi (ilmu perrambutan) yang reputasinya sedikit tercoreng setelah ia menerbitkan makalah yang mengklaim bahwa kebotakan dapat disembuhkan dengan kompres rendaman kaus kaki bekas pakai selama purnama, muncul di sebuah acara gelar wicara larut malam di saluran TV kabel yang penontonnya mungkin hanya terdiri dari para penderita insomnia kronis dan beberapa kucing liar yang kebetulan lewat.
+
+"Itu bukan alat mata-mata," kata Dr. Lembayung dengan nada datar, sambil menyesuaikan kacamatanya yang tebal. "Itu adalah organisme hidup. Spesifiknya, koloni alga *Chlorotrichum magnificens* varietas *capillus*, yang saya kultur secara pribadi di dalam bak mandi saya menggunakan larutan nutrisi berbasis air rendaman beras ketan dan sedikit ekstrak harapan palsu."
+
+Pembawa acara, seorang pria dengan antusiasme berlebihan dan dasi kupu-kupu yang berputar, mengerjap. "Jadi… Anda bilang rambut Perdana Menteri itu… lumut?"
+
+"Bukan lumut biasa," koreksi Dr. Lembayung. "Ini adalah bentuk kehidupan simbiosis fotosintetik yang sangat canggih. Ia merespons cahaya, kelembaban, dan—ini bagian menariknya—gelombang emosi kuat dari inangnya. Itu sebabnya kadang terlihat mengembang sedikit saat Pak Wimbuh sangat bersemangat atau sedikit layu saat beliau sedih karena rating Istana Lompat Ceria menurun."
+
+Penjelasan Dr. Lembayung, yang ia tuangkan juga dalam jurnal ilmiah bergengsi "Jurnal Mikologi Ornamen & Fito-Fesyen Terapan" (sirkulasi: 17 eksemplar, termasuk salinan untuk ibunya dan kucingnya, Profesor Cakar), tentu saja dianggap sebagai bualan orang eksentrik. Media lebih tertarik pada kemungkinan adanya microchip Rusia atau laser Tiongkok yang tersembunyi di folikel palsu itu. Fakta bahwa wig PM Wimbuh terkadang tampak bersinar kehijauan samar di bawah lampu sorot yang sangat terang dianggap sebagai efek pencahayaan murahan atau, menurut satu tabloid, bukti bahwa PM adalah keturunan alien reptil. Kebenaran, seperti biasa, terlalu aneh untuk diterima begitu saja, bahkan ketika disajikan dengan kutipan akademis dan diagram kultur alga rumahan.
+
+## Simpul yang Tak Terduga
+
+Skandal "Wiggate" mencapai puncaknya. Kepercayaan publik terhadap PM Wimbuh merosot, bukan karena kebijakan ekonominya yang semakin aneh (usulan terbaru: pajak pernapasan di ruang tertutup), tapi karena ketidakpastian asal-usul rambutnya. Gandewa Sastrajingga merasa kemenangan sudah di depan mata. Dia merencanakan "Operasi Pencabutan Paksa" dalam sebuah acara amal, melibatkan jaring kupu-kupu raksasa dan tim relawan berpakaian seperti tukang kebun.
+
+Namun, akhir dari karir politik Wimbuh Prakoso datang bukan dari jaring Gandewa atau pemberontakan alga di kepalanya. Itu terjadi saat konferensi pers yang diadakan untuk membantah semua tuduhan secara definitif. Wimbuh, dengan Mahkota Lumut terpasang sempurna (mungkin sedikit lebih hijau dari biasanya karena stres), berjalan menuju podium dengan penuh percaya diri.
+
+"Saudara-saudara sebangsa dan setanah air," mulainya, suaranya bergetar karena emosi (atau mungkin karena getaran simpatik dari alganya). "Tuduhan bahwa rambut kebanggaan saya ini adalah alat mata-mata, atau lumut dari bak mandi, adalah fitnah keji yang..."
+
+Tepat pada saat itu, Wimbuh Prakoso tersandung kabel mikrofon yang tergeletak sembarangan di lantai. Bukan tersandung biasa, melainkan tersandung spektakuler yang melibatkan putaran 360 derajat di udara dan pendaratan yang sangat tidak elegan di atas tumpukan brosur program "Senyum Sehat Gigi Kelinci Nasional".
+
+Dalam keheningan yang canggung setelah bunyi gedebuk itu, semua mata tertuju pada PM yang terkapar. Tapi bukan pada PM. Melainkan pada apa yang terjadi di atas kepalanya. Mahkota Lumut, alias koloni alga *Chlorotrichum magnificens*, perlahan terlepas dari kulit kepalanya yang berkeringat. Ia tidak jatuh. Tidak sama sekali. Ia melayang sejenak di udara, seperti karpet terbang mini yang ragu-ragu, lalu dengan anggun melayang menuju jendela terdekat yang terbuka, tertarik oleh sinar matahari sore.
+
+Tidak ada yang mengejarnya. Gandewa Sastrajingga terlalu terpana. Dr. Lembayung Senja, yang menonton dari rumah, hanya mendesah pelan. "Ah, dia mencari cahaya. Dasar alga," gumamnya, sambil mencatat sesuatu di buku risetnya.
+
+Wimbuh Prakoso kehilangan jabatannya beberapa hari kemudian, bukan karena Wiggate, tapi karena insiden tersandung itu dianggap sebagai "bukti ketidakstabilan fisik dan mental yang membahayakan keselamatan roda pemerintahan" oleh partainya sendiri. Mahkota Lumut tidak pernah terlihat lagi, meskipun ada laporan tak terkonfirmasi tentang penampakan gumpalan hijau bersinar yang hinggap di puncak monumen nasional atau terlihat berjemur di atap gedung parlemen. Politik nasional kembali normal, dalam artian kembali membahas hal-hal penting seperti desain seragam baru untuk petugas sensus penduduk dan apakah rasa durian pantas dijadikan rasa resmi pasta gigi nasional. Krisis rambut telah berakhir, meninggalkan jejak kebingungan dan pertanyaan abadi tentang potensi fotosintesis dalam hiasan kepala politisi. Narator cerita ini? Yah, saya hanya seorang pengamat biasa yang kebetulan mencatat semua ini dari balik tumpukan arsip kebijakan pupuk cacing yang terlupakan, mencoba memahami logika di balik semua kekacauan ini, atau mungkin hanya mencari sisa remah biskuit di wig PM tadi. Siapa tahu?
+
+---
+**Illustration:** "An absurd political scene: In a brightly lit press conference room, a pompous politician (Wimbuh Prakoso) lies sprawled awkwardly on the floor after tripping over a microphone cable. Above him, his incredibly lush, slightly greenish wig (Mahkota Lumut) is floating serenely towards an open window, bathed in a ray of sunlight, like a tiny, sentient green cloud making an escape. Onlookers, including a skeptical politician with a magnifying glass (Gandewa Sastrajingga) and journalists, are frozen in stunned silence, staring at the floating wig, ignoring the fallen politician."

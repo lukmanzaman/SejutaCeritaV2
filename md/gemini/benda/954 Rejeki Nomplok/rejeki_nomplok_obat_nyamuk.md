@@ -1,0 +1,102 @@
+# Balada Aerosol Keberuntungan Semprot
+
+## Laboratorium Kekacauan Terencana (Jenisnya)
+
+Di ujung jalan buntu yang dilupakan oleh dinas kebersihan kota dan mungkin juga oleh takdir itu sendiri, berdirilah sebuah rumah yang lebih mirip tumpukan ide-ide gagal daripada tempat tinggal. Garasinya, khususnya, adalah monumen bagi ambisi yang tersesat. Di sinilah Pak Aksa Purbawisesa, seorang pria yang rambutnya berdiri menantang gravitasi seolah iri pada ide-idenya yang seringkali sama-sama mengawang, menghabiskan hari-harinya. Pak Aksa adalah seorang inventor. Atau setidaknya, ia *bercita-cita* menjadi inventor. Hasilnya lebih sering berupa ledakan kecil, bau aneh, atau alat yang melakukan sesuatu yang sama sekali berbeda dari tujuan awalnya.
+
+Proyek terbarunya, yang terlahir dari malam gerah penuh dengungan nyamuk laknat, adalah "NyamukNol". Sebuah nama yang terdengar gagah dan menjanjikan solusi final bagi masalah serangga pengisap darah. Konsepnya, seperti biasa, brilian di atas kertas diagram Pak Aksa yang penuh coretan saus tomat: sebuah aerosol yang tidak hanya mengusir nyamuk, tapi juga membuat mereka mempertanyakan pilihan hidup dan mungkin mempertimbangkan karir di bidang penyerbukan bunga.
+
+"Ini dia!" seru Pak Aksa pada suatu Selasa pagi yang lengket, mengangkat sebuah tabung aluminium penyok yang baru saja selesai dirakitnya. Tabung itu dilabeli "NyamukNol Prototipe 7-Gamma" dengan spidol permanen yang sebagian sudah luntur. Di sebelahnya, di atas tumpukan jurnal ilmiah tentang perilaku sosial kecoa, bertengger sebuah teko teh antik berwarna perunggu. Teko itu penyok di beberapa bagian, gagangnya sedikit longgar, dan secara umum tampak seperti telah melalui beberapa dekade penuh peristiwa traumatis. Pak Aksa menggunakannya untuk segala hal – menampung baut, mencampur larutan eksperimen, sesekali sebagai pemberat kertas – kecuali, tentu saja, untuk menyeduh teh. Kegunaan utama teko itu tampaknya adalah untuk *ada* di sana, memancarkan aura kekunoan yang membingungkan.
+
+Dengan semangat seorang martir ilmiah, Pak Aksa membawa NyamukNol ke halaman belakangnya yang lebih mirip hutan mini daripada taman. Targetnya: seekor nyamuk berukuran tidak wajar yang sedang menikmati sesi meditasi di atas daun talas. Pak Aksa membidik, menarik napas dalam-dalam (yang segera disesalinya karena udara garasi berbau seperti kaus kaki basah dan harapan pupus), dan menekan noselnya.
+
+*Psssssshhhhh...*
+
+Awan tipis berwarna lavender pucat menyembur keluar, berbau samar seperti jeruk nipis yang bertengkar dengan karbol. Nyamuk target tampak tidak terkesan. Ia hanya menggeser posisi duduknya sedikit, mungkin untuk mendapatkan sudut pandang yang lebih baik terhadap kegagalan manusia di hadapannya. Pak Aksa menghela napas. Gagal lagi.
+
+Namun, sesuatu yang aneh terjadi di halaman sebelah. Bu Retno Wigati, tetangga Pak Aksa yang hidupnya diatur oleh jadwal sepresisi jam atom dan daftar tugas yang lebih panjang dari sejarah peradaban, sedang meratapi nasib petunia ungu kesayangannya. Seekor kucing liar baru saja menjadikannya toilet pribadi. Saat awan NyamukNol melayang tipis melintasi pagar bambu reyot mereka, terdengar suara kepakan sayap kolektif. Sekawanan burung dara, yang biasanya sibuk berebut remah roti di alun-alun kota, tiba-tiba terbang memutar di atas petunia Bu Retno. Dan kemudian, hujan turun. Bukan air, tapi koin. Recehan Rp 500,-, Rp 200,-, bahkan beberapa koin Rp 1.000,- berjatuhan dari langit, mendarat dengan bunyi *plinking* yang merdu di antara kelopak bunga yang malang.
+
+Bu Retno ternganga. Ia menghitungnya nanti. Totalnya persis Rp 17.845,-. Jumlah yang anehnya sama persis dengan kekurangan uang kembalian yang tadi pagi membuatnya kesal di warung sayur langganannya. Ia menatap koin-koin itu, lalu menatap Pak Aksa yang sedang menendang-nendang tabung NyamukNol-nya dengan putus asa. Sebuah kerutan curiga muncul di dahi Bu Retno, kerutan yang biasanya muncul ketika ia menemukan diskon yang terlalu bagus untuk jadi kenyataan atau ketika suaminya mencoba menyembunyikan pembelian alat pancing baru.
+
+## Fenomena Kaus Kaki Hilang dan Filateli Tak Terduga
+
+Pak Aksa, sama sekali tidak menyadari korelasi antara semprotan lavender pucatnya dan hujan koin lokal, kembali ke garasi. Ia yakin masalahnya ada pada rasio ekstrak serai wangi dan bubuk mesiu kualitas rendah yang digunakannya. Ia membongkar tabung NyamukNol, menuangkan isinya ke dalam teko perunggu kesayangannya (setelah mengeluarkan koleksi mur ukuran ganjil dari dalamnya), dan mulai menambahkan bahan-bahan baru: sedikit deterjen bubuk (untuk efek busa dramatis, pikirnya), sejumput lada hitam (untuk kejutan!), dan tiga tetes minyak kayu putih kadaluwarsa yang ditemukannya di belakang lemari pendingin.
+
+Sementara itu, di dunia luar yang (relatif) normal, efek NyamukNol versi awal mulai menyebar secara halus. Pak Kirman, pensiunan guru sejarah yang tinggal dua rumah dari Pak Aksa, tiba-tiba menemukan perangko langka bergambar Ratu Wilhelmina terjepit di dalam sebungkus biskuit gabin yang sudah ia beli seminggu lalu. Perangko itu bernilai cukup untuk membiayai hobinya mengoleksi tutup botol limun antik selama setahun penuh. Ia tak tahu mengapa, tapi ia merasa sangat lega; ia memang baru saja mengeluh pada istrinya tentang betapa membosankannya koleksi tutup botolnya akhir-akhir ini.
+
+Di rumah Bu Retno, kejadian aneh terus berlanjut. Saat ia sedang melipat cucian kering dengan efisiensi mesin industri, ia menemukan sepasang kaus kaki motif polka-dot yang hilang sebelah selama berbulan-bulan. Keduanya muncul begitu saja di dasar keranjang, terlipat rapi. Padahal ia yakin sekali salah satunya telah ditelan mesin cuci atau mungkin bermigrasi ke dimensi lain tempat kaus kaki tunggal hidup bahagia. Kegembiraannya sedikit terusik oleh fakta bahwa ia baru saja lima menit sebelumnya menggerutu tentang betapa menyebalkannya memiliki begitu banyak kaus kaki tak berpasangan.
+
+Berita tentang "keberuntungan aneh di Jalan Buntu Melati" mulai menyebar seperti gosip murahan. Orang-orang mulai sengaja berjalan melewati rumah Pak Aksa, berharap ketiban rejeki nomplok. Seorang pemuda pengangguran menghabiskan tiga jam duduk di trotoar depan rumah Pak Aksa, berharap dompetnya terisi secara ajaib. Yang ia dapatkan hanyalah sengatan matahari dan seekor lalat yang terus menerus mencoba mendarat di hidungnya.
+
+Pak Aksa sendiri tetap bahagia dalam ketidaktahuannya. Ia berhasil merakit ulang NyamukNol, sekarang bernama "NyamukNol Plus - Versi 8 Delta". Warnanya kini oranye terang dan berbau seperti kombinasi semangka dan kamper. Ia merasa ini adalah terobosan besar. Teko perunggu antik itu kembali ke tempatnya semula, sekarang sedikit lebih mengkilap karena residu deterjen.
+
+## Inspektur Datang Membawa Formulir
+
+Keluhan resmi akhirnya sampai ke meja yang paling ditakuti di seluruh birokrasi kota: Departemen Fenomena Tak Terjelaskan dan Keluhan Tetangga (DFTKKT). Departemen ini adalah tempat di mana laporan tentang hantu gentayangan, hujan ikan teri asin, dan perselisihan sengit mengenai batas pagar taman ditangani dengan tingkat urgensi yang sama: sangat lambat dan melalui prosedur berlapis.
+
+Kasus "Fenomena Keuangan Mikro Spontan di Jalan Buntu Melati" (kode kasus: FMS/JBM/XVII/c-42b) mendarat di meja Inspektur Djatmiko Pranolo. Inspektur Djatmiko adalah pria paruh baya yang tampaknya terbuat dari kelelahan kronis dan dasi poliester. Ekspresinya permanen menunjukkan seseorang yang baru saja diberitahu bahwa formulir yang baru diisinya selama tiga jam ternyata salah format. Mimpinya adalah pensiun dini dan membuka peternakan kelinci hias, sebuah ambisi yang sering ia gumamkan saat terjebak macet atau saat harus mengisi Formulir Laporan Insiden Tak Lazim (FLITL) rangkap lima.
+
+Berbekal tas kerja kulit imitasi yang penuh dengan formulir kosong, pena tiga warna (hitam untuk laporan, merah untuk koreksi, biru untuk tanda tangan persetujuan awal), dan sebungkus permen rasa kopi untuk menjaga kewarasan, Inspektur Djatmiko menuju Jalan Buntu Melati.
+
+Wawancara pertama adalah dengan Bu Retno. Ia menyambut Inspektur Djatmiko dengan secangkir teh melati (disajikan dalam cangkir porselen tanpa cacat) dan laporan kronologis setebal tiga halaman, diketik rapi, lengkap dengan lampiran foto koin di petunia dan kaus kaki yang bersatu kembali.
+"Inspektur," kata Bu Retno dengan nada datar namun tegas, "Ini semua dimulai sejak Aksa Purbawisesa itu mulai menyemprotkan ramuan anehnya. Pertama koin, lalu kaus kaki, lalu Pak Kirman dengan perangkonya. Ini bukan kebetulan. Ini... ini gangguan terencana terhadap ketertiban umum!"
+Inspektur Djatmiko manggut-manggut, mencatat dengan cermat di Formulir Wawancara Saksi Mata (FWSM) - Lampiran B. "Jadi, Anda mengatakan ada... anomali finansial dan reunifikasi tekstil?" tanyanya, mencoba menerjemahkan keluhan Bu Retno ke dalam bahasa birokrasi yang menenangkan.
+
+Wawancara berikutnya adalah dengan Pak Aksa. Garasi Pak Aksa membuat kantor DFTKKT yang suram tampak seperti surga minimalis. Inspektur Djatmiko harus hati-hati melangkah di antara tumpukan kabel, tabung reaksi berasap, dan sesuatu yang tampak seperti pemanggang roti yang dimodifikasi menjadi akselerator partikel skala rumahan. Pak Aksa menyambutnya dengan antusiasme berlebihan.
+"Inspektur! Suatu kehormatan! Anda pasti datang untuk melihat NyamukNol! Terobosan abad ini! Akan merevolusi industri pestisida!"
+"Pak Aksa," kata Inspektur Djatmiko dengan sabar, mengeluarkan Formulir Investigasi Sumber Potensial Anomali (FISPA) - Bagian III. "Kami menerima laporan mengenai... aktivitas moneter tak terduga di area ini. Apakah Anda mengetahui sesuatu tentang hal itu?"
+Pak Aksa mengerjap. "Aktivitas moneter? Maksud Anda seperti... bank? Saya tidak punya bank di sini, Inspektur. Hanya garasi. Dan teko ini," ia menepuk teko perunggu antik yang berdiri dengan bangga di atas tumpukan buku telepon bekas. Inspektur Djatmiko mencatat keberadaan teko itu di bagian "Objek Mencurigakan di Tempat Kejadian Perkara". Entah kenapa, teko itu tampak menatapnya balik dengan tatapan kuno dan sedikit menghakimi.
+"Maksud saya," Inspektur Djatmiko menghela napas, "Apakah Anda baru-baru ini melakukan eksperimen yang mungkin... secara tidak sengaja... menghasilkan uang?"
+"Menghasilkan uang?" Pak Aksa tertawa terbahak-bahak. "Inspektur, kalau saya bisa menghasilkan uang dari eksperimen saya, saya tidak akan tinggal di sebelah Bu Retno yang mengeluh setiap kali asap ungu keluar dari jendela saya!"
+
+Inspektur Djatmiko meninggalkan garasi Pak Aksa dengan kepala lebih pusing dari sebelumnya dan keyakinan kuat bahwa kasus ini akan membutuhkan setidaknya tiga formulir tambahan. Ia sama sekali tidak lebih dekat pada kebenaran. Ia hanya tahu bahwa ada sesuatu yang sangat aneh sedang terjadi, melibatkan seorang inventor eksentrik, tetangga yang terlalu terorganisir, dan mungkin sebuah teko perunggu yang menyimpan rahasia. Ia merasa kasus ini memiliki potensi untuk menjadi legenda di DFTKKT, atau setidaknya, alasan yang bagus untuk mengajukan cuti panjang.
+
+## Kabut Oranye dan Stapler yang Bangkit dari Kematian Birokrasi
+
+Pak Aksa, yang merasa wawancara dengan Inspektur Djatmiko adalah bentuk pengakuan atas kejeniusannya, memutuskan bahwa inilah saatnya untuk uji coba skala besar NyamukNol Plus. Ia memodifikasi mesin *fogging* tua yang dibelinya dari pasar loak (penjualnya mengklaim mesin itu pernah digunakan untuk memberantas hama belalang dalam sebuah film Bollywood era 70-an) dan menuangkan seluruh isi NyamukNol Plus ke dalamnya. Teko perunggu itu dibiarkannya di meja kerja, seolah menjadi saksi bisu dari apa yang akan terjadi.
+
+Sore itu, saat angin bertiup lembut membawa aroma melati dari taman Bu Retno (yang belum pulih sepenuhnya dari hujan koin), Pak Aksa menyalakan mesin *fogging*-nya. Raungan mesin itu memecah keheningan sore, diikuti semburan kabut oranye terang yang pekat dan berbau seperti semangka bercampur kamper dengan sedikit nada keputusasaan. Kabut itu menyelimuti garasi, halaman Pak Aksa, lalu merambat tak terhindarkan ke halaman Bu Retno dan sebagian besar Jalan Buntu Melati.
+
+Reaksi yang terjadi hampir seketika dan benar-benar kacau.
+Di rumah nomor 3, kunci mobil Pak Broto yang hilang seminggu lalu tiba-tiba muncul kembali, tergantung rapi di gagang pintu kamar mandinya. Ia baru saja mengeluh kepada istrinya tentang betapa merepotkannya harus naik angkot.
+Di rumah nomor 5, keran dapur Nyonya Suryani yang bocor selama setahun dan telah membuat tiga tukang ledeng menyerah, tiba-tiba berhenti menetes. Airnya mengalir lancar dan senyap. Nyonya Suryani baru saja lima menit sebelumnya berdoa memohon keajaiban agar suara tetesan itu berhenti mengganggunya tidur siang.
+Buku perpustakaan yang dipinjam oleh Dodo, siswa SMA di ujung jalan, dan sudah terlambat dua bulan (lengkap dengan denda yang cukup untuk membeli ensiklopedia baru), secara misterius terbang keluar dari bawah tempat tidurnya, melayang keluar jendela, dan mendarat dengan lembut di kotak pengembalian buku perpustakaan keliling yang kebetulan sedang lewat. Dodo baru saja panik karena surat tagihan ketiga dari perpustakaan.
+Suara sumbang Pak RT saat mencoba menyanyikan lagu dangdut di acara hajatan minggu lalu, yang secara tidak sengaja terekam di ponsel seorang warga dan menjadi bahan tertawaan grup WhatsApp kompleks, tiba-tiba terhapus dari semua perangkat di area itu. Pak RT baru saja bergumam betapa malunya ia jika rekaman itu tersebar lebih luas.
+
+Inspektur Djatmiko, yang sedang berjalan kembali ke mobilnya sambil merenungkan Formulir Rekapitulasi Temuan Awal (FRTA), terjebak dalam kabut oranye itu. Ia terbatuk, mencium aroma aneh itu, dan merasakan sensasi geli yang aneh di sakunya. Saat kabut sedikit menipis, ia merogoh sakunya dan menarik keluar... sebuah stapler. Bukan sembarang stapler, tapi stapler merah merek "Kokoh Jaya" miliknya yang hilang secara misterius dari mejanya pada tahun 1998. Stapler yang menjadi sumber frustrasi birokratis selama bertahun-tahun karena ia tidak pernah bisa mengajukan formulir penggantian aset hilang (Form PAH-98c) tanpa nomor seri asli stapler tersebut. Ia menatap stapler itu, lalu ke arah kabut oranye yang mulai memudar di sekitar garasi Pak Aksa. Sebuah bola lampu imajiner (mungkin bertenaga rendah dan perlu diganti) mulai berkedip redup di atas kepalanya.
+
+Bu Retno, yang sedang menyiram anggrek bulan dengan presisi seorang ahli bedah saraf, menyaksikan kekacauan itu dari jendela dapurnya. Kunci muncul, keran berhenti bocor, buku terbang, rekaman memalukan lenyap. Dan kemudian ia melihat ekspresi wajah Inspektur Djatmiko yang memegang stapler tua. Ia teringat keluhannya tentang uang receh, tentang kaus kaki hilang. Ia teringat Pak Kirman yang bosan dengan tutup botolnya, Nyonya Suryani yang terganggu suara keran, Dodo yang panik soal denda, Pak RT yang malu. Ini bukan rejeki nomplok acak. Ini bukan tentang uang. Aerosol Pak Aksa... aerosol itu adalah *pemecah masalah kecil*. Ia tidak mengusir nyamuk; ia mengusir *gangguan*. Ia mewujudkan solusi untuk keluhan-keluhan sepele yang baru saja diutarakan!
+
+## Teko Teh Perunggu Menyelamatkan (Semacam) Hari
+
+"Aksa!" Bu Retno berteriak, berlari melintasi halaman, mengabaikan beberapa kancing baju Pak Broto yang baru saja muncul kembali di rumputnya (rupanya Pak Broto juga baru mengeluh soal kancing hilang). "Hentikan mesin itu! Kau tahu apa yang kaulakukan?!"
+
+Pak Aksa, yang sedang mengagumi awan oranye hasil karyanya, menoleh dengan bingung. "Tentu saja aku tahu! Aku sedang memberantas nyamuk! Lihat, tidak ada satu pun nyamuk yang terlihat!" (Memang benar, tapi mungkin karena mereka semua pingsan karena bau semangka-kamper).
+
+"Bukan nyamuk, Aksa! Ramuanmu itu... ia memperbaiki masalah! Keluhan-keluhan kecil! Lihat sekelilingmu!"
+
+Pak Aksa melihat sekeliling. Ia melihat Pak Broto yang menangis bahagia memeluk kunci mobilnya. Ia melihat Nyonya Suryani menari-nari kecil di dapurnya. Ia melihat Inspektur Djatmiko yang masih menatap staplernya dengan campuran antara takjub dan ngeri birokratis.
+
+Tiba-tiba, tanah di bawah kaki mereka bergetar sedikit. Lalu bergetar lebih keras. Sebuah retakan kecil muncul di dinding warung Bu Retno. Ternyata, salah satu efek samping "menyelesaikan" begitu banyak keluhan minor secara bersamaan adalah ketidakstabilan realitas lokal berskala kecil. Warung Bu Retno, simbol keteraturan di tengah kekacauan, mulai miring perlahan seolah hendak ditelan bumi. Ini bukan lagi gangguan kecil. Ini adalah masalah besar.
+
+"Astaga!" pekik Pak Aksa. "Terlalu banyak solusi! Keseimbangan terganggu!" Ia melihat sekeliling garasinya dengan panik. Matanya tertuju pada teko teh perunggu antik itu. Sebuah ide gila, bahkan menurut standarnya, muncul di benaknya. "Teko itu! Mungkin ia bisa menyerapnya!"
+
+Ia berlari ke dalam garasi, menyambar teko itu. Ia menuangkan sisa-sisa konsentrat NyamukNol Plus yang masih ada ke dalamnya, menambahkan sedikit garam (karena kenapa tidak?), dan mengocoknya dengan liar. "Logam tua... mungkin punya daya serap... negatifitas... atau apalah!" gumamnya.
+
+Ia berlari keluar, mengangkat teko perunggu itu tinggi-tinggi ke arah warung Bu Retno yang semakin miring. Teko itu mulai bersinar redup. Getaran tanah melambat, lalu berhenti. Retakan di dinding warung berhenti melebar. Perlahan, warung itu kembali tegak lurus, seolah tidak terjadi apa-apa.
+
+Teko perunggu itu kini terasa hangat di tangan Pak Aksa. Dan anehnya, semua debu dan kotoran di radius lima meter di sekitar teko itu lenyap seketika. Garasi Pak Aksa mendadak terlihat bersih secara klinis di sudut terdekat teko. Rumput di bawahnya terpangkas sempurna. Bahkan noda oli di jalanan menghilang. Teko itu tampaknya telah menyerap energi "solusi masalah" dan mengubahnya menjadi energi "kerapian ekstrem".
+
+## Ketenangan (Sementara) dan Formulir Lanjutan
+
+Inspektur Djatmiko mendekat, memasukkan stapler kesayangannya kembali ke saku. Ia menatap Pak Aksa, Bu Retno, dan teko perunggu yang kini memancarkan aura kerapian yang mengganggu. "Baiklah," katanya dengan nada lelah yang mencapai level baru. "Berdasarkan observasi awal dan kembalinya aset pemerintah yang hilang secara misterius, saya akan mengklasifikasikan insiden ini sebagai... 'terselesaikan sementara, menunggu penyerahan Formulir Laporan Akhir Insiden Multi-Faset Kompleks (FLAIMFK) - revisi 7'.”
+
+Ia menatap Pak Aksa. "Anda, Pak, dilarang keras memproduksi atau mendistribusikan substansi penyebab anomali ini lagi. Paham?"
+Pak Aksa mengangguk cepat. "Paham, Inspektur! Tidak ada lagi NyamukNol!" Dalam benaknya, ia sudah mulai merancang "BirokrasiBye", semprotan yang bisa membuat formulir mengisi dirinya sendiri.
+
+Bu Retno menatap teko perunggu di tangan Pak Aksa dengan curiga. "Dan benda itu," katanya tajam, menunjuk teko yang kini membuat sehelai daun layu di dekatnya berdiri tegak dan berwarna hijau segar kembali. "Jauhkan dari warung saya. Saya tidak butuh kerapian ekstrem yang tiba-tiba. Jadwal saya sudah cukup rapi."
+
+Jalan Buntu Melati perlahan kembali normal, atau senormal mungkin sebuah jalan buntu yang baru saja mengalami hujan koin, reunifikasi kaus kaki massal, dan intervensi teko antik pembersih. Warga sekitar menyimpan cerita aneh mereka, sesekali melirik curiga ke arah rumah Pak Aksa setiap kali mencium bau aneh atau menemukan barang hilang mereka secara tiba-tiba. Inspektur Djatmiko kembali ke kantornya, menghadapi tumpukan formulir baru dengan semangat yang diperbarui oleh kehadiran stapler lamanya. Dan Pak Aksa? Ia sudah kembali ke garasinya, teko perunggu itu diletakkan di tempat terhormat (dan terjauh dari jangkauan Bu Retno), memikirkan tantangan berikutnya. Mungkin semir sepatu yang bisa membuat pemakainya berjalan lebih cepat? Potensinya tak terbatas.
+
+---
+**Illustration:** "An absurd scene in a messy inventor's garage: a middle-aged Indonesian man (Pak Aksa) with wild hair frantically brews a glowing orange liquid inside a dented antique bronze teapot. Outside the garage window, visible in the background, a tiny neighborhood shop (warung) is tilted at a crazy angle as if sinking into the ground, while a bewildered-looking official in a cheap suit (Inspektur Djatmiko) stares in amazement at an old red stapler he just found in his pocket amidst swirling orange fog. Style: Whimsical, slightly cartoonish, detailed clutter."

@@ -1,0 +1,66 @@
+# Arus Balik Aksesori Rambut
+
+## Perkenalan yang Agak Lembab
+
+Kapal pesiar "Kembara Bahagia" sebenarnya adalah sebuah monumen berjalan untuk optimisme yang salah tempat. Namanya sendiri terdengar seperti lelucon pahit yang diceritakan oleh seorang badut depresi di tengah hujan asam. Lambungnya menunjukkan bekas pertempuran sengit melawan karat dan kerang-kerangan yang gigih, sementara cerobong asapnya mengeluarkan kepulan yang lebih mirip sinyal SOS daripada hasil pembakaran bahan bakar yang efisien. Namun, di atas deknya yang sedikit miring ke kiri, sedang berlangsung acara yang disebut sebagai puncak peradaban maritim modern: Pesta Kostum Lautan Lepas Tahunan ke-Tiga (atau mungkin ke-empat, catatan panitia agak basah dan tidak terbaca).
+
+Para penumpang, sekumpulan individu yang tampaknya sengaja dikumpulkan dari berbagai sudut eksentrisitas galaksi, berlalu lalang dengan kostum yang melampaui batas imajinasi dan kepantasan. Ada seorang pria yang berdandan sebagai 'Plankton Pikun', lengkap dengan mikroskop mainan yang selalu ia gunakan terbalik. Ada wanita yang kostumnya adalah interpretasi surealis dari 'Karang Gigi Laut Dalam', dengan tonjolan-tonjolan spons berwarna pastel yang mengganggu. Dan tentu saja, ada Felicity Flotsam, yang malam itu memilih menjadi 'Ubur-ubur Elektrik Intergalaksi'. Kostumnya terdiri dari plastik bening, lampu Natal kelap-kelip bertenaga baterai AA (yang salah satunya sudah mulai redup), dan tentakel dari selang taman yang dicat perak. Di rambutnya yang di-sasak tinggi, tersemat sebuah jepit rambut mungil berbentuk gurita berwarna ungu cerah, dengan mata manik-manik yang seolah menatap dunia dengan rasa ingin tahu yang polos. Jepit rambut ini, perlu dicatat—meskipun saat ini tampak sama sekali tidak penting di tengah hiruk-pikuk ini—memiliki peran yang jauh lebih signifikan daripada sekadar aksesori fesyen.
+
+Sementara itu, di anjungan, Kapten Sardin, seorang pria dengan wajah yang terukir oleh garam laut dan kekecewaan kronis, sedang sibuk dengan urusan yang jauh lebih mendesak daripada navigasi atau keselamatan penumpang. Dia sedang mengatur ulang koleksi botol saus sambalnya berdasarkan tingkat kepedasan dan negara asal. "Ah, El Fuego del Diablo dari provinsi Chihuahuan," gumamnya pada sebotol cairan merah menyala. "Kau seharusnya berada di antara Naga Napas Neraka dan Sambal Oelek Edisi Terbatas 'Letusan Krakatau'. Disiplin, Sardin, disiplin!" Sebuah getaran aneh dari lantai kapal sama sekali tidak mengganggunya. Getaran seperti itu, menurut pengalamannya yang panjang dan seringkali membingungkan, bisa berarti apa saja, mulai dari gangguan mesin ringan hingga seekor walrus yang mencoba kawin dengan baling-baling. Biasanya yang terakhir.
+
+## Batuk di Ruang Mesin
+
+Getaran itu, sayangnya, bukan walrus. Itu adalah suara mesin diesel tua "Kembara Bahagia" yang mulai mengeluarkan suara batuk-batuk kering, seolah-olah mencoba mengeluarkan dahak industri yang sudah mengendap selama puluhan tahun. Di ruang pesta, musik dangdut koplo yang diputar DJ—seorang pria berkostum 'Cumi-cumi Cibernetic' dengan headphone dari saringan teh—sedikit tersendat. Beberapa cosplayer berhenti bergoyang.
+
+"Apa itu tadi?" tanya Barnabas Blunderbuss, Pustakawan Bawah Laut. Kostumnya adalah mahakarya kepraktisan yang absurd: setelan selam era Victoria yang dimodifikasi dengan rak-rak buku kecil tahan air yang menempel di punggung dan lengannya, berisi miniatur buku-buku klasik seperti "Moby Dick Edisi Saku Anti Air" dan "20.000 Liga di Bawah Laut: Versi Komik Pop-Up". Saat ini, dia sedang mencoba menyeimbangkan secangkir teh kamomil (yang dia bawa sendiri, karena kapal hanya menyediakan minuman bersoda berwarna neon) di atas salah satu rak bukunya.
+
+"Mungkin hanya ombak," sahut Felicity Flotsam, lampu-lampu di kostum ubur-uburnya berkedip tidak sinkron. "Atau mungkin Kapten Sardin menjatuhkan botol saus sambal terpedasnya lagi. Pekan lalu, getarannya sampai memecahkan kaca jendela di kabin nomor tujuh."
+
+Tiba-tiba, mesin batuk lebih keras, disusul suara *krk-krrrk-CLUNK* yang sangat tidak meyakinkan. Musik berhenti total. Lampu-lampu di dek berkedip sekali, lalu padam, menyisakan hanya cahaya remang dari lampu darurat dan kedipan sporadis dari kostum Felicity. Kapal melambat, lalu berhenti total, terombang-ambing tak berdaya di atas lautan biru kelam yang tak berujung.
+
+Kepanikan ringan mulai menyebar, seperti noda saus di taplak meja putih. Cosplayer 'Udang Galah Glamor' mulai menjerit dengan nada sopran tinggi. Cosplayer 'Ikan Buntal Kekar' mulai menggembungkan pipinya, entah karena panik atau bagian dari karakter.
+
+Di tengah kekacauan itu, Juru Masak Gembul, seorang pria tambun dengan topi koki ternoda saus misterius dan kostum 'Kerang Mutiara Malas' (yang pada dasarnya hanya piyama dengan beberapa kerang mainan ditempel), muncul dari dapur. "Tenang, tenang!" serunya, mengibaskan sendok kayu besar. "Ini pasti karena acar mentimun yang baru! Saya punya teori bahwa fermentasi tingkat lanjut bisa menghasilkan gas metana yang tidak kompatibel dengan injektor bahan bakar model lama. Saya sudah bilang pada bagian pengadaan!"
+
+Teorinya disambut dengan tatapan kosong. Narator, yang kebetulan sedang mengamati dari sudut pandang seekor camar laut imajiner yang terbang di atas kapal, merasa perlu menambahkan bahwa teori Juru Masak Gembul sama sekali tidak berdasar dan kemungkinan besar dipicu oleh konsumsi acar mentimun itu sendiri secara berlebihan saat makan siang. Fokus yang sebenarnya seharusnya tidak pada acar, tetapi pada detail yang lebih kecil, yang terjadi beberapa saat sebelumnya.
+
+## Aksesori yang Jatuh dan Teori yang Mengapung
+
+Beberapa menit sebelum mesin memutuskan untuk pensiun dini, Barnabas Blunderbuss, dalam upayanya yang canggung untuk mengambil buku berjudul "Navigasi Non-Euklidian untuk Pemula" dari rak punggungnya, tanpa sengaja menyenggol Felicity Flotsam. Senggolan itu cukup keras untuk membuat lampu di salah satu tentakelnya mati total dan, yang lebih penting, membuat jepit rambut gurita ungu kesayangannya terlepas dari rambutnya. Jepit itu melayang sejenak di udara, seolah mempertimbangkan nasibnya, sebelum jatuh tanpa suara ke dalam sebuah lubang ventilasi kecil di lantai dek yang sebagian tertutup oleh karpet bermotif rumput laut palsu. Tidak ada yang memperhatikan. Felicity terlalu sibuk mencoba menyalakan kembali lampunya, dan Barnabas terlalu sibuk meminta maaf sambil merapikan buku-bukunya yang sedikit bergeser.
+
+Kini, di tengah kegelapan parsial dan kepanikan yang meningkat, berbagai upaya heroik (baca: konyol) untuk menghidupkan kembali mesin dimulai. Cosplayer 'Putri Duyung Depresif' menawarkan ujung ekornya yang berkilauan sebagai pengganti kabel busi. Cosplayer 'Kapten Ahab Abal-abal' mencoba menusuk ruang mesin dengan tombak plastiknya, berteriak tentang "paus putih mekanis". Juru Masak Gembul bersikeras mencoba menyiram mesin dengan jus acar. Semua upaya ini, tentu saja, sama efektifnya dengan mencoba memadamkan api unggun dengan bensin.
+
+Narator, yang kini berpindah sudut pandang ke seekor lumba-lumba filosofis yang kebetulan lewat, merasa perlu mengklarifikasi bahwa mesin kapal pesiar modern (atau bahkan yang sudah usang seperti "Kembara Bahagia") tidak bekerja berdasarkan prinsip sihir tekstil, tusukan plastik, atau asam laktat dari sayuran fermentasi. Cara kerjanya jauh lebih rumit, melibatkan piston, silinder, ledakan terkontrol, dan bagian-bagian kecil lain yang sangat rentan terhadap penyumbatan oleh benda asing. Benda asing sekecil, katakanlah, jepit rambut berbentuk gurita.
+
+## Penemuan di Balik Label Peringatan
+
+Barnabas Blunderbuss, yang pada dasarnya adalah orang yang lebih suka keteraturan daripada petualangan maritim tak terduga, merasa sangat tidak nyaman dengan situasi ini. Rak buku di punggungnya terasa miring, dan gagasan terdampar di tengah laut tanpa akses ke katalog perpustakaan yang layak membuatnya merinding. Sambil mencoba meluruskan rak bukunya, tangannya menyentuh sebuah panel logam longgar di dinding dekat tempat dia berdiri. Di panel itu ada label peringatan yang sudah pudar: "PERHATIAN: DILARANG KERAS MEMBERI MAKAN PELIKAN DENGAN KERIPIK KENTANG RASA BARBEKYU."
+
+Karena penasaran (dan sedikit bosan), Barnabas mengutak-atik label itu. Anehnya, label itu terlepas, memperlihatkan bukan sekrup atau kabel, tetapi selembar kertas kumal yang terlipat. Itu adalah denah kapal—bukan denah resmi yang bersih dan steril, tetapi semacam sketsa kasar yang digambar tangan, penuh dengan catatan aneh seperti "Hati-hati, hantu pipa?" dan "Tempat persembunyian kue jahe rahasia?". Yang paling menarik perhatian Barnabas adalah garis putus-putus yang menunjukkan sistem ventilasi yang menghubungkan dek pesta langsung ke... sebuah bagian kecil dari ruang mesin yang diberi label "Katup Regulator Tekanan Partikulat Halus".
+
+Tiba-tiba, sebuah ingatan melintas di benaknya: senggolannya dengan Felicity, jepit rambut yang terbang, dan lubang ventilasi di lantai. Dia menoleh ke arah Felicity, yang kini sedang mencoba mengisi ulang baterai kostumnya dengan menggosok-gosokkan tentakel selangnya ke karpet. "Felicity," panggil Barnabas, suaranya sedikit bergetar karena penemuan itu. "Jepit rambut gurita milikmu... apakah masih ada?"
+
+Felicity meraba rambutnya. Wajahnya berubah panik. "Oh tidak! Guri-guri kecilku! Dia hilang!"
+
+Barnabas menunjuk ke arah lubang ventilasi yang kini terlihat jelas karena karpetnya sedikit tergeser oleh kekacauan. "Saya rasa... saya rasa saya tahu di mana dia."
+
+## Operasi Penyelamatan Oktapodi
+
+Mengumpulkan tim penyelamat darurat dari kumpulan cosplayer yang panik bukanlah tugas yang mudah. Namun, Barnabas, dengan wibawa seorang pustakawan yang terbiasa menghadapi remaja berisik, berhasil merekrut beberapa sukarelawan. Ada cosplayer 'Kepiting Pertapa Raksasa' (yang cangkang kardusnya ternyata cukup kuat untuk dijadikan alat ungkit) dan cosplayer 'Ganggang Laut Berjenggot' (yang jenggot palsunya dari benang wol ternyata sangat berguna untuk membersihkan debu di sekitar panel).
+
+Dengan menggunakan denah aneh itu sebagai panduan dan tombak plastik Kapten Ahab Abal-abal sebagai linggis darurat, mereka berhasil membuka panel ventilasi di dekat ruang mesin. Udara pengap dan bau oli samar menyambut mereka. Dengan bantuan senter dari ponsel cosplayer 'Ikan Lentera Futuristik', mereka menelusuri pipa ventilasi yang sempit.
+
+Dan di sana, tersangkut dengan canggung di sebuah katup kecil berwarna perunggu yang tampak tidak signifikan, adalah jepit rambut gurita ungu milik Felicity. Tentakel plastiknya yang mungil entah bagaimana berhasil mengganjal mekanisme katup, mencegahnya menutup dengan benar, dan menyebabkan seluruh sistem tekanan mesin menjadi kacau balau. Penyebab seluruh bencana ini adalah sebuah aksesori rambut seharga lima ribu rupiah.
+
+Dengan hati-hati, menggunakan penjepit bulu mata milik cosplayer 'Bulu Babi Bling-Bling', mereka berhasil mengeluarkan jepit rambut itu. Terdengar bunyi *klik* kecil saat katup itu kembali ke posisinya.
+
+"Coba nyalakan sekarang!" seru Barnabas, merasa seperti detektif hebat yang baru saja memecahkan kasus paling membingungkan dalam sejarah perkapalan.
+
+Cosplayer 'Ikan Buntal Kekar', atas inisiatifnya sendiri, berlari ke ruang mesin dan memberikan tendangan keras ke badan mesin sambil berteriak, "Hiyak!" Ajaibnya (atau mungkin karena katupnya sudah benar), mesin itu terbatuk sekali lagi, lalu menderu hidup dengan suara yang relatif sehat. Lampu-lampu kembali menyala, musik dangdut koplo kembali menggelegar, dan kapal "Kembara Bahagia" kembali melanjutkan perjalanannya yang meragukan.
+
+Tepat pada saat itu, Kapten Sardin muncul dari anjungannya, memegang botol saus sambal yang setengah kosong dengan ekspresi tragis. "Bencana!" ratapnya. "Getaran tadi membuat 'Naga Napas Neraka' saya tumpah! Hari terburuk dalam hidupku!" Dia sama sekali tidak menyadari drama jepit rambut yang baru saja terjadi.
+
+Pesta kostum kembali berlanjut seolah-olah tidak ada interupsi. Para cosplayer kembali bergoyang, Felicity kembali berkedip-kedip (setelah menemukan baterai cadangan), dan Barnabas kembali ke teh kamomilnya, merenungkan betapa tipisnya garis antara peradaban dan kekacauan, dan betapa garis itu terkadang bisa tersandung oleh sebuah jepit rambut gurita. Narator, yang sekarang berwujud sebutir debu di sudut ruangan, hanya bisa setuju dalam diam. Dunia memang tempat yang aneh, terutama di atas kapal pesiar bobrok dengan tema kostum kelautan.
+
+---
+**Illustration:** "A bizarre scene on a slightly dilapidated cruise ship deck under dim emergency lighting. A man dressed as a 'Underwater Librarian' with waterproof bookshelves strapped to his victorian diving suit is peering into an open floor vent, aided by a woman in a flashing 'Electric Jellyfish' costume made of clear plastic and christmas lights. Around them, other oddly costumed passengers (a giant hermit crab man using his cardboard shell as leverage, a 'Glamorous Prawn' looking horrified, a 'Cybernetic Squid' DJ frozen mid-pose) watch in confusion. The focal point is a tiny, purple octopus hair clip visible inside the vent. Style: Absurdist cartoon, highly detailed, slightly chaotic energy, reminiscent of Terry Gilliam's animations."

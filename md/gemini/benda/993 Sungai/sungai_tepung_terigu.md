@@ -1,0 +1,56 @@
+# Misteri Adonan di Aliran Progo Miring
+
+Anda tahu, bekerja di Departemen Urusan Hal-Hal Aneh Tapi Tidak Terlalu Penting (DUHATTP) memiliki keunikannya sendiri. Kebanyakan orang membayangkan kami berurusan dengan portal antar dimensi atau invasi alien berskala kecil yang menyamar sebagai penjual panci keliling. Kenyataannya jauh lebih… membosankan. Tugas utama kami adalah mengisi formulir, mengklasifikasikan fenomena yang mungkin aneh tapi jelas tidak mengancam peradaban, dan memastikan persediaan kopi di pantry tidak pernah kurang dari tingkat “cukup untuk mencegah pemberontakan skala kecil”. Nama saya Kliwon Saptajaya, Staf Pelaksana Sub-Bagian Sungai Tak Lazim, dan hidup saya sebagian besar dihabiskan untuk memikirkan cara terbaik mengarsipkan laporan tentang bebek yang berenang mundur atau warna air sungai yang berubah menjadi ungu lavender selama tiga belas menit tepat saat gerhana bulan sebagian.
+
+Sampai suatu Selasa pagi yang cerah dan penuh potensi medioker, sebuah laporan masuk. Bukan sekadar perubahan warna atau perilaku fauna akuatik yang eksentrik. Laporan ini, yang ditulis dengan tulisan tangan gemetar di atas kertas nota warung makan, berbicara tentang Sungai Progo Miring. Sungai ini, yang biasanya terkenal karena alirannya yang sedikit miring ke kiri (sebuah fakta geografis yang terus-menerus diperdebatkan oleh para ahli hidrologi lokal dan tukang ojek pangkalan), dilaporkan tidak lagi mengalirkan air. Melainkan, sesuatu yang jauh lebih… kental.
+
+## Investigasi di Tepian Lengket
+
+“Kental bagaimana?” tanya Bapak Purnomo Gendeng, Kepala Sub-Bagian saya, sambil meniup kepulan asap dari cangkir kopinya yang tampak lebih pekat dari oli bekas. Matanya menyipit, bukan karena intensitas berpikir, tapi lebih karena kombinasi kafein dosis tinggi dan ketidaksukaannya pada laporan yang tidak diketik rapi menggunakan font Arial ukuran 11.
+
+“Laporannya tidak spesifik, Pak,” jawab saya, mencoba terdengar kompeten meski hanya bermodalkan secarik kertas lecek. “Hanya tertulis ‘kental seperti… adonan gagal?’ dengan tanda tanya di akhir.”
+
+Bapak Purnomo mendengus. “Adonan gagal? Jenis apa? Roti? Donat? Bakpao? Ini penting, Kliwon! Bagaimana kita bisa mengklasifikasikannya di Formulir LKA 7B-revisi-3 jika kita tidak tahu jenis kegagalannya? Bisa masuk kategori ‘Fenomena Alam Terkontaminasi Produk Pangan’ atau ‘Intervensi Kuliner Tak Dikenal’.”
+
+Saya mengangguk, mencatat instruksi vital tersebut di buku catatan saya, di halaman yang sama dengan daftar belanjaan dan pengingat untuk membeli obat nyamuk. “Saya akan segera ke lokasi untuk verifikasi dan pengambilan sampel sesuai prosedur, Pak.”
+
+“Bagus. Gunakan gayung standar kantor. Jangan yang warna hijau, itu khusus untuk divisi Tanaman Merambat Aneh. Bawa Formulir LKA 7B-revisi-3, salinan rangkap empat.”
+
+Maka, dengan berbekal gayung oranye standar kantor, setumpuk formulir, dan antusiasme yang dipaksakan, saya menuju Sungai Progo Miring. Pemandangan yang menyambut saya memang… kental. Sungai itu tidak lagi menyerupai sungai. Ia lebih mirip parit raksasa yang diisi dengan adonan roti setengah jadi yang mengembang perlahan, mengeluarkan gelembung-gelembung udara dengan bunyi *plop* yang menyedihkan. Warnanya putih pucat, dengan beberapa gumpalan kekuningan, dan aroma ragi yang samar namun menusuk hidung menguar di udara lembap. Beberapa burung camar tampak kebingungan, mencoba mematuk permukaan yang lengket itu sebelum terbang menjauh dengan ekspresi jijik di wajah mereka (atau setidaknya, begitulah saya menginterpretasikan gerakan kepala mereka yang cepat).
+
+Di tepi sungai, kerumunan kecil telah terbentuk. Ada Ibu Lasmi Rotiwijaya, pemilik toko kue “Manis Menggigit” yang legendaris di kampung sebelah. Wajahnya pucat pasi, tangannya terkepal. Di sebelahnya, Joko Pelor, seorang pemancing lokal yang terkenal dengan ceritanya yang lebih besar dari ikan tangkapannya, sedang gestikulasi heboh.
+
+“Ini pasti ulah si Jamilah Donat! Dia iri dengan resep Rahasia Roti Sobek saya!” seru Ibu Lasmi, menunjuk-nunjuk ke arah sungai seolah adonan itu adalah bukti kejahatan. “Dia pakai ilmu hitam patiseri, saya yakin! Mencemari sungai dengan adonan gagal untuk menjatuhkan reputasi saya!”
+
+Joko Pelor menimpali, matanya melotot. “Bukan, Bu Lasmi! Saya lihat sendiri! Ada ikan gabus sebesar paha kerbau melompat keluar dari adonan itu! Kulitnya… kulitnya berlumur adonan! Dan matanya merah menyala! Mungkin itu penjaga sungai yang marah karena resep rahasia Ibu Lasmi terlalu enak!”
+
+Saya mendesah dalam hati. Ilmu hitam patiseri dan ikan gabus beradonan. Ini akan menjadi laporan yang menarik untuk diklasifikasikan. Saya mendekati tepian sungai yang lengket, gayung oranye di tangan, siap menjalankan prosedur pengambilan sampel. Mencelupkan gayung ke dalam massa kental itu terasa seperti mencoba menyendok puding yang belum sepenuhnya set. Adonan itu lengket dan berat. Saat saya mencoba menarik gayung kembali, kaki saya terpeleset sedikit di lumpur tepi sungai. Selama sepersekian detik yang terasa seperti keabadian, saya membayangkan diri saya terjebak dalam sungai adonan, menjadi berita utama lokal dengan judul “PNS Tenggelam dalam Misteri Adonan Ragi”. Untungnya, saya berhasil menjaga keseimbangan, meskipun sepatu pantofel saya kini berlumur zat misterius itu.
+
+## Birokrasi dan Teori-Teori Liar
+
+Kembali di kantor, saya menyajikan sampel adonan dalam kantong plastik klip standar (yang ironisnya, biasa digunakan untuk menyimpan roti) kepada Bapak Purnomo. Beliau mengamatinya dengan kening berkerut, bukan pada adonannya, tapi pada Formulir LKA 7B-revisi-3 yang saya serahkan.
+
+“Kliwon,” katanya dengan nada datar yang mematikan semangat. “Kolom ‘Konsistensi Fenomena’ kamu isi ‘Agak Lengket’. Ini terlalu ambigu. Gunakan skala Likert 1 sampai 5 yang sudah disetujui di Rapat Koordinasi Triwulanan. Dan di bagian ‘Potensi Ancaman’, kamu menulis ‘Mungkin bisa bikin roti kalau ditambah gula’. Ini tidak profesional! Harusnya ditulis ‘Potensi pemanfaatan sumber daya tak terduga, memerlukan kajian lebih lanjut oleh tim ahli multidisiplin’.”
+
+Saya menahan keinginan untuk membenturkan kepala ke meja. “Baik, Pak. Akan saya revisi. Jadi, bagaimana tindak lanjutnya?”
+
+“Kita bentuk Tim Investigasi Lanjutan,” putus Bapak Purnomo. “Libatkan ahli hidrologi, ahli kimia pangan, mungkin seorang budayawan untuk mengkaji aspek mistis ikan gabus beradonan itu. Tapi yang paling penting, Kliwon, pastikan semua anggota tim mengisi Formulir Pernyataan Konflik Kepentingan Model C-Biru.”
+
+Sementara tim ahli multidisiplin (yang entah kapan akan terbentuk) masih dalam tahap pengisian formulir, teori-teori liar terus berkembang di sekitar Sungai Progo Miring. Ada yang bilang itu limbah pabrik tepung ilegal yang beroperasi di malam hari. Ada yang berspekulasi tentang eksperimen pemerintah yang gagal. Bahkan ada desas-desus tentang sekelompok turis antar galaksi yang sedang piknik dan tidak sengaja menumpahkan bekal roti lapis raksasa mereka ke sungai. Saya, sebagai narator yang bertanggung jawab (setidaknya dalam laporan resmi), mencatat semua teori ini dengan saksama, memberikan bobot yang sama pada ilmu hitam patiseri dan kecerobohan alien. Mungkin, sejujurnya, saya sedikit menikmati kekacauan ini. Ini jauh lebih menarik daripada bebek berenang mundur.
+
+## Kebenaran yang Kurang Spektakuler
+
+Hari-hari berlalu. Adonan di sungai mulai sedikit mengeras di beberapa bagian, membentuk kerak aneh yang menyerupai meringue gagal. Tim Investigasi Lanjutan masih sibuk memperdebatkan warna map yang paling sesuai untuk laporan awal mereka. Ibu Lasmi mulai menjual produk baru: "Kerupuk Adonan Sungai Progo Miring Asli", yang rasanya, menurut beberapa pelanggan pemberani, seperti "karton basah dengan sedikit rasa ragi". Joko Pelor bersumpah dia melihat belut listrik mencoba menyetrum gumpalan adonan.
+
+Lalu, suatu sore, saat saya sedang melamun tentang kemungkinan mengajukan cuti untuk “stres akibat fenomena adonan”, sebuah informasi tidak sengaja sampai ke telinga saya. Bukan dari sumber resmi, tentu saja. Tapi dari obrolan warung kopi antara sopir truk pengangkut barang. Ceritanya tentang seorang rekan mereka, sebut saja namanya Slamet (bukan nama sebenarnya, demi melindungi sumber saya yang gemar makan gorengan), yang membawa muatan *premix* adonan donat super-ekspansif untuk perusahaan "Donat Kilat Bahagia".
+
+Rupanya, beberapa hari sebelum fenomena adonan dimulai, truk Slamet mengalami masalah rem kecil di jalanan menanjak dekat hulu Sungai Progo Miring. Muatan sedikit tumpah. Panik karena takut dimarahi bosnya yang terkenal galak (dan memiliki koleksi kumis yang mengintimidasi), Slamet memutuskan untuk "membersihkan" tumpahan itu dengan cara paling efisien yang bisa dipikirkannya: mendorong sisa beberapa karung premix ke jurang yang menuju langsung ke sungai. Dia tidak tahu, atau mungkin tidak peduli, bahwa premix donat super-ekspansif itu akan bereaksi dengan volume air sungai yang besar, mengembang berkali-kali lipat, dan menciptakan bencana kuliner skala hidrologis.
+
+Saya terdiam. Jadi, tidak ada ilmu hitam patiseri? Tidak ada ikan gabus mutan? Tidak ada alien piknik? Hanya kecelakaan truk bodoh dan keputusan buruk seorang sopir yang panik? Kebenaran seringkali jauh lebih membosankan daripada fiksi yang kita ciptakan di kepala kita, bukan?
+
+Haruskah saya melaporkan ini? Tentu saja. Ini akan menjelaskan segalanya. Tapi kemudian saya membayangkan tumpukan formulir baru yang harus diisi. Laporan Insiden Transportasi, Formulir Analisis Dampak Lingkungan Akibat Produk Pangan Komersial, mungkin bahkan Formulir Investigasi Motivasi Sopir Truk Panik. Bapak Purnomo akan mengomel tentang klasifikasi premix donat. Tim ahli multidisiplin mungkin akan bubar karena subjek penelitian mereka ternyata tidak se-mistis yang dibayangkan.
+
+Mungkin… mungkin lebih baik membiarkan misteri ini tetap hidup sedikit lebih lama? Biarkan Ibu Lasmi menyalahkan Jamilah Donat. Biarkan Joko Pelor bercerita tentang ikan gabusnya. Biarkan DUHATTP terus mempelajari “Fenomena Alam Terkontaminasi Produk Pangan”. Bukankah itu lebih… menarik? Saya menyimpan informasi tentang truk Slamet itu untuk diri saya sendiri, setidaknya untuk sementara. Laporan saya akan tetap fokus pada analisis konsistensi adonan menggunakan skala Likert dan potensi ancaman yang memerlukan kajian lebih lanjut. Pekerjaan saya mungkin aneh, tapi setidaknya tidak pernah membosankan jika Anda tahu cara memandang (atau melaporkannya). Sungai Progo Miring perlahan akan kembali normal, adonan itu akan terbawa arus atau mengeras menjadi fosil roti modern, tapi legenda tentangnya akan tetap hidup. Dan formulir-formulir akan terus terisi.
+
+---
+**Illustration:** "A clumsy, awkwardly dressed Indonesian civil servant (Kliwon Saptajaya) wearing ill-fitting safari-style uniform and shiny dress shoes, teetering precariously on the muddy bank of a river completely filled with thick, lumpy, pale dough instead of water. He's trying to scoop the dough with a bright orange plastic office ladle, looking panicked. Confused seagulls are attempting to peck at the dough nearby. In the background, a fisherman (Joko Pelor) is wildly gesturing towards an imaginary giant catfish covered in dough. The scene is absurd and slightly chaotic, bright daylight, humorous cartoonish style."

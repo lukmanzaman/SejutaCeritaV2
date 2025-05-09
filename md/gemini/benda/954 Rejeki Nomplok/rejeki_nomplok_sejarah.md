@@ -1,0 +1,113 @@
+# Debu Minggat dan Takdir Sebuah Bangsa
+
+## Warisan yang Lengket
+
+Gondo Pangaribuan bukanlah tipe pria yang Anda bayangkan mewarisi sebuah misteri sejarah. Profesinya—kalau bisa disebut begitu—adalah "Spesialis Manajemen Kekacauan Domestik Tingkat Lanjut," yang dalam bahasa manusia normal berarti dia menghabiskan sebagian besar waktunya mencoba mencari tahu remote TV yang hilang di antara bantalan sofa atau bernegosiasi dengan kucingnya, Si Meong Berbulu Agak Kusut, mengenai hak teritorial atas kursi terbaik di depan jendela. Namun, takdir, dalam kemurahannya yang seringkali membingungkan, memutuskan untuk melemparkan sesuatu yang lebih besar dari sekadar remah keripik kentang ke pangkuannya. Sesuatu dari loteng Tante Genit.
+
+Tante Genit, yang nama aslinya adalah Esmeralda Puspita Kencana Ningrum tapi lebih dikenal karena koleksi topi berbulu angsanya yang spektakuler dan kebiasaannya menyapa tukang pos dengan serenade opera yang sumbang, telah mangkat dengan gaya yang sama eksentriknya seperti hidupnya: tersandung kabel pengisi daya robot penyedot debu model terbarunya saat sedang mencoba melakukan tarian salsa dengan patung flamingo taman. Warisannya kepada Gondo tidak banyak: setumpuk majalah gosip tahun 70-an, koleksi perangko bergambar sayuran yang tidak populer, dan sebuah rumah tua reyot yang atapnya lebih mirip saringan teh raksasa daripada pelindung dari hujan. Oh, dan lotengnya.
+
+Loteng Tante Genit bukanlah loteng biasa. Itu adalah semesta paralel tempat barang-barang terlupakan berkumpul untuk bertukar cerita debu dan menunggu kiamat rayap. Membersihkannya adalah tugas yang setara dengan mengurai benang kusut seukuran paus biru. Gondo, didorong oleh kombinasi rasa kewajiban, kebosanan akut, dan desas-desus samar tentang Tante Genit yang pernah menyebut "harta karun keluarga" di antara lagu opera sumbangnya, memutuskan untuk menghadapi labirin berdebu itu. Senjatanya? Sebuah sapu ijuk yang sudah mengalami masa jaya di era dinosaurus, masker penutup hidung bergambar panda murung, dan sebotol besar cairan pembersih super ampuh merek "Debu Minggat 3000: Sekali Semprot, Debu Tobat!"—sebuah produk yang reputasinya lebih didasarkan pada klaim iklannya yang bombastis ("Mampu mengangkat debu, kenangan mantan, dan harapan palsu!") daripada bukti ilmiah, dan terkenal karena meninggalkan residu lengket yang misterius.
+
+Setelah berjam-jam bertarung melawan jaring laba-laba yang ukurannya bisa menjerat seekor kuda nil kecil dan tumpukan koran tua yang memberitakan pendaratan manusia di bulan (yang ternyata hanya iklan biskuit), Gondo menemukan sebuah peti kayu besar yang terkunci rapat. Peti itu dihiasi ukiran aneh yang tampak seperti persilangan antara pola batik, simbol alien, dan instruksi perakitan perabot Swedia yang rumit. Dengan sedikit paksaan (dan banyak gerutuan), kunci peti itu akhirnya menyerah. Isinya bukanlah emas batangan atau permata berkilauan. Bukan pula surat wasiat rahasia yang mengungkapkan bahwa Tante Genit sebenarnya adalah agen mata-mata internasional.
+
+Isinya adalah… satu set sendok dan garpu.
+
+Bukan sendok garpu perak biasa, tentu saja. Gagangnya terbuat dari bahan yang tampak seperti tulang yang dipoles halus, mungkin dari hewan yang sudah lama memutuskan bahwa eksistensi di planet ini terlalu merepotkan. Bagian logamnya berkilauan dengan cara yang aneh, bukan seperti perak atau emas, melainkan seperti cahaya bintang yang terjebak dalam logam cair lalu dibekukan. Di ujung gagang garpu, terukir simbol kecil yang samar, hampir tak terlihat, tampak seperti... cilok? Atau mungkin komet? Gondo tidak yakin. Di samping alat makan itu, tergeletak sebuah buku catatan kecil bersampul kulit yang sudah lapuk, diikat dengan seutas tali rapuh.
+
+Gondo, dengan hati berdebar antara kecewa dan penasaran, membuka buku catatan itu. Halamannya dipenuhi tulisan tangan kuno yang meliuk-liuk indah, ditulis dengan tinta berwarna cokelat kemerahan yang aneh. Bahasa yang digunakan tidak dikenali Gondo, tapi ada beberapa gambar ilustrasi: diagram tata cara makan yang rumit, peta wilayah yang tidak ada di atlas modern, dan gambar orang-orang mengenakan pakaian aneh sambil memegang sendok dan garpu serupa. Satu halaman penuh didedikasikan untuk gambar detail ukiran di gagang garpu, dengan catatan pinggir yang tampak seperti resep masakan. Kata yang berulang kali muncul dalam beberapa variasi ejaan adalah: "Cilok."
+
+"Rejeki nomplok?" gumam Gondo pada seekor cecak yang kebetulan melintas di dinding. Cecak itu hanya berkedip, mungkin sama bingungnya. Ini jelas bukan harta karun yang dia bayangkan. Tapi... ini *aneh*. Dan dalam pengalaman Gondo, hal-hal aneh seringkali, entah bagaimana, bernilai sesuatu. Atau setidaknya, cukup aneh untuk dipamerkan ke Pak Bejo, tetangganya yang ahli teori konspirasi.
+
+Sebelum menutup peti, Gondo, dalam semangat pembersihan menyeluruh, menyemprotkan sedikit Debu Minggat 3000 ke permukaan sendok dan garpu itu, mengelapnya dengan kain lap yang sudah menyerap debu satu abad. Residu lengket khas pembersih itu samar-samar melapisi permukaan logam berkilauan dan ukiran tulang. Sebuah tindakan kecil yang, tanpa disadarinya, baru saja menaburkan bumbu takdir ke dalam sup sejarah yang sudah cukup aneh ini.
+
+## Birokrasi dan Capung Purba
+
+Museum Nasional Kebendaan Aneh dan Kuriositas Historis (MNKAKH) bukanlah tempat yang mudah ditemukan. Tersembunyi di ujung jalan buntu yang bahkan tidak terdeteksi oleh aplikasi peta paling canggih, gedungnya tampak seperti perpaduan antara kuil Aztec yang menyerah pada modernitas dan pabrik biskuit yang ditinggalkan. Misinya, menurut plakat perunggu kusam di dekat pintu masuk yang dijaga oleh patung perunggu berbentuk tapir mengenakan kacamata baca, adalah "Melestarikan Artefak yang Membuat Sejarawan Arus Utama Sakit Kepala."
+
+Di sinilah Gondo membawa temuannya, berharap mendapat pencerahan, atau setidaknya penilaian harga yang bisa membiayai perbaikan atap rumahnya. Dia disambut oleh Dr. Artemisia Wulandari, Kepala Kurator Departemen Peradaban Hipotetis dan Kerajaan Fiktif. Dr. Artemisia adalah wanita bertubuh kecil dengan kacamata setebal dasar botol soda dan ekspresi wajah yang menunjukkan bahwa dia baru saja mendengar lelucon paling tidak lucu di alam semesta, dan itu terjadi sekitar sepuluh tahun yang lalu. Antusiasmenya terhadap pekerjaan tampak bersaing ketat dengan antusiasme batu nisan.
+
+"Jadi, Tuan... Pangsitribuan?" tanya Dr. Artemisia, membolak-balik formulir penyerahan artefak Gondo dengan ujung jari seolah takut tertular penyakit langka.
+"Pangaribuan, Bu Doktor. Gondo Pangaribuan," koreksi Gondo sopan. "Saya menemukan ini di loteng mendiang tante saya."
+Dr. Artemisia mengangkat sendok dan garpu itu dengan pinset panjang, menelitinya di bawah lampu meja yang cahayanya lebih redup dari harapan Gondo untuk cepat kaya. "Tulang... komposisi tak dikenal. Logam... campuran iridium-osmium dengan jejak... *unicornium*? Catatan laboratorium sementara, tentu saja," gumamnya lebih pada dirinya sendiri. Matanya menyipit di balik kacamata tebal saat melihat ukiran di gagang garpu. "Dan ini... simbol Cilok?"
+"Saya juga berpikir begitu!" seru Gondo, merasa mendapat validasi. "Di buku catatannya juga disebut-sebut."
+Dr. Artemisia meletakkan alat makan itu dengan hati-hati dan membuka buku catatan dengan sarung tangan katun putih. Dia mengendus halamannya. "Hmm... aroma khas empedu *Meganeura volans*, capung raksasa Zaman Karbon. Tinta yang sangat tidak praktis. Sulit untuk penanggalan karbon."
+
+Gondo mengerjap. "Empedu capung... purba?"
+"Tentu saja," jawab Dr. Artemisia datar, seolah menjelaskan bahwa langit berwarna biru. "Standar untuk dokumen seremonial Kerajaan Cilok Terbang. Setidaknya, menurut legenda yang paling absurd."
+"Jadi... Kerajaan Cilok Terbang itu nyata?" tanya Gondo, harapannya membuncah.
+Dr. Artemisia mendengus pelan, suara yang mirip udara keluar dari balon yang sangat tua. "Tuan Pangaribuan, Kerajaan Cilok Terbang adalah bahan tertawaan di konferensi arkeologi internasional. Kisah tentang peradaban maju yang membangun istana dari adonan aci dan menggunakan elang raksasa sebagai transportasi umum? Itu dianggap sebagai dongeng pengantar tidur yang diciptakan oleh sejarawan amatir yang terlalu banyak mengonsumsi gula aren. Tidak ada bukti fisik yang kredibel. Sampai..." Matanya kembali tertuju pada sendok dan garpu itu. "...mungkin sekarang."
+
+Selama beberapa minggu berikutnya, Gondo bolak-balik ke MNKAKH, terjebak dalam labirin birokrasi museum yang lebih rumit dari ukiran di peti Tante Genit. Dr. Artemisia dan timnya melakukan serangkaian tes pada artefak tersebut. Hasilnya semakin aneh. Logamnya memang memiliki komposisi anomali yang tidak sesuai dengan deposit meteorit yang diketahui. Tulangnya berasal dari mamalia herbivora kecil yang tidak teridentifikasi, mungkin sejenis kelinci bergigi pedang. Penanggalan karbon pada buku catatan memberikan hasil yang tidak konsisten, berkisar antara 300 tahun hingga 300 juta tahun yang lalu, sebuah rentang waktu yang membuat para ilmuwan di laboratorium saling pandang dengan cemas.
+
+"Masalahnya ada pada kontaminasi residu organik modern," jelas Dr. Artemisia pada suatu sore, sambil menunjuk grafik spektrum massa yang tampak seperti karya seni abstrak yang gagal. "Ada jejak... polimer sintetis kompleks dan sesuatu yang kami identifikasi sebagai... ekstrak bunga lavender artifisial?"
+Gondo merasa jantungnya mencelos. "Lavender? Tapi..." Dia teringat semprotan terakhirnya di loteng. "Mungkinkah itu dari... pembersih debu?"
+Dr. Artemisia menatapnya tajam. "Pembersih debu apa yang Anda gunakan, Tuan Pangaribuan?"
+"Eh... Debu Minggat 3000. Yang botol ungu," jawab Gondo gugup.
+Dr. Artemisia menghela napas panjang, kali ini bunyinya seperti ban kempes perlahan. "Ah, Debu Minggat 3000. Produk terkenal karena kemampuannya mengacaukan analisis spektrometri massa tingkat lanjut. Residu lengketnya itu mimpi buruk forensik. Ini menjelaskan anomali penanggalan. Tapi tidak menjelaskan logam *unicornium* atau tulang kelinci bergigi pedang."
+
+Fokus museum dan Gondo tertuju pada pembuktian keaslian sejarah dan potensi nilai artefak itu. Mereka terjebak dalam perdebatan tentang validitas Kerajaan Cilok Terbang, mencoba menerjemahkan buku catatan berisi resep dan ritual makan malam kenegaraan yang semakin lama semakin absurd (salah satu bab menjelaskan etiket yang benar untuk meminta tambahan sambal kacang kepada raja). Nilai finansial potensial terus disebut-sebut, meskipun belum ada angka pasti. Ini adalah umpan yang menggiurkan, mengalihkan perhatian dari pertanyaan yang lebih mendasar: *mengapa* Tante Genit menyimpan benda seaneh ini? Dan apa sebenarnya makna ukiran kecil di gagang garpu itu?
+
+## Perkumpulan Pelestari dan Tawaran Menggiurkan
+
+Berita tentang penemuan "Alat Makan Cilok Purba" entah bagaimana bocor ke publik, kemungkinan besar melalui memo internal museum yang tidak sengaja terkirim ke milis pecinta kuliner ekstrem. Reaksi publik terbagi antara skeptisisme geli dan antusiasme fanatik. Kolom surat kabar dipenuhi opini, mulai dari sejarawan ternama yang menyebutnya "hoax paling tidak kreatif abad ini" hingga blogger makanan yang berspekulasi tentang rasa asli Cilok Kerajaan.
+
+Situasi Gondo menjadi lebih rumit ketika dia mulai menerima kunjungan tak terduga. Yang pertama adalah delegasi dari "Perkumpulan Pelestari Resep Cilok Otentik Warisan Leluhur Nusantara" (PPRCOWLN), sebuah organisasi yang keberadaannya sama meragukannya dengan Kerajaan Cilok Terbang itu sendiri. Mereka datang berbondong-bondong ke rumah Gondo, mengenakan jubah berwarna saus kacang dan topi berbentuk cilok, menuntut agar Gondo menyerahkan buku catatan itu demi "kelestarian warisan kuliner bangsa."
+
+"Resep itu milik rakyat!" seru pemimpin delegasi, seorang pria gempal dengan kumis melintang yang tampaknya dipelihara khusus untuk menampung sisa bumbu kacang. "Anda tidak berhak menyimpannya sendiri! Bayangkan potensi wisata kuliner! Kita bisa membangun taman hiburan bertema Cilok!"
+Gondo, yang masih berjuang memahami konsep logam *unicornium*, hanya bisa tergagap mencoba menjelaskan bahwa buku itu masih dalam analisis di museum. Negosiasi berakhir dengan PPRCOWLN berjanji akan melakukan "aksi damai" (yang terdengar mencurigakan seperti mengepung rumah Gondo sambil membawa spanduk dan panci besar) jika buku resep itu tidak segera "dikembalikan kepada pemiliknya yang sah," yaitu mereka.
+
+Di tengah kekacauan itu, muncul tawaran dari Tuan Grimbald Pustoko, seorang kolektor barang antik eksentrik yang reputasinya dibangun di atas perolehan artefak langka dengan cara-cara yang seringkali melibatkan pengacara mahal dan klausul kerahasiaan yang sangat ketat. Tuan Grimbald, seorang pria kurus tinggi dengan senyum permanen yang tampak dipasang dengan baut, menemui Gondo di sebuah kafe remang-remang yang menyajikan kopi dengan harga selangit.
+
+"Tuan Pangaribuan," ujar Tuan Grimbald dengan suara berdesis lembut, matanya berkilauan di balik kacamata berlensa bulat. "Saya dengar Anda memiliki sesuatu yang... menarik. Sesuatu yang sangat saya inginkan untuk koleksi pribadi saya."
+Dia menyebutkan angka yang membuat Gondo hampir tersedak kopinya yang terlalu pahit. Jumlah itu cukup untuk membeli atap baru, rumah baru, bahkan mungkin pulau kecil di Karibia yang belum terjamah pajak properti.
+"Tentu saja," lanjut Tuan Grimbald, senyumnya melebar sedikit, "ada satu syarat kecil. Saya tidak tertarik pada nilai sejarahnya, terus terang saja. Saya hanya butuh alat makannya. Terutama garpunya. Ada... proyek pribadi yang sedang saya kerjakan."
+"Proyek apa?" tanya Gondo curiga.
+"Oh, hal kecil," jawab Tuan Grimbald samar. "Berkaitan dengan... gastronomi interdimensional. Anda tidak perlu khawatir tentang detailnya. Yang penting, angka di cek ini nyata."
+
+Gondo bimbang. Di satu sisi, uang itu akan menyelesaikan semua masalah finansialnya. Di sisi lain, ada sesuatu yang sangat aneh tentang Tuan Grimbald dan obsesinya pada garpu itu. Ditambah lagi, ancaman dari PPRCOWLN masih membayangi. Dan Dr. Artemisia masih bersikeras bahwa artefak itu terlalu penting untuk dijual ke kolektor pribadi, meskipun dia sendiri belum yakin penting untuk apa. Nilai sejarah? Resep cilok legendaris? Atau sesuatu yang lain sama sekali?
+
+## Terungkapnya Makna Ukiran dan Residu Lengket
+
+Kebenaran, seperti sering terjadi dalam kasus-kasus yang melibatkan empedu capung purba dan pembersih debu super lengket, datang dari arah yang sama sekali tidak terduga. Dr. Artemisia, frustrasi dengan hasil tes yang tidak konsisten, memutuskan untuk memeriksa ulang artefak itu sendiri, kali ini dengan mikroskop elektron terbaru milik museum yang biasanya hanya digunakan untuk memeriksa serat pada jubah firaun atau menghitung jumlah atom dalam sebutir pasir dari pantai legendaris Atlantis.
+
+Dia sedang memeriksa ukiran kecil di gagang garpu ketika sesuatu yang aneh terjadi. Di bawah pembesaran ekstrem, ukiran itu tampak bukan sekadar simbol cilok atau komet. Itu adalah pola geometris yang sangat kompleks, serangkaian garis dan titik mikroskopis yang tertata dengan presisi luar biasa. Dan di antara lekukan pola itu, terperangkap dalam lapisan tipis residu Debu Minggat 3000 yang hampir tak terlihat, ada partikel-partikel debu halus.
+
+"Aneh," gumam Dr. Artemisia. "Residu Debu Minggat seharusnya sudah dibersihkan. Tapi ini... partikel ini bukan debu biasa."
+Dia mengambil sampel mikro dari residu lengket itu dan memasukkannya ke dalam spektrometer massa cadangan museum (yang utama masih "terkontaminasi" oleh aroma lavender artifisial). Hasilnya membuat alisnya terangkat hingga hampir menyentuh garis rambutnya. Partikel-partikel itu bukanlah debu loteng biasa. Komposisinya cocok dengan... tanah dari wilayah geografis yang sangat spesifik dan terpencil di pegunungan Andes. Wilayah yang menurut legenda setempat adalah lokasi "Gerbang Menuju Tanah Para Dewa Cilok."
+
+Tiba-tiba, semua kepingan puzzle yang aneh itu mulai menyatu dalam benak Dr. Artemisia. Ukiran di garpu itu bukan sekadar hiasan atau simbol kuliner. Itu adalah kunci. Peta mikro. Dan residu lengket dari Debu Minggat 3000, secara tidak sengaja, telah "mengaktifkan" peta itu dengan menangkap partikel-partikel dari lokasi tujuan yang entah bagaimana caranya terbawa angin melintasi benua dan mengendap di loteng Tante Genit selama bertahun-tahun.
+
+"Kerajaan Cilok Terbang..." bisik Dr. Artemisia, matanya terbelalak di balik kacamata. "Itu bukan kerajaan *di* Bumi... Itu adalah... *tujuan*."
+
+Dia segera menghubungi Gondo, suaranya dipenuhi campuran antara kepanikan ilmiah dan kegembiraan penemuan. "Tuan Pangaribuan! Lupakan nilai sejarah! Lupakan resep cilok! Garpu itu! Jangan berikan pada siapapun, terutama Tuan Grimbald! Ukiran itu adalah... semacam portal! Atau setidaknya, instruksi untuk membukanya! Dan residu pembersih debu Anda... entah bagaimana itu adalah katalisnya!"
+
+Gondo, yang saat itu sedang mencoba menenangkan anggota PPRCOWLN yang mulai menyanyikan mars cilok di depan pagarnya, hampir menjatuhkan teleponnya. Portal? Katalis? Debu Minggat 3000? Ini jauh lebih rumit dari sekadar menjual barang antik.
+
+## Resolusi Rasa Aci
+
+Apa yang terjadi selanjutnya adalah rangkaian peristiwa yang bahkan lebih kacau balau dari sejarah Kerajaan Cilok Terbang itu sendiri. Tuan Grimbald, entah bagaimana mengetahui penemuan Dr. Artemisia (kemungkinan melalui jaringan informan museumnya yang luas atau hanya intuisi kolektor super kaya), muncul di MNKAKH dengan tim pengacara dan dua pria berbadan besar yang tampak bisa membengkokkan sendok logam dengan tatapan mata mereka, menuntut penyerahan garpu "proyek gastronomi interdimensional"-nya.
+
+Pada saat yang sama, PPRCOWLN, mendengar desas-desus tentang "portal cilok," memutuskan untuk meningkatkan aksi mereka dari pengepungan damai menjadi upaya "pembebasan resep leluhur" dengan mencoba mendobrak pintu laboratorium Dr. Artemisia menggunakan gerobak cilok sebagai alat pendobrak.
+
+Di tengah kekacauan itu, Gondo Pangaribuan, pria yang hanya ingin membersihkan loteng dan mungkin memperbaiki atap rumahnya, menemukan dirinya memegang garpu tulang-logam-aneh yang berkilauan samar, terjepit di antara kurator museum yang panik, kolektor obsesif, dan massa pecinta cilok yang fanatik.
+
+Dalam momen kejernihan yang didorong oleh adrenalin (dan mungkin sedikit sisa uap Debu Minggat 3000 yang masih menempel di tangannya), Gondo melihat ukiran di garpu itu lagi. Bukan sebagai peta atau kunci portal, tapi sebagai apa yang mungkin dimaksudkan oleh pembuatnya dari Kerajaan Cilok Terbang (atau dimensi manapun mereka berasal): sebuah instruksi. Resep. Bukan resep cilok biasa, tapi resep untuk... kedamaian? Atau setidaknya, pengalih perhatian.
+
+Dengan gerakan tiba-tiba, Gondo mengangkat garpu itu tinggi-tinggi. "Berhenti!" teriaknya, suaranya bergema aneh di aula museum yang penuh artefak bisu. "Kalian semua mau ini, kan?"
+
+Semua mata tertuju padanya. Tuan Grimbald menyeringai. Pemimpin PPRCOWLN menjilat bibirnya. Dr. Artemisia tampak ingin pingsan.
+
+"Baiklah," lanjut Gondo, mengambil napas dalam-dalam. "Tapi ada syaratnya. Kita selesaikan ini seperti cara Kerajaan Cilok Terbang menyelesaikan masalah mereka. Dengan... diplomasi kuliner!"
+
+Dan begitulah, di aula utama MNKAKH, di bawah tatapan bingung patung tapir berkacamata, diadakanlah lomba masak cilok dadakan terbesar dan teraneh dalam sejarah. Gondo, menggunakan instruksi samar dari buku catatan dan intuisinya (ditambah sedikit bantuan Google Search di ponselnya), mencoba menciptakan kembali Cilok Kerajaan. Dr. Artemisia, dengan ketelitian ilmiahnya, mencoba merekonstruksi resep berdasarkan analisis kimia tinta empedu capung. PPRCOWLN mengeluarkan resep rahasia warisan leluhur mereka. Bahkan Tuan Grimbald, dengan enggan, memerintahkan salah satu pengawalnya untuk mencoba membuat cilok "interdimensional" menggunakan bahan-bahan aneh yang selalu dibawanya dalam tas kerja (termasuk bubuk nebula dan ekstrak antimateri).
+
+Hasilnya? Bencana kuliner total. Cilok Gondo rasanya lumayan tapi teksturnya seperti karet ban. Cilok Dr. Artemisia akurat secara kimia tapi tidak bisa dimakan. Cilok PPRCOWLN terlalu pedas hingga membuat patung tapir tampak berkeringat. Dan cilok Tuan Grimbald... yah, cilok itu mulai melayang pelan ke langit-langit museum sebelum lenyap dengan bunyi 'plop' kecil, meninggalkan aroma ozon dan sedikit kebingungan.
+
+Pada akhirnya, tidak ada pemenang. Garpu dan sendok itu diamankan kembali oleh museum, kini disimpan di brankas khusus berlabel "Artefak Kelas Omega: Berpotensi Membuka Portal atau Menyebabkan Kecanduan Aci." Tuan Grimbald pergi dengan gusar, bergumam tentang mencari portal di tempat lain. PPRCOWLN bubar dengan kecewa, menyalahkan konspirasi global anti-cilok.
+
+Gondo Pangaribuan? Dia tidak mendapatkan uang jutaan atau pengakuan sejarah. Atap rumahnya masih bocor. Tapi entah bagaimana, dia merasa lega. Dia pulang ke rumah, membersihkan sisa-sisa kekacauan di loteng (kali ini menggunakan pembersih merek lain), dan memutuskan bahwa rejeki nomplok terbaik mungkin adalah kehidupan normal yang membosankan, tanpa tulang kelinci bergigi pedang atau ancaman diplomasi kuliner interdimensional.
+
+Namun, kadang-kadang, ketika dia sedang mengaduk adonan untuk membuat cilok biasa di dapurnya (dia jadi sedikit terobsesi setelah kejadian itu), Gondo bersumpah bisa merasakan sedikit sensasi lengket di ujung jarinya, seolah-olah Debu Minggat 3000 dan takdir Kerajaan Cilok Terbang belum sepenuhnya selesai dengannya. Dan di sudut matanya, dia kadang melihat kilatan aneh dari sendok garpu stainless steel biasa miliknya. Mungkin hanya imajinasinya. Atau mungkin juga tidak. Dunia memang tempat yang aneh, terutama jika Anda pernah berurusan dengan warisan Tante Genit.
+
+---
+**Illustration:** "An absurd scene inside a grand museum hall: Gondo Pangaribuan, a bewildered middle-aged man in a slightly dusty shirt, nervously holding a large pot of lumpy grey dough (cilok attempt). Opposite him, Dr. Artemisia, a stern scientist in a lab coat, presents a petri dish with a single, perfectly spherical but chemically inert cilok. Nearby, members of PPRCOWLN in chili-sauce-colored robes look disappointed at their smoking cauldron. In the background, Tuan Grimbald, a tall thin man in a suit, watches angrily as his bodyguard tries to catch a small, glowing cilok floating towards the ceiling near a statue of a tapir wearing reading glasses. Utensils made of bone and strange glowing metal lie discarded on a nearby display case."

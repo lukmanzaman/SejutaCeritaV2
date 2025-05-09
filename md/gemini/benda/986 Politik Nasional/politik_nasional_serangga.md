@@ -1,0 +1,118 @@
+# Mandat Semut Merah Yang Menggugat
+
+## Epidemi Kertas Lipat di Lantai Tujuh
+
+Republik Parafilia, sebuah negara yang peta geografisnya menyerupai noda saus tomat yang tumpah di atas taplak meja yang sangat penting, memiliki reputasi. Bukan reputasi yang baik, tentu saja, tapi reputasi tetaplah reputasi. Negara ini terkenal dengan tiga hal utama: birokrasinya yang begitu rumit hingga para birokratnya sendiri sering tersesat di dalam alur kerja yang mereka ciptakan; kondisi politiknya yang menyerupai pertunjukan sirkus permanen dengan badut-badut yang mengenakan dasi mahal; dan, yang paling baru, kecenderungannya untuk menghasilkan skandal nasional dari hal-hal yang paling sepele.
+
+Di jantung pusaran administratif ini, tepatnya di lantai tujuh Gedung Kementrian Urusan Entah Apa (namanya sering berubah tergantung angin politik), berkantorlah seorang pria bernama Bambang Prakoso Utomo. Kolega-koleganya, dalam momen-momen langka ketika mereka mengingat keberadaannya, memanggilnya BPU. BPU adalah jenis politisi level menengah yang karirnya bergerak maju dengan kecepatan glasier yang sedang mogok kerja. Beberapa orang mengatakan ini karena kejujurannya yang hampir patologis di lingkungan yang menghargai kelicikan di atas segalanya. Yang lain berbisik bahwa dia просто membosankan. Kebenaran, seperti biasa di Parafilia, mungkin sesuatu yang jauh lebih aneh dan melibatkan proporsi teh basi yang tidak seimbang dalam diet hariannya.
+
+Masalah terbaru BPU, yang dimulai sebagai gangguan kecil dan kini mengancam untuk menenggelamkan sisa-sisa ambisinya yang sudah loyo, bukanlah manuver politik licik dari lawannya atau pemotongan anggaran mendadak. Masalahnya adalah serangga. Tepatnya, Kumbang Origami Tiga Warna (Coleoptera papyroplicans var. tricolor), spesies yang begitu langka hingga kebanyakan entomolog menganggapnya mitos urban, seperti politisi yang menepati janji kampanye.
+
+Kumbang-kumbang ini, tidak lebih besar dari klip kertas standar pemerintah, memiliki kebiasaan yang sangat spesifik dan, bagi BPU, sangat mengganggu. Mereka memakan kertas, ya, tetapi tidak sembarang kertas. Mereka hanya tertarik pada formulir pemerintah, memo internal, dan laporan kuartalan yang dicetak di atas kertas HVS 80 gram bersertifikat ISO 9001:2015. Dan mereka tidak hanya memakannya; mereka melipatnya. Menjadi bentuk-bentuk origami yang semakin kompleks: perahu layar, bangau kertas, bahkan sesekali dodekahedron yang secara geometris sempurna, meskipun sedikit compang-camping di bagian sudut.
+
+Awalnya hanya satu atau dua. BPU mengabaikannya, menganggapnya sebagai halusinasi akibat terlalu banyak rapat anggaran. Lalu jumlahnya menjadi selusin. Kemudian seratus. Kini, kantor BPU lebih mirip sanggar seni lipat kertas yang dikelola oleh segerombolan serangga hiperaktif daripada ruang kerja seorang pejabat publik. Tumpukan dokumen penting telah berubah menjadi armada kapal kertas miniatur, siap berlayar di lautan birokrasi yang tak bertepi.
+
+## Formulir F-734-KAPPA dan Dilema Entomologis
+
+Bertekad untuk mengatasi invasi heksapoda ini melalui jalur resmi – karena itulah yang dilakukan orang-orang seperti BPU – ia menghubungi Departemen Pengendalian Hama Perkotaan, atau DPHP. Ini terbukti menjadi sebuah kesalahan strategis yang monumental, setara dengan mencoba memadamkan api unggun dengan bensin berkualitas tinggi.
+
+Setelah menavigasi sistem telepon otomatis yang tampaknya dirancang oleh filsuf pesimis yang sedang mabuk, BPU akhirnya berhasil berbicara dengan seseorang di DPHP. Respons mereka adalah mengirimkan Formulir F-734-KAPPA: Permohonan Intervensi Hama Non-Standar (Sektor Pemerintahan). Formulir itu setebal direktori telepon kota kecil dan ditulis dalam jargon birokrasi yang begitu padat sehingga BPU curiga kamus pun akan menyerah jika mencoba menerjemahkannya.
+
+Di antara persyaratan yang paling menonjol adalah:
+1.  Pengumpulan tiga spesimen Kumbang Origami Tiga Warna hidup, masing-masing diawetkan dalam pose yang berbeda: satu sedang makan, satu sedang melipat, dan satu lagi dalam "pose reflektif" (definisi 'reflektif' diserahkan pada interpretasi pemohon, dengan potensi penolakan jika interpretasinya dianggap "kurang birokratis").
+2.  Surat rekomendasi dari setidaknya tiga entomolog terakreditasi oleh Asosiasi Entomologi Parafilia (AEP), yang mengonfirmasi bahwa serangga tersebut memang merupakan hama dan bukan, misalnya, bentuk seni performatif spontan.
+3.  Bukti kuantitatif, dalam bentuk grafik batang dan diagram lingkaran (warna harus sesuai dengan palet warna korporat DPHP), yang menunjukkan bahwa aktivitas kumbang tersebut secara signifikan mengganggu *produktivitas nasional*, bukan hanya sekadar "ketidaknyamanan estetika minor" di ruang kerja pemohon.
+4.  Analisis dampak lingkungan dari metode pengendalian hama yang diusulkan, dengan mempertimbangkan kemungkinan efek samping pada populasi tungau debu lokal dan moralitas ngengat lemari pakaian di gedung sebelah.
+
+BPU menatap formulir itu dengan tatapan nanar. Mendapatkan tiga kumbang hidup dalam pose berbeda saja sudah mustahil; kumbang-kumbang itu bergerak dengan kecepatan panik dan tampaknya memiliki kemampuan bawaan untuk mendeteksi niat menangkap dari jarak lima meter. Mencari tiga entomolog terakreditasi AEP yang bersedia mengakui keberadaan kumbang mitos ini, apalagi menyebutnya hama, sama saja dengan mencari jarum di tumpukan formulir DPHP yang lain.
+
+Dan di tengah keputusasaan itu, sebuah catatan kaki kecil di halaman 273 menarik perhatiannya. Dicetak dengan huruf yang hampir tak terlihat, tertulis: *"Dalam kasus infestasi oleh Coleoptera papyroplicans var. tricolor yang dikonfirmasi, lihat Protokol Darurat Kumbang Nasional 7-Gamma. Implementasi memerlukan otorisasi level Omega dan formulir tambahan Z-99-ALPHA."* BPU mendengus. Protokol darurat? Otorisasi level Omega? Kedengarannya seperti sesuatu dari novel mata-mata murahan. Ia mengabaikannya, menganggapnya sebagai salah satu dari ribuan detail birokrasi tak berguna yang sengaja disebar DPHP untuk menguji kewarasan pemohon. Tanpa disadarinya, sebuah brosur mengkilap dari perusahaan bernama BioSynthHarmoni, menampilkan gambar kumbang tersenyum ramah, tergeletak di bawah tumpukan origami kapal layar di sudut mejanya, telah ada di sana selama beberapa minggu, asal-usulnya terlupakan.
+
+## Aktivis, Birokrat, dan Petugas Kebersihan Misterius
+
+Situasi BPU semakin rumit dengan munculnya Juwita Lestari. Juwita adalah pendiri dan satu-satunya anggota tetap dari "Front Pembebasan Serangga Parafilia" (FPSP), sebuah organisasi yang berdedikasi untuk melindungi hak-hak semua makhluk berkaki enam, dari semut api yang paling pemarah hingga lalat buah yang paling filosofis. Mendengar tentang "pembantaian" yang direncanakan terhadap Kumbang Origami Tiga Warna yang langka dan artistik, Juwita segera mendirikan tenda protes di depan Gedung Kementrian Urusan Entah Apa.
+
+Dengan megafon bertenaga baterai yang suaranya melengking seperti kucing terjepit pintu, Juwita menyuarakan tuntutannya: penghentian segera segala upaya "genosida kitin", pengakuan Kumbang Origami sebagai warisan budaya tak benda nasional, dan pembangunan suaka margasatwa khusus kumbang di taman atap gedung kementrian. Protesnya menarik perhatian media, yang dengan senang hati meliput kisah "David bersayap enam melawan Goliat birokrasi".
+
+Sementara itu, di kantor DPHP yang pengap dan berbau kamper, Dr. Suroso, kepala departemen, mengamati perkembangan situasi dengan minat yang tersembunyi di balik kacamata tebalnya. Dr. Suroso adalah perwujudan birokrat karir: rambut disisir rapi ke samping menutupi kebotakan, setelan jas yang sedikit lusuh, dan kemampuan luar biasa untuk berbicara selama satu jam tanpa mengatakan apa pun yang substantif. Namun, di balik fasad membosankan itu, tersembunyi gairah rahasia: Dr. Suroso adalah seorang kolektor serangga fanatik, dan spesimen Kumbang Origami Tiga Warna yang sempurna adalah Graal Sucinya yang hilang. Dia melihat situasi BPU bukan sebagai masalah yang harus diselesaikan, tetapi sebagai peluang emas. Dengan sengaja, dia menimbun formulir BPU di bawah tumpukan laporan tentang "Pola Migrasi Kecoa Got Musiman" dan "Dampak Psikologis Nyamuk pada Produktivitas Pekerja Malam".
+
+Di tengah kekacauan ini, secercah harapan (atau mungkin hanya pantulan cahaya dari lantai yang baru dipel) datang dari sumber yang tak terduga: Pakde Jarwo, salah satu petugas kebersihan gedung. Pakde Jarwo adalah pria paruh baya yang pendiam, dengan kumis melintang yang mengesankan dan kebiasaan bersiul lagu-lagu keroncong lawas saat bekerja. Suatu sore, ketika BPU sedang meratapi nasibnya di depan tumpukan formulir F-734-KAPPA yang kini mulai dilipat oleh para kumbang menjadi bentuk angsa yang ironis, Pakde Jarwo berhenti sejenak.
+
+"Masalah kumbang ya, Pak?" tanyanya pelan, sambil menyapu debu imajiner dari sudut ruangan.
+"Lebih dari masalah, Pakde," keluh BPU. "Ini sudah jadi krisis eksis... eh, krisis kantor."
+Pakde Jarwo mengangguk pelan. "Kadang, Pak," katanya, matanya menatap lurus ke depan, "pintu depan itu dijaga ketat. Tapi selalu ada... jalan tikus. Kalau tahu di mana carinya." Dia kemudian melanjutkan menyapu, meninggalkan BPU dengan teka-teki yang lebih membingungkan daripada formulir DPHP. Jalan tikus? Apa maksudnya? Apakah dia menyarankan BPU untuk menyewa pembasmi hama ilegal? Atau ada makna yang lebih dalam?
+
+## Origami Nasional dan Feromon Sintetis
+
+Invasi kumbang di kantor BPU menjadi berita nasional. Stasiun TV mengirim reporter untuk melakukan siaran langsung dari depan pintu kantor BPU yang kini dijaga oleh dua satpam yang tampak bingung, berusaha mencegah kumbang-kumbang itu melipat kartu identitas mereka. Oposisi politik, yang selalu siap memanfaatkan segala jenis kekacauan, menuntut penyelidikan parlemen atas "Inefisiensi Pengelolaan Hama Origami di Lingkungan Pemerintahan". Seorang anggota parlemen bahkan mengusulkan pembentukan Komite Khusus Kumbang Origami (KKKO).
+
+Juwita Lestari, memanfaatkan momentum, menggelar konser amal "Senandung Kitin untuk Kumbang Origami". Acara ini menampilkan band-band indie lokal dengan nama-nama seperti "Antena Bergetar" dan "Metamorfosis Melankolis", menyanyikan lagu-lagu balada tentang keindahan eksoskeleton dan tragedi insektisida. Tiket terjual habis, sebagian besar dibeli oleh pegawai negeri yang bosan dan mencari alasan untuk tidak kembali bekerja setelah makan siang.
+
+Di tengah hiruk-pikuk ini, Dr. Suroso melancarkan manuver berikutnya. Dia secara anonim membocorkan "studi internal DPHP" (yang ditulisnya sendiri tadi pagi) ke media, mengklaim bahwa Kumbang Origami Tiga Warna membawa virus langka yang disebut *Papyrophilia compulsiva*, yang menyebabkan penderitanya memiliki dorongan tak tertahankan untuk melipat kertas apa saja menjadi bentuk-bentuk aneh. Kepanikan ringan melanda ibu kota. Penjualan kertas dan buku origami anjlok, sementara penjualan sarung tangan karet dan masker wajah melonjak.
+
+BPU, semakin putus asa, teringat kata-kata Pakde Jarwo tentang "jalan tikus". Dia juga teringat brosur BioSynthHarmoni yang misterius itu. Dengan energi baru yang lahir dari keputusasaan murni, BPU mulai melakukan investigasi kecil-kecilan. Menggunakan mesin pencari internet pemerintah yang terkenal lambat dan sering salah arah, dia mencoba mencari tahu tentang BioSynthHarmoni. Hasilnya aneh. Perusahaan itu terdaftar di alamat yang ternyata adalah toko binatu tua yang sudah tutup. Tidak ada catatan publik tentang produk atau layanan mereka, kecuali satu paten yang sangat tidak jelas untuk "Senyawa Feromon Sintetis Atraktan Coleoptera Spesifik".
+
+Saat itulah Pakde Jarwo muncul lagi, kali ini saat BPU sedang mencoba meluruskan kembali memo anggaran penting yang telah dilipat menjadi bentuk dinosaurus Tyrannosaurus Rex yang cukup mengesankan. "Truk DPHP sering datang malam-malam, Pak," kata Pakde Jarwo tanpa basa-basi, sambil mengosongkan tempat sampah yang penuh dengan origami gagal. "Bongkar muat di dok belakang. Isinya kotak-kotak kecil tanpa label."
+
+Sebuah ide gila mulai terbentuk di benak BPU. Feromon sintetis? Truk misterius ke DPHP? Dr. Suroso yang terobsesi kumbang? Mungkinkah...
+
+## Dalang Berkacamata Tebal dan Rencana Penangkal Parfum Melati
+
+BPU menggabungkan potongan-potongan puzzle yang absurd itu. Dr. Suroso, sang birokrat tua yang tampak membosankan, ternyata adalah dalang di balik invasi kumbang ini. Dia menggunakan dana operasional DPHP yang disamarkan untuk mendirikan perusahaan cangkang, BioSynthHarmoni, yang memproduksi feromon penarik Kumbang Origami Tiga Warna. Dia kemudian secara diam-diam menyebarkan feromon itu di sekitar kantor BPU, menciptakan "surga kumbang" buatan dengan harapan bisa menangkap spesimen sempurna untuk koleksi pribadinya yang berharga. Kekacauan politik dan media hanyalah asap tebal yang menyembunyikan niat aslinya. Formulir F-734-KAPPA yang mustahil itu adalah taktik pengalih perhatian dan penundaan.
+
+Fokus media pada Juwita Lestari dan manuver oposisi telah menjadi pengalih perhatian yang sempurna, membuat semua orang melihat ke arah yang salah sementara Dr. Suroso menjalankan rencananya di bawah hidung semua orang.
+
+BPU merasa campuran antara ngeri dan, anehnya, sedikit kekaguman pada tingkat kelicikan birokratis yang dibutuhkan untuk melakukan hal seperti itu. Tapi dia juga marah. Karirnya, reputasinya (yang memang tidak banyak), dan kewarasannya hampir hancur oleh obsesi kolektor serangga yang gila. Dia harus bertindak.
+
+Dia mendekati Juwita Lestari. Awalnya, Juwita skeptis. "Manipulasi feromon? Itu tidak etis! Kumbang-kumbang malang itu hanya korban!" serunya, hampir menjatuhkan spanduk bertuliskan "Kitin Juga Punya Hak". Tapi ketika BPU menunjukkan bukti tidak langsung – jadwal pengiriman truk yang cocok dengan peningkatan populasi kumbang, catatan keuangan DPHP yang mencurigakan (diperoleh BPU dengan sedikit bantuan "kebetulan" dari Pakde Jarwo yang tahu kata sandi komputer bagian akuntansi) – Juwita mulai goyah. Ide bahwa kumbang-kumbang kesayangannya dipancing ke dalam jebakan demi kepuasan seorang kolektor membuatnya marah.
+
+Mereka juga melibatkan Pakde Jarwo, yang hanya tersenyum penuh teka-teki dan berkata, "Sudah waktunya lantai ini dibersihkan secara menyeluruh." Ternyata, Pakde Jarwo bukanlah petugas kebersihan biasa. Dia adalah agen dari Inspektorat Jenderal Internal Republik Parafilia (IJIRP), sebuah badan yang begitu rahasia hingga sebagian besar pegawai negeri bahkan tidak tahu itu ada. Dia telah ditugaskan untuk menyelidiki dugaan penyalahgunaan dana di DPHP selama berbulan-bulan, dan kasus kumbang BPU adalah terobosan yang dia tunggu-tunggu.
+
+Bersama-sama, trio yang tidak mungkin ini – politisi yang membosankan, aktivis serangga eksentrik, dan petugas kebersihan mata-mata – menyusun rencana untuk menangkap basah Dr. Suroso. Mereka tahu Dr. Suroso pasti akan mencoba "memanen" koleksi kumbangnya yang berharga. Pakde Jarwo, melalui jaringan informannya (yang terdiri dari petugas kebersihan lain di seluruh gedung pemerintahan), mengetahui bahwa Dr. Suroso berencana datang ke kantor BPU Jumat malam, saat gedung sepi.
+
+Rencananya sederhana, atau setidaknya kedengarannya begitu: biarkan Dr. Suroso masuk, biarkan dia mulai mengumpulkan kumbang-kumbangnya, lalu sergap dia dengan bukti di tangan (dan di jaring kupu-kupu). Pakde Jarwo akan merekam semuanya dengan kamera tersembunyi berbentuk peniti dasi yang merupakan teknologi standar IJIRP. Satu-satunya masalah: bagaimana cara menetralisir feromon dan mengendalikan kumbang-kumbang itu?
+
+"Aku punya ide!" seru Juwita tiba-tiba. Dia merogoh tas selempangnya yang terbuat dari serat nanas daur ulang dan mengeluarkan sebotol kecil parfum. "Parfum Melati 'Senja di Kebun Nenek'. Aku selalu bawa ini untuk menetralisir bau insektisida kalau aku demo di dekat toko pertanian. Mungkin bisa mengacaukan reseptor feromon mereka?"
+
+BPU menatap botol parfum itu dengan ragu. Tapi mereka tidak punya pilihan lain. Rencana "Operasi Tangkap Kumbang dengan Penangkal Parfum Melati" pun dimulai.
+
+## Malam Kekacauan Kitin dan Peniti Dasi Perekam
+
+Jumat malam. Gedung Kementrian Urusan Entah Apa lengang dan remang-remang, hanya diterangi lampu darurat yang berkedip-kedip secara sporadis, seolah ikut merasakan ketegangan. BPU, Juwita, dan Pakde Jarwo bersembunyi di pantry kecil di seberang kantor BPU, mengintip melalui celah pintu. Udara terasa berat dengan aroma samar kertas, debu, dan antisipasi yang aneh.
+
+Tepat pukul 23:00, lift berbunyi ting. Sesosok bayangan muncul di koridor: Dr. Suroso. Dia tidak lagi mengenakan setelan birokratnya yang lusuh. Sebagai gantinya, dia memakai pakaian safari berwarna khaki lengkap dengan topi pith kolonial dan membawa jaring kupu-kupu raksasa yang tampak sangat tidak pada tempatnya di lingkungan kantor steril itu. Matanya bersinar dengan kegembiraan seorang kolektor yang akan mendapatkan spesimen impiannya.
+
+Dia membuka pintu kantor BPU dengan kunci master (yang seharusnya tidak dia miliki) dan masuk. Trio pengintai menahan napas. Dari tempat persembunyian mereka, mereka bisa mendengar Dr. Suroso terkekeh pelan. "Ah, spesimen-spesimenku yang cantik... Begitu banyak pilihan... Yang mana yang akan mendapat kehormatan menjadi pusat koleksiku?"
+
+Itu adalah isyarat mereka. Pakde Jarwo mengaktifkan kamera peniti dasinya. BPU dan Juwita menyerbu masuk, BPU berteriak, "Berhenti, Dr. Suroso! Permainan Anda sudah berakhir!" (dia selalu ingin mengatakan itu). Juwita, dengan sigap, mulai menyemprotkan Parfum Melati 'Senja di Kebun Nenek' ke seluruh ruangan.
+
+Efeknya tidak terduga. Aroma melati yang kuat memang membuat kumbang-kumbang itu panik, tetapi tidak dengan cara yang diharapkan. Bukannya bubar, mereka justru menjadi agresif. Feromon penarik yang bercampur dengan aroma melati yang menyengat tampaknya memicu respons pertahanan teritorial yang tidak terdokumentasi dalam literatur entomologi mana pun.
+
+Dan Kumbang Origami Tiga Warna, ternyata, memiliki mekanisme pertahanan yang unik. Mereka mulai melipat formulir-formulir dan memo-memo yang berserakan di lantai dengan kecepatan kilat, membentuk senjata-senjata origami kecil: shuriken kertas, panah kertas mini, bahkan beberapa tank kertas yang tampak mengancam (meskipun ukurannya hanya sebesar ibu jari).
+
+Dalam sekejap, kantor BPU berubah menjadi zona perang miniatur. Dr. Suroso, terkejut, mengayunkan jaring kupu-kupunya dengan liar, mencoba menangkap kumbang sekaligus menangkis serangan proyektil kertas. BPU tersandung tumpukan origami kapal perang dan jatuh menimpa tempat sampah. Juwita terus menyemprotkan parfumnya, berteriak, "Damai! Damai, saudara-saudara kitinku!" yang tentu saja tidak berpengaruh apa-apa.
+
+Pakde Jarwo, tetap tenang di tengah kekacauan, dengan cermat merekam semuanya, sesekali menunduk untuk menghindari pesawat kertas origami yang terbang rendah dengan ujung yang dilipat tajam.
+
+Kekacauan mencapai puncaknya ketika Dr. Suroso, dalam upayanya menghindari serangan bom kertas berbentuk landak, terpeleset semprotan parfum Juwita dan jatuh terjengkang, jaring kupu-kupunya terjerat di lampu meja, menariknya jatuh dan memecahkannya dengan suara keras. Pada saat yang sama, pintu kantor terbuka dan dua petugas keamanan gedung, yang dipanggil oleh Pakde Jarwo sebelumnya, masuk dengan pentungan terangkat, mata mereka melebar melihat pemandangan surealis di depan mereka.
+
+Dr. Suroso, terbaring di lantai dikelilingi pecahan lampu dan origami kumbang yang marah, akhirnya menyerah. "Baiklah, baiklah! Saya mengaku! Saya hanya... saya hanya ingin spesimen yang sempurna!" ratapnya.
+
+## Kumbanggate, Protokol 7-Gamma, dan Aroma Melati di Kantor Baru
+
+Skandal itu meledak keesokan paginya. Media menjulukinya "Kumbanggate". Rekaman dari kamera peniti dasi Pakde Jarwo bocor (lagi-lagi, "secara kebetulan") dan menjadi viral. Publik terkejut, terhibur, dan sedikit bingung oleh tingkat absurditas korupsi birokrasi yang terungkap. Dr. Suroso diskors tanpa batas waktu sambil menunggu penyelidikan penuh oleh IJIRP, yang tiba-tiba menjadi badan paling terkenal di Parafilia.
+
+Pakde Jarwo mengungkapkan identitas aslinya dalam konferensi pers yang canggung, di mana dia lebih banyak berbicara tentang teknik membersihkan noda kopi dari karpet daripada tentang operasi penyamarannya.
+
+Secara tak terduga, Bambang Prakoso Utomo menjadi pahlawan nasional. Dipuji karena keberaniannya mengungkap "konspirasi kitin" dan ketabahannya dalam menghadapi "teror origami", karirnya yang stagnan tiba-tiba melesat seperti roket yang salah arah. Dia dipromosikan menjadi kepala departemen baru yang dibentuk secara khusus: Departemen Koordinasi Krisis Flora dan Fauna Urban Minor (DKKFFUM).
+
+Juwita Lestari, meskipun sedikit kecewa karena kumbang-kumbangnya ternyata korban manipulasi, dengan cepat menemukan tujuan baru. Dia meluncurkan kampanye nasional menentang "Eksploitasi Feromon Serangga untuk Kepentingan Pribadi yang Tidak Etis", lengkap dengan slogan baru: "Hidung Mereka Bukan Milikmu!"
+
+Dan Kumbang Origami Tiga Warna? Setelah sumber feromon sintetis dihentikan dan kantor BPU dibersihkan secara menyeluruh (dengan campuran pembersih industri dan, atas desakan Juwita, sedikit tambahan minyak sereh alami), mereka menghilang secepat kemunculannya. Beberapa laporan tidak resmi menyebutkan adanya peningkatan aktivitas lipat kertas misterius di sekitar Departemen Keuangan, menimbulkan spekulasi bahwa kumbang-kumbang itu telah mengembangkan selera baru terhadap aroma uang kertas segar.
+
+Namun, ada satu detail terakhir yang terungkap selama penyelidikan IJIRP. Protokol Darurat Kumbang Nasional 7-Gamma, catatan kaki yang diabaikan BPU, ternyata bukanlah prosedur pengendalian hama. Itu adalah protokol rahasia era Perang Dingin yang terlupakan, dirancang untuk *memanggil* Kumbang Origami Tiga Warna sebagai senjata biologis non-mematikan. Idenya adalah melepaskan mereka di kantor musuh untuk melipat dokumen rahasia menjadi tidak berguna atau setidaknya sangat sulit dibaca. Dr. Suroso, dalam upayanya memesan feromon untuk koleksinya melalui saluran belakang DPHP, secara tidak sengaja telah mengaktifkan sebagian dari protokol kuno ini, memicu infestasi yang jauh lebih besar dari yang dia inginkan. Brosur BioSynthHarmoni di meja BPU? Itu adalah petunjuk awal yang sengaja ditinggalkan Pakde Jarwo, berharap BPU cukup penasaran untuk menyelidikinya.
+
+Beberapa bulan kemudian, BPU duduk di kantor barunya yang luas sebagai Kepala DKKFFUM. Mejanya bersih berkilauan, bebas dari kertas lipat. Namun, trauma itu tetap ada. Ketika seekor lalat rumah biasa, makhluk yang sama sekali tidak bersalah dan tidak memiliki bakat artistik, mendarat di sudut mejanya, BPU refleks meraih laci. Bukan untuk meraih pemukul lalat, tetapi untuk sebotol kecil Parfum Melati 'Senja di Kebun Nenek' yang selalu disimpannya di sana. Untuk berjaga-jaga.
+
+---
+**Illustration:** "A chaotic office scene in the style of absurdist bureaucratic satire. In the center, a panicked, nerdy man in a khaki safari suit (Dr. Suroso) is tangled in a giant butterfly net under a broken desk lamp. He's being attacked by hundreds of small, three-colored beetles folding paper documents into tiny origami weapons (shuriken, tanks, airplanes). Another man in a boring suit (BPU) has tripped over a wastebasket full of origami. An eccentric woman with wild hair (Juwita) is spraying cheap jasmine perfume from a bottle everywhere. A stoic janitor (Pakde Jarwo) calmly films the chaos with a hidden camera disguised as a tie pin. The office is littered with complex origami shapes made from government forms. The overall mood is frantic, comical, and utterly bizarre."

@@ -1,0 +1,96 @@
+# Misteri Wangi di Bawah Aspal Retak
+
+Di Kampung Tepung Wangi, sebuah anomali beraroma lembut baru saja terjadi. Bukan sekadar anomali biasa seperti ayam tetangga yang tiba-tiba bisa berbahasa Spanyol pasif atau layangan yang menyangkut di antena parabola lalu menayangkan siaran langsung liga catur antar siput. Kali ini, anomali datang dari bawah tanah, dari jantung peradaban kampung yang jarang dibicarakan namun krusial: saluran got. Sebuah kepulan halus berwarna putih, beraroma persis seperti bedak bayi merek "Cap Kupu-Kupu Ngantuk", membubung dari salah satu lubang penutup gorong-gorong di persimpangan jalan utama, menciptakan kabut tipis yang membuat para pedagang kaki lima sejenak lupa resep rahasia bumbu kacang mereka.
+
+## ## Gelembung Harum di Persimpangan Takdir
+
+Semua bermula pada Selasa Kliwon yang cerah, hari yang biasanya diisi dengan aktivitas rutin seperti menjemur kerupuk, tawar-menawar harga cabai rawit dengan intensitas setara negosiasi perjanjian damai antarnegara, dan tentu saja, perdebatan sengit mengenai tim sepak bola mana yang strateginya lebih mirip taktik semut memindahkan gula. Tiba-tiba, tanpa peringatan kecuali suara *'plop'* lembut yang hampir tertelan deru motor bebek modifikasi, lubang penutup got di dekat warung kopi Mbah Rejo menyemburkan awan putih wangi.
+
+Bukan asap knalpot, bukan kabut pagi yang tersesat, melainkan kepulan bedak talkum murni, atau setidaknya sesuatu yang sangat mirip. Awan itu menggantung sesaat di udara, cukup lama untuk membuat Pak RT yang sedang asyik menyeruput kopi tersedak dan mempertanyakan kewarasannya sendiri (lagi). Anak-anak kecil yang sedang bermain kelereng berhenti, mengira itu adalah efek khusus dari sinetron azab terbaru. Ibu-ibu yang sedang bergosip di depan tukang sayur sontak terdiam, hidung mereka berkedut mencoba mengidentifikasi aroma familiar yang terasa janggal di lokasi tersebut.
+
+Reaksi pertama adalah kebingungan, diikuti oleh rasa penasaran yang dibumbui sedikit ketakutan irasional. Apakah ini pertanda alam? Serangan senjata biologis beraroma bedak? Atau mungkin, hanya saluran got yang sedang mencoba tren *skincare* terbaru? Pertanyaan-pertanyaan ini berputar di udara Kampung Tepung Wangi, lebih pekat dari kepulan bedak itu sendiri.
+
+Di tengah keramaian yang mulai terbentuk, satu sosok mendekat dengan langkah mantap namun sedikit membungkuk, seolah sedang mendengarkan bisikan dari bawah aspal. Dialah Bu Retno Gorong-gorong, penjaga tidak resmi jaringan saluran pembuangan Kampung Tepung Wangi. Usianya sudah tidak muda lagi, namun matanya bersinar dengan keyakinan aneh setiap kali berbicara tentang "dunia bawah" versinya.
+
+"Tenang, tenang semua!" seru Bu Retno, suaranya serak namun penuh wibawa. "Ini bukan bencana. Ini... komunikasi." Ia mendekat ke lubang got, membungkuk lebih rendah, hampir menempelkan telinganya ke besi penutup yang kini berlumuran serbuk putih tipis. "Ah... iya... mereka sedang... bersukacita."
+
+Warga saling pandang. Bersukacita? Saluran got? Konsep itu terlalu absurd bahkan untuk standar Kampung Tepung Wangi yang sudah terbiasa dengan keanehan. Namun, Bu Retno adalah otoritas tak terbantahkan dalam urusan pergotan. Jika ia bilang got sedang bahagia, maka mungkin saja pipa-pipa beton di bawah sana memang sedang mengadakan pesta kecil-kecilan.
+
+## ## Laboratorium di Atas Lubang Neraka (Versi Wangi)
+
+Sementara di permukaan tanah terjadi kehebohan beraroma bayi, di sebuah rumah petak tepat di atas persimpangan got yang menjadi pusat perhatian, seorang pria paruh baya sedang panik dalam diam. Dialah Pak Slamet Bedak, seorang pensiunan ahli kimia yang mendedikasikan masa tuanya untuk satu tujuan mulia: menciptakan bedak talkum paling sempurna di alam semesta. Bukan sekadar halus dan wangi, tapi bedak yang menurut teorinya, mampu menyelaraskan frekuensi partikel subatomik kulit dengan harmoni kosmik, menghasilkan ketenangan batin dan kulit sehalus sutra impor ilegal.
+
+Laboratorium daruratnya—sebuah kamar belakang yang dipenuhi tabung reaksi, gelas ukur berdebu, dan aroma aneh campuran melati, lavender, serta sedikit bau belerang—berada dalam kondisi kacau balau. Beberapa jam sebelumnya, dalam sebuah momen euforia penemuan, Pak Slamet tanpa sengaja menyenggol sebuah wadah besar berisi formula terbarunya: Super Talc X-9000. Sebagian besar isinya tumpah, mengalir deras ke saluran pembuangan wastafel yang, sialnya, terhubung langsung ke arteri utama sistem gorong-gorong kampung.
+
+Pak Slamet awalnya tidak terlalu khawatir. Paling banter, pikirnya, tikus-tikus got akan memiliki kulit yang lebih lembut dan wangi. Namun, Super Talc X-9000 bukanlah bedak biasa. Formula itu mengandung partikel *nano-fluff* yang dirancang untuk bereaksi dengan kelembaban dan material organik dalam skala mikroskopik, menciptakan efek "pengeringan superlatif" dan pelepasan aroma bertahap yang dikendalikan oleh fluktuasi suhu ambien. Pak Slamet belum sepenuhnya memahami potensi efek sampingnya, terutama jika terpapar pada lingkungan kompleks dan... *kaya*... seperti saluran got.
+
+Ketika mendengar keributan di luar dan samar-samar mencium aroma khas Super Talc X-9000 yang terbawa angin masuk melalui jendela, jantung Pak Slamet serasa turun ke perut. Keringat dingin mulai membasahi dahinya, mengalahkan efek bedak anti-keringat eksperimental yang sedang ia uji di ketiaknya sendiri. Dia mengintip dari balik tirai jendela yang sedikit kumal. Kerumunan warga, Bu Retno yang sedang 'berkomunikasi' dengan lubang got, dan kabut tipis beraroma karyanya. Oh, tidak. Ini lebih buruk dari sekadar tikus beraroma melati. Ini adalah potensi bencana kimia berskala mikro dengan konsekuensi sosial yang absurd.
+
+"Celaka dua belas," gumam Pak Slamet pada dirinya sendiri, mengacak-acak rambutnya yang sudah tipis. "Formula X-9000 belum stabil! Reaksinya dengan... entahlah, lendir purba atau sisa pecel lele semalam... bisa jadi tidak terduga!"
+
+## ## Sang Penjaga Aliran dan Filosofi Kecoa
+
+Bu Retno Gorong-gorong tidak peduli dengan kepanikan tersembunyi Pak Slamet. Baginya, semburan bedak wangi ini adalah konfirmasi atas teorinya selama bertahun-tahun: bahwa jaringan got di bawah Kampung Tepung Wangi bukanlah sekadar saluran air kotor, melainkan sebuah ekosistem kompleks, nyaris semi-sadar, yang merespon dinamika kehidupan di atasnya. Ia menyebutnya "Entitas Bawah Aspal" atau EBA.
+
+"Lihat?" katanya pada kerumunan yang masih terpaku, menunjuk ke lubang got dengan dagunya. "EBA sedang mengirimkan sinyal apresiasi. Mungkin karena kemarin hajatan Pak Lurah sukses besar, atau mungkin karena sinetron favorit mereka tamat dengan *happy ending*. Mereka menyukai keharmonisan."
+
+Teori Bu Retno seringkali dianggap sebagai produk imajinasi wanita tua yang terlalu banyak menghirup uap got (meskipun ia selalu mengklaim uap itu memberinya pencerahan). Namun, dedikasinya tak diragukan. Setiap pagi, ia melakukan 'ritual pembersihan' di sekitar beberapa lubang got utama, menyapu dedaunan kering sambil menggumamkan sesuatu yang terdengar seperti campuran doa keselamatan dan jadwal piket kebersihan RT. Ia bahkan mengklaim memiliki informan di dalam sistem got itu sendiri.
+
+Informan yang dimaksud Bu Retno bukanlah manusia, tentu saja. Menurutnya, ia menjalin hubungan simbiosis mutualisme-informatif dengan seekor kecoa berukuran tidak wajar yang menghuni salah satu sudut tergelap dan terlembab di bawah persimpangan. Kecoa ini, yang ia panggil "Profesor Kreket" karena kebiasaannya mengeluarkan bunyi 'kreket-kreket' yang menurut Bu Retno penuh makna filosofis, adalah sumber utama 'intelijen' bawah tanahnya.
+
+Di kedalaman yang gelap dan berbau khas (kini dengan sedikit sentuhan aroma melati), Profesor Kreket memang ada. Seekor *Periplaneta giganteus absurdus*, kecoa mutan lokal yang entah bagaimana mengembangkan tingkat kesadaran yang melampaui rekan-rekannya. Ia tidak benar-benar berkomunikasi dengan Bu Retno dalam artian konvensional. Lebih tepatnya, Profesor Kreket memiliki kebiasaan meninggalkan jejak-jejak samar yang kemudian diinterpretasikan oleh Bu Retno sesuai kerangka berpikirnya yang unik. Jejak itu bisa berupa pola langkah kaki di lumpur, arah gerak antena saat Bu Retno mengintip, atau bahkan (dan ini favorit Bu Retno) coretan abstrak di atas sobekan kertas minyak bekas bungkus nasi uduk yang terbawa arus.
+
+Saat kepulan Super Talc X-9000 pertama kali menyelimuti lorong tempat tinggalnya, Profesor Kreket hanya menggerakkan antenanya dengan perlahan. Sebagai makhluk yang terbiasa dengan spektrum aroma dari yang paling busuk hingga yang paling aneh, bau bedak bayi hanyalah sensasi baru yang tidak terlalu mengganggu. Namun, ia merasakan perubahan subtil dalam aliran air, dalam getaran pipa, dalam *mood* kolektif mikroorganisme yang menjadi tetangganya. Sesuatu yang artifisial telah masuk ke dalam sistem organik yang rapuh ini. Profesor Kreket, dalam keterbatasannya sebagai serangga berperut rata, merasakan semacam disrupsi kosmik skala kecil. Dan itu membuatnya sedikit... terusik.
+
+## ## Fenomena Aneh dan Upacara Bedak
+
+Hari-hari berikutnya, fenomena aneh mulai bermunculan di sekitar lubang got ajaib. Bunga liar yang tumbuh di celah trotoar dekat sana mekar dengan kecepatan abnormal, menghasilkan kelopak-kelopak raksasa berwarna pucat yang anehnya beraroma bedak, bukan nektar. Kucing-kucing liar yang biasa berkeliaran dengan bulu kusam dan semangat hidup seadanya, kini tampak lebih mengkilap, bulu mereka halus luar biasa seolah baru keluar dari salon hewan premium. Beberapa bahkan terlihat mencoba membersihkan diri dengan gaya lebih anggun, meskipun hasilnya tetap sama saja: menjilati bagian tubuh yang bisa dijangkau.
+
+Genangan air hujan di sekitar lubang got tidak lagi menguap begitu saja. Sebaliknya, mereka mengering meninggalkan residu putih tipis, seperti lapisan kapur halus. Anak-anak menemukan bahwa mereka bisa menggambar di atas residu ini, menciptakan karya seni jalanan temporer bertema "Monster Got Wangi" atau "Putri Tidur Berbedak".
+
+Bu Retno, tentu saja, melihat semua ini sebagai bukti lebih lanjut dari 'sukacita EBA'. "Lihat? Mereka memberkati lingkungan sekitar dengan kehalusan dan keindahan!" serunya dalam rapat RT dadakan yang diadakan khusus untuk membahas 'Insiden Bedak Got'. Ia mengusulkan agar warga secara kolektif menunjukkan rasa terima kasih kepada EBA. Caranya? Dengan menaburkan bedak talkum (merek apa saja, EBA tidak diskriminatif katanya) ke dalam lubang-lubang got setiap Jumat pagi.
+
+Usulan ini disambut dengan campuran antara skeptis dan antusiasme putus asa. Sebagian warga menganggapnya gila, tetapi sebagian lagi, yang sudah lelah dengan masalah hidup yang lebih rasional seperti tagihan listrik atau cicilan panci, merasa bahwa ikut serta dalam ritual aneh ini setidaknya memberikan variasi dalam rutinitas. Jadilah, setiap Jumat pagi, pemandangan unik tersaji di Kampung Tepung Wangi: warga berbondong-bondong membawa kaleng bedak berbagai merek dan ukuran, menaburkannya dengan khidmat ke dalam lubang got terdekat, dipimpin oleh Bu Retno yang membacakan mantra hasil karangannya sendiri ("Wahai EBA yang mengalir di bawah, terimalah persembahan kehalusan ini, semoga aliran lancar, bau tak menyengat, amin!").
+
+Pak Slamet menyaksikan ini semua dari jendela kamarnya dengan perasaan campur aduk antara ngeri dan geli. Menaburkan lebih banyak bedak ke dalam sistem yang sudah jenuh dengan Super Talc X-9000? Itu seperti mencoba memadamkan api dengan bensin beraroma lavender! Dia harus melakukan sesuatu, tetapi bagaimana caranya tanpa mengungkapkan kesalahannya dan menjadi musuh publik nomor satu di kampung yang kini terobsesi dengan pergotan wangi?
+
+## ## Pesan dari Bawah dan Rencana Penyelamatan Absurd
+
+Di tengah keputusasaan Pak Slamet, sebuah petunjuk tak terduga muncul. Suatu pagi, saat ia sedang meratapi nasib sambil membersihkan wastafel laboratoriumnya (yang kini ia sumbat dengan kain lap tebal untuk mencegah 'kontaminasi lebih lanjut'), ia menemukan sesuatu yang aneh tersangkut di saringan pembuangan. Selembar kulit pisang yang sudah menghitam, namun di permukaannya terdapat goresan-goresan kecil yang tampak disengaja. Bukan tulisan dalam bahasa manusia, melainkan serangkaian pola geometris sederhana dan beberapa titik.
+
+Pak Slamet hampir membuangnya, mengira itu hanya sampah biasa yang entah bagaimana berhasil melewati sumbatan kain lapnya. Namun, sebagai seorang ilmuwan (meskipun agak eksentrik), rasa penasarannya terusik. Dia mengambil kaca pembesarnya dan mengamati goresan itu lebih dekat. Pola itu... terasa familiar. Mirip dengan diagram struktur molekul sederhana, tapi tidak persis. Ada sesuatu yang... *organik* dalam susunannya.
+
+Sementara itu, di bawah tanah, Profesor Kreket sedang merenung. Dia telah mengamati ritual penaburan bedak massal dengan ketidaksetujuan diam-diam. Kelebihan bedak ini mulai mengganggu keseimbangan ekosistem mikro. Beberapa jenis jamur lendir favoritnya mulai menunjukkan tanda-tanda stres, warnanya memudar. Ini tidak bisa dibiarkan. Menggunakan metode komunikasi satu-satunya yang ia kuasai—menggores permukaan sampah organik dengan capit kecilnya—ia mencoba mengirim 'pesan' ke atas. Pesan itu berisi representasi simbolik dari unsur-unsur yang ia rasakan dapat menetralkan efek pengeringan berlebih: sesuatu yang asam (fermentasi), sesuatu yang bergetar (gelombang radio?), dan representasi visual dari bedak itu sendiri. Ia mendorong kulit pisang berpesan itu ke arah saluran pipa yang menuju wastafel Pak Slamet, berharap 'dunia atas' cukup cerdas untuk mengerti.
+
+Pak Slamet menghabiskan waktu berjam-jam mencoba menguraikan pesan di kulit pisang. Dia membandingkannya dengan rumus kimia, diagram sirkuit, bahkan pola batik kuno. Nihil. Akhirnya, dalam keputusasaan, ia memutuskan untuk berkonsultasi dengan satu-satunya orang yang mungkin memiliki wawasan tentang 'komunikasi bawah tanah': Bu Retno.
+
+Menjelaskan situasinya secara samar ("Saya menemukan artefak aneh dari saluran pembuangan, mungkin ada hubungannya dengan fenomena bedak ini"), Pak Slamet menunjukkan kulit pisang itu kepada Bu Retno. Mata Bu Retno langsung berbinar.
+
+"Ah! Ini pasti dari Profesor Kreket!" serunya. "Sudah kuduga dia akan memberikan petunjuk!"
+
+Bu Retno kemudian memberikan interpretasinya yang... unik. Goresan yang mirip struktur molekul? "Itu jelas simbol tempe! Fermentasi, kehidupan!" Titik-titik acak? "Itu representasi bintang-bintang, energi kosmik!" Pola geometris aneh? "Itu antena radio! EBA ingin mendengarkan musik dangdut klasik!"
+
+Pak Slamet mengerutkan kening. Tempe? Bintang? Radio? Ini lebih tidak masuk akal dari teorinya tentang bedak dan harmoni kosmik. Namun, anehnya, ada sedikit logika bengkok di sana. Fermentasi (asam) bisa menetralkan basa. Energi (gelombang radio?) mungkin bisa mengganggu partikel *nano-fluff*. Dia mulai merumuskan rencana gila.
+
+Dia membutuhkan sesuatu yang asam dan terfermentasi (air rendaman tempe basi?), sumber gelombang radio frekuensi rendah (radio rusak tua?), dan cara untuk mengirimkannya ke titik pusat masalah. Rencana penyelamatan paling absurd dalam sejarah pergotan mulai terbentuk.
+
+## ## Klimaks Berbusa dan Normalitas Baru yang Aneh
+
+Operasi penyelamatan berlangsung pada Jumat Kliwon berikutnya, tepat seminggu setelah insiden pertama. Pak Slamet, dengan bantuan beberapa pemuda kampung yang berhasil ia yakinkan dengan janji pasokan bedak anti-bau kaki gratis seumur hidup (janji yang mungkin tidak akan ia tepati), menyiapkan 'ramuan penetralisir'. Ramuan itu terdiri dari seember besar air rendaman tempe yang sudah difermentasi selama tiga hari (baunya sungguh menantang), beberapa liter cuka dapur, dan serbuk dari batu baterai bekas yang menurut teori Pak Slamet akan memberikan 'muatan ionik' yang diperlukan.
+
+Sementara itu, Bu Retno memimpin 'upacara penyeimbangan'. Kali ini, alih-alih menabur bedak, ia meminta warga untuk menyiramkan air bersih ke lubang got sambil ia sendiri berdiri di dekat lubang utama, memegang radio transistor tua yang disetel ke frekuensi AM paling berisik, sambil meneriakkan kode-kode nomenklatur pipa ledeng standar ("Pipa PVC 4 inci, belokan L, sambungan T, filter sedimen, aktifkan!"). Ia percaya ini akan 'menenangkan' EBA dan 'membuka jalur' untuk netralisasi.
+
+Pada aba-aba dari Bu Retno (yang lebih mirip pekikan elang kejepit pintu), Pak Slamet dan para pemuda menuangkan ramuan asam-bau-ionik mereka ke dalam lubang got utama. Hampir seketika, reaksi terjadi di bawah tanah. Terdengar suara gemuruh rendah, diikuti oleh semburan busa berwarna putih kekuningan dari lubang got. Busa itu tidak beraroma bedak, melainkan campuran aneh antara tempe basi, cuka, dan ozon. Busa itu naik cukup tinggi, menyelimuti area persimpangan dalam kabut asam yang membuat mata sedikit perih, sebelum akhirnya perlahan surut kembali ke dalam got.
+
+Setelah busa menghilang, keheningan menyelimuti Kampung Tepung Wangi. Tidak ada lagi semburan bedak wangi. Aroma aneh ramuan Pak Slamet perlahan memudar, digantikan oleh bau got normal yang familiar (meskipun mungkin sedikit lebih 'asam' dari biasanya).
+
+Bu Retno menyatakan operasi sukses total. "EBA telah menerima persembahan penyeimbang kita! Keharmonisan telah pulih!" serunya, meskipun radio tuanya kini mengeluarkan suara statis yang lebih parau dari sebelumnya.
+
+Pak Slamet menghela napas lega, meskipun sedikit mual karena aroma sisa ramuannya. Super Talc X-9000 tampaknya telah ternetralisir, atau setidaknya terencerkan hingga tidak lagi menyebabkan fenomena aneh. Dia memutuskan untuk menghentikan sementara proyek bedak kosmiknya dan mungkin fokus pada sesuatu yang lebih aman, seperti mengembangkan sabun cuci piring beraroma durian.
+
+Di bawah tanah, Profesor Kreket merasakan getaran terakhir dari reaksi kimia aneh itu mereda. Aliran air kembali normal, jamur lendir favoritnya mulai menunjukkan tanda-tanda pemulihan. Dunia bawah kembali ke ritme biasanya yang monoton namun bisa diprediksi. Ia membersihkan antenanya dari sisa busa asam, lalu kembali ke sudut gelapnya untuk merenungkan misteri keberadaan tutup botol plastik di ekosistem gorong-gorong.
+
+Kehidupan di Kampung Tepung Wangi berangsur normal. Fenomena bunga beraroma bedak dan kucing berbulu sutra perlahan menghilang. Warga berhenti menaburkan bedak ke got, kembali ke rutinitas gosip, tawar-menawar, dan menonton sinetron. Namun, ingatan akan 'Insiden Bedak Got' tetap ada, menjadi legenda lokal baru yang akan diceritakan turun-temurun, mungkin dengan sedikit bumbu tambahan tentang naga got atau peri bedak. Kampung Tepung Wangi tetaplah Kampung Tepung Wangi, tempat hal-hal absurd adalah bagian dari pemandangan sehari-hari, baik di atas maupun di bawah aspal retaknya.
+
+---
+**Illustration:** "A slightly chaotic Indonesian kampung street scene at a crossroads. From a central manhole cover, frothy yellowish-white foam erupts high into the air. An old woman (Bu Retno) stands nearby, triumphantly holding an old noisy transistor radio towards the foam. An anxious middle-aged man (Pak Slamet) peers worriedly from a nearby house window. Several villagers watch with mixed expressions of awe and confusion, some holding empty talcum powder containers. A comically large cockroach (Profesor Kreket) peeks out from the sewer opening, observing the scene with detached curiosity."

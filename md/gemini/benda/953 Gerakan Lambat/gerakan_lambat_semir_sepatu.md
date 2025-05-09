@@ -1,0 +1,79 @@
+# Balada Sepatu Mengkilap yang Tak Pernah Tiba
+
+## Hari Ketika Waktu Meregang Seperti Karet Gelang Bekas
+
+Padasuka Mundur adalah jenis kota yang namanya sudah memberi petunjuk cukup jelas. Bukan berarti warganya sengaja berjalan mundur, meskipun sesekali ada saja turis yang mencoba melakukannya demi konten media sosial yang ironisnya cepat basi. Tidak, Padasuka Mundur lebih kepada sebuah tempat di mana kemajuan tampak seperti konsep teoretis yang dibahas dalam seminar mahal di kota besar, yang notulennya baru sampai setahun kemudian melalui pos darat yang dibawa oleh kurir yang sering salah alamat. Waktu di Padasuka Mundur tidak sekadar berjalan, ia lebih suka *merayap*, kadang-kadang berhenti sejenak untuk mengagumi lumut yang tumbuh di tembok kantor kelurahan.
+
+Narator ini—yaitu saya, yang kebetulan sedang mengamati seekor kumbang tanduk mencoba memanjat gagang pintu sambil membawa beban eksistensial yang tampak jelas dari sudut pandang kumbang—perlu menegaskan bahwa kelambatan Padasuka Mundur biasanya bersifat metaforis. Sampai, tentu saja, hari itu tiba. Hari ketika metafora memutuskan untuk mengambil alih kenyataan, mungkin karena bosan hanya menjadi kiasan.
+
+Pusat dari peristiwa yang kemudian dikenal sebagai "Insiden Pelengketan Temporal" (nama yang saya ciptakan sendiri, kedengarannya lebih keren daripada "Gara-gara Semir Sepatu Bikin Lelet") adalah sebuah kios reyot di sudut alun-alun. Kios itu milik Jargono Puspito, seorang pria paruh baya yang menganggap menyemir sepatu bukan sekadar pekerjaan, melainkan sebuah bentuk meditasi aktif yang melibatkan kain flanel dan aroma kimiawi yang menusuk hidung. Jargono adalah tipe orang yang bisa menghabiskan dua puluh menit menjelaskan perbedaan filosofis antara semir hitam pekat dan hitam sedikit kebiruan. Pelanggannya sedikit, tapi setia, terdiri dari orang-orang yang percaya bahwa kilap sepatu berbanding lurus dengan martabat diri.
+
+Di antara koleksi semirnya yang beragam, dari merek "Mengkilap Sekejap" hingga "Awet Kinclong Tjap Badak", terselip beberapa kaleng produk baru yang didapatnya dari seorang salesman keliling misterius bertopi fedora miring dan mata yang selalu berair (mungkin alergi terhadap optimisme). Mereknya "Kilap Siput Abadi", produksi Korporasi Kilat Semu. Labelnya menampilkan gambar siput tersenyum memakai dasi kupu-kupu, dengan slogan: "Untuk kilap yang bertahan melampaui tren fesyen dan peradaban." Di bagian belakang, dengan huruf super kecil yang hanya bisa dibaca oleh semut berpendidikan tinggi atau orang yang benar-benar tidak punya kerjaan lain, tertulis peringatan: *"Mungkin menyebabkan distorsi persepsi waktu minor pada pengguna dan pengamat dalam radius tiga meter. Jangan digunakan dekat hewan pengerat yang sedang merencanakan pelarian. Efek dapat diperparah oleh konsumsi tape ketan."*
+
+Jargono, yang literasinya terbatas pada daftar harga dan ramalan cuaca di koran bekas pembungkus cabai, tentu saja tidak membaca peringatan itu. Dia hanya tertarik pada janji "kilap abadi" dan gambar siput berdasi yang menurutnya artistik.
+
+## Pelanggan Pertama dan Efek Domino yang Merayap
+
+Pelanggan pertama yang menjadi kelinci percobaan (secara tidak sengaja, tentu saja) adalah Bapak Pambudi Lento. Seorang abdi negara tulen dari Departemen Penertiban Tata Letak Map Arsip (sebuah departemen yang keberadaannya sering dipertanyakan, bahkan oleh pegawainya sendiri). Bapak Pambudi adalah tipe pria yang kemejanya selalu licin disetrika dan lipatan celananya bisa dipakai memotong roti tawar. Hari itu, dia memiliki jadwal super penting: mempresentasikan proposal tentang standarisasi warna stabilo untuk memo internal antar-sub-bagian.
+
+"Yang paling mengkilap ya, Mas Jargono," katanya dengan nada datar yang menyiratkan urgensi tingkat tinggi (dalam standar Padasuka Mundur, ini setara dengan sirine kebakaran). "Sepatu adalah cerminan jiwa birokrat yang teratur."
+
+Jargono, melihat kesempatan menjajal produk baru, dengan antusias membuka kaleng Kilap Siput Abadi. Aromanya aneh, seperti campuran lavender, terpentin, dan penyesalan samar. Ia mengoleskannya dengan saksama ke sepatu kulit hitam legam milik Bapak Pambudi. Kilapnya memang luar biasa. Sepatu itu bersinar begitu cemerlang hingga Jargono harus menyipitkan mata. Rasanya sepatu itu tidak hanya memantulkan cahaya, tapi juga memantulkan kembali konsep kecepatan ke alam semesta lain.
+
+Bapak Pambudi membayar, menyelipkan beberapa lembar uang ke tangan Jargono dengan gerakan presisi yang terukur, lalu berjalan menuju kantornya yang hanya sepelemparan batu (jika batunya dilempar oleh atlet lempar lembing olimpiade yang sedang pemanasan). Dan di sinilah keanehan dimulai.
+
+Langkah pertama Bapak Pambudi tampak normal. Langkah kedua sedikit lebih lambat. Langkah ketiga seperti adegan film yang diputar dalam mode *slow-motion* yang disengaja untuk efek dramatis. Langkah keempat dan seterusnya membuat siput yang kebetulan lewat di trotoar tampak seperti sedang ngebut di sirkuit Formula 1. Bapak Pambudi bergerak dengan kelambatan yang agung dan menyiksa. Setiap ayunan lengan, setiap kedipan mata, setiap tarikan napas tampak memakan waktu berabad-abad.
+
+Orang-orang di alun-alun berhenti beraktivitas (yang memang sudah tidak terlalu aktif) untuk menonton. Awalnya mereka mengira Bapak Pambudi sedang melakukan *performance art* tentang kelesuan birokrasi, sebuah kritik sosial yang berani. Tapi ketika lalat buah berhasil mendarat di hidungnya, berjalan-jalan santai, lalu terbang lagi tanpa gangguan sedikit pun, mereka sadar ada yang tidak beres.
+
+Bapak Pambudi, di dalam gelembung waktunya sendiri, tampak tidak menyadari kondisinya. Wajahnya tetap datar, fokus pada tujuan akhir: kantor dan presentasi stabilo. Dia mungkin berpikir dunia di sekitarnya yang tiba-tiba bergerak terlalu cepat.
+
+Sementara itu, Jargono, yang masih mengagumi kaleng Kilap Siput Abadi, mengangkat bahu. "Mungkin dia sedang menghayati pekerjaannya," gumamnya, sebelum melayani pelanggan berikutnya dengan semir yang sama. Kesalahan yang akan segera mengubah Padasuka Mundur menjadi laboratorium fisika relativitas skala kecamatan.
+
+## Investigasi dengan Kecepatan Glasial
+
+Dalam beberapa jam, efek Kilap Siput Abadi menyebar seperti gosip murahan di arisan. Kepala sekolah yang sepatunya disemir Jargono terlambat membunyikan bel pulang selama tiga jam. Penjual bakso dorong hanya berhasil mendorong gerobaknya sejauh dua meter sebelum matahari terbenam. Bahkan beberapa anjing liar yang kebetulan menjilat sisa semir di trotoar kini mengejar ekor mereka sendiri dalam gerakan lambat yang hipnotis.
+
+Padasuka Mundur lumpuh, bukan karena macet, tapi karena ketiadaan gerak yang signifikan. Kota itu menjadi patung hidup yang sangat, sangat membosankan untuk ditonton. Satu-satunya yang bergerak normal adalah Dewi Sekar Melati, penjual jamu gendong yang selalu memakai sandal jepit dari anyaman daun pandan (yang jelas kebal semir). Dia melesat ke sana kemari seperti kolibri di tengah kawanan kungkang, mengantarkan pesanan kunyit asam dengan kecepatan yang kini terasa supersonik.
+
+"Ini pasti konspirasi!" seru Dewi kepada siapa saja yang mau mendengarkan (yang tidak banyak, karena butuh waktu lama bagi orang untuk menoleh). "Pasti ada hubungannya dengan menara sinyal 5G palsu yang dibangun di belakang kantor pos!" Teorinya berubah setiap jam, kadang menyalahkan alien, kadang gluten, kadang kucing tetangga yang tatapannya aneh.
+
+Komandan Polisi Sigap Waluyo (nama yang semakin ironis setiap detiknya) mencoba memimpin investigasi. Masalahnya, ia juga baru menyemir sepatu dinasnya pagi itu di kios Jargono. Rapat koordinasi darurat yang dipimpinnya dimulai pukul sembilan pagi dan baru berhasil menyepakati agenda rapat pada pukul empat sore. Proses pengambilan sidik jari dari kaleng semir di kios Jargono memakan waktu dua hari penuh, dan hasilnya tidak meyakinkan karena analis forensik juga bergerak lambat dan tanpa sengaja mengoleskan sampel ke dagunya sendiri saat mencoba menggaruk gatal.
+
+Narator ini—masih saya, sekarang mengamati sehelai daun yang butuh waktu sepuluh menit untuk jatuh dari pohon—merasa perlu menunjukkan adanya sedikit ketidakkonsistenan dalam fenomena ini. Beberapa objek tampak tidak terpengaruh. Angin masih berhembus dengan kecepatan normal (meskipun orang-orang terlalu lambat untuk merasakannya). Jam dinding di menara kota masih berdetak dengan kecepatan yang membosankan seperti biasanya. Ini menimbulkan pertanyaan filosofis: apakah waktu yang melambat, atau hanya makhluk hidup yang memakai produk Korporasi Kilat Semu? Atau mungkin, hanya mereka yang *percaya* pada kekuatan semir sepatu? Pertanyaan ini terlalu rumit untuk dijawab sekarang, terutama karena saya mulai merasa sedikit mengantuk.
+
+Fokus investigasi (yang bergerak dengan kecepatan tektonik) mulai mengarah pada Jargono. Dia diinterogasi oleh Komandan Sigap. Proses tanya jawab itu berlangsung epik.
+"Jargono," kata Komandan Sigap, kata pertama keluar pukul 09:15. "Pus..." jeda lima menit. "...pito." Selesai menyebut nama pukul 09:21.
+Jargono, yang untungnya tidak memakai sepatu hari itu (dia lebih suka sandal jepit di kiosnya), menjawab dengan kecepatan normal, "Ya, Komandan?"
+Pertanyaan berikutnya dari Komandan Sigap baru selesai dirangkai sekitar waktu makan siang. Selama interogasi, seorang petugas polisi berhasil menuangkan kopi ke celananya dalam gerakan super lambat, menciptakan noda kopi yang menyebar dengan anggun seperti tumpahan minyak di laut tenang.
+
+## Belimbing Wuluh dan Logika yang Bengkok
+
+Di tengah keputusasaan yang merayap lambat, muncullah secercah harapan dari arah yang tak terduga. Dewi Sekar Melati, dalam kecepatan normalnya yang kini tampak heroik, sedang meracik jamu tolak angin ketika matanya tak sengaja menangkap kaleng Kilap Siput Abadi yang dibuang Jargono ke tempat sampah (setelah akhirnya menyadari ada yang aneh). Karena penasaran dan punya banyak waktu luang (relatif terhadap yang lain), dia mengambilnya.
+
+Dengan kacamata bacanya yang sering melorot, Dewi membaca tulisan super kecil di bagian belakang. *"Mungkin menyebabkan distorsi persepsi waktu minor... Efek dapat diperparah oleh konsumsi tape ketan."* Dewi manggut-manggut, merasa teori konspirasi 5G-nya semakin kuat (bagaimana lagi menjelaskan tape ketan?). Lalu dia membaca terus. *"Untuk menetralkan efek sementara: oleskan jus belimbing wuluh segar ke area yang terkena semir sambil menyanyikan lagu mars kecamatan dengan nada sumbang. Efek permanen? Cukup berhenti mengkhawatirkannya. Kekhawatiran adalah bahan bakar kelambatan."*
+
+"Belimbing wuluh?" gumam Dewi. "Mars kecamatan? Nada sumbang? Berhenti khawatir?" Ini terdengar seperti resep jamu yang gagal atau instruksi dari buku motivasi murahan. Tapi Padasuka Mundur sudah dalam kondisi di mana logika normal telah menyerah dan pergi berlibur.
+
+Dewi, dengan kecepatan kilatnya, segera memetik beberapa belimbing wuluh dari pohon di halaman kelurahan (yang ironisnya bernama Pohon Perenungan Abadi), memerasnya, lalu mencari korban pertama untuk eksperimennya: seekor kucing liar yang sedang dalam proses lambat menjilati kakinya yang terkena semir. Dewi mengoleskan jus belimbing sambil menyanyikan mars Padasuka Mundur ("Maju Terus Pantang Mundur... Pelan-pelan Asal Selamat...") dengan nada yang sengaja dibuat fals.
+
+Ajaibnya, kucing itu mengeong kaget, lalu melesat pergi dengan kecepatan normal, seolah baru saja dibangunkan dari mimpi buruk yang sangat lambat.
+
+Berita menyebar (dengan kecepatan Dewi, untungnya). Segera, seluruh kota berbau belimbing wuluh. Orang-orang mengoleskannya ke sepatu, ke celana, bahkan ke alis mata untuk jaga-jaga. Alun-alun dipenuhi koor massal mars kecamatan yang dinyanyikan dengan beragam tingkat kesumbangan yang menyakitkan telinga. Bapak Pambudi Lento, setelah diolesi jus belimbing oleh Dewi saat dia sedang dalam proses mengangkat cangkir teh (sebuah proses yang sudah berlangsung 45 menit), tiba-tiba tersentak.
+
+"Hah? Sudah sore?" tanyanya, bingung. Lalu dia melihat sepatunya yang masih mengkilap. "Oh, kilapnya bagus sekali." Dia tampak tidak terpengaruh oleh pengalaman gerak lambatnya, seolah itu hanya mimpi demam yang aneh. Dia bahkan lupa tentang presentasi stabilo.
+
+Namun, bagian kedua dari instruksi itu—"Berhenti mengkhawatirkannya"—ternyata lebih sulit diterapkan. Beberapa warga yang terlalu cemas atau terlalu skeptis tetap bergerak sedikit lebih lambat dari biasanya, seolah masih ada sisa-sisa efek semir yang menempel di jiwa mereka. Jargono sendiri, meskipun tidak pernah memakai semir itu, mulai bergerak sedikit lebih pelan, mungkin karena rasa bersalah atau karena terlalu banyak menghirup aroma belimbing wuluh.
+
+## Kesimpulan yang Tidak Terlalu Cepat
+
+Padasuka Mundur perlahan kembali ke kecepatan normalnya yang memang sudah lambat. Kaleng-kaleng Kilap Siput Abadi disita oleh Komandan Sigap (yang kini bergerak normal tapi masih trauma) dan disimpan di gudang barang bukti, kemungkinan besar akan terlupakan di antara tumpukan kasus ayam hilang dan sengketa batas kebun singkong. Korporasi Kilat Semu tidak pernah terdengar kabarnya lagi, mungkin sudah bangkrut atau berganti nama menjadi "Lembur Lembayung Lestari".
+
+Kehidupan kembali seperti semula, dengan beberapa keanehan baru. Warga Padasuka Mundur kini memiliki keengganan kolektif terhadap siput dan sepatu mengkilap. Penjualan belimbing wuluh meroket, dan mars kecamatan menjadi lagu hits lokal yang sering diputar di radio Padasuka FM (meskipun selalu dalam versi sumbang). Bapak Pambudi Lento, anehnya, menemukan bahwa dia sedikit merindukan ketenangan dalam gerakan lambat itu. Dia kini sering terlihat duduk termenung di depan kantornya, menatap sepatunya yang sudah tidak terlalu mengkilap, mungkin merenungkan makna waktu, atau mungkin hanya memikirkan warna stabilo apa yang cocok untuk memo tentang kehilangan penjepit kertas.
+
+Jargono Puspito kembali menyemir sepatu dengan merek-merek lamanya yang membosankan tapi aman. Dia menyimpan satu kaleng Kilap Siput Abadi terakhir di bawah tempat tidurnya, bukan untuk digunakan, tapi sebagai pengingat bahwa kadang-kadang, hal paling absurd bisa muncul dari tempat yang paling tidak terduga, seperti kaleng semir sepatu dengan peringatan aneh.
+
+Narator ini—saya, yang kumbang tanduknya akhirnya berhasil mencapai puncak gagang pintu dan kini tampak bingung harus berbuat apa—menyimpulkan bahwa seluruh kejadian ini mungkin hanya demam kolektif atau efek samping dari terlalu banyak makan tape ketan di kota ini. Siapa yang tahu? Yang pasti, jika Anda berkunjung ke Padasuka Mundur dan melihat seseorang bergerak sangat lambat, jangan langsung berasumsi. Mungkin dia hanya sedang menghayati momen, atau mungkin... sepatunya terlalu mengkilap. Selalu periksa label kecil di bagian belakang. Anda tidak pernah tahu peringatan absurd apa yang mungkin menyelamatkan (atau merusak) hari Anda. Dan jangan pernah meremehkan kekuatan belimbing wuluh yang dinyanyikan dengan nada sumbang. Logika, seperti waktu, kadang-kadang bisa sangat fleksibel.
+
+---
+**Illustration:** "A comical scene in a town square named Padasuka Mundur. A portly bureaucrat in a crisp suit, Bapak Pambudi Lento, is frozen mid-stride in extreme slow-motion, one leg hovering inches off the ground, his face a mask of bureaucratic concentration. A normal-speed fly is casually perched on his nose. Around him, other townspeople are also moving incredibly slowly. In stark contrast, a woman in traditional clothes carrying a basket of herbs (Dewi Sekar Melati) zips past them at normal speed, leaving a slight blur. In the background, a dilapidated shoe shine stall belonging to Jargono Puspito has a sign with a smiling snail wearing a bow tie ("Kilap Siput Abadi"). The overall atmosphere is absurdist and slightly chaotic, rendered in a bright, cartoonish style."

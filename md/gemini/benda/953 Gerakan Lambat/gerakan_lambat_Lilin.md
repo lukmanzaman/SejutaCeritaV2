@@ -1,0 +1,80 @@
+# Saga Meleleh di Kotagede Lamban
+
+Di Kotagede Lamban, sebuah metropolis yang terkenal bukan karena gedung pencakar langitnya yang menjulang atau sistem transportasinya yang efisien (karena keduanya tidak ada), melainkan karena ritme kehidupannya yang menyerupai tarian siput mabuk kepayang, sebuah acara tahunan yang ditunggu-tunggu akan segera dimulai. Ini adalah Lomba Lilin Leleh Lambat Tingkat Antar-Kelurahan, sebuah ajang prestise di mana kesabaran adalah mata uang dan kecepatan dianggap sebagai tindakan kriminal ringan.
+
+## Babak I: Persiapan yang Tidak Tergesa-gesa
+
+Pagi itu, udara di Alun-alun Pelan Tapi Pasti terasa lebih kental dari biasanya. Mungkin karena embun pagi yang enggan menguap, atau mungkin karena antisipasi kolektif warga Kotagede Lamban yang sudah berkumpul sejak tiga hari sebelumnya untuk mendapatkan tempat strategis. Perlombaan dijadwalkan pukul sepuluh pagi, namun sesuai tradisi, "pukul sepuluh" di sini bisa berarti kapan saja antara pukul sebelas hingga esok lusa.
+
+Protagonis kita, Pak Agam Gemawan, seorang pensiunan ahli entomologi spesialis gerakan peristaltik ulat bulu, sedang melakukan pemanasan. Pemanasannya terdiri dari duduk diam di bangku taman sambil mengamati pola keretakan pada trotoar dengan intensitas seorang analis pasar saham yang mencoba memprediksi pergerakan harga kuaci. Di tangannya tergenggam erat sebuah lilin berwarna gading pucat, hasil racikannya sendiri. Lilin ini bukan sembarang lilin; ia terbuat dari campuran lilin lebah hutan purba, getah pohon damar yang dikumpulkan hanya saat bulan purnama kuartal ketiga, dan sedikit bubuk cangkang telur penyu berusia seratus tahun (yang didapatkannya secara etis dari penyu yang sudah pensiun dan secara sukarela menyumbangkan serpihan cangkangnya untuk kemajuan ilmu kelilinan). Lilin ini mengeluarkan aroma unik saat dinyalakan: perpaduan antara bau buku tua, melati yang baru saja memutuskan untuk layu, dan sedikit nuansa kopi luwak yang pernah sekali waktu salah jalan masuk ke laboratoriumnya. Aroma ini, menurut Pak Agam, dapat menenangkan partikel udara di sekitarnya, secara teoretis memperlambat proses pembakaran.
+
+Di seberang alun-alun, Ibu Ratri Redup, pesaing utama Pak Agam sekaligus juara bertahan tiga dekade terakhir, sedang diawasi oleh tim pendukungnya yang terdiri dari keponakannya yang ahli dalam seni melipat serbet menjadi bentuk angsa, dan seekor kucing persia bernama Baron von Dengkur yang tugasnya hanya mendengkur dengan volume yang bisa diatur. Lilin Ibu Ratri tampak mencurigakan. Warnanya biru langit dengan bintik-bintik perak yang berkilauan samar. Rumor beredar bahwa lilin itu dibuat dari lemak paus sperma kosmik yang diselundupkan dari Nebula Tapal Kuda melalui jalur tikus antargalaksi. Ibu Ratri hanya tersenyum tipis mendengar gosip itu, senyum yang membuat orang bertanya-tanya apakah giginya juga bergerak dalam gerakan lambat.
+
+Komentator acara, Mas Brebet Kencang, sudah siap di podiumnya. Anehnya, Mas Brebet adalah satu-satunya anomali di Kotagede Lamban; ia berbicara dengan kecepatan seorang rapper yang baru saja menenggak tiga galon espresso. Kontras antara gaya bicaranya dan suasana umum kota selalu menjadi sumber humor tersendiri.
+
+"Yaaaapppsodarahsodarahsekalianwargakotagedelambanyangtercintaaaaselamatpagiiiimenjelangsiangatausoreataumungkinkitamasihdipagiii!" seru Mas Brebet melalui pengeras suara yang terbuat dari kaleng biskuit kong guan bekas. "Sebentarlaaaagiiiiilombaakandimulaiiiiparaapesertaaasudahsiapdilintasaaanstartmerekaakanberjalansangatsangaaaaatperlahaaandenganlilinmenyalaadiataswadahkhususmenujugarisfinishyangberjaraklimapuluhmeterdarisisiiiiinidansiapayanglilinnyapalingawetatausampaiduluanmeskipunrasanyatidakmungkinaaakandiaaalahpemenangnyaaaa!"
+
+Lima puluh meter. Jarak yang biasanya ditempuh dalam waktu kurang dari satu menit oleh orang normal, di Kotagede Lamban bisa memakan waktu berhari-hari, bahkan berminggu-minggu, terutama dalam konteks lomba ini.
+
+## Babak II: Start yang Tertunda Secara Strategis
+
+Pukul sebelas lewat empat puluh tujuh menit waktu setempat (yang pergerakan jarum jamnya pun terasa lebih lambat dari jam atom standar), panitia lomba, yang dipimpin oleh Bapak Lurah Perlahan Budi, akhirnya meniup peluit start. Bunyi peluitnya tidak "priiiit!" melainkan lebih seperti "priiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiit..." yang berlangsung selama hampir lima menit.
+
+Para peserta—sekitar dua puluh orang dari berbagai latar belakang, termasuk seorang pustakawan yang ahli berjalan tanpa suara, seorang instruktur yoga spesialis pose pohon selama tiga hari, dan seorang mantan patung hidup—mulai bergerak. Kata "bergerak" di sini perlu didefinisikan ulang. Lebih tepatnya, mereka *memulai niat* untuk bergerak.
+
+Pak Agam mengangkat kaki kanannya. Proses ini melibatkan konsentrasi penuh, pernapasan yang diatur sedemikian rupa sehingga tidak mengganggu aliran udara di sekitar sumbu lilin, dan pergerakan otot yang nyaris tak kasat mata. Butuh waktu sekitar lima belas menit hanya untuk mengangkat tumitnya sekitar satu sentimeter dari tanah. Lilin di tangannya, yang diletakkan di atas piring keramik antik bergambar capung bersayap empat, menyala dengan tenang. Api kecilnya bergoyang lembut, seolah ikut menikmati irama perlombaan yang syahdu. Aroma kopi luwak campur melati layu mulai menguar samar, membuat beberapa penonton di dekatnya merasa sedikit puitis dan ingin menulis haiku tentang kesia-siaan.
+
+Ibu Ratri, dengan senyum misteriusnya, juga mulai bergerak. Gerakannya tampak lebih halus, hampir seperti tidak bergerak sama sekali. Lilin birunya menyala dengan api yang anehnya stabil, hampir tidak berkedip. Baron von Dengkur mendengkur lebih keras, seolah memberikan dorongan moral atau mungkin hanya karena memang sudah waktunya tidur siang.
+
+"Luuuaaarrrbiasaaaaasodarahsodaraaaaapakagamgemawaanmemimpinpergerakandenganmengangkattumitnyasetebalkertashvseeementaraituiburatriredupmembalasdenganmenggeserbahuuunyasekitarsepersepuluhmilimeterrrrpersainganketatsudahterlihatsejakawalwaaaaauluaaarbiaaasaaaa!" seru Mas Brebet, membuat beberapa penonton kaget dan hampir menjatuhkan camilan kuaci mereka (yang proses mengupasnya juga memakan waktu cukup lama).
+
+Hari pertama lomba dihabiskan para peserta untuk menyelesaikan langkah pertama mereka. Matahari mulai bergerak menuju ufuk barat dengan kecepatan yang terasa sangat tidak sopan dibandingkan para kontestan. Penonton setia tetap di tempat mereka, sebagian sudah membawa tenda dan perbekalan untuk beberapa hari. Tim medis—yang terdiri dari satu dokter umum yang sangat sabar dan dua perawat yang ahli dalam memberikan infus secara perlahan—bersiaga, meskipun kasus medis paling umum biasanya hanya kram karena terlalu lama diam atau kebosanan akut.
+
+## Babak III: Drama di Kilometer Nol Koma Nol Nol Dua
+
+Memasuki hari ketiga perlombaan, para peserta baru berhasil menempuh jarak sekitar dua meter dari garis start. Pak Agam masih memimpin tipis, langkahnya yang terukur dan napasnya yang nyaris tak terdengar memberinya keuntungan mikro. Lilinnya sudah sedikit memendek, namun masih tampak kokoh. Aroma uniknya semakin kuat, dan di sinilah keanehan mulai terjadi.
+
+Sekawanan burung kolibri—bukan kolibri biasa, melainkan spesies *Kolibri Filosofis Paruh Melengkung* yang terkenal langka dan hanya tertarik pada aroma-aroma eksotis yang memicu perenungan mendalam—mulai berdatangan. Mereka terbang berputar-putar di atas kepala Pak Agam, tertarik oleh wangi lilinnya. Awalnya hanya beberapa ekor, namun lama-kelamaan jumlahnya mencapai puluhan.
+
+"Iniiidiaaasodarahsodaraaaafenomenatakterdugaaaasekawananburungkolibriataumungkinlalatbesaaarentahlahpokoknyaterbangmengitaripakagaaaaamapakahiniakanmengganggukonsentrasinyaataumalahmemberikankeberuntungaaaanmarikitasaaksikanbersamaaaajangankemanamanaaaameskipunkitatahuandatidakakanbergerakcepatjugaaaahaahaa!" celoteh Mas Brebet.
+
+Burung-burung kolibri itu, alih-alih mengganggu, justru terbang dengan pola yang anehnya harmonis. Kepakan sayap mereka yang super cepat (kontras dengan segala sesuatu di sekitar) menciptakan pusaran angin mikro yang stabil di sekitar lilin Pak Agam. Angin ini, secara ajaib, justru melindungi api lilin dari hembusan angin liar dan membuatnya terbakar lebih efisien dan lambat. Pak Agam, yang awalnya sedikit khawatir, menyadari fenomena ini dan tersenyum tipis, senyum pertama yang terlihat di wajahnya sejak lomba dimulai. Mungkin ini adalah berkah dari cangkang telur penyu berusia seratus tahun.
+
+Sementara itu, Ibu Ratri mulai menunjukkan tanda-tanda kegelisahan. Lilin birunya memang tampak awet luar biasa, hampir tidak berkurang sama sekali. Namun, beberapa penonton bermata jeli (yang memiliki waktu luang sangat banyak untuk mengamati) mulai berbisik-bisik. Mereka melihat ada kabel tipis berwarna transparan yang menjulur dari bagian bawah lilin Ibu Ratri, masuk ke dalam lengan bajunya.
+
+"Adaaakabarburungberhembusssniiihsodarahsodaraaaakatanyaliliniburatriagaklaendaripadabiasanyaaaapakahiiniiinovasiteknologiatauuusesuatuyanglainyangtidakbolehdisebutkandalamperaturanyangtebalnyasepertikamusbahasaisyaratsipuuutnantikitaakanmintaketerangandaripanitiaaaayangmungkinnbarubisamemberikanjawabanminggudepaaaan!" seru Mas Brebet lagi, kali ini dengan nada sedikit investigatif.
+
+Panitia, yang bergerak dengan kecepatan khas Kotagede Lamban, memerlukan waktu dua hari penuh hanya untuk membentuk tim investigasi ad-hoc yang terdiri dari tiga orang. Tim ini kemudian memulai proses penyelidikan dengan mewawancarai saksi mata pertama, seekor semut yang kebetulan lewat di dekat kaki Ibu Ratri. Wawancara berlangsung alot karena semut tersebut hanya bisa berkomunikasi melalui feromon yang sulit diterjemahkan.
+
+## Babak IV: Klimaks yang Merayap
+
+Memasuki minggu kedua, garis finis yang berjarak lima puluh meter tampak seperti fatamorgana di ujung gurun kesabaran. Hanya tersisa lima peserta, termasuk Pak Agam dan Ibu Ratri. Lilin Pak Agam sudah hampir setengahnya, namun api lilinnya tetap stabil berkat bantuan tak terduga dari para kolibri filosofis yang kini sudah dianggap sebagai bagian dari timnya.
+
+Ibu Ratri, meskipun diselimuti rumor kecurangan, tetap melaju dengan ketenangan seorang ratu es. Lilin birunya masih tampak utuh secara mencurigakan. Tim investigasi panitia akhirnya berhasil mendapatkan kesimpulan sementara setelah seminggu penuh berdiskusi dan mengamati ulang rekaman video super lambat: lilin Ibu Ratri kemungkinan besar bukan lilin biasa, melainkan sebuah replika lilin yang ditenagai oleh baterai mikro berteknologi nano plasma dingin, sebuah teknologi yang dilarang keras dalam peraturan lomba Bab 7 Ayat 3(b) tentang "Sumber Api Non-Organik dan Manipulasi Termodinamika Lilin".
+
+Namun, mendiskualifikasi Ibu Ratri bukanlah perkara mudah. Prosesnya melibatkan pengisian formulir setebal bantal, rapat pleno dewan juri yang bisa berlangsung berbulan-bulan, dan hak banding yang memungkinkan Ibu Ratri untuk memperlambat proses lebih jauh lagi. Jadi, panitia memutuskan untuk "mengamati lebih lanjut" sambil berharap masalahnya selesai dengan sendirinya.
+
+Saat garis finis tinggal berjarak sekitar lima meter—perjalanan yang diperkirakan akan memakan waktu tiga sampai empat hari lagi—terjadi insiden kecil. Baron von Dengkur, kucing Ibu Ratri, yang bosan karena suplai makanan kalengnya terlambat datang (kurir makanannya terjebak macet di persimpangan jalan yang lampunya hijau selama dua hari), tiba-tiba terbangun dari dengkurannya. Merasa lapar dan sedikit kesal, ia melompat ke arah piring lilin Ibu Ratri, mungkin mengira bintik perak di lilin itu adalah ikan teri kering.
+
+Lompatan Baron von Dengkur, meskipun dilakukan dengan standar kecepatan kucing normal, terasa seperti ledakan sonik di tengah keheningan lambat Kotagede Lamban. Lompatan itu menyenggol lengan Ibu Ratri, menyebabkan lilin birunya terjatuh. Dan saat itulah rahasianya terbongkar. Lilin itu tidak pecah atau meleleh saat jatuh, melainkan mengeluarkan bunyi "klik" pelan dan lampunya padam. Terlihat jelas sebuah port USB mini di bagian bawahnya.
+
+"Tidaaaakterdugaaaasekaliiiisodarahsodaraaaainsidenkucingmengungkapsegalanyaaaaliliniburatriiiiiternyataaaagadgetcanggihpemirsahpemirsaaaah! Iniiiskandalterbesardalamsejarahperlaaaambaaaan! Iburaaatrididiskualifikasiisecaraaaaklamaaaasiii!" teriak Mas Brebet dengan kecepatan penuh, hampir membuat pengeras suaranya meleleh.
+
+Kerumunan penonton terkesiap secara kolektif, sebuah proses yang memakan waktu sekitar sepuluh menit. Ibu Ratri hanya mengangkat bahu dengan elegan, mengambil "lilin"-nya, dan berjalan pergi dengan kecepatan normal—sebuah tindakan yang dianggap sangat vulgar di Kotagede Lamban—sambil menggumamkan sesuatu tentang bagaimana seni sejati tidak pernah dihargai.
+
+## Babak V: Finis yang Dinanti (dan Piala yang Agak Mengecewakan)
+
+Dengan didiskualifikasinya Ibu Ratri, jalan menuju kemenangan terbuka lebar bagi Pak Agam Gemawan. Tiga peserta lainnya sudah menyerah beberapa hari sebelumnya karena alasan bervariasi, mulai dari lilin yang padam karena bersin yang tertahan terlalu lama hingga memutuskan bahwa menatap awan bergerak lebih menarik.
+
+Pak Agam, dengan sisa lilin sekitar seperempatnya dan diiringi kepakan sayap kolibri filosofis yang setia, akhirnya melintasi garis finis tiga hari kemudian. Proses melintasi garis itu sendiri memakan waktu hampir enam jam. Tidak ada sorak-sorai gegap gempita, melainkan tepuk tangan yang sangat-sangat pelan dan berlangsung lama dari para penonton yang masih terjaga.
+
+Upacara penyerahan hadiah diadakan keesokan harinya (karena panitia perlu istirahat setelah bekerja "keras" mengamati lomba). Lurah Perlahan Budi, dengan gerakan yang agung namun lambat, menyerahkan hadiah utama kepada Pak Agam: Piala Keong Emas Murni (Berlapis Timah). Piala itu berbentuk keong berwarna emas kusam, dan saat Pak Agam menerimanya, ia bisa merasakan lapisan timah tipis di bawah cat emasnya. Di plakatnya tertulis: "Juara Lomba Lilin Leleh Lambat Antar-Kelurahan ke-178. Selamat. Jangan Cepat-cepat."
+
+"Bagaimaaanaperasaaaanandaaapakagaaamsetelahmemenangkanperlombaanpalingbergengsiiiiniduniaaaakhirattt!" tanya Mas Brebet, menyodorkan mikrofon kalengnya.
+
+Pak Agam menatap piala di tangannya, lalu menatap lilinnya yang kini tinggal puntung kecil berasap tipis. Para kolibri filosofis mulai terbang pergi satu per satu, mungkin mencari aroma eksotis lainnya. Ia menarik napas panjang—proses yang memakan waktu sekitar dua menit—dan menjawab dengan suara pelan namun jelas, "Rasanya... cukup memuaskan. Tapi saya rasa, prosesnya lebih penting daripada tujuannya. Dan aroma melati layu tadi... sungguh inspiratif."
+
+Ia tidak terlalu peduli pialanya hanya berlapis timah. Baginya, kemenangan sejati adalah berhasil menjaga api lilin tetap menyala sambil bergerak selambat mungkin, ditemani burung-burung kolibri yang mengapresiasi aroma karyanya. Di Kotagede Lamban, itulah pencapaian tertinggi. Ia pun berjalan pulang, dengan langkah yang sangat, sangat, sangat perlahan, menikmati setiap momen ketidak tergesa-gesaan itu. Lomba berikutnya baru akan diadakan tahun depan, memberinya banyak waktu untuk menyempurnakan resep lilinnya dan mungkin melatih beberapa siput lagi.
+
+---
+**Illustration:** "An elderly Indonesian man, Pak Agam, crossing a finish line extremely slowly. He holds a ceramic plate with a tiny stump of a lit candle. Dozens of tiny, philosophical-looking hummingbirds with curved beaks flutter harmoniously around the candle flame, creating a stable micro-vortex. In the background, the race commentator Mas Brebet yells into a tin can microphone with frantic energy, contrasting the slow surroundings. The trophy, a dull gold snail statue labeled '(Berlapis Timah)', sits waiting. The overall mood is peaceful absurdity in extreme slow motion."

@@ -1,0 +1,84 @@
+# Manual Pembesaran Makhluk Bersisik yang Kebetulan Bernapas Asap
+
+Pak Suparjo menatap halaman 47 buku panduan di tangannya dengan kening berkerut lebih dalam dari biasanya. Padahal, kerutan di kening Pak Suparjo biasanya sudah cukup untuk dijadikan peta topografi wilayah perbukitan kecil. Buku bersampul hijau lumut dengan judul bombastis "Panduan Lengkap Pemeliharaan Naga Rumahan Skala Personal (Edisi Nusantara Tropis, Revisi ke-8.3b)" ini terasa semakin membingungkan setiap kali ia mencoba memahaminya. Di halaman 47, bagian "Manajemen Emosi Reptilia Berapi Ringan", tertulis instruksi yang agak janggal: "Apabila subjek (selanjutnya disebut 'Yang Mulia Gluduk', atau nama panggilan kesayangan lainnya yang disetujui bersama melalui musyawarah mufakat tiga pihak—Anda, subjek, dan perwakilan RT setempat jika diperlukan) menunjukkan tanda-tanda kejengkelan minor (ditandai dengan kepulan asap beraroma petai rebus), segera alihkan perhatiannya dengan teka-teki silang tingkat lanjut atau mengajaknya berdiskusi tentang fluktuasi harga bawang merah di pasar induk."
+
+Masalahnya, Gluduk, naga rumahan skala personal yang kini meringkuk di sudut ruang tamu sambil mengunyah sandal jepit Pak Suparjo dengan ekspresi bosan, tidak tampak tertarik pada teka-teki silang. Jangankan tingkat lanjut, TTS dari koran bekas kemarin saja hanya diliriknya sekilas sebelum kembali fokus pada destruksi alas kaki. Diskusi harga bawang merah juga tampaknya bukan opsi yang menarik minat seekor makhluk yang, menurut Bab 2 buku panduan, seharusnya lebih tertarik pada "bongkahan obsidian murni atau perhiasan emas 24 karat (imitasi tidak disarankan, dapat menyebabkan gangguan pencernaan dan krisis identitas)."
+
+## Bab Satu: Kedatangan Paket yang Tidak Dipesan dan Konsekuensinya pada Rutinitas Pagi
+
+Semua kekacauan ini dimulai tiga minggu lalu, ketika sebuah paket misterius tiba di depan pagar rumah Pak Suparjo di kompleks perumahan Griya Tentram Asri Sentosa VII, Depok. Paket itu berbentuk peti kayu kasar, tanpa alamat pengirim yang jelas, hanya stempel bergambar naga sedang minum es teh manis dan tulisan "Penerbit & Logistik Antar-Dimensi Sinar Kencana Abadi Jaya Makmur Sentosa (Divisi Fauna Eksotis Rumahan)". Pak Suparjo, seorang pensiunan pegawai tata usaha departemen arsip yang hidupnya teratur seperti jadwal kereta komuter (sebelum ada gangguan sinyal, tentunya), sama sekali tidak ingat memesan apa pun dari entitas dengan nama sepanjang dan semegah itu.
+
+Di dalam peti, terbaring sebutir telur berbintik ungu seukuran semangka jenis non-hibrida, diselimuti jerami yang anehnya beraroma melati dan kapur barus. Terselip di sampingnya adalah buku panduan tebal yang kini menjadi sumber sakit kepala utama Pak Suparjo. Awalnya ia mengira ini semacam lelucon rumit dari cucunya yang kuliah di jurusan desain komunikasi visual—anak itu memang punya selera humor yang ajaib. Namun, ketika telur itu retak dua hari kemudian dan mengeluarkan sesosok makhluk reptil kecil berwarna perunggu kusam yang langsung mendesis padanya sebelum mencoba memakan gagang sapu, Pak Suparjo mulai curiga bahwa ini bukanlah properti tugas kuliah.
+
+Buku panduan itu, terlepas dari instruksinya yang seringkali abstrak dan kurang aplikatif, adalah satu-satunya pegangan Pak Suparjo. Halaman-halamannya penuh dengan diagram aneh yang lebih mirip karya seni instalasi daripada petunjuk teknis, peringatan keselamatan yang melibatkan potensi "ledakan konfeti spontan akibat kebahagiaan naga yang berlebihan", dan bab khusus tentang "Etika Berbagi Camilan Keripik Singkong dengan Peliharaan Bersisik Anda". Penerbitnya, Sinar Kencana Abadi Jaya Makmur Sentosa (atau SKAJMS, seperti yang disingkat pada halaman hak cipta, diapit oleh logo sponsor berupa merek minuman soda lokal yang sudah tidak beredar sejak tahun 90-an), tampaknya menganggap memiliki naga di rumah adalah hal yang lumrah, setara dengan memelihara ikan cupang atau burung perkutut.
+
+Gluduk—nama yang tertera di akta kelahiran (atau "Sertifikat Penetasan Resmi", menurut buku panduan) yang ajaibnya muncul di bawah bantal Pak Suparjo keesokan paginya—tumbuh dengan kecepatan yang mengkhawatirkan. Dalam tiga minggu, ia sudah mencapai ukuran seekor anjing beagle dewasa, meskipun bentuknya lebih mirip persilangan antara komodo yang kurang tidur dan mesin pembuat kopi yang rewel. Warnanya tetap perunggu kusam, sisiknya tidak berkilauan seperti yang dijanjikan gambar sampul buku panduan (yang menampilkan naga megah berlatar matahari terbenam di atas Gunung Salak), dan alih-alih menyemburkan api, Gluduk hanya mampu menghasilkan kepulan asap tipis yang, seperti disebutkan di manual, seringkali beraroma aneh. Minggu lalu sempat beraroma durian montong, kemarin bau sangit bekas setrikaan. Hari ini, petai rebus.
+
+Rutinitas pagi Pak Suparjo yang biasanya terdiri dari senam ringan, membaca koran sambil minum kopi tubruk, dan menyiram tanaman anggrek, kini berubah total. Paginya dimulai dengan kepanikan ringan saat memeriksa apakah Gluduk masih ada di tempat tidurnya (sebuah keranjang cucian besar yang dilapisi handuk bekas) atau sudah berkelana mencari petualangan destruktif di sudut lain rumah. Kemudian, sesi sarapan yang menegangkan: buku panduan menyarankan menu "Bebatuan Pilihan Bernutrisi Tinggi" atau "Logam Mulia Kadar Rendah Sebagai Suplemen". Pak Suparjo sudah mencoba menawarkan batu kali dari taman depan dan koin Rp 500,- lama, namun Gluduk hanya menatapnya dengan pandangan menghina sebelum kembali menggerogoti kaki meja makan jati warisan mertua. Satu-satunya yang berhasil menarik minat Gluduk sejauh ini adalah *rempeyek* kacang buatan Bu Parmi, tetangga sebelah, yang sering mengiriminya sebagai bentuk simpati (atau mungkin rasa ingin tahu yang terselubung) atas "peliharaan baru" Pak Suparjo.
+
+## Bab Dua: Interaksi Sosial dan Misteri Saus Sambal
+
+Keberadaan Gluduk tentu saja tidak luput dari perhatian lingkungan sekitar. Bu Parmi, dengan radar gosipnya yang setajam antena parabola, adalah orang pertama yang menyadari ada sesuatu yang tidak biasa di rumah Pak Suparjo. Awalnya ia mengira Pak Suparjo mengadopsi anjing jenis baru yang sangat berisik saat mengunyah.
+
+"Pak Suparjo," sapanya suatu sore dari balik pagar pembatas yang ditumbuhi kembang sepatu, "itu suara apa ya di dalam rumah Bapak? Kok *kratak-krutuk* terus? Lagi renovasi?"
+
+Pak Suparjo, yang saat itu sedang berusaha mencegah Gluduk menelan remot TV (karena buku panduan Bab 5 Pasal 3 Ayat c melarang keras konsumsi plastik polikarbonat), hanya bisa tersenyum kaku. "Oh, itu... eh... proyek seni, Bu. Dari kayu. Sedang saya amplas."
+
+Bu Parmi menyipitkan mata. "Oh, proyek seni? Tapi kok kemarin saya lihat ada asap tipis keluar dari ventilasi dapur Bapak? Baunya agak aneh, kayak... petai?"
+
+Sejak saat itu, Pak Suparjo berusaha keras menjaga Gluduk agar tidak terlalu mencolok. Ini sulit, mengingat Gluduk punya kebiasaan berjemur di teras pada jam-jam sibuk ketika anak-anak pulang sekolah atau ibu-ibu kompleks sedang arisan keliling. Beberapa kali Pak Suparjo harus buru-buru menarik Gluduk masuk ke dalam rumah saat melihat Pak RT melintas dengan sepedanya, berpura-pura sedang membersihkan selokan atau mengagumi awan.
+
+Buku panduan, tentu saja, punya solusi untuk ini. Di bagian "Integrasi Sosial Naga Anda dengan Komunitas Lokal", disarankan untuk "mengadakan acara perkenalan informal, misalnya dengan menyediakan hidangan ringan berupa lumut bakar dan air rendaman batu akik". Pak Suparjo memutuskan untuk mengabaikan saran ini, khawatir acara tersebut akan berakhir dengan kedatangan tim gegana atau minimal petugas dinas peternakan dengan surat tilang kepemilikan fauna tidak teridentifikasi.
+
+Satu bagian dalam buku panduan yang selalu menarik perhatian Pak Suparjo, namun belum berani ia coba, adalah Bab 7b: "Perawatan Sisik Optimal Menggunakan Bahan Dapur Sehari-hari". Di situ terdapat sub-bagian yang sangat spesifik: "Teknik Pemolesan Sisik Kusam dengan Saus Sambal Ekstra Pedas (Merek Lokal Lebih Disarankan untuk Hasil Maksimal)". Prosedurnya dijelaskan dengan sangat rinci, lengkap dengan diagram arah usapan (pola melingkar berlawanan arah jarum jam) dan peringatan untuk menggunakan sarung tangan tahan panas dan kacamata pelindung "untuk menghindari percikan antusiasme subjek". Pak Suparjo menyimpan informasi ini di benaknya, menganggapnya sebagai salah satu dari sekian banyak keanehan buku tersebut. Saus sambal? Untuk memoles sisik naga? Kedengarannya lebih absurd daripada saran memberi makan batu kali.
+
+Kehidupan Pak Suparjo dan Gluduk berjalan dalam ritme absurditas yang mulai terasa normal. Gluduk masih lebih menyukai *rempeyek* daripada obsidian, sesekali mengeluarkan asap beraroma kuliner tak terduga (pernah sekali beraroma gulai kambing, membuat Pak Suparjo tiba-tiba lapar), dan menghabiskan sebagian besar waktunya tidur atau menatap dinding dengan ekspresi filosofis yang sulit diartikan. Pak Suparjo, di sisi lain, semakin mahir menyembunyikan keberadaan Gluduk dan menjawab pertanyaan-pertanyaan penuh selidik dari Bu Parmi dengan alasan-alasan yang semakin kreatif ("Itu bukan asap, Bu, itu uap dari mesin setrika terbaru saya, teknologi Jerman!")
+
+## Bab Tiga: Insiden Tukang Kredit Keliling dan Kegunaan Tak Terduga Saus Sambal
+
+Suatu Selasa siang yang terik, ketika Pak Suparjo sedang mencoba mengajari Gluduk trik sederhana (mengangkat kaki kanan jika setuju, kaki kiri jika tidak setuju—sesuai instruksi Bab 9: "Komunikasi Dasar Non-Verbal"), bel rumahnya berbunyi nyaring. Gluduk, yang jelas-jelas tidak setuju dengan sesi latihan ini, hanya mendengus dan membalikkan badan.
+
+Di depan pintu berdiri seorang pria berperawakan kurus, mengenakan kemeja batik yang warnanya sedikit pudar, membawa tas selempang besar. "Selamat siang, Bapak," sapanya dengan senyum lebar yang terasa sedikit memaksa. "Perkenalkan, saya Bambung dari Koperasi Simpan Pinjam 'Maju Mundur Bersama'. Kami sedang ada promo spesial pinjaman lunak tanpa agunan, bunga ringan cicilan bersahabat..."
+
+Pak Suparjo, yang alergi terhadap segala bentuk penawaran kredit sejak insiden kartu kredit beberapa tahun silam (ceritanya panjang dan melibatkan tagihan misterius untuk langganan majalah perlebahan internasional), hendak menolak dengan sopan ketika Gluduk tiba-tiba muncul dari belakangnya. Mungkin tertarik oleh suara asing atau aroma parfum melati murah yang dipakai si tukang kredit, Gluduk berjalan pelan ke arah pintu, kepalanya miring, menatap Bambung dengan mata reptilnya yang datar.
+
+Bambung terdiam. Senyumnya membeku. Matanya melebar. "I-itu... anjing Bapak... jenis apa ya?" tanyanya terbata-bata, pandangannya terpaku pada sisik perunggu kusam Gluduk dan kepulan asap tipis beraroma (kali ini) kerak nasi gosong yang keluar dari hidungnya.
+
+"Oh, ini..." Pak Suparjo bingung mencari alasan. Proyek seni dari kayu? Mesin setrika Jerman? Rasanya tidak ada yang cocok. "...ini Gluduk."
+
+Sebelum Pak Suparjo sempat menjelaskan lebih lanjut (atau mungkin mengarang cerita tentang persilangan genetik antara iguana dan ayam kalkun), Gluduk maju selangkah lagi dan mengeluarkan suara geraman rendah dari tenggorokannya. Suara itu tidak terlalu keras, tapi cukup untuk membuat bulu kuduk Bambung berdiri.
+
+"Wah, anjingnya... galak ya, Pak?" kata Bambung, mundur selangkah. "Sepertinya saya salah alamat. Mungkin saya permisi dulu, Pak. Promo berlaku sampai besok, kalau Bapak berubah pikiran..." Pria itu berbalik badan begitu cepat hingga hampir tersandung kakinya sendiri, dan menghilang di tikungan jalan dengan kecepatan yang mengesankan untuk seseorang yang membawa tas seberat itu.
+
+Pak Suparjo menatap Gluduk, yang kini sudah kembali ke posisinya di sudut ruangan, tampak acuh tak acuh seolah tidak terjadi apa-apa. "Hmm," gumam Pak Suparjo. "Ternyata kamu ada gunanya juga selain menghabiskan *rempeyek*."
+
+Insiden itu memberi Pak Suparjo sebuah ide. Jika kehadiran Gluduk saja bisa menakuti tukang kredit, mungkin ada cara lain untuk memanfaatkan... potensinya? Malam itu, sambil mengamati Gluduk yang tertidur pulas (dan mendengkur seperti mesin diesel tua), Pak Suparjo membuka kembali buku panduan "Panduan Lengkap Pemeliharaan Naga Rumahan Skala Personal". Matanya tertuju pada Bab 7b, bagian tentang pemolesan sisik dengan saus sambal.
+
+Sebuah rencana gila mulai terbentuk di benaknya. Bagaimana jika... bagaimana jika sisik Gluduk yang kusam itu sebenarnya bisa dibuat berkilau? Mungkin tidak seperti di sampul buku, tapi cukup untuk membuatnya terlihat... lebih mengintimidasi? Atau setidaknya, lebih aneh?
+
+Keesokan paginya, dengan tekad bulat (dan sebotol besar saus sambal ekstra pedas merek lokal cap Jempol Api yang dibelinya khusus dari warung depan), Pak Suparjo mendekati Gluduk yang sedang asyik mengunyah ujung karpet.
+
+"Gluduk," katanya dengan nada serius, "kita perlu bicara. Tentang penampilanmu."
+
+Gluduk mengangkat kepalanya, menatap Pak Suparjo dengan pandangan 'apa-lagi-sekarang?'.
+
+Pak Suparjo menunjukkan botol saus sambal. "Menurut buku ini," ia menunjuk buku panduan yang terbuka di halaman relevan, "ini bisa membuat sisikmu... yah... lebih menarik."
+
+Gluduk mendengus, mengeluarkan kepulan asap beraroma terasi bakar. Pak Suparjo mengartikannya sebagai persetujuan yang enggan. Mengikuti instruksi manual (lengkap dengan sarung tangan cuci piring dan kacamata renang anaknya yang sudah lama tidak terpakai), Pak Suparjo mulai mengoleskan saus sambal ke punggung Gluduk dengan gerakan melingkar berlawanan arah jarum jam.
+
+Awalnya tidak terjadi apa-apa. Gluduk hanya diam, mungkin menikmati sensasi pijatan pedas itu. Namun, setelah beberapa menit, sesuatu yang aneh mulai terjadi. Sisik perunggu kusam Gluduk mulai memancarkan kilau kemerahan redup. Bukan kilau metalik seperti emas atau perak, melainkan lebih seperti... kilau cabai segar yang baru digiling. Dan yang lebih aneh lagi, aroma asap yang keluar dari hidung Gluduk berubah menjadi wangi manis pedas yang samar-samar mirip aroma... ayam bakar bumbu rujak?
+
+Pak Suparjo mundur selangkah, mengamati hasil karyanya. Gluduk kini tampak seperti naga yang baru saja selesai melakukan spa bumbu dapur. Kilau kemerahannya memang tidak membuatnya tampak garang, malah sedikit... meriah?
+
+## Bab Empat: Dampak Tak Terduga dari Perawatan Kecantikan dan Kesimpulan Sementara
+
+Efek pemolesan saus sambal ternyata tidak terduga. Gluduk yang kini berkilauan merah redup dan beraroma ayam bakar menarik perhatian lebih banyak lagi. Bukan dari manusia, tapi dari jenisnya sendiri. Sore itu, saat Gluduk sedang berjemur di teras dengan penampilan barunya, seekor naga lain—berukuran sedikit lebih kecil, berwarna hijau lumut, dan tampak sama kakunya—mendarat dengan canggung di atap garasi Pak Suparjo.
+
+Kedua naga itu saling bertatapan dalam diam selama beberapa menit. Tidak ada api, tidak ada geraman. Hanya pertukaran pandangan datar yang intens, diselingi kepulan asap (yang satu beraroma ayam bakar, yang satu beraroma... gudeg Jogja?). Akhirnya, naga hijau itu melompat turun ke teras, mendekati Gluduk, dan menyodorkan sepotong *bakwan jagung* yang entah didapatnya dari mana. Gluduk menerima *bakwan* itu, mengunyahnya perlahan, lalu balas menyodorkan sisa sandal jepit Pak Suparjo yang belum habis dimakannya.
+
+Pak Suparjo, yang mengintip dari balik tirai jendela, hanya bisa menghela napas. Ternyata saus sambal itu bukan untuk intimidasi, tapi semacam... parfum penarik jodoh versi naga? Buku panduan sama sekali tidak menyebutkan potensi efek samping romantis ini.
+
+Ia kembali menatap buku "Panduan Lengkap Pemeliharaan Naga Rumahan Skala Personal". Mungkin sudah saatnya ia membaca Bab 15: "Menangani Kunjungan Tamu Tak Diundang (Termasuk Mertua Naga dan Petugas Sensus Fauna Antar-Dimensi)". Atau mungkin lebih baik ia menyerah saja, membuatkan kedua naga itu *rempeyek* dalam porsi besar, dan berharap mereka tidak memutuskan untuk membangun sarang di atas parabola TV-nya. Memelihara naga rumahan, ternyata, jauh lebih rumit daripada sekadar mengikuti instruksi—terutama jika instruksinya melibatkan teka-teki silang dan saus sambal. Setidaknya, rumahnya kini bebas dari tukang kredit keliling. Selalu ada sisi positif, bukan? Mungkin.
+
+---
+**Illustration:** "An elderly Indonesian man (Pak Suparjo), wearing oversized swimming goggles and yellow dishwashing gloves, nervously dabbing bright red chili sauce onto the dull bronze scales of a small, grumpy-looking dragon (Gluduk) the size of a beagle, using a circular motion. The dragon looks unimpressed, puffing a thin wisp of smoke that smells vaguely of burnt toast. In the background, a ridiculously thick user manual titled 'Panduan Naga Rumahan' is open on a nearby table."

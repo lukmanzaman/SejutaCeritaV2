@@ -1,0 +1,131 @@
+# Entitas Malam dan Algoritma Alpukat
+
+## Jatmiko dan Ritual Tengah Malam
+
+Jatmiko Plintir menjalani hidup yang, secara objektif, bisa digambarkan sebagai monoton yang dipoles hingga berkilau oleh kebosanan kronis. Hari-harinya adalah simfoni rutinitas yang sama: bangun pada jam yang sama dengan alarm yang sama yang memainkan nada dering polifonik usang dari era ponsel lipat, menyeret diri ke pekerjaan yang sama di departemen pengarsipan data interspesies (yang kedengarannya jauh lebih menarik daripada kenyataannya, karena sebagian besar melibatkan pemilahan formulir pajak jamur lendir), pulang ke apartemen studio yang sama yang dindingnya tampaknya secara aktif menyerap cahaya dan keceriaan, dan makan malam yang sama berupa mi instan rasa kari ayam yang dimasak dengan tingkat kematangan yang konsisten: sedikit terlalu lembek.
+
+Namun, ketika jarum jam merayap melewati tengah malam, sebuah transformasi halus terjadi. Jatmiko, yang tadinya merupakan gumpalan apatis berkacamata tebal, berubah menjadi… yah, gumpalan apatis berkacamata tebal yang duduk lebih tegak di kursinya, diterangi oleh cahaya biru dingin dari layar ponsel pintarnya dan cahaya kuning redup dari radio tua berdebu di sudut ruangan. Ini adalah ritualnya, pelariannya, jangkar kewarasannya di lautan mediokritas: mendengarkan Radio Gelombang Otak Kusut (RGOK) sambil mengabdikan sisa-sisa energi mentalnya pada mahakarya interaktif bernama "Penjaga Laci Terakhir".
+
+RGOK bukanlah stasiun radio biasa. Mengudara pada frekuensi yang tampaknya hanya bisa ditangkap oleh radio-radio yang diproduksi antara tahun 1978 dan 1983, atau oleh alat tambal gigi tertentu yang mengandung amalgam langka, RGOK adalah anomali sonik. Dipandu oleh entitas vokal yang hanya dikenal sebagai Bapak Suara Tanpa Nama – suaranya datar, tanpa emosi, seolah-olah dibacakan dari kartu catatan oleh robot yang sedang mengalami krisis paruh baya – siarannya adalah campuran surealis dari musik lift yang dimainkan terbalik, segmen nasihat hubungan untuk spesies yang belum ditemukan, ramalan cuaca yang melibatkan hujan meteorit kecil dan kemungkinan gerhana matahari lokal di dalam lemari es Anda, serta jeda iklan untuk produk-produk seperti "Semir Sepatu Rasa Keju" dan "Kit Perbaikan Paradoks Waktu Rumahan".
+
+Malam ini, Bapak Suara Tanpa Nama sedang membahas topik yang sangat menarik: "Implikasi Filosofis dari Kaus Kaki yang Hilang di Mesin Cuci". Jatmiko mendengarkan dengan separuh telinga, pikirannya lebih terfokus pada layar ponselnya.
+
+Di sana, "Penjaga Laci Terakhir" bersinar dengan kemegahannya yang minimalis. Ini adalah *idle game*, sebuah genre yang dirancang untuk dimainkan dengan tidak benar-benar memainkannya. Tujuan utamanya? Mengisi laci virtual dengan barang-barang virtual. Itu saja. Tidak ada naga untuk dibunuh, tidak ada putri untuk diselamatkan, hanya laci digital tak berdasar dan aliran barang virtual yang tak ada habisnya untuk dikumpulkan. Barang-barangnya pun absurd: klip kertas berkarat, kancing baju motif brokoli, tutup botol soda dari merek yang tidak pernah ada, debu kosmik (dijual per gram), dan sesekali, item 'langka' seperti foto polaroid seekor wombat yang mengenakan topi fedora.
+
+Progresnya sangat lambat. Anda mendapatkan 'Poin Laci' per detik, yang dapat digunakan untuk meningkatkan 'Kecepatan Pengisian Laci' atau membuka 'Slot Barang Baru'. Ada juga mata uang premium, 'Kilau Kepuasan Semu', yang bisa dibeli dengan uang sungguhan atau didapatkan dengan sangat lambat melalui pencapaian seperti "Mengumpulkan 10.000 Klip Kertas Berkarat". Jatmiko tidak pernah membeli Kilau Kepuasan Semu. Dia adalah seorang puritan Penjaga Laci.
+
+Malam ini adalah malam yang besar. Setelah berminggu-minggu menabung Poin Laci dan sesekali mengklik iklan pop-up yang menjanjikan peningkatan libido alpukat (yang anehnya memberinya bonus Poin Laci kecil), Jatmiko akhirnya mampu membeli *upgrade* langka: "Garam Pengusir Kelembapan Dimensi Saku". Deskripsinya hanya berbunyi: "Menjaga barang-barang saku Anda tetap kering, bahkan dalam kondisi hiper-lembap antar-dimensi. Efek samping mungkin termasuk sedikit distorsi realitas lokal." Harganya mahal, setara dengan tiga minggu pengumpulan Poin Laci pasif. Tapi Jatmiko merasa itu sepadan. Lacinya terasa… lembap akhir-akhir ini. Tentu saja, ini laci virtual, tapi Jatmiko merasakan kelembapan itu di jiwanya. Atau mungkin itu hanya AC apartemennya yang perlu diservis.
+
+"Dan ingat, pendengar," suara monoton Bapak Suara Tanpa Nama memecah keheningan, "jika Anda menemukan diri Anda dalam situasi di mana kaus kaki kiri Anda secara konsisten menghilang tetapi kaus kaki kanan Anda selalu kembali dengan aroma samar bunga lavender dan penyesalan eksis… maksud saya, penyesalan ringan… mungkin sudah waktunya mempertimbangkan rotasi kuantum lemari pakaian Anda."
+
+Jatmiko mengangguk pelan, matanya masih terpaku pada ikon garam berkilauan di layar ponselnya. Rotasi kuantum lemari pakaian. Masuk akal. Mungkin itu juga yang menyebabkan kelembapan di lacinya. Dia harus mencatatnya.
+
+## Suara dari Eter dan Laci yang Semakin Penuh
+
+Beberapa malam kemudian, ritual Jatmiko berlanjut. Apartemennya semakin menyerupai studi kasus tentang entropi termodinamika – tumpukan piring kotor di wastafel membentuk ekosistemnya sendiri, tumpukan majalah lama mengancam akan mencapai ketinggian kritis dan membentuk singularitas gravitasi lokal. Tapi laci virtual Jatmiko di "Penjaga Laci Terakhir"? Itu adalah surga keteraturan digital. Rapi, terorganisir (sebisa mungkin untuk tumpukan sampah virtual), dan yang terpenting, setelah penerapan Garam Pengusir Kelembapan Dimensi Saku, terasa jauh lebih… kering. Setidaknya, begitulah yang Jatmiko yakini.
+
+Malam itu, RGOK membuka siarannya dengan pengumuman layanan masyarakat yang tidak biasa. "Perhatian, warga," kata Bapak Suara Tanpa Nama, nadanya setenang permukaan danau beku di bulan Pluto. "Laporan terbaru menunjukkan adanya peningkatan anomali kelembapan sporadis di beberapa sektor. Warga diimbau untuk menjaga barang-barang berharga, terutama yang disimpan di ruang terbatas seperti laci, saku, atau kompartemen sarung tangan, tetap kering. Gunakan desikan yang sesuai. Kelembapan berlebih dapat menyebabkan… ketidaknyamanan."
+
+Jatmiko hampir menjatuhkan ponselnya. Anomali kelembapan? Di beberapa sektor? Bapak Suara Tanpa Nama baru saja mengkonfirmasi apa yang sudah dia rasakan! Itu bukan AC-nya! Itu adalah fenomena nyata! Dan dia, Jatmiko Plintir, dengan Garam Pengusir Kelembapan Dimensi Saku miliknya, berada di garis depan pertahanan melawan… yah, melawan apa pun yang disebabkan oleh kelembapan anomali itu. Mungkin jamur interdimensional. Atau karat kosmik.
+
+Dia menatap layar ponselnya dengan intensitas baru. Setiap Poin Laci yang terkumpul, setiap item baru yang muncul di lacinya – karet gelang fosil, baterai AAA bekas pakai, kunci Allen ukuran metrik yang tidak sesuai dengan apa pun di alam semesta ini – terasa seperti amunisi dalam perang melawan kelembapan yang tak terlihat. Dia mulai mengklik iklan pop-up dengan semangat baru, mengabaikan janji-janji tentang pil penumbuh rambut untuk jari kaki atau skema investasi piramida berbasis ubi jalar. Semua demi Poin Laci. Semua demi menjaga lacinya tetap kering.
+
+"Dan sekarang," lanjut Bapak Suara Tanpa Nama, "kita beralih ke segmen reguler kita: 'Apakah Itu Awan atau Hanya Perasaan Takut yang Mengambang?' Hari ini kita akan membahas formasi awan kumulonimbus yang menyerupai wajah paman Anda yang paling tidak Anda sukai."
+
+Jatmiko, bagaimanapun, sudah tidak mendengarkan detailnya. Otaknya berputar, mencoba menghubungkan titik-titik yang mungkin bahkan tidak ada. Garam dimensi saku… anomali kelembapan… siaran radio… Semuanya terasa terhubung. Game ini bukan sekadar game. Radio ini bukan sekadar radio. Ini adalah… sesuatu yang lain. Sesuatu yang lebih besar. Dia bisa merasakannya, sama pastinya seperti dia bisa merasakan sensasi samar kesemutan di ujung jarinya setiap kali dia berhasil mengumpulkan seratus tutup botol virtual.
+
+Narasinya, yang sebelumnya hanya merupakan renungan internal seorang pria kesepian yang bermain game konyol, kini mulai mengambil nada epik di kepalanya. Dia bukan lagi Jatmiko Plintir, petugas arsip rendahan. Dia adalah Sang Penjaga Laci, Pelindung Kekeringan, Pendengar Gelombang Otak Kusut. Misinya jelas: terus kumpulkan barang, terus tingkatkan laci, dan terus dengarkan petunjuk dari Bapak Suara Tanpa Nama. Dunia – atau setidaknya, dunianya yang berpusat pada laci – bergantung padanya.
+
+Tentu saja, jika ada pengamat objektif yang mengintip ke apartemen Jatmiko malam itu, mereka mungkin hanya akan melihat seorang pria yang menatap ponselnya dengan tatapan kosong, sesekali menggaruk perutnya, dikelilingi oleh kekacauan domestik yang mengkhawatirkan, sementara radio mengeluarkan suara statis yang diselingi dengan resep sup bawang menggunakan air mata buaya sebagai bahan utama. Tapi di benak Jatmiko, dia sedang berada di pusat badai kosmik, pertempuran antara keteraturan laci dan kekacauan lembap. Dan sejauh ini, berkat garam virtualnya, dia merasa dia menang.
+
+## Fenomena Selai Kacang dan Bisikan Penguin
+
+Keanehan mulai merembes dari dunia digital dan sonik ke realitas Jatmiko yang sudah agak rapuh. Dimulai dengan selai kacang. Suatu pagi, Jatmiko mendapati stoples selai kacang favoritnya – merek "Gurih Nampol" dengan potongan kacang ekstra besar – benar-benar kosong. Bukan hanya habis, tapi kosong seperti baru dicuci bersih, tanpa bekas minyak atau remah kacang sedikit pun. Awalnya dia mengira itu ulahnya sendiri dalam keadaan setengah tidur, mungkin mengidam tengah malam yang terlupakan. Tapi kemudian, dia mendengar desas-desus di kantor. Bu Retno dari bagian penggandaan dokumen mengeluh stoples selai kacangnya juga lenyap misterius. Pak Bejo dari keamanan mengaku melihat bayangan kecil berbulu menyelinap keluar dari dapur kantor semalam, membawa sesuatu yang mencurigakan berbentuk stoples.
+
+Berita lokal, yang biasanya melaporkan peristiwa seismik seperti kucing terjebak di pohon atau kontroversi pemilihan ketua RT, mulai menayangkan segmen pendek tentang "Kelangkaan Selai Kacang yang Membingungkan". Rak-rak di supermarket kosong. Harga selai kacang di pasar gelap (yang entah bagaimana tiba-tiba muncul) meroket. Teori konspirasi bermunculan: kartel tupai, sabotase industri oleh produsen selai nanas, atau bahkan serangan alien yang secara spesifik mengincar kudapan berbasis kacang.
+
+Malam itu, RGOK tampaknya memberikan jawaban, meskipun seperti biasa, dalam bentuk teka-teki yang dibungkus absurditas. Bapak Suara Tanpa Nama, setelah segmen panjang tentang cara berkomunikasi dengan tanaman hias menggunakan kode Morse dan sendok sup, tiba-tiba berkata, "Dan sebuah catatan singkat untuk para pengamat fauna nokturnal. Telah terdeteksi adanya migrasi tak terduga dari spesies *Pygoscelis dormiens*, atau yang lebih dikenal sebagai Penguin Berbaju Piyama. Mereka terlihat bergerak dalam kelompok-kelompok kecil di daerah perkotaan, tampaknya tertarik pada sumber makanan baru. Harap waspada terhadap jejak kaki berselaput kecil dan aroma samar ikan sarden basi."
+
+Penguin. Berbaju Piyama. Mencari sumber makanan baru. Jatmiko merasa bulu kuduknya berdiri. Itu dia! Bukan tupai, bukan alien, tapi penguin berbaju piyama! Tentu saja! Itu menjelaskan bayangan kecil berbulu yang dilihat Pak Bejo. Itu menjelaskan kelangkaan selai kacang – jelas penguin-penguin ini mengembangkan selera aneh.
+
+Otaknya berpacu lebih kencang. Bagaimana ini terhubung dengan laci dan kelembapan? Mungkin penguin ini berasal dari dimensi lembap yang sama yang coba dilawan oleh Garam Pengusir Kelembapan Dimensi Sakunya? Mungkin mereka tertarik pada kelembapan anomali itu? Atau mungkin… mungkin mereka membenci kekeringan?
+
+Lalu, Bapak Suara Tanpa Nama menambahkan detail krusial lainnya, hampir seperti renungan setelah laporan lalu lintas interdimensional. "Sebagai catatan tambahan bagi mereka yang tinggal di bangunan dengan struktur primer berbasis batu bata merah," katanya, suaranya tetap datar, "frekuensi resonansi harmonik tertentu, terutama di kisaran sub-sonik rendah, diketahui dapat menyebabkan efek tak terduga pada material tersebut. Efek ini dapat berkisar dari getaran ringan hingga… yah, mari kita sebut saja 'reorganisasi struktural spontan'. Pastikan sistem audio Anda dikalibrasi dengan benar."
+
+Batu bata merah. Frekuensi resonansi. Jatmiko menatap dinding apartemennya, yang memang terbuat dari batu bata merah kusam yang sama yang menghiasi sebagian besar bangunan tua di kotanya. Apartemennya terbuat dari batu bata merah. Menara air tua di ujung jalan terbuat dari batu bata merah. Bahkan pabrik selai kacang "Gurih Nampol" yang sekarang tutup karena kekurangan pasokan… terbuat dari batu bata merah.
+
+Sebuah rencana mulai terbentuk di benak Jatmiko, sebuah rencana yang begitu berani, begitu absurd, namun terasa sangat logis dalam kerangka pikirannya yang kini sepenuhnya selaras dengan frekuensi RGOK. Penguin berbaju piyama mencuri selai kacang. Mereka mungkin terkait dengan anomali kelembapan. Garam Pengusir Kelembapan Dimensi Saku adalah kuncinya, tapi itu hanya item virtual. Namun, efeknya – mengusir kelembapan, mungkin mengganggu penguin – bisa jadi dapat direplikasi di dunia nyata. Dan kuncinya adalah frekuensi resonansi pada struktur bata merah. Dia perlu menemukan cara untuk menghasilkan frekuensi yang tepat, di dekat struktur bata merah, untuk 'mengaktifkan' efek anti-penguin, anti-kelembapan, pro-selai kacang.
+
+Dia melirik ponselnya. Di "Penjaga Laci Terakhir", dia baru saja membuka pencapaian baru: "Mengumpulkan 500 Karet Gelang Fosil". Hadiahnya? 10 Kilau Kepuasan Semu dan item dekoratif baru untuk lacinya: miniatur Menara Air Kota yang terbuat dari permen jahe.
+
+Itu adalah pertanda. Jelas sekali.
+
+## Garam, Frekuensi, dan Rencana Agung
+
+Hari-hari berikutnya, Jatmiko hidup dalam dua realitas secara bersamaan. Di satu sisi, dia adalah Jatmiko Plintir, pegawai arsip yang kinerjanya menurun drastis karena dia sekarang menghabiskan sebagian besar jam kerjanya meneliti "frekuensi resonansi batu bata merah" dan "kebiasaan makan *Pygoscelis dormiens*" di internet kantor, seringkali secara tidak sengaja mengklik tautan ke forum penggemar penguin Antartika atau situs web yang menjual piyama ukuran dewasa bermotif penguin.
+
+Di sisi lain, dia adalah Sang Penjaga Laci, perencana strategi ulung. Dia mulai melihat 'bukti' konspirasi penguin di mana-mana. Tetesan air misterius yang muncul di langit-langit lorong apartemennya (jelas residu dari portal dimensi lembap yang digunakan penguin!). Bayangan yang bergerak cepat di sudut matanya saat berjalan pulang di malam hari (patroli pengintai penguin!). Bau samar ikan yang tercium di dekat tempat sampah (bekas makanan penguin!). Tetangganya, Ibu Puryati, seorang pensiunan guru tata boga yang ramah, berkomentar bahwa kucingnya, Si Manis, akhir-akhir ini sering menatap dinding bata merah dengan tatapan kosong selama berjam-jam. Jatmiko tahu ini bukan tatapan kosong biasa. Si Manis sedang merasakan gangguan frekuensi!
+
+Dia tahu apa yang harus dilakukan. Garam Pengusir Kelembapan Dimensi Saku memang hanya virtual, tapi konsepnya nyata baginya: menciptakan medan 'kekeringan' atau gangguan frekuensi untuk mengusir entitas yang tidak diinginkan. Dia tidak punya garam dimensi saku, tapi dia punya sebungkus garam dapur cap Kapal Karam yang sudah agak menggumpal. Mungkin tidak seefektif itu, tapi itu adalah representasi fisik dari kekuatan virtualnya.
+
+Lalu, frekuensi. Bagaimana cara menghasilkan frekuensi resonansi sub-sonik rendah yang disebutkan Bapak Suara Tanpa Nama? Setelah berjam-jam riset online (dan secara tidak sengaja mengunduh aplikasi kencan untuk penguin soliter), Jatmiko menemukan solusinya: aplikasi generator frekuensi di ponsel pintarnya. Tentu saja! Teknologi modern! Aplikasi itu memungkinkan dia memilih frekuensi spesifik dan memainkannya melalui speaker ponsel. Mungkin tidak cukup kuat untuk meruntuhkan menara air, tapi mungkin cukup untuk menciptakan 'resonansi harmonik' yang dibutuhkan pada tingkat mikro, cukup untuk mengganggu penguin dan menstabilkan… yah, apa pun yang perlu distabilkan.
+
+Rencananya sederhana namun elegan (menurut Jatmiko):
+1.  Tunggu hingga larut malam, saat aktivitas penguin (dan manusia) minimal.
+2.  Bawa sebungkus Garam Cap Kapal Karam (sebagai fokus energi).
+3.  Bawa ponsel pintarnya dengan aplikasi generator frekuensi yang sudah diatur ke frekuensi 'optimal' (angka yang dia dapatkan dari kombinasi bisikan RGOK, deskripsi item *game*, dan diagram acak yang dia temukan di forum teori konspirasi tentang piramida Mesir).
+4.  Pergi ke lokasi dengan konsentrasi batu bata merah yang signifikan. Menara air tua adalah pilihan ideal – tinggi, terisolasi, dan ikonik (dalam *game*-nya).
+5.  Arahkan ponsel ke batu bata, mainkan frekuensinya, sambil memegang garam dan memvisualisasikan gelombang kekeringan dimensional menyapu kota, mengusir penguin, dan entah bagaimana, mengisi kembali rak-rak selai kacang.
+
+Apa yang bisa salah? Selain kemungkinan ditangkap karena berkeliaran di sekitar menara air pada jam 3 pagi sambil memegang garam dan mengarahkan ponsel ke dinding seperti orang gila. Tapi itu adalah risiko yang bersedia diambil oleh Sang Penjaga Laci demi keselamatan pasokan kudapan kota.
+
+## Malam Penentuan di Bawah Bayang Menara
+
+Langit malam itu berwarna ungu kusam, seperti memar pada buah terong yang terlalu matang. Udara terasa berat dan lembap, nyaris seperti yang diperingatkan oleh RGOK. Jatmiko Plintir, berbekal jaket tipis yang berbau kapur barus, sebungkus Garam Cap Kapal Karam di satu saku, dan ponsel pintar yang layarnya menyala redup menampilkan antarmuka aplikasi generator frekuensi di saku lainnya, menyelinap keluar dari gedung apartemennya.
+
+Perjalanan menuju menara air tua di ujung kota terasa seperti misi mata-mata tingkat rendah yang ditulis oleh penulis komedi situasi. Setiap suara – desahan angin di antara bangunan, gonggongan anjing di kejauhan, bunyi klik misterius dari dalam tempat sampah – membuatnya tersentak. Dia melihat bayangan di setiap sudut, yakin bahwa mata-mata penguin berbaju piyama mengawasinya dari atap atau selokan. Dia bahkan sempat bersembunyi di balik tumpukan ban bekas selama lima menit ketika sebuah mobil patroli polisi melintas pelan, lampu sorotnya menyapu jalanan yang sepi. Jantungnya berdebar kencang, bukan karena takut ditangkap, tetapi karena takut misinya akan gagal sebelum dimulai.
+
+Menara air itu menjulang di depannya, siluet gelap yang menakutkan dengan latar belakang langit ungu. Dibangun pada era kolonial dari jutaan batu bata merah yang kini tampak lelah dan lapuk, menara itu memancarkan aura sejarah dan, menurut Jatmiko, potensi resonansi harmonik yang luar biasa. Tempat ini sempurna.
+
+Dia mendekat dengan hati-hati, kakinya berderak di atas kerikil. Udara di sekitar menara terasa lebih dingin, lebih lembap. Atau mungkin itu hanya imajinasinya yang terlalu aktif, didorong oleh kurang tidur dan terlalu banyak bermain "Penjaga Laci Terakhir". Dia mengeluarkan ponselnya, layarnya menyinari wajahnya dengan cahaya biru pucat, membuatnya tampak seperti hantu yang kebingungan mencari sinyal Wi-Fi. Dia memeriksa frekuensi: 17.4 Hz. Angka yang terasa pas, kombinasi dari tanggal lahir kucing tetangganya, jumlah klip kertas di level terakhir *game*-nya, dan nomor saluran RGOK.
+
+Dia mengeluarkan bungkus Garam Cap Kapal Karam. Kertas pembungkusnya sedikit lembap karena keringat di tangannya. Dia memegangnya erat-erat, seperti jimat suci. Menarik napas dalam-dalam (yang segera disesalinya karena udara berbau seperti lumut basah dan harapan yang hilang), dia mengarahkan ponsel ke dinding bata merah yang paling dekat, memastikan speaker menghadap langsung ke permukaan kasar itu.
+
+Jarinya melayang di atas tombol 'Play' di aplikasi generator frekuensi. Ini dia. Momen kebenaran. Apakah dia akan menyelamatkan kota dari ancaman penguin pencuri selai kacang? Apakah dia akan mengembalikan keseimbangan kelembapan dimensional? Atau apakah dia hanya akan membuat ponselnya mengeluarkan bunyi dengung aneh di tengah malam?
+
+Dia menekan tombol itu.
+
+## Resonansi atau Delusi?
+
+Tidak ada ledakan. Tidak ada cahaya menyilaukan. Tidak ada portal dimensi yang terbuka. Yang ada hanyalah dengungan sub-sonik yang nyaris tak terdengar keluar dari speaker ponsel Jatmiko, getaran frekuensi rendah yang lebih terasa daripada terdengar. Rasanya seperti dengungan kulkas raksasa yang jauh, atau dengkuran kucing kosmik yang sangat besar.
+
+Jatmiko berdiri terpaku, memegang garam dan ponsel, menatap dinding bata merah seolah mengharapkan batu bata itu mulai menari atau menyanyikan lagu kebangsaan. Selama beberapa detik yang terasa seperti keabadian, tidak terjadi apa-apa. Angin malam masih berdesir. Anjing di kejauhan masih menggonggong. Bau lumut masih menyengat.
+
+Kekecewaan mulai merayap masuk. Mungkin dia salah. Mungkin Bapak Suara Tanpa Nama hanya membual. Mungkin "Penjaga Laci Terakhir" hanyalah… sebuah *game*.
+
+Tapi kemudian, hal-hal aneh mulai terjadi. Lampu jalan di ujung blok berkedip tiga kali dengan pola yang tidak menentu. Sekawanan kelelawar yang sedang terbang dalam formasi tiba-tiba bubar ke segala arah seolah dikejutkan oleh sesuatu yang tak terlihat. Dan dari suatu tempat di kegelapan, terdengar suara mengeong serempak yang aneh, seolah semua kucing liar di radius satu kilometer tiba-tiba memutuskan untuk melakukan latihan paduan suara.
+
+Jatmiko menahan napas. Apakah ini berhasil? Apakah frekuensi itu melakukan sesuatu? Dia tidak tahu pasti. Getaran dari ponselnya terasa semakin kuat di tangannya, atau mungkin tangannya saja yang mulai gemetar karena gugup dan dingin. Dia terus memancarkan frekuensi itu selama lima menit penuh, matanya melesat ke sana kemari, mencari tanda-tanda penguin yang melarikan diri atau stoples selai kacang yang muncul secara ajaib. Tidak ada.
+
+Akhirnya, baterai ponselnya mulai menunjukkan tanda-tanda menyerah. Dia mematikan generator frekuensi itu. Keheningan yang tiba-tiba terasa aneh, lebih berat dari sebelumnya. Dia memasukkan kembali ponsel dan bungkus garamnya ke dalam saku. Misinya selesai. Entah berhasil atau tidak, dia telah melakukan bagiannya. Sang Penjaga Laci telah bertindak.
+
+Keesokan paginya, Jatmiko terbangun oleh sinar matahari yang menyelinap melalui celah tirainya. Dia merasa lelah tapi anehnya puas. Dia membuat kopi instan (tanpa selai kacang di roti panggangnya, tentu saja) dan menyalakan berita pagi di televisi bututnya.
+
+Penyiar berita, dengan senyum plastik yang sama seperti biasanya, melaporkan bahwa "Kelangkaan Selai Kacang Misterius" tampaknya telah berakhir. Truk-truk pengiriman yang sempat tertahan karena masalah logistik (sesuatu tentang kesalahpahaman mengenai jadwal bongkar muat yang melibatkan seekor flamingo kargo yang kebingungan) akhirnya tiba semalam, mengisi kembali rak-rak supermarket. Warga diimbau untuk tidak panik membeli.
+
+Jatmiko tersenyum tipis. Masalah logistik? Flamingo kargo? Mereka tidak tahu apa-apa. Itu jelas berkat usahanya semalam. Frekuensi itu pasti telah membersihkan 'kemacetan dimensional' yang menghalangi truk-truk itu.
+
+Dia menyalakan radio tuanya, mencari frekuensi RGOK. Setelah beberapa menit berputar statis, suara Bapak Suara Tanpa Nama muncul, lebih datar dari biasanya. "Dan untuk segmen terakhir kita malam ini," katanya, "sebuah pengingat lembut: Radio Gelombang Otak Kusut adalah program hiburan semata. Setiap kesamaan antara konten siaran kami dengan peristiwa nyata, entitas interdimensional, konspirasi fauna berpakaian, atau anomali kelembapan adalah murni kebetulan dan mungkin merupakan produk dari imajinasi pendengar yang terlalu aktif. Kami menyarankan untuk membedakan antara nasihat sonik surealis dan instruksi kehidupan praktis. Selamat malam, dan jangan biarkan kutu busuk metaforis menggigit." Siaran itu kemudian beralih ke suara deburan ombak yang diputar mundur.
+
+Jatmiko terdiam. Hiburan semata? Kebetulan? Imajinasi terlalu aktif? Apakah Bapak Suara Tanpa Nama mencoba menutupi jejaknya? Atau… apakah dia benar?
+
+Saat dia merenungkan kemungkinan yang meresahkan itu, ponselnya berbunyi bip. Notifikasi dari "Penjaga Laci Terakhir". Dia membukanya.
+
+*Update baru tersedia!* Pesan itu berbunyi. *Memperkenalkan Fitur Baru: Pertahanan Anti-Fauna Nokturnal! Item baru telah ditambahkan ke toko: 'Topi Alumunium Foil Anti-Penguin' (Memberikan bonus +5% Kekeringan Laci saat ada ancaman penguin terdeteksi dalam radius 10 kilometer virtual). Selamat Menjaga Laci!*
+
+Jatmiko menatap layar ponselnya, lalu ke radio yang kini hanya mendesis statis, lalu ke stoples kopi instannya. Sebuah senyum samar, penuh teka-teki, tersungging di bibirnya. Mungkin dia tidak akan pernah tahu pasti apa yang sebenarnya terjadi. Mungkin penguin itu nyata. Mungkin juga tidak. Mungkin RGOK adalah portal kebenaran tersembunyi, atau mungkin hanya omong kosong yang dibuat dengan baik. Mungkin *game* itu terhubung dengan alam semesta, atau mungkin hanya algoritma pintar yang dirancang untuk membuatnya terus mengklik.
+
+Tapi satu hal yang pasti: lacinya aman, kering, dan sekarang memiliki potensi pertahanan anti-penguin. Dan itu sudah cukup baginya. Sambil bersenandung pelan lagu tema RGOK yang samar-samar diingatnya, Jatmiko Plintir mulai mengklik tombol *upgrade* untuk Topi Alumunium Foil Anti-Penguin. Petualangan mungkin sudah berakhir, tapi penjagaan laci tidak akan pernah berhenti.
+
+---
+**Illustration:** "A dimly lit, messy apartment room at night. A middle-aged man, Jatmiko Plintir, with thick glasses sits intensely focused on his smartphone, playing an absurdly simple idle game called 'Penjaga Laci Terakhir' (The Last Drawer Keeper) showing icons of junk like rusty paperclips and bottle caps. Beside him, an old dusty radio emits a faint glow. On the phone screen, a notification pops up announcing a new absurd item: 'Anti-Penguin Aluminum Foil Hat'. Outside the window, barely visible, is the silhouette of a water tower against a dull purple night sky. The overall mood is surreal, slightly melancholic, and darkly humorous."

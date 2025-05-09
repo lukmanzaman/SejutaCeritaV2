@@ -1,0 +1,64 @@
+# Perihal Cangkang yang Kurang Aerodinamis
+
+## Filosofi Relaksasi Crustacea yang Rumit
+
+Di sudut Taman Rerimbunan Harmoni yang dikelola dengan tingkat kepedulian yang biasanya hanya diperuntukkan bagi tanaman bonsai pemenang penghargaan atau ego seorang politisi tingkat menengah, hiduplah seekor kelomang bernama Kletus Remisius. Kletus bukanlah kelomang biasa, jika memang ada hal seperti itu. Mayoritas kelomang mungkin puas dengan siklus dasar kehidupan: cari makan, cari cangkang lebih besar, hindari dimakan, ulangi. Namun, Kletus memiliki filosofi. Filosofi yang rumit, berbelit-belit, dan sejujurnya, cukup melelahkan bagi siapa saja yang mencoba memahaminya, termasuk Kletus sendiri di hari-hari tertentu.
+
+Filosofi Kletus berpusat pada pencapaian kondisi yang ia sebut "Relaksasi Optimal Terkalibrasi". Ini bukan sekadar bermalas-malasan di bawah sinar matahari; oh, tidak, itu terlalu amatir. Relaksasi Optimal Terkalibrasi melibatkan serangkaian protokol yang sangat spesifik, yang berubah tergantung pada fase bulan (yang ia amati melalui pantulan di genangan air hujan), pola angin (diukur dengan sehelai rumput kering yang dipilih secara acak setiap pagi), dan tingkat kelembaban udara relatif (yang ia rasakan melalui getaran halus di tanah yang disebabkan oleh… yah, dia belum yakin apa penyebabnya, tapi dia merasakannya).
+
+Pagi itu, misalnya, protokol mengharuskannya untuk keluar dari cangkangnya – sebuah bekas wadah balsam gosok merek "PENETRALISIR PEGEL" dengan stiker harga luntur yang samar-samar masih terbaca "DISKON 15%" – tepat pukul 07:38 pagi, menghadap ke timur laut dengan deviasi tiga derajat ke utara. Mengapa? "Karena," Kletus akan menjelaskan kepada semut yang kebetulan lewat (dan segera mempercepat langkahnya), "pada sudut itulah foton matahari pagi memiliki panjang gelombang yang paling kondusif untuk menenangkan serat-serat saraf kapitolateral saya. Itu sains dasar, Kawan." Semut itu, yang lebih peduli pada remah biskuit yang jatuh di dekat bangku taman, hanya bisa berharap serat saraf Kletus segera menemukan kedamaian agar ia bisa melanjutkan harinya.
+
+Cangkang wadah balsam itu sendiri adalah sumber perdebatan internal yang konstan bagi Kletus. Di satu sisi, ia cukup luas dan memberikan aroma menthol yang samar-samar menenangkan (atau mungkin hanya mengingatkannya pada saat ia pertama kali menemukannya di dekat tempat sampah apotek). Di sisi lain, bentuknya yang agak kotak membuatnya kurang aerodinamis saat ia harus bergerak cepat menghindari anak-anak yang penasaran atau, yang lebih buruk, Skwirlen.
+
+Skwirlen adalah seekor tupai dengan akurasi bidikan yang mencurigakan dan selera humor yang tampaknya hanya menghibur dirinya sendiri. Hobi utamanya adalah duduk di dahan pohon tepat di atas tempat favorit Kletus berjemur dan menjatuhkan biji ek atau kacang kenari tepat di atas cangkang Kletus. Dentuman kecil itu, bagi Kletus, setara dengan ledakan sonik yang mengganggu keseimbangan chakra relaksasinya. "Dia pikir itu lucu!" Kletus sering bergumam pada dirinya sendiri. "Suatu hari nanti, aku akan menemukan cara untuk melapisi cangkang ini dengan bahan anti-gravitasi khusus tupai. Lihat saja nanti." Tentu saja, dia tidak tahu bagaimana caranya, tapi memikirkannya saja sudah memberinya sedikit kepuasan getir.
+
+## Konflik Reguler Regulasi Taman
+
+Masalah Kletus tidak hanya terbatas pada Skwirlen dan aerodinamika cangkang. Ada juga Pak Gugun Perdanakusuma, Kepala Sub-Seksi Pengawasan Flora, Fauna Minor, dan Kerapian Umum Taman Rerimbunan Harmoni. Pak Gugun adalah seorang pria yang hidupnya diatur oleh formulir, peraturan, dan keyakinan teguh bahwa setiap elemen di taman harus berada di tempat yang semestinya, sesuai dengan denah induk yang tersimpan aman di laci mejanya (dilaminating, tentu saja).
+
+Dari sudut pandang Pak Gugun, Kletus Remisius adalah sebuah anomali berjalan. Sebuah gangguan statistik. Seekor krustasea dengan cangkang non-standar (wadah balsam jelas tidak termasuk dalam daftar cangkang yang disetujui oleh Komite Estetika Taman) yang terus-menerus melanggar peraturan mikro yang bahkan tidak diketahui oleh kebanyakan pengunjung taman.
+
+"Lihat dia," gumam Pak Gugun pada suatu sore, mengamati Kletus dari balik semak azalea yang dipangkas sempurna. Kletus saat itu sedang melakukan apa yang ia sebut "Manuver Penyerapan Cahaya Sore Optimal," yang melibatkan berputar sangat lambat di tempat selama sepuluh menit penuh. "Menggunakan Area F Sektor 7-Gamma untuk aktivitas berjemur tanpa izin tertulis. Dan lihat posisi cangkangnya! Itu jelas melanggar Peraturan 14b ayat 3 tentang Orientasi Non-Permanen Objek Bergerak Kurang Dari 15 Sentimeter."
+
+Pak Gugun pernah mencoba mendekati Kletus secara langsung. Pendekatan itu melibatkan membawa formulir Peringatan Pelanggaran Ringan (PPR-03/KF) dan mencoba menjelaskan bahwa "zona nyaman" yang diklaim Kletus sebenarnya adalah jalur setapak yang diperuntukkan bagi semut pengangkut daun berlisensi. Kletus, tentu saja, hanya mundur lebih dalam ke dalam cangkang balsamnya, mengeluarkan suara mendesis pelan yang oleh Pak Gugun diinterpretasikan sebagai penolakan kooperatif yang disengaja.
+
+"Hewan ini," kata Pak Gugun kepada sekopnya (dia sering berbicara dengan alat-alatnya), "adalah perwujudan kekacauan terorganisir. Dia pikir dia santai, tapi dia adalah agen destabilisasi ketertiban taman." Sekop itu, tentu saja, tidak menjawab, hanya memantulkan sinar matahari dengan cara yang menurut Pak Gugun agak kurang ajar.
+
+Sementara itu, Kletus menganggap Pak Gugun sebagai gangguan kosmik lainnya. Seorang birokrat berseragam yang tidak memahami nuansa halus dari seni relaksasi. "Dia tidak mengerti tekanan," keluh Kletus pada kerikil di dekatnya. "Tekanan untuk menemukan sudut yang tepat, waktu yang tepat, *cangkang* yang tepat. Dia pikir hidup ini hanya tentang memotong rumput dan mengisi formulir." Kerikil itu, yang telah melihat banyak hal datang dan pergi di taman, tetap diam membisu.
+
+Fokus Kletus pada gangguan eksternal seperti Pak Gugun dan Skwirlen membuatnya agak buta terhadap masalah yang sebenarnya: obsesinya sendiri terhadap kontrol dalam mencapai "relaksasi" adalah sumber stres terbesarnya. Tapi kesadaran diri bukanlah keahlian Kletus; menyalahkan faktor eksternal jauh lebih mudah dan, sejujurnya, lebih memuaskan.
+
+## Ekspedisi Mencari Cangkang Optimal
+
+Suatu pagi, setelah insiden di mana Skwirlen berhasil menjatuhkan tiga biji ek berturut-turut tepat di lubang pernapasan cangkangnya (Kletus yakin ini adalah tindakan yang disengaja dan terkoordinasi), Kletus mencapai titik puncaknya. Wadah balsam "PENETRALISIR PEGEL" ini tidak lagi bisa diandalkan. Aromanya mulai terasa terlalu tajam, stiker diskonnya tampak mengejek, dan bentuk kotaknya terasa semakin menghambat potensi aerodinamisnya.
+
+"Cukup sudah cukup!" Kletus mengumumkan kepada sekelompok kumbang kotoran yang sedang sibuk dengan urusan mereka sendiri. "Aku memulai Ekspedisi Agung Pencarian Cangkang Transenden! Sebuah wadah yang tidak hanya nyaman, tapi juga selaras secara spiritual dengan medan energi relaksasi universal!" Kumbang-kumbang itu hanya saling bertukar pandang (sejauh kumbang kotoran bisa saling bertukar pandang) dan melanjutkan menggelindingkan bola mereka.
+
+Maka dimulailah perjalanan epik Kletus melintasi hamparan luas Taman Rerimbunan Harmoni – sebuah area yang bagi manusia mungkin hanya membutuhkan lima menit berjalan kaki, tetapi bagi kelomang seukuran Kletus adalah setara dengan melintasi benua. Dia menghindari retakan trotoar (yang dianggapnya sebagai jurang berbahaya), bernegosiasi dengan akar pohon yang menonjol (dianggapnya sebagai pegunungan yang mengancam), dan dengan hati-hati melewati area piknik (medan ranjau remah-remah lengket dan potensi injakan raksasa).
+
+Pencarian cangkang terbukti lebih sulit dari yang dibayangkan. Sebuah keong taman kosong yang tampak menjanjikan ditolak karena "akustik internalnya terlalu bergema, mengingatkanku pada suara Pak Gugun saat membacakan peraturan." Sebuah tutup spidol permanen ditinggalkan karena "warnanya terlalu agresif untuk aura ketenangan." Bahkan sebuah rumah boneka mini yang ditinggalkan seorang anak kecil pun dianggap tidak layak. "Terlalu banyak jendela," keluh Kletus. "Kurang privasi untuk kontemplasi mendalam."
+
+Dia sempat beristirahat di dekat patung kurcaci taman yang sedang memancing di kolam imajiner. Kletus menatap kurcaci itu dengan curiga. "Kau pikir kau lebih baik dariku, ya?" gumamnya. "Dengan topi runcingmu dan senyum puasmu itu. Cobalah hidup dengan cangkang yang tidak optimal selama seminggu, baru kita bicara!" Kurcaci itu, terbuat dari beton cor, tetap tersenyum puas, yang semakin membuat Kletus kesal.
+
+Perjalanannya membawanya ke dekat tempat sampah besar di ujung taman, yang oleh Kletus dianggap sebagai "Gerbang Menuju Dimensi Tak Diketahui Beraroma Sisa Makan Siang." Dia mengitarinya dengan hati-hati, berharap menemukan cangkang yang sempurna di antara sampah-sampah peradaban.
+
+## Resolusi yang Tidak Terlalu Resolutif
+
+Sementara Kletus sibuk dengan ekspedisinya, Pak Gugun sedang menyusun rencananya sendiri. Lelah dengan kelomang non-konformis itu, dia memutuskan sudah waktunya untuk "Operasi Relokasi Krustasea Abnormal," atau ORKA. Tujuannya: memindahkan Kletus ke sudut taman yang jauh, lembab, dan jarang dikunjungi di dekat tumpukan kompos, di mana perilakunya yang eksentrik tidak akan terlalu terlihat (dan melanggar lebih sedikit peraturan mikro).
+
+Berbekal jaring kecil (biasanya digunakan untuk menangkap kupu-kupu yang terbang terlalu rendah) dan selembar formulir Pemindahan Fauna Sementara (PFS-11/B), Pak Gugun mendekati area tempat Kletus terakhir terlihat – di dekat tempat sampah besar.
+
+Saat itulah takdir (atau lebih tepatnya, kebetulan yang konyol) ikut campur. Tepat ketika Pak Gugun bersiap menyergap Kletus (yang sedang merenungkan kelayakan sebuah kaleng sarden kosong sebagai tempat tinggal), Skwirlen, dari atas pohon cemara, kembali beraksi. Kali ini, bukan biji ek, melainkan sebuah tutup botol soda berwarna biru metalik berkilauan yang jatuh, memantul dari tutup tempat sampah, dan mendarat tepat di sebelah Kletus.
+
+Kletus, terkejut oleh kilauan mendadak dan bayangan Pak Gugun yang mendekat, panik. Dalam gerakannya yang terburu-buru untuk menghindar, dia secara tidak sengaja keluar dari cangkang balsamnya dan masuk ke dalam tutup botol soda biru itu. Pas sekali. Atau lebih tepatnya, terlalu pas.
+
+Pak Gugun, yang fokus pada cangkang balsam gosok yang khas itu, sejenak kehilangan jejak targetnya. Dia melihat cangkang kosong itu tergeletak di tanah. "Mana dia?" gumamnya, mengintip ke balik tempat sampah. Dia tidak melihat kelomang kecil bercangkang biru metalik yang kini berusaha keras menyesuaikan diri dengan rumah barunya yang terasa dingin dan aneh.
+
+Yang tidak disadari Pak Gugun adalah stiker "DISKON 15%" pada cangkang balsam itulah yang selalu menjadi "bukti" utamanya bahwa Kletus adalah "barang impor ilegal" yang diselundupkan ke taman. Tanpa cangkang itu, kasusnya menjadi lemah. Setelah mencari-cari sebentar dan tidak menemukan kelomang bercangkang balsam, Pak Gugun mendengus frustrasi. "Pasti masuk ke dalam tempat sampah," putusnya. "Biar saja. Masalah selesai." Dia merobek formulir PFS-11/B dan kembali ke kantornya, merasa sedikit menang meskipun tidak yakin mengapa.
+
+Kletus, di dalam tutup botol birunya, merasa sangat tidak nyaman. Cangkang baru ini dingin, sempit, dan warnanya terlalu mencolok. Sama sekali tidak kondusif untuk Relaksasi Optimal Terkalibrasi. Namun, setidaknya dia lolos dari jaring Pak Gugun. Dia perlahan-lahan mulai bergerak kembali ke tempat favoritnya di Sektor 7-Gamma, pikirannya sudah sibuk merancang protokol relaksasi baru yang memperhitungkan sifat-sifat termal dan estetika yang tidak memuaskan dari tutup botol soda.
+
+Dia tiba kembali di tempat awalnya, kini dengan rumah baru yang sama sekali tidak ideal. Dia menatap sehelai rumput kering, siap memulai kembali ritual pengukuran angin paginya. Dia mungkin tidak menemukan cangkang transenden, dan dia jelas tidak belajar apa pun tentang sumber stresnya yang sebenarnya, tetapi siklus absurditas kehidupannya terus berlanjut. Dan di Taman Rerimbunan Harmoni, itu adalah hal yang paling mendekati normal.
+
+---
+**Illustration:** "An anthropomorphic, slightly stressed-looking hermit crab named Kletus Remisius awkwardly fitting into a shiny, metallic blue soda bottle cap as his new shell. He looks confused and slightly annoyed. In the background, a frustrated park ranger in uniform, Pak Gugun, is peering behind a large garbage bin, searching for Kletus's old shell (an empty muscle rub container labeled 'PENETRALISIR PEGEL' with a faded 'DISKON 15%' sticker lying nearby on the ground). A mischievous squirrel, Skwirlen, watches from a tree branch above, holding an acorn. The setting is a meticulously neat park. Absurdist cartoon style, vibrant colors."

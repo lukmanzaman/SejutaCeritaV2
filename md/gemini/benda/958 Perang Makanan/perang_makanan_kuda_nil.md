@@ -1,0 +1,100 @@
+# Balada Sambal dan Hewan Gambut Tak Diundang
+
+## Kota Amplas dan Aroma Kompetisi Sengit
+
+Kota Amplas bukanlah tempat yang dibangun berdasarkan logika konvensional. Jalanannya berkelok tanpa alasan geografis yang jelas, lampu lalu lintasnya punya siklus warna yang seolah didesain oleh komite penderita insomnia kolektif, dan peraturan kotanya... oh, peraturan kotanya adalah mahakarya birokrasi absurd yang bisa membuat filsuf paling sabar sekalipun mempertimbangkan karier baru sebagai penjual kaus kaki bermotif alpukat. Di jantung kota yang abrasif ini, tepatnya di Distrik Sambal Terasi, denyut nadi kehidupan berdetak mengikuti irama wajan panas dan dengus persaingan antar pedagang kaki lima.
+
+Di antara para pejuang kuliner jalanan ini, tersebutlah nama Bambang "Beng-Beng" Suwiryo. Bukan, namanya tidak ada hubungannya dengan wafer coklat populer itu, sebuah fakta yang harus ia jelaskan setidaknya tujuh kali sehari kepada pelanggan baru yang usil. Beng-Beng adalah pemilik sekaligus koki Gerobak Nasi Goreng Paranoia "Sedap Mantap Walau Agak Miring". Nama itu bukan hiperbola; gerobaknya memang miring sekitar 7 derajat ke kiri karena insiden misterius melibatkan seekor kucing oranye obesitas dan teori konspirasi tentang gravitasi lokal. Spesialisasinya adalah Nasi Goreng Paranoia, dinamai demikian bukan karena bahan rahasianya adalah kecemasan akut, melainkan karena Beng-Beng selalu merasa ada yang mengawasinya saat memasak, entah itu pesaing, petugas pajak, atau sekawanan merpati yang punya dendam pribadi.
+
+Hidup Beng-Beng adalah simfoni kecil keputusasaan yang diiringi desisan minyak panas. Saingan terberatnya adalah Agnes "Agnes" Sosiswati, pemilik kedai "Sosis Raksasa Agnes: Ukuran Adalah Segalanya". Agnes adalah wanita tangguh dengan tatapan sekeras sosisnya yang berukuran mencurigakan (dan sedikit mengintimidasi). Rumor beredar bahwa sosisnya dibuat dari bahan-bahan yang sebaiknya tidak dipertanyakan jika Anda masih ingin menikmati sarapan esok hari. Agnes sangat fanatik soal kemurnian saus sambal dan pernah dikabarkan melabrak seorang pelanggan hanya karena orang itu berani meminta mayones untuk sosis *bratwurst*-nya. Persaingan antara Beng-Beng dan Agnes adalah legenda lokal, penuh dengan sabotase halus, perang dingin tatapan sinis, dan sesekali insiden "salah alamat" pengiriman terasi busuk.
+
+Suatu Selasa pagi yang gerah dan lengket, saat Beng-Beng sedang mengaduk nasi goreng dengan gerakan lesu sambil sesekali melirik curiga ke arah gerobak Agnes di seberang jalan, ia merapikan persediaannya. Di sudut paling bawah, tersembunyi di balik tumpukan kaleng kerupuk udang yang kempes, ada sebuah toples kaca kecil berisi bubuk berwarna ungu terang yang hampir berpendar. Bubuk Kunyit Ungu Fluoresen. Beng-Beng sendiri lupa kapan atau mengapa ia membelinya. Mungkin saat ada diskon besar-besaran di Toko Bahan Makanan Eksotis "Aneka Aneh" setahun lalu, atau mungkin itu hadiah dari bibinya yang eksentrik yang percaya bahwa warna ungu bisa menangkal energi negatif dan tungau debu. Ia hampir membuangnya beberapa kali, toh tidak ada resep nasi goreng waras yang membutuhkan kunyit berwarna seperti lampu disko. Tapi entah kenapa, ia selalu mengurungkannya. "Untuk keadaan darurat," gumamnya pada dirinya sendiri, tanpa tahu betapa profetiknya gumaman itu.
+
+## Kedatangan Tamu Tak Terduga (dan Sangat Besar)
+
+Kehidupan di Distrik Sambal Terasi memang sudah cukup absurd, tapi hari itu tingkat keanehannya memutuskan untuk naik level secara signifikan. Sekitar pukul sebelas siang, saat jam makan siang mulai mendekat dan aroma persaingan semakin tajam menusuk hidung, terjadi sebuah peristiwa yang akan tercatat dalam sejarah (yang sangat lokal dan mungkin sedikit dibesar-besarkan) distrik tersebut. Dari arah Jalan Buntu Bikin Bingung, muncul sesosok makhluk besar, kelabu, basah, dan tampak sama bingungnya dengan warga sekitar.
+
+Seekor kuda nil.
+
+Bukan kuda nil mainan. Bukan ilusi optik akibat terlalu banyak menghirup asap knalpot bajaj. Bukan pula bagian dari promosi wisata kebun binatang yang salah alamat. Ini adalah kuda nil sungguhan, berukuran penuh, dengan kulit tebal yang berkilauan di bawah terik matahari Kota Amplas dan tatapan mata kecil yang mengandung kedalaman filosofis seekor hewan yang tiba-tiba mendapati dirinya berada di tengah pasar senggol alih-alih sungai berlumpur yang nyaman.
+
+Reaksi awal adalah kepanikan massal yang komikal. Para pedagang berhamburan, pelanggan menjatuhkan piring-piring styrofoam berisi batagor, dan seorang pengamen ukulele tiba-tiba memainkan lagu bertempo sangat cepat yang terdengar seperti jeritan panik yang diberi melodi. Agnes Sosiswati, dalam sebuah momen keberanian (atau kebodohan) yang langka, mencoba mengusir kuda nil itu dengan mengacungkan sosis raksasanya seperti pedang. Kuda nil itu hanya menatap sosis tersebut dengan ekspresi yang bisa diartikan sebagai campuran antara kebingungan dan penghinaan ringan, lalu menguap lebar, memperlihatkan interior mulutnya yang cavernous dan berwarna merah muda pucat. Agnes mundur teratur, sosisnya sedikit layu.
+
+Namun, setelah beberapa menit kekacauan awal, sesuatu yang aneh terjadi. Kuda nil itu, yang oleh seorang anak kecil dengan imajinasi berlebih segera dijuluki "Horatio", tidak tampak agresif. Ia hanya berjalan pelan menyusuri jalanan distrik, sesekali mendengus dan mengamati gerobak-gerobak makanan dengan minat yang tampak... pilih-pilih. Anehnya, Horatio sama sekali tidak tertarik pada Sosis Raksasa Agnes. Ia melewati kedai itu tanpa melirik sedikit pun. Ia juga mengabaikan aroma harum sate ayam Pak Kumis dan godaan manis es cendol Mak Erot. Sebaliknya, ia tampak tertarik pada... sesuatu yang lain.
+
+Beng-Beng mengamati dari balik gerobaknya yang miring, jantungnya berdebar lebih kencang dari biasanya (yang sudah cukup kencang berkat paranoia standarnya). Horatio berjalan mendekat. Semakin dekat. Hewan besar itu berhenti tepat di depan gerobak Nasi Goreng Paranoia. Ia tidak mencoba merusak apa pun. Ia hanya berdiri di sana, hidungnya yang besar berkedut-kedut, seolah sedang mencium sesuatu yang sangat menarik. Matanya yang kecil tertuju pada bagian bawah gerobak, dekat tempat Beng-Beng menyimpan toples bubuk kunyit ungu fluoresen itu.
+
+"Dia... dia suka nasi gorengku?" bisik Beng-Beng pada dirinya sendiri, campuran antara rasa takut dan sedikit tersanjung yang aneh. Tapi Horatio tidak menyentuh nasi goreng yang baru matang. Ia hanya terus mengendus-endus ke arah bagian bawah gerobak. Lalu, dengan dengusan puas, ia berbalik dan berjalan santai menuju sebuah taman kecil di ujung jalan, tempat ia kemudian menceburkan diri ke dalam kolam air mancur yang dangkal, membuat patung perunggu Walikota Pertama Kota Amplas terciprat air keruh.
+
+## Eskalasi Perang Bumbu dan Petunjuk Merpati Pos
+
+Kehadiran Horatio si Kuda Nil mengubah dinamika Distrik Sambal Terasi secara drastis. Kekacauan awal berganti menjadi semacam kewaspadaan yang dibumbui rasa ingin tahu. Orang-orang mulai terbiasa dengan kehadiran hewan gambut raksasa itu di kolam air mancur. Beberapa turis bahkan mulai datang khusus untuk melihat "Kuda Nil Kota Amplas". Namun, di antara para pedagang, kehadiran Horatio justru memanaskan kembali api persaingan.
+
+Agnes Sosiswati sangat kesal karena Horatio mengabaikan sosisnya. "Tidak mungkin!" gerutunya pada suatu pagi, sambil memoles salah satu sosisnya hingga berkilau. "Sosisku ini dibuat dengan resep keluarga rahasia yang diturunkan selama... yah, beberapa bulan! Pasti ada yang tidak beres. Ini pasti ulah si Beng-Beng itu! Dia pasti menggunakan semacam pemikat hewan ilegal!"
+
+Perang dingin berubah menjadi panas kembali, namun kali ini dengan sentuhan surealisme kuda nil. Sabotase menjadi lebih aneh. Suatu hari, Beng-Beng menemukan semua botol kecap manisnya telah diganti dengan kecap asin kelas industri yang rasanya seperti air aki. Keesokan harinya, gerobak Agnes tiba-tiba dikelilingi oleh lingkaran garam kasar yang sempurna, seolah seseorang mencoba melakukan ritual pengusiran setan sosis. Puncaknya adalah ketika seseorang (tak ada yang mengaku, tentu saja) mengganti stok bawang putih Beng-Beng dengan umbi bunga bakung yang, meskipun mirip, memberikan rasa yang sangat berbeda (dan sedikit beracun dalam dosis besar) pada nasi gorengnya.
+
+Merasa terpojok dan semakin paranoid, Beng-Beng memutuskan untuk mencari bantuan dari sumber yang tidak konvensional: Profesor Gembul Wibisono. Profesor Gembul adalah seorang pensiunan ahli zoologi eksentrik yang tinggal di penthouse sebuah apartemen mewah di pinggir Kota Amplas. Ia terkenal karena dua hal: koleksi taksidermi hewan pengerat urban miliknya yang mengerikan dan kebiasaannya berkomunikasi secara eksklusif melalui teka-teki silang kriptik yang dikirimkan via merpati pos terlatih.
+
+Dengan susah payah, Beng-Beng menulis surat permohonan bantuan (yang ia ikat dengan hati-hati ke kaki seekor merpati sewaan yang tampak skeptis), menjelaskan situasi pelik di Distrik Sambal Terasi, kehadiran Horatio, dan perang bumbu yang semakin sengit. Ia juga menanyakan apakah Profesor Gembul punya teori tentang ketertarikan aneh Horatio pada gerobaknya.
+
+Dua hari kemudian, seekor merpati pos yang tampak lelah mendarat di gerobak Beng-Beng yang miring, membawa sebuah amplop kecil. Di dalamnya, bukan jawaban langsung, melainkan selembar kertas berisi teka-teki silang baru. Beberapa petunjuknya antara lain:
+
+*   1 Mendatar (7 huruf): Rempah kerajaan berwarna senja, disukai mamalia semi-akuatik pemilih?
+*   3 Menurun (5, 4): Rivalitas pedagang kaki lima, sering melibatkan kontaminasi...? (Jawaban mungkin: SAUS SAMBAL)
+*   5 Melintang (9): Birokrat pengawas kebersihan apron?
+
+Beng-Beng menatap teka-teki itu dengan putus asa. "Rempah kerajaan berwarna senja... KUNYIT?" gumamnya. "Tapi kenapa ungu? Dan mamalia semi-akuatik pemilih? Horatio?" Petunjuk lain tampak lebih seperti sindiran halus tentang situasinya daripada bantuan nyata. Jawaban untuk "5 Melintang" jelas merujuk pada Inspektur Peraturan Remeh-temeh yang terkenal suka mengada-ada. Petunjuk dari Profesor Gembul terasa seperti sengaja dirancang untuk membuatnya semakin bingung, bukan memberikan pencerahan. Apakah Profesor hanya bermain-main dengannya? Atau ada makna tersembunyi yang lebih dalam, yang terlalu rumit untuk dipahami oleh otak seorang penjual nasi goreng yang lelah?
+
+## Inspektur Datang, Kunyit Bertindak
+
+Seolah situasi belum cukup rumit, pemerintah kota akhirnya memutuskan untuk bertindak. Bukan dengan mengirim tim penangkap hewan profesional untuk merelokasi Horatio secara manusiawi, tentu saja tidak. Itu terlalu logis untuk Kota Amplas. Sebaliknya, mereka mengirim Bapak Inspektur Peraturan Remeh-temeh, Bonifacius Tumbleweed (nama yang aneh bahkan untuk standar Kota Amplas), seorang pria kecil berkumis melintang dengan obsesi patologis pada detail-detail minor.
+
+Inspektur Tumbleweed tiba di Distrik Sambal Terasi dengan sebuah clipboard raksasa dan aura penting yang tidak sebanding dengan tugasnya. Ia sama sekali tidak peduli pada kuda nil yang berendam di air mancur. Fokus utamanya adalah para pedagang.
+
+"Saudara Bambang Suwiryo!" panggilnya dengan suara melengking saat mendekati gerobak Beng-Beng. "Menurut Peraturan Daerah Kota Amplas No. 789/Bagian C/Ayat Kecil iii, kemiringan gerobak Anda melebihi batas toleransi 0.5 derajat untuk struktur semi-permanen di zona komersial trotoar! Denda!"
+
+"Tapi, Pak Inspektur," protes Beng-Beng, "ada kuda nil di air mancur!"
+
+"Kuda nil adalah fenomena alam sementara," jawab Inspektur Tumbleweed dengan angkuh, "sedangkan kemiringan gerobak Anda adalah pelanggaran struktural permanen! Dan apron Anda! Warnanya biru langit, padahal standar kebersihan kuliner terbaru mensyaratkan warna *eggshell white* atau *pale beige*! Denda lagi!"
+
+Inspektur Tumbleweed kemudian beralih ke Agnes Sosiswati, mendendanya karena ukuran huruf pada papan namanya 1.2 sentimeter lebih besar dari yang diizinkan dan karena saus sambalnya ditempatkan di sebelah kanan saus tomat, padahal protokol penataan kondimen yang benar (menurut interpretasi pribadinya terhadap peraturan yang tidak jelas) adalah sebaliknya. Birokrasi absurd ini mencapai puncaknya ketika Inspektur Tumbleweed mencoba mendenda Horatio karena "berendam ilegal di fasilitas publik tanpa izin" dan "tidak mengenakan pakaian renang yang sesuai standar kota". Horatio hanya menanggapinya dengan semburan air dari lubang hidungnya.
+
+Di tengah kekacauan birokratis ini, Horatio mulai menunjukkan perilaku yang lebih aneh. Ia keluar dari air mancur lebih sering, dan selalu menuju gerobak Beng-Beng. Suatu sore, saat Beng-Beng sedang sibuk melayani pelanggan dan Inspektur Tumbleweed sedang mengukur diameter tusuk sate di kedai sebelah, Horatio mendekati gerobak Nasi Goreng Paranoia. Dengan gerakan yang mengejutkan gesit untuk ukurannya, ia menyenggol bagian bawah gerobak dengan moncongnya. Senggolan itu cukup keras untuk membuat toples kaca berisi bubuk kunyit ungu fluoresen terguling dan pecah di trotoar.
+
+Sebagian bubuk ungu itu tumpah ke tanah, dan sebagian lagi mengenai moncong Horatio. Kuda nil itu tampak terkejut sesaat, lalu mulai menjilati bubuk ungu yang menempel di hidungnya dengan ekspresi... senang? Beng-Beng terbelalak ngeri, membayangkan efek samping dari rempah misterius itu pada sistem pencernaan seekor kuda nil. Inspektur Tumbleweed, yang melihat kejadian itu, segera berlari mendekat.
+
+"Pelanggaran lagi!" serunya. "Membuang limbah bubuk berwarna non-standar di area publik! Dan mengkontaminasi fauna kota! Denda berganda!"
+
+Namun, sebelum Inspektur bisa menyelesaikan formulir dendanya, sesuatu yang lebih aneh terjadi. Mata Horatio tampak sedikit... berkilauan. Ia mendengus lembut, lalu berbalik, bukan kembali ke air mancur, tapi mulai berjalan pelan menyusuri jalan, mendorong gerobak-gerobak lain yang menghalangi jalannya dengan lembut tapi tegas, seolah sedang menata ulang tata letak Distrik Sambal Terasi sesuai dengan Feng Shui kuda nil yang hanya ia sendiri yang pahami.
+
+## Festival Kekacauan dan Dalang Misterius
+
+Puncak dari segala keanehan ini terjadi seminggu kemudian, saat diadakannya "Festival Raja Rasa Sambal Terasi Tahunan ke-3". Acara ini adalah kesempatan bagi para pedagang untuk pamer kebolehan, dan bagi Agnes Sosiswati, ini adalah kesempatan emas untuk melancarkan serangan terakhir yang akan menghancurkan reputasi Beng-Beng selamanya. Rencananya melibatkan seekor tikus got terlatih (jangan tanya bagaimana ia mendapatkannya) yang akan dilepaskan di dekat gerobak Beng-Beng tepat saat juri sedang mencicipi Nasi Goreng Paranoia-nya.
+
+Namun, Agnes tidak memperhitungkan satu variabel: Horatio yang tampaknya telah mengalami semacam pencerahan pasca insiden kunyit ungu. Sejak mencicipi bubuk fluoresen itu, Horatio menjadi lebih aktif dan perilakunya semakin tak terduga. Ia mulai 'merapikan' distrik setiap hari, memindahkan pot bunga raksasa, menumpuk bangku taman menjadi piramida aneh, dan bahkan pernah mencoba 'memarkir paralel' sebuah bajaj yang ditinggal sopirnya.
+
+Tepat ketika Agnes bersiap melepaskan agen sabotase berbulunya, Horatio memutuskan bahwa lokasi panggung utama festival itu "secara estetika tidak menyenangkan". Dengan kekuatan seekor hewan yang bisa menggulingkan mobil kecil jika sedang mood, Horatio mulai mendorong panggung tersebut perlahan-lahan melintasi alun-alun kecil distrik.
+
+Kekacauan pun terjadi. Para juri berlarian. Penonton berteriak (campuran antara takut dan geli). Musik dangdut dari pengeras suara tiba-tiba terganti oleh suara gesekan logam panggung di aspal. Tikus got terlatih Agnes, yang kebingungan oleh perubahan lanskap mendadak, malah berlari ke arah gerobak Agnes sendiri dan melompat ke dalam panci saus kacang raksasanya.
+
+Di tengah keributan itu, gerobak Beng-Beng, yang secara kebetulan berada di jalur 'penataan ulang' Horatio, justru terdorong dengan lembut ke posisi yang sangat strategis, tepat di depan para juri yang sedang panik dan kelaparan. Dalam kebingungan, salah satu juri, yang mungkin mengira ini bagian dari pertunjukan avant-garde, mengambil sepiring Nasi Goreng Paranoia yang baru matang dari tangan Beng-Beng yang gemetar.
+
+"Hmm," kata juri itu setelah suapan pertama, mencoba mengabaikan suara panggung yang diseret kuda nil di latar belakang. "Agak... miring penyajiannya. Tapi rasanya... luar biasa! Ada sentuhan... paranoia yang pas!"
+
+Beng-Beng tidak memenangkan festival itu (gelar dibatalkan karena 'intervensi fauna tak terduga berskala besar'), tapi insiden itu membuatnya menjadi selebriti lokal. Nasi Goreng Paranoia mendadak populer. Orang-orang datang dari seluruh Kota Amplas untuk mencicipi nasi goreng yang 'disetujui kuda nil'.
+
+## Epilog di Kota yang Tetap Abrasif
+
+Sehari setelah festival yang kacau itu, Horatio menghilang. Sama misteriusnya dengan kedatangannya. Kolam air mancur kembali tenang, hanya menyisakan genangan keruh dan patung Walikota Pertama yang tampak sedikit trauma. Inspektur Peraturan Remeh-temeh masih berkeliaran, sekarang sibuk mengukur tingkat keausan trotoar akibat diseret panggung. Agnes Sosiswati sedang dalam masa pemulihan mental setelah insiden tikus-saus-kacang.
+
+Beng-Beng, meskipun sedikit bingung dengan ketenaran barunya, menemukan secarik kertas lagi yang terselip di bawah kaleng kerupuknya pagi itu. Bukan teka-teki silang, tapi sebuah catatan singkat yang ditulis dengan gaya yang sama kriptiknya:
+
+*"Eksperimen urban megafauna navigasi kondimen berhasil melampaui ekspektasi. Efek samping fluoresensi menarik. Pembayaran taruhan lama (terkait kuda nil dan rempah ungu) akan segera diproses. Selamat atas kesuksesan tak terduga Anda. - G.W."*
+
+Beng-Beng menatap catatan itu. G.W.? Profesor Gembul Wibisono? Jadi... seluruh kekacauan kuda nil ini... hanya eksperimen? Atau taruhan? Apakah Profesor Gembul dalang di balik semua ini, menggunakan Horatio dan bubuk kunyit ungu (yang mungkin ia selipkan ke Toko Aneka Aneh bertahun-tahun lalu, menunggu 'keadaan darurat' yang tepat) untuk tujuan ilmiahnya yang absurd, atau sekadar untuk memenangkan taruhan konyol? Beng-Beng tidak tahu pasti. Mungkin memang Profesor. Atau mungkin ada 'dalang' lain yang lebih tersembunyi, seseorang di departemen perencanaan kota yang bosan, atau bahkan sindikat rahasia pecinta kuda nil urban.
+
+Kota Amplas tetaplah Kota Amplas, abrasif dan tidak logis. Beng-Beng terus menjual Nasi Goreng Paranoia dari gerobaknya yang masih miring, kini dengan sedikit rasa curiga tambahan bahwa mungkin saja seekor tapir atau badak bisa muncul kapan saja untuk 'menyetujui' menu spesial hariannya. Bubuk kunyit ungu fluoresen itu kini menjadi legenda urban, bahan yang dicari-cari oleh para foodie petualang dan ahli teori konspirasi hewan. Dan di suatu tempat, mungkin di penthouse mewahnya, Profesor Gembul Wibisono tersenyum simpul sambil menyiapkan teka-teki silang berikutnya, mungkin tentang adaptasi kecoa terhadap musik jazz. Perang makanan mungkin mereda untuk sementara, tapi di Kota Amplas, absurditas selalu siap untuk menyajikan hidangan berikutnya.
+
+---
+**Illustration:** "An absurdly chaotic street food festival scene in a quirky Indonesian city district. In the center, a massive, slightly glowing purple hippopotamus (Horatio) is calmly pushing a large festival stage across a small plaza, causing panic among judges and onlookers. Nearby, a food vendor (Beng-Beng) with a noticeably tilted food cart looks bewildered as a judge awkwardly eats his fried rice amidst the chaos. Another food stall nearby (Agnes's) has a giant sausage sign and a woman looking horrified as a large rat jumps into her peanut sauce pot. A small, officious man in a uniform (Inspector Tumbleweed) is ignoring the hippo and trying to measure the font size on a menu with a ruler. The overall atmosphere is brightly colored, frantic, and surreal, capturing the essence of urban absurdity and the food war climax. Style: Whimsical, slightly cartoonish, detailed."

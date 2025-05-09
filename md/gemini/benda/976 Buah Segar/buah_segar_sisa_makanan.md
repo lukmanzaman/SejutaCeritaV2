@@ -1,0 +1,101 @@
+# Saga Sanitasi Semangka Sintetis
+
+## Kota Paling Segar (Secara Statistik) di Ekuator
+
+Kota Segar Bugar bukanlah tempat yang muncul begitu saja di peta. Ia adalah hasil dari perencanaan yang teliti, anggaran yang membengkak, dan obsesi kolektif yang sedikit mengkhawatirkan terhadap kematangan optimal buah-buahan tropis. Di Kota Segar Bugar, sebuah pisang yang sedikit terlalu kuning bukan hanya cacat estetika; itu adalah pelanggaran terhadap Peraturan Daerah Nomor 7 Ayat 14b tentang Integritas Kutikula Musaceae. Dan orang yang bertugas menegakkan peraturan semacam itu, serta lusinan lainnya yang sama membingungkannya, adalah Inspektur Gembira Pangaribuan.
+
+Gembira bukanlah inspektur biasa. Ia tidak membawa lencana mengkilap atau pistol (meskipun pernah mengajukan permintaan untuk 'Pelumpuh Pati Pisang' bertegangan rendah, yang ditolak karena alasan anggaran dan akal sehat). Senjatanya adalah seperangkat alat yang tampak seperti hasil persilangan antara peralatan dapur masa depan dan instrumen penyiksaan abad pertengahan untuk buah-buahan. Ada 'Higrometer Hidrasi Rambutan', 'Spektrometer Sukrosa Salak', dan mahakaryanya, 'Detektor Kebusukan Kuantum' (DKK) Mark IV, sebuah perangkat genggam yang berkedip-kedip dan mengeluarkan bunyi 'ping' merdu setiap kali mendeteksi tingkat etilen di atas ambang batas legal 0,003 ppm.
+
+Pagi itu, Gembira sedang melakukan patroli rutin di Distrik Delima Danau Dua, sebuah area yang terkenal karena pedagang manggisnya yang terkenal sangat patuh pada regulasi. DKK Mark IV-nya berdengung lembut, memancarkan aura kepuasan statistik. "Indeks Kesegaran Distrik: 99,987%," gumamnya pada alat perekam suara mini berbentuk buah naga yang disematkan di kerahnya. "Sedikit penurunan dari kemarin sebesar 0,001%, kemungkinan disebabkan oleh anomali suhu mikro di Sektor Tujuh Belas. Perlu investigasi lebih lanjut mengenai potensi paparan sinar matahari pagi yang tidak terduga pada satu keranjang leci."
+
+Ia menyesap jus markisa murni (tingkat keasaman terverifikasi: pH 3.14, sesuai standar) dari termos titaniumnya ketika DKK Mark IV tiba-tiba mengeluarkan bunyi melengking yang memekakkan telinga, seperti kucing robot terjepit pintu hidrolik. Lampu indikatornya berkedip merah panik.
+"Anomali Tingkat Omega!" seru Gembira, hampir menumpahkan jusnya yang berharga. "Pembacaan etilen melonjak... melewati ambang batas... Ini... ini bencana kesegaran tingkat kotamadya!"
+Jarum pada DKK menunjuk liar ke arah sebuah bangunan kumuh yang terjepit di antara toko penjual durian vakum dan salon kecantikan khusus kuku kaki flamingo. Asap tipis berbau aneh—seperti campuran kulit pisang bakar, ozon, dan kaus kaki basah—mengepul dari cerobongnya yang bengkok.
+"Sumber kontaminasi terdeteksi," kata Gembira pada alat perekamnya, suaranya tegang. "Lokasi: Laboratorium Profesor Al Gory Tma. Tentu saja. Selalu dia."
+
+## Pertemuan Dua Filosofi Pembusukan
+
+Profesor Al Gory Tma adalah duri dalam daging kesegaran Kota Segar Bugar. Seorang ilmuwan brilian namun eksentrik, dengan rambut yang tampaknya menentang gravitasi dan kacamata yang selalu melorot ke ujung hidungnya, Profesor Al memiliki teori radikal: bahwa sisa makanan, terutama produk sampingan buah-buahan yang dibenci oleh Gembira, adalah kunci masa depan energi. Laboratoriumnya adalah kuil bagi pembusukan terkendali, dipenuhi tabung reaksi berisi cairan keruh, tumpukan kulit pisang yang disusun rapi berdasarkan tingkat kehitaman, dan mesin-mesin berderit yang entah apa fungsinya.
+
+Gembira menendang pintu laboratorium (setelah mengetuk tiga kali sesuai prosedur standar—tidak ada jawaban) dan langsung disambut oleh pemandangan yang membuatnya ingin mensterilkan matanya dengan semprotan anti-jamur. Profesor Al sedang mengaduk-aduk tong besar berisi bubur coklat kehijauan dengan dayung kayu raksasa, sambil bersenandung sumbang lagu tema serial TV tahun 80-an tentang robot yang bisa berubah jadi truk. Bau di dalam ruangan itu seratus kali lebih kuat dari di luar. DKK Mark IV Gembira mengeluarkan bunyi ratapan putus asa sebelum mati total, layarnya menampilkan pesan: "Sensor Terlalu Jijik Untuk Melanjutkan."
+
+"Profesor!" bentak Gembira, mencoba bernapas melalui saputangan sutra yang selalu dibawanya untuk keadaan darurat kesegaran. "Apa yang Anda lakukan kali ini? Detektor saya mendeteksi tingkat kebusukan yang bisa membuat kompos berusia seabad tersipu malu!"
+Profesor Al menoleh, matanya berbinar di balik kacamata tebalnya. "Ah, Inspektur Pangaribuan! Tepat waktu! Anda harus lihat ini!" Ia menunjuk dengan bangga ke arah tong. "Ini adalah prototipe terbaru saya: Konverter Bio-Energi Kulit Pisang Terintegrasi dengan Ekstraktor Esensi Biji Alpukat! Saya hampir berhasil!"
+"Berhasil apa? Menciptakan senjata biologis berbasis sarapan sisa?" balas Gembira sinis. "Asap dari cerobong Anda mencemari radius dua blok! Indeks Kesegaran Distrik anjlok gara-gara... 'bubur' Anda itu!"
+"Justru itu intinya, Inspektur!" seru Profesor Al, melambaikan dayungnya yang berlumuran bubur. "Ini bukan 'kebusukan', ini adalah 'transformasi terkatalisasi'! Saya memanfaatkan energi laten dalam selulosa lignoselulosa dan lipid tak jenuh dari..."
+"Hentikan!" potong Gembira. "Saya tidak peduli apakah Anda sedang mencoba menyuling jiwa alpukat atau membuat parfum dari kulit durian. Aktivitas Anda ini ilegal, tidak higienis, dan terus terang, menjijikkan. Saya akan melaporkan ini ke DePLoT!"
+
+Profesor Al mendengus. "DePLoT? Departemen Pengelolaan Limbah Organik Terpadu? Mereka? Mereka bahkan tidak bisa memutuskan kode formulir yang benar untuk membuang biji jambu air! Setidaknya saya *melakukan* sesuatu dengan sisa makanan ini, bukan hanya menguburnya di bawah tumpukan birokrasi!"
+"Birokrasi adalah pilar peradaban, Profesor," kata Gembira kaku. "Tanpa formulir dan prosedur yang benar, kita hanya akan kembali ke zaman barbar membuang kulit semangka sembarangan. Sekarang, jika Anda permisi, saya punya laporan yang harus diisi."
+Dengan itu, Gembira berbalik, saputangan masih menempel erat di hidungnya, meninggalkan Profesor Al untuk kembali bersenandung pada tong buburnya yang berbau mengerikan. Di sakunya, DKK Mark IV berkedut lemah, seolah mencoba memperingatkan sesuatu, tetapi Gembira terlalu sibuk memikirkan formulir mana yang harus ia gunakan: Laporan Pelanggaran Kesegaran Darurat (LPKD-001) atau Formulir Keluhan Kontaminasi Lintas Sektoral (FKKLS-Alpha-7)?
+
+## Birokrasi Beraroma Kompos
+
+Kantor Departemen Pengelolaan Limbah Organik Terpadu (DePLoT) adalah sebuah bangunan beton tanpa jendela yang memancarkan aura keputusasaan birokratis yang begitu pekat, bahkan udara di sekitarnya terasa lebih berat. Di dalamnya, lorong-lorong diterangi lampu neon yang berkedip-kedip, dan satu-satunya suara adalah dengungan samar komputer kuno dan gemerisik kertas formulir rangkap tujuh. Kepala departemen ini adalah Bu Retno Penyok, seorang wanita paruh baya dengan sanggul sekeras batu dan tatapan mata yang bisa membuat auditor pajak paling kejam pun merasa bersalah.
+
+Gembira Pangaribuan berdiri di depan meja Bu Retno, merasa kecil dan tidak signifikan, meskipun ia baru saja menghadapi potensi bencana kesegaran tingkat kotamadya. Di atas meja Bu Retno, tumpukan formulir menjulang seperti monumen untuk efisiensi yang hilang.
+"Jadi, Inspektur Pangaribuan," kata Bu Retno tanpa mengangkat wajah dari Formulir Peninjauan Kembali Prosedur Pemilahan Biji Anggur (FPRPPBA-Rev.9.2), "Anda ingin melaporkan... 'anomali bau'?"
+"Bukan sekadar anomali bau, Bu Retno," jelas Gembira sabar. "Ini adalah emisi etilen dan senyawa volatil organik lainnya yang secara signifikan melampaui batas aman Perda 7 Ayat 14b, yang bersumber dari laboratorium Profesor Al Gory Tma. Ini jelas merupakan pelanggaran..."
+"Profesor Al lagi?" Bu Retno menghela napas panjang, suara kertas bergemerisik saat ia mencari formulir lain. "Dia selalu merepotkan. Apakah Anda sudah mengisi Formulir Keluhan Antar-Departemen Terkait Eksperimen Ilmiah Tidak Berizin (FKADTEITB-Prime)? Anda perlu tiga salinan, ditandatangani oleh kepala distrik Anda, dan cap basah dari Kantor Perizinan Eksperimental Absurditas Tinggi."
+Gembira mengernyit. "Saya pikir ini lebih cocok untuk LPKD-001, Bu. Ini keadaan darurat kesegaran."
+Bu Retno akhirnya mengangkat wajahnya, menatap Gembira dengan tatapan kosong. "Inspektur, LPKD-001 hanya berlaku jika ada bukti visual kontaminasi silang pada buah segar *utuh*. Apakah Anda melihat Profesor Al secara langsung menyiramkan bubur kulit pisangnya ke sekeranjang mangga Arumanis? Tidak? Kalau begitu, ini masuk kategori potensi kontaminasi tidak langsung, yang diatur oleh FKADTEITB-Prime, atau mungkin Formulir Laporan Indikasi Pencemaran Udara Berbasis Organik (FLIPUBO-Beta). Saya perlu memeriksa sub-paragraf 12c."
+Ia kembali tenggelam dalam tumpukan kertasnya. Gembira menahan keinginan untuk membenturkan kepalanya ke dinding beton. Ini selalu terjadi setiap kali berurusan dengan DePLoT. Departemen itu tampaknya lebih tertarik pada klasifikasi masalah daripada penyelesaiannya.
+
+"Ngomong-ngomong," Bu Retno tiba-tiba berkata, masih menatap formulir, "Ada sedikit masalah di Fasilitas Pengomposan Terpusat Sektor Gamma. Laporan awal menyebutkan adanya... perubahan warna dan aroma yang tidak biasa."
+"Tidak biasa bagaimana?" tanya Gembira, firasat buruk mulai merayapinya.
+"Ungu neon," jawab Bu Retno datar. "Dan berbau seperti parfum murah yang disemprotkan ke tumpukan popok bekas. Tim investigasi awal kami agak bingung. Mungkin Anda bisa mampir ke sana setelah selesai mengisi FKADTEITB-Prime dan FLIPUBO-Beta? Jangan lupa Formulir Permintaan Akses Lintas Zona Keamanan Kompos (FPALZKK-7G)."
+Gembira merasakan sakit kepala mulai berdenyut di pelipisnya. Ungu neon? Parfum murah? Ini terdengar lebih aneh dari eksperimen Profesor Al.
+
+## Insiden Kompos Kosmik dan Biji Durian Keras Kepala
+
+Fasilitas Pengomposan Terpusat Sektor Gamma biasanya merupakan tempat yang membosankan, meskipun sangat besar. Bayangkan gunung-gunung sisa makanan organik—kulit buah, potongan sayur, ampas kopi—yang perlahan-lahan diubah menjadi kompos bernutrisi oleh pasukan mikroorganisme yang rajin. Namun, hari itu, tempat itu tampak seperti lokasi pesta rave alien yang salah alamat.
+
+Seluruh tumpukan kompos utama, setinggi gedung tiga lantai, bersinar dengan cahaya ungu neon yang tidak wajar. Baunya menusuk hidung, campuran manis memuakkan dari parfum melati sintetik dan aroma dasar pembusukan organik yang asam. Para pekerja DePLoT berdiri di kejauhan, tampak bingung dan sedikit mual, beberapa di antaranya sibuk mengisi Formulir Laporan Kejadian Aneh Tak Terduga (FLKAT-??).
+
+"Luar biasa," gumam Gembira, matanya menyipit. Ini jelas bukan pembusukan alami. Ini sabotase. Dan tersangka utamanya jelas: Profesor Al Gory Tma. Siapa lagi yang punya akses ke bahan kimia aneh dan motif untuk mengacaukan sistem pengelolaan sisa makanan kota?
+Gembira menghabiskan beberapa hari berikutnya untuk menginvestigasi. Ia kembali menginterogasi Profesor Al, yang dengan keras menyangkal keterlibatannya. "Ungu neon? Parfum murah? Itu tidak elegan secara ilmiah!" protesnya. "Eksperimen saya menghasilkan bau tanah yang bersahaja dengan sedikit nada ozon! Jauh lebih berkelas!"
+
+Gembira memeriksa catatan inventaris bahan kimia Profesor Al, mewawancarai para pedagang buah di sekitar laboratoriumnya, bahkan menganalisis sampel udara di sekitar cerobong asap Profesor (setelah DKK Mark IV-nya diperbaiki dengan suku cadang khusus dari 'Divisi Sensor Terhina'). Hasilnya nihil. Profesor Al memang aneh, laboratoriumnya memang berantakan, dan eksperimennya memang berbau aneh, tapi tidak ada bukti langsung yang menghubungkannya dengan Insiden Kompos Kosmik. Fokus investigasi pada Profesor Al terasa seperti jalan buntu yang sengaja dibuat.
+
+Frustrasi, Gembira memutuskan untuk memeriksa kembali sumber masalahnya: sisa makanan itu sendiri. Ia mengunjungi Pasar Buah Sentral Hiper-Higienis, tempat setiap apel digosok hingga berkilau dan setiap anggur diperiksa dengan mikroskop. Ia berbicara dengan petugas pemilah sampah di DePLoT, menanyakan apakah ada sesuatu yang aneh dalam pasokan sisa makanan belakangan ini.
+"Tidak ada yang aneh, Pak Inspektur," kata seorang petugas bernama Pak Bejo, sambil mengangkat bahu. "Hanya kulit pisang, biji alpukat, potongan nanas seperti biasa. Oh, dan biji durian itu."
+"Biji durian apa?" tanya Gembira, tertarik.
+"Ada satu biji durian aneh yang selalu muncul kembali, Pak. Kerasnya minta ampun. Sudah coba kami giling, kami pukul pakai palu, bahkan sempat mau kami ledakkan pakai dinamit sisa proyek pelebaran selokan dulu, tapi tidak mempan. Akhirnya kami buang saja ke tumpukan kompos biasa. Mungkin mikroorganisme lebih kuat dari dinamit," jelas Pak Bejo.
+
+Sebuah biji durian super keras yang tidak bisa dihancurkan? Ini aneh. Gembira mencatatnya dalam buku saku digitalnya (yang berbentuk seperti irisan belimbing). Detail kecil ini tampak tidak penting, tetapi sesuatu dalam benaknya berbisik bahwa ini mungkin berarti. Ia juga mendengar keluhan samar-samar dari beberapa petugas tentang kekurangan pasokan pemutih industri yang biasa mereka gunakan untuk membersihkan tempat sampah, tapi ia mengabaikannya sebagai masalah logistik biasa.
+
+Tepat ketika Gembira mulai merasa putus asa, sabotase kedua terjadi. Kali ini, tumpukan kompos tidak hanya berwarna ungu neon dan berbau parfum; ia mulai mengeluarkan suara. Suara mendesis statis yang perlahan-lahan berubah menjadi versi sumbang dan mengerikan dari lagu disko klasik tahun 70-an. Para pekerja DePLoT lari tunggang langgang. Bu Retno menelepon Gembira dengan panik, suaranya bergetar karena horor birokratis.
+"Inspektur! Komposnya... komposnya bernyanyi 'Stayin' Alive'! Ini bencana! Formulir apa yang harus kita gunakan untuk ini?!"
+
+## Wahyu Durian dan Front Pembebasan Kulit Jeruk
+
+Gembira berdiri di depan tumpukan kompos yang kini berdenyut ungu dan menyanyikan lagu Bee Gees dengan suara yang terdengar seperti ribuan cacing tanah sedang berkaraoke. Situasinya sudah melampaui batas absurditas biasa, bahkan untuk Kota Segar Bugar. Tekanan dari Bu Retno (dan ancaman formulir teguran berlapis karbon) semakin berat. Profesor Al masih menjadi tersangka utama di mata publik dan DePLoT, tetapi insting Gembira mengatakan ada yang tidak beres.
+
+Ia teringat biji durian keras kepala itu. Sebuah ide gila muncul di benaknya. Bagaimana jika biji itu bukan sekadar biji? Bagaimana jika itu adalah... sesuatu yang lain? Sambil menahan napas (dan mual akibat bau parfum plus disko kompos), Gembira mendekati tumpukan kompos, DKK Mark IV di tangannya. Ia telah memodifikasi alat itu sedikit, menambahkan sensor kimia eksperimental yang ia pinjam (tanpa izin) dari laboratorium Profesor Al saat sang profesor sedang sibuk menjelaskan teori relativitas pada sepotong roti basi.
+
+Ia mengarahkan DKK ke arah sumber suara paling keras, berharap mendeteksi anomali energi atau sisa kimia. Tidak ada hasil. Kemudian, ia melihatnya. Di tengah-tengah massa ungu yang berdenyut, sebuah objek keras berwarna coklat gelap menyembul sedikit. Biji durian itu.
+Dengan hati-hati, Gembira mengarahkan DKK Mark IV yang telah dimodifikasi ke arah biji durian tersebut. Alat itu langsung berbunyi nyaring, bukan bunyi peringatan etilen, tapi serangkaian bip kompleks yang Gembira kenali dari manual sensor kimia pinjamannya.
+"Terdeteksi: Jejak signifikan Diethyl Phthalate dan Benzyl Acetate," gumam Gembira membaca layar kecil DKK. "Komponen umum dalam... parfum melati murah! Dan residu... Titanium Dioksida? Pigmen putih yang biasa digunakan dalam... pemutih?"
+
+Ini dia! Biji durian itu bukan biji durian biasa. Itu adalah wadah! Seseorang telah menggunakannya untuk menyelundupkan bahan kimia aneh ke dalam tumpukan kompos. Parfum murah untuk baunya, dan mungkin pemutih (yang stoknya menipis itu!) dicampur dengan pigmen ungu untuk warnanya. Tapi siapa? Dan mengapa?
+
+Penyelidikan Gembira kini memiliki arah baru. Ia melacak asal-usul biji durian 'palsu' itu, mengikuti jejak kertas (tentu saja ada formulirnya, Formulir Pelacakan Objek Organik Atipikal - FPOOA-Durio) kembali ke seorang mantan pegawai DePLoT tingkat rendah bernama Kliwon Sugondo. Kliwon dipecat setahun sebelumnya karena berulang kali gagal mematuhi Prosedur Pemilahan Tiga Tahap Kulit Jeruk Nipis (PPTTKJN Versi 4.1).
+
+Ketika Gembira dan tim keamanan DePLoT (yang lebih mirip petugas arsip bersenjata semprotan merica) menggerebek apartemen Kliwon yang sederhana, mereka menemukan markas besar 'Front Pembebasan Kulit Jeruk' (FPKJ). Kelompok ini terdiri dari Kliwon dan dua rekannya sesama mantan pegawai DePLoT yang frustrasi oleh kerumitan birokrasi pengelolaan sisa kulit jeruk. Motif mereka? Balas dendam yang absurd. Mereka ingin membuat DePLoT tampak tidak kompeten dengan melakukan sabotase kompos yang spektakuler dan aneh, berharap sistem yang mereka benci akan runtuh karena kebingungan formulirnya sendiri. Biji durian palsu itu adalah cara cerdik mereka untuk menyelundupkan 'bom bau' dan 'bom warna' melewati pemeriksaan rutin.
+
+Dan dalangnya? Secara tidak langsung, adalah Bu Retno Penyok sendiri. Obsesinya pada prosedur dan formulir yang semakin rumit, terutama aturan pemilahan kulit jeruk yang terkenal kejam itu, telah menciptakan lingkungan kerja yang begitu menekan dan tidak masuk akal sehingga mendorong Kliwon dan kawan-kawannya ke tepi kewarasan birokratis dan melakukan tindakan ekstrem. Bu Retno, dalam upayanya menciptakan keteraturan sempurna melalui kertas, tanpa sadar telah menabur benih kekacauan ungu beraroma parfum. Sistem itu sendiri yang menjadi dalang tak terlihatnya.
+
+## Epilog di Tepi Tumpukan Kompos Merdu
+
+Penangkapan anggota FPKJ berlangsung antiklimaks. Tidak ada perlawanan; Kliwon hanya sibuk mencoba mengisi Formulir Pengakuan Kesalahan Sukarela (FPKS-Opsional) dengan benar. Mereka dijatuhi hukuman pelayanan masyarakat: menyortir tumpukan formulir DePLoT yang sudah kedaluwarsa selama enam bulan.
+
+Gembira Pangaribuan menerima penghargaan dari Walikota: sebuah Sertifikat Kesegaran Abadi yang dicetak di atas kertas daur ulang kulit manggis. DKK Mark IV-nya mendapat peningkatan perangkat lunak untuk mendeteksi "anomali aroma floran sintetik".
+
+Profesor Al Gory Tma, yang namanya dibersihkan, secara mengejutkan mendapat dana penelitian tambahan dari dewan kota yang terkesan (atau mungkin bingung) oleh seluruh kejadian itu. Ia kini sedang mengerjakan proyek ambisius untuk membuat kompos tidak hanya bernyanyi, tetapi juga bisa melakukan harmoni tiga suara dan bermain solo drum menggunakan dekomposisi metana terkendali.
+
+Bu Retno Penyok, bukannya merenungkan kegagalan sistemnya, malah melihat peluang birokrasi baru. Ia segera mengusulkan pembentukan Sub-Departemen Anti-Sabotase Kompos Aromatik dan Auditori (SDASKAA), lengkap dengan serangkaian formulir baru yang lebih rumit dari sebelumnya.
+
+Kota Segar Bugar kembali tenang, atau setidaknya kembali ke tingkat neurosis normalnya tentang kesegaran buah. Indeks Kesegaran Kota stabil di 99,991%. Fasilitas Pengomposan Terpusat Sektor Gamma kini dijaga lebih ketat, dan meskipun komposnya tidak lagi bernyanyi secara aktif, kadang-kadang, jika angin bertiup ke arah yang benar, masih tercium aroma samar parfum melati murah yang bercampur dengan bau tanah yang sehat. Dan di suatu tempat di tumpukan formulir yang menggunung di kantor DePLoT, sebuah biji durian palsu lainnya mungkin sedang menunggu waktunya, siap untuk petualangan absurd berikutnya.
+
+---
+**Illustration:** "An absurdly meticulous inspector in a spotless white uniform (Gembira Pangaribuan), aiming a bizarre, flashing, antenna-covered handheld device (DKK Mark IV) at a single, unusually large durian seed sitting atop a colossal, glowing neon-purple compost heap that smells faintly of cheap perfume. In the background, an eccentric scientist with wild hair (Professor Al) looks intrigued, while a stern-looking bureaucrat in a severe bun (Bu Retno) clutches a massive stack of forms. The overall style should be humorous, slightly retro-futuristic, and vividly colorful, capturing the bureaucratic absurdity and strange technology. Douglas Adams-esque visual humor."

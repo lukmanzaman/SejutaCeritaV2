@@ -1,0 +1,74 @@
+# Riwayat Singkat Tunas yang Berdendang di Dunia Maya
+
+Pak Juminten, seorang pensiunan petugas sortir surat yang kini mendedikasikan sisa hidupnya pada penjelajahan tak berujung di belantara pasar daring, menemukan dirinya terpaku pada sebuah daftar produk yang, bahkan menurut standarnya yang sudah terkalibrasi pada keanehan tingkat tinggi, terasa janggal. Ini bukan sekadar barang aneh biasa seperti sisir kutu untuk hamster atau penghangat cangkir kopi bertenaga hamster (yang ia beli minggu lalu), melainkan sesuatu yang lebih... organik, namun juga kosmik. Setidaknya, begitulah deskripsinya.
+
+## Penemuan yang Menggelitik Ujung Jari
+
+Di layar tabletnya yang sedikit retak di sudut kiri atas—sebuah memorabilia dari insiden perebutan diskon 5% untuk pembelian kaos kaki bermotif durian—terpampang jelas judul produk: "Kecambah Kosmik Kualitas Premium: Rasakan Renyahnya Dimensi Lain!" Dijual oleh akun bernama "Tuan Kecambah Misterius," produk ini disertai foto yang tampak seperti kecambah biasa, mungkin sedikit lebih gemuk dan berkilau, namun dikelilingi oleh efek bintang-bintang digital murahan yang seolah ditambahkan menggunakan aplikasi edit foto gratisan.
+
+Deskripsinya lebih membingungkan lagi. "Dipanen dari Kebun Paradoks," tulisnya. "Setiap kecambah mengandung bisikan algoritma universal dan renyahnya melampaui hukum fisika konvensional. Cocok untuk tumisan, lalapan, atau sebagai teman kontemplasi tentang sifat fana kupon diskon." Harganya? Tidak masuk akal. Untuk satu ons kecambah, harganya setara dengan langganan TV kabel premium selama tiga bulan, termasuk saluran memancing 24 jam yang menampilkan ikan lele dengan tatapan filosofis.
+
+Pak Juminten, yang logikanya telah lama berlibur ke dimensi lain sejak menemukan bagian "Rekomendasi Aneh Untuk Anda" di aplikasi belanja favoritnya, tidak ragu. Keanehan adalah mata uangnya. Semakin tidak jelas faedahnya, semakin tinggi nilainya di matanya. Ia pernah membeli satu set sendok garpu yang diklaim dibuat dari meteorit yang jatuh di halaman belakang rumah seorang penjual di Klaten (yang kemudian terbukti hanyalah sendok aluminium biasa yang sedikit penyok). Jadi, kecambah kosmik? Kenapa tidak? Ini akan menjadi tambahan yang bagus untuk koleksi "Barang Tak Terjelaskan Tapi Terbeli" miliknya, yang saat ini didominasi oleh sebuah topi berbentuk bebek yang bisa mengapung di bak mandi dan alat pemijat punggung yang suaranya mirip kucing terjepit.
+
+Dengan jari gemetar—entah karena antusiasme atau efek samping kopi luwak instan yang baru diminumnya—Pak Juminten menekan tombol "Beli Sekarang." Proses pembayaran berjalan lancar, meskipun ada pilihan metode pengiriman yang aneh: "Kurir Merpati Antar-Dimensi (Estimasi 3-5 Siklus Bulan)" atau "Ojek Kuantum Instan (Biaya Tambahan Berupa Satu Kenangan Masa Kecil yang Bahagia)." Pak Juminten, yang kenangan masa kecilnya sudah agak kabur (ia curiga pernah tidak sengaja menukarnya saat membeli penangkal nyamuk ultrasonik tahun lalu), memilih opsi Merpati Antar-Dimensi. Lebih murah, dan ia suka sensasi menunggu sesuatu yang tidak pasti. Mirip menunggu surat cinta di masa mudanya, hanya saja kali ini yang ditunggu adalah sayuran dengan pretensi kosmik.
+
+## Kedatangan Tunas dari Antah Berantah
+
+Tiga siklus bulan kemudian (atau sekitar empat setengah minggu dalam kalender Gregorian standar, Pak Juminten tidak terlalu yakin karena kalender di dapurnya kadang menampilkan tanggal dari tahun depan), sebuah ketukan halus terdengar di pintu depan rumahnya yang terletak di Kampung Digitalis, sebuah pemukiman padat yang entah bagaimana memiliki kecepatan internet melebihi laboratorium fisika partikel, namun layanan pengumpulan sampahnya masih mengandalkan gerobak yang ditarik oleh seekor kambing bernama Bejo.
+
+Di depan pintu, tidak ada siapa-siapa. Hanya sebuah kotak kardus kecil berwarna perak kusam, tergeletak di atas keset bertuliskan "Selamat Datang, Kecuali Anda Penagih Utang." Tidak ada tanda-tanda merpati, apalagi yang antar-dimensi. Mungkin merpatinya menggunakan teknologi siluman, atau mungkin ia hanya lelah dan mendelegasikan tugasnya pada angin sore. Pak Juminten mengangkat kotak itu. Terasa ringan, namun ada getaran halus yang merambat ke tangannya, seperti dengungan ponsel dalam mode senyap, tapi lebih... berirama.
+
+Di dalam kotak, terbungkus lapisan kain beludru ungu murahan, terdapat sekantung kecil kecambah. Tampak persis seperti di foto, gemuk, berkilau, dan sangat... kecambah-y. Tidak ada efek bintang digital, tentu saja. Namun, saat Pak Juminten mengangkat kantung itu mendekati telinganya, ia mendengar sesuatu. Suara yang sangat lirih, seperti bisikan angin di antara daun bambu, namun membentuk melodi yang samar-samar mengingatkannya pada lagu tema serial detektif lawas yang sering ia tonton.
+
+"Hm," gumam Pak Juminten, "Deskripsinya tidak bohong soal bisikan." Ia membawa kantung kecambah itu ke dapur, meletakkannya di atas meja makan di sebelah alat pemisah kuning telur otomatis berbentuk ayam jago. Ia menatap kecambah itu lekat-lekat. Apa yang harus dilakukan dengan kecambah kosmik? Ditumis? Dijadikan lalapan? Atau diajak berdiskusi tentang inflasi?
+
+Tiba-tiba, lampu bohlam di atas meja berkedip tiga kali. Di luar jendela, Bejo si kambing pengangkut sampah mengembik dengan nada yang tidak biasa, hampir seperti sedang mencoba menyanyikan lagu keroncong. Pak Juminten merasakan bulu kuduknya berdiri. Bukan karena takut, tapi lebih karena... geli. Keanehan ini terasa begitu domestik, begitu akrab. Ia mengambil sejumput kecambah, memeriksanya dengan saksama. Warnanya sedikit berubah kehijauan saat ia mendekatkannya ke modem Wi-Fi yang terletak di sudut dapur.
+
+"Menarik," katanya pada diri sendiri. "Mungkin ini semacam indikator sinyal Wi-Fi organik." Ia pun memutuskan untuk menyimpan kecambah itu di dalam kulkas, di laci sayuran, di sebelah seikat kangkung yang tampak sangat biasa dan mungkin sedikit iri.
+
+## Efek Samping Tauge yang Tak Terduga
+
+Kehidupan di Kampung Digitalis mulai terasa sedikit... tidak sinkron setelah kedatangan Kecambah Kosmik Kualitas Premium di rumah Pak Juminten. Awalnya hanya hal-hal kecil. Misalnya, setiap kali Pak Juminten membuka kulkas, radio di ruang tamu akan otomatis menyala dan memainkan lagu-lagu dangdut koplo era 90-an. Kemudian, kucing tetangga, Si Belang, yang biasanya pemalas, tiba-tiba menunjukkan minat yang besar pada teori relativitas umum, sering terlihat duduk termenung di bawah pohon mangga sambil menatap bayangannya sendiri dengan intensitas yang mengkhawatirkan.
+
+Pak Juminten sendiri mulai mengalami mimpi-mimpi aneh. Bukan mimpi buruk, lebih seperti siaran berita dari stasiun TV yang tidak ada. Semalam ia bermimpi menjadi presenter acara masak yang mengajarkan cara membuat rendang menggunakan bahan bakar roket dan air mata buaya. Di mimpi lain, ia berdebat sengit dengan seekor bekicot tentang kebijakan moneter terbaru Bank Indonesia.
+
+Tetangga sebelah, Bu RT Waginah, seorang wanita tangguh yang mengelola grup arisan ibu-ibu dengan disiplin militer, mulai curiga. Ia memperhatikan bahwa sinyal Wi-Fi di rumahnya menjadi tidak stabil setiap kali Pak Juminten menyiram tanaman di pagi hari (Pak Juminten mulai menggunakan air bekas bilasan kecambah kosmik untuk menyiram anggrek bulan kesayangannya).
+
+"Pak Juminten," kata Bu RT suatu sore, saat mereka kebetulan bertemu di depan tukang siomay keliling yang gerobaknya kini dilengkapi panel surya mini dan layar sentuh untuk memesan. "Akhir-akhir ini rumah Bapak terasa... berbeda. Ada semacam aura... renyah, kalau boleh saya bilang."
+
+Pak Juminten, yang sedang sibuk mencoba menjelaskan kepada tukang siomay bahwa ia ingin siomay tanpa ikan, tanpa tahu, tanpa kol, tanpa kentang, dan tanpa saus kacang (pada dasarnya ia hanya ingin piring kosong), hanya tersenyum misterius. "Oh, itu mungkin hanya efek dari pembersih lantai aroma lavender baru saya, Bu RT. Sangat menenangkan."
+
+Namun, rahasia Kecambah Kosmik tidak bertahan lama. Suatu hari, saat Pak Juminten sedang mencoba menggunakan sejumput kecambah sebagai antena darurat untuk menangkap siaran pertandingan badminton antar-RT, salah satu kecambah itu terjatuh dan menggelinding ke halaman rumah Pak Sodikun, seorang penggemar teori konspirasi yang percaya bahwa semua sinyal televisi sebenarnya dikendalikan oleh koloni cerdas semut rangrang.
+
+Pak Sodikun, yang sedang mengukur frekuensi gelombang otak pohon pisang di halamannya menggunakan alat yang ia rakit dari kaleng biskuit bekas dan radio rusak, melihat kecambah itu. Ia memungutnya. Saat itulah terjadi. Kecambah itu mulai bergetar hebat di tangannya dan memancarkan cahaya hijau redup. Dari dalam rumah Pak Sodikun terdengar suara televisi yang menyala sendiri, menayangkan episode lama acara kuis "Siapa Berani Bayar Lebih?"
+
+## Perang Dingin Kecambah di Kampung Digitalis
+
+Penemuan Pak Sodikun memicu kehebohan kecil di Kampung Digitalis. Dalam sekejap, berita tentang "Tauge Ajaib Pak Juminten" menyebar lebih cepat dari diskon kilat popok bayi di grup WhatsApp ibu-ibu. Pak Sodikun, dengan bakat dramatisasinya, mengklaim bahwa kecambah itu adalah artefak alien yang bisa membuka portal ke dimensi sabun cuci murah. Bu RT Waginah, yang awalnya skeptis, berubah pikiran setelah melihat tagihan listriknya bulan ini turun drastis tanpa alasan yang jelas (ia curiga ini ada hubungannya dengan getaran aneh yang berasal dari rumah Pak Juminten).
+
+Segera, rumah Pak Juminten menjadi pusat perhatian. Tetangga-tetangga mulai berdatangan dengan berbagai alasan. Ada yang pura-pura meminjam gula, ada yang menawarkan pijat refleksi gratis, ada yang sekadar ingin "bersilaturahmi" sambil melirik-lirik ke arah kulkas Pak Juminten. Permintaan untuk "mencicipi" atau "meminta sedikit bibit" kecambah kosmik mulai bermunculan.
+
+Pak Juminten, yang pada dasarnya adalah orang yang tidak suka konflik (kecuali jika menyangkut rebutan kursi terakhir di angkot), merasa tertekan. Ia mencoba menjelaskan bahwa kecambah itu dibeli secara online dan ia sendiri tidak tahu cara memperbanyaknya. Namun, penjelasannya tenggelam dalam lautan spekulasi dan keinginan. Pak Sodikun bahkan membentuk "Aliansi Pencari Kecambah Kebenaran" (APKK), yang rapat perdananya diadakan di pos ronda dan membahas strategi untuk "membebaskan" kecambah kosmik dari "cengkeraman monopoli" Pak Juminten.
+
+Situasi memanas ketika Pak Juminten, dalam upaya iseng, mencoba menumis sebagian kecil kecambah kosmik tersebut dengan tambahan terasi dan sedikit cabai. Hasilnya? Tumisan itu mengeluarkan aroma yang begitu sedap hingga membuat seluruh anjing di kampung itu melolong serempak selama lima menit, dan tiga orang warga yang sedang diet ketat dilaporkan langsung memesan nasi padang porsi jumbo. Namun, anehnya, rasa tumisan itu sendiri biasa saja, sedikit hambar malah. "Energinya mungkin terkonsentrasi pada aromanya," pikir Pak Juminten sambil mengunyah dengan kecewa.
+
+Peristiwa "Tumisan Aroma Global" ini semakin memanaskan suasana. APKK pimpinan Pak Sodikun menganggap tindakan Pak Juminten sebagai "penistaan terhadap artefak antar-galaksi." Mereka menuntut agar sisa kecambah diserahkan kepada komite khusus yang terdiri dari Pak Sodikun, Bu RT Waginah (yang kini melihat potensi bisnis wisata "Merasakan Aura Kecambah Kosmik"), dan Mang Udin, tukang reparasi elektronik yang dikabarkan bisa berkomunikasi dengan mesin cuci.
+
+Pak Juminten merasa terjepit. Di satu sisi, ia mulai lelah dengan keanehan yang ditimbulkan kecambah itu (kemarin mesin pembuat kopinya mulai memberikan nasihat keuangan yang meragukan). Di sisi lain, ia merasa memiliki tanggung jawab terhadap benda aneh yang telah ia beli dengan harga mahal (dan satu kenangan masa kecil yang mungkin melibatkan ayunan rusak).
+
+## Resolusi Renyah yang Tak Terduga
+
+Ketegangan mencapai puncaknya pada rapat warga darurat yang diadakan di balai RW. Pak Sodikun membawa "bukti" berupa grafik fluktuasi sinyal Wi-Fi yang ia klaim berkorelasi dengan jadwal makan Pak Juminten. Bu RT Waginah mempresentasikan proposal "Paket Tur Mistis Kecambah Digitalis." Pak Juminten duduk diam, memegang kantung kecambah yang tersisa di pangkuannya. Kecambah itu kini tampak sedikit layu dan tidak lagi berdendang sekeras dulu.
+
+Di tengah perdebatan sengit tentang hak kepemilikan kosmik dan potensi pajak daerah dari fenomena tauge, tiba-tiba terdengar suara dengungan keras dari luar. Semua mata menoleh ke jendela. Sebuah drone besar, berbentuk seperti kaleng kerupuk raksasa dengan baling-baling dari kipas angin bekas, melayang-layang di atas balai RW. Di bawahnya tergantung sebuah spanduk kecil bertuliskan: "PROMO SPESIAL: Kecambah Semi-Kosmik Generasi Kedua! Diskon 50% untuk 10 Pembeli Pertama! Kunjungi Toko 'Tuan Kecambah Misterius & Keponakan'."
+
+Hening sejenak. Lalu, seperti tersadar dari hipnotis massal, perhatian warga Kampung Digitalis langsung teralihkan. Pak Sodikun adalah yang pertama mengeluarkan ponselnya. "Diskon 50 persen!" serunya. Bu RT Waginah segera menginstruksikan sekretarisnya untuk memesan dalam jumlah besar atas nama kas RT. Dalam hitungan menit, suasana rapat berubah menjadi ajang rebutan sinyal untuk mengakses toko online Tuan Kecambah Misterius & Keponakan.
+
+Pak Juminten menatap kantung kecambah di pangkuannya. Getarannya hampir hilang. Melodi lirihnya sudah tak terdengar. Ia menghela napas lega. Krisis kecambah kosmik tampaknya telah berakhir, digantikan oleh demam kecambah semi-kosmik generasi kedua. Ia mengeluarkan sejumput kecambah terakhir dari kantungnya. Warnanya kini pudar, teksturnya sedikit lembek. Tampaknya, keajaiban (atau keanehan) itu memiliki tanggal kedaluwarsa.
+
+Ia berjalan keluar dari balai RW yang kini riuh rendah oleh suara orang-orang yang membandingkan kecepatan koneksi internet mereka. Di halaman, ia melihat Bejo si kambing sedang asyik mengunyah rumput, tidak lagi mengembikkan lagu keroncong. Si Belang si kucing tidur pulas di bawah pohon mangga, tampak sudah melupakan teori relativitas. Semuanya kembali normal, atau setidaknya, senormal Kampung Digitalis biasanya.
+
+Pak Juminten tersenyum. Ia melemparkan sisa kecambah kosmik itu ke tempat sampah terdekat. Mungkin sudah waktunya mencari barang aneh baru secara online. Ia dengar ada yang menjual kaus kaki yang bisa menyetrika sendiri. Itu terdengar cukup menjanjikan. Dunia maya masih menyimpan banyak misteri renyah untuk dijelajahi.
+
+---
+**Illustration:** "A slightly bewildered elderly Indonesian man, Pak Juminten, standing in his quirky kitchen holding a small, wilting bean sprout. Next to him on the table is an automatic egg yolk separator shaped like a rooster. Through the window, a goat wearing a small official-looking cap pulls a garbage cart. The Wi-Fi router in the corner faintly glows green, matching the wilted sprout. The overall atmosphere is mundane yet subtly bizarre."

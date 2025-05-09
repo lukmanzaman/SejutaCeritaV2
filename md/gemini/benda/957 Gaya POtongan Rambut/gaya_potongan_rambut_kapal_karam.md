@@ -1,0 +1,86 @@
+# Balada Kusut Sang Penata Laut
+
+## Jurnal Seorang Pencatat Folikel
+
+Namaku Margo Puspita, dan aku memiliki hasrat yang, menurut beberapa orang (terutama psikiaterku yang sudah tiga kali ganti dalam setahun terakhir), sedikit di luar kebiasaan. Aku mencatat gaya rambut. Bukan sekadar mencatat, tapi mendokumentasikannya dengan detail forensik. Jenis potongan, tingkat kilau (skala 1-10, 10 adalah 'membutuhkan kacamata hitam'), arah belahan rambut, jumlah helai yang menyimpang dari formasi utama, bahkan aroma samar produk penata rambut yang digunakan. Semuanya masuk dalam jurnal bersampul kulit imitasi bertekstur kulit kepala buaya (meskipun aku curiga itu sebenarnya hanya plastik murahan dengan pola yang ambisius) milikku.
+
+Perjalanan ini seharusnya menjadi puncak karir amatirku sebagai ahli folikelologi—sebuah pelayaran mewah di atas Kapal Pesiar Spektakuler "Jambul Bergelombang". Nama yang, terus terang, agak kurang imajinatif tapi setidaknya jujur pada estetika desain interiornya yang didominasi lengkungan dan tonjolan aneh berwarna pastel. Kaptennya, Renggo Poni-Lempar, adalah legenda tersendiri. Bukan karena navigasinya yang handal (aku dengar dia pernah salah mengira Pulau Paskah sebagai pom bensin terapung), tapi karena poninya yang menentang gravitasi dan aturan ketatnya soal penampilan. Setiap kru, dari juru masak hingga petugas kebersihan ruang mesin, diwajibkan memiliki gaya rambut yang "aerodinamis secara maritim", sebuah konsep yang hingga kini masih membingungkanku.
+
+Aku sendiri, dengan gaya bob asimetris praktis yang kupilih karena mudah dirawat dan tidak terlalu menarik perhatian (ironis, mengingat profesi rahasiaku), merasa sedikit *underdressed* secara rambut di antara para penumpang lain. Kapal ini adalah magnet bagi individu-individu yang percaya bahwa kunci kebahagiaan terletak pada volume dan ketahanan *hairspray*. Ada Tuan Purnomo Mohawk-Permanen, yang kabarnya tidur berdiri agar tidak merusak tatanannya. Ada Nona Jelita Ikal-Spiral, yang ikalnya begitu sempurna melingkar hingga burung-burung camar sering mencoba bersarang di sana. Dan tentu saja, ada mereka: Nyonya Agripina Rambut-Mengembang dan Baroness Fedora Belah-Pinggir Tajam. Dua titan dunia tata rambut sosialita yang kehadirannya saja sudah cukup membuat atmosfer kapal terasa seperti kompetisi gaya rambut tingkat Olimpiade.
+
+Di sinilah, di tengah Samudra Hindia yang biru dan membosankan (kecuali saat ada lumba-lumba lewat, yang gaya sirip punggungnya langsung kucatat: 'Klasik, sedikit konservatif tapi fungsional'), bencana itu dimulai. Bukan karena badai—meskipun ada sedikit gerimis manja yang oleh beberapa penumpang dramatis disebut sebagai "serangan kelembaban eksistensial"—bukan pula karena kesalahan navigasi Kapten Poni-Lempar yang mungkin sedang sibuk mengagumi pantulan poninya di permukaan kompas. Tidak, ini semua dimulai, seperti kebanyakan tragedi besar dalam sejarah manusia, karena perbedaan pendapat mengenai estetika. Tepatnya, di Salon "Mahkota Neptunus".
+
+## Pertarungan di Singgasana Pengering
+
+Salon "Mahkota Neptunus" adalah jantung sosial kapal "Jambul Bergelombang". Dikelola oleh Tuan Sasak Berkilau, seorang pria flamboyan dengan kumis melintang yang dicat perak dan filosofi bahwa "setiap helai rambut adalah kanvas potensi kosmik", tempat ini lebih mirip kuil daripada sekadar tempat potong rambut. Dindingnya dilapisi cermin cembung yang membuat semua orang terlihat sedikit lebih lebar dan rambut mereka tampak lebih mengembang—sebuah trik psikologis brilian. Kursi-kursinya terbuat dari bahan yang terasa seperti beludru tapi mengeluarkan suara desisan samar saat diduduki.
+
+Aku ada di sana, tentu saja, pura-pura membaca majalah mode usang sambil diam-diam mengamati medan perang folikel. Nyonya Agripina Rambut-Mengembang, dengan tatanan rambut yang menyerupai awan kumulonimbus berwarna madu, sedang menjalani perawatan masker alpukat-kaviar untuk "menutrisi jiwa setiap kutikula". Di kursi sebelahnya, Baroness Fedora Belah-Pinggir Tajam, yang rambut hitam legamnya dipotong geometris begitu presisi hingga tampak bisa digunakan untuk memotong roti, sedang manikur. Udara terasa tegang, dipenuhi aroma *hairspray* mahal dan persaingan tak terucapkan.
+
+"Fedora, sayang," Nyonya Agripina memulai, suaranya semanis sirup jagung tapi dengan nada setajam ujung sisir tikus. "Gaya rambutmu itu... sungguh... *minimalis*. Hampir seperti kau menyerah pada volume."
+
+Baroness Fedora mengangkat sebelah alisnya yang dicukur dan digambar ulang dengan presisi seorang kartografer. "Agripina, darling. Volumenya ada. Hanya saja terdistribusi secara cerdas, tidak meledak serampangan seperti... yah, seperti sarang burung unta yang baru saja tersengat listrik."
+
+Tuan Sasak Berkilau, yang sedang mengoleskan masker alpukat-kaviar dengan spatula emas kecil, mencoba menengahi. "Para Nyonya, para Nyonya! Setiap gaya memiliki keindahannya sendiri! Ada keagungan dalam kemegahan awan, ada pula keanggunan dalam ketajaman garis! Keduanya adalah ekspresi..."
+
+"Ekspresi ketakutan akan kerontokan, mungkin?" sela Nyonya Agripina, menatap tajam pada belahan pinggir Baroness yang tampak seperti jurang pemisah benua di peta rambutnya.
+
+"Lebih baik daripada ekspresi putus asa untuk menutupi dahi yang mulai mundur, bukan?" balas Baroness, matanya menyapu garis rambut Nyonya Agripina yang memang sedikit tersembunyi di balik jambul raksasanya.
+
+Di sinilah segalanya mulai lepas kendali. Perdebatan mereka meningkat dari sindiran halus menjadi argumen terbuka tentang siapa yang lebih dulu mempopulerkan gaya "ombak terbalik" di pesta duta besar tahun lalu. Tuan Sasak mencoba melerai dengan menyemprotkan *setting spray* beraroma lavender ke udara, berharap efek menenangkan, namun tampaknya itu hanya membuat keduanya semakin bersemangat.
+
+Dan kemudian, Nyonya Agripina, dalam puncak kemarahannya, menunjuk ke arah sebuah alat di sudut salon. Sebuah mahakarya teknologi penataan rambut yang dikenal sebagai "Pengering Taifun 9000". Alat ini lebih mirip mesin jet mini daripada pengering rambut, dirancang untuk mengeringkan rambut paling tebal sekalipun dalam hitungan detik dengan hembusan angin berkekuatan industri. "Gaya rambutku ini," pekik Nyonya Agripina, "membutuhkan kekuatan alam! Tidak seperti garis-garis kaku milikmu yang bahkan bisa dikeringkan dengan tiupan seruling!"
+
+"Oh ya?" tantang Baroness, berdiri dari kursinya. Kukunya yang baru dipoles berwarna merah darah berkilat berbahaya. "Garisku ini adalah simbol kontrol dan presisi! Sesuatu yang tidak akan kau pahami dengan gumpalan tak berbentuk di kepalamu itu!"
+
+Entah siapa yang melakukannya lebih dulu—mungkin Nyonya Agripina yang tersandung kabel saat mencoba meraih sisir raksasanya, atau Baroness Fedora yang menyenggol panel kontrol dengan sikunya saat membalikkan badan dengan dramatis—yang jelas, Pengering Taifun 9000 tiba-tiba menyala. Bukan pada setelan rendah atau sedang. Tidak. Tombolnya terputar hingga maksimal, ke setelan bertanda tengkorak dan tulang bersilang dengan tulisan kecil: "Hanya Untuk Penggunaan Profesional di Lingkungan Terkontrol atau Simulasi Kiamat".
+
+Hembusan angin dahsyat menerjang salon. Majalah beterbangan seperti burung camar panik. Botol-botol sampo dan kondisioner berjatuhan dari rak, menciptakan genangan licin beraroma buah tropis dan bahan kimia misterius. Rambut Nyonya Agripina mengembang lebih besar lagi, sejenak menutupi seluruh wajahnya seperti permen kapas raksasa yang marah. Gaya rambut Baroness Fedora, meskipun presisi, mulai bergetar hebat, ujung-ujungnya yang tajam kini tampak mengancam. Tuan Sasak Berkilau, dengan kumis peraknya berkibar liar, mencoba mematikan mesin itu, tapi dia terpeleset genangan kondisioner dan meluncur melintasi ruangan, berakhir dengan menabrak lemari pajangan berisi wig-wig bersejarah.
+
+Aku sendiri? Aku berpegangan erat pada kaki kursi, jurnalku terbuka, berusaha mencatat bagaimana angin ekstrem mempengaruhi tingkat kilau rambut Baroness ('Menurun drastis, menjadi agak kusam, skala 4/10') dan menyebabkan beberapa helai rambut Nyonya Agripina patah ('Kerusakan struktural signifikan di kuadran temporal kanan'). Aku juga sempat mencatat sisir emas berkilauan milik Nyonya Agripina, yang tadi diletakkannya di meja kecil, kini terlempar ke udara dan mendarat dengan bunyi *ting* pelan di dekat pintu darurat. Detail kecil yang saat itu terasa tidak penting, hanya sekadar observasi acak di tengah kekacauan folikel.
+
+Kapal mulai miring. Awalnya sedikit, hampir tidak terasa, seolah-olah "Jambul Bergelombang" hanya sedang bersendawa sopan. Tapi kemudian kemiringan itu bertambah, diiringi bunyi logam berderit yang tidak mengenakkan. Ternyata, getaran hebat dari Pengering Taifun 9000 yang disalurkan melalui sistem ventilasi kapal telah mengganggu keseimbangan balast internal yang sensitif. Atau mungkin, seperti yang kemudian dispekulasikan oleh seorang insinyur yang selamat (yang gaya rambutnya sangat membosankan, potongan cepak standar), getaran itu secara tidak sengaja mengaktifkan sistem pembuangan darurat yang memompa keluar terlalu banyak air dari satu sisi kapal. Apapun penyebab teknisnya, dari sudut pandangku yang terobsesi rambut, jelas bahwa ini adalah akibat langsung dari "disharmoni gaya rambut" yang akut.
+
+## Evakuasi Dengan Gaya (Atau Kekurangannya)
+
+Kekacauan di salon dengan cepat menyebar ke seluruh kapal. Alarm berbunyi nyaring, bunyinya mirip suara penata rambut yang frustrasi karena modelnya tidak bisa diam. Orang-orang berlarian di koridor, beberapa masih mengenakan jubah mandi, yang lain mencoba menyelamatkan barang berharga seperti pengering rambut travel atau koleksi jepit rambut antik mereka.
+
+Kapten Renggo Poni-Lempar muncul di anjungan pengeras suara, suaranya terdengar tegang, tapi poninya, entah bagaimana, tetap sempurna. "Perhatian, para penumpang dan kru yang bergaya! Harap tenang! Ini bukan latihan! Saya ulangi, ini bukan latihan tata rambut darurat! Kapal mengalami... eh... sedikit ketidakseimbangan struktural akibat... fluktuasi estetika yang tak terduga. Harap menuju sekoci penyelamat terdekat dengan tertib. Dan tolong, usahakan agar rambut Anda tidak menghalangi pandangan orang lain!"
+
+Aku berhasil keluar dari salon yang kini porak-poranda. Tuan Sasak Berkilau sedang mencoba menata ulang wig Marie Antoinette yang jatuh miring di kepalanya. Nyonya Agripina dan Baroness Fedora, entah bagaimana, sudah berada di luar, masih saling melotot meski rambut mereka kini sama-sama berantakan diterpa angin dan semprotan air laut yang mulai masuk melalui jendela-jendela yang pecah.
+
+Perjalanan menuju dek sekoci adalah neraka visual bagi seorang pengamat rambut sepertiku. Gaya rambut yang tadinya rapi kini menjadi korban kelembaban dan kepanikan. Mohawk Tuan Purnomo terkulai lemas seperti daun layu. Ikal Nona Jelita menjadi kusut masai mirip sarang burung yang ditinggalkan penghuninya secara terburu-buru. Aku mencatat semuanya dengan cepat di jurnalku yang mulai basah: "Observasi Umum: Terjadi penurunan drastis dalam integritas gaya rambut di seluruh spektrum penumpang. Tingkat kekusutan meningkat secara eksponensial. Potensi wabah ujung rambut bercabang skala besar."
+
+Di dek sekoci, situasinya tidak lebih baik. Para kru berusaha menurunkan sekoci sambil terus-menerus merapikan topi seragam mereka yang miring. Terjadi perdebatan singkat antara dua petugas tentang simpul tali mana yang lebih "elegan secara nautikal".
+
+Aku berhasil mendapatkan tempat di salah satu sekoci terakhir, bersama dengan beberapa penumpang lain yang tampak bingung dan basah kuyup. Di antara mereka, secara kebetulan (atau mungkin takdir tata rambut), ada Nyonya Agripina dan Baroness Fedora, duduk berjauhan sejauh mungkin di dalam sekoci sempit itu, saling melempar pandangan mematikan. Anehnya, Tuan Purnomo Mohawk-Permanen juga ada di sana, kini mencoba menegakkan kembali mohawk-nya yang lemas menggunakan air laut sebagai pengganti gel.
+
+Saat sekoci kami diturunkan dengan sentakan kasar, aku melihat sesuatu yang berkilauan di dek kapal yang miring tajam. Sisir emas Nyonya Agripina! Entah didorong oleh insting kolektor atau firasat aneh, aku menjulurkan tangan dan berhasil menyambarnya tepat sebelum sekoci kami menyentuh permukaan air yang bergolak. Benda itu terasa dingin dan berat di tanganku.
+
+"Untuk apa benda itu?" tanya Baroness Fedora sinis, menunjuk sisir di tanganku dengan dagunya yang lancip. "Kau pikir kita akan berhenti untuk sesi merapikan rambut di tengah laut?"
+
+"Setidaknya lebih berguna daripada belahan pinggirmu yang sekarang miring karena gravitasi," balas Nyonya Agripina, rambutnya yang setengah basah kini lebih mirip spons laut raksasa.
+
+Sebelum perang rambut ronde kedua dimulai, sebuah masalah baru muncul. Kotak suar darurat di sekoci kami macet. Petugas yang bertanggung jawab (seorang pemuda dengan gaya rambut *undercut* yang tampak sangat tidak praktis untuk situasi darurat) menarik-narik tuasnya dengan panik, tapi tidak berhasil. "Macet! Mungkin karena air garam!" serunya putus asa.
+
+Tanpa suar, harapan kami untuk ditemukan menipis. Kepanikan mulai merayap di antara para penumpang. Di sinilah, secara tak terduga, sisir emas itu berguna. Aku memeriksanya. Berat, kokoh, dengan ujung gagang yang sedikit runcing dan dihiasi permata imitasi murahan. Terlintas ide gila di kepalaku.
+
+"Minggir," kataku, mendorong petugas muda itu. Dengan sedikit tenaga, aku menggunakan ujung gagang sisir emas yang runcing untuk mencongkel mekanisme kunci kotak suar yang macet. Dengan bunyi *klik* yang memuaskan, kotak itu terbuka. Petugas itu menatapku dengan mulut ternganga, lalu buru-buru menembakkan suar merah ke langit yang mulai gelap.
+
+Ada keheningan sesaat di sekoci. Bahkan Nyonya Agripina dan Baroness Fedora berhenti saling melotot.
+
+"Lihat?" kataku, mengangkat sisir emas itu. "Ternyata, gaya *memang* bisa menyelamatkan nyawa. Atau setidaknya, alat penata gayanya."
+
+## Epilog di Lautan Tenang (Dengan Rambut Agak Lembab)
+
+Kami diselamatkan beberapa jam kemudian oleh sebuah kapal kargo berbendera Panama yang kebetulan lewat. Kapten kapal kargo itu, seorang pria berperut buncit dengan kepala botak licin (gaya rambut paling efisien yang pernah kulihat, kuakui dengan enggan), tampak sangat bingung ketika kami menjelaskan penyebab karamnya "Jambul Bergelombang". Terutama bagian tentang Pengering Taifun 9000.
+
+Selama menunggu penyelamatan, suasana di sekoci sedikit mencair. Tuan Purnomo akhirnya berhasil membuat mohawk-nya berdiri sekitar tiga sentimeter dengan campuran air laut dan sisa-sisa *mousse* yang ditemukannya di saku. Nyonya Agripina dan Baroness Fedora bahkan terlibat dalam percakapan singkat yang hampir sopan tentang cara terbaik mengatasi rambut kusut akibat air garam (konsensusnya: minyak kelapa, jika ada).
+
+Aku sendiri sibuk di sudut sekoci, menawarkan jasa merapikan rambut darurat kepada sesama penyintas menggunakan sisir emas Nyonya Agripina (yang kini secara resmi menjadi milikku, berdasarkan hukum laut tak tertulis tentang barang temuan yang digunakan untuk menyelamatkan nyawa, atau setidaknya begitulah aku mengklaimnya). Aku berhasil menciptakan beberapa gaya "pasca-bencana chic" yang cukup inovatif, meskipun bahan-bahannya terbatas.
+
+Kisah Kapal Pesiar "Jambul Bergelombang" menjadi berita utama selama beberapa minggu, meskipun kebanyakan laporan resmi menyalahkan "gelombang aneh" atau "kesalahan mekanis misterius". Hanya kami, para penyintas yang rambutnya menjadi saksi bisu, yang tahu kebenaran absurd di baliknya.
+
+Aku kini sedang dalam proses menulis buku memoar, berjudul tentatif: "Kusut di Laut Lepas: Catatan Seorang Folikelologis dalam Tragedi Maritim". Aku yakin buku ini akan laris manis. Mungkin aku akan menyertakan bab khusus tentang gaya rambut Kapten Renggo Poni-Lempar, yang kabarnya terakhir terlihat mencoba menata poninya menggunakan pantulan permukaan laut sebelum akhirnya melompat ke sekoci terakhir. Sisir emas itu? Kini ia duduk dengan bangga di mejaku, pengingat bahwa bahkan dalam bencana terburuk sekalipun, selalu ada ruang untuk sedikit gaya—atau setidaknya, alat untuk mencapainya. Dan tentu saja, pengingat bahwa perselisihan tentang rambut bisa memiliki konsekuensi yang jauh lebih basah daripada yang dibayangkan siapa pun.
+
+---
+**Illustration:** "A chaotic scene inside a luxurious cruise ship salon named 'Mahkota Neptunus'. Water is starting to flood the floor. In the center, a giant, industrial-looking hairdryer labeled 'Typhoon 9000' is blasting powerful wind, sending magazines, shampoo bottles, and hair styling tools flying. Two socialite women with absurdly large and sharp hairstyles (one like a giant beehive, the other severely geometric) are arguing amidst the chaos. A flamboyant male hairdresser with a silver mustache is slipping on spilled conditioner. In the foreground, a woman with a practical bob haircut (Margo) is calmly writing in a notebook, observing the scene intently, seemingly unfazed by the tilting room and rising water. Outside the salon window, the ocean looks choppy. Cartoonish, surreal, Douglas Adams-esque style."

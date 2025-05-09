@@ -1,0 +1,95 @@
+# Perkara Trotoar Warna Fuschia
+
+## Epidemi Ketakutan yang Aneh di Katrokpolis
+
+Katrokpolis bukanlah kota biasa. Jika kota-kota lain membanggakan taman kota yang rindang atau museum seni kelas dunia, Katrokpolis membanggakan trotoarnya. Bukan sembarang trotoar, tentu saja. Trotoar di Katrokpolis adalah mahakarya birokrasi, labirin peraturan tak tertulis, dan palet warna yang akan membuat bunglon paling berbakat pun pusing tujuh keliling. Setiap beberapa meter, warna dan tekstur ubin berubah, masing-masing dengan seperangkat aturan penyeberangan pejalan kaki yang hanya dipahami oleh penduduk paling veteran atau mereka yang memiliki terlalu banyak waktu luang untuk membaca buletin kota setebal kamus.
+
+Di antara labirin peraturan ini, hiduplah Bambang "Beng-Beng" Sugondo, seorang pria yang tampaknya terlahir dengan tingkat kecemasan setara dengan seekor tupai yang baru saja menenggak tiga liter espresso. Bagi Bambang, berjalan kaki di Katrokpolis adalah ujian keberanian harian. Ia menghafal urutan warna trotoar (Merah Muda Berbintik Emas berarti boleh melenggang santai, Biru Langit Polos mengharuskan langkah tegap militer, dan Hijau Lumut Bergaris Ungu menandakan area di mana bersiul dilarang keras), membawa kompas saku untuk memastikan orientasi utara-selatan yang benar saat melintasi zebra cross diagonal, dan selalu mengenakan sepatu dengan sol anti-selip bersertifikat SNI-K (Standar Nasional Indonesia - Katrokpolis).
+
+Namun, ketakutan terbesar Bambang bukanlah tergelincir di atas ubin Licin Mengejutkan atau secara tidak sengaja bersiul di zona Larangan Bersiul. Ketakutan terbesarnya adalah fenomena sosial Katrokpolis yang paling membingungkan: obsesi ganda terhadap keselamatan pejalan kaki yang ekstrem dan, secara paradoks, penerimaan kasual terhadap kepemilikan pisau oleh pejalan kaki. Bukan pisau dapur biasa, pikiran Anda. Ini adalah pisau-pisau dengan tujuan yang sangat spesifik dan seringkali tidak masuk akal. Ada pisau khusus untuk memotong pita peresmian miniatur, pisau untuk mengupas jeruk bali dengan presisi aerodinamis, bahkan pisau seremonial untuk mengoles selai pada roti tawar dalam situasi darurat piknik spontan. Bambang sendiri, dalam upayanya untuk berbaur (dan mematuhi peraturan tak tertulis yang membingungkan), membawa sebuah pisau mentega warisan neneknya, yang diasahnya setiap malam Minggu dengan batu asah seukuran sabun mandi bayi, hanya untuk "berjaga-jaga." Untuk apa tepatnya, dia sendiri tidak yakin. Mungkin jika tiba-tiba ada serangan roti tawar agresif.
+
+Di sudut lain spektrum pejalan kaki Katrokpolis adalah Ratna "Rattle" Kemuning. Jika Bambang adalah personifikasi kecemasan berjalan, Ratna adalah badai kinetik yang dibungkus dalam jaket kulit imitasi dan sepatu bot berhak tebal. Dia berjalan cepat, berbicara lebih cepat, dan memiliki pandangan sinis terhadap hampir semua hal, terutama peraturan trotoar. Baginya, pisau bukan sekadar aksesori aneh; itu adalah alat multi-fungsi esensial untuk navigasi urban. Pisau lipat Swiss Army tiruannya yang mencurigakan (dengan tambahan pembuka kaleng sarden, kikir kuku industri, dan laser pointer berkekuatan rendah) digunakannya untuk memotong ranting yang menghalangi jalan pintas favoritnya, mencongkel permen karet dari sol sepatunya, dan sesekali, untuk mengancam secara halus mesin penjual otomatis yang menelan uangnya tanpa mengeluarkan minuman.
+
+Kehidupan di Katrokpolis berjalan dalam ritme absurditasnya yang biasa, sampai suatu Selasa pagi yang cerah ketika seorang turis—seorang pria bernama Reginald Piffle dari Slough, Inggris, yang datang untuk menghadiri Konferensi Internasional Penggemar Pola Ubin Lantai—tersandung. Bukan di lubang, bukan karena tali sepatu lepas, tetapi karena, menurut klaimnya yang histeris, "kilatan logam mengancam" dari arah seorang pejalan kaki yang sedang lewat. Pejalan kaki itu tak lain adalah Bambang Sugondo, yang saat itu sedang secara tidak sengaja menjatuhkan pisau mentega seremonialnya saat mencoba menggaruk hidungnya yang gatal sambil mempertahankan postur berjalan yang benar di atas ubin Oranye Menyala Dengan Motif Bunga Aster.
+
+## Inspektur Brutu dan Misteri Logam Mengkilap
+
+Insiden Reginald Piffle, meskipun tidak mengakibatkan cedera fisik selain sedikit lecet di lutut dan ego yang terluka parah, memicu reaksi berantai yang hanya mungkin terjadi di Katrokpolis. Berita menyebar seperti gosip di kantor pos, dibumbui dengan detail yang semakin dilebih-lebihkan. Pisau mentega Bambang yang malang berubah menjadi pedang samurai dalam satu versi cerita, dan belati beracun di versi lain. Kepanikan massal yang tenang (karena kepanikan yang gaduh dilarang di Zona Kuning Kenari) mulai mencengkeram kota.
+
+Di sinilah Inspektur Brutu memasuki panggung. Inspektur Brutu adalah perwujudan kelelahan birokrasi. Pria paruh baya dengan kumis yang tampaknya menyerah pada gravitasi dan tatapan mata yang menyiratkan bahwa dia telah melihat terlalu banyak formulir dalam hidupnya. Tugasnya adalah menegakkan peraturan kota Katrokpolis yang seringkali saling bertentangan, sebuah pekerjaan yang membuatnya mengembangkan kedutan mata kronis dan kecintaan rahasia pada koleksi sendok garpu plastik unik (spork) dari berbagai maskapai penerbangan.
+
+Dipanggil ke lokasi kejadian (yang sekarang telah diberi garis polisi berwarna ungu muda dan dijaga oleh dua petugas magang yang tampak bingung), Inspektur Brutu mendengarkan kesaksian Reginald Piffle yang panik dan cerita Bambang Sugondo yang terbata-bata, diselingi permintaan maaf yang berlebihan dan penjelasan tentang sejarah pisau mentega keluarganya.
+
+"Jadi," kata Inspektur Brutu, memijat pelipisnya, "Anda mengklaim bahwa Tuan Sugondo di sini mencoba... mengolesi Anda dengan niat jahat?"
+
+"Bukan, bukan!" seru Reginald, melambai-lambaikan tangannya. "Itu adalah kilatan! Kilatan logam yang mengerikan! Seperti... seperti taring goblin yang baru dipoles!"
+
+Bambang hampir pingsan karena campuran rasa bersalah dan kebingungan. "Itu... itu hanya pisau mentega, Pak Inspektur. Untuk selai. Atau margarin. Tergantung ketersediaan."
+
+Tiba-tiba, Ratna Kemuning muncul entah dari mana, menerobos kerumunan kecil yang penasaran. "Omong kosong," desisnya, mata menyipit ke arah Reginald. "Pria ini jelas-jelas tidak terbiasa dengan kilauan perkotaan yang sehat. Mungkin di Slough sana, satu-satunya kilatan yang dia lihat adalah dari genangan air hujan atau gigi palsu tetangganya."
+
+"Nona Kemuning," desah Inspektur Brutu. "Tolong jangan memperkeruh suasana."
+
+"Memperkeruh?" Ratna tertawa kering. "Saya justru membawa kejernihan, Inspektur. Ini jelas kasus histeria turis. Alih-alih menginterogasi warga taat aturan seperti Pak Bambang di sini,"—dia mengabaikan fakta bahwa Bambang gemetar seperti jeli—"Anda seharusnya menyelidiki kualitas sol sepatu turis ini. Mungkin tidak sesuai standar Katrokpolis."
+
+Inspektur Brutu menghela napas panjang, suara yang menyiratkan impian pensiun dini di sebuah pulau terpencil di mana satu-satunya logam mengkilap adalah kaleng minuman soda bekas. "Baiklah, baiklah. Saya akan membuat laporan. Tuan Sugondo, pisau mentega Anda akan kami sita sementara sebagai barang bukti."
+
+"Tapi... bagaimana jika ada darurat selai?" bisik Bambang, matanya berkaca-kaca.
+
+Sebelum Inspektur Brutu sempat menjawab, dia melihat sesuatu yang aneh di trotoar, dekat tempat Bambang menjatuhkan pisaunya. Sebuah ubin yang berbeda dari yang lain. Warnanya perak kusam dengan tekstur seperti kulit jeruk raksasa, dikenal oleh penduduk setempat sebagai "Ubin Keberuntungan Berkilau". Ada takhayul konyol yang melarang orang menginjaknya, konon bisa membawa nasib buruk berupa tagihan listrik yang membengkak atau bertemu mantan pacar saat sedang membeli obat panu. Bambang, tentu saja, sangat fanatik dalam menghindari ubin ini. Inspektur Brutu mencatat keberadaan ubin itu dalam buku catatannya yang sudah usang, di bawah entri "Potensi Bahaya Tersandung Level 2 (Sub-kategori: Takhayul Lokal)", lalu segera melupakannya di tengah kekacauan.
+
+## Demam Regulasi dan Amnesti Alat Makan
+
+Insiden Pisau Mentega, demikian julukannya di buletin kota edisi sore, membuka kotak Pandora regulasi baru. Dewan Kota Katrokpolis, sebuah kumpulan individu yang tampaknya dipilih berdasarkan kemampuan mereka untuk membuat keputusan yang membingungkan secara spektakuler, segera mengadakan sidang darurat.
+
+Dipimpin oleh Walikota Purnomo, seorang pria yang gaya rambutnya menentang hukum fisika dan kecintaannya pada akronim tidak mengenal batas, dewan mengusulkan serangkaian tindakan drastis:
+1.  **PMPBB:** Pembatasan Maksimal Panjang Bilah Benda (tajam atau tumpul) yang boleh dibawa di zona trotoar berwarna ganjil. Batasnya ditetapkan pada 3.14 sentimeter, karena salah satu anggota dewan menyukai pai.
+2.  **SIPS:** Sertifikasi Inspeksi Pisau Secara Spontan. Petugas akan diberi wewenang untuk menghentikan pejalan kaki secara acak dan mengukur sudut ketajaman ujung pisau mereka menggunakan alat yang disebut "Tajamometer 3000" (yang ironisnya, seringkali lebih tumpul dari objek yang diukurnya).
+3.  **Program "Tukar Tajam dengan Senyuman":** Sebuah amnesti di mana warga didorong untuk menyerahkan "benda berpotensi membahayakan" mereka (mulai dari pisau pengupas kentang hingga gunting kuku) ke pusat pengumpulan yang ditunjuk (ironisnya, berlokasi di sebelah toko peralatan dapur terbesar di kota) dengan imbalan voucher diskon 5% untuk pembelian permen kapas.
+
+Kota terpecah. Kelompok pro-pisau, yang secara mengejutkan dipimpin oleh Ratna Kemuning (yang melihat ini sebagai serangan terhadap kebebasan pribadi dan hak untuk membuka kaleng sarden kapan saja, di mana saja), mengadakan protes diam di depan Balai Kota. Protes itu hening karena mereka berada di Zona Larangan Berbicara Keras, tetapi spanduk mereka berbicara banyak: "Pisau Mentega Bukan Kejahatan!", "Jangan Atur Pengupas Apel Kami!", dan "Biarkan Saja Kami Mengasah!".
+
+Bambang Sugondo, di sisi lain, menjadi lebih paranoid dari sebelumnya. Dia mulai melihat potensi bahaya di setiap sudut. Apakah garpu itu terlalu runcing? Apakah sendok sup itu memiliki tepi yang bisa disalahgunakan? Dia bahkan mulai curiga pada tusuk gigi di restoran. Untuk menenangkan dirinya, dia mulai membawa sendok plastik sebagai pengganti pisau menteganya, tetapi ini hanya menimbulkan masalah baru ketika dia secara tidak sengaja mencoba menggunakannya untuk mengencangkan sekrup kacamata Inspektur Brutu saat bertemu lagi di kantor polisi untuk memberikan keterangan tambahan.
+
+Inspektur Brutu, sementara itu, tenggelam dalam laporan. Laporan insiden, laporan keluhan warga, laporan analisis ketajaman pisau mentega (hasilnya: "kurang tajam dari biskuit bayi yang sudah basi"), laporan tentang efektivitas Tajamometer 3000 (hasilnya: "lebih efektif sebagai pemberat kertas"). Di tengah tumpukan kertas, dia menemukan catatan lamanya tentang Ubin Keberuntungan Berkilau. Sesuatu tentang ubin itu menggelitik ingatannya, tetapi dia tidak bisa mengingat apa. Seperti mencoba mengingat lirik lagu yang hanya Anda dengar sekali di lift supermarket sepuluh tahun yang lalu. Dia mengangkat bahu dan kembali fokus pada formulir PMPBB yang baru.
+
+Program "Tukar Tajam dengan Senyuman" menghasilkan koleksi yang lebih aneh dari yang dibayangkan. Orang-orang menyerahkan pembuka surat berbentuk pedang mini, pemotong pizza bergagang emas imitasi, spatula keju dengan ukiran wajah selebriti lokal, dan setidaknya selusin garpu acar antik. Petugas yang bertugas di pusat pengumpulan mulai terlihat sama lelahnya dengan Inspektur Brutu. Semua benda tajam ini, semua kepanikan ini, tetapi tidak ada yang benar-benar terluka parah selain harga diri Reginald Piffle dan kewarasan kolektif kota. Sesuatu terasa tidak pada tempatnya, seperti kaus kaki yang dipakai terbalik di dalam sepatu bot.
+
+## Kekacauan di Trotoar dan Penemuan Tak Terduga
+
+Klimaks dari absurditas ini terjadi pada hari Kamis berikutnya, saat diadakannya "Parade Keselamatan Pejalan Kaki Tahunan" (disingkat PKPT, tentu saja). Acara ini, yang ironisnya selalu menyebabkan kemacetan pejalan kaki terburuk sepanjang tahun, menampilkan barisan warga yang mengenakan rompi berwarna neon, demonstrasi cara menggunakan zebra cross dengan benar (melibatkan gerakan tangan yang rumit dan senyum kaku), dan pidato panjang dari Walikota Purnomo tentang pentingnya melangkah dengan hati-hati.
+
+Bambang, dipaksa hadir oleh rasa kewajiban sipil yang berlebihan, berdiri dengan cemas di tepi kerumunan, mencengkeram sendok plastiknya erat-erat. Ratna ada di sana juga, bukan untuk berpartisipasi, tetapi untuk mengamati kekonyolan itu dengan kepuasan sinis, sambil diam-diam menggunakan salah satu alat di pisaunya untuk memperbaiki ritsleting tas seorang wanita tua di dekatnya. Inspektur Brutu bertugas mengawasi, tampak lebih muram dari biasanya, mungkin karena dia baru saja kehilangan spork edisi terbatas dari penerbangan ke Reykjavik.
+
+Di tengah pidato Walikota tentang "Mewujudkan Langkah Aman Menuju Masa Depan Cerah Tanpa Tersandung (MLAMMCETT)", terjadi kekacauan. Seekor kucing liar berwarna oranye (kemungkinan besar keturunan dari kucing yang sama yang pernah menyebabkan insiden internasional kecil di Konsulat Belgia tahun lalu) tiba-tiba melesat melintasi jalur parade, dikejar oleh seekor anjing pudel milik salah satu anggota dewan kota yang panik.
+
+Orang-orang berteriak (di area yang untungnya bukan Zona Larangan Berteriak). Barisan menjadi kacau. Dalam upaya menghindari tabrakan dengan seorang pria yang membawa replika raksasa lampu lalu lintas pejalan kaki, Bambang tersandung ke belakang. Dan, tentu saja, kakinya mendarat tepat di atas... Ubin Keberuntungan Berkilau.
+
+Ada bunyi *KLANGK!* yang aneh, diikuti oleh suara *KREK*. Ubin itu, yang tampaknya tidak sekuat reputasinya, retak dan sedikit amblas ke bawah. Di bawahnya, bukanlah tanah atau pipa ledeng tua seperti yang diduga, tetapi sebuah rongga kecil.
+
+Keributan parade seketika mereda saat semua mata tertuju pada ubin yang rusak dan Bambang yang membeku ngeri, yakin bahwa dia baru saja mengundang nasib sial untuk tujuh turunan berikutnya. Inspektur Brutu, naluri polisinya (atau mungkin hanya rasa ingin tahu) terpicu, mendorong kerumunan dan berjongkok di dekat ubin. Ratna mendekat, matanya bersinar penuh minat.
+
+Dengan hati-hati, menggunakan ujung pulpennya (karena dia tidak lagi mempercayai benda tajam apa pun), Inspektur Brutu mencongkel pecahan ubin. Di dalam rongga itu, tersembunyi di bawah lapisan debu dan beberapa bungkus permen karet bekas, terdapat sebuah kotak logam kecil yang berkarat.
+
+"Apa itu?" bisik Bambang, suaranya bergetar.
+
+Ratna, tidak sabar, meraih kotak itu dan membukanya dengan sekali sentak menggunakan alat pembuka kaleng di pisaunya. Isinya bukanlah harta karun kuno atau dokumen rahasia negara. Isinya adalah koleksi spork plastik yang sangat banyak, dari berbagai maskapai penerbangan dan restoran cepat saji di seluruh dunia. Ada yang dari Pan Am, ada yang dari Aeroflot era Soviet, bahkan ada satu yang berkilauan dari KFC edisi terbatas Olimpiade Seoul 1988.
+
+Inspektur Brutu ternganga. "Spork... spork saya!" serunya, matanya berbinar untuk pertama kalinya dalam beberapa minggu. "Saya pikir mereka hilang selamanya setelah insiden pembersihan gudang barang bukti tahun lalu!"
+
+Ternyata, Ubin Keberuntungan Berkilau itu hanyalah penutup darurat yang dipasang oleh petugas kebersihan kota yang malas setelah secara tidak sengaja menjatuhkan kotak koleksi spork pribadi Inspektur Brutu ke dalam lubang utilitas kecil saat sedang membersihkan trotoar setahun sebelumnya. Takhayul tentang nasib buruk mungkin dimulai oleh petugas itu sendiri untuk mencegah orang menginjak dan merusak koleksi berharganya.
+
+## Epilog: Kewarasan yang Sementara
+
+Penemuan koleksi spork Inspektur Brutu secara ajaib meredakan ketegangan di Katrokpolis. Fokus publik bergeser dari bahaya imajiner pisau mentega ke misteri mengapa seorang inspektur polisi begitu terobsesi dengan sendok garpu plastik. Insiden Reginald Piffle dengan cepat dilupakan, dianggap sebagai kesalahpahaman kecil yang dibesar-besarkan. Reginald sendiri sudah kembali ke Slough, kemungkinan besar sedang menulis surat keluhan panjang kepada dewan pariwisata Katrokpolis tentang kurangnya standar kilauan logam yang konsisten.
+
+Dewan Kota diam-diam mencabut peraturan PMPBB dan SIPS, meskipun program "Tukar Tajam dengan Senyuman" terus berjalan karena tidak ada yang tahu cara menghentikannya dan voucher permen kapas sudah terlanjur dicetak. Pisau mentega Bambang dikembalikan kepadanya dalam sebuah upacara kecil yang canggung di lobi kantor polisi. Dia menerimanya dengan lega, meskipun dia sekarang membawa sendok plastik cadangan di saku lainnya, untuk berjaga-jaga.
+
+Ratna Kemuning menemukan celah baru dalam peraturan kota yang berkaitan dengan penggunaan alat multi-fungsi untuk tujuan hortikultura trotoar, yang membuatnya sibuk selama beberapa minggu ke depan. Inspektur Brutu, setelah dengan gembira mengkatalog ulang koleksi sporknya, tampak sedikit lebih santai, meskipun kedutan matanya tetap ada. Dia bahkan terlihat tersenyum saat mengeluarkan spork langka dari sakunya untuk mengaduk kopinya.
+
+Katrokpolis kembali ke ritme normalnya yang absurd. Warna-warni trotoar tetap membingungkan, peraturan pejalan kaki tetap rumit, dan orang-orang terus membawa pisau-pisau aneh mereka untuk tujuan yang hanya mereka sendiri yang mengerti. Ubin Keberuntungan Berkilau diperbaiki dengan semen biasa, kehilangan semua aura mistisnya, dan dengan cepat menjadi ubin lain yang diabaikan di tengah lautan ubin Katrokpolis.
+
+Narator cerita ini, yang telah mengamati semua ini dari kedai kopi di seberang jalan sambil mencoba memahami mengapa kopinya disajikan dengan sedotan logam yang bisa digunakan sebagai senjata lempar darurat, hanya bisa menggelengkan kepala. Mungkin bahaya sebenarnya di Katrokpolis bukanlah pisau atau peraturan yang aneh, tetapi kecenderungan manusia untuk menciptakan kepanikan dari hal-hal sepele sementara mengabaikan absurditas yang jelas-jelas tersembunyi di depan mata—atau dalam kasus ini, tersembunyi di bawah ubin trotoar. Setidaknya, kopi di sini cukup enak, meskipun disajikan dengan potensi bahaya tertusuk.
+
+---
+**Illustration:** "An overhead view of a chaotic city sidewalk in Katrokpolis. The sidewalk tiles are a bizarre patchwork of clashing bright colors (fuschia, lime green, polka dots). An anxious man (Bambang) is accidentally stepping on a cracked, dull silver tile, looking horrified. Nearby, a weary police inspector (Brutu) with a drooping mustache is staring in astonishment at a small metal box revealed under the tile, overflowing with a huge variety of plastic sporks. A cynical woman (Ratna) with a multi-tool knife leans in with sharp interest. Confused pedestrians in neon safety vests mill around amidst the chaos of a disorganized parade."

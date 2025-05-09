@@ -1,0 +1,111 @@
+# Frekuensi Fulus Fana
+
+Di sudut kota yang terkenal karena lebih banyak memiliki toko reparasi mesin jahit daripada kafe kekinian, berdirilah sebuah bangunan yang tampak seperti bekas gudang penyimpanan acar mentimun yang menyerah pada gravitasi. Plang nama yang terbuat dari tutup tong bekas, dicat dengan huruf-huruf yang tidak rata, mengumumkan keberadaan "Radio Gelombang Taplak Meja - Frekuensi yang Merapikan Kusut Kehidupan (atau Membuatnya Makin Kusut, Tergantung Mood)". Stasiun radio ini adalah anomali di era digital, sebuah relik audio yang bertahan hidup entah bagaimana, seperti kecoak pasca-ledakan nuklir, hanya saja jauh lebih tidak terorganisir.
+
+Siaran mereka adalah campuran eklektik dari suara statis yang menenangkan (menurut satu pendengar setia yang juga kolektor suara dengungan lemari es), pembacaan acak dari buku telepon tahun 1987, segmen "Tips Merajut untuk Pemula yang Tidak Punya Benang", dan tentu saja, suara emas Bung Jarwo "Desibel" Samudra. Emas, dalam artian, mungkin berharga bagi spesies tertentu, karena sebagian besar spektrum vokalnya beroperasi pada frekuensi yang hanya bisa diapresiasi oleh populasi tikus got lokal dan sesekali, kelelawar buah yang tersesat. Manusia biasa hanya mendengar semacam bisikan bernada tinggi yang diselingi bunyi 'klik' aneh, seolah-olah mikrofonnya sedang dikunyah oleh robot rayap.
+
+Meskipun (atau mungkin *karena*) keanehannya, Radio Gelombang Taplak Meja memiliki satu pendengar yang tak tergoyahkan: Pak Purnomo Jenggot. Seorang pensiunan kartografer spesialis tata letak kandang marmut untuk kebun binatang skala rumahan, Pak Purnomo adalah pria dengan rutinitas sekaku papan setrikaan dan obsesi pada detail yang membuat auditor pajak paling teliti pun tampak seperti pemalas. Ciri khasnya adalah jenggot putih lebat yang, menurut klaimnya yang belum terverifikasi secara ilmiah, memiliki kemampuan prekognitif minor terkait pola cuaca lokal, meskipun prediksinya lebih sering salah daripada benar, dan biasanya melibatkan ramalan hujan es di tengah musim kemarau atau tornado mini di dalam teko tehnya. Jenggot itu juga, secara misterius, akan bergetar lembut setiap kali frekuensi tertentu dari Radio Gelombang Taplak Meja mengudara, sebuah fenomena yang dianggap Pak Purnomo sebagai tanda ikatan spiritual antara dirinya dan stasiun radio tersebut.
+
+Suatu Selasa pagi yang cerah seperti biasanya (meskipun jenggot Pak Purnomo memprediksi badai salju lokal di area dapur), saat sedang menyelaraskan peta kontur terbaru untuk habitat imajiner wombat peliharaannya, telinga Pak Purnomo menangkap sesuatu yang baru di antara suara statis dan klik mikrofon Bung Jarwo. Sebuah iklan. Bukan iklan biasa tentang salep anti-karat atau jasa pembersihan cerobong asap spiritual, tapi iklan untuk layanan baru dari Radio Gelombang Taplak Meja sendiri.
+
+"Bosan dengan gelombang biasa?" suara Bung Jarwo mendesis nyaring, terdengar seperti gesekan Styrofoam pada frekuensi tinggi. "Ingin merasakan pengalaman audio yang... *lebih*? Kini hadir! Layanan Premium Gelombang Batin Taplak! Akses eksklusif ke konten yang belum pernah Anda dengar sebelumnya! Hanya dengan biaya langganan bulanan yang sangat masuk akal, setara dengan harga tiga bungkus selotip kualitas menengah merk 'Kelelawar Rekat'!"
+
+Ada jeda hening yang panjang, hanya diisi suara dengungan trafo listrik di luar studio.
+
+"Kunjungi website kami," lanjut suara itu, kini sedikit lebih rendah, seolah kehabisan napas ultrasonik, "di www dot gelombangtaplakbatin dot entahapa dot mungkin ini berfungsi dot com. Atau dot net. Coba saja keduanya."
+
+Pak Purnomo membeku. Jenggotnya mulai bergetar hebat, bukan karena prediksi cuaca, tapi karena gelombang kegembiraan dan kebingungan. Layanan premium? Konten eksklusif? Dari Radio Gelombang Taplak Meja? Ini seperti menemukan bahwa kecoak di bawah wastafelnya tiba-tiba menerbitkan jurnal puisi surealis. Rasa ingin tahunya, yang biasanya hanya terpicu oleh pola migrasi kutu daun atau diskon di toko peralatan tulis, kini berkobar liar. Dia *harus* tahu apa itu "Gelombang Batin Taplak".
+
+## Penjelajahan Portal Pembayaran Absurd
+
+Dengan tekad membaja seorang penjelajah kutub yang mencari penguin terakhir yang bisa bermain ukulele, Pak Purnomo menyalakan komputernya, sebuah mesin tua yang mengeluarkan suara seperti hamster sesak napas setiap kali membuka lebih dari satu tab browser. Dia mengetikkan alamat web yang disebutkan Bung Jarwo, pertama yang .com, lalu .net, lalu mencoba berbagai variasi putus asa seperti .org (yang membawanya ke situs organisasi pelestarian sendok garpu antik) dan .gov (yang langsung memicu peringatan keamanan tingkat tinggi dari browsernya). Akhirnya, setelah mencoba kombinasi acak yang melibatkan kata "taplak" dan nama kucing tetangganya, dia secara ajaib mendarat di sebuah halaman web.
+
+Halaman itu... minimalis. Jika minimalis berarti tampak seperti dirancang oleh seseorang yang baru belajar HTML selama lima menit sambil menunggu mi instannya matang. Latar belakangnya adalah pola taplak meja kotak-kotak berwarna cokelat pudar yang menyakitkan mata. Di tengahnya, sebuah tombol besar berkedip-kedip dengan tulisan "LANGGANAN SEKARANG UNTUK PENCERAHAN AUDIO!" di bawahnya, tertera harga: "Setara Tiga Bungkus Selotip Kelelawar Rekat (Kualitas Menengah) per Bulan".
+
+Tanpa ragu, Pak Purnomo mengklik tombol itu. Dia dibawa ke formulir pendaftaran yang membuat formulir pajak paling rumit pun tampak seperti buku mewarnai anak TK. Selain nama dan alamat email standar, formulir itu meminta informasi seperti:
+
+*   **Merk Taplak Meja Favorit Anda (dan Alasannya, minimal 50 kata):** Pak Purnomo berpikir keras, lalu menulis esai singkat tentang keunggulan taplak meja berbahan linen sintetis karena kemampuannya menahan noda saus tomat secara heroik.
+*   **Golongan Darah Furnitur Ruang Tamu Anda (Perkiraan):** Dia menatap sofa tuanya dengan curiga, lalu menebak "O Positif, mungkin sedikit anemia".
+*   **Preferensi Suara Dengungan Peralatan Elektronik (Pilih Tiga):** Kulkas, AC Jendela Model Lama, Charger Laptop yang Hampir Rusak, Mesin Cuci Saat Memeras, Microwave Saat Memanaskan Sup Sisa. Pak Purnomo memilih kulkas, charger laptop, dan microwave dengan hati-hati.
+*   **Warna Aura Kaus Kaki Anda Saat Ini (Jika Tidak Yakin, Cium Baunya):** Dia melepas sepatunya, mengendus kaus kakinya yang bermotif argyle, dan memutuskan auranya berwarna "Abu-abu Kehijauan dengan Nada Putus Asa".
+*   **Unggah Foto Selfie Bersama Tanaman Hias Terdekat (Harus Tersenyum, Tanaman Juga Jika Memungkinkan):** Ini bagian tersulit. Pak Purnomo tidak punya tanaman hias. Dia akhirnya berfoto selfie dengan seikat seledri layu yang ditemukannya di kulkas, mencoba memasang ekspresi ceria yang dipaksakan. Seledri itu tampak tidak kooperatif.
+
+Setelah mengisi semua kolom absurd itu, dia sampai pada bagian pembayaran. Tidak ada opsi kartu kredit, transfer bank, atau dompet digital. Satu-satunya pilihan adalah "Tukar dengan Tiga Bungkus Selotip Kelelawar Rekat (Kualitas Menengah)". Di bawahnya ada instruksi: "Kirimkan selotip ke alamat studio kami. Tulis 'Untuk Mbak Rini - Divisi Lumut & Langganan' di paketnya. Harap gunakan jasa kurir yang tidak takut gelap dan bisa bersiul lagu daerah."
+
+Pak Purnomo terdiam sejenak, merenungkan absurditas situasi ini. Dia kemudian teringat memiliki beberapa gulung selotip "Kelelawar Rekat" di laci mejanya, sisa dari proyek pembuatan diorama habitat penguin Antartika di dalam kotak sepatu. Merk ini terkenal karena daya rekatnya yang legendaris, mampu menempelkan dua benda yang secara fisika seharusnya saling menolak, seperti politisi yang jujur dan janji kampanye. Dia membungkus tiga gulung selotip itu dengan hati-hati, menuliskan alamat dan pesan sesuai instruksi, lalu pergi ke kantor pos terdekat, berharap petugasnya tidak bertanya mengapa dia mengirim selotip ke stasiun radio. Petugas itu, untungnya, tampak terlalu lelah untuk peduli, hanya bergumam sesuatu tentang pernah menerima paket berisi kaus kaki bekas untuk penyiar ramalan cuaca jenggot.
+
+## Di Balik Layar: Lumut dan Resonansi
+
+Sementara Pak Purnomo menunggu konfirmasi langganannya (yang dia bayangkan akan datang melalui telepati atau merpati pos yang dilatih khusus), mari kita intip sejenak ke dalam jantung operasional Radio Gelombang Taplak Meja. Jantung itu bukanlah ruang siaran Bung Jarwo yang pengap, melainkan sebuah ruangan kecil di belakang yang lebih mirip laboratorium ahli botani gila daripada kantor teknisi radio. Ini adalah domain Mbak Rini "Resonansi" Kalbu.
+
+Mbak Rini adalah sosok misterius. Rambutnya selalu diikat gaya sanggul praktis yang sepertinya bisa menahan badai kecil, dan dia selalu memakai kacamata tebal yang membuat matanya tampak dua kali lebih besar dan seratus kali lebih bingung. Dia adalah teknisi audio, insinyur penyiaran, webmaster (meskipun keterampilannya terbatas pada template taplak meja), dan kepala departemen IT (yang terdiri dari dirinya sendiri dan komputer tua Pak Purnomo). Namun, gairah sejatinya bukanlah gelombang radio, melainkan lumut.
+
+Ruangannya dipenuhi rak-rak berisi terarium kecil, masing-masing menampung spesimen lumut yang berbeda, diterangi lampu UV redup. Ada *Bryum Argentum* yang berkilauan seperti perak, *Hypnum Cupressiforme* yang merambat anggun di atas batu kecil, dan primadonanya, spesimen langka yang dia beri nama *Lichen Absurditus*, lumut kerak berwarna ungu pucat dengan bintik-bintik oranye neon yang tampak berdenyut lembut di bawah cahaya tertentu. Mbak Rini menghabiskan sebagian besar waktunya menyemprot lumut-lumutnya dengan air demineralisasi, memutarkan musik klasik lembut untuk mereka (hanya Mozart, karena lumutnya tampaknya tidak suka Beethoven), dan mencatat pertumbuhan mereka dalam jurnal tebal bersampul kulit imitasi.
+
+Dialah yang, dalam momen kebosanan ekstrem antara menyiangi lumut dan mencoba memperbaiki pemancar yang berbunyi seperti bebek terjepit, secara iseng menciptakan halaman langganan premium itu. Idenya datang saat Bung Jarwo mengeluh bahwa suaranya yang "luar biasa" tidak dihargai secara finansial. "Bagaimana kalau kita jual akses eksklusif?" usul Mbak Rini, lebih sebagai lelucon. Bung Jarwo, yang tingkat pemahamannya tentang bisnis setara dengan pemahaman seekor lemming tentang pasar saham, langsung setuju.
+
+Mbak Rini, dengan pengetahuan HTML-nya yang terbatas dan inspirasi dari pola taplak meja di pantry studio, membangun situs web dan formulir pendaftaran absurd itu. Dia tidak pernah benar-benar berpikir ada yang akan mendaftar, apalagi mengirim selotip. Metode pembayaran selotip itu adalah ide iseng lainnya, terinspirasi oleh Bung Jarwo yang selalu kehabisan selotip "Kelelawar Rekat" untuk menempelkan skripnya yang ditulis di belakang struk belanjaan ke mikrofon.
+
+Ketika paket berisi tiga gulung selotip dari Pak Purnomo tiba, diantar oleh kurir yang tampak trauma dan terus bersiul fals lagu "Gambang Suling", Mbak Rini benar-benar terkejut. Dia menatap selotip itu, lalu ke komputernya, lalu ke lumut *Lichen Absurditus* yang entah kenapa tampak berdenyut sedikit lebih cepat hari itu. "Oh," gumamnya pada dirinya sendiri. "Jadi ada yang benar-benar... melakukannya?"
+
+Dengan sedikit kebingungan, dia mengaktifkan akun Pak Purnomo secara manual, memberinya akses ke "Konten Premium Gelombang Batin Taplak". Apa kontennya? Mbak Rini belum memikirkannya. Dalam kepanikan ringan, dia dengan cepat menyiapkan beberapa hal:
+1.  Rekaman loop suara dengungan AC rusak di ruang server (dia pikir itu menenangkan).
+2.  Folder berisi rekaman-rekaman lama Bung Jarwo mencoba menyanyikan lagu-lagu rakyat dengan suara melengkingnya, yang sebelumnya dianggap tidak layak siar bahkan oleh standar Radio Gelombang Taplak Meja.
+3.  Akses *live stream* dari webcam murah yang dia arahkan ke terarium *Lichen Absurditus* kesayangannya, awalnya untuk memantau pertumbuhannya dari rumah.
+
+"Nah," pikirnya, sambil menepuk-nepuk keyboard. "Premium." Dia kemudian kembali menyiram lumutnya, benar-benar lupa tentang pelanggan pertamanya dan satu-satunya.
+
+## Pengalaman Premium yang Meresahkan Jenggot
+
+Beberapa hari kemudian, Pak Purnomo menerima email konfirmasi yang tampak seperti ditulis oleh bot yang sedang mabuk sirup obat batuk. Isinya singkat: "Akses Diberikan. Nikmati Gelombang Batin. Jangan Ganggu Lumut." Terlampir adalah tautan dan kata sandi (kata sandinya adalah "TaplakAdalahKunci123").
+
+Dengan jantung berdebar (dan jenggot bergetar antisipasi), Pak Purnomo login. Dia disambut oleh antarmuka yang lebih sederhana dari halaman pendaftaran. Hanya ada tiga tombol: "Dengungan Meditatif", "Arsip Vokal Maestro Jarwo", dan "Observasi Flora Tenang".
+
+Dia mengklik "Dengungan Meditatif". Komputernya mulai mengeluarkan suara dengungan rendah yang tidak teratur, diselingi bunyi 'kratak-kratak' sesekali. Awalnya menenangkan, tapi setelah sepuluh menit, suara itu mulai membuatnya ingin membongkar semua peralatan elektronik di rumahnya untuk mencari sumber dengungan yang sebenarnya.
+
+Dia beralih ke "Arsip Vokal Maestro Jarwo". Yang terdengar adalah serangkaian pekikan, desisan, dan lengkingan yang membuat anjing tetangga melolong dan kucingnya sendiri (seekor makhluk pemalas bernama Kuintil) melesat ke bawah sofa dengan ketakutan. Pak Purnomo yakin dia mendengar Bung Jarwo mencoba menyanyikan "Bengawan Solo" pada frekuensi yang bisa memecahkan gelas kristal, atau setidaknya gendang telinga tikus.
+
+Dengan harapan terakhir, dia mengklik "Observasi Flora Tenang". Layar komputernya menampilkan gambar buram dan sedikit bergetar dari sesuatu yang tampak seperti... lumut? Lumut berwarna ungu pucat dengan bintik-bintik oranye yang berdenyut pelan. Tidak ada suara, tidak ada gerakan selain denyutan aneh itu. Pak Purnomo menatap layar, lalu ke jenggotnya yang kini bergetar dengan ritme yang aneh, hampir sinkron dengan denyutan lumut di layar.
+
+"Ini... ini saja?" gumamnya kecewa. Tiga gulung selotip "Kelelawar Rekat" yang berharga, formulir yang menguras mental, penantian yang menegangkan, semuanya hanya untuk ini? Dengungan AC rusak, nyanyian penyiar yang menyakiti telinga (bahkan untuk tikus), dan siaran langsung lumut? Rasa antiklimaks menyelimutinya seperti selimut basah yang berat.
+
+Namun, saat dia hendak menutup browser dengan kesal, sesuatu yang aneh terjadi. Denyutan *Lichen Absurditus* di layar tiba-tiba menjadi lebih cepat, lebih intens. Hampir bersamaan, jenggot Pak Purnomo mulai bergetar hebat, tidak seperti biasanya. Bukan getaran prediksi cuaca atau getaran respons frekuensi radio. Ini adalah getaran yang... terstruktur. Seperti kode morse yang diterjemahkan melalui folikel rambut.
+
+Dan kemudian, dia merasakannya. Getaran samar dari meja tempat komputernya berada. Dia melihat ke taplak meja kotak-kotak di meja makannya. Taplak itu... bergetar? Sedikit, tapi pasti. Dia berlari ke ruang tamu. Taplak meja antik warisan neneknya di atas meja kopi juga bergetar. Bahkan serbet kain di keranjang cucian tampak menggeliat pelan.
+
+Di luar jendela, dia melihat tetangganya, Bu Parmi, sedang menjemur pakaian, termasuk beberapa taplak meja. Taplak-taplak itu berkibar bukan karena angin, tapi karena getaran internal yang aneh, menghasilkan suara dengungan kolektif yang samar.
+
+Kembali ke komputernya, Pak Purnomo melihat denyutan *Lichen Absurditus* semakin menggila. Dan kemudian, dia menyadari pola denyutannya. Urutan kedipan bintik oranye itu... entah bagaimana terasa familiar. Dia membuka kembali salinan formulir pendaftaran absurd yang disimpannya (karena dia menyimpan *semuanya*). Pola denyutan lumut itu cocok dengan urutan dia mencentang kotak preferensi suara dengungan peralatan elektronik! Kulkas, charger laptop, microwave...
+
+"Tidak mungkin..." bisiknya.
+
+Saat itulah suara Bung Jarwo kembali menggelegar dari radio biasa (yang masih menyala di latar belakang), kali ini terdengar panik, meskipun masih dalam frekuensi tinggi. "Pendengar sekalian! Terjadi fenomena audio tak terduga! Semua taplak meja di kota tampaknya... bernyanyi? Atau setidaknya bergetar secara harmonis! Ini pasti bagian dari pengalaman premium Gelombang Batin Taplak! Sungguh inovatif!"
+
+Di studio, Mbak Rini tidak seantusias itu. Dia menatap ngeri pada terarium *Lichen Absurditus* yang kini berdenyut begitu kencang hingga seluruh rak bergetar. Dia ingat sesuatu yang pernah dibacanya di jurnal botani yang sangat tidak jelas: *Lichen Absurditus* diketahui sensitif terhadap medan elektromagnetik tertentu, terutama yang dihasilkan oleh transaksi online yang melibatkan selotip dan formulir absurd. Aktivasi akun Pak Purnomo, ditambah dengan kombinasi unik preferensi dengungan elektroniknya, entah bagaimana telah memicu resonansi aneh pada lumut itu. Dan karena webcam terhubung ke pemancar utama (melalui serangkaian kabel yang dipasang secara serampangan oleh Bung Jarwo saat mencoba "meningkatkan jangkauan sinyal" menggunakan garpu dan aluminium foil), frekuensi denyutan lumut itu kini tersiar ke seluruh kota, beresonansi sempurna dengan... taplak meja. Rupanya, serat kapas dan poliester dalam taplak meja memiliki frekuensi resonansi alami yang sangat spesifik dan sangat mudah terpicu oleh denyutan lumut ungu. Siapa sangka?
+
+## Tombol Merah Muda di Balik Lumut
+
+Pak Purnomo menatap layar, lalu ke jenggotnya yang bergetar, lalu ke taplak mejanya yang kini berdendang pelan mengikuti irama mars provinsi. Sebuah kesadaran (yang mungkin sepenuhnya salah, tapi terasa sangat benar saat itu) melandanya. Langganannya. Formulir itu. Lumut itu. Semuanya terhubung. Dia tidak hanya berlangganan konten aneh, dia telah secara tidak sengaja mengaktifkan... Orkestra Taplak Meja Kota.
+
+Dia harus menghentikannya. Tapi bagaimana? Dia mencoba mengklik tombol "Berhenti Berlangganan" di situs web, tapi tombol itu sekarang menampilkan tulisan "Nikmati Getarannya!". Dia mencoba menelepon studio, tapi yang menjawab hanyalah suara statis dan sesekali pekikan Bung Jarwo.
+
+Putus asa, dia kembali menatap *live stream* lumut. Denyutannya kini begitu cepat hingga tampak seperti lampu strobo ungu-oranye. Dia memperhatikan sesuatu di sudut kanan bawah layar webcam, sesuatu yang sebagian tertutup oleh daun *Lichen Absurditus* yang paling besar. Sebuah tombol kecil berwarna merah muda. Di atasnya, ada tulisan samar yang hampir tidak terbaca: "Tombol Panik Darurat Getaran Flora".
+
+Tombol itu pasti ditambahkan oleh Mbak Rini, mungkin sebagai lelucon, atau mungkin sebagai tindakan pencegahan yang sangat spesifik dan tidak mungkin terjadi. Pak Purnomo menyipitkan mata. Tidak ada cara untuk mengklik tombol itu melalui *live stream*. Tapi... tunggu dulu. Antarmuka "Observasi Flora Tenang" memiliki fitur tersembunyi yang tidak dia sadari sebelumnya: kursor mouse-nya bisa berinteraksi dengan gambar! Mungkin dimaksudkan untuk memperbesar atau memutar tampilan lumut, tapi Mbak Rini, dalam kejeniusan atau ketidaksengajaannya yang khas, telah membuatnya bisa mengklik elemen dalam gambar.
+
+Dengan tangan gemetar, Pak Purnomo mengarahkan kursor mouse-nya ke arah tombol merah muda virtual di balik daun lumut virtual. Jenggotnya bergetar hebat seolah memberi semangat. Dia mengklik.
+
+Di studio, sebuah lampu kecil berwarna merah muda di konsol Mbak Rini (yang dia pikir hanyalah hiasan) tiba-tiba menyala, lalu padam. Secara bersamaan, koneksi aneh antara *Lichen Absurditus*, webcam, pemancar, dan taplak meja di seluruh kota terputus. Denyutan lumut melambat kembali ke ritme normalnya yang tenang. Getaran taplak meja di seluruh kota berhenti mendadak, meninggalkan keheningan yang canggung dan sedikit membingungkan.
+
+Bung Jarwo, di tengah kalimat tentang bagaimana getaran taplak meja adalah metafora untuk konektivitas universal, tiba-tiba terdiam, kecewa karena "fitur premium"-nya hilang begitu saja. Mbak Rini menghela napas lega, menepuk-nepuk terarium *Lichen Absurditus* dengan lembut. "Anak baik," gumamnya.
+
+Pak Purnomo menatap layar komputernya yang kini menampilkan gambar lumut yang tenang. Jenggotnya berhenti bergetar. Keheningan kembali menyelimuti rumahnya, hanya menyisakan dengungan samar dari kulkasnya sendiri. Beberapa saat kemudian, sebuah email baru masuk.
+
+Subjek: Percobaan Gelombang Batin Anda Telah Berakhir!
+
+Isi: "Terima kasih telah mencoba versi demo gratis dari Layanan Premium Gelombang Batin Taplak! Kami harap Anda menikmati sensasi getaran flora dan audio eksklusif kami. Getaran taplak meja global adalah fitur uji coba acak dan mungkin tidak akan terulang (kecuali ada yang mengirim selotip lagi dengan preferensi dengungan yang tepat). Ingin pengalaman yang lebih personal? Tingkatkan ke Paket Pro kami! Hanya dengan harga setara lima bungkus Selotip Kelelawar Rekat (Kualitas Superior) per bulan, dapatkan akses ke getaran taplak meja yang dipersonalisasi sesuai aura kaus kaki Anda dan playlist eksklusif suara Bung Jarwo membacakan resep masakan dengan gaya ASMR ultrasonik! Klik di sini untuk meningkatkan!"
+
+Pak Purnomo menatap tautan "Tingkatkan ke Pro". Dia melirik tiga gulung selotip kualitas menengahnya yang kini hilang, lalu ke jenggotnya yang tampak merenung. Dia menutup laptopnya perlahan. Mungkin, pikirnya, sedikit kekusutan dalam hidup tidak perlu dirapikan dengan gelombang radio atau lumut yang berdenyut. Mungkin cukup dengan secangkir teh hangat dan peta habitat wombat yang bagus. Atau mungkin... hanya mungkin... dia penasaran seperti apa getaran taplak meja yang dipersonalisasi itu. Jenggotnya berkedut ragu.
+
+---
+**Illustration:** "An absurdly cluttered radio studio control room. In the foreground, an elderly man with a huge, erratically vibrating white beard (Pak Purnomo Jenggot) stares intently at an old computer screen displaying a blurry live feed of a pulsating purple-orange lichen in a terrarium. Behind him, a bewildered technician wearing thick glasses (Mbak Rini) is misting the actual lichen terrarium with a spray bottle, while in the broadcast booth visible through a window, a frantic announcer (Bung Jarwo) wearing non-connected headphones shouts silently into a microphone seemingly being gnawed by tiny robots. Outside the window, visible city buildings show tablecloths hanging from windows vibrating strangely. The overall style is quirky, detailed, and slightly chaotic, reminiscent of cartoonish sci-fi illustrations."

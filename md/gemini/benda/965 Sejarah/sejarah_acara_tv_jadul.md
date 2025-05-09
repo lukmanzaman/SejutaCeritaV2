@@ -1,0 +1,89 @@
+# Kudeta Sinyal di Era Prabu Kentang XIII
+
+Kerajaan Umbi Lapis, sebuah entitas geopolitik yang namanya terdengar lebih cocok untuk menu rumah makan daripada peta dunia, menjalani hari-harinya dalam kedamaian yang sedikit membosankan. Terletak di lembah subur yang diapit oleh Pegunungan Singkong Rebus dan Sungai Air Tajin, kerajaan ini makmur berkat komoditas utamanya: umbi-umbian dalam segala bentuk dan ukuran yang bisa dibayangkan, dan beberapa yang tidak bisa. Istana rajanya, sebuah struktur megah yang (konon) diukir dari satu bongkahan ubi jalar ungu raksasa, menjulang dengan kemalasan arsitektural yang khas.
+
+Prabu Kentang XIII, penguasa saat ini, adalah seorang pria paruh baya dengan kumis yang lebih menyerupai dua ekor tupai yang sedang tidur siang daripada simbol otoritas. Beliau dikenal memiliki rentang perhatian seekor capung yang baru saja menenggak kopi tubruk dan kecenderungan untuk memutuskan kebijakan negara berdasarkan pola awan atau suara perutnya di pagi hari. Di sampingnya, selalu siap sedia, adalah Patih Lengkuas, seorang administrator berdedikasi dengan jiwa seorang akuntan pajak dan antusiasme seorang petugas sensus. Patih Lengkuas menghabiskan sebagian besar waktunya mencoba menerjemahkan dekrit-dekrit aneh sang Prabu menjadi peraturan yang setidaknya bisa dipahami, jika tidak masuk akal.
+
+Kehidupan di Umbi Lapis berjalan seperti biasa – panen talas dirayakan dengan lomba lari karung menggunakan karung goni bekas pupuk kandang kelelawar, festival tahunan melempar lobak busuk ke patung pendiri kerajaan (sebuah tradisi yang asal-usulnya telah lama hilang dalam kabut sejarah dan bau belerang samar), dan sidang kerajaan mingguan di mana Prabu Kentang XIII lebih sering tertidur daripada mengeluarkan titah. Sampai suatu hari, semuanya berubah.
+
+## Batu Jatuh dari Langit (Atau Mungkin Hanya Tersandung)
+
+Peristiwa monumental itu dimulai dengan cara yang sangat tidak monumental. Seorang petani bernama Pak Singkongjo, saat sedang mencangkul lahannya yang subur dengan harapan menemukan varietas baru bengkuang bercorak batik, malah menemukan sesuatu yang lain. Cangkulnya membentur benda keras dengan bunyi ‘KLANG!’ yang tidak biasa. Setelah menggali dengan penuh semangat (semangat yang biasanya ia simpan untuk musim durian), ia mengangkat sebuah objek aneh.
+
+Objek itu berbentuk seperti wajan raksasa yang penyok, terbuat dari logam keperakan yang tidak dikenal, dengan jaring-jaring rumit di permukaannya dan sebuah tonjolan seperti lengan logam di tengahnya yang menunjuk ke langit dengan sikap menantang. Di salah satu tepinya, terukir simbol-simbol aneh yang menyerupai cacing kepanasan sedang mencoba membentuk huruf. Pak Singkongjo, yang pengetahuannya tentang metalurgi terbatas pada membedakan antara panci bocor dan tidak bocor, hanya menggaruk-garuk kepalanya yang tertutup caping. Karena benda itu terlalu berat untuk dijadikan pengganti talenan dan terlalu jelek untuk dipajang, ia memutuskan untuk melaporkannya ke otoritas desa, yang kemudian melaporkannya ke otoritas kecamatan, yang setelah melalui serangkaian memo antar-departemen yang melibatkan tiga kali salah kirim dan satu insiden noda kopi yang hampir memicu krisis diplomatik antar-bagian, akhirnya sampai ke telinga Patih Lengkuas.
+
+Patih Lengkuas, yang selalu curiga terhadap segala sesuatu yang menyimpang dari rutinitas formulir dan stempel, segera membentuk ‘Komite Investigasi Benda Asing Berbentuk Wajan Penyok’ (KIBABWP). Komite ini, yang terdiri dari dirinya sendiri, kepala keamanan istana (yang lebih ahli dalam mengusir kucing liar daripada ancaman nyata), dan seorang tabib istana (yang spesialisasinya adalah mengobati masuk angin dengan ramuan daun jarak pagar), menghabiskan dua minggu untuk memperdebatkan apakah benda itu harus diklasifikasikan sebagai artefak kuno, senjata musuh yang gagal diluncurkan, atau tutup panci dewa yang terjatuh.
+
+Sementara komite berdebat, benda itu didiamkan di sudut alun-alun istana, diabaikan oleh semua orang kecuali beberapa anak kecil yang menggunakannya sebagai perosotan darurat dan seekor kambing bandot yang tampaknya tertarik pada kilauan logamnya. Sampai suatu sore yang mendung, saat hujan gerimis mulai turun dan kilat menyambar di kejauhan, sesuatu terjadi.
+
+Lengan logam di tengah wajan penyok itu tiba-tiba berdengung pelan. Simbol-simbol aneh di tepinya mulai berpendar dengan cahaya biru lembut. Dan dari bagian bawah ‘wajan’ itu, muncul sebuah kabel tebal berwarna hitam legam yang ujungnya tampak seperti kepala ular logam pipih. Kabel itu, dengan kecerdasan mekanis yang meresahkan, merayap di tanah seperti mencari sesuatu, sebelum akhirnya menemukan sasarannya: stopkontak darurat di dinding luar pendopo istana, yang dipasang beberapa dekade lalu oleh seorang penasihat teknis dari kerajaan tetangga yang terobsesi dengan konsep ‘listrik’ (dan kemudian dipecat karena dianggap menyebarkan ajaran sesat).
+
+Saat kepala ular logam itu masuk ke dalam lubang stopkontak dengan bunyi ‘klik’ yang memuaskan, wajan penyok itu bergetar hebat. Lalu, dari permukaannya, bukan api atau ledakan yang muncul, melainkan… gambar. Gambar bergerak. Dan suara.
+
+## Era Baru Kegilaan Televisual
+
+Penduduk istana yang kebetulan berada di dekat alun-alun tercengang. Di permukaan wajan penyok itu, kini terpampang gambar berwarna seorang pria berkumis tebal dengan blangkon sedang memegang mikrofon, diiringi musik dangdut yang menghentak. Pria itu berbicara dengan antusias kepada seorang wanita berambut sasak tinggi yang mengenakan kebaya berkilauan.
+
+“Baik, pemirsa di rumah dan di studio! Kita sambut, peserta berikutnya, Mbak Kembang Sepatu dari Dusun Melati!”
+
+Kerumunan yang berkumpul semakin banyak, berbisik-bisik penuh keheranan dan sedikit ketakutan. Apa ini? Sihir? Penampakan leluhur? Atau mungkin dewa baru yang berkomunikasi melalui wajan penyok?
+
+Prabu Kentang XIII, yang dibangunkan dari tidur siangnya oleh keributan itu, datang terhuyung-huyung ke alun-alun. Matanya yang biasanya sayu langsung melebar. “Apa… apa ini?” tanyanya, menunjuk ke arah wajan ajaib.
+
+Patih Lengkuas, yang sama bingungnya tapi berusaha mempertahankan ketenangan birokratisnya, berdeham. “Menurut analisis awal KIBABWP, Baginda, ini adalah… fenomena visual-auditori tak terklasifikasi yang berasal dari artefak berbentuk wajan penyok. Kami sedang menyusun formulir laporan insiden…”
+
+“Diam kau, Lengkuas!” potong Prabu Kentang XIII, matanya terpaku pada layar. “Lihat! Orang di dalam wajan itu… dia bertanya pada wanita itu! Pertanyaan tentang… ibu kota provinsi!” Prabu mencondongkan tubuhnya lebih dekat. “Jawab! Jawabannya Semarang! Bukan Surabaya, bodoh!” serunya pada wanita di layar, yang tentu saja tidak mendengarnya dan menjawab salah. Prabu mendecakkan lidahnya kecewa.
+
+Sejak hari itu, ‘Wajan Ajaib’ – atau ‘Kotak Bergambar Goyang’ seperti beberapa orang menyebutnya – menjadi pusat perhatian di Kerajaan Umbi Lapis. Siarannya berganti-ganti secara acak. Kadang menampilkan kuis dangdut yang langsung menjadi favorit Prabu Kentang XIII. Kadang menampilkan drama tentang keluarga Betawi modern dengan masalah sehari-hari yang membingungkan (mengapa mereka begitu peduli pada oplet?). Kadang berita tentang dunia luar yang penuh dengan istilah aneh seperti ‘inflasi’, ‘perang dingin’ (apakah itu perang pakai es batu?), dan ‘pemilihan umum’. Ada juga acara komedi dengan pelawak yang memakai kostum aneh, program anak-anak dengan boneka yang bisa bicara (ini memicu perdebatan teologis baru), dan yang paling membingungkan: iklan. Potongan gambar cepat tentang orang-orang tersenyum sambil menyikat gigi, minum soda berwarna aneh, atau mengendarai kotak logam beroda.
+
+Dampak sosialnya segera terasa dan, tentu saja, absurd.
+
+Prabu Kentang XIII menjadi terobsesi dengan Kuis Dangdut. Sidang kerajaan kini dimulai dengan pertanyaan pilihan ganda tentang sejarah Umbi Lapis atau nama-nama umbi langka, lengkap dengan musik pengiring yang dimainkan oleh gamelan istana dengan tempo dangdut koplo yang dipaksakan. Menteri yang menjawab salah harus menyanyikan lagu daerah sambil joget.
+
+Patih Lengkuas, di sisi lain, terpaku pada segmen berita dan acara bincang-bincang politik. Ia mulai mencoba menerapkan konsep-konsep baru yang didengarnya. Suatu hari, ia mengusulkan sistem ‘voting’ untuk menentukan jenis pupuk terbaik tahun itu, menggunakan potongan bambu sebagai surat suara dan guci tanah liat sebagai kotak suara. Hasilnya adalah kekacauan total karena tidak ada yang mengerti instruksinya, dan sebagian besar potongan bambu malah digunakan untuk tusuk sate kambing saat pesta desa. Ia juga mulai mengeluarkan memo-memo yang penuh dengan jargon birokrasi modern yang dipelintir, seperti “Optimalisasi Sinergi Agrikultural Melalui Implementasi Paradigma Umbi Unggul Berkelanjutan”. Tidak ada yang mengerti apa artinya, termasuk Patih Lengkuas sendiri.
+
+Raden Ajeng Bayam, putri mahkota yang cerdas dan sinis, adalah satu-satunya yang tampak tidak terlalu terpengaruh, atau setidaknya, dia menyembunyikannya dengan baik. Sementara ayah dan patihnya terpaku pada *konten* siaran, Bayam lebih tertarik pada *benda* itu sendiri. Diam-diam, ia sering mengamati ‘Wajan Ajaib’ dari kejauhan, memperhatikan bagaimana cahaya biru pada simbol-simbol aneh di tepinya kadang berkedip dengan pola tertentu sebelum siaran berganti. Ia memperhatikan kabel hitam legam dan ujungnya yang seperti kepala ular, bertanya-tanya bagaimana benda itu bisa ‘minum’ dari stopkontak dinding. Ada sesuatu tentang seluruh setup itu yang terasa… disengaja. Terlalu rapi untuk sekadar kecelakaan kosmik. Di dekat salah satu simbol yang berpendar paling terang, ia melihat sesuatu yang tampak seperti tonjolan kecil, hampir seperti kancing, yang tertutup lapisan debu dan lumut tipis. Semua orang mengabaikannya, menganggapnya bagian dari desain aneh atau kerusakan. Tapi Bayam curiga itu lebih dari itu.
+
+Rakyat jelata pun tak luput dari pengaruh. Jargon-jargon dari iklan merasuki percakapan sehari-hari. Para petani saling menyapa dengan “Apapun makanannya, minumnya Teh Botol Sosro!” meskipun mereka hanya minum air kendi. Ibu-ibu mencoba meniru gaya rambut sasak tinggi pembawa acara kuis, menggunakan campuran tepung tapioka dan getah nangka sebagai pengganti hairspray, dengan hasil yang seringkali lengket dan menarik serangga. Bahkan para prajurit istana mulai meneriakkan slogan iklan deterjen saat latihan baris-berbaris: “Berani kotor itu baik!” yang membuat komandan mereka pusing tujuh keliling.
+
+## Kudeta Sinyal dan Intrik Parabola
+
+Kegilaan mencapai puncaknya ketika Prabu Kentang XIII memutuskan untuk menggelar “Final Kuis Dangdut Istana Umbi Lapis”, di mana para menteri dan pejabat tinggi akan saling beradu pengetahuan (atau keberuntungan) untuk memperebutkan gelar “Juara Umbi Cerdas” dan hadiah utama: sekeranjang penuh ubi Cilembu kualitas ekspor. Acara ini akan disiarkan langsung… entah bagaimana caranya, Prabu belum memikirkan detail teknisnya.
+
+Namun, tidak semua orang senang dengan dominasi Kuis Dangdut di ‘Wajan Ajaib’. Faksi-faksi mulai terbentuk secara diam-diam. Ada kelompok “Pecinta Drama Keluarga Betawi” yang dipimpin oleh Permaisuri Ubi Ungu, yang merasa alur cerita Si Doel jauh lebih mendidik daripada tebak-tebakan ibu kota. Ada juga kelompok “Penggemar Berita Serius” yang dimotori oleh Patih Lengkuas (meskipun ia terlalu birokratis untuk mengakuinya secara terbuka), yang percaya bahwa kerajaan harus lebih fokus pada isu-isu global seperti ‘embargo gandum’ atau ‘pertemuan negara non-blok’ (apapun artinya itu). Dan yang paling militan adalah “Aliansi Pelawak Kostum Aneh”, sekumpulan seniman istana yang merasa acara komedi Ria Jenaka adalah puncak pencapaian kebudayaan manusia.
+
+Rumor mulai beredar tentang upaya untuk ‘mengganti saluran’. Bisikan-bisikan tentang ‘kudeta sinyal’ terdengar di lorong-lorong istana yang remang-remang. Beberapa menunjuk jari ke arah Ki Ageng Sinyal, seorang pertapa eksentrik yang tinggal di gua terpencil di lereng Pegunungan Singkong Rebus. Ki Ageng Sinyal dikenal memiliki koleksi benda-benda logam aneh dan sering terlihat memanjat pohon tertinggi saat badai petir, sambil menggumamkan sesuatu tentang ‘frekuensi gelombang’ dan ‘propagasi ionosfer’. Beberapa orang percaya dialah yang mengirimkan siaran ke ‘Wajan Ajaib’, dan mungkin bisa dibujuk (atau dipaksa) untuk mengganti programnya.
+
+Malam sebelum Final Kuis Dangdut Istana, suasana di sekitar alun-alun menjadi tegang. Kelompok-kelompok yang bersaing berkumpul, pura-pura mengagumi ‘Wajan Ajaib’ tapi saling melirik penuh curiga. Raden Ajeng Bayam, merasakan ada sesuatu yang akan terjadi, menyelinap mendekati artefak itu, matanya tertuju pada tonjolan kecil yang tertutup debu di dekat simbol berpendar.
+
+Tiba-tiba, terjadi keributan. Sekelompok orang berpakaian serba hitam (yang ternyata adalah anggota Aliansi Pelawak Kostum Aneh yang kehabisan kostum lain) mencoba mendekati ‘Wajan Ajaib’, membawa tangga bambu dan sebuah benda yang tampak seperti saringan teh raksasa yang dililit kabel tembaga. Mereka berniat ‘menyetel ulang antena’ untuk menangkap sinyal Ria Jenaka.
+
+Namun, mereka dihadang oleh barisan ibu-ibu “Pecinta Drama Keluarga Betawi” yang bersenjatakan centong nasi dan talenan. “Jangan ganggu jadwal Si Doel kami!” teriak salah satu ibu, mengacungkan centongnya seperti pedang.
+
+Kelompok “Penggemar Berita Serius” mencoba menengahi dengan membacakan proposal formal tentang ‘Pembagian Waktu Siar yang Adil dan Proporsional Berdasarkan Survei Preferensi Pemirsa Istana’, yang tentu saja tidak digubris siapa pun.
+
+Di tengah kekacauan itu, saat pertempuran centong melawan saringan teh raksasa hampir pecah, Raden Ajeng Bayam melihat kesempatannya. Ia menyelinap ke dekat ‘Wajan Ajaib’, mengabaikan teriakan dan debu yang beterbangan. Tangannya meraih tonjolan kecil yang tersembunyi itu. Selama ini, semua orang terlalu sibuk menonton gambar di layar, atau berdebat tentang artinya, sehingga tidak ada yang memperhatikan mekanisme kontrol yang mungkin ada di depan mata mereka. Dengan sedikit tenaga, ia membersihkan debu dan lumut, memperlihatkan sebuah tombol bundar kecil dengan simbol petir terukir di atasnya. Simbol yang sama dengan yang kadang muncul sesaat di layar sebelum iklan obat sakit kepala.
+
+Sementara Prabu Kentang XIII mencoba menghentikan perkelahian dengan menawarkan hadiah tambahan berupa keripik singkong edisi terbatas, dan Patih Lengkuas sibuk mencatat pelanggaran tata tertib alun-alun, Bayam menarik napas dalam-dalam dan menekan tombol itu.
+
+## Kesunyian Statis dan Kebingungan Baru
+
+Tidak ada ledakan. Tidak ada cahaya membutakan. Yang terjadi adalah sesuatu yang jauh lebih antiklimaks, namun sama membingungkannya. Gambar Kuis Dangdut di ‘Wajan Ajaib’ berkedip-kedip liar, lalu menghilang, digantikan oleh pola garis-garis hitam putih vertikal yang monoton, disertai suara mendesis statis yang panjang: ‘Ngggggggggggg….’
+
+Semua orang berhenti. Pertarungan centong terhenti. Pembacaan proposal terhenti. Prabu Kentang XIII berhenti menawarkan keripik. Keheningan canggung menyelimuti alun-alun, hanya dipecah oleh suara ‘Ngggggggg…’ dari wajan.
+
+“Apa… apa yang terjadi?” gagap Prabu Kentang XIII, menatap layar statis dengan pandangan kosong. “Di mana… di mana Mbak Kembang Sepatu?”
+
+Patih Lengkuas segera bertindak. “Tenang, Baginda! Mungkin ini hanya gangguan siaran sementara! Saya akan segera membentuk ‘Komite Investigasi Gangguan Siaran Mendadak dan Analisis Pola Garis Hitam Putih’!”
+
+Tapi siaran tidak kembali. Hari berganti hari, minggu berganti minggu. ‘Wajan Ajaib’ tetap setia menayangkan pola garis hitam putih dan suara mendesisnya. Perlahan, kerumunan di alun-alun menipis. Obsesi kerajaan mulai memudar, digantikan oleh kebingungan lama yang familiar.
+
+Prabu Kentang XIII kembali memimpin sidang berdasarkan pola awan, meskipun sesekali ia bergumam tentang skor kuis yang belum selesai. Patih Lengkuas kembali menyusun memo tentang efisiensi irigasi, meskipun kini sering menyertakan diagram alir yang terinspirasi dari pola garis hitam putih. Raden Ajeng Bayam menyimpan rahasia tombol kecil itu untuk dirinya sendiri, kadang bertanya-tanya apa lagi yang mungkin bisa dilakukan benda itu, atau dari mana asalnya. Simbol cacing kepanasan di tepinya tetap menjadi misteri.
+
+Di guanya di Pegunungan Singkong Rebus, Ki Ageng Sinyal terlihat sedang memoles sebuah benda logam berbentuk aneh lainnya, sambil tersenyum tipis mendengar suara statis samar yang terbawa angin dari lembah di bawah. Apakah dia penyebabnya? Apakah dia yang menghentikannya? Atau dia hanya orang aneh dengan hobi aneh? Tak ada yang tahu pasti.
+
+Kerajaan Umbi Lapis kembali ke ritme lamanya, namun tidak sepenuhnya sama. Ada sedikit kekosongan di udara, sedikit kerinduan akan masa-masa ketika dunia terasa lebih besar, lebih aneh, dan penuh dengan orang-orang berkumis tebal yang memandu kuis dangdut dari dalam wajan penyok. Kehidupan kembali normal, tapi normalitas itu kini terasa sedikit… statis. Seperti layar televisi yang kehilangan sinyalnya.
+
+---
+
+**Illustration:** "An absurdly regal king (Prabu Kentang XIII) with a mustache resembling sleeping squirrels, sits confused on a potato-shaped throne inside a palace carved from a giant purple sweet potato. Beside him, a stuffy, bureaucratic advisor (Patih Lengkuas) holds a stack of forms. In front of them, on the palace floor, is a large, dented satellite dish ('Wajan Ajaib') displaying only static black and white vertical lines ('test pattern') with a faint 'Ngggggg...' sound implied. Princess Raden Ajeng Bayam stands nearby, subtly wiping dust off a hidden button on the dish's rim with a knowing, cynical expression. The scene captures the anticlimactic end of the TV signal chaos in the absurd kingdom. Style: Whimsical, slightly surreal, detailed cartoon."
