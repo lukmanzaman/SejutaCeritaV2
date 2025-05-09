@@ -1,0 +1,110 @@
+# Akademi Gerak Jahat Menggeliat
+
+Di sudut kota yang paling sering diabaikan, terjepit di antara pabrik pengolahan limbah tahu yang aromanya menantang definisi polusi dan sebuah museum yang didedikasikan khusus untuk sejarah kancing baju yang hilang, berdirilah sebuah institusi pendidikan yang reputasinya, untungnya, tidak setenar bau tetangganya. Namanya, jika terpaksa harus disebut, adalah Akademi Kegelapan Terselubung Bhinneka Tunggal Ika (AKTBTI), sebuah nama yang dipilih oleh komite pendiri yang явно kekurangan kafein dan terlalu banyak menonton debat politik larut malam. Akademi ini, tentu saja, bukanlah sekolah biasa. Di sinilah para calon arsitek malapetaka, maestro kekacauan, dan dalang kehancuran masa depan mengasah keterampilan mereka. Kurikulumnya mencakup mata pelajaran esoterik seperti "Teori Sabotase Terapan", "Etika Pengkhianatan Tingkat Lanjut", "Ekonomi Penipuan Piramida Skala Besar", dan yang paling diminati sekaligus paling ditakuti: "Ekspresi Kinetik Maligna"—atau, dalam bahasa awam yang membosankan, tari interpretif kejahatan.
+
+## Murid Baru dan Mimpi Buruk Koreografi
+
+Agamemnon "Aggie" Sutjipto bukanlah prototipe siswa AKTBTI. Dia tidak memiliki tatapan dingin menusuk, tawa jahat yang menggelegar, atau bahkan alergi musiman terhadap sinar matahari. Kelebihannya terletak pada kemampuannya merakit perangkat pengacau sinyal TV dari pemanggang roti bekas dan dua penjepit kertas, serta bakat alaminya dalam menebak kata sandi Wi-Fi tetangga. Ambisinya besar: menjadi Supervillain Paling Efisien Abad ke-21, dengan fokus pada gangguan birokrasi skala kecil hingga menengah. Sayangnya, untuk lulus dari AKTBTI, semua siswa wajib menguasai Ekspresi Kinetik Maligna, sebuah prospek yang membuat lutut Aggie gemetar lebih hebat daripada saat dia tidak sengaja menghapus database resep kue ibunya.
+
+Di ujung spektrum bakat yang lain, ada Brenda Brutalitas. Nama belakangnya bukan sekadar nama; itu adalah pernyataan misi. Brenda bergerak melintasi koridor akademi dengan keanggunan predator yang baru saja menemukan diskon besar-besaran di toko senjata favoritnya. Dalam kelas tari, dia adalah bintang. Pirouettenya bisa meretakkan fondasi gedung (secara metaforis, tentu saja... biasanya), dan arabesquenya dikatakan mampu menimbulkan perasaan putus asa eksistensial ringan pada penonton dalam radius lima meter. Dia adalah murid kesayangan Profesor Phileas Fandango, instruktur Ekspresi Kinetik Maligna.
+
+Profesor Fandango sendiri adalah sebuah studi kasus dalam kekecewaan artistik yang difermentasi menjadi ambisi pedagogis yang agak menyimpang. Pernah menjadi penari utama di "Balet Bangkrut Bantar Gebang", karirnya berakhir prematur setelah insiden tragis melibatkan tutu yang terlalu ketat, interpretasi yang terlalu literal dari "Swan Lake", dan seekor angsa yang sangat tidak kooperatif. Kini, dia mencurahkan energinya untuk mengajarkan bagaimana sebuah *plié* yang dieksekusi dengan sempurna dapat melambangkan keruntuhan pasar saham, atau bagaimana *jeté* yang tajam dapat mengekspresikan kegembiraan jahat saat melihat rencana jahat berhasil.
+
+"Ingat, anak-anak," Profesor Fandango sering berkata dengan suara serak dramatis, sambil mengibaskan syal sutra berwarna ungu nebula miliknya yang terkenal, "Kejahatan sejati bukanlah tentang ledakan besar atau laser raksasa. Itu adalah seni! Seni menggerakkan tubuhmu sedemikian rupa hingga alam semesta sendiri merasa sedikit tidak nyaman!"
+
+Selendang sutra berpola nebula ungu itu, yang selalu melilit leher atau melambai di tangannya saat mendemonstrasikan "Gerakan Pembuka Kepanikan Massal", adalah ciri khasnya. Warnanya berputar-putar seperti galaksi yang baru saja menelan minuman energi terlalu banyak, dan konon terbuat dari benang yang dipintal oleh laba-laba kosmik yang sedang mengalami krisis paruh baya. Atau mungkin hanya dibeli saat obral di toko kain diskon. Tidak ada yang benar-benar tahu.
+
+## Simfoni Kesengsaraan di Lantai Dansa
+
+Kelas Ekspresi Kinetik Maligna hari itu berlangsung seperti biasanya: sebuah simfoni kekacauan yang diiringi musik elektronik minimalis yang terdengar seperti robot yang sedang mengalami gangguan pencernaan.
+
+"Aggie!" Suara Profesor Fandango memecah keheningan canggung yang mengikuti upaya Aggie meniru "Tarian Tujuh Dosa Mematikan dalam Tempo Alegro". Aggie saat ini sedang terjerat dalam pose yang tidak mungkin secara anatomis, menyerupai pretzel yang baru saja kalah dalam pertarungan gulat melawan gurita. "Gerakanmu itu lebih mirip 'Tarian Tujuh Kali Tersandung Kabel Mikrofon'. Di mana... di mana *intensitasnya*? Di mana *ancaman tersiratnya*? Aku tidak merasakan keinginanmu untuk menggulingkan pemerintahan demokratis melalui gerakan pinggulmu!"
+
+Aggie, sambil berusaha melepaskan kakinya dari telinganya sendiri, bergumam, "Maaf, Profesor. Saya rasa pinggul saya lebih tertarik pada kudeta damai melalui formulir pajak yang rumit."
+
+Profesor Fandango mendesah dramatis, kepulan debu imajiner tampak mengepul di sekelilingnya. "Birokrasi itu prosa, Aggie! Kita di sini untuk puisi! Puisi kehancuran!" Dia menoleh ke Brenda, yang sedang melatih "Lambaian Hipnotis Penguras Rekening Bank". "Brenda, sayangku! Tunjukkan pada bocah ini bagaimana rasanya menari dengan niat jahat yang tulus!"
+
+Brenda tersenyum tipis, senyum yang bisa membekukan lava. Dia mengambil posisi, dan musik berubah menjadi sesuatu yang lebih gelap, lebih mengancam, seperti detak jantung planet yang sekarat. Dia mulai bergerak, setiap gerakan mengalir mulus ke gerakan berikutnya. Tangannya menebas udara seperti pisau, kakinya melangkah dengan presisi mematikan. Dia menggunakan selendang sutra nebula ungu miliknya sendiri (replika yang hampir identik dengan milik Profesor, hadiah dari penggemar anonim yang mungkin juga salah satu targetnya) sebagai perpanjangan dari niat jahatnya. Selendang itu meliuk-liuk di udara, meninggalkan jejak kilauan ungu yang seolah-olah menyerap cahaya dari ruangan. Gerakannya adalah perpaduan sempurna antara keindahan dan ancaman, seperti puisi Vogon yang dibacakan oleh malaikat maut.
+
+Saat dia menyelesaikan gerakannya dengan pose akhir yang dramatis—satu tangan terulur seolah mencengkeram jantung dunia, selendangnya membeku di udara seperti galaksi yang tertangkap basah—ruangan itu hening. Bahkan robot pembersih lantai otomatis di sudut tampak berhenti sejenak, mungkin merenungkan pilihan karirnya.
+
+Aggie menatap dengan mulut ternganga. Dia bahkan tidak yakin bisa meniru gerakan itu jika diberi waktu seratus tahun dan bantuan tim ahli bedah ortopedi.
+
+## Perspektif yang Berbeda dan Aroma Pembersih Lantai
+
+Namun, tidak semua orang terkesan dengan cara yang sama. Brenda, meskipun menikmati pujian Profesor Fandango, diam-diam merasa sedikit hampa. Tariannya terasa... terlalu indah? Kurang memiliki *grit* kejahatan jalanan yang sesungguhnya. Apakah "Simfoni Ketakutan Massal" benar-benar menakutkan, atau hanya sekadar tontonan yang memukau secara teknis? Dia merindukan sedikit lebih banyak ledakan asap dan mungkin efek suara jeritan yang disinkronkan dengan gerakannya.
+
+Sementara itu, Profesor Fandango, di balik fasad kritikus seni jahatnya, lebih memikirkan komposisi visual dan aliran koreografi daripada implikasi jahat sebenarnya. Baginya, "menggulingkan tatanan dunia" adalah metafora yang bagus untuk transisi yang mulus antara *adagio* dan *allegro*. Dia menilai tarian berdasarkan keanggunan dan ekspresi, bukan potensi destruktifnya. Terkadang, dia bahkan lupa bahwa dia seharusnya melatih penjahat super, bukan kontestan "Jadi Bintang Balet Kelurahan".
+
+Dan kemudian ada Pak Bejo, petugas kebersihan akademi. Seorang pria paruh baya dengan kumis lebat yang tampaknya menentang gravitasi dan tatapan mata yang menyimpan kebijaksanaan duniawi—atau mungkin hanya kelelahan kronis akibat membersihkan sisa-sisa glitter jahat dan noda keringat ambisius setiap hari. Dari sudut pandangnya, semua tarian ini hanyalah sumber kekacauan tambahan. Dia melihat lantai dansa bukan sebagai panggung ekspresi, tetapi sebagai permukaan yang harus dijaga kebersihannya dari jejak sepatu, tumpahan minuman energi ilegal, dan sesekali, bagian tubuh robotik yang terlepas.
+
+"Seni, seni," gumam Pak Bejo pada suatu sore, sambil mengepel tumpahan sesuatu yang berwarna hijau neon dan berbau seperti ambisi yang basi di dekat loker Aggie. "Seni sejati itu adalah lantai yang mengkilap tanpa noda. Itu membutuhkan disiplin. Presisi. Dan cairan pembersih yang tepat. Mereka tidak akan pernah mengerti." Dia menghela napas, tatapannya tertuju pada selendang sutra nebula ungu milik Profesor Fandango yang tergantung di gantungan di kantornya. Ada kilatan aneh di matanya, sesuatu yang lebih dari sekadar refleksi lampu neon koridor.
+
+## Genderang Perang Kompetisi (dan Sabotase Halus)
+
+Ketegangan di AKTBTI meningkat ketika pengumuman resmi Kompetisi Tahunan "Teror dalam Tiap Gerakan" ditempel di papan pengumuman utama (yang dijaga oleh dua gargoyle pemarah yang hanya bisa ditenangkan dengan teka-teki silang sulit). Hadiah utamanya sangat menggiurkan: magang eksklusif selama enam bulan di "Sindikat Sengsara Sejahtera", sebuah organisasi kriminal bawah tanah yang terkenal karena efisiensi birokrasinya yang menakutkan dan skema pensiun dini yang sangat kompetitif bagi para henchmen.
+
+Bagi Brenda, ini adalah kesempatan emas untuk membuktikan dominasinya. Bagi Aggie, ini adalah sumber kepanikan baru. Dia menghabiskan jam-jam latihan ekstra, yang sebagian besar terdiri dari menabrak dinding, tersandung kakinya sendiri, dan secara tidak sengaja menciptakan gerakan baru yang oleh Profesor Fandango disebut "Spasme Ketidakbecusan yang Memilukan".
+
+Namun, seiring mendekatnya hari kompetisi, serangkaian insiden aneh mulai mengganggu persiapan. Kostum satin hitam legam Brenda ditemukan dengan robekan strategis di bagian belakang, tepat di tempat yang paling memalukan. Musik latihan untuk nomor andalan seorang siswa bernama Mortimer Malevolent tiba-tiba berganti menjadi lagu anak-anak tentang bebek yang ceria di tengah-tengah bagian "Klimaks Keputusasaan Kosmik". Dan yang paling mengganggu, lantai panggung utama ditemukan licin mengkilap pada suatu pagi, dilapisi zat yang berbau seperti lemon dan konspirasi.
+
+Kecurigaan segera menyebar seperti gosip murahan. Beberapa menuding Aggie, mengingat rekam jejaknya yang penuh kecelakaan aneh. Yang lain melirik Brenda, berpikir dia mungkin mencoba menyingkirkan persaingan dengan cara licik. Atmosfer di akademi menjadi lebih tegang dari senar biola di orkestra neraka. Kompetisi yang seharusnya menjadi puncak persaingan artistik-jahat kini tampak seperti misteri sabotase murahan. Fokus semua orang tertuju pada siapa yang akan menang, dan siapa pelaku di balik kekacauan ini.
+
+## Detektif Amatir dan Saksi Tidak Berguna
+
+Merasa namanya terseret ke dalam lumpur kecurigaan (dan juga karena dia benar-benar tidak ingin latihan menari lagi), Aggie memutuskan untuk bermain detektif. Berbekal kaca pembesar mainan yang didapat dari sereal sarapan dan notes kecil berisi teori-teori konspirasi yang melibatkan alien kadal dan Illuminati versi diskon, dia mulai melakukan penyelidikan.
+
+Wawancara pertamanya adalah dengan G.L.O.R.I.A (Guardian Logistic & Ordinance Response & Intelligence Automaton), robot penjaga kantin yang memiliki obsesi aneh dengan film noir tahun 1940-an.
+"Jadi, G.L.O.R.I.A," tanya Aggie, "Apakah kau melihat sesuatu yang mencurigakan di sekitar panggung tadi malam?"
+G.L.O.R.I.A mengeluarkan suara mendesis statis sebelum menjawab dengan suara monoton yang dalam, "Di kota ini, Nak, semua orang mencurigakan. Udara berbau pengkhianatan dan kentang goreng kemarin. Aku melihat bayangan bergerak di kegelapan, seperti janji palsu politisi."
+"Bisa lebih spesifik?" desak Aggie.
+"Spesifik itu untuk amatir," jawab G.L.O.R.I.A. "Seorang detektif sejati menari dengan ambiguitas, seperti femme fatale di bar remang-remang." Robot itu kemudian mulai memoles konter dengan gerakan melingkar yang hipnotis. Aggie menyerah.
+
+Saksi berikutnya adalah Hantu Pustakawan, Esmeralda Ektoplasma, yang menghantui perpustakaan akademi. Esmeralda lebih peduli pada buku yang terlambat dikembalikan daripada sabotase skala kecil.
+"Sabotase?" desah Esmeralda, melayang menembus rak buku berisi "Ensiklopedia Kutukan Praktis". "Yang benar-benar sabotase adalah ketika siswa menggunakan halaman buku resep ramuan sebagai pembatas buku! Itu biadab! Apakah kau melihat siapa yang melakukan itu pada edisi pertama 'Memasak dengan Mandrake'?"
+Aggie mundur perlahan. Penyelidikannya tidak membuahkan hasil selain sakit kepala ringan dan keinginan kuat untuk makan kentang goreng.
+
+Sementara Aggie menemui jalan buntu, Pak Bejo terus menjalankan tugasnya dengan efisiensi yang tenang. Dia terlihat membersihkan lantai panggung yang licin itu dengan senyum tipis yang sulit diartikan, sambil bersenandung pelan lagu yang tidak dikenal—melodi yang anehnya terdengar kompleks dan sedikit mengancam untuk sebuah lagu tentang kebersihan. Profesor Fandango, di sisi lain, tampak semakin stres. Bukan karena potensi bahaya bagi murid-muridnya, tetapi karena insiden-insiden ini "merusak integritas artistik" kompetisi. "Bagaimana bisa ada 'Teror dalam Tiap Gerakan' jika lantainya selicin janji kampanye?!" keluhnya pada siapa saja yang mau (atau tidak mau) mendengarkan.
+
+## Malam Puncak: Teror, Tarian, dan Alat Pel
+
+Malam kompetisi akhirnya tiba. Udara di auditorium AKTBTI terasa berat dengan antisipasi, hairspray, dan aroma samar pemutih. Para penonton, campuran dari siswa lain, beberapa alumni penjahat super yang tampak bosan, dan dewan pengawas akademi (yang terdiri dari tiga kepala yang diawetkan dalam toples yang berkomunikasi melalui telepati sarkastik), memenuhi kursi beludru merah tua.
+
+Satu per satu, para kontestan tampil, menampilkan berbagai interpretasi kinetik dari konsep-konsep jahat. Ada "Balada Kebangkrutan Global", "Tango Tipu Muslihat Pajak", dan bahkan "Waltz Wabah yang Menular Cepat". Beberapa penampilan mengesankan, beberapa membuat penonton tertidur, dan satu penampilan melibatkan api sungguhan yang hampir membakar tirai panggung (pelakunya langsung didiskualifikasi dan diberi tugas membersihkan toilet selama sebulan).
+
+Akhirnya, tiba giliran Brenda Brutalitas. Dia melangkah ke tengah panggung dengan percaya diri, selendang sutra nebula ungu melilit lengannya seperti ular kosmik peliharaan. Musik dimulai—aransemen ulang yang lebih megah dan mengancam dari nomor latihannya. Penonton menahan napas.
+
+Namun, tepat saat Brenda hendak memulai gerakan pertamanya, lampu panggung tiba-tiba padam. Gelap gulita menyelimuti auditorium, diselingi oleh beberapa jeritan kaget dan satu suara yang bertanya apakah ini bagian dari pertunjukan. Kemudian, layar proyektor besar di belakang panggung menyala, bukan dengan latar belakang galaksi yang direncanakan Brenda, tetapi dengan rekaman video kasar berkualitas rendah.
+
+Di layar, terlihat sosok Pak Bejo di ruang kontrol akademi. Tapi ini bukan Pak Bejo yang biasa mereka lihat. Dia bergerak dengan kelincahan dan presisi yang mengejutkan, melakukan tarian interpretif yang rumit dan anehnya mengancam. Propertinya bukanlah selendang atau tongkat sihir, melainkan alat pel, seember air sabun, dan botol semprot pembersih jendela. Dia berputar, melompat, dan melakukan gestur-gestur tajam yang entah bagaimana berhasil menyampaikan rasa frustrasi eksistensial yang mendalam dan ancaman terselubung terhadap tatanan kebersihan global. Puncaknya adalah ketika dia menggunakan alat pelnya untuk menekan serangkaian tombol di panel kontrol, sambil melakukan *grand jeté* yang mengesankan di atas tumpahan kopi.
+
+Terdengar suara Pak Bejo dari pengeras suara, sedikit terdistorsi oleh sistem interkom: "Kalian semua terobsesi dengan tarian kehancuranmu yang dangkal! Seni sejati! Kekuatan sejati! Terletak pada keteraturan! Pada kebersihan absolut! Inilah karya agungku: 'Ode untuk Lantai yang Mengkilap dan Jiwa yang Terlupakan'!"
+
+Saat dia berbicara, terdengar bunyi *klik* keras, dan jaring-jaring laser merah menyala, menyilang di seluruh auditorium, menjebak semua orang di dalam. Di tangannya, di layar video, Pak Bejo memegang sesuatu yang berkilauan—selendang sutra nebula ungu yang tampak familier. Bukan milik Brenda. Itu adalah selendang asli milik Profesor Fandango, yang tampaknya telah dicuri Pak Bejo dan diganti dengan replika (begitu pula selendang Brenda, yang kini disadari Brenda terasa sedikit lebih kasar dari biasanya). Rupanya, selendang asli Profesor memiliki semacam chip identifikasi yang terhubung ke sistem keamanan—detail kecil yang tidak pernah dianggap penting siapa pun, kecuali, tampaknya, oleh petugas kebersihan yang merasa kurang dihargai. Selendang itu adalah kunci untuk mengaktifkan jebakan laser.
+
+## Resolusi Kacau dan Magang yang Membingungkan
+
+Kepanikan melanda auditorium. Para calon supervillain, yang biasanya ahli dalam menciptakan kekacauan, ternyata sangat payah menghadapinya ketika mereka menjadi korban. Profesor Fandango berteriak tentang bagaimana ini merusak pencahayaan dramatisnya. Brenda tampak lebih marah karena selendangnya ditukar daripada karena terjebak laser.
+
+Di tengah kekacauan itu, Aggie Sutjipto melakukan apa yang paling dia kuasai: panik dengan cara yang paling tidak terduga. Dalam usahanya untuk mencari perlindungan di belakang kursi dewan juri (yang hanya menatapnya dengan tatapan bosan dari dalam toples mereka), dia tersandung kabel sound system (lagi), kehilangan keseimbangan, dan secara tidak sengaja melakukan serangkaian gerakan panik yang samar-samar menyerupai "Lompatan Keputusasaan Fiskal" yang telah coba dia pelajari. Gerakan acak ini, yang melibatkan putaran liar, beberapa lompatan aneh, dan satu gerakan jatuh berguling yang spektakuler, secara kebetulan membawanya menabrak panel kontrol darurat kecil di dinding samping panggung yang tidak pernah diperhatikan siapa pun.
+
+Terdengar bunyi *bzzt* keras, diikuti oleh percikan api kecil dan bau ozon. Jaring-jaring laser berkedip-kedip lalu padam. Sistem keamanan telah dinonaktifkan oleh ketidakbecusan murni.
+
+Pak Bejo, yang masih melakukan pose akhir dramatis dengan alat pelnya di ruang kontrol, ditangkap oleh petugas keamanan akademi (dua golem batu bara yang biasanya menjaga pintu gerbang). Ironisnya, dia tidak didakwa atas percobaan pengambilalihan akademi atau penyanderaan massal, tetapi karena pelanggaran berat terhadap peraturan Serikat Petugas Kebersihan Interdimensional Pasal 3 Ayat 7b: "Penggunaan alat pel di luar jadwal pembersihan yang ditentukan tanpa formulir izin rangkap tiga."
+
+Anehnya, Profesor Fandango justru terkesan. "Luar biasa!" serunya, mendekati Pak Bejo yang diborgol (dengan borgol berbulu halus, standar akademi). "Koreografi anarkis yang mentah! Ekspresi kemarahan proletariat yang begitu... *visceral*! Kita harus memasukkan gerakan mengepel ke dalam kurikulum semester depan!"
+
+Di tengah kebingungan, para juri (setelah berunding secara telepatis) mengumumkan pemenangnya. Bukan Brenda dengan tekniknya yang sempurna, bukan pula Pak Bejo dengan pemberontakan artistiknya. Pemenangnya adalah Aggie Sutjipto. Alasannya? Penampilannya dianggap sebagai "demonstrasi puncak dari kekuatan kekacauan tak terduga dan kemampuan untuk menonaktifkan sistem keamanan canggih melalui gerakan tari yang tampaknya acak namun efektif secara brutal."
+
+Aggie menerima piala (yang berbentuk kepalan tangan terbuat dari obsidian imitasi) dan tawaran magang di Sindikat Sengsara Sejahtera dengan ekspresi bingung total.
+
+## Epilog: Karier Baru dalam Pengalihan Perhatian
+
+Beberapa minggu kemudian, Aggie memulai magangnya. Tugas pertamanya bukanlah meretas sistem keamanan bank atau menyusun rencana jahat yang rumit. Sebaliknya, dia diminta untuk melakukan tarian interpretif di depan sebuah restoran mewah untuk mengalihkan perhatian penjaga keamanan dan koki, sementara rekan magangnya yang lebih berpengalaman menyelinap masuk untuk mencuri resep rahasia saus kacang legendaris restoran tersebut.
+
+Aggie masih payah menari. Gerakannya masih lebih mirip orang kesetrum daripada penari. Tapi entah bagaimana, kekikukannya yang ekstrem, ditambah dengan ekspresi panik permanen di wajahnya, ternyata sangat efektif dalam mengalihkan perhatian. Para penjaga dan koki terlalu sibuk menatapnya dengan campuran rasa kasihan dan kebingungan total untuk menyadari bahwa resep saus kacang mereka sedang berpindah tangan. Misinya, secara tidak sengaja, berhasil.
+
+Kembali di AKTBTI, kehidupan (atau apa pun namanya di sana) kembali normal. Profesor Fandango benar-benar mencoba mengintegrasikan "Teknik Pel Dinamis" ke dalam kelasnya, dengan hasil yang beragam (dan banyak lantai basah). Selendang sutra nebula ungu asli Profesor Fandango akhirnya ditemukan oleh Pak Bejo pengganti, digunakan sebagai lap untuk membersihkan mesin pemoles lantai di gudang petugas kebersihan. Ia tampak sangat bersih dan berkilau.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a dimly lit, gothic-style school auditorium. In the center stage, a panicked, nerdy young man (Aggie) in a slightly-too-tight black outfit is accidentally performing a clumsy, flailing dance move that involves tripping over cables and inadvertently hitting a large red emergency button on the wall, causing sparks. In the background, red laser grids that previously crisscrossed the auditorium are flickering and dying out. Trapped audience members (students in various outlandish villain costumes, bored-looking judges that are literally heads in jars) react with confusion and annoyance. On a large screen behind the stage, a video feed shows a middle-aged janitor (Pak Bejo) in uniform, striking a dramatic pose with a mop and bucket in a control room, looking surprised as his laser trap fails. The overall style is comedic, slightly dark, and highly detailed, capturing the bizarre energy of a supervillain school talent show gone wrong. Cinematic lighting, exaggerated expressions."

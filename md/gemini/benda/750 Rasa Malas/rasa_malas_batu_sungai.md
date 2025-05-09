@@ -1,0 +1,66 @@
+# Wabah Menguap di Tepian Sungai Progo Imajiner
+
+Di sebuah dusun yang terselip di antara lipatan peta geografi dan imajinasi kartografer yang lelah, Dusun Ngantukpitu namanya, hiduplah seorang pria bernama Gembul Wiyono. Kemalasan Gembul bukanlah sekadar sifat; itu adalah sebuah seni, sebuah filosofi, bahkan mungkin sebuah bentuk protes halus terhadap konsep percepatan waktu universal yang dirasanya terlalu merepotkan. Jika ada Olimpiade Cabang Rebahan Sinkronisasi, Gembul akan menjadi kapten tim nasional, pelatih, sekaligus komentatornya, semua dilakukan dari posisi horizontal favoritnya. Aktivitas paling enerjik yang dilakukannya minggu itu adalah memutuskan untuk tidak membalik bantalnya.
+
+## Awal Mula Keanehan Batu Berpola Awan
+
+Suatu Selasa yang terasa sangat seperti Rabu karena Gembul lupa hari apa, ia terpaksa – sebuah kata yang sangat dibencinya – keluar rumah. Bukan untuk mencari nafkah, tentu saja tidak. Itu terlalu proaktif. Ia hanya kehabisan acar timun, satu-satunya makanan yang menurutnya memiliki rasio usaha-kunyah-terhadap-kenikmatan yang paling efisien. Dalam perjalanannya yang lambat menuju warung Bu Parmi (sebuah ekspedisi yang ia rencanakan selama tiga hari), kakinya secara tidak sengaja menyandung sesuatu di tepi sungai kecil yang mengalir lesu membelah dusun. Sungai itu sendiri tampak mengadopsi filosofi Gembul.
+
+Tersandung adalah aktivitas yang membutuhkan energi tak terduga, jadi Gembul memutuskan untuk beristirahat sejenak di tempat ia jatuh. Matanya yang setengah terpejam menangkap objek penyebab insiden kecil itu: sebuah batu sungai. Namun, ini bukan batu sungai biasa. Bentuknya oval sempurna, permukaannya halus luar biasa seolah diamplas oleh malaikat yang sedang magang, dan yang paling aneh, warnanya abu-abu pucat dengan pola alami menyerupai awan kumulus yang sedang berbaring santai. Batu itu memancarkan aura ketenangan yang begitu dalam, begitu absolut, hingga Gembul merasa tarikan napasnya sendiri terasa seperti sebuah interupsi yang kasar.
+
+"Hmm," gumam Gembul, sebuah ekspresi verbal yang sudah menghabiskan kuota energinya untuk hari itu. Dengan usaha yang setara mendaki Gunung Semeru sambil membawa kulkas dua pintu, Gembul memungut batu itu. Rasanya dingin, nyaman, dan anehnya... familier. Seolah batu ini adalah bagian dari jiwanya yang hilang, bagian yang bertanggung jawab atas fungsi "bangun pagi". Ia memutuskan untuk membawanya pulang. Batu itu ia beri nama "Si Lesu". Memikirkan nama saja sudah membuatnya perlu tidur siang tiga jam.
+
+## Si Lesu dan Eskalasi Kemalasan Kolektif
+
+Si Lesu diletakkan di meja kecil samping dipan reyot Gembul. Awalnya, tidak ada yang aneh. Gembul tetap pada level kemalasan standarnya yang sudah mencengangkan. Namun, perlahan tapi pasti, sesuatu mulai berubah. Gembul mendapati dirinya semakin enggan melakukan aktivitas mikro. Menggaruk hidung terasa seperti proyek infrastruktur skala nasional. Berkedip terasa boros energi. Ia mulai berkomunikasi hanya dengan dengusan atau gerakan alis minimalis.
+
+Lebih mengkhawatirkan lagi, aura Si Lesu tampaknya tidak terbatas pada Gembul saja. Bu Parmi, tetangga sebelah yang biasanya seenerjik kincir angin di tengah badai tropis, mulai memperlihatkan gejala aneh. Suatu pagi, ia kedapatan sedang menatap adonan getuk lindrinya dengan pandangan kosong selama dua jam penuh, lupa menambahkan gula. Ketika ditanya Gembul (melalui serangkaian kedipan mata yang rumit), Bu Parmi hanya menjawab pelan, "Nggih... adonane... kok... mandan... wegah... diuleni..." (Ya... adonannya... kok... agak... malas... diuleni...).
+
+Fenomena ini menyebar seperti virus menguap. Pak RT yang biasanya rajin ronda malam, ditemukan tertidur pulas di pos kamling pukul tujuh malam, masih mengenakan seragam hansip lengkap dengan senter yang lupa dimatikan. Ayam-ayam jago di dusun mulai berkokok pada jam yang tidak beraturan, kadang siang bolong, kadang tidak sama sekali, seolah lupa jadwal. Sapi-sapi terlihat lebih banyak merenung daripada mengunyah. Roda ekonomi Dusun Ngantukpitu yang sebelumnya sudah bergerak lambat, kini benar-benar berhenti, seperti arloji kehabisan baterai di tengah gurun pasir.
+
+Pak Lurah Basuki, seorang pria yang dedikasinya pada birokrasi hanya bisa disaingi oleh kecintaannya pada stempel karet, mulai merasa resah. Laporan-laporan aneh menumpuk di mejanya (yang sebenarnya hanya satu laporan, ditulis tangan oleh sekretarisnya yang tertidur tiga kali saat menulisnya). Ia memutuskan untuk mengambil tindakan.
+
+## Satgas Anti-Mager dan Kedatangan Sang Profesor
+
+Pak Lurah Basuki, dengan semangat yang dipaksakan, membentuk "Satuan Tugas Percepatan Pemberantasan Fenomena Kelesuan Massal", atau disingkat "Satgas Anti-Mager". Rapat perdana diadakan di balai desa. Sayangnya, rapat tersebut mencetak rekor sebagai rapat terpendek sekaligus terlama dalam sejarah Dusun Ngantukpitu. Terpendek karena Pak Lurah hanya sempat mengucapkan "Assalamu'alaikum Warahmatullahi Wabarakatuh," sebelum separuh peserta rapat tertidur. Terlama karena butuh waktu hingga sore hari untuk membangunkan mereka semua.
+
+Upaya lain dicoba. Pak Lurah mengorganisir "Lomba Semangat '45", yang meliputi lomba balap karung jarak pendek (1 meter) dan lomba makan kerupuk (tanpa harus dihabiskan). Hasilnya? Para peserta malah menjadikan karung sebagai alas tidur di garis start, dan kerupuk-kerupuk dibiarkan menggantung kesepian, bergoyang pelan ditiup angin yang juga tampak malas berhembus.
+
+Di tengah keputusasaan ini, datanglah secercah harapan, atau setidaknya, secercah keanehan baru. Berita tentang wabah kemalasan misterius di Dusun Ngantukpitu sampai ke telinga Profesor Tirto Aji, seorang akademisi dari Departemen Studi Fenomena Ganjil dan Sedikit Meresahkan, Universitas Gunung Kidul Cabang Imajinasi. Profesor Tirto adalah tipe ilmuwan yang percaya bahwa stetoskop tidak hanya untuk mendengarkan detak jantung, tapi juga bisikan batu, dan bahwa diagram alir bisa digunakan untuk memetakan tingkat kebosanan eksistensial seekor bekicot.
+
+Profesor Tirto tiba di Dusun Ngantukpitu dengan mobil van tua yang dipenuhi peralatan aneh: Geiger counter yang dimodifikasi untuk mendeteksi "gelombang lemas", helm EEG dengan antena parabola mini, dan koleksi kaset motivasi Mario Teguh era awal yang ia yakini memiliki frekuensi sonik penetralisir kemalasan.
+
+## Penelitian Absurd dan Teori Geologi-Psikologis
+
+Profesor Tirto langsung menuju sumber masalah: rumah Gembul Wiyono dan, tentu saja, Si Lesu. Setelah melakukan serangkaian tes yang melibatkan menempelkan elektroda pada batu, menyinarinya dengan lampu disko mini, dan membisikkan pertanyaan filosofis kepadanya, Profesor Tirto mengumumkan teori awalnya.
+
+"Menurut analisis spektrografi aura-lemas dan pembacaan chrono-inertia saya," jelas Profesor Tirto kepada Pak Lurah dan beberapa warga yang masih cukup terjaga untuk pura-pura mendengarkan, "Batu ini, Si Lesu, bukanlah batu biasa. Ia adalah sebuah *litho-psychic resonator*! Sebuah akumulator energi kemalasan laten yang terkumpul selama ribuan tahun dari endapan sedimen sungai purba yang dialiri oleh nenek moyang kita yang... yah... mungkin juga agak pemalas."
+
+Ia melanjutkan, mengabaikan dengkuran halus dari salah satu pendengarnya, "Pola awan di permukaannya bukanlah sekadar hiasan alam. Itu adalah peta topografi medan energi kemalasan! Setiap lekukan mewakili tingkat keengganan yang berbeda. Lihat lekukan ini? Ini adalah zona 'Ogah Bangun Pagi'. Yang ini? 'Males Mandi Sore'. Dan yang besar di tengah ini," Profesor menunjuk dengan dramatis, "adalah 'Puncak Kemalasan Absolut: Nanti Saja Kalau Sempat, Tapi Kayaknya Nggak Sempat'."
+
+Teori Profesor Tirto disambut dengan kedipan mata kolektif, yang bisa diartikan sebagai persetujuan, kebingungan, atau sekadar upaya untuk tetap terjaga. Upayanya untuk menetralisir Si Lesu pun tak kalah absurd. Ia mencoba memainkan kaset motivasi "Salam Super!" dengan volume maksimal, namun pemutar kasetnya sendiri ikut terpengaruh aura Si Lesu dan melambat hingga suara Mario Teguh terdengar seperti paus biru yang sedang curhat masalah rumah tangga. Ia mencoba membungkus Si Lesu dengan aluminium foil (berdasarkan teori konspirasi internet tentang memblokir sinyal alien), tapi hasilnya nihil. Batu itu tetap memancarkan kemalasannya yang agung.
+
+## Sebuah Insiden Acar Timun yang Mengubah Segalanya
+
+Hari-hari berlalu dalam kabut kemalasan yang semakin pekat. Gembul Wiyono kini telah mencapai tingkat simbiosis yang mengkhawatirkan dengan dipan reyotnya. Ia jarang bergerak, jarang berbicara, dan tampaknya mulai berfotosintesis melalui debu di kamarnya. Profesor Tirto hampir menyerah dan mulai menulis disertasi tentang "Implikasi Ontologis dari Batu Sungai yang Mengantuk". Pak Lurah mulai mempertimbangkan untuk mengganti nama dusun menjadi "Dusun Tidursiang Abadi".
+
+Saat itulah, di puncak kelesuan kolektif, terjadi sebuah insiden kecil yang tak terduga. Gembul, dalam upaya meraih toples acar timun terakhirnya yang diletakkan di meja samping dipan (sebuah tindakan heroik yang setara dengan memanjat Everest tanpa oksigen baginya), secara tidak sengaja menyenggol toples tersebut. Dengan gerakan slow-motion yang menyiksa, toples itu terguling, tutupnya terbuka, dan isinya – acar timun beserta air rendaman cuka yang asam dan menyengat – tumpah ruah mengenai Si Lesu.
+
+Terjadi keheningan sesaat. Lalu... sesuatu yang aneh terjadi. Batu Si Lesu, yang biasanya memancarkan aura tenang dan lesu, tiba-tiba bergetar hebat. Pola awan di permukaannya seolah menggeliat tidak nyaman. Udara di sekitar batu terasa berdesir, seperti ada muatan listrik statis yang dilepaskan. Asam cuka dari acar timun itu tampaknya bereaksi hebat dengan energi kemalasan terkonsentrasi di dalam batu.
+
+Dalam sekejap, aura kemalasan yang selama ini menyelimuti Dusun Ngantukpitu lenyap begitu saja, seperti kabut pagi yang disapu sinar matahari. Terdengar suara orang terbatuk serempak, seolah baru saja terbangun dari tidur yang sangat panjang. Bu Parmi tiba-tiba melompat dan mulai menguleni adonan getuknya dengan kecepatan supersonik. Pak RT terbangun di pos kamling dan langsung meniup peluitnya keras-keras, meskipun tidak ada bahaya apa pun. Ayam-ayam jago berkokok serempak dengan nada penuh semangat, meskipun saat itu sudah pukul tiga sore.
+
+Gembul Wiyono sendiri merasakan sengatan energi aneh. Ia terlonjak dari dipannya, sebuah gerakan vertikal pertama yang dilakukannya dalam beberapa minggu. Matanya melebar. "Acar timunku!" serunya, lebih karena kaget melihat sumber energi vitalnya terbuang sia-sia daripada menyadari perubahan besar yang baru saja terjadi.
+
+## Pasca-Insiden: Normalitas yang Sedikit Trauma
+
+Dusun Ngantukpitu perlahan kembali normal, meskipun ada sedikit trauma kolektif dan keengganan baru untuk mendekati tepi sungai. Si Lesu, kini bebas dari aura kemalasannya yang berbahaya namun tetap mempertahankan pola awan uniknya, dipindahkan ke balai desa sebagai monumen peringatan. Di bawahnya dipasang plakat kecil bertuliskan: "SI LESU: Mantan Akumulator Kemalasan Akut. Dilarang Keras Merasa Nyaman di Dekat Benda Ini. Awas Kena Getahnya (Secara Metaforis)."
+
+Profesor Tirto Aji buru-buru merevisi draf disertasinya dan kemudian menerbitkan sebuah makalah di jurnal ilmiah paling obskur yang bisa ia temukan, berjudul "Studi Kasus Intervensi Asam Asetat dalam Disrupsi Resonansi Litho-Psychic: Analisis Fenomena Kemalasan Kolektif di Ngantukpitu". Makalah itu mendapat satu kutipan, kemungkinan besar dari Profesor Tirto sendiri.
+
+Pak Lurah Basuki kembali sibuk dengan urusan stempel karetnya, sesekali melirik gugup ke arah Si Lesu di sudut ruangan. Bu Parmi kembali menjadi penjual getuk paling gesit se-kecamatan, bahkan mungkin se-provinsi.
+
+Dan Gembul Wiyono? Yah, dia tetaplah Gembul Wiyono. Kemalasan adalah bagian dari dirinya, seperti hidung atau kecintaannya pada acar timun. Namun, insiden Si Lesu memberinya perspektif baru. Ia masih malas, tentu saja, tapi tidak lagi pada level patologis yang mengancam eksistensi ruang-waktu. Ia bahkan menemukan hobi baru yang cocok dengan filosofi hidupnya: mengawetkan acar timun dalam skala kecil. Itu adalah aktivitas yang membutuhkan sedikit usaha di awal, namun menghasilkan kenikmatan jangka panjang dengan usaha minimal di kemudian hari. Sebuah keseimbangan sempurna bagi seorang maestro kemalasan. Dan sesekali, ia melirik ke arah sungai, bertanya-tanya apakah masih ada batu-batu lain di luar sana yang sedang menunggu untuk ditemukan... atau lebih baik, diabaikan saja.
+
+---
+**Illustration:** `"A ridiculously lazy man named Gembul Wiyono, looking startled as he jumps slightly off his worn-out sofa, accidentally spilling a large jar of bright green pickled cucumbers onto a smooth, cloud-patterned river stone named 'Si Lesu' sitting on a small wooden table. The stone seems to vibrate faintly, releasing a subtle shimmer. In the messy, cluttered room background, a flustered village headman in a khaki uniform (Pak Lurah Basuki) and an eccentric professor with wild grey hair and thick glasses (Professor Tirto Aji) holding a strange modified stethoscope look on in utter, wide-eyed shock. Absurdist humor, Indonesian village setting, slightly exaggerated character features."`

@@ -1,0 +1,64 @@
+# Dilema Tinta Biji Kembang Gula
+
+## Kompetisi Paling Bergizi Tahun Ini
+
+Di kota kecil Sendang Gempita, yang terkenal karena tiga hal: populasi bebeknya yang secara statistik tidak proporsional, museum kancing baju terbesar ketiga di provinsi, dan Kompetisi Kaligrafi Tahunan "Goresan Emas Supernutrisi," udara dipenuhi aroma aneh. Campuran antara ozon pra-hujan, pupuk kandang dari peternakan bebek tetangga, dan sesuatu yang samar-samar seperti brokoli yang difermentasi dengan ambisi artistik. Ini adalah hari besar.
+
+Kompetisi ini adalah gagasan Profesor Bambang Gumbira, seorang pria yang antusiasmenya terhadap botani hanya bisa disaingi oleh kecenderungannya memakai dua kaus kaki dengan warna berbeda tanpa menyadarinya. Tahun ini, fokusnya adalah pada penemuan terbarunya: "Biji Kembang Gula Pelangi." Sejenis legum purba yang ditemukan tumbuh subur di bawah tumpukan kompos di belakang laboratoriumnya, yang menurut Profesor Bambang, tidak hanya merupakan *superfood* paling super di galaksi lokal (klaim yang belum diverifikasi oleh badan antariksa mana pun), tetapi juga menghasilkan tinta kaligrafi dengan warna yang berubah sesuai suhu emosional penulisnya. Atau setidaknya, begitulah brosurnya bilang. Brosur itu juga mengklaim biji tersebut bisa menyembuhkan cegukan kronis dan meningkatkan kemampuan seseorang menebak kata sandi Wi-Fi tetangga, jadi kredibilitasnya sedikit… cair.
+
+Di antara para peserta yang berkerumun di aula balai desa (yang hari itu dihiasi dengan poster-poster sayuran berukuran besar yang tersenyum secara tidak wajar), dua sosok menonjol. Pertama adalah Guntur Permadi, seorang maestro kaligrafi paruh baya dengan kumis yang dipotong presisi militan dan pandangan mata yang bisa membekukan sup panas dari jarak sepuluh meter. Bagi Guntur, kaligrafi adalah disiplin suci, perpaduan sempurna antara geometri, spiritualitas, dan tinta hitam pekat yang dapat diandalkan. Ide menggunakan tinta dari "biji-bijian trendi" ini adalah penghinaan terhadap seninya. Tapi, hadiahnya—pasokan seumur hidup Biji Kembang Gula Pelangi (yang diam-diam ingin ia analisis untuk mencari tahu apakah klaim Profesor Bambang benar, lalu menulis surat keluhan yang sangat sopan namun pedas) dan sebuah plakat kuningan bertuliskan "Pemenang"—terlalu menggoda untuk dilewatkan.
+
+Kontras dengannya adalah Seraphina "Sera" Wijaya, seorang seniman muda dengan rambut dicat warna matahari terbenam tropis dan antusiasme yang meluap-luap seperti soda yang dikocok. Sera melihat kaligrafi bukan sebagai aturan kaku, melainkan sebagai tarian bebas di atas kertas. Dia datang membawa sekotak peralatan seni yang tampak seperti hasil ledakan di toko kerajinan tangan dan sebotol besar jus *wheatgrass* buatannya sendiri ("Untuk inspirasi!" serunya pada siapa saja yang cukup dekat untuk mendengar). Ide tinta superfood? "Brilian! Mungkin bisa dimakan kalau gagal bikin karya bagus?" gumamnya riang.
+
+## Tinta yang Lebih Temperamental dari Diva Opera
+
+Profesor Bambang Gumbira, dengan jas lab yang ternoda sesuatu berwarna hijau limau, naik ke panggung kecil. "Selamat datang, para pencinta goresan indah dan nutrisi optimal!" sapanya, suaranya bergema aneh karena mikrofon yang sepertinya disetel untuk frekuensi lumba-lumba. "Hari ini, Anda akan bekerja dengan keajaiban alam, Tinta Kembang Gula Pelangi! Ingat, tinta ini sangat… responsif."
+
+Dia kemudian melanjutkan dengan penjelasan teknis selama dua puluh menit yang melibatkan istilah-istilah seperti "fluktuasi bio-emosional," "resonansi klorofil kuantum," dan "pentingnya tidak bersin di dekat botol tinta." Intinya, sepertinya, adalah: jika Anda merasa bahagia, tintanya akan berwarna cerah; jika Anda stres, warnanya jadi keruh; dan jika Anda memikirkan tentang tagihan listrik atau eksistensi kaus kaki yang hilang di mesin cuci, tintanya mungkin akan berubah menjadi lumpur abu-abu yang menyedihkan.
+
+Para peserta dibagikan botol-botol kecil berisi cairan kental berwarna ungu gelap yang berbau samar seperti kol ungu dan harapan yang pupus. Guntur Permadi menatap botolnya dengan jijik, seolah-olah itu adalah kecoa yang mencoba mengajarinya filsafat. Dia mengeluarkan kuas bambu antik warisan kakek buyutnya, sebuah benda keramat yang dia poles setiap malam sebelum tidur sambil membisikkan afirmasi positif tentang konsistensi tinta.
+
+Sera, di sisi lain, langsung mencelupkan kuas terbesarnya (yang bulunya tampak agak acak-acakan, mungkin bekas digunakan untuk mengecat kandang hamster peliharaannya) ke dalam tinta dengan semangat membara. Dia mulai menggoreskan karakter kanji untuk "Kegembiraan" di atas kertas beras yang disediakan. Anehnya, tinta itu berubah menjadi warna merah muda ceria, lalu tiba-tiba berbelok ke hijau lumut kusam saat dia teringat belum membayar tagihan internet bulan ini.
+
+Di meja sebelah Guntur, seorang pria tua dengan kacamata setebal dasar botol soda mencoba menulis kutipan bijak tentang kesabaran. Tintanya langsung berubah menjadi hitam pekat dengan percikan-percikan perak, mungkin mencerminkan kepanikannya yang tersembunyi saat menyadari dia meninggalkan kompor menyala di rumah. Di seberang ruangan, seorang wanita muda yang tampak sangat tenang menghasilkan kaligrafi berwarna biru langit yang indah, sampai seekor lalat mendarat di hidungnya, dan tintanya meledak menjadi semburat oranye kemarahan.
+
+Guntur menghela napas panjang, mencoba memusatkan pikirannya pada keindahan bentuk huruf, pada ketenangan Zen yang seharusnya menyertai kaligrafi. Dia mulai menulis kata "Harmoni." Tintanya keluar sebagai warna krem pucat yang membosankan. Dia mengerutkan kening. Mungkin dia kurang harmonis hari ini? Dia melirik ke arah Sera, yang sekarang sedang asyik menambahkan glitter (entah dari mana datangnya) ke karyanya yang sudah berwarna-warni seperti muntahan unicorn. *Pasti anak itu sumber ketidakharmonisanku*, pikir Guntur getir. Dia bahkan curiga Sera sengaja menggoyangkan meja tadi, menyebabkan kuasnya sedikit tergelincir. Sebuah paranoia klasik Guntur yang sering muncul saat kompetisi.
+
+Narator cerita ini, yang kebetulan baru saja menikmati secangkir teh chamomile dan biskuit jahe, ingin menambahkan bahwa kecurigaan Guntur sepenuhnya tidak berdasar. Sera terlalu sibuk mencoba mencegah tintanya berubah menjadi cokelat lumpur setiap kali dia memikirkan rasa jus *wheatgrass*-nya yang agak mirip rumput lapangan bola setelah hujan.
+
+## Kecelakaan Kecil dan Konsekuensi Warna-warni
+
+Kompetisi berjalan dengan tingkat kekacauan yang bisa diprediksi. Ada insiden di mana tinta seorang peserta mulai menggelembung dan mengeluarkan asap beraroma vanili (Profesor Bambang bergumam sesuatu tentang "kontaminasi ekstrak *stevia*"). Peserta lain, mencoba menulis kata "Damai," menghasilkan karya yang tintanya terus berdenyut dengan warna merah padam yang mengkhawatirkan.
+
+Guntur, setelah beberapa kali mencoba dan gagal menghasilkan warna selain variasi abu-abu dan krem, memutuskan untuk fokus pada teknik murni. Goresannya sempurna, tajam, dan terkontrol. *Biarkan saja warnanya aneh*, pikirnya. *Keindahan sejati ada pada bentuk, bukan pada pigmen murahan dari biji-bijian hipster ini.* Dia merasa sedikit lebih tenang, dan tintanya merespons dengan berubah menjadi warna biru pucat yang agak menyenangkan.
+
+Sementara itu, Sera merasa sedikit lapar. Dia merogoh tasnya dan mengeluarkan sekantong kecil goji berry kering, camilan superfood favoritnya. Sambil mengunyah beberapa butir, dia mengagumi karyanya yang sekarang merupakan pusaran warna ungu, hijau, dan oranye. Dia memutuskan untuk menambahkan sentuhan akhir: sebuah titik kecil di sudut kanan bawah. Saat dia meraih botol tintanya, sikunya tanpa sengaja menyenggol kantong goji berry. Beberapa butir merah kecil yang keriput jatuh dan tercemplung ke dalam botol tinta Kembang Gula Pelangi.
+
+"Oops," gumam Sera. Dia mengangkat bahu. "Yah, mungkin ini menambah 'tekstur nutrisi'," pikirnya, lalu mencelupkan kuasnya lagi.
+
+Anehnya, tinta yang sekarang tercemar goji berry itu menghasilkan efek yang tidak terduga. Saat Sera menggoreskan titik terakhirnya, tinta itu tidak hanya berwarna emas berkilauan, tetapi juga mengeluarkan kilatan-kilatan kecil cahaya, seperti kembang api mini. Sera ternganga. Profesor Bambang, yang kebetulan lewat, berhenti dan matanya melebar di balik kacamatanya. "Luar biasa! Reaksi polifenol goji dengan ester volatil biji pelangi! Ini… ini melampaui ekspektasi terliar saya!" serunya, segera mencatat sesuatu di buku notesnya.
+
+Guntur mendengus. "Trik murahan," gumamnya, meskipun diam-diam dia bertanya-tanya apakah dia seharusnya membawa biji chia untuk dicampurkan ke tintanya.
+
+## Penilaian yang Bahkan Lebih Absurd dari Tintanya
+
+Waktu habis. Para juri, sekumpulan individu yang tampaknya dipilih berdasarkan tingkat keeksentrikan mereka, mulai berkeliling. Ada Nyonya Rosida, seorang pensiunan guru tata boga yang terkenal bisa menebak bahan rahasia dalam masakan hanya dengan mencium aromanya (dia terlihat mengendus-endus setiap karya kaligrafi dengan serius). Ada Pak Terjo, seorang ahli feng shui lokal yang menilai karya berdasarkan "aliran energi chi" dan apakah karya tersebut "selaras dengan elemen kayu atau api." Dan ada Bimo, seorang remaja pemurung yang sepertinya lebih tertarik pada game di ponselnya, tapi konon memiliki "mata batin" untuk estetika modern (atau mungkin dia hanya keponakan Profesor Bambang).
+
+Penilaian berlangsung kacau. Nyonya Rosida memuji karya pria tua yang tintanya hitam pekat karena "memiliki aroma tanah yang jujur dan mengingatkan pada ubi cilembu bakar." Pak Terjo mengkritik karya wanita yang tintanya biru langit karena "terlalu banyak elemen air, bisa menyebabkan kelembaban emosional di sudut tenggara ruangan." Bimo hanya mengangkat bahu pada sebagian besar karya, sesekali bergumam "lumayan" atau "kurang nge-vibe."
+
+Ketika mereka sampai di karya Guntur, Nyonya Rosida berkata, "Hmm, aromanya netral. Sedikit seperti kertas basah. Kurang berani." Pak Terjo mengangguk. "Energinya stabil, tapi terlalu kaku. Kurang aliran." Bimo menatapnya sekilas. "Oke sih, tapi kayak font di undangan kawinan jadul." Guntur merasakan kumisnya berkedut karena jengkel.
+
+Lalu mereka tiba di karya Sera. Pusaran warna-warni itu tampak mencolok. Titik emas berkilauan di sudut menarik perhatian mereka. "Wah! Aromanya kompleks!" seru Nyonya Rosida. "Ada sedikit asam manis buah beri, dengan *aftertaste* hijau yang segar! Sangat inovatif!" Pak Terjo menyipitkan mata. "Aliran energinya dinamis! Ada ledakan chi positif di kuadran kanan bawah! Ini akan membawa keberuntungan finansial jika digantung menghadap utara!" Bimo mendongak dari ponselnya. "Whoa, keren. Ada bling-blingnya. Instagrammable banget."
+
+Profesor Bambang tersenyum lebar. "Keputusan sudah bulat!"
+
+## Dan Pemenangnya Adalah... Kekacauan
+
+Pemenangnya, tentu saja, adalah Sera. Bukan karena teknik kaligrafinya yang, jujur saja, agak semrawut. Bukan juga karena pemahaman filosofisnya tentang teks yang dia tulis (dia mengaku memilih karakter "Kegembiraan" karena "kelihatannya paling banyak lengkungannya"). Dia menang karena, berkat kecelakaan goji berry, karyanya memiliki "profil sensorik multi-dimensi," "keselarasan chi yang eksplosif," dan "estetika yang sangat nge-vibe."
+
+Sera menerima plakat kuningan dan voucher untuk pasokan seumur hidup Biji Kembang Gula Pelangi dengan senyum lebar, sudah membayangkan eksperimen smoothie baru. Guntur Permadi berdiri kaku, wajahnya sepucat kertas beras, kekecewaannya begitu pekat hingga jika itu tinta, warnanya mungkin akan menjadi lubang hitam mini. Dia bersumpah dalam hati untuk tidak akan pernah lagi mengikuti kompetisi yang melibatkan sayuran dengan ambisi artistik.
+
+Profesor Bambang Gumbira mengakhiri acara dengan pidato tentang sinergi antara seni, sains, dan nutrisi, sambil sesekali melirik catatan tentang reaksi goji berry dengan penuh semangat. Di luar balai desa, bebek-bebek Sendang Gempita berkotek riang, tidak menyadari drama kaligrafi superfood yang baru saja terjadi. Dan di suatu tempat, sepasang kaus kaki Profesor Bambang yang berbeda warna mungkin sedang merenungkan ketidakpastian alam semesta. Semuanya kembali normal, atau setidaknya, senormal mungkin di Sendang Gempita.
+
+---
+**Illustration:** "An eccentric middle-aged professor with mismatched socks and a stained lab coat excitedly examining a piece of calligraphy paper. The calligraphy itself is a chaotic swirl of bright, clashing colors (purple, green, orange), with one corner featuring a small, bright golden dot that seems to sparkle faintly. Next to the paper sits an open bottle of dark purple ink with a few shriveled red goji berries floating inside it. In the background, a stern-looking traditional calligrapher with a precise mustache glares daggers at the scene, while a young woman with sunset-colored hair beams proudly. The style should be whimsical and slightly exaggerated, capturing the absurdity."

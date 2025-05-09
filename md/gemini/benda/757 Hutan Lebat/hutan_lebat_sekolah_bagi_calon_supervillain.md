@@ -1,0 +1,136 @@
+# Kurikulum Kekacauan Di Belantara Kelabu
+
+Hutan Bisik Sengau bukanlah tempat yang akan Anda temukan di peta wisata mana pun, kecuali mungkin peta yang digambar dengan krayon oleh seorang kartografer yang sedang mengalami gangguan saraf ringan dan obsesi pada lumut yang bisa bersiul. Hutan ini lebat, lembap, dan cenderung mengeluarkan suara-suara yang membuat para pendaki gunung berpengalaman sekalipun mempertanyakan pilihan karier mereka, atau setidaknya jenis jamur yang mereka konsumsi saat sarapan. Tersembunyi di jantung kerimbunan yang membingungkan ini, di balik tabir kabut permanen yang berbau seperti kaus kaki basah dan ambisi yang kandas, berdirilah sebuah institusi pendidikan yang agak… tidak konvensional. Namanya Akademi Adharma Askara, sebuah nama yang dipilih oleh komite pendiri setelah perdebatan sengit selama tiga minggu yang melibatkan argumen tentang estetika font, implikasi karma negatif, dan apakah kata 'Adharma' sudah cukup jelas atau perlu ditambahi emoji tengkorak menyeringai.
+
+Akademi ini, bagi mereka yang cukup beruntung (atau sial, tergantung sudut pandang dan saldo rekening bank Anda) untuk mengetahuinya, adalah tempat persemaian para calon penjahat super masa depan. Bukan jenis penjahat super flamboyan yang meledakkan bulan atau mengubah lautan menjadi jeli rasa anggur – oh tidak, Akademi Adharma Askara memiliki standar. Mereka melatih jenis penjahat yang lebih halus, lebih birokratis, jenis yang dapat meruntuhkan peradaban dengan formulir yang dirancang dengan licik, perangkat lunak akuntansi yang jahat, atau, dalam kasus lulusan terbaik mereka tahun lalu, skema pemasaran berjenjang yang melibatkan penjualan kaus kaki berpola alpaka yang secara misterius menyerap kehendak bebas pemakainya.
+
+Gedung sekolah itu sendiri adalah sebuah mahakarya arsitektur yang tampaknya dirancang oleh seseorang yang hanya memiliki penggaris patah, beberapa batu bata sisa, dan dendam kesumat terhadap garis lurus. Menara-menara miring bersaing untuk mendapatkan perhatian dengan jendela-jendela berbentuk aneh yang sepertinya dipasang saat tukangnya sedang bersin. Namun, di balik fasad yang tampak seperti akan runtuh jika seekor burung pipit hinggap terlalu keras, tersembunyi teknologi yang… yah, ada. Sistem keamanan laser, misalnya, sering kali salah mengidentifikasi tupai yang lewat sebagai ancaman tingkat omega dan merespons dengan rentetan sinar yang lebih cocok untuk pertunjukan disko daripada pertahanan. Bel pintu mengeluarkan serangkaian tawa jahat yang direkam sebelumnya, tetapi rekaman itu tampaknya berasal dari kaset yang sudah terlalu sering diputar, sehingga terdengar lebih seperti seseorang tersedak kerupuk daripada ancaman global.
+
+Narator kisah ini? Anggap saja saya seorang pengamat yang sangat tertarik pada dinamika institusi unik ini. Mungkin saya salah satu siswa senior yang sudah terlalu lama menghirup udara Hutan Bisik Sengau, atau mungkin hanya lalat di dinding (yang di hutan ini, bisa jadi seukuran kepalan tangan dan memiliki opini kuat tentang desain interior). Yang jelas, saya melihat Akademi ini dengan kacamata yang, katakanlah, berwarna optimisme kelabu. Saya melihat potensi di balik kekacauan, kejeniusan di balik ketidakbecusan. Atau mungkin saya hanya butuh kacamata baru.
+
+## Murid-Murid Aneh dan Kurikulum Nyeleneh
+
+Hari itu dimulai seperti hari-hari biasa di Akademi Adharma Askara: dengan suara alarm kebakaran yang meraung-raung karena seseorang di kelas Kimia Kehancuran mencoba membuat kopi menggunakan pembakar Bunsen dan ramuan 'Pembangkit Semangat Pagi Perusak Dunia'. Kepanikan singkat segera mereda ketika semua orang menyadari itu hanyalah Selasa pagi.
+
+Di antara kerumunan siswa yang menguap dan menggerutu menuju kelas pertama mereka adalah Mortimer "Morty" Mildew. Morty adalah anomali berjalan di Akademi. Dengan rambut klimis disisir rapi, sweter rajut buatan neneknya (lengkap dengan pola anak kucing bermain benang), dan kecenderungan untuk meminta maaf kepada perabot jika tidak sengaja menabraknya, Morty adalah calon penjahat super paling tidak meyakinkan sejak Attila the Hun mencoba memulai karier sebagai konsultan feng shui. Cita-citanya? Menjadi penjahat pajak paling ditakuti di tujuh kelurahan. Masalahnya, setiap kali dia mencoba merancang skema penggelapan yang licik, dia akhirnya menambahkan catatan kaki tentang cara memastikan semua pihak menerima pengembalian dana yang adil.
+
+Berbeda 180 derajat adalah Clarissa Clutterbuck. Rambutnya berdiri acak-acakan seperti baru saja bersalaman dengan stopkontak yang bermusuhan, matanya berbinar di balik kacamata las tebal, dan kantong jubahnya selalu menggembung dengan kabel, baterai bekas, dan apa yang tampak seperti bagian dalam dari pemanggang roti yang sangat tidak beruntung. Clarissa adalah seorang jenius gadget *low-budget*. Dia bisa membuat alat pelacak dari dua kaleng bekas dan seutas benang, atau senjata sonik mini dari jam weker rusak dan pengering rambut. Tentu, gadgetnya lebih sering meledak di tangannya sendiri daripada mengenai target, tapi semangatnya tak terpatahkan. "Kegagalan hanyalah data!" serunya riang setelah salah satu penemuannya mengubah patung pendiri sekolah menjadi gumpalan logam cair berbau ozon.
+
+Mengawasi gerombolan calon perusak peradaban ini adalah jajaran pengajar yang tak kalah eksentrik. Ada Profesor Desibel Dengking, guru Tawa Jahat. Seorang pria bertubuh kurus dengan kumis melintang yang tampaknya memiliki pikirannya sendiri, Profesor Dengking memiliki teori rumit tentang resonansi laringeal dan dampak psikologis dari kekehan bass yang tepat waktu. Sayangnya, pita suaranya sendiri tampaknya tidak setuju dengan teorinya, dan demonstrasi tawa jahatnya sering kali berakhir dengan suara melengking seperti kucing terjepit pintu.
+
+Lalu ada Madam Evangeline Seramput, guru Mode & Penyamaran Jahat. Dengan selera busana yang tampaknya terinspirasi oleh persilangan antara Ratu Victoria dan pesawat ruang angkasa alien, Madam Seramput percaya bahwa penampilan adalah 90% dari kejahatan yang sukses. "Jubah hitam polos itu kuno, sayang!" hardiknya pada seorang siswa yang malang. "Di mana dramanya? Di mana payetnya? Bagaimana dunia tahu harus gemetar ketakutan jika kau terlihat seperti baru saja keluar dari rapat dewan gereja?"
+
+Dan tentu saja, ada Kepala Sekolah Ebenezer Grumblesnatch. Seorang pria yang tampaknya terbuat dari sudut siku-siku dan kekecewaan abadi, Grumblesnatch lebih terobsesi pada ketertiban birokrasi daripada penguasaan dunia. Mejanya selalu rapi, formulirnya selalu dalam rangkap tujuh (dengan kode warna untuk tingkat urgensi yang berbeda), dan ketakutan terbesarnya bukanlah pahlawan super, melainkan auditor internal. Mottonya: "Kejahatan yang tidak terdokumentasi dengan baik hanyalah kenakalan remaja."
+
+Kurikulumnya pun tak kalah ajaib. Kelas *Mekanika Monolog Megalomania* selalu menjadi tantangan bagi Morty. Sementara siswa lain berlatih pidato berapi-api tentang rencana mereka untuk menguasai dunia/pasar saham/persediaan biskuit global, monolog Morty cenderung terdengar seperti ini: "Dengarlah, wahai dunia! Aku… eh… dengan rendah hati bermaksud… mungkin… jika tidak terlalu merepotkan… untuk sedikit menyesuaikan struktur pajak Anda demi efisiensi yang lebih besar… maaf jika ini lancang…"
+
+Di kelas *Seni Merajut Jebakan Maut*, Clarissa bersinar, meskipun hasilnya seringkali lebih berbahaya bagi pembuatnya. Usaha terbarunya melibatkan pembuatan jaring laser menggunakan penunjuk laser presentasi, beberapa cermin rias curian, dan benang wol berwarna pelangi. Hasilnya? Profesor Dengking tersangkut selama dua jam, tergantung terbalik dari langit-langit sambil tanpa sengaja mendemonstrasikan variasi tawa jahat bernada tinggi yang belum pernah terdengar sebelumnya.
+
+Namun, mata pelajaran yang paling ditakuti sekaligus dianggap paling penting oleh Kepala Sekolah adalah *Pengelolaan Sarang Rahasia & Pajaknya*. Pelajaran ini melibatkan diagram alir yang rumit, hukum zonasi antargalaksi (meskipun sekolah jelas-jelas berada di hutan terestrial), dan formulir pajak yang begitu rumit sehingga konon dirancang oleh akuntan iblis yang bosan.
+
+Di tengah hiruk pikuk akademis ini, ada dua elemen yang sering diabaikan. Pertama, Peraturan Sekolah No. 347b, yang tertulis dengan huruf kecil di halaman 87 buku peraturan setebal kamus: "Dilarang keras membawa marmut, hamster, gerbil, atau hewan pengerat sejenisnya yang tidak memiliki izin tertulis dari Departemen Pengendalian Hama Eksperimental (Formulir K-12/Bis) ke dalam area Laboratorium Kimia Kehancuran." Sebuah aturan yang tampak sangat spesifik dan agak konyol, mudah dilupakan di antara larangan lain seperti "Dilarang menggunakan Sinar Kematian untuk memanaskan makan siang" atau "Monolog di koridor tidak boleh lebih dari lima menit."
+
+Kedua, ada Pak Sunaryo, petugas kebersihan sekolah. Seorang pria paruh baya yang pendiam dengan senyum tipis yang misterius, Pak Sunaryo meluncur tanpa suara di koridor dengan mesin pelnya yang berkilauan aneh. Mesin itu bukan mesin pel biasa; terbuat dari logam mengkilap yang tidak dikenal, mengeluarkan dengungan lembut, dan meninggalkan lantai begitu bersih hingga Anda bisa melihat refleksi keraguan moral Anda sendiri di permukaannya. Kebanyakan orang mengabaikannya, menganggapnya hanya bagian dari latar belakang sekolah yang sudah aneh. Ah, betapa salahnya mereka. Saya, sebagai narator yang (cukup) jeli, selalu merasa ada sesuatu yang lebih pada Pak Sunaryo dan mesin pel ajaibnya. Sekolah ini mungkin membanggakan teknologi jahatnya, tapi mesin itu… mesin itu adalah *seni*.
+
+## Inspeksi Mendadak dan Kepanikan Terstruktur
+
+Kehidupan di Akademi Adharma Askara, meskipun kacau, memiliki ritme tersendiri. Ritme itu tiba-tiba terganggu oleh sebuah memo internal yang muncul secara misterius di setiap layar (dan beberapa permukaan datar lainnya, termasuk roti panggang di kantin) suatu pagi: "PERHATIAN SEMUA STAF DAN SISWA: Kunjungan Mendadak dari Biro Pengawasan Kualitas Kejahatan Terapan (BPKKT) diharapkan dalam 24 jam ke depan. KODE: KAMUFLASE POPPY MERAH. Ulangi: KODE: KAMUFLASE POPPY MERAH."
+
+Kepanikan yang terjadi selanjutnya bukanlah jenis kepanikan Hollywood yang dramatis dengan teriakan dan lari tak tentu arah. Ini adalah kepanikan birokratis yang terstruktur, jenis yang hanya bisa terjadi di institusi yang dijalankan oleh seseorang seperti Kepala Sekolah Grumblesnatch. Dalam hitungan menit, sirene 'Prosedur Darurat Penyembunyian Identitas Level Gamma' meraung (terdengar sangat mirip klakson truk es krim yang rusak), dan Grumblesnatch muncul di sistem interkom sekolah, suaranya tegang karena urgensi dan kemungkinan formulir yang tidak terisi dengan benar.
+
+"Perhatian, perhatian!" serunya, suaranya sedikit bergetar. "Ini bukan latihan! BPKKT sedang dalam perjalanan! Aktifkan Protokol Penyamaran 'Sekolah Menjahit dan Berkebun Harmoni Hutan'! Semua perangkat jahat, alat peraga kehancuran, dan monolog yang belum selesai harus segera disembunyikan! Ganti dengan pot geranium, pola rajutan, dan senyum kosong yang meyakinkan! Tim Alfa, urus Laboratorium Kimia – samarkan tabung reaksi sebagai vas bunga! Tim Beta, ruang kendali – pasang wallpaper motif bunga di atas tombol penghancur diri! Tim Gamma, kantin – ganti menu 'Sup Kiamat' dengan 'Sup Tomat Rumahan Nenek'! Bergerak, bergerak, bergerak! Ingat, formulir laporan insiden harus diserahkan sebelum jam makan siang!"
+
+Kekacauan yang terorganisir pun terjadi. Siswa berlarian, mencoba menyembunyikan sinar penyusut di balik tumpukan benang wol, mengganti diagram 'Cara Membobol Bank Sentral' dengan 'Cara Merajut Syal'. Clarissa panik mencoba membongkar 'Meriam Kekacauan Miniatur' miliknya, tetapi malah secara tidak sengaja mengaktifkannya, menembakkan rentetan kacang polong beku ke potret pendiri sekolah (yang, jujur saja, membuatnya terlihat sedikit lebih menarik).
+
+Morty, dalam kebingungannya, mencoba membantu dengan menyiram 'tanaman karnivora eksperimental' di laboratorium, tetapi tidak sengaja menggunakan larutan 'Pertumbuhan Super Cepat Tak Terkendali'. Tanaman itu mulai tumbuh dengan kecepatan mengkhawatirkan, sulur-sulurnya merambat keluar jendela seolah mencoba melarikan diri dari kekacauan di dalam.
+
+Di tengah hiruk pikuk ini, seorang pria berperawakan biasa, mengenakan seragam petugas sensus hutan yang sedikit kusut dan membawa papan klip yang tampak terlalu penting untuk sekadar menghitung jumlah pohon ek, muncul di gerbang depan. Dia memperkenalkan dirinya sebagai Herman Penjelajah, di sini untuk "memperbarui data demografi flora dan fauna… dan mungkin institusi pendidikan terdekat?" Matanya yang kecil dan tajam menyapu pemandangan di depannya: seorang siswa yang mencoba memasukkan bazooka ke dalam tempat sampah kompos, seorang guru yang dengan panik mengecat ulang tanda 'Ruang Penyiksaan' menjadi 'Ruang Meditasi', dan tanaman merambat raksasa yang sekarang melambai-lambai dari jendela laboratorium.
+
+"Sekolah Menjahit dan Berkebun, katamu?" tanya Herman kepada Kepala Sekolah Grumblesnatch, yang muncul dengan senyum kaku dan setumpuk formulir pendaftaran kursus merajut palsu. "Menarik. Pupuk kompos Anda baunya agak… belerang, bukan?"
+
+"Ah, itu resep rahasia kami!" sahut Grumblesnatch terlalu cepat. "Campuran khusus… kotoran kelelawar… dan… belerang… sangat bagus untuk geranium!"
+
+Morty, yang kebetulan lewat sambil membawa setumpuk buku berjudul "Dasar-Dasar Penggelapan Pajak yang Ramah Lingkungan" (dia mencoba menyembunyikannya di bagian fiksi perpustakaan), hampir menabrak Herman. "Oh, permisi, Pak!" seru Morty. "Maafkan kecerobohan saya! Apakah Bapak tersesat? Kami sedang sibuk mempersiapkan… eh… pameran kaktus tahunan kami!"
+
+Herman mengangkat alis. "Kaktus? Saya pikir ini sekolah menjahit?"
+
+"Ah, ya! Kaktus yang bisa dijahit!" timpal Morty, lalu segera menyadari betapa bodohnya kedengarannya. "Maksud saya, pola rajutan berbentuk kaktus! Sangat populer!"
+
+Herman hanya tersenyum tipis dan membuat catatan di papan klipnya. "Sangat… menarik."
+
+Sementara itu, Clarissa, merasa bahwa sistem keamanan darurat sekolah (yang terdiri dari beberapa kaleng cat yang diikat ke tali di atas pintu masuk) tidak memadai, memutuskan untuk 'meningkatkan'-nya. Dia memasang serangkaian sensor gerak yang terhubung ke mekanisme pegas yang akan melontarkan jaring ikan ke arah penyusup. Sayangnya, kalibrasinya sedikit meleset. Hasilnya? Pintu masuk utama sekarang secara acak melontarkan jaring ke siapa saja yang bergerak terlalu cepat, termasuk Kepala Sekolah Grumblesnatch yang terjebak saat mencoba memberikan brosur 'Kursus Merenda untuk Pemula' kepada Herman.
+
+Narator Anda ini (saya) harus mengakui, menyaksikan upaya penyamaran ini seperti menonton pertunjukan komedi slapstick yang ditulis oleh birokrat yang terlalu banyak minum kopi. Mereka begitu sibuk dengan detail-detail kecil – memastikan setiap kancing di seragam palsu berkilau, menyusun tumpukan benang wol dengan kode warna yang benar – sehingga mereka benar-benar mengabaikan gambaran besarnya: bahwa tidak ada sekolah menjahit normal yang memiliki tanaman pemakan daging yang mencoba mendobrak jendela atau petugas kebersihan dengan mesin pel yang bersenandung melodi opera yang samar.
+
+Dan Herman Penjelajah, alias Inspektur BPKKT yang menyamar? Dia terus mengamati, senyum tipisnya tak pernah hilang. Dia mencatat bau belerang, siswa yang jelas-jelas menyembunyikan sesuatu yang lebih besar dari sekadar pola rajutan jelek, dan Kepala Sekolah yang sekarang menggantung terbalik dalam jaring ikan sambil masih mencoba menjelaskan keuntungan terapeutik dari merajut. Namun, anehnya, dia sama sekali tidak memperhatikan Pak Sunaryo, yang dengan tenang terus mengepel lantai di tengah kekacauan, mesinnya sesekali mengeluarkan percikan biru kecil saat melewati kabel yang terlepas dari salah satu 'peningkatan' keamanan Clarissa. Sesuatu yang sangat penting, tersembunyi di depan mata, diabaikan oleh semua orang.
+
+## Proyek Akhir Tahun dan Marmut Malapetaka
+
+Seolah situasi belum cukup absurd, di tengah kepanikan inspeksi, Akademi memutuskan untuk tetap melanjutkan acara tahunan yang paling ditunggu-tunggu (dan paling berbahaya): Pameran Proyek Kejahatan Akhir Tahun. Logikanya, menurut memo internal Kepala Sekolah Grumblesnatch (Formulir P-42/Ekstra), adalah "menunjukkan kepada inspektur (jika dia cukup cerdik untuk menyadarinya) bahwa bahkan di bawah tekanan, produktivitas kejahatan kita tetap optimal." Ini adalah jenis logika yang hanya masuk akal jika Anda sudah terlalu lama menghirup uap dari Laboratorium Kimia Kehancuran.
+
+Aula utama, yang biasanya digunakan untuk latihan monolog massal atau peragaan busana jahat, diubah menjadi ruang pameran darurat. Pot-pot geranium strategis ditempatkan untuk menyembunyikan bekas hangus di lantai, dan spanduk bertuliskan "Selamat Datang di Pameran Kreativitas Benang dan Tanah!" digantung miring di atas panggung.
+
+Morty berdiri dengan gugup di samping pajangannya: sebuah diagram alir yang sangat rumit di papan tulis putih, berjudul "Proposal Skema Optimalisasi Arus Kas Lintas Batas dengan Implikasi Pajak Minimal (dan Pengembalian Dana Opsional untuk Korban)". Di sebelahnya ada tumpukan formulir yang tampak lebih menakutkan daripada ancaman fisik manapun.
+
+Clarissa, di sisi lain, dengan bangga memamerkan "Robo-Chaos 5000", sebuah perangkat yang tampak seperti persilangan antara penyedot debu tua, beberapa sendok garpu, dan banyak selotip. "Ini adalah prototipe agen kekacauan otonom!" jelasnya kepada siapa saja yang berani mendekat (yaitu, tidak ada). "Diprogram untuk menyebabkan gangguan ringan hingga sedang dalam radius lima meter! Sempurna untuk mengacaukan rapat dewan, mengganggu lalu lintas, atau sekadar membuat tetangga Anda kesal!"
+
+Herman Penjelajah/Inspektur BPKKT berkeliaran di antara pameran, masih dengan senyum tipisnya. Dia mengangguk sopan pada penjelasan Morty tentang amortisasi aset tidak berwujud, mengamati Robo-Chaos Clarissa dengan minat klinis, dan sesekali mencatat sesuatu di papan klipnya.
+
+"Proyek yang sangat… inventif," komentarnya pada Clarissa. "Apakah 'kekacauan' yang dihasilkannya termasuk percikan api acak dan bau karet terbakar yang samar?"
+
+"Itu fitur, bukan bug!" sahut Clarissa defensif.
+
+Klimaks terjadi saat Kepala Sekolah Grumblesnatch naik ke panggung untuk memberikan pidato penutupan (setelah berhasil melepaskan diri dari jaring ikan dengan bantuan gunting kuku dan banyak gerutuan). "Hadirin sekalian, para penggemar serat dan sukulen!" mulainya, membaca dari kartu catatan yang jelas-jelas ditulis terburu-buru. "Sungguh merupakan kehormatan untuk menyaksikan ledakan kreativitas… eh… hortikultura dan tekstil hari ini!"
+
+Pada saat itulah Herman melangkah maju, melepaskan seragam petugas sensusnya untuk mengungkapkan seragam abu-abu BPKKT yang kaku di baliknya. Papan klipnya terbuka, memperlihatkan lencana berkilauan. "Cukup sandiwaranya!" suaranya tiba-tiba menjadi keras dan berwibawa. "Saya Inspektur Kepala Valerius Vector dari Biro Pengawasan Kualitas Kejahatan Terapan! Akademi Adharma Askara, Anda dituduh melakukan… yah, *ini semua*!" Dia menunjuk ke sekeliling aula – tanaman merambat yang sekarang menjilat langit-langit, robot Clarissa yang mulai bergetar hebat, diagram pajak Morty yang membingungkan.
+
+Kepanikan baru meletus, kali ini jenis yang kurang terstruktur. Siswa mulai berbisik dan bergerak gelisah. Profesor Dengking mencoba melakukan tawa jahat mengintimidasi, tetapi yang keluar hanyalah suara mencicit gugup.
+
+Dan kemudian, kekacauan benar-benar pecah.
+
+Mungkin karena getaran dari kepanikan massal, atau mungkin karena Clarissa lupa memasang sekrup penting, Robo-Chaos 5000 tiba-tiba menjadi hidup. Dengan serangkaian bunyi bip dan derit, ia meluncur dari meja pameran, sendok garpunya berputar-putar liar, dan mulai mengejar siswa dengan kecepatan yang mengejutkan untuk sebuah alat penyedot debu tua.
+
+Di tengah hiruk pikuk itu, seorang siswa tahun pertama yang gugup bernama Kevin, yang proyeknya adalah 'Studi Kelayakan Penggunaan Hewan Pengerat sebagai Kurir Pesan Rahasia', menjatuhkan kandang kecil yang dibawanya. Keluarlah seekor marmut gemuk bernama Sir Reginald Fluffernutter III.
+
+Ingat Peraturan No. 347b? Tentang marmut dan Laboratorium Kimia Kehancuran? Yah, rupanya efeknya tidak terbatas pada laboratorium saja. Saat Robo-Chaos 5000 mengejar Sir Reginald melewati genangan kecil cairan ungu berkilauan yang bocor dari salah satu 'vas bunga' (tabung reaksi yang disamarkan), terjadi reaksi yang tidak terduga.
+
+Tidak ada ledakan. Tidak ada asap. Hanya kilatan cahaya merah muda yang menyilaukan, diikuti oleh keheningan yang aneh.
+
+Ketika semua orang bisa melihat lagi, sesuatu telah berubah. Semua kain berwarna gelap di aula – jubah siswa, seragam Inspektur Vector, bahkan kumis Profesor Dengking – telah berubah menjadi warna pink permen karet yang mencolok. Lebih aneh lagi, semua orang mendapati diri mereka berbicara… mundur.
+
+"!tahabaj nakasadid uka surah kutnU .aynanekes anamiagab ini ,haW" keluh Inspektur Vector, suaranya terdengar aneh saat kata-katanya keluar terbalik. Jubah pinknya membuatnya terlihat seperti flamingo yang sangat marah dan bingung.
+
+"?isapsek gnay aynada maladanaP !ilemem gnay haubes kutnU !tahilid kutnu nahadaeK" pekik Madam Seramput, ngeri melihat palet warna barunya.
+
+Kekacauan total. Siswa bertabrakan, mencoba berkomunikasi dalam kalimat terbalik. Robo-Chaos 5000, tampaknya kebal terhadap efek pink, terus berputar-putar, sekarang mencoba 'membersihkan' sepatu bot Inspektur Vector.
+
+Di tengah semua ini, Sir Reginald si marmut duduk dengan tenang di tengah aula, mengunyah kabel yang lepas seolah tidak terjadi apa-apa.
+
+Dan di sinilah elemen 'Hidden in Plain Sight' muncul dengan gemilang. Pak Sunaryo, yang selama ini dengan tenang menyapu di sudut (atau mungkin 'nemay menyapu' dalam kondisi saat ini), melangkah maju. Dia menekan tombol pada mesin pelnya yang berkilauan. Mesin itu mengeluarkan dengungan yang lebih keras, lalu menyemprotkan kabut tipis berwarna perak ke seluruh aula.
+
+Ajaibnya, efek pink mulai memudar. Kemampuan berbicara normal kembali pulih, meskipun dengan sedikit rasa pusing dan keinginan aneh untuk makan permen kapas. "!gnayaj aynatahilreK !ayas nisek anais nemaM" seru Pak Sunaryo, lalu terbatuk. "Maksud saya, Mesin Netralisir Partikel Eksotis saya tampaknya berfungsi."
+
+Dia kemudian dengan santai mengarahkan nosel mesin pelnya ke arah alat komunikasi Inspektur Vector yang terjatuh. Dengan desisan singkat dan percikan biru, alat itu mati total. "Oh, maaf," kata Pak Sunaryo dengan senyum tipis. "Terpeleset."
+
+## Kesimpulan yang Membingungkan dan Lantai yang Bersih
+
+Inspektur Valerius Vector meninggalkan Akademi Adharma Askara beberapa jam kemudian, tampak terguncang, sedikit lembap karena kabut netralisir, dan masih samar-samar berbau seperti permen karet. Laporan resminya, yang kemudian bocor ke jaringan gosip antar-biro (sumber informasi paling andal di alam semesta mana pun), konon berbunyi:
+
+*"Subjek: Investigasi Institusi Pendidikan Tak Dikenal di Area Hutan Terpencil (Diduga Sekolah Menjahit/Berkebun). Status: Tidak Meyakinkan/Sangat Aneh. Insiden Melibatkan: Hewan Pengerat (Marmota Monax?) dengan Kemampuan Alkimia Warna Tak Terduga, Robot Penyedot Debu Agresif, Penggunaan Bahasa Terbalik Spontan Massal, Petugas Kebersihan dengan Peralatan Sanitasi Berteknologi Tinggi yang Mencurigakan. Kesimpulan: Area Hutan Bisik Sengau kemungkinan merupakan anomali spasial-temporal ringan atau tempat diadakannya festival musik avant-garde yang sangat buruk. Rekomendasi: Abaikan. Hapus dari semua peta. Mungkin kirim tim untuk memeriksa kualitas air setempat."*
+
+Kepala Sekolah Grumblesnatch, setelah pulih dari keterkejutan (dan memastikan semua formulir laporan insiden rangkap delapan diisi dengan benar, termasuk lampiran khusus untuk 'Insiden Perubahan Warna Jubah Tak Terduga'), segera mengumumkan kepada seluruh sekolah bahwa seluruh kejadian itu adalah "Ujian Simulasi Kesiapan Krisis Level Omega yang dirancang dengan brilian."
+
+"Saya bangga mengumumkan," katanya dalam pertemuan darurat (yang diadakan di aula yang sekarang berbau seperti pembersih lemon dan ambisi yang gagal), "bahwa Anda semua telah menunjukkan… eh… kemampuan beradaptasi yang luar biasa dalam menghadapi… skenario yang tidak terduga! Terutama dalam hal koordinasi warna dadakan!"
+
+Morty Mildew, secara ironis, menerima nilai 'A+' untuk proyeknya. Kekacauan yang disebabkan oleh marmut dan Robo-Chaos secara tidak sengaja telah mengacaukan sistem akuntansi sementara sekolah, menciptakan lubang hitam finansial kecil yang secara aneh mencerminkan diagram alirnya. "Potensi luar biasa dalam manipulasi fiskal yang tidak disengaja!" tulis Profesor Dengking di lembar penilaiannya. "Mildew, kau mungkin punya masa depan cerah dalam menyebabkan audit pajak skala besar!" Morty hanya bisa menatap kosong, semakin bingung tentang jalan hidupnya.
+
+Clarissa mendapat nilai 'B-'. Komentar Madam Seramput: "Robotnya memang menyebabkan kekacauan yang cukup modis, tapi kurangnya kontrol arah dan pilihan warna yang monoton (sebelum insiden marmut) menunjukkan ruang untuk perbaikan estetika destruktif."
+
+Sir Reginald si marmut diadopsi sebagai maskot tidak resmi Laboratorium Kimia Kehancuran, dengan kandang khusus yang dilapisi timah dan tanda peringatan "Jangan Beri Makan Setelah Tengah Malam atau Campur dengan Cairan Ungu Berkilauan."
+
+Dan Pak Sunaryo? Dia kembali ke rutinitasnya, meluncur tanpa suara di koridor, mesin pelnya berkilauan di bawah cahaya redup. Kadang-kadang, jika Anda mendengarkan dengan saksama, Anda bisa mendengar dengungan lembut mesin itu membentuk melodi samar dari lagu tema film mata-mata lama. Tapi mungkin itu hanya imajinasi Anda. Atau mungkin tidak. Di Akademi Adharma Askara, batas antara petugas kebersihan dan dalang rahasia seringkali setipis lapisan lilin di lantai yang baru dipel.
+
+Saya, narator Anda yang rendah hati, hanya bisa menyeringai. Sekolah ini mungkin kacau, tidak kompeten, dan dikelola oleh birokrat neurotik, tetapi entah bagaimana, mereka selalu berhasil lolos. Mungkin itu adalah bentuk kejahatan tertinggi: bertahan hidup melalui absurditas murni dan kebetulan yang aneh. Dan tentu saja, lantai yang sangat bersih. Itu selalu penting.
+
+---
+**Illustration:** "An absurdly chaotic school hall. In the center, a fat guinea pig calmly nibbles a wire. Students in bright pink robes run around in panic, speaking backwards (visualized maybe with reversed speech bubbles). A stern-looking inspector in a pink uniform is stuck in a fishing net hanging from the ceiling. A clunky robot made of a vacuum cleaner and kitchen utensils chases students. In the foreground, a quiet, smiling janitor in overalls calmly uses a strangely high-tech, gleaming floor polishing machine to spray a silver mist, neutralizing the chaos, while subtly aiming the nozzle at the inspector's dropped communication device causing sparks. The setting is a dilapidated school hall hastily disguised as a craft fair, with half-hidden evil gadgets among knitting patterns and wilting geraniums. Style: humorous, slightly cartoonish, detailed, reminiscent of quirky British sci-fi comedy."

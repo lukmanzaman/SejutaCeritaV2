@@ -1,0 +1,107 @@
+# Legenda Perut Samudera dan Sendok Kejujuran
+
+Ini adalah kisah tentang Purnomo Pol, seorang pria yang pencapaian terbesarnya dalam hidup bukanlah penemuan partikel subatomik baru atau penulisan puisi epik yang menggugah jiwa, melainkan kapasitas perutnya yang mendekati tak terbatas. Dalam biografi konvensional, mungkin hidupnya akan dirangkum dalam beberapa paragraf tentang lomba makan dan rekor porsi. Namun, hidup Purnomo, seperti halnya perutnya, jauh lebih kompleks, berliku, dan, sejujurnya, jauh lebih berisik daripada yang bisa dibayangkan. Kisahnya adalah tentang kekenyangan yang melampaui batas, melodi yang tak terduga, dan sebuah sendok perak yang sedikit bengkok.
+
+## Kelahiran Sang Maestro Lambung
+
+Di Kota Kunyah-Kunyah, sebuah pemukiman yang peta geografisnya sering disalahartikan sebagai menu restoran oleh kartografer yang lapar, kelahiran seorang anak biasanya disambut dengan perayaan sederhana: syukuran dengan tumpeng setinggi lutut orang dewasa normal. Namun, kelahiran Purnomo Pol berbeda. Legenda urban setempat—yang keakuratannya diragukan tetapi terlalu lucu untuk tidak dipercaya—menyatakan bahwa tangisan pertama Purnomo bukanlah "Owek! Owek!" seperti bayi pada umumnya, melainkan suara gemuruh rendah yang samar-samar terdengar seperti, "Tambah... lagi... susunya..."
+
+Dokter kandungan yang bertugas, seorang pria bernama Dokter Kenyang Sentosa (nama yang sungguh kebetulan atau takdir di Kota Kunyah-Kunyah), dilaporkan mengangkat alisnya begitu tinggi hingga hampir menyatu dengan garis rambutnya yang mulai mundur. "Anak ini," gumamnya sambil menepuk lembut punggung Purnomo yang gempal, "memiliki potensi." Potensi untuk apa, Dokter Sentosa tidak merincinya, mungkin karena terburu-buru ingin menyantap nasi gudeg jatah jaga malamnya.
+
+Kota Kunyah-Kunyah sendiri adalah tempat yang aneh. Di sini, jam tidak diukur dengan detik dan menit, melainkan dengan interval antara waktu makan. "Sampai jumpa tiga camilan lagi!" adalah ucapan perpisahan yang umum. Patung pahlawan di alun-alun kota bukanlah seorang jenderal berkuda, melainkan sosok tambun memegang garpu raksasa, didedikasikan untuk "Pencicip Tak Dikenal". Di kota ini, menjadi kurus dianggap sebagai kondisi medis yang mengkhawatirkan, sering kali diobati dengan resep paksa berupa lima porsi lontong sayur setiap hari.
+
+Di tengah lingkungan yang begitu mendukung perkembangan lambung inilah Purnomo tumbuh. Salah satu benda pertama yang ia genggam erat bukanlah mainan kerincingan, melainkan sebuah sendok perak tua warisan keluarga. Sendok itu tampak biasa saja, kecuali satu hal: bagian lehernya sedikit bengkok ke kiri, seolah-olah pernah digunakan untuk menggali terowongan rahasia atau mengaduk adonan beton. Ibu Purnomo selalu berkata sendok itu membawa "kejujuran rasa", meskipun tidak ada yang tahu persis apa maksudnya. Purnomo kecil menyukainya, terutama karena cekungannya yang sedikit lebih dalam, memungkinkan suapan yang lebih optimal. Detail kecil ini, sendok bengkok ini, tampak tidak signifikan pada awalnya, hanya pusaka keluarga yang unik.
+
+## Masa Kecil Beraroma Rendang
+
+Masa kecil Purnomo Pol diwarnai serangkaian insiden yang kelak menjadi fondasi legendanya. Di taman kanak-kanak, saat anak-anak lain menangis karena berebut ayunan, Purnomo menangis karena bekal makan siangnya hanya terdiri dari tiga lapis roti isi, bukan empat. Guru TK-nya, Ibu Laras Lembuthati, mencoba menenangkannya dengan biskuit tambahan, sebuah tindakan yang kemudian ia sesali ketika Purnomo menghabiskan seluruh persediaan biskuit kelas dalam waktu kurang dari lima menit.
+
+Di sekolah dasar, reputasinya semakin kokoh. Saat pelajaran olahraga, ketika teman-temannya berlomba lari, Purnomo sering ditemukan di kantin, "mengisi bahan bakar" untuk putaran berikutnya yang entah kapan akan terjadi. Suatu hari, sekolah mengadakan "Lomba Makan Kerupuk Estafet". Aturannya sederhana: setiap anggota tim harus menghabiskan satu kerupuk sebelum anggota berikutnya bisa mulai. Tim Purnomo terdiri dari empat anak. Purnomo adalah pelari terakhir. Entah bagaimana, karena kesalahpahaman instruksi atau semangat kompetitif yang salah arah, Purnomo tidak hanya menghabiskan kerupuknya sendiri, tetapi juga tiga kerupuk cadangan, kerupuk juri, dan sebagian kecil taplak meja yang tampaknya menarik perhatiannya. Timnya didiskualifikasi, tetapi Purnomo pulang dengan perut penuh dan senyum puas. Itu adalah kemenangan pertamanya, meskipun tidak resmi.
+
+Kapasitas perutnya berkembang secara eksponensial. Sementara anak-anak lain puas dengan semangkuk bakso, Purnomo membutuhkan minimal tiga, ditambah dua gelas es teh manis dan sebungkus emping sebagai "pencuci mulut ringan". Orang tuanya, awalnya khawatir, akhirnya pasrah dan mulai membeli beras dalam karung ukuran industri. Rumah mereka selalu beraroma masakan; rendang pada hari Senin, opor ayam pada Selasa, soto Betawi pada Rabu, dan seterusnya. Bagi Purnomo, ini bukan sekadar jadwal makan, ini adalah simfoni kehidupan.
+
+## Puncak Kejayaan Gastronomis
+
+Memasuki usia dewasa, Purnomo Pol telah menjadi ikon tak resmi Kota Kunyah-Kunyah. Namanya identik dengan porsi jumbo, tantangan makan mustahil, dan kemampuan untuk mendeskripsikan rasa nasi uduk dengan detail puitis yang bisa membuat kritikus sastra paling sinis pun menitikkan air liur. Warung Makan Ibu Marni Murah-Meriah, sebuah institusi kuliner lokal yang terkenal dengan porsi "Kenyang Sampai Besok", menjadi panggung utamanya.
+
+Di dinding warung Ibu Marni, terpajang foto-foto Purnomo dalam berbagai pose kemenangan: tersenyum lebar di depan gunung nasi goreng, mengangkat piala berbentuk mangkuk ayam raksasa, bahkan tertidur pulas dengan kepala bersandar di atas tumpukan piring kosong. Tantangan legendaris "Tsunami Soto" (menyelesaikan soto daging seberat lima kilogram dalam waktu kurang dari satu jam) berhasil ia taklukkan tidak hanya sekali, tetapi tiga kali, hanya karena ia lupa sudah pernah melakukannya.
+
+Tentu saja, ketenaran selalu mengundang persaingan. Muncul sosok bernama Kurush Kering, seorang pria yang ironisnya sangat kurus kering, yang mendedikasikan hidupnya untuk mengalahkan Purnomo. Kurush berlatih keras, mencoba meregangkan perutnya dengan minum air galon dan makan kapas (sebuah metode yang sangat tidak direkomendasikan dan berakhir dengan kunjungan canggung ke unit gawat darurat). Setiap kali mereka berhadapan dalam lomba makan, hasilnya selalu sama: Purnomo menyelesaikan hidangannya, memesan tambah, lalu bertanya pada Kurush apakah ia baik-baik saja sambil menepuk-nepuk perutnya yang membuncit puas. Kurush hanya bisa menatap nanar piringnya yang masih setengah penuh, dikalahkan bukan hanya oleh kapasitas, tetapi juga oleh aura ketenangan Purnomo saat makan.
+
+Filosofi makan di Kota Kunyah-Kunyah sendiri merupakan subjek yang menarik. Mereka percaya bahwa makanan bukan hanya nutrisi, tetapi juga medium komunikasi spiritual. Makan perlahan dianggap tidak sopan terhadap makanan ("Kau membuatnya menunggu!"). Makan sedikit dianggap sebagai tanda ketidakbahagiaan internal. Kekenyangan bukanlah kondisi fisik semata, melainkan keadaan pencerahan sementara, di mana dunia tampak lebih ramah dan masalah terasa lebih kecil (atau setidaknya, teredam oleh lapisan lemak perut yang nyaman). Purnomo, dalam pandangan mereka, adalah seorang filsuf agung yang menyampaikan ajarannya melalui setiap suapan.
+
+## Simfoni dari Dalam
+
+Kehidupan Purnomo berjalan mulus di jalur kekenyangan yang stabil, hingga suatu sore yang menentukan. Ia sedang mencoba hidangan eksperimental baru di sebuah restoran avant-garde bernama "Rasa Tak Terduga": Sup Bintang Jatuh Rasa Durian dengan Taburan Keripik Jangkrik Asin. Hidangan itu, sejujurnya, terasa aneh. Kombinasi rasa manis, gurih, sedikit pahit, dan sensasi geli dari keripik jangkrik menciptakan badai di dalam mulutnya.
+
+Beberapa jam setelah makan malam itu, sesuatu yang lebih aneh terjadi. Saat Purnomo sedang bersantai di beranda rumahnya, mencoba mencerna Sup Bintang Jatuh, perutnya mulai mengeluarkan suara. Bukan gemuruh biasa tanda lapar atau kertak-kertuk normal pencernaan. Ini adalah serangkaian nada rendah yang jelas, hampir seperti melodi singkat yang dimainkan oleh tuba yang sedikit sumbang.
+
+Purnomo tertegun. Ia menekan perutnya. Melodi itu berhenti, lalu mulai lagi dengan nada yang sedikit berbeda ketika ia melepaskan tangannya. Awalnya ia mengira itu hanya gas yang terperangkap dengan cara yang sangat musikal. Namun, fenomena itu berlanjut. Setiap kali ia makan sesuatu yang kompleks atau dalam jumlah besar, perutnya akan "bernyanyi" beberapa jam kemudian. Melodi-melodinya bervariasi, terkadang ceria seperti lagu pasar malam, terkadang muram seperti musik latar film dokumenter tentang lumut kerak.
+
+Warga Kota Kunyah-Kunyah bereaksi dengan campuran kebingungan, kekaguman, dan sedikit ketakutan. Beberapa menganggapnya sebagai berkah, tanda bahwa Purnomo telah mencapai tingkat kekenyangan spiritual tertinggi. Yang lain berbisik bahwa ia telah menelan radio kecil secara tidak sengaja. Anak-anak kecil mengikutinya berkeliling, berharap mendengar "lagu perut" terbaru. Kurush Kering menyebarkan gosip bahwa itu adalah efek samping dari makan terlalu banyak MSG, meskipun tidak ada bukti ilmiah untuk itu. Purnomo sendiri merasa sedikit malu, tetapi juga penasaran.
+
+## Profesor Lingkar Pinggang Menyelidiki
+
+Kabar tentang perut bernyanyi Purnomo akhirnya sampai ke telinga Profesor Alistair Lingkar Pinggang, satu-satunya ilmuwan sejati (atau setidaknya, orang yang memiliki laboratorium dengan tabung reaksi) di Kota Kunyah-Kunyah. Profesor Lingkar Pinggang adalah sosok eksentrik yang mendedikasikan karirnya untuk mempelajari "Fenomena Gastro-Akustik Lanjut", sebuah bidang ilmu yang ia ciptakan sendiri dan hanya memiliki satu subjek penelitian: Purnomo Pol.
+
+Profesor, seorang pria pendek gempal dengan kacamata setebal dasar botol soda dan rambut yang selalu tampak seperti baru saja terkena ledakan statis kecil, segera mendekati Purnomo. "Tuan Pol," katanya dengan antusiasme yang bergetar, "Perut Anda! Ini bukan sekadar pencernaan, ini adalah orkestra biologis! Sebuah simfoni endoskopik!"
+
+Purnomo hanya bisa mengangguk sopan, tidak yakin apakah harus tersanjung atau mencari pintu keluar terdekat. Profesor Lingkar Pinggang kemudian memulai serangkaian eksperimen yang semakin aneh. Ia meminta Purnomo memakan kombinasi makanan yang tidak biasa (gulai kambing dengan selai nanas, sate kelinci dicelup cokelat panas) sambil menempelkan stetoskop raksasa ke perutnya. Ia mencoba mengukur frekuensi dan amplitudo "melodi perut" menggunakan garpu tala, osiloskop tua yang ia temukan di pasar loak, dan sebuah alat yang tampak mencurigakan seperti pengocok telur yang dimodifikasi.
+
+Teori-teori Profesor menjadi semakin liar. Ia berspekulasi tentang "resonansi usus halus", "harmoni duodenum", dan kemungkinan bahwa perut Purnomo berfungsi sebagai portal mini ke dimensi lain yang dihuni oleh makhluk musikal tak kasat mata. "Mungkin," Profesor berteori suatu hari, sambil mengetuk-ngetuk perut Purnomo dengan jari telunjuknya, "setiap jenis makanan mengaktifkan 'pita suara' gastrik yang berbeda. Nasi menghasilkan nada dasar, protein memberikan melodi, dan serat… ah, serat mungkin mengatur tempo!" Purnomo hanya berharap Profesor tidak memintanya makan paku payung untuk menguji teori logam berat.
+
+## Melodi yang Mengubah Dunia (Sedikit)
+
+Meskipun teori Profesor Lingkar Pinggang terdengar gila, satu hal menjadi jelas: melodi perut Purnomo memiliki efek nyata pada dunia di sekitarnya, meskipun dalam skala kecil dan agak aneh. Suatu ketika, saat perutnya menyanyikan nada riang setelah menyantap sepiring besar asinan Betawi, pot bunga layu di dekatnya tiba-tiba kembali segar dan mekar dengan warna-warni cerah. Di lain waktu, sebuah melodi sendu yang muncul setelah makan bubur sumsum berhasil menenangkan bayi tetangga yang menangis tanpa henti selama tiga jam.
+
+Efek paling aneh terjadi di pasar hewan. Ketika Purnomo melewati kandang itik sambil perutnya memainkan irama mars yang aneh (hasil dari kombinasi makan pecel lele dan es campur), semua itik di kandang itu secara spontan berhenti berkuak dan mulai berbaris rapi membentuk formasi militer kecil. Mereka berbaris mondar-mandir di dalam kandang sampai melodi perut Purnomo berhenti, lalu kembali ke kekacauan normal mereka seolah tidak terjadi apa-apa.
+
+Penemuan ini membuat Purnomo menjadi semacam selebriti lokal dengan fungsi ganda. Ibu-ibu membawakan bayi mereka yang rewel kepadanya, berharap "terapi lagu perut". Petani memintanya berjalan-jalan di ladang mereka setelah makan besar, berharap tanamannya tumbuh lebih subur. Pemilik toko hewan melarangnya mendekati area unggas. Fokus cerita tampaknya bergeser dari sekadar pemakan hebat menjadi penyihir akustik yang tidak disengaja. Orang-orang mulai lupa tentang rekor makannya, lebih tertarik pada apa yang akan dinyanyikan perutnya selanjutnya.
+
+## Krisis Gula Aren Menggumpal
+
+Kehidupan di Kota Kunyah-Kunyah, meskipun eksentrik, biasanya berjalan damai dalam siklus makan-kenyang-makan lagi. Namun, kedamaian itu pecah pada suatu pagi yang kelabu ketika sebuah bencana aneh melanda: semua gula aren di kota, dari stok di pabrik hingga toples kecil di dapur warga, tiba-tiba mengeras menjadi gumpalan sekeras batu.
+
+Kepanikan melanda. Kopi pagi menjadi pahit tak tertahankan. Kolak pisang kehilangan jiwa manisnya. Cendol hanya menjadi air santan hambar dengan jeli hijau yang mengambang sedih. Ekonomi lokal, yang sangat bergantung pada produksi dan konsumsi makanan manis berbasis gula aren, terancam lumpuh. Orang-orang mencoba memecahkan gumpalan itu dengan palu, bor, bahkan dinamit (yang terakhir menghasilkan hujan serpihan gula aren yang berbahaya dan lengket). Tidak ada yang berhasil. Gumpalan itu tetap keras kepala.
+
+Walikota Kota Kunyah-Kunyah, seorang pria bernama Bapak Manis Legit, mengadakan rapat darurat. Berbagai solusi diajukan: mengimpor gula pasir (dianggap bid'ah oleh kaum puritan gula aren), beralih ke pemanis buatan (ditolak mentah-mentah karena "rasa plastik"), atau mencoba melunakkan gumpalan dengan rendaman air panas selama berbulan-bulan (tidak praktis). Kota berada di ambang krisis kafein dan kebahagiaan.
+
+Di tengah keputusasaan itulah, Profesor Lingkar Pinggang mendapat ilham. Ia teringat sebuah insiden kecil beberapa minggu sebelumnya, ketika melodi perut Purnomo dengan nada sangat tinggi (setelah makan rujak cingur super pedas) secara tidak sengaja membuat gelas kristal tipis di laboratoriumnya bergetar hebat. "Frekuensi!" seru Profesor, membuat asistennya yang sedang tertidur kaget. "Mungkin frekuensi yang tepat dari melodi perut Purnomo bisa menciptakan resonansi yang cukup kuat untuk menghancurkan struktur molekuler gumpalan gula aren!"
+
+## Konser Perut Penyelamat
+
+Ide Profesor Lingkar Pinggang awalnya disambut dengan skeptisisme. Mengandalkan perut bernyanyi untuk mengatasi krisis nasional (atau setidaknya, krisis kota) terdengar seperti plot dari komik strip yang buruk. Namun, karena tidak ada pilihan lain yang lebih masuk akal (dan pilihan lain melibatkan dinamit lagi), Walikota Manis Legit memberikan persetujuannya.
+
+Persiapan "Konser Perut Akbar" pun dimulai. Profesor Lingkar Pinggang, dengan semangat seorang komposer gila, mulai merancang "menu simfonik". Berdasarkan eksperimen sebelumnya, ia menyusun daftar makanan spesifik yang harus dimakan Purnomo dalam urutan yang tepat untuk menghasilkan serangkaian frekuensi yang ia yakini akan efektif melawan gumpalan gula aren. Menu itu termasuk hidangan-hidangan seperti "Sop Konro Frekuensi Rendah", "Gado-Gado Vibrato Sedang", dan "Es Doger Nada Tinggi Puncak".
+
+Panggung didirikan di alun-alun kota, di depan tumpukan besar gumpalan gula aren yang paling keras kepala. Purnomo, sang maestro reluctant, duduk di kursi besar di tengah panggung, tampak sedikit pucat. Ini bukan karena demam panggung, melainkan karena melihat jumlah makanan yang harus ia habiskan. Di sampingnya, Profesor Lingkar Pinggang berdiri siap dengan stetoskop raksasanya dan sebuah alat pengukur frekuensi darurat yang dibuat dari ponsel lama dan kaleng biskuit.
+
+Kurush Kering, secara mengejutkan, hadir untuk memberikan dukungan. Entah karena rasa persaingan yang telah berubah menjadi kekaguman enggan, atau karena ia juga sangat merindukan es cendol manis, ia menawarkan diri menjadi "asisten hidrasi" Purnomo, memastikan pasokan air minumnya cukup di antara suapan raksasa.
+
+Ketegangan terasa di udara, bercampur dengan aroma berbagai masakan yang disiapkan untuk konser. Bisakah Purnomo makan sebanyak itu? Bisakah perutnya menghasilkan nada yang tepat? Dan yang paling penting, apakah teori gila Profesor Lingkar Pinggang benar-benar akan berhasil?
+
+## Crescendo Pencernaan
+
+Konser dimulai. Purnomo, dengan tekad seorang pahlawan yang terpaksa, mulai menyantap hidangan pertama, Sop Konro Frekuensi Rendah. Ia makan dengan kecepatan yang terlatih, setiap suapan adalah perpaduan antara tugas dan kesenangan naluriah. Setelah porsi pertama habis, keheningan melanda alun-alun. Semua mata (dan telinga) tertuju pada perut Purnomo. Beberapa detik kemudian, sebuah nada bass yang dalam dan bergetar mulai terdengar, membuat tanah sedikit bergetar. Gumpalan gula aren tidak bergerak, tetapi Profesor Lingkar Pinggang mengangguk puas. "Fase pertama berhasil! Lanjut ke Gado-Gado Vibrato!"
+
+Purnomo melanjutkan, melahap Gado-Gado, lalu Sate Padang Resonansi Menengah, diikuti oleh hidangan-hidangan lain dalam urutan yang ditentukan. Dengan setiap hidangan baru, perutnya menghasilkan melodi yang semakin kompleks dan keras. Nada-nada bass bercampur dengan tenor yang menggelegar dan sopran yang melengking aneh. Perutnya tampak bersinar samar di balik kemejanya yang mulai meregang.
+
+Saat Purnomo mencapai hidangan penutup, Es Doger Nada Tinggi Puncak, sesuatu yang tidak terduga terjadi. Profesor Lingkar Pinggang, dalam kegembiraannya, secara tidak sengaja menyenggol sendok perak bengkok yang diletakkan Purnomo di meja sebelahnya. Sendok itu jatuh dan bersentuhan dengan stetoskop raksasa yang terhubung ke perut Purnomo. Tiba-tiba, suara dari perut Purnomo menjadi sepuluh kali lebih keras, lebih fokus, dan nadanya melengking ke frekuensi yang hampir tak terdengar oleh telinga manusia.
+
+Sendok bengkok itu, pusaka keluarga yang tampak biasa, ternyata berfungsi sebagai konduktor atau amplifier alami untuk akustik digestif Purnomo. Nada ultra-tinggi yang dihasilkan, yang diperkuat oleh sendok, menghantam tumpukan gula aren. Terjadi getaran hebat, lalu dengan suara retakan yang memuaskan, semua gumpalan gula aren itu hancur berkeping-keping, berubah menjadi serbuk halus yang melayang turun seperti salju manis berwarna cokelat.
+
+Sorak-sorai membahana di alun-alun. Warga kota menari di bawah hujan gula aren, merayakan kembalinya rasa manis dalam hidup mereka. Purnomo, kelelahan tetapi lega, bersandar di kursinya, perutnya akhirnya tenang, hanya menyisakan sedikit getaran puas.
+
+## Legenda dan Hari Tua yang (Relatif) Tenang
+
+Purnomo Pol menjadi pahlawan Kota Kunyah-Kunyah. Patung baru didirikan di samping Patung Pencicip Tak Dikenal: sosok Purnomo memegang sendok bengkoknya, dengan perut yang sedikit bersinar. Ia ditawari posisi kehormatan sebagai "Konsultan Akustik Gastronomis Kota", sebuah jabatan yang ia tolak dengan sopan.
+
+Setelah insiden Krisis Gula Aren, Purnomo memutuskan untuk pensiun dari dunia makan kompetitif dan pertunjukan perut publik. Ia menyadari bahwa kapasitasnya yang luar biasa datang dengan tanggung jawab yang aneh. Ia lebih memilih kehidupan yang tenang, menikmati makanan enak dalam porsi yang (relatif) normal, dan sesekali membiarkan perutnya menyanyikan melodi lembut untuk menenangkan tanaman di kebunnya atau mengiringi tidur siang cucu-cucunya.
+
+Kurush Kering, setelah menyaksikan keajaiban perut Purnomo, menyerah pada ambisinya untuk mengalahkannya. Ia malah menjadi teman dekat Purnomo dan membuka kedai es cendol paling populer di kota, menggunakan gula aren yang diselamatkan oleh perut rivalnya. Profesor Lingkar Pinggang terus meneliti, mencoba mereplikasi efek melodi perut Purnomo menggunakan mesin, tetapi tidak pernah berhasil sepenuhnya.
+
+Purnomo Pol menjalani sisa hidupnya dengan damai. Legenda tentang perut samudera dan konser penyelamatnya terus diceritakan dari generasi ke generasi di Kota Kunyah-Kunyah. Kadang-kadang, di sore hari yang tenang, orang bisa melihat Purnomo tua duduk di teras rumahnya, menyesap teh hangat, sementara perutnya bersenandung pelan. Di tangannya, ia memegang sendok perak tua yang sedikit bengkok itu, sesekali mengetukkannya pelan ke cangkir, seolah-olah memimpin orkestra pribadinya yang paling intim dan paling aneh. Biografinya mungkin tidak konvensional, tetapi penuh dengan rasa, irama, dan kepuasan yang mendalam.
+
+---
+
+**Illustration:** "A slightly overweight, middle-aged Indonesian man (Purnomo Pol) standing triumphantly on a stage in a town square. His large belly is glowing softly, emitting colorful musical notes into the air. Below him, townspeople and several cats are dancing joyfully under a gentle rain of fine brown powder (palm sugar). The man is holding a slightly bent silver spoon like a conductor's baton. In the background, comical-looking buildings typical of a quirky Indonesian town. The overall mood is absurdly celebratory and whimsical."

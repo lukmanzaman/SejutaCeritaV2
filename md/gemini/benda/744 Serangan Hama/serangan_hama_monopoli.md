@@ -1,0 +1,60 @@
+# Gerendel Menari di Sendang Senggol
+
+## Wabah Klik yang Membingungkan
+
+Sendang Senggol, sejujurnya, bukanlah tempat yang sering muncul dalam berita utama, kecuali mungkin sekali dalam setahun saat Festival Rajutan Tahunan berlangsung dan seorang jurnalis dari koran lokal distrik sebelah kehabisan ide berita lain. Kota kami terkenal tenang, damai, dan sedikit… membosankan, jika Anda bertanya kepada orang yang salah (atau orang yang benar, tergantung kadar kejujuran yang Anda harapkan). Namun, ketenangan itu pecah berkeping-keping, digantikan oleh bunyi *klik-klak-tik-tik-klak* yang konstan dan membingungkan. Penyebabnya? Serangan hama. Tapi ini bukan sembarang hama. Lupakan kecoak atau tikus. Sendang Senggol diserbu oleh Kutu Gerendel Berdansa.
+
+Anda tidak salah baca. Kutu Gerendel Berdansa. Makhluk kecil ini, tidak lebih besar dari kuku jempol kaki orang dewasa yang lupa dipotong, berbentuk persis seperti gerendel pintu miniatur yang sedikit berkarat. Lengkap dengan kenop kecil dan bagian logam yang seharusnya mengunci pintu. Bedanya, gerendel ini punya selusin kaki halus seperti benang jahit dan bergerak dengan gaya tarian yang tampaknya merupakan persilangan aneh antara waltz yang kikuk dan kejang-kejang tak terkendali. Dan bunyi *klik-klak-tik-tik-klak* itu? Itu suara mereka berkomunikasi, atau mungkin hanya suara persendian karat mereka yang berderit saat menari. Siapa yang tahu? Ilmu pengetahuan, setidaknya yang kami kenal di Sendang Senggol, angkat tangan.
+
+Saya sendiri, sebagai penduduk yang cukup terhormat (saya pernah memenangkan lomba tebak jumlah kacang dalam toples di pasar malam tiga tahun berturut-turut, jadi saya tahu apa yang saya bicarakan), awalnya mengira ini hanyalah lelucon rumit yang dibuat oleh anak-anak dari kota sebelah, Sumbing Ceria, yang terkenal usil dan memiliki selera humor yang dipertanyakan. Tapi ketika Kutu Gerendel Berdansa mulai muncul di mana-mana – di dalam teko teh, menyelinap di antara lembaran buku resep masakan Ibu Parmi, bahkan mencoba membentuk formasi dansa di atas kepala patung pendiri kota (yang terkenal karena ekspresi masamnya) – kami sadar ini serius. Atau setidaknya, seaneh mungkin.
+
+## Sang Maestro Pengusir Hama dan Politik Rajutan
+
+Di tengah kepanikan yang… yah, tidak terlalu panik, lebih seperti kebingungan massal yang diselingi keluhan tentang kebisingan – datanglah harapan. Namanya Pak Gembul Susanto. Secara teknis, pekerjaan utamanya adalah menjual ensiklopedia usang dari pintu ke pintu, sebuah profesi yang di era internet ini sama menguntungkannya dengan menjual es batu di kutub utara. Namun, di waktu luangnya, Pak Gembul adalah seorang ‘Konsultan Interspesies dan Negosiator Fauna Minor’, alias pengendali hama dengan metode yang, katakanlah, *unik*.
+
+"Ini bukan sekadar hama, Bu Walikota," jelas Pak Gembul dalam rapat darurat di balai kota, sambil memutar-mutar stetoskop mainan di telinganya. "Mereka menari! Ada ritme! Ada… jiwa! Kita tidak bisa sekadar menyemprot mereka dengan racun serangga standar. Itu tidak beradab!"
+
+Walikota Sendang Senggol, Bu Retno Weling, seorang wanita yang ketegasannya hanya bisa ditandingi oleh obsesinya pada benang wol kualitas premium, menatap Pak Gembul dengan tatapan yang bisa membekukan lahar. "Pak Gembul," katanya dengan suara setajam jarum rajut nomor tiga, "Saya tidak peduli apakah mereka menari salsa atau poco-poco. Festival Rajutan Tahunan tinggal tiga minggu lagi! Tiga minggu! Bayangkan apa kata delegasi dari Perhimpunan Pecinta Pola Argyle Internasional jika mereka disambut oleh gerendel berkarat yang melakukan *moonwalk* di atas kue lapis legit kita! Usir mereka! Sekarang!"
+
+Pak Gembul mengangguk khidmat. "Saya mengerti urgensinya, Bu. Tapi kita harus mendekati ini dengan empati. Saya curiga, berdasarkan analisis vibrasi sonik *klik-klak* mereka, mereka sedang mengalami semacam krisis identitas kolektif. Mungkin musik bisa membantu?"
+
+Metode pertama Pak Gembul melibatkan pemutaran lagu-lagu disko klasik tahun 70-an dengan volume maksimal di alun-alun kota. Hasilnya? Kutu Gerendel Berdansa tampak semakin bersemangat, tarian mereka menjadi lebih cepat dan tidak teratur, dan bunyi *klik-klak* mereka kini terdengar seperti tepuk tangan massal yang sangat sumbang. Metode kedua melibatkan pembacaan puisi tentang kesepian gagang pintu, yang hanya membuat beberapa kutu tampak tertidur (atau mungkin pingsan karena bosan, sulit dibedakan).
+
+Sementara Pak Gembul sibuk dengan eksperimen soniknya, kehidupan di Sendang Senggol berjalan seperti biasa, hanya saja dengan latar belakang bunyi *klik-klak* yang konstan. Orang-orang mulai terbiasa. Beberapa bahkan mencoba menyelaraskan langkah kaki mereka dengan ritme para kutu. Sebuah kafe lokal bahkan mulai menjual minuman bernama "Gerendel Goyang Espresso". Manusia memang makhluk yang mudah beradaptasi, atau mungkin hanya mudah menyerah. Saya sendiri mulai curiga kalau semua ini ada hubungannya dengan satu-satunya entitas yang lebih misterius dari Kutu Gerendel itu sendiri: Korporasi Kohesi Karet Gelang Universal.
+
+## Monopoli Teh Susu Pucat yang Meragukan
+
+Korporasi Kohesi Karet Gelang Universal, atau KKKGU sebagaimana dikenal oleh mereka yang malas mengucapkan nama panjangnya (yaitu semua orang), adalah sebuah anomali. Mereka memegang monopoli mutlak atas penjualan Karet Gelang Warna Teh Susu Pucat™ di seluruh distrik. Tidak ada warna lain. Hanya Teh Susu Pucat™. Kegunaan spesifik karet gelang ini masih menjadi misteri. Mereka terlalu rapuh untuk mengikat barang, terlalu pucat untuk dijadikan hiasan, dan rasanya, menurut kabar burung yang belum terverifikasi, seperti debu yang sangat tua.
+
+Namun, entah bagaimana, KKKGU sangat sukses. Setiap rumah tangga di Sendang Senggol memiliki setidaknya satu kotak Karet Gelang Warna Teh Susu Pucat™, meskipun tidak ada yang benar-benar tahu mengapa mereka membelinya. Mungkin karena iklannya yang samar-samar tapi ada di mana-mana, menampilkan pemandangan awan yang tenang dengan suara bisikan lembut berkata, "Kohesi... Universal... Teh Susu Pucat™." Atau mungkin karena tidak ada alternatif lain. Monopoli memang ajaib.
+
+CEO KKKGU, Dr. Pringgodani, adalah sosok yang lebih mirip mitos daripada manusia. Dia tidak pernah muncul di depan publik. Komunikasinya hanya melalui memo-memo singkat yang ditulis di serbet kertas bekas restoran mahal, yang dikirim melalui kurir bersepeda roda satu. Hobinya, menurut memo terakhir yang bocor (dan ditemukan menempel di bagian bawah seekor Kutu Gerendel), adalah mengumpulkan sampel udara dari lokasi-lokasi bersejarah yang tidak penting, seperti "Udara dari Lorong Belakang Toko Roti Tempat Seorang Akuntan Pernah Kehilangan Kaus Kakinya pada Tahun 1983".
+
+Saya, dan beberapa pemikir bebas lainnya di kedai kopi Pak Slamet (yang juga berfungsi sebagai pusat gosip tidak resmi kota), mulai curiga. Mungkinkah Kutu Gerendel ini adalah efek samping dari Karet Gelang Warna Teh Susu Pucat™? Mungkin karet gelang itu mengeluarkan feromon aneh yang menarik gerendel menari? Atau mungkin… mungkin kutu itu *memakan* karet gelangnya? Itu ide yang konyol, tentu saja. Siapa yang mau makan karet gelang rasa debu tua? Tapi di Sendang Senggol, hal konyol seringkali menjadi jawaban yang paling masuk akal.
+
+Pak Gembul, setelah kegagalan musik dan puisi, mencoba pendekatan baru. "Saya akan mencoba bernegosiasi," katanya pada Bu Retno, yang saat itu sedang panik memilih antara pola rajutan 'Domba Melompat' atau 'Kucing Mengejar Benang' untuk taplak meja kehormatan festival. "Saya akan masuk ke pikiran mereka!"
+
+Caranya? Dengan menempelkan corong minyak bekas ke pelipisnya dan bermeditasi di tengah kerumunan Kutu Gerendel yang sedang berpesta *klik-klak* di depan kantor KKKGU. Ya, entah kenapa, konsentrasi terbesar para kutu selalu berada di sekitar gedung KKKGU yang modern dan minimalis, sebuah fakta yang anehnya diabaikan oleh semua orang. Termasuk saya, sampai saat itu. Sibuk sekali menyusun teori konspirasi yang melibatkan alien dan keju basi, rupanya.
+
+## Klik Terakhir dan Kohesi yang Tak Terduga
+
+Meditasi Pak Gembul tidak menghasilkan kontak pikiran, tapi menghasilkan sesuatu yang lain. Karena terlalu fokus 'menyelami kesadaran kolektif gerendel', ia tidak sengaja menyenggol sebuah kotak besar berisi Karet Gelang Warna Teh Susu Pucat™ yang baru saja diantar kurir sepeda roda satu ke lobi KKKGU. Kotak itu jatuh, dan ribuan karet gelang pucat tumpah ruah, menyebar di lantai seperti lautan teh susu yang membosankan.
+
+Dan kemudian, sesuatu yang ajaib terjadi. Atau setidaknya, sangat aneh.
+
+Para Kutu Gerendel Berdansa, yang tadinya asyik dengan *klik-klak* mereka, tiba-tiba berhenti. Hening. Keheningan yang begitu tiba-tiba dan absolut hingga terasa memekakkan telinga setelah berminggu-minggu hidup dengan kebisingan konstan. Lalu, satu per satu, para kutu itu mulai bergerak lagi, tapi tidak menari. Mereka merayap pelan menuju tumpukan karet gelang.
+
+Dan mereka mulai *memakannya*.
+
+Dengan suara *kres-kres* lembut yang nyaris tak terdengar, mereka mengunyah Karet Gelang Warna Teh Susu Pucat™ dengan antusiasme yang biasanya hanya terlihat pada anak kecil yang diberi es krim setelah puasa sebulan. Dalam hitungan menit, semua karet gelang itu lenyap. Dan setelah menghabiskan ‘makanan’ mereka, para Kutu Gerendel Berdansa melakukan satu *klik* terakhir serempak, lalu… hancur menjadi debu halus berwarna karat. Begitu saja. Lenyap.
+
+Semua orang terdiam. Pak Gembul menurunkan corong minyak dari kepalanya. Bu Retno, yang kebetulan lewat untuk memeriksa persiapan karangan bunga rajutan di depan gedung KKKGU, menjatuhkan gulungan benang wol magenta kesayangannya.
+
+Penyebabnya? Solusinya? Selama ini ada di depan mata kita. Kutu Gerendel Berdansa ternyata adalah makhluk simbiosis aneh yang secara biologis *membutuhkan* komponen kimia langka yang hanya ditemukan dalam Karet Gelang Warna Teh Susu Pucat™ untuk menyelesaikan siklus hidup mereka. Kekurangan pasokan (mungkin karena KKKGU sedang mengganti formula atau ada masalah logistik, siapa peduli?) membuat mereka gelisah, menari tak terkendali, dan mengeluarkan bunyi *klik-klak* sebagai tanda stres. Mereka berkumpul di depan KKKGU karena itulah sumber makanan mereka. Monopoli KKKGU secara tidak sengaja telah menciptakan dan kemudian hampir memusnahkan spesies baru yang aneh.
+
+Sendang Senggol kembali tenang. Festival Rajutan Tahunan berjalan sukses, meskipun ada sedikit kontroversi mengenai patung rajutan Kutu Gerendel Berdansa setinggi dua meter yang dibuat oleh kelompok seni avant-garde lokal. Dr. Pringgodani, melalui memo di serbet bekas lainnya, mengumumkan peluncuran produk baru: "Debu Karat Gerendel Kemasan Kolektor™ - Mengenang Sahabat Klik Kita". Dan ya, produk itu laris manis. KKKGU, tentu saja, tidak pernah disalahkan. Mereka bahkan mendapat penghargaan "Inovasi Ekosistem Urban Tak Sengaja" dari majalah bisnis yang belum pernah didengar siapa pun.
+
+Pak Gembul kembali menjual ensiklopedia, sesekali mengklaim bahwa ia masih bisa mendengar bisikan *klik-klak* samar di angin malam. Mungkin itu hanya imajinasinya. Atau mungkin tidak. Di Sendang Senggol, Anda tidak pernah benar-benar tahu. Saya sendiri? Saya menyimpan sekotak Karet Gelang Warna Teh Susu Pucat™ terakhir di brankas. Bukan karena nilainya, tapi sebagai pengingat bahwa hal paling absurd sekalipun bisa terjadi, dan seringkali solusinya tersembunyi di tempat yang paling jelas dan paling membosankan. Seperti karet gelang warna teh susu pucat.
+
+---
+**Illustration:** "An eccentric, slightly overweight man (Pak Gembul) wearing a funnel strapped to his temple, meditating intensely amidst a chaotic swarm of tiny, rusty, dancing door bolts with spindly legs (Kutu Gerendel Berdansa) making clicking sounds. The scene takes place in front of a sleek, modern, minimalist building (KKKGU headquarters). Some bolts are attempting a clumsy waltz, others are twitching erratically. The overall mood is absurdly serious yet comical. Pastel colors with emphasis on pale beige for spilled rubber bands on the ground."

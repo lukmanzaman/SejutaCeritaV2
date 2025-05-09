@@ -1,0 +1,90 @@
+# Kronik Kelopak Statis dan Kegelisahan Analog
+
+Profesor Agastya Foniks bukanlah tipe orang yang Anda ajak bicara soal cuaca, kecuali jika Anda siap mendengar disertasi impromptu selama tiga jam tentang pengaruh tekanan barometrik terhadap pola migrasi spora jamur lendir bioluminesen yang, terus terang saja, mungkin hanya ada dalam imajinasinya dan beberapa jurnal botani obskur yang ia terbitkan sendiri menggunakan mesin stensil tua warisan pamannya yang bekerja di dinas percetakan negara bagian Kalkuta era kolonial. Laboratoriumnya, yang merangkap sebagai ruang tamu, ruang makan, dan kadang-kadang tempat penyimpanan koleksi perangko bertema lumut kerak miliknya, adalah sebuah simfoni kekacauan terorganisir, atau mungkin lebih tepatnya, kekacauan yang sudah menyerah untuk diorganisir. Di tengah tumpukan tabung reaksi berdebu, gunungan buku botani berjilid kulit imitasi yang mengelupas, dan tanaman-tanaman dengan bentuk yang akan membuat Darwin berpikir ulang tentang seluruh konsep evolusi, berdirilah sebuah artefak dari zaman yang berbeda: sebuah televisi hitam putih merek Visimono model 'Aristokrat', yang layarnya cekung seperti mangkuk sup dan badannya terbuat dari plastik berpura-pura kayu yang menyedihkan.
+
+Agastya jarang benar-benar *menonton* Visimono itu. Televisi itu lebih berfungsi sebagai semacam white noise generator, perapian elektronik yang memancarkan kehangatan analog yang menenangkan di tengah eksperimen-eksperimennya yang seringkali berakhir dengan ledakan kecil beraroma kompos atau pertumbuhan jamur tak terduga di langit-langit. Acaranya pun obskur: siaran ulang pertandingan catur antar lansia tahun 1972, dokumenter tentang sejarah peniti, atau acara masak yang hanya menampilkan resep berbahan dasar lobak. Namun, Visimono itu selalu menyala, dengungan rendahnya menjadi bagian dari lanskap sonik laboratorium seperti halnya suara tetesan air dari keran yang bocor atau desahan frustrasi Agastya ketika persilangan terbarunya malah menghasilkan sesuatu yang mirip keset kaki berjamur.
+
+Pencapaian terbarunya, setidaknya menurut standarnya yang agak lentur, adalah *Petunia Staticus Televisia*. Sebuah mahakarya, menurutnya, hasil persilangan rumit antara Petunia ungu varietas 'Grandiflora Borealis' yang terkenal bandel dengan... yah, di sinilah narasinya menjadi sedikit kabur. Dalam jurnalnya, ia menulis tentang "infus medan elektromagnetik residual dari katoda Visimono yang diinduksi secara bio-alchemis melalui medium agar-agar diperkaya ekstrak kunyit dan doa-doa dalam bahasa Sansekerta kuno yang ia temukan di pamflet yoga diskon". Apapun proses persisnya, hasilnya adalah tanaman petunia yang kelopaknya tidak berwarna ungu cerah, melainkan menampilkan pola bintik-bintik hitam putih acak yang terus bergerak, persis seperti layar televisi yang tidak menangkap sinyal. Sebuah keajaiban hortikultura modern, sebuah monumen bagi kejeniusan (atau mungkin kebosanan ekstrem) Agastya Foniks.
+
+"Lihat ini, Bintik!" seru Agastya pada satu-satunya makhluk hidup lain di ruangan itu yang tampaknya bersedia mendengarkan (seekor kumbang badak yang terjebak di toples bekas selai nanas). "Bukankah dia memesona? Seni kinetik botani! Abstrak ekspresionis dalam format flora!" Kumbang badak itu, yang kemudian Agastya beri nama Bintik von Coleoptera sebagai bentuk penghormatan pada ketabahannya, hanya menggerakkan antenanya sedikit, mungkin sedang mempertimbangkan eksistensi atau sekadar mencari jalan keluar.
+
+## Tetangga yang Terlalu Peka Sinyal
+
+Masalah dimulai ketika Bu Parmi Rumpita, tetangga sebelah yang hidupnya tampaknya didedikasikan untuk mengamati aktivitas Agastya melalui celah tirai jendela dapurnya sambil memegang secangkir teh melati dan segudang teori konspirasi, mulai memperhatikan fenomena baru di taman depan rumah Agastya (yang lebih mirip hutan mini tak terurus).
+
+"Pak Agastya," sapa Bu Parmi suatu sore, suaranya melengking menembus pagar tanaman bugenvil yang meranggas. Ia memegang payung meskipun matahari bersinar terik, sebuah kebiasaan yang menurut Agastya mungkin berhubungan dengan keyakinan Bu Parmi bahwa sinar matahari bisa digunakan pemerintah untuk membaca pikiran. "Tanaman baru Bapak itu... agak aneh ya?"
+
+Agastya, yang sedang mencoba menyuapi *Petunia Staticus Televisia* dengan larutan pupuk eksperimental berwarna biru kehijauan yang berbau seperti kaus kaki basah dan ambisi yang gagal, mendongak. "Aneh? Bu Parmi, ini adalah puncak evolusi hortikultura! Ini adalah..."
+
+"Iya, iya, puncak," potong Bu Parmi, melambaikan tangannya dengan tidak sabar. "Tapi kok kelopaknya kayak TV rusak? Kemarin saya lihat seperti ada... wajah! Iya, wajah! Mirip almarhum suami Tante Tini tukang kredit panci, yang katanya arwahnya gentayangan karena belum lunas cicilan terakhir."
+
+Agastya menghela napas. Berdebat dengan Bu Parmi adalah latihan kesia-siaan yang sebanding dengan mencoba mengajari seekor bekicot bermain catur. "Itu hanya pola acak, Bu. Namanya juga *Staticus Televisia*. Statis. Seperti... televisi statis." Ia mencoba menjelaskan dengan analogi sederhana, berharap bisa menembus lapisan tebal teori konspirasi Bu Parmi.
+
+"Justru itu!" seru Bu Parmi, matanya berbinar penuh keyakinan paranoid. "Statis itu kan gelombang! Gelombang dari mana? Jangan-jangan dari satelit mata-mata? Atau... dari alam baka? Saya baca di majalah 'Misteri & Resep Opor Ayam', katanya arwah bisa berkomunikasi lewat gelombang statis!"
+
+Agastya memutuskan percakapan ini sudah mencapai tingkat absurditas yang bahkan melampaui standar laboratoriumnya. "Bu Parmi," katanya dengan nada lelah, "tanaman ini hanya produk sampingan dari pemuliaan selektif dan sedikit... medan elektromagnetik liar. Tidak ada arwah, tidak ada satelit mata-mata. Mungkin hanya interferensi dari pemancar radio lokal yang sedang menyiarkan lagu-lagu keroncong lawas."
+
+"Tapi kemarin malam," bisik Bu Parmi, mendekatkan wajahnya ke pagar, aroma melati bercampur dengan bau kapur barus, "saya lihat di salah satu kelopaknya... ada gambar buram, hitam putih. Kayak adegan di sinetron 'Intrik Janda Kembang Desa' episode 37, waktu Mas Bambang ketahuan selingkuh sama Mbak Kunti!"
+
+Agastya mengernyit. Ia memang memperhatikan bahwa kadang-kadang pola statis di kelopak *Petunia Staticus* tampak sedikit kurang acak, seolah membentuk gambar-gambar samar sesaat sebelum kembali menjadi bintik-bintik tak berarti. Tapi ia menganggapnya sebagai fenomena pareidolia, kecenderungan otak manusia untuk melihat pola yang familiar dalam data acak. Seperti melihat bentuk kelinci di awan, atau wajah Elvis di roti panggang. Tentu saja bukan adegan perselingkuhan dari sinetron murahan tahun 80-an.
+
+"Mungkin Ibu perlu mengurangi konsumsi acara misteri," saran Agastya sehalus mungkin, sambil buru-buru kembali ke laboratoriumnya, meninggalkan Bu Parmi yang masih bergumam tentang gelombang gaib dan cicilan panci almarhum suami Tante Tini.
+
+## Dengungan yang Semakin Aneh
+
+Di dalam laboratorium, Visimono tua terus berdengung. Namun, Agastya mulai merasa ada yang berbeda. Biasanya, suara statisnya konstan, monoton. Belakangan ini, suara itu seolah memiliki ritme, kadang meninggi, kadang merendah, hampir seperti bisikan yang tak bisa ditangkap. Dan acara-acaranya... oh, acara-acaranya menjadi semakin aneh. Bukan lagi sekadar membosankan, tapi benar-benar surealis.
+
+Suatu pagi, ia mendapati Visimono menayangkan "Senam Pagi Bersama Kucing Sphynx". Seekor kucing tanpa bulu dengan ekspresi bosan yang mendalam melakukan gerakan-gerakan peregangan lambat diiringi musik gamelan Bali yang dimainkan dengan tempo sangat lambat. Keesokan harinya, ada "Dialog Interaktif Kepala Suku Pedalaman Papua dengan Penjual Onderdil Bekas", di mana seorang pria berhias bulu kasuari tampak berdebat sengit (dalam bahasa yang tidak Agastya kenali) dengan seorang pria berminyak tentang harga busi bekas, semua dalam format hitam putih yang suram.
+
+Agastya mencoba mengganti saluran, tapi remot universal yang ia gunakan (remot asli Visimono telah hilang entah ke mana bertahun-tahun lalu, mungkin tertelan oleh salah satu tanaman karnivora eksperimentalnya atau terurai di tumpukan kompos di belakang rumah) tampaknya semakin tidak responsif. Ia harus menekan tombol berkali-kali, kadang dengan sudut tertentu, sambil menggumamkan mantra-mantra teknis yang ia kutip dari buku manual mesin fotokopi tua.
+
+"Mungkin baterainya habis," gumam Agastya pada Bintik von Coleoptera, yang kini sedang asyik mencoba memanjat dinding toplesnya. "Atau mungkin... mungkin ada hubungannya dengan pupuk ini?"
+
+Ia menatap curiga pada kantong pupuk bertuliskan "Chrono-Grow: Percepat Pertumbuhan, Percepat Waktu!" yang ia pesan dari katalog obskur bernama "Kebutuhan Berkebun Eksentrik & Perangkat Kiamat Skala Kecil". Deskripsinya menjanjikan "pertumbuhan eksponensial dengan sedikit efek samping temporal yang dapat diabaikan". Agastya, dalam semangat penemuan ilmiah (dan sedikit keputusasaan setelah serangkaian kegagalan persilangan), mengabaikan bagian "efek samping temporal" dan memesan sekarung besar. Pupuk itulah yang ia gunakan pada *Petunia Staticus Televisia*.
+
+Di saat yang sama, Petunia itu sendiri mulai menunjukkan perilaku yang semakin ganjil. Pola statisnya kini lebih sering membentuk gambar-gambar buram. Bukan hanya wajah atau adegan sinetron seperti yang diklaim Bu Parmi, tapi potongan-potongan gambar yang lebih aneh: siluet gedung-gedung tinggi yang tidak ia kenali, mobil-mobil dengan desain kuno melaju di jalanan basah, sosok-sosok berpakaian jas hujan dan topi fedora bergerak dalam bayang-bayang. Semuanya hitam putih, berkedip-kedip, seperti cuplikan film noir yang hilang atau dokumenter Perang Dingin yang terlupakan.
+
+Dan yang paling meresahkan Agastya – sesuatu yang ia coba keras untuk abaikan – adalah ketika ia menyadari bahwa kadang-kadang, gambar di kelopak Petunia muncul *sebelum* gambar serupa (meskipun lebih jelas) muncul di layar Visimono beberapa detik kemudian. Seolah-olah tanaman itu... melihat masa depan? Atau setidaknya, masa depan siaran televisi yang sangat membosankan.
+
+"Ini tidak mungkin," gumam Agastya pada dirinya sendiri, mondar-mandir di laboratoriumnya, nyaris menginjak Bintik yang entah bagaimana berhasil kabur dari toplesnya dan sedang menjelajahi lanskap karpet berdebu. "Tanaman tidak bisa memprediksi siaran televisi. Itu melanggar... setidaknya selusin hukum fisika dan biologi. Mungkin aku hanya kurang tidur. Atau terlalu banyak menghirup uap Chrono-Grow." Ia memutuskan untuk membuat kopi ekstra kental dalam gelas kimia favoritnya.
+
+## Malam Kalibrasi dan Badai Kosmik Lokal
+
+Malam itu, badai datang. Bukan badai biasa dengan hujan dan guntur yang sopan, tapi badai yang terasa... personal. Angin melolong seperti serigala yang baru saja kehilangan kunci mobilnya, petir menyambar dengan frekuensi yang mengkhawatirkan, dan hujan turun begitu deras seolah langit memutuskan untuk mencurahkan seluruh kesedihan eksistensialnya dalam satu malam.
+
+Di dalam laboratorium, suasana menjadi tegang. Lampu berkedip-kedip. Suara statis dari Visimono meningkat menjadi raungan yang memekakkan telinga. Dan kemudian, terjadi sesuatu yang luar biasa.
+
+Layar Visimono yang biasanya redup tiba-tiba menyala terang benderang, begitu pula kelopak-kelopak setiap *Petunia Staticus Televisia* di ruangan itu. Mereka semua menampilkan gambar yang sama, sinkron sempurna: wajah seorang pria paruh baya yang kaku, dengan kumis lebat terpangkas rapi, kacamata berbingkai tebal yang bertengger di hidungnya, dan ekspresi wajah yang menyiratkan kebosanan kosmik. Ia mengenakan setelan jas abu-abu yang sedikit kusut dan dasi kupu-kupu. Latar belakangnya tampak seperti kantor birokrasi yang tidak berubah sejak tahun 1950-an.
+
+"Perhatian," kata pria itu dengan suara monoton yang datar, memotong raungan statis. "Terdeteksi anomali temporal lokal di sektor Anda. Penyebab: interferensi sinyal tidak sah dari perangkat penyiaran non-standar yang beroperasi di luar parameter operasional yang disetujui oleh Sub-Komite Pengawasan Frekuensi Realitas Temporal Wilayah 7G-Sigma."
+
+Agastya membeku, gelas kimia berisi kopi setengah diminum tergantung di tangannya. Di jendela, ia melihat siluet Bu Parmi, wajahnya menempel di kaca, matanya terbelalak ngeri (atau mungkin gembira karena teorinya terbukti benar).
+
+Pria di layar melanjutkan, tanpa sedikit pun emosi. "Interferensi ini, yang diperkuat oleh resonansi bio-elektromagnetik tak terduga dari flora lokal yang telah dimodifikasi secara temporal—spesies teridentifikasi sebagai *Petunia Staticus Televisia*, klasifikasi: anomali hortikultura kelas III—telah menyebabkan fluktuasi minor dalam matriks kroniton setempat."
+
+Agastya menelan ludah. Flora lokal yang dimodifikasi secara temporal? Anomali hortikultura kelas III? Jadi, Chrono-Grow itu...
+
+"Sesuai dengan prosedur standar operasi pasal 1138, sub-bagian K, paragraf 4b," lanjut si pria berkumis, tampaknya sedang membaca dari sebuah buku panduan yang sangat membosankan, "kami akan melakukan kalibrasi ulang parameter realitas temporal lokal untuk menstabilkan aliran waktu dan mencegah paradoks kausal minor atau, dalam kasus ekstrem, pembentukan spontan varian sejarah alternatif yang melibatkan dinosaurus mengenakan topi bowler."
+
+Agastya bertukar pandang dengan Bu Parmi di jendela. Keduanya tampak sama-sama bingung dan sedikit ketakutan. Dinosaurus bertopi bowler?
+
+"Proses kalibrasi akan dimulai sekarang," kata pria itu. "Mohon tetap tenang dan hindari melakukan perjalanan waktu spontan atau berinteraksi dengan versi masa lalu atau masa depan diri Anda sendiri selama dua hingga tiga menit ke depan. Ketidaknyamanan ringan seperti deja vu, vertigo sementara, atau keinginan mendadak untuk makan acar bawang mungkin terjadi. Terima kasih atas kerja sama Anda. Biro Pengawasan Kontinuitas Waktu: Menjaga Kemarin Tetap Kemarin, Sejak Entah Kapan."
+
+Layar kembali menampilkan pola statis yang normal. Visimono kembali menayangkan acara lamanya – kali ini, tutorial merajut syal menggunakan benang dari jaring laba-laba. Suara statis kembali menjadi dengungan rendah yang familiar. Kelopak *Petunia Staticus* kembali menampilkan bintik-bintik hitam putih acak, tanpa gambar buram atau wajah kaku.
+
+Agastya perlahan menurunkan gelas kimianya. Ia melirik ke sudut ruangan, ke pot salah satu Petunia terbesar. Di antara tanah dan akar yang kusut, ia melihat sesuatu yang berkilauan samar: sebuah benda plastik persegi panjang berwarna krem dengan tombol-tombol yang sudah pudar. Remot asli Visimono. Entah bagaimana, benda itu pasti jatuh ke sana bertahun-tahun lalu dan terkubur, menyatu dengan sistem perakaran tanaman saat tumbuh, diperkuat oleh Chrono-Grow. Remot itu, pupuk itu, dan TV tua itu... kombinasi yang secara tidak sengaja menciptakan antena temporal.
+
+## Gema Statis dan Keraguan yang Berkembang
+
+Badai mereda secepat datangnya. Bu Parmi sudah menghilang dari jendela, mungkin sedang menulis surat kaleng ke lembaga antariksa atau sekadar membuat teh melati lagi untuk menenangkan sarafnya. Agastya sendirian lagi di laboratoriumnya, ditemani dengungan Visimono dan kesunyian yang terasa sedikit berbeda dari sebelumnya.
+
+Dalam narasinya nanti—yang ia tulis dengan hati-hati di jurnalnya, menghilangkan detail-detail paling aneh dan menggantinya dengan istilah-istilah seperti "halusinasi akibat tekanan atmosfer rendah" dan "reaksi tak terduga senyawa pupuk"—ia akan meyakinkan dirinya sendiri bahwa semua itu hanyalah produk dari imajinasinya yang terlalu aktif, diperparah oleh badai dan mungkin sedikit jamur halusinogenik yang tumbuh di sudut langit-langit. Ia adalah seorang ilmuwan, bukan tokoh dalam cerita fiksi ilmiah murahan.
+
+Namun, ada keraguan yang menetap. Ia tidak membuang *Petunia Staticus Televisia* itu. Ia memindahkan pot yang berisi remot terkubur ke sudut yang lebih tersembunyi, memberinya sedikit tambahan Chrono-Grow (hanya untuk tujuan observasi, tentu saja). Kadang-kadang, ketika ia melirik ke arah tanaman itu, ia bersumpah melihat kelopaknya berkedip sedikit lebih cepat dari yang lain, seolah mencoba mengirimkan pesan dalam kode Morse statis.
+
+Ia juga menemukan katalog "Kebutuhan Berkebun Eksentrik & Perangkat Kiamat Skala Kecil" terselip di antara tumpukan jurnal lamanya. Ia mulai bertanya-tanya, apa lagi yang mereka jual selain pupuk temporal? Mungkin alat pembuat lubang hitam mini? Atau benih pohon yang bisa menghasilkan Wi-Fi gratis? Kemungkinannya, seperti halnya alam semesta (atau setidaknya siaran di Visimono), tampak tak terbatas dan sangat, sangat aneh.
+
+Dan terkadang, di malam hari, ketika laboratorium gelap dan sunyi kecuali dengungan lembut dari televisi tua itu, Agastya Foniks merasa seperti sedang diawasi. Bukan oleh Bu Parmi, bukan oleh pemerintah, tapi oleh sesuatu yang lebih tua, lebih birokratis, dan mungkin sedikit bosan. Sesuatu yang mungkin mengawasi dari balik layar statis, memastikan bahwa realitas berjalan sesuai jadwal, dan bahwa tidak ada lagi tanaman hias yang mencoba menyiarkan ulang Perang Dingin atau, lebih buruk lagi, episode terbaru sinetron murahan. Ia mulai curiga bahwa sainsnya mungkin telah menyentuh sesuatu yang jauh lebih besar dan jauh lebih membosankan daripada yang pernah ia bayangkan. Dan entah kenapa, pot Petunia di sudut itu sekarang terasa sedikit menghakimi.
+
+---
+**Illustration:** "An eccentric, slightly panicked middle-aged botanist with messy hair (Agastya) and a nosy, wide-eyed neighbor woman (Bu Parmi) peering through the window, standing in a cluttered laboratory filled with bizarre plants. They are illuminated by the bright, static-filled glow from an old, clunky black-and-white TV (Visimono) and several potted Petunia flowers whose petals also function as staticky black-and-white screens. All screens simultaneously display the stern, mustachioed face of a bureaucratic-looking man in thick glasses from the 1950s. Outside the window, a dramatic thunderstorm rages. Style: whimsical, slightly retro sci-fi, humorous."

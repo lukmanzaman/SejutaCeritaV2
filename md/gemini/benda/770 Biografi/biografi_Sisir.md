@@ -1,0 +1,70 @@
+# Riwayat Agung Gerigi Plastik Nomor Tujuh
+
+Ini bukanlah sekadar kisah tentang seonggok plastik bergerigi. Oh, bukan. Ini adalah epik mini, sebuah saga domestik yang melibatkan debu, helai rambut yang membangkang, dan seorang akademisi yang ingatannya sefleksibel ubur-ubur yang sedang bersantai. Ini adalah biografi, jika Anda mau, dari sebuah artefak peradaban yang sering terabaikan: sebuah sisir. Bukan sembarang sisir, melainkan Gerigi Emas Ketujuh, meskipun warnanya lebih ke arah krem pudar dan tak pernah sekalipun menyentuh emas sungguhan.
+
+## Kelahiran di Kuali Kebisingan
+
+Di sebuah pabrik yang terletak di distrik industri kota Flibbertigibbet Springs—sebuah tempat yang terkenal karena lebih banyak memproduksi kaus kaki belang sebelah dibandingkan gabungan seluruh pabrik kaus kaki di planet ini—Gerigi Emas Ketujuh pertama kali melihat (jika plastik bisa melihat, yang tentu saja tidak bisa, tapi mari kita berimajinasi sedikit demi kepentingan narasi) pendar lampu neon pabrik. Ia lahir dari butiran polipropilena yang dilelehkan dalam sebuah mesin bernama "Pembentuk Agung 3000", sebuah perangkat yang mengeluarkan suara mirip sekawanan bebek yang sedang berdebat tentang filsafat sambil mengunyah kerikil.
+
+Proses pembuatannya tidaklah glamor. Tidak ada paduan suara malaikat plastik atau upacara pemotongan pita polimer. Hanya ada panas, tekanan, dan cetakan logam yang dingin dan impersonal. Namun, bagi narator kisah ini (yang mungkin atau mungkin tidak seekor lalat rumah tangga dengan imajinasi berlebihan yang kebetulan sering bertengger di dekat jendela pabrik), momen itu penuh dengan potensi kosmik yang terpendam. Di antara ribuan sisir identik lainnya, Gerigi Emas Ketujuh memiliki satu ciri khas: sebuah goresan samar di dekat pangkal gigi ketiganya dari kiri. Goresan ini, yang disebabkan oleh sedikit ketidaksempurnaan pada cetakan yang kemudian diperbaiki oleh teknisi bernama Kevin (yang hari itu sedang sedikit melamun tentang pai apel), akan menjadi detail yang, dalam skema besar kehidupan sisir ini, ternyata... yah, tetap menjadi goresan samar. Tapi mari kita pura-pura itu penting.
+
+Setelah pendinginan dan pemisahan kasar dari sisa-sisa plastik (sebuah proses yang bisa dianggap sebagai "pemotongan tali pusar" versi industri), Gerigi Emas Ketujuh dilempar ke dalam sebuah bin besar bersama ratusan saudaranya. Di sana, dalam kegelapan komunal yang beraroma plastik baru, ia menunggu takdirnya, yang menurut standar sisir, kemungkinan besar melibatkan rambut dan sesekali pertemuan tak sengaja dengan dasar laci meja rias.
+
+## Etalase Harapan dan Pemilik yang Pelupa
+
+Takdir membawa Gerigi Emas Ketujuh, bersama sekumpulan sisir lainnya, ke sebuah toko serba ada bernama "Kebutuhan Sehari-hari dan Keanehan Sporadis McGuffin". Toko ini menjual segala sesuatu mulai dari pasta gigi rasa brokoli hingga perangkap tikus yang dioperasikan dengan tenaga surya (yang hanya berfungsi efektif selama gerhana matahari total, membuatnya agak tidak praktis).
+
+Gerigi dipajang di rak paling atas, diapit oleh jepit rambut berbentuk flamingo dan sisir saku lipat yang tampaknya memiliki harga diri berlebih. Dari posisi strategisnya, ia menyaksikan hiruk-pikuk kehidupan toko: pelanggan yang tawar-menawar harga sebungkus permen karet, manajer toko yang terus-menerus kehilangan kacamatanya (yang seringkali bertengger di atas kepalanya), dan debu yang menari malas di bawah sinar matahari yang menerobos jendela.
+
+Hari-hari berlalu menjadi minggu, minggu menjadi bulan. Beberapa saudara sisirnya laku terjual, dibawa pergi untuk memulai kehidupan baru mereka merapikan berbagai jenis rambut. Gerigi mulai bertanya-tanya (dalam cara sebuah sisir plastik bertanya-tanya, yang mungkin lebih mirip getaran statis daripada pemikiran koheren) apakah ia ditakdirkan untuk menghabiskan sisa hari-harinya sebagai pajangan toko yang mengumpulkan debu.
+
+Lalu, pada suatu Selasa sore yang gerimis dan tidak ada istimewanya, pintu toko berdenting dan masuklah Profesor Alistair Quibble. Profesor Quibble adalah seorang pria paruh baya dengan rambut yang tampaknya memiliki kehidupan sendiri—sebagian mencuat ke atas, sebagian ke samping, dan sebagian lagi tampak menyerah sepenuhnya dan hanya menggantung lemas. Ia adalah seorang akademisi terkemuka di Universitas Lokal Flibbertigibbet, spesialisasinya adalah "Dampak Psikologis Pola Garis pada Kaus Kaki Terhadap Persepsi Waktu". Ia juga terkenal pelupa. Ia bisa lupa di mana ia memarkir sepedanya (padahal ia berjalan kaki), lupa nama mahasiswanya sendiri (ia sering memanggil mereka semua "Anu"), dan yang paling relevan dengan kisah kita, ia terus-menerus kehilangan sisirnya.
+
+Profesor Quibble mendekati rak perlengkapan rambut dengan tatapan bingung, seolah-olah mencoba mengingat mengapa ia berada di sana. Matanya menyapu deretan sisir, jepit, dan ikat rambut. Kemudian, matanya tertuju pada Gerigi Emas Ketujuh. Mungkin karena posisinya yang paling atas, atau mungkin karena pantulan cahaya lampu neon pada permukaannya yang krem pudar, atau mungkin hanya karena itu yang pertama kali ia lihat.
+
+"Ah, ini dia!" gumam Profesor Quibble, meskipun ia sama sekali tidak tahu apa yang dicarinya beberapa detik sebelumnya. Ia mengambil Gerigi Emas Ketujuh, memeriksanya sebentar (tanpa memperhatikan goresan samar yang kelak akan kita anggap penting), dan membawanya ke kasir. Transaksi selesai, dan Gerigi Emas Ketujuh memulai babak baru dalam hidupnya: menjadi milik Profesor Alistair Quibble.
+
+## Kehidupan di Garis Depan Kekacauan Rambut
+
+Rumah Profesor Quibble adalah tempat yang... menarik. Tumpukan buku bersaing memperebutkan ruang dengan tumpukan kertas penelitian yang belum selesai, cangkir teh setengah kosong yang membentuk ekosistem mikro mereka sendiri, dan berbagai artefak aneh yang berkaitan dengan penelitian kaus kakinya. Bagi Gerigi Emas Ketujuh, ini adalah dunia baru yang penuh petualangan dan bahaya laten.
+
+Tugas utamanya, tentu saja, adalah mencoba menertibkan rambut Profesor Quibble yang anarkis. Ini adalah pekerjaan yang sia-sia. Setiap pagi, Profesor akan mengambil Gerigi, menyisir rambutnya beberapa kali dengan gerakan setengah hati, dan dalam hitungan menit, rambutnya akan kembali ke kondisi pemberontakan alaminya. Gerigi, dalam keterbatasannya, mungkin merasakan semacam frustrasi profesional. Gigi-giginya akan meluncur melalui helai-helai rambut yang kusut, mencoba menciptakan keteraturan, hanya untuk menyaksikan usahanya digagalkan oleh gravitasi, kelembaban udara, atau sekadar keengganan rambut Profesor untuk bekerja sama.
+
+Namun, kehidupan Gerigi tidak hanya berkutat pada rambut. Ia seringkali mendapati dirinya berada di tempat-tempat yang tidak terduga. Terjatuh di antara bantal sofa, terselip di dalam buku tentang sejarah kancing, atau bahkan nyaris berakhir di tempat sampah setelah Profesor Quibble salah mengira ia sebagai sampah pembungkus permen. Ada satu insiden mengerikan ketika ia terjatuh ke dalam mangkuk sereal Profesor, untungnya sereal itu kering dan belum dituangi susu. Ia juga pernah memiliki pertemuan singkat namun menegangkan dengan Lord Fluffington III, hamster peliharaan Profesor yang memiliki ketertarikan aneh pada benda-benda plastik dan bertanggung jawab atas goresan samar yang kini sedikit lebih jelas di gigi ketiga Gerigi. Hamster itu menggigitnya sebentar sebelum memutuskan bahwa rasanya tidak seenak biji bunga matahari.
+
+Gerigi juga sering dibawa bepergian. Ia terselip di saku jas Profesor saat menghadiri rapat fakultas (di mana ia "mendengar" perdebatan sengit tentang penggunaan koma Oxford dalam memo internal), atau diletakkan di dasbor mobil Profesor (sebuah mobil tua yang berderit dan mengeluarkan suara seperti sedang mengeluhkan masa mudanya yang hilang).
+
+## Puncak Karir: Konferensi Simetri Kaus Kaki
+
+Momen paling gemilang dalam karir Gerigi Emas Ketujuh (setidaknya menurut narator yang bias ini) terjadi saat Konferensi Internasional Tahunan tentang Studi Kaus Kaki Lanjutan (KITSKL) yang ke-42. Profesor Quibble adalah salah satu pembicara utama, dijadwalkan untuk mempresentasikan makalah terobosannya: "Pengaruh Paradoks Kaus Kaki Hilang pada Stabilitas Emosional Mesin Cuci".
+
+Konferensi diadakan di Grand Hotel Excelsior Megalopolis, sebuah bangunan megah dengan karpet tebal yang sepertinya bisa menelan benda-benda kecil dan tidak pernah mengembalikannya. Profesor Quibble, dalam kegugupannya yang biasa, memastikan Gerigi Emas Ketujuh terselip aman di saku dalam jasnya. Ia merasa sisir itu membawa semacam keberuntungan, atau setidaknya, pengalih perhatian dari fakta bahwa salah satu kaus kakinya berwarna biru tua sementara yang lain hitam pekat.
+
+Presentasi Profesor Quibble berjalan... yah, seperti presentasi Profesor Quibble pada umumnya. Penuh dengan grafik yang membingungkan, *tangents* tentang pola migrasi burung camar, dan kesimpulan yang tampaknya tidak berhubungan dengan premis awalnya. Namun, para peserta (yang semuanya adalah ahli kaus kaki yang sama eksentriknya) tampak terpesona, atau setidaknya sangat sopan.
+
+Saat sesi tanya jawab, terjadi sebuah insiden. Dr. Penelope Pincushion, rival akademis Profesor Quibble (spesialisasinya adalah "Analisis Serat Lintas Generasi pada Kaus Kaki Era Victoria"), mengajukan pertanyaan yang sangat tajam dan rumit tentang metodologi pengumpulan data Profesor Quibble terkait emosi mesin cuci. Profesor Quibble tergagap. Ruangan menjadi senyap. Keringat mulai membasahi dahi Profesor.
+
+Dalam kepanikannya, Profesor Quibble merogoh saku jasnya, entah mencari apa. Tangannya menyentuh Gerigi Emas Ketujuh. Tanpa berpikir, ia menariknya keluar. Sinar dari lampu sorot panggung kebetulan mengenai permukaan krem pudar sisir itu. Dan di sinilah keajaiban (atau kebetulan yang sangat aneh) terjadi.
+
+Pantulan cahaya dari sisir itu, secara murni kebetulan, mengenai sebuah proyektor tua di sudut ruangan yang sebelumnya tidak berfungsi. Proyektor itu tiba-tiba hidup, menampilkan slide acak dari presentasi lain yang tertinggal di dalamnya. Slide itu menunjukkan diagram kompleks tentang... pola anyaman keranjang suku pedalaman Amazon.
+
+Namun, bagi para ahli kaus kaki yang imajinatif di ruangan itu, diagram tersebut tampak luar biasa mirip dengan struktur mikroskopis serat katun Mesir kuno yang sangat langka, sebuah topik yang kebetulan menjadi obsesi Dr. Pincushion. Ia terkesiap. "Astaga, Quibble!" serunya. "Diagram itu... itu menjawab pertanyaan tentang variasi tegangan serat yang selama ini menghantui saya! Bagaimana Anda menemukannya?"
+
+Profesor Quibble, sama bingungnya dengan orang lain, hanya bisa menatap sisir di tangannya. Ia melihat goresan samar yang ditinggalkan Lord Fluffington III. "Ah," katanya, mencoba terdengar bijaksana. "Ini... ini adalah hasil dari meditasi mendalam pada asimetri fundamental alam semesta... yang tercermin bahkan dalam artefak paling sederhana sekalipun." Ia mengangkat sisir itu sedikit. "Seperti... seperti goresan kecil pada gigi ketiga sisir ini."
+
+Entah bagaimana, penjelasan yang sama sekali tidak masuk akal ini diterima. Dr. Pincushion terdiam, terkesan oleh "kedalaman filosofis" Profesor Quibble. Para peserta lain bergumam setuju. Momen krisis telah berlalu, berkat pantulan cahaya acak dari sebuah sisir plastik dan interpretasi yang sangat kreatif terhadap sebuah goresan hamster. Gerigi Emas Ketujuh, tanpa disadarinya, telah menyelamatkan hari itu. Atau setidaknya, menyelamatkan Profesor Quibble dari rasa malu akademis. Goresan kecil itu, yang selama ini tampak tidak penting, tiba-tiba menjadi fokus perhatian, sebuah "bukti" dari kejeniusan yang tidak disengaja.
+
+## Senja Kehidupan Plastik
+
+Setelah "kemenangan" di konferensi, kehidupan Gerigi Emas Ketujuh kembali normal. Ia terus bertugas merapikan rambut Profesor Quibble yang keras kepala, terus mengalami petualangan kecil di sekitar rumah, dan terus mengumpulkan sedikit lebih banyak goresan dan tanda aus. Goresan dari Lord Fluffington III tetap menjadi yang paling menonjol, sebuah pengingat diam akan momen singkatnya di bawah sorotan akademis.
+
+Biografi sebuah sisir tidak bisa berakhir dengan ledakan kembang api atau parade kemenangan. Nasib akhir Gerigi Emas Ketujuh, sejujurnya, agak antiklimaks, meskipun narator ini ingin sekali menggambarkannya sebagai pengorbanan heroik atau pensiun yang terhormat.
+
+Pada suatu Kamis pagi yang biasa, saat Profesor Quibble sedang terburu-buru mencari kunci mobilnya (yang ternyata ada di dalam kulkas di sebelah sekotak susu kedelai), ia tanpa sengaja menyenggol Gerigi Emas Ketujuh dari meja kerjanya. Sisir itu jatuh tanpa suara ke karpet tebal di bawahnya. Profesor Quibble, dalam keasyikannya mencari kunci, tidak menyadarinya.
+
+Dan di sanalah Gerigi Emas Ketujuh tetap berada. Tersembunyi di bawah lapisan debu dan serat karpet, diabaikan dan terlupakan. Ia tidak hilang dalam pertempuran epik melawan kutu rambut raksasa atau dicuri oleh kolektor sisir antik yang jahat. Ia hanya... terselip. Mungkin suatu hari nanti, saat pembersihan besar-besaran (sebuah peristiwa yang sangat langka di rumah Profesor Quibble), ia akan ditemukan kembali. Atau mungkin ia akan tetap di sana, menjadi fosil plastik masa depan, saksi bisu era kekacauan rambut dan konferensi kaus kaki yang aneh.
+
+Hidupnya mungkin tampak sepele bagi sebagian besar alam semesta. Tapi dalam dunianya sendiri, dunia helai rambut, debu, dan pantulan cahaya yang tak terduga, Gerigi Emas Ketujuh telah menjalani kehidupan yang penuh. Ia telah dilahirkan, ia telah melayani, ia telah (secara tidak sengaja) mencapai kejayaan sesaat, dan ia kini beristirahat. Sebuah biografi yang cukup mengesankan untuk seonggok plastik bergerigi berwarna krem pudar.
+
+---
+**Illustration:** "A slightly worn, beige plastic comb with a noticeable small scratch on its third tooth from the left, lying half-hidden under dust bunnies on a thick, patterned carpet beneath a messy wooden desk piled high with books and strange sock-related paraphernalia. Soft, ambient light. Style should be whimsical and slightly absurd."

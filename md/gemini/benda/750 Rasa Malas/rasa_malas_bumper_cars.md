@@ -1,0 +1,82 @@
+# Lomba Berhenti di Letargia
+
+Di sudut alam semesta yang sering diabaikan oleh para pembuat peta yang lebih bersemangat, terdapat sebuah metropolis lembut bernama Letargia-di-Roda. Letargia bukanlah kota yang dibangun di atas ambisi atau kecepatan; ia dibangun di atas fondasi kenyamanan empuk dan keyakinan mendalam bahwa gerakan adalah sesuatu yang sebaiknya diserahkan kepada planet-planet dan sistem pencernaan. Moda transportasi utama, satu-satunya, adalah bumper car yang telah dimodifikasi secara besar-besaran. Namun, kata "bumper" sebenarnya agak keliru. Di Letargia, menabrak sesuatu, bahkan secara tidak sengaja, dianggap sebagai tindakan agresi mikro yang tidak perlu dan, yang lebih penting, membutuhkan terlalu banyak usaha untuk memperbaikinya. Mobil-mobil ini lebih mirip sofa bermotor yang sangat lambat, dilengkapi dengan sistem anti-tabrakan berbasis kesopanan kuantum dan lapisan eksterior yang terasa seperti marshmallow basi.
+
+## Kehidupan Melambat Hingga Hampir Berhenti
+
+Penduduk Letargia, yang dikenal sebagai Kaum Lesu, menjalani hidup dengan kecepatan glasial. Rapat dewan kota bisa berlangsung selama berminggu-minggu, sebagian besar dihabiskan untuk memutuskan siapa yang akan cukup berenergi untuk membacakan notulen rapat sebelumnya. Antrean di kedai kopi lokal, "Kafein? Tidak, Terima Kasih," sering kali begitu panjang dan statis sehingga beberapa pelanggan diketahui telah berakar. Bumper car mereka, yang disebut 'Pelancong Pribadi', jarang melebihi kecepatan berjalan kaki santai orang yang baru saja makan siang tiga porsi besar. Kemacetan lalu lintas adalah pemandangan umum, bukan karena volume kendaraan, tetapi karena kecenderungan kolektif pengemudi untuk berhenti di tengah jalan untuk tidur siang singkat atau merenungkan makna keberadaan awan tertentu.
+
+Di puncak hierarki sosial yang hampir horisontal ini duduklah Glembo Lembek. Glembo bukanlah raja atau presiden; gelar seperti itu menyiratkan tingkat tanggung jawab yang membuatnya menguap hanya dengan memikirkannya. Glembo adalah Juara Bertahan Kejuaraan Kemalasan Bumper Car tahunan, sebuah acara yang dianggap sebagai puncak peradaban Letargian. Menjadi juara berarti Anda adalah perwujudan ideal kota: individu yang mampu melakukan paling sedikit dalam periode waktu terlama, idealnya saat berada di dalam Pelancong Pribadi. Glembo telah memenangkan gelar tersebut selama lima tahun berturut-turut, sebagian besar karena ia sering lupa bahwa kompetisi sedang berlangsung dan secara tidak sengaja tetap diam sempurna di zona penilaian.
+
+Tahun ini, bagaimanapun, desas-desus (yang disampaikan dengan sangat lambat, tentu saja) mulai beredar. Seorang pendatang baru yang ambisius, Zipo Gesit, telah muncul. Nama "Gesit" adalah sebuah ironi yang disengaja atau kesalahpahaman administratif yang monumental; Zipo menampilkan kemalasan yang begitu mencolok, begitu dipelajari, sehingga beberapa orang mulai curiga. Dia terlalu pandai dalam tidak melakukan apa-apa. Kemalasan Glembo bersifat alami, seperti lumut yang tumbuh di batu. Kemalasan Zipo terasa... dipentaskan.
+
+## Persiapan Menuju Ketiadaan Aksi
+
+Persiapan Glembo untuk kejuaraan tahun ini sama seperti tahun-tahun sebelumnya: ia berusaha lebih keras untuk tidak berusaha. Ini melibatkan peningkatan durasi tatapan kosong ke luar jendela Pelancong Pribadinya (model 'Istirahat Abadi' dengan fitur pijat punggung yang memiliki siklus 'Lembut Sekali' yang berlangsung selama empat jam), menyempurnakan seni mengangkat alis sebagai pengganti anggukan penuh, dan bereksperimen dengan pola pernapasan yang begitu dangkal sehingga alat pendeteksi kehidupan standar mungkin akan mengangkat bahu dan menyerah.
+
+Suatu sore yang sangat tidak bergerak, saat Glembo sedang mempraktikkan manuver 'Berhenti Total di Tanjakan Tanpa Menggunakan Rem Tangan Melainkan Murni Kekuatan Keengganan', ia melihat Zipo di seberang alun-alun kota (yang membutuhkan waktu sekitar tiga jam untuk dilintasi dengan kecepatan normal Letargian). Zipo sedang duduk tegak di Pelancong Pribadinya, sesuatu yang Glembo anggap sebagai pemborosan energi tulang belakang yang tidak perlu. Lebih buruk lagi, Glembo melihat, melalui teropong bertenaga uap malasnya (membutuhkan lima menit untuk fokus), Zipo tampak sedang... meregangkan leher? Sebuah gerakan yang disengaja? Di depan umum? Glembo merasa sedikit pusing karena skandal itu.
+
+"Mencurigakan," gumam Glembo kepada Dasbornya, yang hanya menjawab dengan dengungan rendah yang menenangkan, fitur standar pada semua Pelancong Pribadi untuk mencegah pemikiran yang berlebihan.
+
+Sementara itu, di sisi lain kota, di laboratorium yang dipenuhi bantal dan kabel yang tampak lesu, Profesor Pofa sedang menyempurnakan penemuan terbarunya. Pofa adalah dalang di balik sebagian besar teknologi kemalasan Letargia. Dialah yang menemukan 'Pengendali Jarak Jauh Universal untuk Segalanya Termasuk Keinginan Anda Sendiri' (masih dalam versi beta, seringkali hanya mematikan lampu tetangga) dan 'Mesin Mimpi Sesuai Permintaan' (yang cenderung mencampuradukkan permintaan, menghasilkan mimpi tentang akuntan menari balet saat diminta petualangan luar angkasa).
+
+Penemuan terbarunya adalah 'Unit Tidur Otomatis Permanen' atau UTOP. Secara teori, UTOP dirancang untuk menginduksi keadaan istirahat total pada pengguna saat tingkat stres atau aktivitas terdeteksi melebihi ambang batas minimal yang ditentukan. Namun, prototipe awal memiliki sedikit bug: kata 'Permanen' dalam namanya ternyata lebih harfiah dari yang diharapkan. Beberapa sukarelawan awal masih tertidur lelap di gudang penyimpanan Pofa, menunggu tambalan perangkat lunak atau datangnya zaman es berikutnya, mana saja yang lebih dulu. Entah bagaimana, tanpa sepengetahuan penuh Glembo, sebuah prototipe UTOP versi awal yang sedikit tidak stabil telah dipasang di Pelancong Pribadi 'Istirahat Abadi' miliknya sebagai bagian dari program peningkatan loyalitas pelanggan yang sangat tidak jelas. Pofa telah meninggalkan catatan penjelasan, tetapi Glembo menggunakannya sebagai tatakan gelas untuk minuman dinginnya yang suam-suam kuku.
+
+## Babak Penyisihan: Parade Kelembaman
+
+Hari Kejuaraan Kemalasan Bumper Car tiba, disambut dengan keheningan kolektif dan antusiasme yang terukur dengan hati-hati. Arena utama, sebuah lingkaran besar yang dilapisi karpet setebal kasur, berdengung dengan energi rendah. Penonton duduk di tribun yang sebagian besar terdiri dari bean bag raksasa. Komentator acara, yang hanya dikenal sebagai Suara Merdu Mengantuk, memulai siarannya dengan nada yang bisa menidurkan burung kolibri yang hiperaktif.
+
+"Selamat... siang... atau... mungkin... sore... para... penggemar... ketidak-aktifan," gumamnya ke mikrofon. "Kita... di sini... lagi... untuk... menyaksikan... puncak... dari... tidak... melakukan... apa-apa."
+
+Babak penyisihan berlangsung dengan kecepatan yang menyiksa. Kontestan dinilai berdasarkan beberapa kriteria: konsumsi energi minimal (diukur dengan sensor yang sangat sensitif yang bisa mendeteksi kedipan mata yang terlalu bersemangat), keengganan untuk bergerak (poin dikurangi untuk setiap sentimeter perpindahan yang tidak disengaja), dan gaya kemalasan keseluruhan (faktor subjektif yang dinilai oleh Juri Lesu, jika dia berhasil tetap terjaga).
+
+Seorang kontestan bernama Lento Lunglai mencoba strategi 'Kamuflase Statis', memarkir Pelancong Pribadinya begitu dekat dengan dinding arena sehingga hampir menyatu. Sayangnya, dia melakukannya dengan sedikit terlalu banyak semangat dan menabrak dinding dengan bunyi 'pok' yang lembut, membuatnya didiskualifikasi karena "Upaya yang Tidak Perlu". Kontestan lain, Raga Rebah, hanya mematikan mobilnya dan tertidur, strategi yang solid tetapi kurang memiliki kehalusan artistik.
+
+Glembo, tentu saja, unggul tanpa berusaha. Pelancong Pribadinya melayang hampir tak terlihat di tengah arena, kadang-kadang bergeser sepersekian milimeter saat gravitasi lokal memutuskan untuk sedikit meregangkan otot. Dia menatap ke kejauhan dengan ekspresi kekosongan yang begitu mendalam sehingga para filsuf di antara penonton mulai mencatat.
+
+Zipo Gesit juga tampil mengesankan, meskipun dengan cara yang berbeda. Kemalasan Zipo adalah sebuah pertunjukan. Dia menguap dengan sangat dramatis. Dia merebahkan diri di kursinya dengan gaya yang dipelajari. Dia bahkan memiliki bantal leher khusus berbentuk seperti tanda 'Jangan Ganggu'. Tapi Glembo memperhatikan sesuatu yang lain. Mata Zipo. Mata itu tidak kosong seperti mata Glembo atau kontestan lainnya. Mata itu waspada, menghitung, mengamati sudut, menilai pergerakan (atau ketiadaan pergerakan) lawan. Itu adalah mata seorang pria yang bekerja keras untuk terlihat tidak bekerja sama sekali.
+
+"Dia... palsu," bisik Glembo, kali ini kepada sandaran kepalanya. Sandaran kepala itu tidak merespons, karena memang dirancang untuk tidak banyak bicara.
+
+Glembo memutuskan untuk melakukan sesuatu yang belum pernah ia lakukan sebelumnya dalam konteks kompetisi: ia akan mencoba berpikir secara aktif. Ini adalah prospek yang melelahkan. Dia mengerahkan seluruh energinya yang terbatas untuk mengingat di mana dia meletakkan 'Drone Pengintai Bertenaga Kedipan Mata' yang dia dapatkan sebagai hadiah gratis saat membeli selai kacang dalam jumlah besar tahun lalu. Setelah pencarian mental selama sepuluh menit yang hampir membuatnya tertidur, dia ingat drone itu ada di kompartemen sarung tangan. Mengeluarkannya membutuhkan upaya yang heroik. Mengaktifkannya dengan tiga kedipan lambat terasa seperti lari maraton.
+
+Drone kecil itu berdengung pelan (didesain untuk tidak mengganggu tidur siang) dan terbang menuju Pelancong Pribadi Zipo. Gambar yang dikirim kembali ke layar kecil di dasbor Glembo (yang harus ia miringkan sedikit, sebuah tindakan yang membuatnya berkeringat) mengkonfirmasi kecurigaannya. Di bawah selimut yang tampak nyaman, Glembo bisa melihat otot betis Zipo sedikit tegang. Dan apakah itu... buku? Sebuah buku berjudul "Energi Ambisi: Memanfaatkan Kekuatan Batin Anda Saat Tidak Ada yang Melihat"? Skandal!
+
+## Final: Pertarungan Kehendak (Atau Ketiadaan Kehendak)
+
+Babak final mempertemukan sang juara bertahan, Glembo Lembek, melawan sang penantang yang penuh kepura-puraan, Zipo Gesit. Arena kini dipenuhi dengan lebih banyak bantal dan zona penilaian pusat ditandai dengan lingkaran kapur yang nyaris tak terlihat. Tujuannya sederhana: tetap berada di dalam lingkaran selama mungkin dengan pengeluaran energi paling minimal.
+
+Suara Merdu Mengantuk mencoba membangun ketegangan. "Dan... inilah... saatnya... yang... kita... tunggu... atau... tidak... terserah... Final... antara... Glembo... Lembek... dan... Zipo... eh... siapa... tadi... namanya..."
+
+Zipo memulai dengan manuver 'Kemalasan Terencana'. Dia membiarkan mobilnya meluncur sangat perlahan ke tengah lingkaran, lalu menggunakan sistem penyesuaian kemiringan kursi mikro untuk mengimbangi pergeseran berat badan akibat pernapasannya sendiri. Itu adalah tampilan kontrol yang mengesankan, jenis kontrol yang hanya bisa datang dari latihan rahasia yang intens.
+
+Glembo, di sisi lain, hanya... ada di sana. Pelancong Pribadinya telah berhenti sedikit di luar pusat lingkaran. Dia tidak berusaha memperbaikinya. Mengapa repot-repot? Dia menatap langit-langit arena, bertanya-tanya apakah pola retakan di sana selalu terlihat seperti wajah pamannya yang selalu mengeluh. Pikirannya mulai melayang ke arah kenyamanan selimut di rumah dan episode terbaru serial holo-drama favoritnya, "Menunggu Cat Kering".
+
+Juri Lesu tampak hampir terjaga, sesekali membuat catatan dengan pensil yang ujungnya tumpul. Penonton menahan napas secara kolektif (aktivitas yang cukup menguras tenaga bagi mereka).
+
+Zipo, melihat Glembo tampak tidak fokus (padahal itu adalah keadaan normal Glembo), memutuskan untuk meningkatkan permainannya. Dia mengaktifkan fitur 'Dengkur Palsu Realistis' pada mobilnya, sebuah tambahan aftermarket yang dirancang untuk mengesankan juri. Itu adalah langkah yang berani, tetapi juga sedikit terlalu mencolok.
+
+Glembo, yang pikirannya masih terpaku pada cat kering, tiba-tiba merasa sedikit haus. Dia ingat ada sekaleng minuman bersoda rasa 'Ambivalensi' di tempat cangkir. Dia mengulurkan tangan dengan sangat, sangat lambat. Jari-jarinya hanya beberapa sentimeter dari kaleng ketika sikunya secara tidak sengaja menyenggol sebuah tombol kecil yang tidak mencolok di samping kontrol kursi pijat. Tombol itu berlabel 'Uji Coba Prototipe - Jangan Tekan Kecuali Anda Siap Untuk Istirahat Sangat Panjang'. Itu adalah tombol aktivasi manual darurat untuk UTOP.
+
+Ada bunyi 'klik' yang nyaris tak terdengar. Lampu kecil di dasbor Glembo berkedip sekali dari hijau menjadi merah padam. Dan kemudian... tidak ada apa-apa. Sama sekali tidak ada apa-apa. Pijatan kursi berhenti. Dengungan rendah mobil lenyap. Bahkan indikator daya terkecil pun padam. Glembo sendiri membeku di tengah gerakan meraih minuman. Ekspresinya adalah campuran antara keinginan samar akan soda dan kekosongan total. Matanya tetap terbuka, menatap lurus ke depan, tetapi tidak ada tanda-tanda kesadaran di baliknya. Dia telah mencapai kemalasan tertinggi: ketidakaktifan biologis total yang diinduksi secara teknologi.
+
+## Sang Juara Yang Benar-Benar Diam
+
+Awalnya, tidak ada yang memperhatikan. Keadaan Glembo tidak jauh berbeda dari biasanya. Tetapi ketika menit-menit berlalu (atau merayap, dalam skala waktu Letargian) dan Glembo tidak bergerak *sama sekali* – bahkan tidak ada pergeseran mikro yang disebabkan oleh pernapasan atau detak jantung (karena keduanya tampaknya telah dijeda oleh UTOP) – Juri Lesu mulai curiga. Dia mendekat (dengan kecepatan siput yang kelelahan) dan melambai-lambaikan tangannya di depan wajah Glembo. Tidak ada reaksi. Dia menusuk pelan bahu Glembo dengan ujung pensilnya. Tidak ada reaksi.
+
+Sementara itu, Zipo, yang terlalu fokus pada penampilannya sendiri, melakukan kesalahan fatal. Seekor lalat (mungkin satu-satunya makhluk yang bergerak cepat di seluruh kota) mendarat di hidungnya. Secara refleks, tanpa berpikir, Zipo mengibaskan lalat itu dengan gerakan pergelangan tangan yang cepat dan efisien.
+
+Seluruh arena tersentak (secara kolektif dan sangat lambat). Gerakan itu terlalu energik! Terlalu disengaja! Terlalu... gesit!
+
+Juri Lesu, yang kini benar-benar terjaga oleh skandal tersebut, menunjuk Zipo dengan jari gemetar. "Pelanggaran... Aktivitas... Berlebihan!" serunya, suaranya serak karena tidak digunakan.
+
+Zipo langsung pucat. Bukunya jatuh dari bawah selimut. Kedoknya terbongkar. Dia didiskualifikasi di tempat.
+
+Dengan Zipo keluar dari kompetisi, dan Glembo dalam keadaan mati suri yang diinduksi secara teknologi, Juri Lesu tidak punya pilihan selain menyatakan Glembo Lembek sebagai pemenang. Dia telah mencapai tingkat kemalasan yang bahkan tidak pernah diimpikan oleh para pendiri Letargia. Dia tidak hanya tidak melakukan apa-apa; dia *menjadi* ketiadaan itu sendiri.
+
+Perayaan kemenangan berlangsung khidmat dan tenang. Sebagian besar penonton hanya mengangguk pelan sebelum kembali ke tidur siang mereka. Suara Merdu Mengantuk menyimpulkan siaran dengan mengatakan, "Yah... itu... tadi... sesuatu... kurasa... Selamat... kepada... Glembo... siapapun... dia."
+
+Glembo Lembek tetap berada di Pelancong Pribadinya yang mati total di tengah arena selama tiga hari ke depan, sampai Profesor Pofa akhirnya berhasil menemukan remote override darurat UTOP (yang secara tidak sengaja ia gunakan sebagai pengganjal pintu). Ketika Glembo akhirnya terbangun, hal pertama yang dia katakan adalah, "Apakah saya melewatkan minuman saya?" Dia dinobatkan sebagai pahlawan kota, sebuah gelar yang diterimanya dengan menguap. Letargia-di-Roda kembali ke rutinitas lambatnya, kini dengan standar kemalasan baru yang tampaknya mustahil untuk dilampaui. Setidaknya, sampai Profesor Pofa menyempurnakan penemuan berikutnya: Bantal yang Bisa Bermimpi Untuk Anda.
+
+---
+**Illustration:** "A very slow, softly padded bumper car resembling a plush armchair is frozen mid-arena. Inside, a figure named Glembo Lembek is completely motionless, eyes wide open but blank, one hand halfway reaching for a can of soda labeled 'Ambivalence'. Around him, other equally slow bumper cars drift aimlessly. In the background, a judge resembling a sleepy sloth points accusingly at another driver (Zipo Gesit) who has just swatted a fly with surprising speed. The overall atmosphere is one of extreme lethargy and quiet absurdity under soft, diffused lighting."

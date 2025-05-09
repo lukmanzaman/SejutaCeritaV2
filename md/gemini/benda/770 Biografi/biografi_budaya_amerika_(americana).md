@@ -1,0 +1,84 @@
+# Riwayat Kursi Lipat dan Kegelisahan Suburbia
+
+Quibble McDuffin bukanlah nama yang akan Anda temukan terukir di plakat perunggu agung, atau dibisikkan dengan nada hormat di koridor kekuasaan. Namun, di lanskap suburbia yang luas dan kadang membingungkan bernama Gumption Gulch, Nebraska (Sort Of)—sebuah tempat yang eksistensinya lebih merupakan hasil dari kesalahpahaman birokrasi pemetaan daripada niat geografis—nama Quibble bergema. Bukan gema heroik, lebih seperti bunyi 'pluk' aneh dari sesuatu yang jatuh ke dalam semangkuk Jell-O rasa jeruk nipis yang belum mengeras sepenuhnya. Biografi ini adalah upaya, yang mungkin sia-sia, untuk mengabadikan kisah hidupnya yang berkelok-kelok, sebuah perjalanan yang ditandai oleh aspirasi tinggi, halaman rumput yang dipangkas secara obsesif, dan penemuan yang mengubah dunia (setidaknya dalam skala satu halaman belakang).
+
+## Kelahiran Seorang Visioner (atau Seseorang yang Punya Garasi)
+
+Sejarah tidak mencatat dengan pasti kapan tepatnya Quibble McDuffin memasuki dunia ini, sebagian besar karena bidan yang bertugas saat itu lebih sibuk mencoba memecahkan teka-teki silang yang sangat sulit di koran lokal sambil menyeimbangkan secangkir kopi panas di lututnya. Namun, konsensus umum di Gumption Gulch menempatkan kelahirannya di suatu tempat antara "setelah penemuan roti tawar irisan" dan "tepat sebelum tren celana bell-bottom pertama benar-benar meledak."
+
+Masa kecil Quibble ditandai oleh ketertarikan yang mendalam pada benda-benda biasa yang dibuat sedikit luar biasa. Sementara anak-anak lain bermain kejar-kejaran atau membangun benteng dari selimut, Quibble muda akan menghabiskan berjam-jam di garasi ayahnya, mencoba merekayasa ulang pemanggang roti agar bisa meluncurkan roti dengan kecepatan supersonik, atau memodifikasi penyiram rumput halaman belakang agar menyemprotkan air dalam pola kaligrafi Jepang yang rumit. Hasilnya sebagian besar adalah serangkaian ledakan kecil yang membingungkan, bau ozon yang samar, dan beberapa surat teguran sopan dari asosiasi pemilik rumah Gumption Gulch mengenai "aktivitas piroteknik yang tidak terjadwal."
+
+Pendidikan formal Quibble, jika bisa disebut demikian, terjadi di Sekolah Dasar dan Menengah Gumption Gulch Yang Sangat Normal, sebuah institusi yang kebanggaan terbesarnya adalah tingkat keseragaman warna kaus kaki siswanya yang mencapai 98,7%. Di sana, Quibble unggul dalam mata pelajaran yang tidak ada, seperti "Teori Lanjutan Lipatan Serbet Kertas" dan "Fisika Terapan dari Keripik Kentang yang Remuk di Dasar Kantong." Guru-gurunya sering menggambarkannya sebagai anak yang "hadir secara fisik" dan "memiliki potensi... untuk sesuatu."
+
+Justru di garasi keluarganya yang berantakan, di antara kaleng-kaleng cat setengah kosong dan tumpukan majalah *Popular Mechanics* edisi lama, Quibble menemukan panggilannya. Bukan panggilan dramatis dengan kilatan petir dan paduan suara surgawi, melainkan kesadaran bertahap yang merayap bahwa dunia ini penuh dengan ketidaknyamanan kecil yang menjengkelkan, dan mungkin, hanya mungkin, dia bisa melakukan sesuatu tentang salah satunya. Garasi itu menjadi laboratoriumnya, tempat perlindungannya, dan kadang-kadang, tempat dia secara tidak sengaja mengunci dirinya sendiri selama berjam-jam.
+
+## Persaingan Azalea yang Sengit
+
+Kehidupan dewasa Quibble di Gumption Gulch sebagian besar berkisar pada tiga pilar: pekerjaannya yang tidak jelas di sebuah perusahaan yang memproduksi "Komponen Plastik Esensial Non-Spesifik," obsesinya terhadap halaman rumput depan rumahnya, dan persaingannya yang membara dengan tetangga sebelahnya, Brenda Klaxon.
+
+Brenda Klaxon adalah seorang wanita dengan tulang punggung sekokoh tiang bendera dan pendapat tentang penataan taman yang sekaku itu. Halaman rumputnya adalah mahakarya presisi hortikultura, setiap helai rumput tampak berdiri tegak dengan disiplin militer, dan semak azaleanya diatur dalam formasi geometris yang akan membuat Pythagoras mengangguk setuju. Brenda memandang halaman rumput Quibble yang sedikit tidak teratur—dengan beberapa dandelion pemberontak dan pola pemotongan yang sesekali menyerupai peta jalan kota yang mabuk—sebagai penghinaan pribadi terhadap tatanan alam semesta.
+
+Persaingan mereka, yang dikenal secara lokal sebagai "Perang Bunga Azalea," sebagian besar terjadi melalui tindakan pasif-agresif yang semakin meningkat. Dimulai dengan penempatan gnome taman yang strategis untuk saling menghalangi pandangan, meningkat menjadi penyiraman rumput pada jam-jam yang paling tidak nyaman (pukul 3 pagi, misalnya, disertai dengan gumaman keras tentang "tetangga yang tidak pengertian"), dan mencapai puncaknya dalam "Insiden Pupuk Kandang Misterius tahun '98," sebuah peristiwa yang masih dibicarakan dengan nada berbisik di kedai kopi lokal, The Glorious Gopher Grill.
+
+Quibble, meskipun sering tampak kalah dalam perang psikologis ini, menemukan pelipur lara dalam proyek-proyek garasinya. Dia berteori bahwa jika dia bisa menciptakan sesuatu yang benar-benar berguna, sesuatu yang akan merevolusi relaksasi di halaman belakang, mungkin Brenda akan terpaksa mengakuinya sebagai seorang jenius, atau setidaknya berhenti memarkir mobilnya setengah inci melewati batas properti mereka. Dia tidak tahu bahwa obsesi ini akan membawanya ke penemuan paling terkenal (dan paling tidak dapat diandalkan) dalam hidupnya.
+
+Ada desas-desus yang beredar, disebarkan mungkin oleh seorang tukang pos yang terlalu imajinatif atau seekor tupai yang terlalu banyak bicara, bahwa Quibble pernah menjadi agen rahasia internasional yang menyamar, dan persaingannya dengan Brenda hanyalah kedok rumit untuk operasi spionase tingkat tinggi yang melibatkan mikrofilm tersembunyi di dalam pupuk kompos. Desas-desus ini, tentu saja, sama sekali tidak benar, tetapi menambahkan lapisan absurditas yang menyenangkan pada permusuhan lingkungan mereka, dan Quibble tidak pernah secara eksplisit menyangkalnya, menikmati sedikit misteri yang diberikannya.
+
+## Momen 'Eureka!' di Bawah Penyiram Rumput
+
+Inspirasi, seperti halnya flu atau keinginan tiba-tiba untuk makan acar bawang, sering kali datang pada saat yang paling tidak terduga. Bagi Quibble McDuffin, momen pencerahan itu tiba pada suatu sore musim panas yang gerah di Gumption Gulch. Matahari bersinar terik dengan intensitas yang membuat aspal jalanan tampak berkilauan seperti fatamorgana, dan satu-satunya kelegaan datang dari penyiram rumput otomatis Quibble, yang berputar dengan ritme yang menghipnotis, melemparkan tirai air yang berkilauan ke udara.
+
+Quibble sedang duduk di halaman belakangnya, di atas kursi lipat aluminium tua yang reyot. Kursi itu adalah veteran dari banyak piknik keluarga dan barbekyu lingkungan, dan rangkanya yang lelah mengerang protes setiap kali Quibble sedikit menggeser berat badannya. Saat dia meraih segelas limun dingin yang berkeringat di meja sampingnya, sebuah pemikiran menyerang benaknya dengan kekuatan wahyu kecil.
+
+"Kenapa," gumamnya pada seekor kumbang yang kebetulan lewat, "kursi ini harus begitu... merepotkan?"
+
+Dia memikirkan proses yang membosankan: membuka lipatannya, memastikan kakinya terkunci dengan benar, dan kemudian, yang terburuk dari semuanya, melipatnya kembali. Proses melipat sering kali melibatkan jari-jari yang terjepit, kata-kata umpatan yang tertahan, dan perjuangan canggung yang menyerupai pertarungan gulat dengan gurita logam yang tidak kooperatif.
+
+"Bagaimana jika," lanjut Quibble, matanya berbinar-binar dengan cahaya penemuan (atau mungkin hanya pantulan sinar matahari dari kaleng limunnya), "kursi ini bisa... melipat dirinya sendiri?"
+
+Ide itu begitu sederhana, begitu elegan, namun begitu radikal dalam konteks dunia kursi lipat yang stagnan. Sebuah kursi yang, dengan satu perintah sederhana atau mungkin hanya setelah merasakan niat penggunanya untuk pergi, akan dengan anggun menarik kembali kaki-kakinya, meratakan sandarannya, dan menyusut menjadi bentuk yang ringkas dan mudah dibawa.
+
+Pada saat itulah penyiram rumput, dalam salah satu putaran rutinnya, menyemprotkan air tepat ke wajah Quibble. Kejutan dingin itu tidak memadamkan apinya; sebaliknya, itu seperti pembaptisan. Dia melompat dari kursi reyotnya, basah kuyup tetapi bersemangat, dan berlari menuju garasinya, pikirannya sudah dipenuhi dengan skema pegas, tuas, dan mungkin satu atau dua sensor gerak yang terlalu sensitif.
+
+Di garasi, di tengah kekacauan kreatifnya, Quibble mulai bekerja. Dia membongkar kursi lipat tua, menyebarkan bagian-bagiannya di lantai beton seperti sisa-sisa kerangka mekanis. Dia membuat sketsa di bagian belakang tagihan listrik yang sudah lewat jatuh tempo, menggambar diagram rumit yang menampilkan engsel bermuatan pegas, penyeimbang, dan apa yang tampak seperti sistem katrol miniatur yang ditenagai oleh hamster imajiner (ide hamster kemudian dibatalkan karena masalah etika dan logistik).
+
+Proses pengembangan "Kursi Lipat Otomatis McDuffin" (nama kerja yang kurang menarik) penuh dengan coba-coba, sebagian besar coba dan lebih banyak kesalahan. Prototipe awal cenderung melipat terlalu antusias, melontarkan diri ke udara seperti proyektil aluminium yang marah, atau menolak untuk membuka sama sekali, tetap dalam keadaan terlipat yang keras kepala. Satu versi bahkan mengembangkan semacam kecerdasan buatan rudimenter dan mulai mengikuti Quibble di sekitar rumah, menabrak pergelangan kakinya dengan cara yang tampak disengaja.
+
+Namun, Quibble bertahan, didorong oleh visi relaksasi halaman belakang tanpa usaha dan, mungkin, sedikit keinginan untuk membuat Brenda Klaxon terkesan (atau setidaknya bingung). Dia tidak menyadari bahwa "kesederhanaan" idenya menyembunyikan kerumitan mekanis yang akan menghantuinya di acara terbesar tahunan Gumption Gulch. Rahasia sebenarnya, yang tersembunyi di depan mata bagi siapa saja yang mau melihat melampaui klaim muluk Quibble, adalah bahwa kursi itu tidak benar-benar "melipat sendiri" dalam arti cerdas; itu lebih seperti serangkaian keruntuhan terkontrol yang dipicu oleh mekanisme yang sangat tidak dapat diandalkan, menunggu saat yang tepat untuk menimbulkan kekacauan ringan.
+
+## Kegemilangan dan Kejatuhan di Pameran Gumption Gulch Tahunan
+
+Pameran Tahunan Gumption Gulch adalah puncak dari kalender sosial kota itu. Ini adalah acara di mana warga memamerkan labu terbesar mereka, pai apel termanis mereka, dan, dalam kasus Quibble McDuffin tahun itu, penemuan yang dijanjikan akan merevolusi cara orang duduk di luar ruangan.
+
+Quibble telah mendapatkan stan utama di Paviliun Inovasi (yang sebenarnya adalah tenda besar yang agak bocor di sebelah arena lempar tapal kuda). Di sana, di atas alas kain beludru merah pinjaman, berdirilah mahakaryanya: Kursi Lipat Otomatis McDuffin Mark IV "Serenity Lounger". Warnanya biru elektrik yang mencolok, dengan aksen krom yang berkilauan di bawah lampu tenda yang redup.
+
+Kerumunan kecil tapi penuh rasa ingin tahu berkumpul. Ada Walikota Reginald Piffle, seorang pria yang kumisnya tampak memiliki kehidupan sendiri; ada beberapa anggota asosiasi pemilik rumah, membawa papan klip dan ekspresi skeptis; dan, tentu saja, ada Brenda Klaxon, berdiri sedikit di belakang, lengannya bersedekap, matanya menyipit menilai.
+
+"Tuan-tuan dan Nyonya-nyonya!" Quibble mengumumkan, suaranya sedikit bergetar karena gugup dan terlalu banyak minum kopi pagi itu. "Bersiaplah untuk menyaksikan masa depan kenyamanan portabel!"
+
+Dengan gaya seorang pesulap yang akan mengeluarkan kelinci dari topi, Quibble memberi isyarat dramatis ke arah kursi. "Bayangkan," katanya, "Anda baru saja menikmati sore yang indah di taman. Anda siap untuk berkemas. Apakah Anda bergulat dengan logam yang membandel? Tidak lagi!"
+
+Dia menekan sebuah tombol merah besar yang terpasang di sandaran lengan kursi (tambahan menit terakhir yang dia pikir akan menambah kesan teknologi tinggi). Seharusnya, ini akan memicu urutan lipat yang anggun. Apa yang terjadi selanjutnya, bagaimanapun, kurang anggun dan lebih mirip pemberontakan mekanis kecil.
+
+Awalnya, tidak terjadi apa-apa. Quibble menekan tombol itu lagi, sedikit lebih keras. Terdengar bunyi *klik* yang tidak menyenangkan dari dalam mekanisme kursi, diikuti oleh serangkaian suara gerinda dan dentingan. Kemudian, dengan kecepatan yang mengejutkan, kursi itu mulai melipat... ke arah yang salah. Kaki-kakinya tertekuk ke luar, bukan ke dalam. Sandarannya terlempar ke belakang dengan kekuatan yang cukup untuk menjatuhkan pajangan kerajinan tangan dari tanah liat di stan sebelah. Salah satu sandaran lengan terlepas dan terbang melintasi tenda, nyaris mengenai kumis Walikota Piffle sebelum mendarat dengan bunyi *celepuk* di dalam mangkuk besar berisi acar bit.
+
+Kursi itu sendiri, sekarang dalam konfigurasi yang menentang hukum fisika dan selera yang baik, mulai bergetar hebat sebelum tiba-tiba terdiam, terlipat menjadi bentuk bengkok yang menyerupai patung seni modern yang sangat gagal.
+
+Keheningan menyelimuti tenda, hanya dipecahkan oleh suara tetesan air dari atap yang bocor dan bunyi samar acar bit yang menetes dari kumis Walikota. Quibble berdiri terpaku, wajahnya pucat pasi. Momen kejayaannya telah berubah menjadi tontonan kegagalan mekanis.
+
+Dari belakang kerumunan, terdengar suara tawa kecil yang tertahan. Itu Brenda Klaxon. Tapi anehnya, itu bukan tawa mengejek. Itu lebih seperti tawa geli yang tak tertahankan. Saat Quibble menatapnya dengan putus asa, Brenda memberinya senyum tipis – senyuman pertama yang tidak mengandung jejak permusuhan hortikultura yang pernah dilihat Quibble darinya.
+
+Kegagalan spektakuler Kursi Lipat Otomatis McDuffin, alih-alih menjadi aib, secara tak terduga menjadi legenda lokal. Itu adalah momen absurditas murni yang, dalam cara Gumption Gulch yang aneh, entah bagaimana membuatnya disayangi oleh penduduk kota. Mereka mungkin tidak mendapatkan kursi yang bisa melipat sendiri, tetapi mereka mendapatkan cerita yang bagus untuk diceritakan selama bertahun-tahun.
+
+## Warisan yang Agak Lengket
+
+Quibble McDuffin tidak pernah benar-benar menyempurnakan Kursi Lipat Otomatisnya. Setelah insiden Pameran, dia mengalihkan perhatiannya ke proyek-proyek lain: pemanggang roti yang dapat mencetak ramalan cuaca di roti, sistem penyortiran kaus kaki bertenaga uap, dan upaya singkat namun penuh semangat untuk mengajar bajing lokal alfabet melalui serangkaian kacang yang diatur secara strategis (proyek ini ditinggalkan setelah bajing-bajing itu tampaknya salah menafsirkan huruf 'P' sebagai undangan untuk pesta pora di lotengnya).
+
+Meskipun demikian, namanya tetap hidup di Gumption Gulch. Bukan sebagai penemu jenius, melainkan sebagai simbol semangat inventif yang sedikit salah arah, pengingat bahwa terkadang kegagalan yang paling spektakuler bisa lebih berkesan daripada kesuksesan yang biasa-biasa saja. Kursi Mark IV yang rusak itu akhirnya dipajang (setelah sedikit diluruskan dan dibersihkan dari sisa acar bit) di Museum Sejarah Lokal Gumption Gulch (yang menempati lemari pajangan di belakang perpustakaan), dengan plakat bertuliskan: "Kursi Lipat (Hampir) Otomatis McDuffin: Contoh Ambisi Suburbia."
+
+Persaingannya dengan Brenda Klaxon melunak menjadi semacam gencatan senjata yang penuh teka-teki. Mereka masih bertukar pandangan tajam sesekali mengenai tinggi pemotongan rumput, tetapi ada rasa saling menghormati yang baru, yang lahir dari bencana bersama di Pameran. Kadang-kadang, pada malam musim panas yang tenang, mereka terlihat duduk di halaman depan masing-masing (di kursi lipat manual yang sangat biasa), menyeruput limun, dan menatap langit, mungkin merenungkan misteri alam semesta, atau mungkin hanya bertanya-tanya apakah besok akan hujan.
+
+Kehidupan Quibble McDuffin adalah bukti bahwa Anda tidak perlu mengubah dunia untuk meninggalkan jejak. Terkadang, cukup dengan membuat kursi lipat yang secara spektakuler gagal melipat, atau menantang supremasi azalea tetangga Anda, atau sekadar ada di tempat seperti Gumption Gulch, Nebraska (Sort Of), untuk diabadikan dalam catatan sejarah yang aneh dan agak lengket. Biografinya mungkin tidak akan memenangkan penghargaan, tetapi seperti penemuannya yang paling terkenal, setidaknya ini adalah sesuatu yang akan Anda ingat, mungkin karena alasan yang salah. Dan di dunia yang sering kali terlalu serius, mungkin itu sudah cukup.
+
+---
+**Illustration:** "A bizarre suburban street scene in Gumption Gulch. Quibble McDuffin, a bewildered middle-aged man in slightly-too-tight khaki shorts, stands next to a malfunctioning, partially self-folding lawn chair that has tangled itself around a plastic flamingo. Neighbor Brenda Klaxon glares from her perfectly manicured lawn adorned with geometrically arranged gnomes. A small drone hovers nearby, projecting a disapproving emoji. Sunny, hyper-realistic Americana aesthetic, but deeply strange."

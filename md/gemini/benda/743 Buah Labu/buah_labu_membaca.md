@@ -1,0 +1,56 @@
+# Pencerahan Oranye Bundar
+
+## Di Sudut Senyap Perpustakaan yang Tidak Terlalu Senyap
+
+Kota Sumbingmiring bukanlah tempat yang sering muncul di peta pariwisata, apalagi peta kesadaran kosmik. Satu-satunya hal yang membuatnya sedikit menonjol adalah Perpustakaan Daerah Sumbingmiring, yang gedungnya lebih mirip gudang tepung yang menyerah pada gravitasi daripada pusat literasi. Pengelolanya, seorang pria bernama Gondo Pangaribuan, adalah individu yang dedikasinya pada buku hanya bisa disaingi oleh ketidakpahamannya yang mendalam tentang interaksi sosial dasar dan, belakangan ini, hortikultura eksperimental.
+
+Gondo memiliki sebuah ambisi rahasia: menumbuhkan sayuran paling cerdas di kecamatan. Bukan sekadar subur atau besar, tapi *cerdas*. Mengapa? Gondo sendiri tidak terlalu yakin, tapi rasanya seperti tujuan hidup yang cukup mulia untuk seseorang yang menghabiskan sebagian besar harinya menyusun ulang katalog buku fiksi remaja berdasarkan warna sampul. Eksperimen terbarunya melibatkan sebongkah labu jenis butternut yang ia beri nama panggilan sayang, Si Bulat. Si Bulat ditanam di pot keramik retak di sudut paling lembap perpustakaan, disirami air bekas rendaman teh basi, dan diberi pupuk misterius bernama "Kilau Otak Organik" yang dibelinya dari seorang penjual keliling bermata juling yang bersumpah pupuk itu bisa membuat kaktus menyelesaikan teka-teki silang. Gondo tidak pernah melihat penjual itu lagi, yang menurutnya hanya menambah aura magis produk tersebut.
+
+Suatu Selasa sore yang gerimis dan membosankan, ketika satu-satunya pengunjung adalah seekor kucing belang tiga yang tampak sedang merenungkan pilihan hidupnya di rak filsafat Timur, Gondo melakukan inspeksi rutin pada Si Bulat. Dan saat itulah dunianya, yang sudah cukup miring, terjungkal sepenuhnya. Di pangkuan Si Bulat, atau lebih tepatnya, terselip di lekukan batangnya yang gempal, ada sebuah buku. Bukan sembarang buku, tapi salinan lusuh *Sejarah Singkat Pembuatan Acar Mentimun di Eropa Timur*. Yang lebih mencengangkan, buku itu terbuka di halaman 37, dan tampak ada bekas tekanan kecil di sudut kanan bawah halaman, seolah-olah sebuah jari tak terlihat baru saja selesai membaca paragraf terakhir dan siap membalik ke halaman berikutnya.
+
+"Tidak mungkin," bisik Gondo, matanya melebar seperti piring makan malam. Ia mendekat perlahan, takut mengganggu proses intelektual yang mungkin sedang berlangsung. Si Bulat tidak bergerak, hanya diam dalam keheningan oranye-nya yang agung. Gondo berani bersumpah, ia bisa merasakan aura konsentrasi memancar dari kulit labu itu. Atau mungkin itu hanya efek gas metana samar dari saluran pembuangan yang bocor di dekatnya. Sulit dibedakan di Perpustakaan Daerah Sumbingmiring.
+
+## Spekulasi Serat Tinggi
+
+Gondo Pangaribuan bukanlah orang yang mudah panik, kecuali jika ada yang mengembalikan buku dengan halaman terlipat sebagai penanda. Tapi ini? Ini melampaui semua protokol kepustakawanan yang pernah ia pelajari (atau abaikan). Sebuah labu membaca. Atau setidaknya, *terlihat* seperti sedang membaca. Pertanyaan pertama yang muncul di benaknya bukanlah "Bagaimana ini bisa terjadi?" tapi "Buku apa yang sebaiknya saya rekomendasikan selanjutnya?"
+
+Selama beberapa hari berikutnya, Gondo melakukan serangkaian pengamatan rahasia. Ia memindahkan buku acar mentimun itu dan menggantinya dengan *Panduan Praktis Perbaikan Mesin Traktor Model Lama*. Keesokan paginya, buku itu terbuka di bab tentang sistem hidrolik. Lalu ia mencoba *Kumpulan Puisi Cinta Zaman Victoria*. Buku itu ditemukan tertutup rapat keesokan harinya, seolah ditolak dengan sopan namun tegas.
+
+"Selera yang menarik," gumam Gondo pada dirinya sendiri, sambil mencatat temuannya di buku catatan bersampul kulit imitasi. "Tampaknya Si Bulat lebih menyukai bacaan non-fiksi, genre teknis. Mungkin ada hubungannya dengan kandungan seratnya?" Ia mulai mengembangkan teori rumit yang melibatkan penyerapan informasi melalui osmosis selulosa dan bagaimana klorofil mungkin bereaksi terhadap tinta cetak tertentu. Narator kisah ini, yang kebetulan memiliki akses terbatas ke pikiran Gondo (dan terkadang berharap tidak), merasa perlu mengingatkan bahwa Gondo pernah mencoba menjelaskan teori relativitas Einstein menggunakan analogi roti panggang yang jatuh, jadi kredibilitas ilmiahnya mungkin perlu dipertanyakan.
+
+Berita tentang labu ajaib mulai menyebar, meskipun Gondo berusaha keras merahasiakannya. Sulit menjaga rahasia di kota sekecil Sumbingmiring, di mana gosip menyebar lebih cepat daripada jamur di dinding kamar mandi perpustakaan. Versi ceritanya pun beragam. Ibu Lilis, penjual lotek yang terkenal sinis, mengklaim itu hanya trik Gondo untuk menarik perhatian agar dana perpustakaan tidak dipotong lagi tahun ini. "Paling-paling itu labu dikasih lem sama Gondo biar bukunya nempel," cibirnya sambil mengulek bumbu kacang dengan energi yang mengintimidasi.
+
+Di sisi lain, Bapak Tarjo, seorang pensiunan guru fisika yang kini mendedikasikan hidupnya untuk mencari pola konstelasi baru di langit malam (dan seringkali menemukannya di noda kopi di taplak mejanya), punya teori berbeda. "Ini jelas fenomena resonansi kuantum," jelasnya kepada siapa saja yang mau (atau tidak mau) mendengarkan. "Getaran halus dari kata-kata tercetak berinteraksi dengan matriks bio-energetik labu, menciptakan semacam kesadaran rudimenter. Atau mungkin alien."
+
+Gondo, yang kini merasa menjadi penjaga sebuah keajaiban botani, semakin protektif terhadap Si Bulat. Ia memasang tali pembatas beludru merah (yang dipinjamnya dari bagian upacara pembukaan kantor kelurahan tahun lalu) di sekitar pot Si Bulat. Ia juga mulai membacakan berita utama koran pagi untuk Si Bulat, merasa penting bagi labu itu untuk tetap terinformasi tentang isu-isu terkini, seperti kenaikan harga bawang merah atau skandal terbaru di kontes menyanyi tingkat kabupaten.
+
+## Klimaks di Rak Botani
+
+Ketegangan mencapai puncaknya saat Walikota Sumbingmiring, seorang pria gempal bernama Pak Basirun yang lebih tertarik pada kualitas gorengan di rapat daripada kebijakan publik, mengumumkan akan mengunjungi perpustakaan untuk "meninjau langsung aset intelektual terbaru kota ini". Gondo panik. Bagaimana jika Si Bulat tidak mau "membaca" di depan walikota? Bagaimana jika walikota memutuskan Si Bulat harus dipindahkan ke balai kota sebagai pajangan?
+
+Malam sebelum kunjungan walikota, Gondo memutuskan untuk melakukan upaya terakhir menjalin komunikasi yang lebih mendalam. Berbekal senter dan kamus Bahasa Isyarat Tumbuhan (yang ternyata hanya berisi gambar-gambar orang memeluk pohon), Gondo mendekati Si Bulat.
+
+"Si Bulat," bisiknya lembut. "Besok hari besar. Tolong, tunjukkan pada mereka. Tunjukkan cahayamu." Ia menyorotkan senter ke buku *Atlas Dunia Komprehensif Edisi Ke-7* yang sengaja diletakkannya di dekat Si Bulat.
+
+Tidak ada jawaban. Labu itu tetap diam membisu dalam keoranyeannya. Gondo mencoba pendekatan lain. Ia mulai mengetukkan jari telunjuknya ke kulit labu dengan pola ritmis yang ia harap bisa diartikan sebagai "Halo?". Si Bulat tetap tak bergeming. Frustrasi, Gondo menghela napas panjang. Saat ia membungkuk untuk merapikan posisi buku atlas, sikunya tanpa sengaja menyenggol rak buku di belakangnya.
+
+Rak itu bergetar hebat. Dan saat itulah keajaiban (atau sesuatu yang mirip itu) terjadi. Getaran dari rak merambat melalui lantai kayu lapuk perpustakaan, naik melalui pot keramik retak, dan mencapai Si Bulat. Akibat getaran itu, Si Bulat sedikit bergoyang. Dan karena bentuknya yang tidak sempurna bulat dan posisi buku atlas yang pas, goyangan itu menyebabkan sudut bawah buku terangkat sedikit, lalu jatuh kembali, menciptakan ilusi sempurna seolah-olah labu itu baru saja membalik halaman.
+
+Gondo ternganga. Lalu ia mencoba lagi. Ia mengetuk rak buku dengan lebih keras. *Gedebuk!* Si Bulat bergoyang, buku "membalik halaman" lagi. Ia mengetuk lantai. Sama. Ia melompat kecil. Sama.
+
+Kesadaran itu menghantam Gondo seperti ensiklopedia yang jatuh dari rak paling atas. Selama ini, bukan Si Bulat yang membaca. Itu hanya getaran! Getaran dari langkah kakinya saat mendekat, getaran dari truk sampah yang lewat di jalan depan, getaran dari kucing belang tiga yang melompat dari rak filsafat Timur! Dan posisi buku yang selalu pas itu? Itu karena Gondo sendiri yang tanpa sadar selalu meletakkannya di titik paling tidak stabil di dekat lekukan Si Bulat.
+
+Bagaimana dengan buku-buku berbeda yang "dibaca" atau "ditolak"? Itu hanya kebetulan posisi peletakan buku dan intensitas getaran acak pada hari-hari tertentu. Semakin tebal atau kaku sampulnya, semakin sulit "membalik halaman".
+
+Pupuk "Kilau Otak Organik"? Gondo tiba-tiba teringat penjual bermata juling itu juga menawarkan obat kuat dari ekstrak lintah dan jimat penangkal tagihan listrik. Mungkin pupuk itu memang hanya kompos biasa dengan merek yang bombastis. Detail kecil yang ia anggap penting (pupuk ajaib) ternyata tidak relevan sama sekali dengan "kemampuan membaca" labu itu. Fokusnya selama ini salah arah.
+
+## Epilog Oranye yang Agak Mengecewakan
+
+Keesokan harinya, kunjungan Walikota Basirun berjalan lancar, dalam artian tidak ada labu yang secara ajaib menunjukkan kemampuan literasi tingkat tinggi. Si Bulat hanya duduk diam di potnya. Gondo, dengan sedikit kecewa namun juga lega, menjelaskan bahwa Si Bulat sedang dalam "fase kontemplasi mendalam" dan tidak bisa diganggu. Walikota Basirun, yang lebih tertarik pada aroma samar lontong sayur dari kantin sebelah, hanya mengangguk-angguk, mengambil beberapa foto selfie dengan latar belakang rak buku (yang fokusnya lebih ke wajahnya daripada buku), lalu pergi.
+
+Kehebohan tentang labu membaca perlahan mereda di Sumbingmiring, tergantikan oleh gosip baru tentang perselingkuhan ketua RT dengan mesin fotokopi kantor kelurahan (cerita yang sama absurdnya, tapi untuk lain waktu). Si Bulat tetap di perpustakaan, menjadi semacam maskot tidak resmi. Gondo tidak lagi mencoba membuatnya membaca, tapi ia masih sering mengajaknya bicara, menceritakan ringkasan buku yang baru selesai ia baca.
+
+Apakah Si Bulat benar-benar hanya labu biasa? Gondo tidak sepenuhnya yakin. Terkadang, saat perpustakaan sepi dan cahaya senja masuk melalui jendela berdebu, ia merasa melihat secercah pemahaman di permukaan oranye Si Bulat. Atau mungkin itu hanya pantulan dari lampu neon yang berkedip. Narator kita, yang masih belum yakin apakah Gondo hanya seorang eksentrik yang kesepian atau memang ada sesuatu yang aneh dengan kombinasi pupuk, getaran, dan imajinasi, memilih untuk tidak memberikan jawaban pasti. Bagaimanapun, di Kota Sumbingmiring, batas antara kenyataan dan absurditas seringkali setipis kulit labu matang. Dan mungkin, itulah yang membuatnya menarik.
+
+---
+**Illustration:** "A quirky, slightly disheveled librarian (Gondo Pangaribuan) with messy hair and thick glasses, caught in the act of gently tapping a large butternut squash (Si Bulat) sitting in a cracked ceramic pot. The squash has a thick atlas book propped against it, appearing to flip a page due to the librarian's tapping vibration. The scene is set inside a dusty, cluttered library with uneven wooden floors. The overall mood is comically absurd and secretive. Style: Whimsical, slightly cartoonish realism."

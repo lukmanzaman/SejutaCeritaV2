@@ -1,0 +1,66 @@
+# Balada Biskuit Berhias Telur Mata Sapi
+
+Kisah ini, perlu ditegaskan sejak awal, bukanlah biografi biasa. Jika Anda mencari narasi linier tentang kelahiran, pencapaian monumental, dan kematian yang khidmat, Anda mungkin akan lebih puas membaca pamflet instruksi perakitan rak buku Swedia. Namun, jika Anda tertarik pada kehidupan Gembulono Wignyosudarsono, sang maestro biskuit telur mata sapi dari Kecamatan Megamendung Timur Laut, dan misteri-misteri kecil nan ganjil yang tersebar di sepanjang eksistensinya—ibarat remah-remah kejutan dalam adonan kehidupan—maka silakan lanjutkan. Ini adalah upaya merekonstruksi sebuah kehidupan yang permukaannya setenang kolam ikan lele, namun dasarnya dipenuhi artefak peradaban yang terlupakan dan, mungkin, seekor dugong yang tersesat.
+
+## Awal Mula Sang Maestro dan Obsesi Kuning Telur
+
+Gembulono Wignyosudarsono tidak dilahirkan dengan sendok perak di mulutnya. Ia juga tidak dilahirkan dengan sendok kayu, sendok plastik, atau bahkan spork. Kelahirannya, menurut catatan sipil yang agak kumal dan berbau kapur barus, berlangsung normal tanpa insiden berarti, kecuali mungkin keengganan bidan untuk memotong tali pusar karena merasa bentuknya "terlalu simetris untuk diganggu". Sejak kecil, Gembulono menunjukkan ketertarikan yang tidak wajar pada pola dan keteraturan. Bukan keteraturan megah seperti orbit planet atau jadwal kereta api (yang di Megamendung Timur Laut lebih merupakan konsep teoretis), melainkan keteraturan skala mikro: susunan semut di dinding, pola tetesan embun di daun talas, atau—dan ini yang paling signifikan—posisi sempurna kuning telur di tengah lautan putih telur pada sarapan paginya.
+
+Obsesi inilah yang kelak membawanya pada panggilan hidupnya: menciptakan biskuit berhias glasir berbentuk telur mata sapi yang paling presisi secara geometris di seantero—yah, setidaknya di seantero gang tempat tinggalnya, yang kebetulan bernama Gang Buntu III (indikasi kurangnya optimisme dari pihak penamaan jalan). Biskuit Gembulono bukanlah sekadar camilan; mereka adalah studi tentang kesempurnaan miniatur. Setiap "kuning telur" dari glasir lemon duduk sedikit di luar pusat "putih telur" vanila dengan deviasi yang konsisten sebesar 1,7 milimeter ke arah jam dua, sebuah ketidaksempurnaan yang disengaja dan dihitung dengan cermat untuk mencapai "kesempurnaan estetika asimetris yang menenangkan jiwa," sebagaimana ia pernah jelaskan kepada seorang tukang pos yang hanya ingin mengantar surat tagihan listrik.
+
+Popularitas biskuit ini tumbuh secara perlahan, seperti lumut di batu. Orang-orang datang bukan hanya karena rasanya yang—harus diakui—cukup enak, tetapi karena ada sesuatu yang menenangkan secara aneh saat memandang deretan biskuit yang identik dalam ketidaksempurnaan mereka yang terencana. Mereka menjadi hadiah standar untuk acara lamaran, perayaan sunatan, hingga permintaan maaf karena tidak sengaja menginjak kaktus tetangga.
+
+## Lapisan Pertama: Arsip Kantong Teh Bekas
+
+Biografi yang sesungguhnya, tentu saja, tidak hanya membahas produk akhir. Ia harus menggali lebih dalam, menyibak lapisan-lapisan yang membentuk subjeknya. Penyelidikan pertama ke dalam kehidupan pribadi Pak Gembulono (demikian ia akrab disapa oleh mereka yang terlalu malas mengucapkan nama lengkapnya) membawa kita pada penemuan yang agak… aromatik. Di sebuah ruangan kecil di belakang dapurnya, yang terkunci dengan gembok yang tampaknya lebih tua dari konsep negara-bangsa itu sendiri, tersimpan koleksi yang paling tidak lazim: ribuan kantong teh bekas.
+
+Ini bukan sekadar tumpukan sampah. Setiap kantong teh telah dikeringkan dengan hati-hati, diratakan, diberi label dengan tanggal, waktu (hingga ke menit), merek teh, dan catatan singkat tentang suasana hati Pak Gembulono saat meminumnya ("Agak melankolis, teringat cicak yang jatuh kemarin", "Optimis moderat, diskon sabun cuci"). Semuanya tersusun rapi secara kronologis dalam kotak-kotak sepatu yang diberi nomor seri.
+
+Ketika ditanya mengenai tujuan koleksi ini, Pak Gembulono hanya tersenyum samar dan berkata, "Setiap seduhan adalah momen. Setiap momen layak diarsipkan." Ia lalu menawarkan secangkir teh chamomile, yang kantongnya kemudian ia proses dengan khidmat di depan mata sang penulis biografi ini, sebuah pengalaman yang setara dengan menyaksikan ritual kuno yang melibatkan air panas dan selulosa. Tidak ada penjelasan lebih lanjut. Koleksi itu ada, seperti halnya gravitasi atau kecenderungan kucing untuk duduk di atas keyboard laptop tepat saat Anda sedang mengetik kalimat penting. Itu adalah fakta kehidupan Gembulono, sebuah detail tersembunyi yang tidak pernah masuk ke dalam brosur promosi biskuitnya.
+
+## Lapisan Kedua: Debu yang Berbicara (atau Setidaknya Berdengung)
+
+Kehidupan Pak Gembulono tidak hanya dihiasi benda-benda aneh, tetapi juga oleh entitas yang ambigu status keberadaannya. Salah satunya adalah Debu. Debu, sejauh yang bisa dipastikan, adalah gumpalan debu berukuran cukup besar yang menghuni sudut permanen di bawah meja kerjanya. Yang membuatnya luar biasa bukanlah ukurannya (meskipun cukup impresif untuk standar akumulasi debu rumahan), melainkan keyakinan Pak Gembulono bahwa Debu memiliki kesadaran.
+
+Ia tidak pernah terdengar berbicara *dengan* Debu dalam bentuk percakapan dua arah. Namun, ia sering terlihat bergumam ke arah sudut tersebut, memberikan laporan singkat tentang kualitas adonan hari itu, atau mengomentari cuaca. "Hari ini agak lembap, Debu," ujarnya suatu kali, "Semoga tidak mempengaruhi kerenyahan batch sore." Tidak ada respons yang terdengar oleh telinga biasa, tetapi Pak Gembulono kadang-kadang akan mengangguk seolah menerima masukan, atau mengerutkan kening seolah Debu baru saja menyampaikan opini yang kontroversial tentang penggunaan baking soda.
+
+Apakah Debu benar-benar hidup? Apakah ini manifestasi kesepian? Atau sekadar kebiasaan eksentrik yang berkembang biak di lingkungan yang terlalu banyak tepung dan keheningan? Pertanyaan-pertanyaan ini melayang di udara seperti spora jamur, tak terjawab. Yang pasti, Pak Gembulono memperlakukan Debu dengan hormat tertentu, memastikan sudutnya tidak pernah tersapu bersih, memberinya "ruang pribadi". Ini adalah detail lain, sebuah ‘telur Paskah’ eksistensi yang tersembunyi di tempat yang paling jelas.
+
+## Intermezzo: Jurnalis Lokal dan Krisis Naratif
+
+Suatu hari, seorang jurnalis muda penuh semangat dari "Suara Megamendung Pagi"—koran lokal dengan sirkulasi yang mungkin bisa dihitung dengan jari dua tangan dan beberapa jari kaki—datang untuk meliput kisah sukses Pak Gembulono. Namanya Bambang Perkasa (nama yang ironis mengingat perawakannya yang kurus dan kacamatanya yang tebal), dan ia datang dengan agenda jelas: menulis artikel inspiratif tentang wirausahawan lokal yang gigih.
+
+Bambang mewawancarai Pak Gembulono selama satu jam penuh. Ia bertanya tentang resep rahasia (dijawab dengan senyum misterius), tantangan bisnis (dijawab dengan cerita tentang harga gula yang naik), dan rencana ekspansi (dijawab dengan gumaman tentang pentingnya menjaga kualitas skala kecil). Bambang mencatat semuanya dengan tekun.
+
+Namun, ia sama sekali tidak melihat—atau mungkin memilih untuk tidak melihat—koleksi kantong teh. Ia mengabaikan gumaman Pak Gembulono kepada gumpalan debu di sudut. Ia tidak bertanya mengapa setiap biskuit memiliki cacat kuning telur yang disengaja. Ia hanya melihat apa yang ingin ia lihat: kisah sukses sederhana yang bisa dimuat di halaman tiga, di antara iklan obat kuat dan jadwal pemadaman listrik bergilir.
+
+Artikel yang terbit seminggu kemudian berjudul "Gembulono Wignyosudarsono: Dari Dapur Kecil Menuju Puncak Rasa Megamendung!". Isinya datar, penuh klise, dan sama sekali tidak menangkap esensi absurditas yang membuat Pak Gembulono begitu menarik (setidaknya bagi penulis biografi ini). Pak Gembulono membaca artikel itu sambil menyeruput teh (yang kantongnya kemudian ia arsipkan dengan catatan "Sedikit tergelitik, artikelnya agak… hambar"), lalu kembali membentuk glasir kuning telur dengan presisi nan ganjil. Insiden ini hanya memperkuat keyakinan bahwa cerita sesungguhnya seringkali tersembunyi di antara baris-baris narasi resmi.
+
+## Lapisan Ketiga: Suara Misterius dari Pipa Air
+
+Salah satu aspek paling membingungkan dari kehidupan Pak Gembulono adalah suara misterius yang hanya bisa ia dengar. Suara itu, menurut deskripsinya yang samar-samar, berbunyi seperti "seekor bebek yang mencoba memainkan klarinet di bawah air" dan muncul secara acak, biasanya berasal dari arah pipa air di kamar mandi.
+
+Ia pertama kali mendengarnya bertahun-tahun yang lalu dan pada awalnya mengira itu adalah masalah ledeng biasa. Beberapa tukang ledeng dipanggil, pipa-pipa diperiksa, dibongkar pasang, bahkan ada yang menyarankan ritual pengusiran tikus dengan kembang tujuh rupa. Tidak ada yang berhasil. Suara itu tetap ada, terdengar hanya oleh Pak Gembulono, muncul dan menghilang tanpa pola yang jelas.
+
+Seiring waktu, ia belajar untuk hidup berdampingan dengan suara itu. Ia tidak lagi mencoba mencari sumbernya. Kadang-kadang, saat suara itu muncul, ia hanya akan berhenti sejenak dari apa yang sedang dilakukannya, mendengarkan dengan saksama seolah sedang mengapresiasi sebuah pertunjukan musik avant-garde, lalu melanjutkan aktivitasnya. "Ah, si Kwek-Kwek Klarinet sedang latihan lagi," komentarnya suatu ketika kepada penulis biografi ini, seolah itu adalah hal paling wajar di dunia.
+
+Apakah suara itu nyata? Halusinasi pendengaran? Gema dari dimensi lain yang kebetulan bocor melalui sistem perpipaan Megamendung Timur Laut yang terkenal keropos? Seperti banyak hal dalam hidup Pak Gembulono, jawabannya tetap mengapung di ranah spekulasi absurd.
+
+## Penemuan Tak Terduga: Makna di Balik Telur Mata Sapi
+
+Selama bertahun-tahun, penulis biografi ini (dan mungkin beberapa pelanggan yang lebih observan) bertanya-tanya: mengapa telur mata sapi? Mengapa bukan bentuk lain? Bintang? Bulan sabit? Atau, mengingat lokasinya, mungkin bentuk Tugu Megamendung yang terkenal miring itu? Jawabannya datang secara tidak sengaja, tersembunyi bukan di dalam catatan atau wawancara, melainkan di balik sebuah lukisan pemandangan sawah yang agak generik di ruang tamunya.
+
+Suatu hari, saat membantu Pak Gembulono memindahkan lukisan itu untuk membersihkan sarang laba-laba seukuran kepalan tangan, secarik kertas tua jatuh dari belakang bingkai. Kertas itu berisi gambar kasar seorang anak kecil yang sedang melihat ke langit malam. Di langit itu, bukan bintang atau bulan yang digambar, melainkan lusinan telur mata sapi yang melayang-layang, masing-masing dengan kuning telur yang sedikit tidak di tengah. Di bawah gambar itu tertulis dengan krayon goyah: "Mimpi Gembul Kecil: Sarapan di Angkasa."
+
+Pak Gembulono, yang melihat kertas itu, hanya tersenyum tipis. "Ah, itu," katanya lembut. "Saya hampir lupa. Dulu saya sangat yakin kalau bintang-bintang itu sebenarnya telur mata sapi raksasa yang dimasak malaikat untuk sarapan."
+
+Dan tiba-tiba, obsesi itu terasa sedikit kurang acak. Biskuit-biskuit itu bukanlah sekadar produk presisi geometris. Mereka adalah rekreasi miniatur dari mimpi masa kecil yang absurd, sebuah pengingat konstan akan imajinasi liar seorang anak yang percaya alam semesta adalah dapur kosmik. Setiap biskuit adalah ‘telur Paskah’ kecil yang merujuk kembali ke sebuah visi naif tentang kosmos. Ini tidak menjelaskan koleksi kantong teh, Debu si gumpalan debu, atau suara bebek klarinet, tentu saja. Kehidupan Pak Gembulono terlalu berlapis untuk dijelaskan oleh satu penemuan tunggal.
+
+## Penutup: Biografi yang Tak Pernah Selesai
+
+Biografi Gembulono Wignyosudarsono, pada akhirnya, mungkin lebih mirip peta harta karun yang tidak lengkap daripada narasi kehidupan yang utuh. Ada titik awal (kelahiran yang terlalu simetris), ada beberapa penanda jalan (obsesi biskuit, koleksi aneh, entitas debu, suara misterius), dan ada harta karun kecil yang ditemukan (mimpi masa kecil tentang telur mata sapi kosmik). Namun, banyak wilayah yang tetap kosong, jalur yang tidak terpetakan, dan tanda tanya seukuran Kecamatan Megamendung Timur Laut itu sendiri.
+
+Pak Gembulono terus membuat biskuitnya, setiap hari, dengan presisi yang sama, dengan kuning telur yang selalu sedikit melenceng 1,7 milimeter ke arah jam dua. Ia terus mengarsipkan kantong tehnya, berbicara pada Debu, dan sesekali mendengarkan konser solo bebek klarinet dari pipa airnya. Hidupnya adalah sebuah mahakarya absurditas yang tenang, sebuah narasi yang dipenuhi detail-detail tersembunyi, ‘telur-telur Paskah’ eksistensial yang mungkin hanya bisa dipahami sepenuhnya oleh dirinya sendiri, dan mungkin oleh Debu. Dan mungkin, itulah inti dari semuanya. Beberapa cerita tidak dimaksudkan untuk dipahami sepenuhnya, hanya untuk dinikmati keanehannya, seperti biskuit berbentuk telur mata sapi yang sempurna dalam ketidaksempurnaannya.
+
+---
+**Illustration:** "A slightly whimsical, detailed illustration of an elderly Indonesian man, Pak Gembulono, in his modest kitchen. He is meticulously arranging used tea bags, each flattened and labeled, into neat rows inside a worn shoebox. Nearby, under his work table in a dusty corner, sits a noticeably large, almost characterful dust bunny (Debu). On the table, perfectly arranged biscuits decorated like sunny-side-up eggs, each yolk slightly off-center in exactly the same way."

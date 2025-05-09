@@ -1,0 +1,56 @@
+# Saga Pil Besi Berkarbonasi
+
+## Episode Satu: Permasalahan Sferis dan Solusi Berdebu
+
+Barnabas Kopling adalah pria yang dihantui, bukan oleh hantu konvensional yang gemar merantai atau mengerang di loteng berdebu, melainkan oleh geometri. Spesifiknya, oleh bola. Benda bulat sempurna mengirimkan gelombang kepanikan dingin ke tulang punggungnya, sebuah fobia yang dikenal dalam lingkaran psikiatri yang sangat, sangat terbatas (dan mungkin hanya oleh terapisnya sendiri, Dr. Menthol Flannel) sebagai Globofobia Akut Eksentrik. Ini membuat kehidupan sehari-hari menjadi ladang ranjau kecemasan. Jeruk adalah musuh, bakso adalah ancaman laten, dan yang paling menyedihkan, kenop pintu kantor atasannya, Tuan Proklamono – sebuah bola kuningan berkilau yang sempurna – adalah benteng tak tertembus yang menjaga Barnabas dari kemungkinan samar-samar meminta kenaikan gaji yang mungkin tidak layak diterimanya.
+
+Suatu malam, terdampar di antara saluran televisi yang menampilkan kompetisi merajut ekstrem dan dokumenter tentang kehidupan sosial lumut kerak, Barnabas tersandung pada sebuah infomercial. Seorang pria dengan rambut disisir ke belakang secara agresif dan senyum yang tampak seperti dipinjam dari seekor hiu yang baru saja memenangkan lotre, memperkenalkan dirinya sebagai Guntur Gergaji. Guntur, dengan latar belakang percikan api las yang jelas-jelas ditambahkan pasca-produksi, menggembar-gemborkan solusi revolusioner untuk segala jenis kelemahan mental: "Program Mentalitas Besi Tempa!"
+
+"Apakah Anda merasa lembek seperti puding kemarin?" Guntur berteriak, matanya berbinar dengan semangat kapitalistik. "Apakah tantangan hidup membuat Anda layu seperti selada di bawah terik matahari Agustus? Anda butuh... *Baja*! Mental Baja!"
+
+Program Guntur ternyata melibatkan dua komponen utama yang, menurutnya, bekerja secara sinergis pada tingkat "kuantum-biokimia". Pertama, konsumsi harian sejumput "Serbuk Penguat Mental™", yang tampak mencurigakan seperti serbuk besi halus yang biasa ditemukan di bengkel las kelas tiga. Kedua, dosis megawatt Vitamin C dalam bentuk tablet effervescent bernama "Citrus Zing MAX 5000 – Kekuatan Jeruk Ribuan Matahari!".
+
+"Kombinasi besi murni dan ledakan sitrus ini," Guntur menjelaskan sambil mengangkat tabung Citrus Zing MAX 5000 yang bersinar tidak wajar, "akan menempa ulang jalur saraf Anda! Anda akan menjadi... tak tergoyahkan! Sekuat... yah, sekuat baja!"
+
+Bagi Barnabas, yang logikanya sering mengambil jalan memutar melalui hutan belantara keputusasaan, ini terdengar sangat masuk akal. Baja itu kuat. Jeruk (yang tabletnya *mungkin* berasal) itu bulat, musuhnya. Menaklukkan musuh dengan esensi kekuatan? Puitis. Dia segera memesan paket perdana "Mentalitas Besi Tempa: Edisi Pemula". Narator kisah ini, yang kebetulan memiliki pandangan optimis yang berlebihan pada potensi manusia, hanya bisa mengangguk setuju pada inisiatif proaktif Barnabas. Sungguh sebuah langkah berani menuju pengembangan diri!
+
+## Episode Dua: Regimen Berkarat dan Anjing Poodle yang Antusias
+
+Paket tiba seminggu kemudian dalam kotak kardus yang sedikit penyok dan berbau ozon samar. Di dalamnya ada kantong kecil berisi serbuk abu-abu gelap (Serbuk Penguat Mental™) dan selusin tabung Citrus Zing MAX 5000. Tabletnya berwarna oranye neon yang begitu terang sehingga Barnabas curiga bisa digunakan sebagai lampu darurat.
+
+Pagi pertama, dengan tangan sedikit gemetar (lebih karena antisipasi daripada Globofobia), Barnabas menuangkan sejumput serbuk besi ke dalam segelas air, diikuti dengan satu tablet Citrus Zing MAX 5000. Air itu meledak dalam gelembung-gelembung oranye ganas, mendesis seperti seekor ular yang sangat marah dan sangat asam. Baunya seperti bengkel las yang terbakar di tengah kebun jeruk. Dengan gagah berani (atau mungkin hanya karena dia sudah membayar mahal), Barnabas menenggak ramuan itu. Rasanya... metalik, asam, dan sedikit seperti penyesalan instan.
+
+Namun, sesuatu mulai terjadi. Mungkin itu plasebo. Mungkin itu kombinasi aneh dari zat besi dan gula dosis tinggi yang terkandung dalam Citrus Zing. Atau mungkin, seperti yang diyakini oleh narator yang bijaksana ini, fondasi mental bajanya benar-benar mulai terbentuk. Barnabas merasa... berenergi. Sedikit gelisah, memang. Giginya terasa sedikit ngilu, dan ada dengungan rendah di telinganya yang belum pernah ada sebelumnya. Tapi dia merasa *siap*.
+
+Rutinitas paginya yang baru ini tidak luput dari perhatian. Setiap kali Barnabas menjatuhkan tablet Citrus Zing MAX 5000 yang licin itu di jalan setapak depan rumahnya (yang terjadi cukup sering karena tangannya kini sedikit gemetar karena kombinasi kafein, gula, dan antusiasme bermental baja), tablet itu akan mendesis hebat di beton. Dan setiap kali itu terjadi, Fluffy III, pudel miniatur milik tetangganya, Nyonya Periwinkle, akan melesat keluar dari balik pagar tanaman seperti torpedo berbulu, mengejar dan menggigit-gigit tablet yang berbusa itu dengan semangat yang biasanya disediakan untuk tupai atau petugas pos.
+
+"Anjing yang lucu dan penuh semangat!" seru Barnabas pada Nyonya Periwinkle suatu pagi, sambil mengamati Fluffy III berguling-guling dengan gembira di atas genangan busa oranye.
+
+"Oh, dia memang bola energi kecil," jawab Nyonya Periwinkle, tidak menyadari bahwa anjing kesayangannya mungkin sedang mengembangkan kecanduan pada vitamin effervescent kelas industri. Narator, tentu saja, hanya melihat ini sebagai contoh ikatan menggemaskan antara manusia dan hewan, sebuah selingan manis dalam kisah epik penempaan mental Barnabas.
+
+Sementara itu, efek samping yang tidak tercantum dalam brosur Guntur Gergaji (atau mungkin tercantum dalam cetakan mikroskopis yang membutuhkan mikroskop elektron untuk dibaca) mulai muncul. Barnabas mulai melihat dunia dengan sedikit... berbeda. Garis-garis lurus tampak sedikit bergelombang. Warna-warna tampak lebih jenuh. Dan yang paling aneh, dia mulai merasakan tarikan halus ke arah benda-benda logam. Awalnya hanya sendok garpu yang terasa sedikit lebih 'lengket' di tangannya. Kemudian klip kertas di mejanya tampak memanggil namanya.
+
+## Episode Tiga: Magnetisme Personal dan Gnome Besi Tempa
+
+Fokus Barnabas, bagaimanapun, tetap pada tujuannya: menaklukkan kenop pintu Tuan Proklamono. Dia merasa "mental bajanya" tumbuh setiap hari. Dia bahkan mulai bisa melihat gambar jeruk tanpa merasa ingin bersembunyi di bawah selimut. Ini adalah kemajuan! Dia mengabaikan dengungan yang semakin keras di telinganya dan kecenderungannya yang baru untuk menempel pada lemari es saat berjalan melewatinya. Itu pasti bagian dari proses penempaan, pikirnya. Menjadi satu dengan logam.
+
+Hari perhitungan tiba. Dengan perut penuh larutan besi-jeruk dan keyakinan yang mendesis seperti tablet Citrus Zing terakhirnya, Barnabas berbaris menuju kantor Tuan Proklamono. Kenop pintu kuningan itu berkilauan di bawah lampu neon koridor, bulat dan mengancam seperti biasanya. Tapi kali ini, Barnabas merasa berbeda. Dia merasa... menarik? Bukan, dia merasa *tertarik*. Secara harfiah.
+
+Saat dia mendekat, sebuah gaya tak terlihat mulai menariknya ke samping. Bukan ke arah pintu Tuan Proklamono, tetapi ke arah berlawanan, menuju halaman depan kantor yang baru saja dihias ulang oleh departemen lansekap dengan antusiasme berlebihan. Di sana, berdiri dengan bangga di tengah petak bunga marigold, adalah koleksi baru gnome taman dari besi tempa yang dipesan Nyonya Periwinkle untuk kantor (dia juga bekerja di sana, di bagian Arsip Emosional).
+
+Barnabas berjuang melawan tarikan itu. "Tidak! Kenop pintu!" pekiknya dalam hati. Tapi medan magnet aneh yang kini memancar darinya (produk sampingan tak terduga dari interaksi Serbuk Penguat Mental™ dan Citrus Zing MAX 5000 dosis tinggi) terlalu kuat. Dengan "whoosh" yang menyedihkan, dia tertarik tak terkendali ke arah gnome pemancing besi. Tubuhnya menabrak gnome itu dengan bunyi *klang* yang memuaskan sekaligus memalukan. Klip kertas, kunci, dan beberapa koin lepas dari sakunya dan menempel erat pada tubuhnya dan si gnome.
+
+Tuan Proklamono membuka pintunya (yang ternyata tidak memiliki kenop bulat sama sekali, melainkan gagang datar biasa – Barnabas salah kantor selama ini), hanya untuk menemukan bawahannya yang paling tidak produktif sedang berpelukan mesra dengan sebuah gnome taman sambil berderak karena logam yang menempel.
+
+## Episode Empat: Klarifikasi Karbonasi dan Epilog yang Dipoles
+
+Kekacauan terjadi. Nyonya Periwinkle menjerit. Fluffy III, yang entah bagaimana berhasil menyelinap ke dalam gedung dan tampaknya juga mengalami efek magnetik ringan (dia sekarang memiliki beberapa klip kertas yang menempel di bulunya), mulai menggonggong pada gnome yang lain. Guntur Gergaji, yang kebetulan sedang mengunjungi kantor untuk menjual program "Mentalitas Platinum" barunya, mencoba melarikan diri tetapi terpeleset genangan air liur Fluffy III yang berbusa oranye.
+
+Investigasi internal (yang dipimpin oleh Tuan Proklamono, yang ternyata memiliki gelar sampingan dalam metalurgi anomali) segera mengungkapkan kebenaran. Serbuk Penguat Mental™ ternyata adalah serbuk besi berkualitas rendah yang dicampur dengan serutan dari panci bekas. Citrus Zing MAX 5000, sementara memang mengandung Vitamin C, juga mengandung senyawa peningkat effervescence eksperimental yang, ketika dikombinasikan dengan jumlah zat besi yang tidak normal dalam aliran darah, menciptakan medan bio-magnetik sementara pada subjek. Efek samping ini, tentu saja, tertulis di tabung dalam bahasa Latin kuno yang hanya bisa dibaca oleh ahli filologi klasik dengan kacamata pembesar yang sangat kuat. Itu adalah 'fitur', bukan 'bug', menurut materi pemasaran Guntur yang disita.
+
+Guntur Gergaji ditangkap bukan karena penipuan kesehatan, tetapi karena pelanggaran peraturan penggunaan kembali panci bekas tingkat kota. Barnabas Kopling, setelah menjalani prosedur de-magnetisasi darurat yang melibatkan mandi air dingin dan digosok dengan magnet industri besar, dibebaskan dari tugasnya memeluk gnome. Globofobianya tidak sembuh, tetapi dia menemukan bakat baru: kemampuannya untuk merasakan benda logam terdekat membuatnya sangat pandai menemukan kunci yang hilang dan, secara kebetulan, memoles gnome besi tempa hingga berkilau sempurna. Dia tidak pernah mendapatkan mental baja, tetapi dia mendapatkan pekerjaan paruh waktu yang anehnya memuaskan di departemen lansekap.
+
+Dan narator ini? Yah, narator ini tetap optimis. Mungkin ini bukan penempaan mental yang diharapkan, tapi setidaknya Barnabas menemukan ceruknya. Dan siapa tahu, mungkin gnome yang dipoles dengan baik adalah langkah pertama menuju kedamaian batin. Atau setidaknya, halaman kantor yang sangat rapi.
+
+---
+**Illustration:** "A comical scene where a flustered man, Barnabas Kopling, wearing ordinary office clothes, is inexplicably magnetically stuck face-first to a grumpy-looking wrought-iron garden gnome fisherman in the middle of an office building's front lawn. Loose paperclips, keys, and coins are also stuck to both the man and the gnome. Nearby, a small poodle, Fluffy III, covered in orange fizz and a few paperclips, barks excitedly at another gnome. In the background, a panicked man in a shiny suit (Guntur Gergaji) is slipping on a puddle of orange fizz. The style should be whimsical, slightly absurd, and cartoonish."

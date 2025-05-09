@@ -1,0 +1,81 @@
+# Epik Beku Profesor Glacius
+
+Ini adalah kisah, atau lebih tepatnya, upaya sungguh-sungguh untuk merekam kisah, dari sesosok figur yang keberadaannya sama fana dengan embusan napas di pagi yang dingin, namun pengaruhnya, setidaknya menurut penulis biografi ini, Dr. Aloysius Piffle, bergema melintasi lembah-lembah beku Frostopolis. Subjek kita adalah Profesor Glacius, sebuah entitas yang terbuat dari air beku padat, namun memiliki kedalaman karakter yang, menurut Dr. Piffle, menyaingi filsuf terhebat sekalipun, meskipun komunikasi utamanya terbatas pada diam stois dan sesekali kehilangan hidung wortelnya karena tupai yang kurang ajar.
+
+## Bab Satu: Asal Usul yang Mengkristal
+
+Kelahiran seorang legenda jarang sekali terjadi tanpa kehebohan, kecuali jika legenda tersebut terbuat dari salju, dalam hal ini kelahirannya biasanya melibatkan sarung tangan basah dan keluhan tentang punggung yang pegal. Namun, Dr. Aloysius Piffle, penulis biografi terhormat (setidaknya di mata kucingnya, Schrödinger, yang juga tidak yakin apakah ia ada atau tidak sampai diamati), bersikeras bahwa kedatangan Profesor Glacius ke dunia ini adalah peristiwa kosmik lokal yang signifikan.
+
+"Itu bukan sekadar penggulungan salju," tulis Dr. Piffle dalam manuskripnya yang tebal, yang diberi judul ambisius *Kristalisasi Pikiran: Kehidupan dan Zaman Profesor Glacius*. "Itu adalah sebuah *sintesis*. Sebuah penyatuan presipitasi surgawi yang diilhami oleh... yah, oleh sesuatu yang sangat penting, saya yakin."
+
+Menurut catatan Dr. Piffle, yang dikumpulkan dari wawancara dengan setidaknya tiga orang yang kebetulan lewat pada hari itu dan satu tiang lampu yang tampak mencurigakan, Profesor Glacius "lahir" pada suatu Selasa pagi yang sangat dingin di Lapangan Kepingan Utama Frostopolis. Kota Frostopolis, bagi yang belum tahu, adalah sebuah anomali geografis dan meteorologis yang bangga dengan curah salju rata-rata tahunannya yang hanya bisa diukur dengan satuan "astronomis". Di sini, patung manusia salju bukan sekadar hiasan musim dingin; mereka adalah warga kehormatan sementara.
+
+Pencipta fisik Profesor Glacius tetap menjadi subjek perdebatan sengit dalam lingkaran akademis Dr. Piffle (yang sebagian besar terdiri dari dirinya sendiri dan seekor burung hantu salju yang sering hinggap di jendelanya). Beberapa saksi mata samar-samar mengingat sekelompok anak-anak yang riang gembira. Yang lain bersumpah itu adalah pekerjaan seorang pematung es eksentrik bernama Fjord Frostbeard, yang dikenal karena karyanya yang ambisius seperti "Replika Ukuran Penuh Perpustakaan Kota dalam Es Bening" (yang secara tragis meleleh selama festival cabai tahunan).
+
+Namun, Dr. Piffle mengajukan teori yang lebih berani. Dia percaya bahwa Profesor Glacius adalah hasil dari "koalesensi spontan yang didorong oleh keinginan kolektif kota akan sosok bijaksana di tengah dingin yang menggigit". Dengan kata lain, kota itu sangat menginginkan seseorang yang keren (secara harfiah dan kiasan) sehingga alam semesta, dalam kemurahan hatinya yang membekukan, mewujudkannya dalam bentuk tiga bola salju yang ditumpuk rapi.
+
+Bahan-bahan yang digunakan, menurut analisis forensik Dr. Piffle (yang melibatkan menjilati sampel salju dari lokasi tersebut setahun kemudian, tindakan yang tidak direkomendasikan oleh otoritas kesehatan mana pun), bukanlah salju biasa. "Ini memiliki... *tekstur*," tulisnya dengan antusias. "Sebuah kepadatan yang menyiratkan perenungan mendalam."
+
+Matanya terbuat dari dua bongkahan batu bara antrasit yang berkilauan, ditemukan secara misterius di dekat bangku taman tempat Walikota Snoblizzard biasa kehilangan kancing mantelnya. Dr. Piffle berteori bahwa batu bara ini berasal dari lapisan geologis yang sama dengan tempat ide-ide hebat pertama kali terbentuk. Salah satu matanya sedikit lebih tinggi dari yang lain, memberikan Profesor Glacius ekspresi permanen berupa rasa ingin tahu yang sedikit skeptis, seolah-olah dia baru saja mendengar lelucon yang tidak terlalu lucu tentang termodinamika.
+
+Lengannya adalah dua ranting pohon ek kuno, yang satu menunjuk sedikit ke atas seolah hendak mengajukan pertanyaan sopan, yang lain sedikit terkulai seolah-olah menahan beban kebijaksanaan dinginnya. Dan kemudian, ada hidungnya.
+
+## Bab Dua: Signifikansi Sengit Sang Wortel
+
+Hidung Profesor Glacius bukanlah sembarang umbi oranye. Itu adalah spesimen prima dari varietas lokal yang langka, dikenal oleh para ahli hortikultura beku (lagi-lagi, terutama Dr. Piffle) sebagai *Daucus carota subsp. resonantis frigoris*, atau lebih dikenal sebagai Wortel Gema Beku. Legenda urban Frostopolis (yang sering kali lebih dapat diandalkan daripada ramalan cuaca) mengatakan bahwa wortel ini memiliki kemampuan unik untuk menyerap dan menyimpan gema pikiran dingin dan kenangan beku dari sekelilingnya.
+
+"Ini bukan sekadar hidung," Dr. Piffle menegaskan dalam bab khusus setebal dua puluh halaman yang didedikasikan sepenuhnya untuk appendix nasal Profesor Glacius. "Ini adalah *repositori*. Arsip krio-akustik dari jiwa kota!"
+
+Wortel khusus ini, menurut penelitian Dr. Piffle, ditanam di kebun Nyonya Periwinkle Poff, seorang wanita tua yang ramah yang kebunnya terkenal menghasilkan sayuran dengan bentuk-bentuk yang sangat sugestif (lobaknya sering disalahartikan sebagai pion catur, dan mentimunnya pernah memenangkan kontes kemiripan selebriti lokal kategori "mirip siku Walikota Snoblizzard"). Wortel ini, yang kemudian ditakdirkan untuk menghiasi wajah Profesor Glacius, memiliki warna oranye yang begitu cerah sehingga hampir tampak bersinar dalam cahaya redup musim dingin Frostopolis. Dr. Piffle yakin ini adalah tanda potensinya yang luar biasa.
+
+Keberadaan Wortel Gema Beku ini menjadi pusat dari banyak "petualangan" Profesor Glacius, setidaknya dalam interpretasi Dr. Piffle. Seekor tupai lokal yang terkenal jahil, dijuluki "Si Bandit Oranye" oleh Dr. Piffle, tampaknya mengembangkan obsesi yang tidak sehat terhadap hidung Profesor. Beberapa kali dalam "masa hidup" Profesor Glacius, wortel itu hilang secara misterius, hanya untuk ditemukan kemudian setengah terkubur di bawah pohon pinus terdekat atau, dalam satu insiden yang sangat membingungkan, di dalam kotak surat Kepala Polisi Frostbite.
+
+Dr. Piffle tidak melihat ini sebagai tindakan pencurian sederhana. "Tidak!" serunya dalam catatan kakinya. "Si Bandit Oranye bukanlah pencuri biasa. Dia adalah *pencari resonansi*! Dia secara naluriah tertarik pada akumulasi kebijaksanaan dingin yang tersimpan di dalam wortel itu!" Setiap kali wortel itu dikembalikan ke tempatnya (biasanya oleh petugas kebersihan kota yang bergumam tentang tupai aneh), Dr. Piffle akan mencatat peristiwa itu sebagai "pemulihan arsip krusial" dan mengklaim bahwa Profesor Glacius tampak "lega secara filosofis".
+
+## Bab Tiga: Kehidupan Publik dan Perenungan Pribadi Seorang Pria Salju
+
+Profesor Glacius, meskipun secara fisik tidak bergerak dari tempatnya di Lapangan Kepingan Utama, menjalani apa yang oleh Dr. Piffle disebut sebagai "kehidupan publik yang kaya dan kehidupan batin yang tak terduga dalamnya." Dia adalah saksi bisu dari berbagai peristiwa penting di Frostopolis.
+
+Dia "menyaksikan" Parade Penguin Pos tahunan, di mana penguin yang dilatih khusus mengantarkan surat dengan mengenakan topi kecil dan membawa tas selempang. Dr. Piffle mencatat bahwa kemiringan kepala Profesor sedikit berubah selama parade, yang dia tafsirkan sebagai "apresiasi diam-diam terhadap efisiensi logistik unggas Arktik."
+
+Dia "mengamati" Kontes Meniup Gelembung Beku, sebuah tradisi lokal yang aneh di mana warga mencoba meniup gelembung sabun terbesar yang akan membeku di udara sebelum pecah. Profesor Glacius, yang tertutup lapisan tipis es setelah kontes, dianggap oleh Dr. Piffle telah "merenungkan kefanaan keindahan dan sifat rapuh dari aspirasi bulat."
+
+Interaksinya dengan satwa liar juga menjadi sumber interpretasi tanpa akhir bagi Dr. Piffle. Selain perseteruannya yang sedang berlangsung dengan Si Bandit Oranye, seekor burung hantu salju yang bijaksana (mungkin kerabat dari yang sering mengunjungi jendela Dr. Piffle) terkadang hinggap di kepalanya. Dr. Piffle melihat ini bukan sebagai burung yang mencari tempat bertengger yang nyaman, tetapi sebagai "simposium interspesies tentang ontologi dingin," di mana kebijaksanaan kuno burung hantu bertemu dengan perenungan beku sang profesor. Percakapan mereka, tentu saja, terjadi pada tingkat telepati frekuensi rendah yang hanya dapat dirasakan oleh mereka yang sangat peka terhadap nuansa keheningan musim dingin (atau mereka yang memiliki imajinasi yang terlalu aktif).
+
+Dr. Piffle bahkan mengklaim telah merekam beberapa "pernyataan" penting dari Profesor Glacius. Ini biasanya terjadi ketika angin bertiup melalui ranting lengannya dengan cara tertentu, menghasilkan suara siulan yang samar. Dr. Piffle, dengan buku catatannya selalu siap, akan menerjemahkan siulan ini menjadi aforisme yang mendalam seperti, "Kepadatan adalah ilusi sementara," atau "Wortel adalah metafora," atau yang paling sering, suara yang sangat mirip dengan angin yang bertiup melalui ranting.
+
+Tentu saja, ada juga para skeptis. Reginald Stumbleduck, kepala Masyarakat Sejarah Lokal Frostopolis (dan saingan akademis Dr. Piffle, meskipun persaingan itu sebagian besar ada di kepala Piffle), pernah menyatakan secara terbuka bahwa Profesor Glacius "hanyalah tumpukan salju yang dibuat dengan baik." Dr. Piffle menanggapi ini dengan sebuah makalah setebal lima puluh halaman yang membantah keras, berjudul *Membedah Kedangkalan: Sebuah Kritik terhadap Penolakan Materialis terhadap Kesadaran Kristalin Non-Organik*. Stumbleduck dilaporkan menggunakannya sebagai tatakan gelas.
+
+## Bab Empat: Ujian Es dan Api (atau Setidaknya, Matahari)
+
+Setiap pahlawan menghadapi cobaan, dan Profesor Glacius tidak terkecuali, setidaknya menurut narasi heroik Dr. Piffle. Ancaman pertama datang dalam bentuk badai salju dahsyat yang dijuluki "Pembekuan Besar Tahun Itu". Angin melolong, salju turun begitu lebat sehingga orang tidak bisa melihat ujung hidung mereka sendiri (kecuali jika mereka adalah Profesor Glacius, yang hidungnya cukup menonjol). Warga Frostopolis meringkuk di dalam rumah, tetapi Profesor Glacius tetap teguh di posnya.
+
+Ketika badai reda, Profesor Glacius ditemukan sedikit lebih besar, tertutup lapisan salju segar yang berkilauan. Dr. Piffle tidak melihat ini sebagai penambahan massa yang sederhana. "Dia tidak hanya *bertahan*," tulisnya dengan penuh semangat. "Dia *mengasimilasi* kekacauan itu! Dia mengubah badai menjadi bagian dari dirinya, sebuah bukti ketahanan filosofisnya dalam menghadapi ketidakpastian!"
+
+Ancaman lain datang dari sumber yang lebih kecil tetapi sama berbahayanya: sekelompok anak-anak nakal yang dipersenjatai dengan bola salju. Mereka melihat Profesor Glacius sebagai target yang menggiurkan. Pertempuran sengit terjadi, atau lebih tepatnya, pemboman satu arah. Bola-bola salju menghantam tubuh Profesor, meninggalkan penyok dan kawah kecil.
+
+Dr. Piffle, yang kebetulan menyaksikan "serangan" ini dari balik tirai jendelanya sambil menyeruput cokelat panas, menggambarkannya sebagai "duel kehormatan yang tragis." Dia mencatat bahwa Profesor Glacius "menerima setiap pukulan dengan ketabahan yang tenang," seolah-olah memahami sifat sementara dari agresi fisik. Ketika anak-anak itu akhirnya bosan dan pergi, Dr. Piffle bergegas keluar untuk "menilai kerusakan medan perang" dan menyatakan bahwa Profesor Glacius telah "memenangkan kemenangan moral." Dia kemudian menghabiskan satu jam berikutnya dengan hati-hati menambal penyok-penyok itu dengan salju segar, sambil bergumam tentang "vandalisme terhadap monumen pemikiran."
+
+Namun, musuh terbesar Profesor Glacius bukanlah badai atau anak-anak, melainkan musuh bebuyutan semua makhluk salju: matahari musim semi. Ketika hari-hari mulai memanjang dan suhu udara merangkak naik di atas titik beku dengan kegigihan yang menyebalkan, eksistensi Profesor Glacius mulai terancam. Dr. Piffle mendeskripsikan periode ini dengan nada melankolis yang mendalam, menyebutnya sebagai "Akhir Zaman Es Pribadi."
+
+## Bab Lima: Pencairan Agung dan Warisan Basah
+
+Pencairan Profesor Glacius bukanlah peristiwa yang cepat atau tidak bermartabat, setidaknya tidak dalam catatan Dr. Piffle. Itu adalah proses yang lambat, meditatif, sebuah "dekonstruksi bertahap dari bentuk fisik menuju esensi cair." Setiap tetesan air yang menetes dari ujung hidung wortelnya dianggap oleh Dr. Piffle sebagai "air mata kebijaksanaan beku yang dilepaskan kembali ke alam."
+
+Dia menghabiskan berjam-jam duduk di bangku terdekat, mengamati proses itu dengan kesedihan seorang murid yang melihat gurunya menghilang. Dia mengklaim mendengar "kata-kata terakhir" Profesor Glacius dalam suara lembut tetesan air yang mengenai genangan di bawahnya. "Itu adalah simfoni perpisahan," bisiknya kepada seekor merpati yang kebingungan. "Sebuah pesan tentang siklus abadi, tentang transformasi..."
+
+Tentu saja, bagi pengamat yang kurang puitis, Profesor Glacius hanya meleleh. Bola-bolanya menyusut, lengannya terkulai, dan akhirnya, hanya tersisa genangan air, dua bongkahan batu bara, dua ranting, dan Wortel Gema Beku yang sekarang tampak sedikit layu.
+
+Dr. Piffle dengan hati-hati mengumpulkan relik-relik ini. Batu bara itu sekarang dipajang di atas perapiannya dalam sebuah kotak beludru, diberi label "Mata yang Melihat Segalanya (dan Sedikit Miring)." Ranting-ranting itu digunakan sebagai penunjuk buku dalam salinan *Kristalisasi Pikiran*-nya. Dan wortelnya?
+
+Di sinilah letak bagian paling aneh dari warisan Profesor Glacius. Dr. Piffle, dalam upaya putus asa untuk melestarikan "repositori kebijaksanaan" itu, memutuskan untuk mengawetkan Wortel Gema Beku dalam stoples berisi... acar bit. Mengapa acar bit? Tidak ada yang tahu pasti, bahkan mungkin Dr. Piffle sendiri. Mungkin dia kehabisan cuka biasa. Hasilnya adalah wortel oranye cerah yang sekarang berwarna ungu kemerahan yang aneh dan mengapung dengan sedih di antara irisan bit. Dr. Piffle mengklaim bahwa proses pengawetan ini telah "mengunci gema beku terakhir Profesor" dan bahwa jika Anda memegang stoples itu ke telinga Anda pada malam yang sangat sunyi, Anda masih bisa mendengar bisikan samar tentang termodinamika dan tupai.
+
+Biografi Dr. Piffle, *Kristalisasi Pikiran*, akhirnya diterbitkan sendiri dalam edisi terbatas sebanyak lima eksemplar (satu untuk dirinya sendiri, satu untuk perpustakaan lokal yang menyimpannya di bagian fiksi aneh, satu untuk Walikota Snoblizzard yang menggunakannya untuk menyeimbangkan meja yang goyang, satu hilang secara misterius, dan satu lagi dikirim ke kutub selatan dengan harapan penguin pos akan menganggapnya menarik).
+
+Meskipun dunia yang lebih luas mungkin tidak pernah sepenuhnya menghargai kehebatan Profesor Glacius, di sudut kecil Frostopolis, berkat upaya tak kenal lelah (dan mungkin sedikit delusi) dari Dr. Aloysius Piffle, legenda tentang manusia salju yang bijaksana itu tetap hidup. Setiap musim dingin, ketika salju pertama turun, anak-anak akan membuat manusia salju mereka sendiri, dan beberapa orang tua akan menunjuk ke arah Lapangan Kepingan Utama dan berkata, "Di sanalah dulu Profesor Glacius berdiri."
+
+Dan Dr. Piffle? Dia masih bisa ditemukan di sana setiap musim dingin, mengamati patung-patung salju baru dengan buku catatan di tangan, mencari tanda-tanda kesadaran kristalin berikutnya, memegang stoples acar wortelnya, mendengarkan gema dingin dari seorang pahlawan tiga bola yang riwayatnya sekarang tercatat, setidaknya, dalam satu buku yang sangat tebal dan sedikit basah. Keberadaan Profesor Glacius mungkin singkat, tetapi keabsurdan kisahnya, seperti acar bit yang bagus, tampaknya akan bertahan lama.
+
+---
+
+**Illustration:** "Eccentric old historian Dr. Aloysius Piffle, wearing a ridiculously thick parka, goggles perched on his forehead, beaming proudly beside a glass jar containing a single, slightly sad-looking, purplish carrot floating in beet brine. Behind him, the slightly lopsided ghost image of Professor Glacius the snowman shimmers faintly in the snowy town square of Frostopolis, complete with coal eyes and twig arms."

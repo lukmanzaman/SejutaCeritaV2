@@ -1,0 +1,76 @@
+# Ketika Seekor Kuda Nil Mengguncang Dunia Pergosipan
+
+Di Kota Mengambang, sebuah metropolis yang kanal-kanalnya lebih terkenal daripada jalan rayanya dan di mana logika seringkali mengambil cuti panjang, ketenaran adalah makhluk yang aneh. Ia bisa datang tiba-tiba, seperti hujan musiman yang salah tanggal, dan bisa menghilang secepat penjual gorengan saat ditanya resep rahasianya. Kisah ini adalah tentang puncak ketenaran yang paling tidak terduga, yang melibatkan seekor kuda nil bernama Hipolita Puspitasari dan pusaran gosip yang mengelilinginya seperti lalat di sekitar nangka matang.
+
+## Babak Pertama: Kemunculan Sang Diva Sungai
+
+Semua bermula di Kanal Cempedak, salah satu jalur air paling bergengsi di Kota Mengambang, bukan karena kebersihannya (itu mustahil), tapi karena menjadi tempat tinggal bagi beberapa spesies fauna air paling unik dan, belakangan ini, paling terkenal. Di antara buaya-buaya pemalas yang suka berjemur dan ikan lele raksasa yang diduga bisa menelan sepeda motor, hiduplah seekor kuda nil betina dengan keanggunan yang membingungkan. Namanya Hipolita Puspitasari, sebuah nama yang diberikan oleh Manajer Parlan, seorang pria paruh baya dengan kemeja batik yang selalu tampak sedikit kusut dan ambisi yang jauh lebih licin daripada belut listrik.
+
+Parlan menemukan Hipolita bukan dalam ekspedisi pencarian bakat yang glamor, melainkan saat ia secara tidak sengaja menjatuhkan kunci mobilnya ke Kanal Cempedak. Ketika ia sedang meratapi nasibnya di tepi kanal, sebuah kepala besar muncul dari air keruh, mengunyah sesuatu yang tampak seperti ban dalam bekas, dan dengan dengusan lembut, menyodorkan kunci mobil Parlan yang tersangkut di giginya yang menganga. Parlan, alih-alih berterima kasih dan pergi, melihat potensi. "Aura bintang!" serunya, mengabaikan tatapan bingung dari seekor bangau yang sedang bertengger di dekatnya. "Kau, Nona Kuda Nil, ditakdirkan untuk hal-hal besar!"
+
+Hipolita hanya menguap lebar, memperlihatkan bagian dalam mulutnya yang berwarna merah muda pucat. Bagi Parlan, itu adalah tanda persetujuan yang antusias. Sejak hari itu, ia mendedikasikan hidupnya untuk mengubah Hipolita Puspitasari dari sekadar mamalia semiakuatik besar menjadi ikon budaya pop Kota Mengambang. Tentu saja, komunikasi menjadi tantangan awal. Hipolita lebih banyak berkomunikasi melalui desahan dalam, kibasan ekor yang menciptakan pola riak air yang rumit, dan sesekali, semburan air dari lubang hidungnya. Parlan, dengan bakat interpretasi yang setara dengan dukun pembaca garis tangan, menerjemahkan semua ini menjadi pernyataan pers, tuntutan kontrak, dan bahkan inspirasi lirik lagu. "Desahan itu," jelas Parlan kepada Wawan Wartawan dari tabloid Kabar Kabur Kota Mengambang, "adalah refleksi mendalam Hipolita tentang kondisi kemanusiaan... atau mungkin dia hanya ingin rumput sungai jenis tertentu. Saya masih menganalisis frekuensinya."
+
+## Babak Kedua: Hipolita Menguasai Panggung (dan Kolam)
+
+Ketenaran Hipolita meroket dengan kecepatan yang membuat roket sungguhan tampak seperti siput yang kelelahan. Penampilan publik pertamanya adalah di acara pembukaan pusat perbelanjaan terapung terbaru, "Mall Air Sentosa". Alih-alih memotong pita, Hipolita diminta untuk... yah, hanya berada di sana, di kolam khususnya yang dibangun di lobi utama. Kehadirannya saja sudah cukup. Kerumunan berdesakan, kamera ponsel berkilauan, dan para sosialita berebut untuk mengambil *selfie* dengan latar belakang Hipolita yang sedang mengunyah semangka (permintaan khusus yang diterjemahkan Parlan dari kibasan telinga tertentu).
+
+Segera, tawaran *endorsement* mengalir deras. Hipolita menjadi bintang iklan untuk merek lumpur spa mewah "Lumpur Vuitton", yang mengklaim lumpur mereka diambil dari dasar kanal yang sama dengan tempat Hipolita biasa berendam (klaim yang kebenarannya sangat diragukan). Ia juga menjadi "duta" untuk kampanye keselamatan air, meskipun ironisnya, sebagian besar kecelakaan air di Kanal Cempedak disebabkan oleh perahu-perahu kecil yang oleng karena terlalu dekat saat mencoba melihat Hipolita.
+
+Parlan memastikan jadwal Hipolita padat. Ada sesi pemotretan (yang sebagian besar melibatkan fotografer yang mencoba mendapatkan sudut terbaik tanpa jatuh ke air), wawancara eksklusif (di mana Parlan yang menjawab semua pertanyaan sambil sesekali melirik Hipolita untuk "konfirmasi non-verbal"), dan bahkan peluncuran lini parfumnya sendiri, "Eau de Hippo", yang beraroma unik campuran bunga lili air, tanah basah, dan sedikit aroma misterius yang menurut Parlan adalah "intisari karisma alami". Parfum itu, anehnya, laku keras.
+
+Namun, di balik gemerlap ketenaran, kehidupan Hipolita tidak banyak berubah. Ia masih menghabiskan sebagian besar waktunya berendam, mengunyah tumbuhan air, dan sesekali mengeluarkan suara-suara kuda nil yang dalam. Satu hal yang menonjol adalah kesukaannya yang aneh pada jenis teratai tertentu – Teratai Jingga Bercak Ungu – yang hanya tumbuh di sudut terpencil Kanal Melati. Parlan sering mengeluh tentang betapa sulitnya mendapatkan pasokan teratai ini, tetapi ia tahu itu penting untuk menjaga *mood* sang bintang. "Diva memang punya selera unik," katanya kepada asistennya yang selalu basah kuyup, "terutama jika diva tersebut beratnya tiga ton."
+
+## Babak Ketiga: Intrik di Dunia Gosip
+
+Di mana ada selebriti, di situ ada gosip. Dan di Kota Mengambang, Wawan Wartawan dari Kabar Kabur adalah raja gosip yang tak tertandingi. Wawan memiliki hidung (secara harfiah, hidungnya cukup besar) untuk berita sensasional dan kemampuan untuk mengubah fakta sekecil upil menjadi skandal sebesar gunung. Kenaikan popularitas Hipolita adalah tambang emas baginya.
+
+Setiap gerakan Hipolita (atau ketiadaan gerakan, yang sama menariknya) menjadi berita utama. "SKANDAL! Hipolita Puspitasari Terlihat Mengabaikan Seekor Bebek Lokal! Apakah Ini Akhir dari Citra Ramahnya?" tulis Wawan di satu edisi. Di edisi lain: "TERUNGKAP! Diet Rahasia Hipolita: Hanya Makan Sisi Kiri Semangka! Apa Alasannya?". Parlan, meskipun pura-pura kesal, diam-diam menikmati publisitas gratis ini, bahkan kadang-kadang "secara tidak sengaja" membocorkan informasi remeh kepada Wawan, seperti preferensi Hipolita untuk berendam menghadap ke barat saat matahari terbenam.
+
+Namun, tidak semua orang senang dengan fenomena Hipolita. Renggo Rekatama, seorang aktor laga veteran yang terkenal dengan kumisnya yang lebih tebal dari alisnya dan film-filmnya yang berjudul seperti "Tendangan Naga Membelah Beton" dan "Cinta di Atas Bajaj Meledak", merasa tersaingi. Popularitasnya mulai meredup. Orang-orang lebih tertarik membahas pola tidur Hipolita daripada adegan pertarungan terbarunya di mana ia (dengan bantuan efek khusus yang meragukan) melompati sepuluh bajaj.
+
+"Ini tidak masuk akal!" gerutu Renggo kepada manajernya yang sama-sama berkumis. "Bagaimana bisa aku, Renggo Rekatama, kalah pamor dari seekor... mamalia basah? Dia bahkan tidak bisa mengucapkan dialognya sendiri!"
+
+Kecemburuan Renggo memuncak ketika ia dan Hipolita dijadwalkan tampil di acara bincang-bincang populer "Mata Najwa Show" (versi Kota Mengambang yang dipandu oleh seorang presenter wanita berkacamata dengan tatapan setajam silet bernama Nana Najwa). Di belakang panggung, Renggo mencoba mendekati Hipolita, mungkin untuk melontarkan komentar sinis atau sekadar memelototinya. Namun, Hipolita, yang sedang asyik mengunyah seikat kangkung premium, hanya mendengus pelan ke arahnya. Parlan segera menerjemahkan: "Ah, Renggo! Hipolita bilang dia mengagumi... eh... pilihan sepatumu! Sangat... klasik." Renggo, yang memakai sandal jepit karena sepatunya basah kecipratan air dari kolam Hipolita, semakin marah.
+
+Di sinilah benih-benih rencana jahat mulai tumbuh di benak Renggo yang dipenuhi rasa iri. Ia harus menjatuhkan Hipolita dari takhtanya. Tapi bagaimana caranya? Menantangnya duel? Tidak mungkin. Menyebarkan gosip? Wawan sudah menguasai bidang itu. Ia butuh sesuatu yang lebih licik, sesuatu yang menyerang inti dari persona Hipolita.
+
+## Babak Keempat: Skandal Teratai Jingga
+
+Wawan Wartawan mencium adanya berita besar. Sumber anonim (yang suaranya sangat mirip Renggo Rekatama yang mencoba menyamarkan suaranya dengan berbicara melalui kaleng biskuit) memberinya informasi panas. Informasi ini tidak berkaitan dengan percintaan rahasia atau penggelapan pajak lumpur spa, melainkan sesuatu yang jauh lebih spesifik dan aneh: Teratai Jingga Bercak Ungu.
+
+"Hipolita Puspitasari, sang idola air, ternyata punya rahasia kelam!" begitu judul berita utama Kabar Kabur edisi berikutnya. Artikel itu, yang ditulis dengan gaya hiperbola khas Wawan, menuduh Hipolita melakukan "monopoli ilegal" atas Teratai Jingga Bercak Ungu. Menurut sumber anonim Wawan, Hipolita, melalui Manajer Parlan, telah membeli *semua* pasokan teratai langka itu dari Kanal Melati, menyebabkan kelangkaan dan kenaikan harga yang merugikan para pecinta teratai lainnya (yang jumlahnya ternyata cukup banyak di Kota Mengambang).
+
+"Ini bukan hanya tentang bunga!" tulis Wawan dengan penuh semangat. "Ini tentang keserakahan! Ini tentang penyalahgunaan ketenaran! Apakah Hipolita Puspitasari benar-benar peduli pada penggemarnya, atau hanya pada perutnya yang tak pernah kenyang dan kebutuhannya akan teratai eksotis?"
+
+Skandal ini, yang kemudian dikenal sebagai "Teratai-gate", mengguncang Kota Mengambang. Publik terbelah. Beberapa membela Hipolita, menganggapnya sebagai korban fitnah. Yang lain, yang mungkin diam-diam sudah bosan dengan berita kuda nil, dengan cepat menghakiminya. Tagar #BoikotHipolita sempat menjadi *trending topic* di platform media sosial lokal, "Cicitan Burung".
+
+Parlan panik. Ia mencoba mengeluarkan pernyataan pers, mengklaim bahwa kesukaan Hipolita pada teratai itu murni karena alasan estetika dan pencernaan, bukan keserakahan. Ia bahkan mengatur konferensi pers darurat di tepi Kanal Cempedak. Namun, saat Parlan sedang berpidato dengan penuh semangat, Hipolita justru terlihat asyik meniup gelembung-gelembung udara, yang oleh beberapa wartawan sinis diinterpretasikan sebagai "ketidakpedulian yang arogan".
+
+Renggo Rekatama tersenyum puas di balik kumisnya. Rencananya berhasil. Popularitas Hipolita mulai goyah. Tawaran *endorsement* ditinjau ulang. Bahkan penjualan parfum "Eau de Hippo" dilaporkan menurun drastis.
+
+Namun, ada satu detail kecil yang terlewat oleh Renggo dan Wawan. Detail yang berhubungan dengan *mengapa* Hipolita sangat menyukai Teratai Jingga Bercak Ungu.
+
+## Babak Kelima: Kebenaran di Dasar Kanal
+
+Di tengah kekacauan "Teratai-gate", seorang ahli botani air amatir bernama Pak Bambu, yang biasanya menghabiskan waktunya mengamati lumut di bawah jembatan, memutuskan untuk menyelidiki Kanal Melati sendiri. Ia penasaran dengan kelangkaan mendadak Teratai Jingga Bercak Ungu.
+
+Setelah beberapa hari mengamati dengan sabar (dan sesekali harus menghindar dari perahu gondola yang nyasar), Pak Bambu menemukan sesuatu yang aneh. Teratai Jingga Bercak Ungu itu memang lenyap, tapi bukan karena diborong. Melainkan karena dimakan oleh sesuatu yang *bukan* Hipolita. Ia menemukan jejak lendir aneh dan sisa-sisa gigitan yang tidak cocok dengan pola makan kuda nil.
+
+Dengan bantuan jaring dan umpan berupa kembang tahu basi (yang ternyata sangat disukai makhluk misterius itu), Pak Bambu berhasil menangkap biang keladinya: sekelompok besar Siput Kanal Raksasa berwarna ungu kehitaman yang ternyata sangat rakus terhadap Teratai Jingga Bercak Ungu. Siput-siput ini berkembang biak dengan cepat dan memakan habis persediaan teratai.
+
+Lalu, mengapa Hipolita terus meminta teratai itu? Ternyata, Hipolita tidak memakan teratai itu untuk dirinya sendiri. Ia menggunakannya untuk tujuan yang lebih mulia (menurut standar kuda nil). Air liur Siput Kanal Raksasa itu, ketika bercampur dengan getah Teratai Jingga Bercak Ungu, menghasilkan reaksi kimia aneh yang membuat air di Kanal Melati menjadi sangat gatal bagi kuda nil. Hipolita, dengan insting alaminya, "mengumpulkan" teratai itu bukan untuk dimakan, tapi untuk dibawa ke bagian Kanal Cempedak yang lebih dalam dan membiarkannya membusuk di sana, menciptakan semacam "penghalang aroma" alami untuk mencegah siput-siput rakus itu bermigrasi ke wilayahnya. Ia sebenarnya sedang melindungi ekosistem mininya!
+
+Penemuan Pak Bambu, yang segera dilaporkan ke Kabar Kabur (setelah Wawan Wartawan meminta maaf secara pribadi dan mentraktirnya makan soto babat), mengubah segalanya. Hipolita Puspitasari bukan pelaku monopoli, melainkan pahlawan lingkungan tanpa tanda jasa!
+
+## Babak Keenam: Pasang Surut Ketenaran
+
+Gelombang opini publik berbalik secepat air bah di musim hujan. Hipolita kembali dipuja. Renggo Rekatama, yang keterlibatannya dalam penyebaran informasi palsu akhirnya terungkap (seseorang mengenali suara kaleng biskuitnya), menjadi bahan cemoohan. Karirnya yang sudah redup semakin gelap, dan ia dilaporkan terlihat mengikuti audisi untuk peran "Pohon Nomor Tiga" dalam sebuah drama panggung lokal.
+
+Hipolita Puspitasari kembali menikmati status selebritinya, meskipun kali ini dengan sedikit perubahan. Ia kini juga dihormati sebagai pakar lingkungan (versi kuda nil). Parlan dengan cepat memanfaatkan ini, meluncurkan lini produk baru: "Pupuk Kompos Ala Hipolita" (terbuat dari... yah, Anda bisa menebaknya) dan "Filter Air Alami Hipolita" (yang pada dasarnya hanya seember air kanal dengan foto Hipolita di atasnya).
+
+Namun, seperti semua hal di Kota Mengambang, ketenaran itu fana. Beberapa bulan kemudian, perhatian publik mulai beralih. Muncul sensasi baru: seekor kapibara yang bisa bermain angklung dengan hidungnya. Hipolita Puspitasari, sang mantan primadona, perlahan kembali ke kehidupannya yang lebih tenang di Kanal Cempedak. Ia masih sesekali muncul di berita, biasanya saat ia terlihat menguap atau berendam dengan gaya yang dianggap "artistik", tapi hiruk pikuk di sekelilingnya telah mereda.
+
+Manajer Parlan, selalu adaptif, kini sedang sibuk mencoba menegosiasikan kontrak rekaman untuk si kapibara pemain angklung. Hipolita sendiri tampaknya tidak terlalu peduli. Ia tetaplah Hipolita Puspitasari, seekor kuda nil yang pernah mengguncang dunia pergosipan Kota Mengambang, kini puas dengan ketenangan air kanal, semangkuk besar semangka, dan sesekali, seikat Teratai Jingga Bercak Ungu, bukan sebagai simbol skandal, tapi sebagai pengingat bisu akan absurditas ketenaran itu sendiri. Dan mungkin, ia hanya benar-benar menyukai rasa teratai itu. Siapa yang tahu pasti apa yang ada di pikiran seekor kuda nil selebriti?
+
+---
+**Illustration:** "A glamorous hippopotamus, Hipolita Puspitasari, wearing oversized sparkly sunglasses, lounging partially submerged in a murky canal in Kota Mengambang. She is surrounded by floating water lilies, including the rare orange-purple spotted ones. Her slightly frazzled manager, Manajer Parlan, wearing a batik shirt, stands precariously on the canal bank, holding a microphone towards the hippo's snout, while paparazzi in small boats frantically take pictures. In the background, the rival actor Renggo Rekatama glares from behind a pillar, holding a biscuit tin to his mouth."

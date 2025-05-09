@@ -1,0 +1,140 @@
+# Dilema Demografi Mamalia Bertanduk
+
+## Krisis di Persimpangan Jalan dan Padang Rumput
+
+Kota Antah-Berantah Raya, sebuah entitas urban yang keberadaannya sering kali hanya dikonfirmasi oleh petugas pajak yang sangat gigih dan peta yang digambar dengan krayon oleh seorang anak yang sedang bosan, sedang menghadapi sebuah dilema yang, terus terang saja, tidak pernah tercantum dalam buku panduan manajemen kota manapun. Masalahnya bukanlah lubang di jalan yang bisa menelan truk kecil (meskipun itu juga ada), bukan pula polusi udara yang membuat burung dara batuk-batuk dengan aksen Prancis (ini masih spekulasi), tetapi sesuatu yang jauh lebih berbulu dan bertanduk: rusa. Terlalu banyak rusa.
+
+Ini bukan sekadar "Oh, lihat, seekor rusa manis di taman!" jenis masalah. Ini adalah "Mengapa ada rusa mencoba menggunakan mesin fotokopi di lantai tiga kantor walikota dan mengapa ia terlihat sangat frustrasi dengan kertas yang macet?" jenis masalah. Kepadatan populasi rusa di dalam dan sekitar Antah-Berantah Raya telah mencapai tingkat yang, menurut standar ekologi manapun, hanya bisa digambarkan sebagai "absurd secara matematis dan sedikit berdesakan".
+
+Rusa-rusa ini, tampaknya didorong oleh tekanan demografis yang luar biasa atau mungkin hanya kebosanan kolektif yang mendalam, telah mulai mengadopsi perilaku yang biasanya hanya terlihat pada komuter jam sibuk yang kurang tidur. Mereka terlihat mengantre—dengan kesabaran yang membingungkan—di depan mesin-mesin ATM yang jelas-jelas tidak mengeluarkan lumut atau beri segar. Kelompok-kelompok rusa terlihat berkumpul di halte bus, menatap papan jadwal dengan ekspresi kosong yang sama seperti penumpang manusia lainnya, meskipun upaya mereka untuk benar-benar naik bus biasanya berakhir dengan tanduk yang tersangkut di pintu dan permintaan maaf yang canggung dari sopir. Ada laporan yang belum dikonfirmasi tentang seekor rusa muda yang mencoba mendaftar kursus tembikar malam, diduga karena ingin "mengekspresikan keterasingan interiornya melalui medium tanah liat".
+
+Situasi ini telah berevolusi dari sekadar gangguan kecil menjadi krisis skala kota. Rusa-rusa mulai memakan tanaman hias di lobi gedung perkantoran (dengan preferensi yang jelas untuk pakis boston), menyebabkan kemacetan lalu lintas dengan memutuskan untuk tidur siang massal di tengah persimpangan tersibuk, dan—yang paling mengkhawatirkan bagi beberapa faksi di dewan kota—mereka mulai mengembangkan selera terhadap musik jazz fusion, sering terlihat mengangguk-anggukkan kepala secara ritmis di dekat jendela klub malam yang bocor suaranya.
+
+Pemerintah kota, yang biasanya sibuk memperdebatkan warna optimal untuk tempat sampah daur ulang atau meresmikan patung baru yang secara samar menyerupai gabungan antara penjepit kertas dan seekor luak yang bingung, akhirnya terpaksa mengakui bahwa mereka memiliki masalah rusa. Dan masalah ini membutuhkan solusi. Atau setidaknya, seseorang untuk disalahkan. Di sinilah Hermanus Pinglek masuk ke dalam narasi, membawa serta tas kerjanya yang usang dan obsesi yang tidak sehat terhadap statistik fauna.
+
+## Hermanus Pinglek dan Seni Sensus Subjektif
+
+Hermanus Pinglek adalah tipe pegawai negeri sipil yang namanya terdengar seperti bunyi sendok jatuh di lantai keramik. Bekerja di Kantor Sensus Fauna Tak Lazim (KSFTL)—sebuah departemen yang keberadaannya sering dilupakan bahkan oleh departemen lain di gedung yang sama—Hermanus adalah seorang pria yang menemukan kebahagiaan sejati dalam data yang rapi dan formulir yang terisi penuh. Krisis kepadatan rusa adalah momen puncaknya, kesempatan untuk membuktikan relevansi KSFTL dan, yang lebih penting, untuk menggunakan Formulir Sensus Rusa SR-71X/B yang telah ia rancang dengan susah payah selama bertahun-tahun dalam kesunyian kantornya yang remang-remang.
+
+Formulir SR-71X/B bukanlah formulir sensus biasa. Selain pertanyaan standar seperti "Jumlah anggota keluarga rusa" dan "Preferensi jenis rumput (pilih semua yang relevan)", formulir ini memiliki bagian-bagian yang membuat rekan-rekan Hermanus di departemen lain (jika mereka tahu keberadaannya) akan mengernyitkan dahi. Ada pertanyaan tentang "Sudut kemiringan tanduk saat merenungkan makna fajar", skala Likert untuk "Tingkat kepuasan terhadap kualitas embun pagi", dan yang paling terkenal, sebuah kolom esai wajib berjudul "Uraikan Filosofi Hidup Rusa Anda dalam Minimal 50 Jejak Kaki (atau setara verbal jika memungkinkan)".
+
+Hermanus mendekati tugasnya dengan keseriusan seorang ahli bedah otak yang sedang membedah puding. Ia menghabiskan pagi harinya mencoba mengukur bayangan tanduk rusa saat bulan purnama (sebuah metode yang ia klaim memiliki akurasi "plus minus satu rusa utuh"), sore harinya mencoba melakukan wawancara mendalam dengan rusa-rusa yang tampak termenung di taman kota ("Jadi, ceritakan tentang hubungan Anda dengan induk Anda... Apakah ia seekor pendengar yang baik?"), dan malam harinya meratapi tingkat pengembalian formulir yang sangat rendah.
+
+Kesulitannya tidak hanya bersifat logistik. Bahasa menjadi penghalang utama. Meskipun Hermanus membawa kamus "Percakapan Dasar Rusa-Manusia" (sebuah publikasi yang diragukan keakuratannya dan sebagian besar berisi variasi dari kata "merumput"), komunikasi sering kali berakhir dengan tatapan kosong dari kedua belah pihak. Ia juga harus bersaing dengan gangguan perkotaan. Suatu kali, wawancara yang menjanjikan dengan seekor rusa jantan tua yang bijaksana terputus karena rusa tersebut tiba-tiba teringat bahwa ia terlambat untuk kelas yoga kambing percobaan gratis di pusat komunitas.
+
+Detail kecil yang selalu menyertai Hermanus adalah peniti dasi berbentuk wortel yang berkilauan aneh. Itu adalah hadiah dari bibinya yang eksentrik, yang mengklaim menemukannya di dalam sebuah kubis saat terjadi gerhana bulan parsial. Hermanus memakainya setiap hari lebih karena kebiasaan daripada alasan estetika. Dia tidak tahu bahwa logam oranye kusam dari peniti itu bukanlah kuningan murahan, melainkan elemen trans-uranik langka yang hanya terbentuk secara alami di inti bintang neutron yang sedang bersin – sebuah detail yang, seperti banyak detail kecil dalam hidup, menunggu momen yang tepat untuk menjadi sangat, sangat penting.
+
+Sementara Hermanus berjuang dengan birokrasi dan kebisuan hewan, kekuatan lain sedang bergerak di Kota Antah-Berantah Raya, sebuah kekuatan yang jauh lebih flamboyan dan jauh lebih sedikit tertarik pada akurasi data.
+
+## Seruni Puspawarna Melawan Arus (dan Tanduk)
+
+Jika Hermanus Pinglek adalah prosa birokrasi, maka Seruni Puspawarna adalah puisi surealis yang ditulis dengan tinta neon di atas daun talas. Seorang aktivis hak-hak binatang dengan kecenderungan dramatis yang kuat dan pemahaman yang agak longgar tentang konsep "realitas", Seruni melihat krisis rusa bukan sebagai masalah kepadatan, tetapi sebagai kegagalan kolektif masyarakat urban untuk memahami *jiwa* rusa.
+
+"Ini bukan tentang jumlah!" serunya dalam sebuah rapat dewan kota darurat, sambil mengibarkan spanduk yang terbuat dari karung goni bekas dengan tulisan "Rusa Juga Butuh Ruang Ekspresi Emosional!" yang ditulis dengan saus tomat. "Ini tentang empati! Tentang menyediakan platform bagi narasi eksis... eh, narasi *personal* mereka!"
+
+Metode advokasi Seruni sama uniknya dengan pandangannya. Dia meluncurkan kampanye "Peluk Seekor Rusa Hari Ini (dengan Persetujuan Tertulis Tentunya)", yang dengan cepat dihentikan setelah beberapa insiden tanduk-tersangkut-di-sweater dan satu kasus rusa yang mencoba memeluk balik terlalu antusias, mengakibatkan seorang warga terjepit di antara rusa dan mesin penjual minuman otomatis selama dua jam.
+
+Puncak kampanyenya adalah serangkaian pertunjukan tari interpretatif di alun-alun kota. Mengenakan kostum rusa raksasa yang dibuat dengan penuh semangat dari kardus bekas, bulu kemoceng yang dicat coklat, dan dua corong minyak tua sebagai tanduk, Seruni akan bergerak melintasi alun-alun, mencoba meniru apa yang ia yakini sebagai "penderitaan batin rusa urban". Gerakannya adalah campuran aneh antara balet, pantomim, dan seseorang yang mencoba melepaskan permen karet dari sepatunya. Penontonnya sebagian besar terdiri dari turis yang bingung, merpati, dan kadang-kadang, beberapa rusa asli yang tampak lebih tertarik pada rumput di tepi alun-alun daripada pada representasi artistik penderitaan mereka.
+
+Dialog antara Seruni dan pejabat kota seringkali merupakan mahakarya kesalahpahaman.
+"Nona Puspawarna," kata seorang anggota dewan yang lelah, "kita perlu solusi praktis. Rencana relokasi, mungkin? Pagar yang lebih tinggi?"
+"Relokasi?" Seruni tersentak, kostum kardusnya berderit. "Anda tidak bisa merelokasi *perasaan*, Tuan! Anda perlu membangun jembatan pemahaman! Mungkin lokakarya komunikasi antarspesies? Atau program pertukaran budaya di mana warga tinggal di hutan selama seminggu dan rusa mencoba menjalankan kedai kopi?"
+"Saya rasa peraturan zonasi tidak mengizinkan rusa menjalankan kedai kopi," gumam pejabat itu.
+"Ah, peraturan!" cibir Seruni. "Selalu menghalangi koneksi jiwa yang otentik!"
+
+Selebaran protesnya, yang dicetak dengan susah payah di atas daun pisang kering menggunakan jus bit sebagai tinta, menyebar ke seluruh kota, meskipun sebagian besar berakhir sebagai camilan bagi kambing-kambing liar atau digunakan oleh warga sebagai alas gelas darurat. Slogannya termasuk "Tandukku Mungkin Besar, Tapi Hatiku Lebih Besar!", "Berhenti Menghitung, Mulai Merasakan!", dan "Legalisasi Lamunan Siang Hari untuk Semua Spesies!".
+
+Meskipun metodenya eksentrik, semangat Seruni yang tak tergoyahkan mulai menarik perhatian media lokal, yang lebih tertarik pada nilai hiburan dari seorang wanita dewasa menari seperti rusa daripada pada nuansa krisis demografi itu sendiri. Tanpa disadari, Seruni Puspawarna, dalam keanehannya, menjadi suara publik—meskipun suara yang agak serak dan sering teredam oleh kardus—dari dilema rusa di Antah-Berantah Raya.
+
+## Perspektif dari Balik Rerumputan
+
+Sementara manusia berdebat, menari, dan menghitung, kehidupan di antara rerumputan dan trotoar kota terus berjalan bagi para rusa itu sendiri, meskipun dengan tingkat stres yang meningkat secara signifikan. Dari sudut pandang mereka, situasinya sama membingungkannya, jika tidak lebih.
+
+Rudolfo Tanduk-Gemerlap, seekor rusa jantan muda dengan obsesi pada simetri tanduknya dan kilau alaminya, merasa sangat tertekan. Dahulu kala, Lembah Rumput Bergoyang Malas adalah tempat yang tenang di mana ia bisa menghabiskan berjam-jam mengagumi bayangannya di permukaan kolam yang tenang, atau dengan hati-hati memoles ujung tanduknya dengan lumut pilihan. Sekarang, lembah itu lebih mirip stasiun kereta api pada jam sibuk. Setiap kali ia mencoba menemukan sudut yang tenang untuk perawatan diri, pasti ada rusa lain yang menyenggolnya, menginjak lumut terbaiknya, atau—yang paling parah—memiliki tanduk yang jelas-jelas tidak simetris dalam jarak pandangnya, merusak seluruh suasana estetikanya.
+
+"Ruang pribadi," keluh Rudolfo dalam hati (komunikasi rusa sebagian besar bersifat telepatik-emosional, yang membuatnya sulit untuk dikutip secara akurat, tetapi intinya adalah keluhan tentang ruang pribadi), "Apakah itu konsep yang terlalu sulit dipahami? Aku hanya butuh beberapa meter persegi tanpa gangguan visual tanduk inferior!" Frustrasinya memuncak ketika seekor rusa remaja yang kikuk secara tidak sengaja menggores salah satu cabang tanduk kesayangannya saat mencoba mengambil buah beri liar yang jatuh di dekatnya. Bagi Rudolfo, ini adalah tragedi pribadi yang setara dengan goresan pada mobil sport klasik.
+
+Di sisi lain spektrum pemikiran rusa, ada Ruminah Pikir-Rumit. Seekor rusa betina paruh baya dengan tatapan mata yang menunjukkan pemikiran yang jauh lebih kompleks daripada sekadar "di mana rumput terdekat?", Ruminah melihat kepadatan ini bukan sebagai masalah, tetapi sebagai peluang strategis. Selama bertahun-tahun, komunitas rusa telah terlibat dalam sengketa perbatasan yang berkepanjangan dengan klan tupai lokal mengenai hak atas pohon ek besar di tepi lembah. Para tupai, dengan kelincahan dan kemampuan mereka untuk menjatuhkan biji ek ke kepala rusa dari ketinggian, selalu unggul.
+
+"Kepadatan ini," pikir Ruminah sambil mengunyah sehelai rumput dengan penuh pertimbangan, "adalah kekuatan negosiasi. Jumlah kita sekarang cukup untuk membentuk... *blokade*." Dia mulai secara diam-diam mengorganisir rusa-rusa lain, bukan dengan pidato yang berapi-api, tetapi dengan tatapan penuh arti dan anggukan kepala yang strategis saat melewati rusa lain. Rencananya melibatkan penggunaan massa rusa untuk secara perlahan tapi pasti menggeser "zona nyaman" mereka ke arah pohon ek, secara efektif mendorong tupai keluar melalui tekanan populasi murni. Ini adalah permainan geopolitik versi padang rumput, dimainkan dengan kesabaran dan banyak pengunyahan.
+
+Dalam kolom "Filosofi Hidup Rusa" di formulir SR-71X/B milik Hermanus (yang entah bagaimana berhasil sampai ke dekat Ruminah, mungkin tertiup angin atau ditinggalkan oleh petugas sensus yang putus asa), Ruminah tidak menulis kata-kata. Sebaliknya, ia dengan hati-hati membuat serangkaian jejak kaki kecil yang rumit, membentuk pola yang bagi mata manusia tampak acak, tetapi bagi siapa saja yang memahami semiotika jejak kaki rusa tingkat lanjut, itu adalah diagram taktis yang brilian untuk operasi "Rebut Kembali Ek". Sayangnya, tidak ada seorang pun di KSFTL yang memiliki kualifikasi dalam semiotika jejak kaki rusa tingkat lanjut. Setidaknya, belum.
+
+## Profesor Gembulono Menawarkan Solusi (atau Bencana Baru)
+
+Di tengah kekacauan birokrasi, aktivisme teatrikal, dan intrik antarspesies, muncul secercah harapan—atau mungkin hanya lampu sorot yang diarahkan ke arah yang salah—dari sudut akademis kota yang paling berdebu. Profesor Quentin Gembulono, seorang pria yang tubuhnya tampak meniru bentuk buah pir dan yang antusiasmenya terhadap ilmu pengetahuan hanya dilampaui oleh kecenderungannya untuk menumpahkan teh pada makalah penelitian penting, tiba-tiba menemukan dirinya relevan untuk pertama kalinya dalam karirnya yang panjang dan sebagian besar diabaikan.
+
+Profesor Gembulono adalah Kepala (dan satu-satunya anggota) Departemen Fisika Eksotis dan Fenomena Tak Terjelaskan di Universitas Lokal Antah-Berantah (ULAB). Selama bertahun-tahun, teorinya telah menjadi bahan tertawaan di kalangan rekan-rekannya yang lebih konvensional. Teorinya yang paling terkenal adalah "Prinsip Kompresibilitas Rusa", sebuah gagasan yang menyatakan bahwa di bawah tekanan lingkungan dan sosial tertentu, partikel-partikel fundamental yang menyusun seekor rusa—"rusaton", begitu ia menyebutnya—dapat memasuki keadaan kuantum yang aneh, memungkinkan rusa secara kolektif untuk menempati ruang fisik yang lebih kecil daripada yang seharusnya dimungkinkan oleh hukum fisika standar. "Ini seperti melipat cucian," jelasnya antusias kepada siapa saja yang mau (atau tidak mau) mendengarkan, "tapi dengan lebih banyak tanduk dan potensi paradoks temporal."
+
+Selama bertahun-tahun, Profesor Gembulono telah bekerja di laboratorium bawah tanahnya yang lembap (yang sebenarnya adalah ruang ketel uap tua yang ia klaim kembali atas nama ilmu pengetahuan), mencoba membuktikan teorinya. Hasilnya adalah Mesin Pengurai Kepadatan Partikel Rusa (MPKPR), sebuah perangkat mengerikan yang tampak seperti persilangan antara mesin cuci industri, organ pipa gereja, dan sarang burung unta yang sangat besar. Mesin itu berdengung dengan energi yang tidak menyenangkan, memancarkan bau samar kol ungu yang difermentasi (sumber daya utamanya, menurut sang profesor), dan dihiasi dengan lebih banyak tombol, tuas, dan lampu berkedip daripada kokpit pesawat ruang angkasa fiksi ilmiah anggaran rendah.
+
+Krisis kepadatan rusa adalah kesempatan emas bagi Profesor Gembulono. Dengan data sensus Hermanus yang menunjukkan angka-angka yang mustahil secara fisik (menurut fisika *konvensional*), dan perilaku rusa yang semakin aneh, tiba-tiba "Prinsip Kompresibilitas Rusa" tidak terdengar begitu gila lagi. Setidaknya, tidak lebih gila dari rusa yang mencoba memesan latte kedelai.
+
+Dia mempresentasikan temuannya kepada dewan kota dalam sebuah presentasi PowerPoint yang melibatkan banyak animasi clip-art rusa yang berputar dan efek suara ledakan yang tidak perlu. "Dengan MPKPR," ia mengumumkan dengan bangga, "kita tidak perlu merelokasi rusa! Kita bisa... *mengkondensasi* mereka sedikit! Hanya sedikit penyesuaian spasial-temporal, aman sepenuhnya! Mungkin."
+
+Meskipun skeptis, dewan kota mulai putus asa. Mereka memberi Profesor Gembulono izin terbatas untuk menguji prototipe MPKPR-nya di Lembah Rumput Bergoyang Malas, dengan syarat ia tidak secara tidak sengaja mengubah rusa menjadi selai atau membuka portal ke dimensi yang dihuni oleh makhluk yang terbuat dari keju cottage. Profesor Gembulono, yang dipenuhi oleh optimisme buta seorang ilmuwan di ambang penemuan besar (atau bencana spektakuler), dengan gembira menyetujui.
+
+## Kekacauan Mencapai Puncaknya
+
+Hari-hari menjelang uji coba MPKPR adalah periode kekacauan yang meningkat di Antah-Berantah Raya. Rusa-rusa, mungkin merasakan perubahan di udara atau hanya semakin bosan, meningkatkan perilaku aneh mereka. Sekelompok rusa terlihat mencoba membentuk komite perencanaan kota mereka sendiri, menggunakan ranting dan kerikil untuk membuat model skala Lembah Rumput Bergoyang Malas yang mereka usulkan untuk direnovasi dengan lebih banyak area berjemur dan "jalur perenungan" khusus. Upaya ini terhambat oleh ketidaksepakatan internal mengenai lokasi optimal air mancur lumut dekoratif.
+
+Hermanus Pinglek hampir mencapai titik puncaknya. Data sensusnya menjadi semakin tidak masuk akal. Beberapa formulir kembali dengan jawaban di kolom filosofi hidup yang tampak seperti puisi haiku tentang kesia-siaan eksistensi, sementara yang lain hanya berisi noda lumpur yang mencurigakan. Grafiknya menunjukkan populasi rusa tumbuh secara eksponensial, namun juga menyusut secara bersamaan di beberapa kuadran kota, sebuah anomali statistik yang membuatnya terjaga di malam hari, bergumam tentang deviasi standar dan outlier bertanduk. Peniti dasi wortelnya tampak berkilauan lebih terang dari biasanya di bawah lampu kantornya yang redup, meskipun ia terlalu sibuk untuk memperhatikan.
+
+Seruni Puspawarna, melihat uji coba MPKPR sebagai ancaman eksistensial (kali ini ia benar-benar menggunakan kata itu) terhadap integritas jiwa rusa, meningkatkan protesnya. Dia mengorganisir apa yang dia sebut sebagai "opera rusa pertama di dunia", yang dipentaskan di tangga balai kota. Opera tersebut, berjudul "Tanduk dan Penderitaan", menampilkan Seruni dalam peran utama sebagai Rusa Betina yang Disalahpahami, dengan paduan suara yang terdiri dari beberapa sukarelawan manusia yang mengenakan telinga rusa palsu dan mencoba meniru suara panggilan kawin rusa (dengan hasil yang beragam dan seringkali memalukan). Pertunjukan itu sebagian besar tidak dapat dipahami tetapi secara mengejutkan cukup emosional, terutama bagian aria di mana Seruni meratapi hilangnya "ruang siku metafisik".
+
+Sementara itu, Profesor Gembulono dengan panik melakukan persiapan akhir pada MPKPR. Dia terlihat berlarian di sekitar kota, membeli kol ungu dalam jumlah besar dari pasar petani, meminjam kabel jumper dari bengkel mobil terdekat, dan mencoba menjelaskan kepada petugas perpustakaan mengapa ia membutuhkan semua buku tentang teori dawai dan resep acar kuno. Optimismenya sedikit goyah ketika mesin mulai mengeluarkan suara dengungan aneh yang terdengar seperti lebah raksasa mencoba menyanyikan lagu kebangsaan secara terbalik.
+
+Situasi di Lembah Rumput Bergoyang Malas menjadi tegang. Rusa-rusa tampak gelisah. Ruminah Pikir-Rumit melihat kehadiran mesin aneh itu sebagai gangguan potensial terhadap rencana pengambilalihan pohon eknya. Rudolfo Tanduk-Gemerlap hanya ingin semua orang pergi sehingga ia bisa memeriksa apakah goresan di tanduknya sudah hilang. Kota Antah-Berantah Raya menahan napas kolektifnya, tidak yakin apakah mereka berada di ambang solusi ajaib atau hanya jenis masalah baru yang lebih aneh.
+
+## Momen Penentu di Lembah Rumput Bergoyang Malas
+
+Hari uji coba MPKPR tiba dengan langit kelabu yang merenung, seolah-olah cuaca itu sendiri tidak yakin apa yang harus dirasakan tentang peristiwa yang akan datang. Lembah Rumput Bergoyang Malas dipenuhi oleh kerumunan yang aneh: pejabat kota yang gugup, wartawan yang mencari sensasi, Seruni Puspawarna dan para pengikutnya yang memegang spanduk "Jangan Kondensasi Sahabat Bertanduk Kami!", Hermanus Pinglek yang mencengkeram clipboard-nya seolah itu pelampung di lautan kebingungan, dan tentu saja, Profesor Gembulono yang berkeringat deras di samping mesinnya yang berdengung tidak menyenangkan. Rusa-rusa sendiri berkumpul di kejauhan, mengamati proses dengan campuran rasa ingin tahu dan ketidakpedulian yang khas.
+
+"Baiklah!" seru Profesor Gembulono, mencoba terdengar percaya diri di atas dengungan mesin. "Saatnya untuk sedikit... penyesuaian kepadatan! Jangan khawatir, ini seperti... eh... merapikan lemari yang berantakan, tapi untuk seluruh populasi spesies!"
+
+Dia mulai menekan tombol dan memutar kenop dengan antusiasme yang mengkhawatirkan. MPKPR mulai bergetar hebat. Lampu-lampu berkedip tak menentu. Bau kol ungu semakin menyengat. Tiba-tiba, mesin mengeluarkan suara batuk yang keras dan mati.
+
+"Oh, sial," gumam Profesor Gembulono. "Kurasa aku lupa... sesuatu."
+
+Hening sejenak. Para pejabat tampak lega sekaligus kecewa. Seruni mulai mempersiapkan pidato kemenangan tentang kekuatan jiwa atas teknologi yang tidak berperasaan. Hermanus menghela napas, bersiap untuk kembali ke data sensusnya yang membingungkan.
+
+Saat itulah Hermanus, dalam keputusasaannya, bersandar pada panel kontrol MPKPR. Tanpa sengaja, peniti dasi wortelnya menyentuh dua terminal logam yang terbuka dan tidak berlabel.
+
+Terjadi ledakan cahaya biru yang lembut, bukan ledakan keras. Mesin itu berdengung hidup kembali, tetapi kali ini dengan nada yang harmonis dan menenangkan. Medan energi yang nyaris tak terlihat menyebar ke seluruh lembah. Rusa-rusa, alih-alih menyusut atau berubah menjadi selai, tiba-tiba tampak... lebih santai. Mereka mulai menyebar, tidak lagi berdesakan. Beberapa mulai merumput dengan tenang, yang lain berbaring menikmati cahaya redup. Perasaan tegang dan sesak yang menyelimuti lembah itu lenyap.
+
+"Apa... apa yang terjadi?" tanya walikota, menyipitkan mata.
+
+Profesor Gembulono tampak sama bingungnya. "Aku... aku tidak tahu. Seharusnya tidak melakukan itu. Logam peniti itu... komposisinya..." Dia menatap Hermanus, lalu ke peniti wortelnya yang sekarang sedikit berasap.
+
+Saat itulah Ruminah Pikir-Rumit, yang telah mengamati dari pinggir, mendekat. Dengan keanggunan yang tak terduga, ia menggunakan moncongnya untuk menunjuk ke formulir sensus SR-71X/B yang tergeletak di tanah, tepat ke arah jejak kaki rumit yang ia tinggalkan di kolom filosofi hidup.
+
+Hermanus, didorong oleh intuisi yang tiba-tiba, mengambil formulir itu. Dia menatap pola jejak kaki itu, lalu ke panel kontrol MPKPR yang sekarang berdengung lembut. Pola jejak kaki itu... cocok dengan susunan beberapa tombol dan lampu pada mesin yang tidak ia perhatikan sebelumnya. Itu bukan diagram taktis untuk perang tupai. Itu adalah... instruksi manual. Atau setidaknya, kunci aktivasi untuk fungsi yang berbeda.
+
+"Sepertinya," kata Hermanus perlahan, "mesin ini tidak dirancang untuk mengompres rusa."
+
+"Lalu untuk apa?" tanya Seruni, menurunkan spanduknya sedikit.
+
+Cahaya lembut dari mesin menyinari lembah. Rusa-rusa tampak puas. Beberapa bahkan terlihat tersenyum, jika rusa bisa tersenyum.
+
+"Saya pikir," lanjut Hermanus, menunjuk ke arah rusa-rusa yang sekarang memiliki banyak ruang di antara mereka, "mesin ini dirancang untuk... *menghilangkan kebosanan*."
+
+## Resolusi yang Tidak Sepenuhnya Memuaskan (tapi Lucu)
+
+Ternyata, Profesor Gembulono, dalam kejeniusannya yang eksentrik, secara tidak sengaja telah menciptakan bukan mesin kompresi, tetapi generator medan anti-kebosanan skala besar. Peniti dasi wortel Hermanus, dengan logam langka dari bintang neutron bersin, bertindak sebagai katalis yang sempurna. Dan pola jejak kaki Ruminah adalah urutan aktivasi yang tepat (bagaimana ia tahu adalah misteri yang mungkin tidak akan pernah terpecahkan, mungkin melibatkan mimpi atau bisikan dari angin).
+
+Masalah di Antah-Berantah Raya bukanlah kepadatan fisik rusa (Misdirection). Itu adalah kepadatan *psikologis*. Rusa-rusa itu begitu bosan dengan rutinitas merumput dan menghindari mobil sehingga mereka secara kolektif mulai memproyeksikan ilusi kepadatan dan mengadopsi perilaku perkotaan sebagai bentuk hiburan massal yang aneh. Mereka tidak benar-benar *ingin* naik bus atau menggunakan ATM; mereka hanya tidak punya hal lain yang lebih baik untuk dilakukan.
+
+MPKPR, atau sekarang mungkin lebih tepat disebut Mesin Penghilang Kebosanan Fauna (MPKF), memancarkan gelombang halus yang merangsang pusat kesenangan dan keingintahuan di otak rusa (dan mungkin beberapa manusia yang sensitif di dekatnya, menjelaskan mengapa beberapa wartawan tiba-tiba mulai menulis puisi tentang awan). Rusa-rusa itu tiba-tiba menemukan kembali kegembiraan sederhana dalam hidup: rasa rumput yang berbeda, pola menarik di kulit pohon, permainan kejar-kejaran yang menyenangkan. Mereka tidak lagi merasa perlu meniru manusia atau berdesak-desakan hanya untuk merasakan sesuatu.
+
+Kota Antah-Berantah Raya kembali ke keadaan normal yang relatif. Rusa-rusa kembali ke habitat alami mereka (meskipun beberapa masih sesekali terlihat mengintip ke jendela kelas tembikar dengan penuh kerinduan). Hermanus Pinglek diberi tugas baru: merancang Formulir Sensus Tingkat Kebahagiaan Rusa (FSTKR-Alpha), yang melibatkan pertanyaan tentang "Frekuensi Lamunan Menyenangkan per Hari" dan "Skala Kepuasan Terhadap Tekstur Daun". Peniti dasi wortelnya disita atas nama ilmu pengetahuan, tetapi ia diberi lencana kehormatan "Penyelamat Spasial Tidak Sengaja".
+
+Seruni Puspawarna mengklaim kemenangan, menyatakan bahwa "pendekatan holistik dan empatik"-nya (yaitu, menari dengan kostum kardus) telah "membuka hati kota terhadap kebutuhan jiwa rusa", meskipun tidak ada yang cukup yakin bagaimana itu terhubung dengan mesin anti-bosan. Dia sekarang sedang merencanakan lokakarya komunikasi antarspesies menggunakan interpretasi musik jazz dan boneka jari.
+
+Profesor Gembulono menjadi selebriti lokal, meskipun ia masih belum sepenuhnya yakin bagaimana mesinnya bekerja. Dia sekarang sedang mencoba mengadaptasi teknologi MPKF untuk mengatasi kebosanan pada tanaman hias dan pegawai negeri sipil tingkat menengah.
+
+Ruminah Pikir-Rumit, dengan lembah yang sekarang lebih tenang, akhirnya bisa fokus pada masalah tupai. Tanpa gangguan kepadatan, ia menerapkan strategi baru yang melibatkan penempatan strategis buah beri yang sangat matang untuk menarik perhatian musuh bebuyutannya.
+
+Rudolfo Tanduk-Gemerlap akhirnya mendapatkan ruang pribadi yang ia dambakan. Ia ditemukan menghabiskan sore harinya dengan damai, mengagumi pantulan tanduknya yang sekarang tanpa goresan di genangan air hujan yang tenang, benar-benar puas dengan estetika pribadinya di dunia yang tiba-tiba terasa jauh lebih luas. Dan di Kota Antah-Berantah Raya, kehidupan terus berjalan, sedikit lebih aneh, sedikit lebih tenang, dan dengan apresiasi baru terhadap potensi tak terduga dari kebosanan, kol ungu, dan peniti dasi yang tidak biasa.
+
+---
+**Illustration:** "A slightly frazzled civil servant, Hermanus Pinglek, wearing a comically large carrot-shaped tie pin that glows faintly, trying to hand a ridiculously complex census form (SR-71X/B) to a deer patiently waiting in line behind humans at an empty ATM machine in a bustling, slightly dilapidated city square. In the background, another figure, Seruni Puspawarna, is performing an interpretive dance dressed in a giant, clumsy cardboard deer costume amidst a crowd of bored-looking, but numerous, deer."

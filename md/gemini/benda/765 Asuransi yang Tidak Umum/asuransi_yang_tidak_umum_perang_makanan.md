@@ -1,0 +1,108 @@
+# Insiden Puding Balistik Di Pesta Bajak Laut Lansia
+
+## Filateli Tart dan Firasat Buruk
+
+Pak Broto Wiguno adalah seorang pria dengan hobi yang, dalam spektrum keanehan manusiawi, mungkin berada di antara mengoleksi debu pusar selebriti dan melatih tupai bermain catur antar galaksi. Ia adalah seorang filatelis kue tart. Bukan, ia tidak mengumpulkan perangko bergambar koki atau oven. Ia secara spesifik mengoleksi perangko—asli maupun yang ia desain sendiri dengan tingkat detail mengerikan—yang menampilkan berbagai jenis kue tart dari seluruh penjuru dunia, lengkap dengan catatan kaki tentang kandungan mentega dan potensi alergi kacang. Lemari pajangannya bukan berisi kapal dalam botol, melainkan replika perangko ukuran poster bergambar *Schwarzwälder Kirschtorte* atau *Tarte Tatin* yang ia laminating dengan khidmat.
+
+Hari itu, Pak Broto sedang menatap nanar pada selembar perangko langka dari Liechtenstein yang menampilkan sepotong *Prinzregententorte* dengan resolusi yang menurutnya kurang memuaskan, ketika sebuah undangan berwarna jingga neon mendarat dengan bunyi 'pluk' lembut di keset pintunya. Undangan itu berasal dari keponakannya, Jeng Sri Rejeki, yang—dengan logika yang hanya bisa dipahami olehnya dan mungkin beberapa fisikawan kuantum yang sedang libur—memutuskan untuk merayakan ulang tahunnya yang ke-40 dengan tema "Balita Bajak Laut: Pesta Harta Karun Keju."
+
+Pak Broto menghela napas panjang, sebuah proses yang melibatkan pengambilan oksigen dan pelepasan karbondioksida serta sejumlah besar kepasrahan. Pesta Jeng Sri selalu menjadi medan anomali sosial di mana hukum fisika dan kesopanan umum seringkali mengambil cuti panjang. Terakhir kali, di perayaan ulang tahun ke-39 bertema "Astronot Zaman Batu Mencari Resep Rendang," insiden melibatkan semangka utuh dan ketapel karet berakhir dengan klaim asuransi jiwa untuk seekor hamster peliharaan (yang secara teknis selamat, tetapi mengalami trauma mendalam).
+
+Firasat buruk menggelayuti Pak Broto seperti selai kacang yang tumpah di kemeja putih baru. Ia teringat pada brosur yang baru saja ia terima dari perusahaan bernama "Aman Sentosa Kuliner Absurda" atau ASKA. Brosur itu, dicetak di atas kertas yang anehnya beraroma vanili dan sedikit gosong, menawarkan polis asuransi untuk kejadian-kejadian yang biasanya hanya muncul dalam mimpi demam atau rapat dewan redaksi majalah humor gagal. Salah satu produk unggulan mereka adalah "Polis Perlindungan Terhadap Perang Makanan Spontan Skala Domestik Hingga Komunal Ringan."
+
+Setelah percakapan telepon selama 45 menit dengan agen ASKA yang ceria namun membingungkan bernama Nona Laksmi Paramita—yang lebih banyak menjelaskan keindahan geometris pola tumpahan saus bolognese daripada detail pertanggungan—Pak Broto, dalam momen kelemahan yang dipicu oleh bayangan pesta Jeng Sri, memutuskan untuk mengambil polis tersebut. Ia juga menambahkan klausul tambahan untuk "Kerusakan Akibat Alat Makan Antik yang Disalahgunakan," hanya untuk berjaga-jaga. Toh, Jeng Sri punya koleksi sendok garpu peninggalan nenek buyutnya yang sering ia gunakan untuk mencongkel tutup botol soda.
+
+## Pesta Porak-Poranda Pra-Pubertas Paruh Baya
+
+Venue pesta adalah aula serbaguna kelurahan yang telah disulap Jeng Sri menjadi sesuatu yang menyerupai kapal bajak laut yang baru saja menabrak toko perlengkapan pesta anak-anak dan pabrik keju lokal. Balon berbentuk ikan buntal menggantung di langit-langit dengan ekspresi terkejut permanen, jaring ikan menjerat kursi-kursi lipat, dan di tengah ruangan, sebuah peti kayu besar bertuliskan "Harta Karun Keju Cheddar" dijaga oleh dua manekin berkostum pelaut balita dengan kumis palsu yang miring. Para tamu, sebagian besar berusia antara 35 hingga 55 tahun, mengenakan penutup mata, topi bajak laut kertas, dan beberapa bahkan membawa pedang plastik yang menyala jika dipencet. Termasuk Pak Broto, yang merasa sangat tidak nyaman dengan topi bajak lautnya yang terlalu ketat dan pedang mainan yang terus menyangkut di ikat pinggangnya.
+
+Jeng Sri sendiri, sang ratu pesta berusia 40 tahun, berlarian kesana kemari dengan gaun tutu merah muda di atas celana loreng bajak laut, membagikan permen lolipop berbentuk jangkar dan meniup peluit kapal setiap beberapa menit tanpa alasan yang jelas. "Ayo, Paman Broto! Semangat! Goyang pinggul bajak lautmu!" serunya riang, sebelum tersandung kakinya sendiri dan nyaris menumpahkan semangkuk besar keripik kentang rasa rumput laut.
+
+Di sudut ruangan, berdiri mahakarya kuliner (atau setidaknya, mahakarya ukuran) pesta ini: kue ulang tahun raksasa berbentuk kapal bajak laut, lengkap dengan layar dari wafer, meriam dari sosis koktail, dan dek yang dilapisi krim mentega berwarna biru laut mencurigakan. Di sebelahnya, berdiri sang kreator, Chef Antoine Dubois, seorang pria dengan topi koki menjulang tinggi dan aksen Prancis yang terdengar goyah, seperti baru dipelajari dari kaset belajar bahasa kilat. Belakangan Pak Broto mendengar desas-desus bahwa Chef Antoine sebenarnya adalah Kang Ujang dari Ciamis yang pernah magang tiga minggu di toko roti Prancis di Bandung.
+
+Suasana mulai memanas ketika permainan "Cari Harta Karun Keju" dimulai, yang pada dasarnya melibatkan orang-orang dewasa berebut potongan keju edam yang disembunyikan di tempat-tempat mustahil seperti di dalam pot tanaman atau di balik tirai kamar mandi aula. Di tengah keriuhan itulah, sebuah sendok es krim perak antik milik Jeng Sri—yang sebelumnya diletakkan dengan anggun di samping mangkuk es buah—terlihat berpindah tangan beberapa kali sebelum menghilang dari pandangan. Pak Broto, yang memiliki mata elang untuk detail alat makan (hobi sampingannya adalah mengkritik desain sendok garpu), sempat mencatatnya dalam benak sebelum perhatiannya teralih oleh teriakan Jeng Sri yang menemukan potongan keju terakhir di dalam topi bajak lautnya sendiri.
+
+## Proyektil Puding dan Eskalasi Saus Tomat
+
+Insiden itu terjadi begitu cepat, namun terpatri dalam ingatan Pak Broto dengan kejernihan traumatik. Saat Jeng Sri hendak meniup lilin berbentuk angka '4' dan '0' yang tertancap di dek kue kapal bajak lautnya, sebuah benda terbang tak dikenal—berwarna cokelat karamel, bergoyang sedikit di udara seperti agar-agar mabuk laut—meluncur dari arah kerumunan dan mendarat telak di puncak topi bajak laut Pak Broto. Bunyinya 'plop' yang basah dan memalukan.
+
+Sejenak, keheningan melanda aula. Semua mata tertuju pada Pak Broto, yang berdiri membeku, dengan gumpalan puding karamel perlahan meluncur turun menutupi sebelah matanya. Topi bajak lautnya kini tampak seperti hiasan kepala suku kanibal pencinta dessert.
+
+"PUDING!" seseorang berteriak dari belakang. Entah siapa. Mungkin pemicu, mungkin hanya pengamat yang antusias.
+
+Detik berikutnya, aula meledak dalam kekacauan kuliner. Seolah-olah sinyal tak terlihat telah diberikan, orang-orang dewasa yang tadinya berebut keju kini saling melemparkan apa saja yang bisa mereka raih. Potongan pizza mini beterbangan seperti frisbee berminyak. Bakso ikan melesat seperti peluru gotri. Saus tomat dan sambal botolan menjadi amunisi cair, menciptakan pola abstrak mengerikan di dinding dan kemeja-kemeja batik para tamu. Kue ulang tahun raksasa Chef Antoine/Kang Ujang dengan cepat menjadi benteng pertahanan sekaligus gudang amunisi utama.
+
+Pak Broto, masih setengah buta oleh puding, mencoba berlindung di balik peti "Harta Karun Keju Cheddar," hanya untuk mendapati dirinya terjebak dalam baku tembak antara faksi pro-saus kacang dan faksi loyalis mayones. Ia melihat dengan ngeri ketika Rivaldo 'Si Geprek' Nugraha, pemilik kedai ayam geprek di sebelah aula yang entah bagaimana bisa masuk, menggunakan tutup panci sebagai perisai sambil melontarkan bola-bola nasi kepal dengan akurasi mengejutkan. Perang makanan ini bukan lagi spontan; ini adalah simfoni kehancuran gastronomi yang terkoordinasi secara mengerikan.
+
+Di tengah hiruk-pikuk itu, Pak Broto berhasil mengeluarkan ponselnya yang untungnya tidak terkena lemparan acar timun. Dengan jari gemetar dan berlumuran puding, ia menelepon nomor darurat ASKA.
+
+## Kedatangan Sang Ahli Simetri Saus
+
+Nona Laksmi Paramita tiba sekitar dua puluh menit kemudian, saat perang makanan sudah sedikit mereda menjadi pertempuran sporadis di beberapa titik strategis (area dekat mangkuk es buah dan sekitar sisa-sisa kue kapal bajak laut). Ia melangkah masuk ke aula yang kini tampak seperti lukisan Jackson Pollock yang dibuat oleh koki yang sedang mengamuk, mengenakan setelan pantalon putih bersih yang mencolok kontras dengan kekacauan di sekelilingnya. Di tangannya tergenggam sebuah tas kerja aluminium yang tampak mencurigakan berat dan sebuah buku bersampul kulit tebal bertuliskan "Panduan Investigasi Insiden Kuliner Absurda ASKA, Edisi Revisi ke-7.3b (Termasuk Apendiks tentang Proyektil Berbasis Susu Fermentasi)."
+
+"Selamat siang, Pak Broto," sapanya dengan nada ceria yang tidak pada tempatnya, matanya langsung memindai ruangan dengan intensitas seorang ahli permata yang memeriksa berlian cacat. "Hmm, menarik. Pola cipratan saus tomat di pilar sebelah kiri menunjukkan vektor kecepatan awal sekitar 7.2 meter per detik, dengan sudut elevasi 34 derajat. Kemungkinan besar dilontarkan oleh individu dengan tinggi badan rata-rata, menggunakan teknik lemparan bawah tangan standar. Tapi tunggu..." Matanya menyipit pada noda mayones di langit-langit. "Viskositasnya tidak konsisten. Ada kemungkinan kontaminasi silang dengan saus tartar. Klausul 14b, sub-ayat 3..."
+
+"Nona Laksmi," potong Pak Broto, suaranya bergetar, sambil menunjuk ke topi pudingnya yang menyedihkan. "Asuransi saya! Ini... ini perang makanan! Spontan! Lihat kekacauan ini!"
+
+Nona Laksmi akhirnya mengalihkan perhatiannya dari pola noda ke Pak Broto, tapi hanya sebentar. "Ah, ya. Klaim nomor #ASKA-PF-789-Omega. Insiden Puding di Topi. Tercatat," gumamnya sambil mengeluarkan tablet dari tas kerjanya dan mulai mengetik dengan kecepatan kilat. "Tapi 'spontan' adalah istilah yang relatif, Pak Broto. Buku panduan halaman 347 mendefinisikan 'Perang Makanan Spontan Kelas Ringan' sebagai pertukaran proyektil makanan yang tidak terencana, melibatkan tidak lebih dari tiga jenis amunisi utama, dan berlangsung kurang dari sepuluh menit. Ini," ia mengayunkan tangannya ke seluruh ruangan dengan anggun, "tampak lebih kompleks."
+
+Ia kemudian memulai investigasinya, yang lebih mirip pertunjukan seni performans daripada prosedur klaim asuransi. Ia mengeluarkan pita pengukur laser untuk mengukur jarak antara noda saus, sebuah alat aneh yang tampak seperti pengering rambut teropong untuk menganalisis komposisi remah roti di lantai, dan sesekali berhenti untuk membuat sketsa pola cipratan di buku catatannya dengan pensil warna yang berbeda-beda.
+
+## Kesaksian yang Lebih Licin dari Belut Dilumuri Minyak
+
+Wawancara dengan para saksi terbukti sama membingungkannya dengan mencoba merakit furnitur Swedia sambil naik unicycle.
+
+Jeng Sri, sang tuan rumah, adalah saksi pertama. Matanya berkaca-kaca, tapi bukan karena trauma perang makanan. "Balon ikan buntal saya!" isaknya, menunjuk ke salah satu balon yang kini kempes dan teronggok menyedihkan di sudut, ternoda sesuatu yang tampak seperti sambal terasi. "Pasti gara-gara angin jahat! Atau mungkin... mungkin semangat pesta bajak lautnya terlalu kuat! Harta karun kejunya juga jadi korban!" Ia sama sekali tidak bisa mengingat siapa yang memulai lempar-lemparan atau apa pemicunya, terlalu sibuk mengkhawatirkan nasib dekorasinya. Kesaksiannya lebih banyak berisi daftar kerusakan properti pesta daripada informasi berguna. Nona Laksmi mencatat dengan tekun: "Potensi keterlibatan entitas angin supernatural (periksa klausul pengecualian Bencana Alam vs. Fenomena Paranormal Ringan) atau tingkat euforia pesta melebihi batas aman (lihat tabel Risiko Emosional Kolektif)."
+
+Selanjutnya, Chef Antoine Dubois alias Kang Ujang. Ia tampak pucat di balik topi kokinya yang kini sedikit miring dan ternoda krim biru. Aksen Prancisnya menghilang sama sekali, digantikan logat Sunda kental yang gugup. "Teu, teu terang abdi, Neng Laksmi," katanya terbata-bata. "Abdi nuju di pengker, ngecek oven kanggo pesenan roti buaya kanggo arisan RT sabeulah." (Saya tidak tahu, Neng Laksmi. Saya sedang di belakang, memeriksa oven untuk pesanan roti buaya untuk arisan RT sebelah). Alibinya terdengar tipis seperti crepes gagal. Ketika ditanya tentang kualitas kuenya, ia menjadi defensif. "Kue saya mah kualitas internasional! Cuma mungkin... mungkin ada sedikit eksperimen rasa baru di lapisan tengah." Ia melirik gugup ke arah Rivaldo 'Si Geprek' yang berdiri di dekat pintu, menyeringai.
+
+Rivaldo sendiri, ketika diwawancarai, menyangkal semua tuduhan dengan gaya preman pasar yang santai. "Saya? Lempar-lempar makanan? Mana mungkin, Neng. Saya cuma mampir mau komplain soal musik dangdut koplo bajak lautnya kekencengan. Eh, pas masuk udah kayak medan perang Kurukshetra versi kuliner," ujarnya sambil membersihkan noda sambal dari jaket kulitnya. Namun, ia tidak melewatkan kesempatan untuk menjelek-jelekkan Chef Antoine. "Itu si Ujang, pasti pake bahan sisa kemarin! Saya lihat sendiri dia ngaduk adonan pake sendok es krim antik punya si Jeng Sri! Jorok pisan!" Ia juga mengeluh lagi soal sendok perak itu yang katanya pernah ia pinjamkan ke Jeng Sri untuk acara 17-an tahun lalu dan belum dikembalikan. Fokus pada sendok ini terasa sedikit berlebihan, seperti mencoba mengalihkan perhatian dari sesuatu.
+
+Nona Laksmi mendengarkan semua kesaksian ini dengan ekspresi wajah yang sama seperti saat ia menganalisis noda mayones: datar, penuh perhitungan, dan sedikit terpesona oleh kekacauan informasi. Ia mencatat semua inkonsistensi dan kemungkinan bias, tapi perhatian utamanya tetap pada bukti fisik.
+
+## Sendok Perak Pembawa Petaka (dan Wasabi)
+
+Saat sedang merekonstruksi lintasan terbang sebuah kentang goreng menggunakan benang merah dan pin, lutut Nona Laksmi tidak sengaja menyenggol tumpukan salad buah yang sudah lumat di bawah meja. Sesuatu yang berkilau tertangkap matanya. Dengan hati-hati, menggunakan penjepit steril dari tas kerjanya, ia mengangkat benda itu. Itu adalah sendok es krim perak antik milik Jeng Sri yang hilang. Sendok itu sedikit penyok di bagian cekungannya, dan yang lebih aneh, ada residu berwarna hijau neon samar menempel di gagangnya.
+
+"Aha!" seru Nona Laksmi, matanya berbinar. Bukan karena menemukan petunjuk, tapi karena warna hijau neon itu menciptakan kontras visual yang menarik dengan sisa-sisa stroberi di dekatnya. "Komposisi warna yang berani. Hampir avant-garde."
+
+Ia segera mengeluarkan spektrometer mini dari tasnya dan menganalisis residu hijau tersebut. Hasilnya muncul di layar tabletnya beberapa detik kemudian. "Menarik," gumamnya. "Klorofil? Bukan. Pewarna makanan sintetis E142? Bukan juga. Ini... ini isotop stabil dari *Wasabia Japonica* yang dimodifikasi secara molekuler. Sangat tidak lazim untuk ditemukan dalam konteks perang makanan standar."
+
+Pak Broto, yang sedari tadi mengikuti investigasi Nona Laksmi dengan campuran antara putus asa dan rasa ingin tahu yang morbid, mengerutkan kening. "Wasabi? Di pesta anak-anak... maksud saya, pesta dewasa bertema anak-anak?"
+
+Nona Laksmi mengabaikan kebingungan Pak Broto. Ia kini sedang menghubungkan titik-titik di benaknya, atau lebih tepatnya, di diagram alir kompleks yang ia gambar di tabletnya. Sendok perak antik. Residu wasabi eksperimental. Kesaksian gugup Chef Antoine tentang "eksperimen rasa baru." Alibi oven yang meragukan. Pola cipratan puding pertama yang memiliki vektor kecepatan dan sudut yang tidak sesuai dengan lemparan tangan biasa.
+
+"Ini bukan perang makanan spontan, Pak Broto," kata Nona Laksmi akhirnya, nadanya serius untuk pertama kalinya. "Ini adalah 'Kerusuhan Kuliner Terencana Tingkat Rendah,' sub-varian 'Insiden Puding Balistik Menggunakan Alat Makan Antik sebagai Pelontar.'"
+
+## Pengakuan Koki dan Klausul Asuransi yang Kejam
+
+Nona Laksmi berjalan mendekati Chef Antoine/Kang Ujang, yang sedang berusaha membersihkan noda krim dari topi kokinya dengan tisu basah aroma lemon.
+
+"Chef Antoine, atau haruskah saya panggil Kang Ujang?" tanya Nona Laksmi dengan tenang, sambil menunjukkan sendok perak berlumuran residu hijau. "Saya menemukan ini di bawah tumpukan salad buah. Dengan sisa-sisa... wasabi molekuler? Dan cekungan sendok ini sedikit penyok, konsisten dengan penggunaan sebagai pelontar darurat. Mungkin dikombinasikan dengan, katakanlah, karet gelang dari celana bajak laut?"
+
+Kang Ujang menelan ludah. Keringat mulai membasahi pelipisnya. Aksen Prancisnya lenyap tak berbekas. "Kumaha Neng Laksmi tiasa terang?" (Bagaimana Neng Laksmi bisa tahu?) bisiknya kalah.
+
+Ternyata, Kang Ujang merasa frustrasi. Resep rahasia "Kue Bulan Rasa Wasabi" yang sedang ia kembangkan (untuk target pasar ekspatriat Jepang yang bosan dengan mochi, katanya) telah bocor—ia mencurigai Rivaldo, meskipun tidak punya bukti. Ditambah lagi, ia merasa kue kapal bajak laut buatannya kali ini sedikit bantat di bagian lambung kapal. Dalam keputusasaan dan kemarahan sesaat, ia memutuskan untuk menciptakan pengalihan. Menggunakan sendok perak antik Jeng Sri (yang ia 'pinjam' diam-diam) dan karet gelang dari salah satu kostum bajak laut cadangan, ia meluncurkan puding karamel pertama ke arah kerumunan, sengaja mengincar topi Pak Broto yang tampak paling kaku dan formal. Ia berharap kekacauan perang makanan yang pasti akan menyusul akan menutupi kegagalan kuenya dan mungkin, secara tidak sengaja, membuat kedai Rivaldo ikut terkena imbas negatif. Ia tidak menyangka investigasi ASKA akan begitu... teliti.
+
+Nona Laksmi mendengarkan pengakuan itu sambil mengangguk-angguk dan mencatat di tabletnya. "Jadi, pemicu utama adalah sabotase internal yang dimotivasi oleh frustrasi profesional dan persaingan bisnis, menggunakan alat makan antik sebagai proyektil. Tercatat."
+
+Ia kembali menghadap Pak Broto, yang wajahnya kini menunjukkan ekspresi pasrah total.
+
+"Pak Broto," kata Nona Laksmi sambil menutup buku panduan ASKA dengan bunyi 'klak' yang final. "Berdasarkan temuan ini, insiden yang menimpa Anda jelas masuk dalam kategori 'Kerusuhan Kuliner Terencana Tingkat Rendah (Sub-varian Puding Balistik).' Sayangnya," ia membuka buku panduan lagi ke halaman 782, "kategori ini secara eksplisit dikecualikan dari pertanggungan 'Polis Perlindungan Terhadap Perang Makanan Spontan Skala Domestik Hingga Komunal Ringan' Anda."
+
+Pak Broto mengerang.
+
+"TETAPI!" lanjut Nona Laksmi dengan nada sedikit lebih ceria, "Anda cukup bijaksana untuk mengambil klausul tambahan 'Kerusakan Akibat Alat Makan Antik yang Disalahgunakan.' Mengingat topi bajak laut Anda rusak akibat proyektil yang diluncurkan oleh sendok perak antik yang disalahgunakan, Anda berhak mengajukan klaim untuk biaya penggantian topi tersebut, dikurangi biaya penyusutan dan biaya administrasi standar."
+
+Pak Broto menatap topi pudingnya, lalu ke Nona Laksmi, lalu ke Kang Ujang yang kini menunduk malu. Ia tidak tahu harus tertawa atau menangis.
+
+## Epilog: Fraktal Saus Kacang dan Karir Baru
+
+Pesta berakhir bukan dengan ledakan, tetapi dengan rengekan dan formulir klaim. Jeng Sri, setelah diberi tahu sendok peraknya selamat (meski sedikit penyok dan beraroma wasabi), kembali ceria dan mulai merencanakan tema ulang tahun ke-41: "Pesta Teh Viking di Luar Angkasa." Rivaldo 'Si Geprek' pulang dengan senyum puas, senang melihat pesaingnya mendapat masalah, meskipun ia tidak melakukan apa-apa. Kang Ujang, secara mengejutkan, tidak dipecat oleh Jeng Sri (yang menganggap insiden itu "menambah bumbu petualangan"), tetapi ia ditawari posisi paruh waktu oleh Nona Laksmi sebagai "Konsultan Ahli Balistik Makanan Non-Konvensional" untuk ASKA.
+
+Pak Broto akhirnya berhasil membersihkan puding dari wajahnya, meskipun aroma karamel samar masih melekat di alisnya. Ia menerima cek penggantian topi bajak laut senilai tujuh belas ribu rupiah (setelah dipotong berbagai biaya), yang bahkan tidak cukup untuk membeli perangko *Tarte Tatin* edisi terbatas yang sedang ia incar. Ia bersumpah tidak akan pernah lagi menghadiri pesta Jeng Sri tanpa memakai helm pelindung dan baju hazmat.
+
+Nona Laksmi Paramita adalah satu-satunya yang tampak benar-benar puas. Sebelum pergi, ia menyempatkan diri mengambil beberapa foto lagi dari pola noda di langit-langit aula. "Luar biasa," gumamnya pada dirinya sendiri, matanya berkilauan memandang cipratan saus kacang yang mengering. "Jika kau perhatikan baik-baik, bentuknya hampir fraktal. Ada keindahan matematis dalam kekacauan ini. Sungguh." Ia memasukkan kameranya, merapikan setelan putihnya yang kini memiliki beberapa noda artistik, dan melangkah keluar dari aula, siap untuk kasus berikutnya—mungkin klaim asuransi untuk kerusakan taman akibat hujan bakso yang tidak dapat dijelaskan, atau pertanggungan untuk trauma psikologis akibat roti bakar yang tiba-tiba menyanyikan lagu mars. Dunia asuransi kuliner absurda memang penuh kejutan.
+
+---
+**Illustration:** "A chaotic birthday party scene in a poorly decorated community hall. Adults in silly pirate costumes are frozen mid-food-fight, covered in sauce and cake. In the center, a middle-aged man (Pak Broto) stands stunned, a large glob of caramel pudding dripping from his pirate hat. A young, overly enthusiastic female insurance agent (Nona Laksmi) in a pristine white pantsuit, ignoring the chaos, is meticulously measuring the splatter pattern of tomato sauce on a pillar with a laser measuring tape, looking fascinated. A giant, half-demolished pirate ship cake sits sadly in the background. An antique silver spoon lies conspicuously on the floor near a puddle of fluorescent green goo. The overall style is comedic, absurd, and slightly manic."

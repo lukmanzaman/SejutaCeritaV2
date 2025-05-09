@@ -1,0 +1,68 @@
+# Ketangguhan Numerik Sendal Jepit
+
+## Prolog: Ambisi di Balik Pintu Geser Aluminium
+
+Balai Pertemuan Kelurahan Mekar Jaya, sebuah bangunan yang arsitekturnya tampak seperti hasil kompromi antara gudang beras dan angan-angan tentang paviliun pameran yang tidak pernah terwujud, hari itu berdengung dengan energi yang biasanya hanya terasa saat pembagian sembako gratis atau rapat RT membahas warna cat gapura yang baru. Udara pengap, sarat aroma campuran antara kapur barus dari lemari arsip, pengharum ruangan aroma pinus murahan yang sudah kedaluwarsa, dan antisipasi murni. Hari ini bukan hari biasa. Hari ini adalah hari diadakannya "Kejuaraan Sempoa Antar-Galaksi Tingkat RT", sebuah acara yang namanya jauh lebih megah daripada kenyataannya, tapi jangan katakan itu pada Bapak Warjiman, sang ketua panitia.
+
+Bapak Warjiman, seorang pria dengan kumis yang selalu tampak sedikit tidak sinkron dengan ekspresi wajahnya, mondar-mandir dengan membawa map berisi kertas-kertas yang kepentingannya mungkin hanya dipahami oleh dirinya sendiri dan sistem pengarsipan kosmik yang hanya ada di kepalanya. "Sinergi! Kolaborasi! Optimalisasi biji sempoa!" serunya kepada siapa saja yang berada dalam radius dengar, meskipun tidak ada yang benar-benar mendengarkan. Mereka terlalu sibuk menyiapkan sempoa masing-masing, mulai dari model kayu klasik yang sudah dimakan usia hingga versi plastik warna-warni yang lebih mirip mainan balita.
+
+Di tengah keramaian yang terorganisir secara kacau itu, duduklah Barnabas Gunturpraja. Barnabas adalah tipe pria yang mudah terlewatkan dalam kerumunan, seandainya bukan karena satu hal: sendal jepit motif bebek kuning cerah yang selalu setia menemaninya ke mana pun, termasuk ke acara sepenting (menurut Bapak Warjiman) ini. Barnabas sendiri tampak tenang, tidak terpengaruh oleh hiruk-pikuk di sekelilingnya. Di pangkuannya tergeletak sebuah sempoa kayu sederhana, biji-bijinya halus karena sering disentuh. Orang-orang mungkin mengira Barnabas hanya iseng ikut, mencari hiburan di sela-sela rutinitasnya sebagai... yah, tidak ada yang benar-benar tahu apa pekerjaan Barnabas, tapi rumor mengatakan ia ahli dalam memilah kaos kaki berdasarkan tingkat kekusutannya. Namun, mereka tidak tahu rahasia Barnabas: ia memiliki apa yang disebut orang (atau setidaknya narator cerita ini) sebagai "mental baja". Bukan baja dalam arti metaforis biasa tentang ketahanan menghadapi kesulitan hidup. Mental baja Barnabas lebih spesifik: kemampuan luar biasa untuk tetap fokus pada tugas yang sedang dikerjakan, seabsurd atau semembosankan apa pun itu, sambil mengabaikan gangguan duniawi seperti dering telepon, cicak jatuh, atau pengumuman Bapak Warjiman tentang "implementasi paradigma *agile* dalam penggeseran biji sempoa".
+
+## Babak Penyisihan: Ketika Logika Pergi Berlibur
+
+Kompetisi dimulai dengan pidato pembukaan dari Bapak Warjiman yang berlangsung selama dua puluh tujuh menit (meskipun terasa seperti tiga siklus kehidupan bagi sebagian besar hadirin) dan melibatkan setidaknya empat belas kali penggunaan kata "holistik" dan enam kali referensi pada teori manajemen yang ia baca ringkasannya di internet pagi itu. Akhirnya, dengan dentuman gong pinjaman dari sanggar karawitan sebelah (yang bunyinya lebih mirip kaleng biskuit jatuh), babak penyisihan dimulai.
+
+Soal pertama dibacakan dengan suara lantang: "Hitunglah jumlah potensi kesalahpahaman yang mungkin timbul jika seekor trenggiling mencoba memesan nasi goreng vegetarian melalui telepati, dikalikan dengan jumlah sudut siku-siku pada donat meses standar!"
+
+Hening sejenak. Kemudian, bisik-bisik kebingungan. Beberapa peserta langsung menyerah, merasa bahwa kewarasan mereka lebih berharga daripada piala plastik yang dijanjikan. Namun, Barnabas hanya mengernyit sedikit, lalu jari-jarinya mulai menari di atas biji-biji sempoanya. *Kletak, kletuk, kletak.* Ia tidak mencoba memahami logika soal itu; ia hanya memproses angka dan kata-kata sebagai data abstrak. Mental bajanya bekerja, menyaring absurditas dan fokus pada mekanisme perhitungan.
+
+Di seberang ruangan, Dr. Zirconia Von Schplatter mendengus. Dr. Zirconia adalah pesaing dari luar—konon dari Republik Konkordia Bawah Tanah, sebuah negara yang spesialisasinya adalah birokrasi yang rumit dan ekspor lumut gua—dan ia datang dengan reputasi serta sempoa berlapis krom yang sesekali mengeluarkan percikan laser biru (murni untuk efek dramatis, tentu saja). Ia memandang rendah Barnabas dan sempoa kayunya, apalagi sendal jepit bebeknya. "Amatir," gumamnya, sambil menggeser biji-biji kromnya dengan kecepatan yang mengesankan tapi berlebihan.
+
+Soal-soal berikutnya tidak kalah aneh. Ada soal tentang menghitung probabilitas hujan permen kapas di hari Selasa Kliwon, jika bulan sedang berada dalam fase waxing gibbous dan harga saham perusahaan karet gelang sedang turun. Ada pula soal untuk mengkalkulasi volume total kekecewaan kolektif penonton ketika tim sepak bola lokal kalah adu penalti, dinyatakan dalam satuan sendok teh. Satu per satu peserta berguguran, entah karena frustrasi, sakit kepala, atau tiba-tiba menyadari bahwa mereka sebenarnya punya janji temu dengan dokter gigi.
+
+Dr. Zirconia, meskipun awalnya sombong, mulai tampak tegang. Kecepatan dan sempoa canggihnya tidak banyak membantu menghadapi logika yang bengkok. Ia terlalu sibuk memikirkan *bagaimana* seharusnya soal itu dijawab, bukannya *menjawabnya* saja sesuai instruksi, seaneh apa pun instruksi itu. Barnabas, sebaliknya, tetap tenang. *Kletak, kletuk.* Ia bahkan sempat mengagumi pola awan di langit-langit yang terkelupas catnya. Mental baja berarti mampu menemukan ketenangan di tengah badai informasi tak berguna.
+
+## Jeda Strategis dan Misteri Sendal Jepit
+
+Setelah beberapa jam yang terasa seperti keabadian yang dipadatkan, hanya tersisa dua finalis: Barnabas Gunturpraja dan Dr. Zirconia Von Schplatter. Bapak Warjiman, tampak puas dengan tingkat eliminasi yang tinggi (yang menurutnya menunjukkan "selektivitas proses yang robust"), mengumumkan jeda "refleksi dan rekalibrasi strategis kuadran keempat", yang dalam bahasa manusia normal berarti istirahat minum teh dan makan kue lapis legit sponsor.
+
+Selama jeda, narator cerita ini merasa perlu untuk sedikit berspekulasi. Apa sebenarnya sumber "mental baja" Barnabas? Apakah itu latihan bertahun-tahun? Bakat alami? Atau mungkin ada hubungannya dengan sendal jepit bebeknya? Mari kita perhatikan sendal itu sejenak. Bukan sembarang sendal. Karetnya memiliki tingkat kekenyalan yang presisi, mampu meredam getaran lantai Balai Kelurahan yang tidak rata. Warna kuningnya cerah, namun tidak menyilaukan, menciptakan efek menenangkan pada retina. Dan motif bebeknya... ah, bebek. Simbol ketenangan di atas air, meskipun kakinya bekerja keras di bawah permukaan. Mungkinkah sendal ini adalah artefak kuno yang menyalurkan energi kosmik ketidakpedulian? Atau mungkin Barnabas hanya suka bebek? Misteri ini mungkin tidak akan pernah terpecahkan, dan sejujurnya, itu tidak terlalu penting untuk alur cerita, tapi menyenangkan untuk dipikirkan, bukan?
+
+Sementara itu, Dr. Zirconia terlihat mondar-mandir sambil bergumam dalam bahasa Konkordia Bawah Tanah yang terdengar seperti campuran antara suara mesin cuci rusak dan dengkuran badak. Ia jelas merasa terancam oleh ketenangan Barnabas yang menjengkelkan. Bapak Warjiman sibuk memastikan teh disajikan dengan sudut kemiringan cangkir yang sesuai standar ISO 9001: Teh Sore Hari.
+
+## Final Absurditas dan Intervensi Unggas
+
+Babak final dimulai dengan suasana yang lebih tegang dari sebelumnya. Udara terasa semakin pengap, seolah-olah Balai Kelurahan itu sendiri menahan napas. Bapak Warjiman membacakan soal terakhir, yang ia klaim sebagai "puncak sinergi intelektual dan numerik".
+
+"Perhatikan baik-baik!" serunya, dramatis. "Jika sebuah hipotesis kausalitas terbalik berjalan mundur dengan kecepatan relatif terhadap pengamat imajiner yang sedang mengendarai sepeda roda satu di permukaan bulan Musytari, sambil membawa keranjang rotan berisi penyesalan kolektif atas keputusan membeli perabotan diskon yang kualitasnya meragukan, berapa banyakkah biji sempoa yang secara *auditable* diperlukan untuk menjustifikasi proposal anggaran revitalisasi taman kelurahan tahun depan, dengan asumsi terjadi inflasi nostalgia sebesar pi (π) persen per kuartal fiskal alternatif?"
+
+Dr. Zirconia membelalak. Sempoa kromnya mulai bergetar hebat. Percikan laser birunya menjadi tidak menentu, hampir mengenai potret mantan lurah di dinding. "Ini... ini tidak masuk akal! Tidak ada variabel yang terdefinisi! Ini melanggar Prinsip Ketidakpastian Heisenberg yang diaplikasikan pada Akuntansi Metafisik!" protesnya.
+
+Barnabas, seperti biasa, hanya sedikit mengernyit. Jari-jarinya sudah mulai bergerak di atas sempoa kayu tuanya. *Kletak, kletuk...*
+
+Tiba-tiba, terjadi sesuatu yang tidak ada dalam buku panduan penyelenggaraan kompetisi sempoa mana pun (terutama karena buku panduan semacam itu tidak ada). Seekor ayam kampung berbulu acak-acakan, yang entah bagaimana berhasil menyelinap masuk, berlari ke tengah ruangan dengan panik, tampaknya sama bingungnya dengan sebagian besar peserta tadi. Ayam itu berputar-putar sejenak, lalu mulai mematuk-matuk lantai keramik tepat di depan meja Dr. Zirconia, seolah sedang mencari cacing atau makna kehidupan.
+
+"Ayam! Singkirkan unggas itu!" pekik Dr. Zirconia, kehilangan konsentrasinya sepenuhnya. Sempoanya mengeluarkan asap tipis berbau ozon dan keputusasaan.
+
+Di sinilah momen itu terjadi. Momen yang akan dibicarakan (atau segera dilupakan) oleh warga Mekar Jaya selama beberapa hari ke depan. Barnabas Gunturpraja, dengan ketenangan seorang biksu yang baru saja mencapai pencerahan setelah meditasi panjang tentang daftar belanjaan, meletakkan sempoanya sejenak. Ia melepas salah satu sendal jepit bebeknya. Dengan gerakan lembut namun pasti, ia menggunakan sendal itu untuk menggiring ayam yang kebingungan itu menuju pintu keluar. Ayam itu, mungkin terpesona oleh warna kuning cerah atau otoritas tak terbantahkan dari motif bebek, menurut dengan patuh dan menghilang di balik pintu geser aluminium.
+
+Keheningan total menyelimuti ruangan. Semua mata tertuju pada Barnabas. Ia memakai kembali sendal jepitnya, duduk, dan pandangannya jatuh pada jejak kaki ayam yang samar di lantai berdebu tempat unggas itu tadi berputar-putar. Matanya menyipit sejenak. Lalu, seolah mendapat ilham ilahi (atau sekadar ide ngawur), ia kembali ke sempoanya. *Kletak, kletuk, kletak, KLETUK!* Dengan satu gerakan final yang tegas, ia meletakkan sempoanya dan mengambil secarik kertas. Ia menulis jawabannya.
+
+## Kemenangan dan Voucher Refleksi
+
+Bapak Warjiman mengambil kertas jawaban dari Barnabas dan Dr. Zirconia (yang hanya berhasil menulis "ERROR 404: LOGIKA NOT FOUND"). Ia berdehem, memasang kacamata bacanya, dan membaca jawaban Barnabas dengan suara gemetar karena antisipasi (atau karena terlalu banyak minum teh).
+
+"Jawaban dari Saudara Barnabas Gunturpraja adalah... Tujuh Belas Setengah Biji, tetapi hanya jika hari Selasa dan gerobak bakso langganan sedang mangkal di tikungan ketiga."
+
+Hening lagi. Bahkan Dr. Zirconia berhenti mengeluarkan asap. Juri, yang salah satunya baru saja terbangun dari tidur siangnya, saling pandang dengan bingung.
+
+Bapak Warjiman menurunkan kertas itu perlahan. Ekspresi wajahnya berubah dari kebingungan menjadi pencerahan mendadak. "Luar biasa! Brilian! Jawaban ini... ini secara intuitif selaras dengan proyeksi sinergitas pentahelix kuartal ketiga yang baru saya bayangkan tadi! Angka tujuh belas setengah jelas merepresentasikan alokasi sumber daya optimal, sementara kondisi hari Selasa dan gerobak bakso adalah variabel kontingensi sosio-kultural yang krusial! Saudara Barnabas Gunturpraja adalah pemenangnya!"
+
+Gong kaleng biskuit dipukul lagi, kali ini dengan lebih antusias. Tepuk tangan yang agak ragu-ragu terdengar. Dr. Zirconia Von Schplatter menggeram, mengemasi sempoa berasapnya, dan bersumpah akan kembali tahun depan untuk memenangkan kejuaraan catur menggunakan dadu yang diselenggarakan kelurahan sebelah.
+
+Barnabas Gunturpraja menerima hadiahnya: sebuah piagam berbingkai plastik emas imitasi yang tintanya sedikit luntur, dan sebuah voucher untuk pijat refleksi kaki selama sepuluh menit di panti pijat "Sentuhan Maut Mbak Sri". Ia menerima keduanya dengan ekspresi datar yang sama seperti saat ia menghitung probabilitas hujan permen kapas. Baginya, kemenangan ini hanyalah konfirmasi lain bahwa mental baja—kemampuan untuk tetap waras (atau setidaknya fungsional) di tengah ketidakwarasan dunia—adalah aset yang tak ternilai. Dan mungkin, sendal jepit bebeknya memang punya andil.
+
+Saat berjalan pulang di bawah senja Mekar Jaya, Barnabas memikirkan tantangan mental berikutnya: memutuskan apakah akan menggunakan voucher pijatnya besok, atau menyimpannya untuk momen ketika kakinya benar-benar lelah setelah seharian penuh... memilah kaos kaki. Kehidupan, seperti sempoa, penuh dengan perhitungan kecil yang absurd.
+
+---
+**Illustration:** "A humorous, slightly chaotic scene inside a drab community hall. In the center, Barnabas Gunturpraja, a plain-looking middle-aged man wearing bright yellow duck-patterned flip-flops, calmly holds up his simple wooden abacus. Opposite him, the flamboyant Dr. Zirconia Von Schplatter looks panicked, her overly complex chrome abacus emitting smoke and faint blue sparks. A confused chicken is being gently ushered towards a sliding aluminum door by Barnabas's other duck flip-flop. In the background, the organizer, Bapak Warjiman, a man with an askew mustache, holds up a form triumphantly amidst bewildered onlookers and cheap decorations. The style is quirky and slightly surreal, reminiscent of cartoonish absurdity."

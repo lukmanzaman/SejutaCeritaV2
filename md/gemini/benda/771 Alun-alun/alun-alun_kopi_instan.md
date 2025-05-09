@@ -1,0 +1,64 @@
+# Elegi Granula di Tepian Senja Sintetis
+
+## Episentrum Kejanggalan Sore Hari
+
+Alun-Alun Paripurna Absurditas, demikianlah namanya tertera pada plang besi tempa yang sedikit miring dan tampaknya lebih tertarik pada hukum gravitasi ketimbang estetika vertikal. Sore itu, alun-alun ini berdengung dengan aktivitas yang bisa dikategorikan sebagai ‘normal yang mencurigakan’. Anak-anak berlarian mengejar merpati yang tampak bosan, pasangan muda-mudi duduk di bangku taman dengan jarak yang diatur secara presisi oleh norma kesopanan tak tertulis, dan beberapa individu paruh baya melakukan senam pernapasan yang gerakannya lebih mirip upaya menghindari tawon imajiner.
+
+Di tengah keriuhan yang terkendali itu, Wajik Slamet, seorang pria dengan kumis melintang yang menentang arah pertumbuhan alaminya, sedang bersiap membuka lapak dagangannya. Bukan lapak biasa, melainkan sebuah gerobak dorong yang telah dimodifikasi sedemikian rupa hingga menyerupai persilangan antara mesin penjual otomatis era disko dan lokomotif uap mini. Dari cerobong kecilnya mengepulkan uap beraroma… sesuatu. Sesuatu yang samar-samar seperti kopi, tapi dengan *undertone* misterius yang mengingatkan pada kaus kaki basah dan ambisi yang tak tercapai. Ini adalah kedai kopi instan keliling Wajik, yang diberi nama bombastis: "Kafe Kilat: Seduh Sebentar, Sesal Kemudian".
+
+“Hmph, merpati-merpati ini lagi,” gumam Wajik sambil mengelap permukaan gerobaknya yang terbuat dari tutup drum bekas. “Selalu saja mengincar remah-remah harapan pelanggan yang jatuh.” Ia mengeluarkan beberapa sachet kopi instan bermerek ‘Tendangan Fajar Abadi (Dengan Ekstra Tendangan)’. Konon, kopi ini dibuat dari biji kopi yang hanya dipanen saat gerhana bulan parsial oleh para biarawan yang telah bersumpah untuk tidak pernah tersenyum.
+
+Tak jauh dari gerobak Wajik, duduk dengan postur tegak lurus sempurna di bangku paling strategis, adalah Maimunah Seroja. Pensiunan guru tata krama ini memiliki mata setajam elang yang dilatih khusus untuk mendeteksi pelanggaran etiket sekecil apa pun. Setiap sore, ia datang ke alun-alun untuk melakukan observasi sosial sambil menikmati secangkir minuman hangat. Hari ini, pilihannya jatuh pada produk dari gerobak Wajik, bukan karena rasa, tapi lebih karena lokasinya yang memungkinkan sudut pandang optimal untuk mengkritik gaya berjalan orang yang lewat dalam hati. Sambil menyeruput pelan, ia mengeluarkan selembar brosur kusam dari tasnya, membacanya sekilas dengan dahi berkerut, lalu meremasnya dan membuangnya ke tempat sampah terdekat dengan gerakan yang anggun namun tegas. Brosur itu berjudul: "Festival Sinkronisitas Sendok Garpu: Harmoni dalam Peralatan Makan".
+
+Sementara itu, di sudut lain alun-alun, sesosok figur eksentrik sedang melakukan kalibrasi pada sebuah alat yang menyerupai gabungan antara pengering rambut, antena televisi rusak, dan alat musik tiup yang belum ditemukan. Dia adalah Profesor Algebrius Glukonimbus, seorang ilmuwan independen (baca: pengangguran dengan gelar doktor) yang mendedikasikan hidupnya untuk mempelajari ‘Fenomena Resonansi Kafeinik Non-Linear dalam Lingkungan Urban’. Alat di tangannya, yang ia sebut ‘Psiko-Higrometer Kopi’, dirancang untuk mengukur… yah, bahkan Profesor Glukonimbus sendiri tidak sepenuhnya yakin, tapi ia sangat antusias tentang potensi penemuannya.
+
+Dan tentu saja, tidak ada alun-alun yang lengkap tanpa kehadiran otoritas. Bambang Ketaton, Kepala Unit Pelaksana Teknis (UPT) Keamanan dan Kenyamanan Alun-Alun, berpatroli dengan langkah tegap yang sedikit terhambat oleh tumpukan formulir yang dibawanya. Hari ini, prioritas utamanya adalah menyelesaikan Laporan Investigasi Keluhan Masyarakat nomor 47B/VIII/SKKAA/2024 mengenai ‘Posisi Kaki Kiri Patung Pahlawan Tak Dikenal yang Terkesan Kurang Patriotik’.
+
+## Ketika Sendok Mulai Berbisik
+
+Wajik mulai melayani beberapa pelanggan pertamanya. Seorang pria berjaket kulit imitasi yang tampak gelisah, sepasang turis domestik yang kebingungan mencari arah toilet umum, dan seorang wanita muda yang sedang bertengkar hebat dengan ponselnya. Masing-masing memesan ‘Tendangan Fajar Abadi’, tergoda oleh janji ‘ekstra tendangan’ yang ambigu.
+
+Dari bangkunya, Maimunah Seroja menyesap kopinya lagi. Rasanya, seperti biasa, mengingatkannya pada keputusan-keputusan buruk di masa lalu. Namun, ada sesuatu yang berbeda hari ini. Sebuah getaran halus menjalari cangkir keramiknya, getaran yang terasa… sinkron. Ia melirik ke sekeliling. Pria berjaket kulit imitasi itu tiba-tiba berhenti gelisah dan mulai mengetuk-ngetukkan jarinya di meja lipat Wajik dengan irama yang aneh tapi konsisten. Turis domestik yang tadinya kebingungan, kini saling memandang dan mulai bersenandung nada yang sama persis, meskipun mereka jelas belum pernah mendengarnya sebelumnya. Wanita muda itu berhenti memarahi ponselnya dan malah menggunakannya sebagai perkusi, memukul-mukulnya ke telapak tangan dengan pola ritmis yang kompleks.
+
+“Menarik…” gumam Profesor Glukonimbus, Psiko-Higrometer Kopi-nya berdengung dan berkedip-kedip liar. Jarum indikatornya menunjuk pada skala bertuliskan ‘Potensi Sinkronisasi Auditif Spontan Level Gambang Kromong’. “Ada lonjakan frekuensi harmonik yang tidak biasa, berkorelasi kuat dengan konsumsi produk kafein lokal.”
+
+Wajik Slamet mulai berkeringat dingin, meskipun hari tidak terlalu panas. Pelanggannya bertingkah aneh. Lebih aneh dari biasanya. Ia melihat ke arah patung pahlawan tak dikenal. Anehnya, patung perunggu itu kini tampak sedikit miring, kepalanya seperti menoleh halus ke arah gerobaknya. “Tidak mungkin,” bisik Wajik. “Pasti efek kurang tidur dan terlalu banyak menghirup uap kopi sachet.”
+
+Bambang Ketaton, yang baru saja selesai mengukur sudut kemiringan kaki patung dengan busur derajat pinjaman dari anaknya, juga merasakan keanehan. Kompas di sakunya berputar tak menentu, dan ia bersumpah mendengar suara ketukan sendok samar dari arah yang tidak jelas. “Ini pasti pelanggaran Perda nomor 7 tentang Gangguan Ketertiban Umum Melalui Gelombang Sonik Tak Teridentifikasi,” gumamnya sambil panik mencari formulir yang sesuai.
+
+Maimunah Seroja, di sisi lain, merasakan semacam keteraturan yang ganjil dalam kekacauan itu. Ketukan jari, senandung turis, pukulan ponsel, bahkan getaran di cangkirnya, semuanya tampak menyatu dalam sebuah pola. Ia secara naluriah mulai mengetuk-ngetukkan sendok kecilnya ke bibir cangkir. Satu ketukan panjang, dua ketukan pendek, jeda, tiga ketukan panjang. Sebuah ritme yang entah kenapa terasa familiar.
+
+## Simfoni Absurditas Tak Terduga
+
+Keadaan di Alun-Alun Paripurna Absurditas meningkat dari ‘aneh’ menjadi ‘benar-benar tidak bisa dijelaskan oleh akal sehat konvensional’. Orang-orang yang telah meminum kopi ‘Tendangan Fajar Abadi’ kini bergerak dalam semacam koreografi spontan yang kikuk. Mereka tidak menari, lebih seperti… tersinkronisasi secara paksa. Langkah mereka serempak, kedipan mata mereka bersamaan, bahkan garukan kepala karena bingung pun terjadi pada detik yang sama.
+
+Profesor Glukonimbus berseru girang, “Eureka! Bukan Eureka Archimedes, tentu saja, lebih ke Eureka jenis ‘apa-yang-sedang-terjadi-di-sini-tapi-ini-sangat-menarik’! Ini adalah manifestasi fisik dari resonansi harmonik! Granula kopi instan itu pasti mengandung semacam… *nano-konduktor akustik* yang bereaksi terhadap frekuensi ambient tertentu!” Ia mengarahkan Psiko-Higrometer Kopi-nya ke berbagai arah, mencoba menemukan sumber frekuensi pemicu.
+
+Wajik Slamet ingin sekali kabur, tapi kakinya terasa berat, seolah ikut terseret dalam medan sinkronisasi aneh ini. Ia mencoba berteriak minta tolong, tapi yang keluar hanyalah bunyi “Ktrok! Ktrok!” yang ritmis, mirip suara sendok menghantam dasar cangkir.
+
+Bambang Ketaton akhirnya menemukan formulir yang menurutnya paling mendekati situasi: ‘Formulir Laporan Kejadian Sinkronisasi Massa Tak Berizin’. Ia mencoba mendekati Profesor Glukonimbus untuk meminta KTP dan Surat Izin Melakukan Eksperimen Aneh di Fasilitas Publik, namun langkahnya sendiri menjadi kaku dan tersentak-sentak mengikuti irama umum.
+
+Hanya Maimunah Seroja yang tampaknya memiliki semacam kendali parsial. Ketukan sendoknya yang terus-menerus tampaknya menciptakan ‘gelembung’ kecil di sekelilingnya, memungkinkannya bergerak sedikit lebih bebas, meskipun masih dalam tempo yang ditentukan oleh fenomena misterius ini. Ia teringat pada brosur yang dibuangnya tadi. Festival Sinkronisitas Sendok Garpu. Jangan-jangan… ini ada hubungannya? Ia mencoba mengingat-ingat ritme yang tertera di brosur itu, sebuah pola ketukan kompleks yang konon bisa ‘menyelaraskan energi peralatan makan dengan kosmos’. Dengan susah payah, ia mulai mengetukkan ritme itu pada cangkirnya: panjang-pendek-pendek-panjang, jeda, pendek-panjang-pendek.
+
+## Resolusi Ritmis dan Secangkir Kebingungan
+
+Saat ritme dari brosur Festival Sinkronisitas Sendok Garpu bergema dari cangkir Maimunah, sesuatu yang lebih aneh terjadi. Sinkronisasi massa tidak berhenti, malah menjadi lebih intens, lebih terstruktur. Orang-orang mulai bergerak membentuk formasi geometris yang rumit. Patung pahlawan tak dikenal itu berputar pelan di alasnya, menghadap persis ke arah menara jam kota. Bahkan merpati-merpati pun terbang dalam formasi V yang sempurna, seolah diperintahkan oleh konduktor tak terlihat.
+
+“Bukan! Bukan ini maksud saya!” seru Maimunah panik, ketukannya goyah.
+
+Profesor Glukonimbus tiba-tiba mendapat pencerahan. “Frekuensi pemicunya bukan dari lingkungan! Tapi dari… dari kopi itu sendiri! Dan ritme Nyonya Seroja tadi bertindak sebagai *amplifier*! Kita butuh frekuensi penyeimbang! Sesuatu yang benar-benar… banal!” Matanya tertuju pada gerobak Wajik. “Pak Wajik! Bunyikan klakson gerobak Anda! Yang bunyinya seperti bebek terjepit itu!”
+
+Wajik, yang mulutnya masih mengeluarkan bunyi “Ktrok!”, dengan susah payah meraih tuas klakson di gerobaknya. Sebuah bunyi melengking, sumbang, dan sama sekali tidak harmonis – “KWOOOKK!” – memecah keheningan ritmis alun-alun.
+
+Efeknya instan. Sinkronisasi itu pecah seperti gelembung sabun. Orang-orang tersandung, saling bertabrakan, dan menatap sekeliling dengan bingung. Patung pahlawan kembali ke posisi semula (meskipun Bambang Ketaton bersumpah kaki kirinya sekarang sedikit lebih miring dari sebelumnya). Merpati-merpati kembali terbang acak-acakan.
+
+Profesor Glukonimbus mencatat dengan panik di buku notesnya. “Luar biasa! Frekuensi disonan dari klakson berhasil menginterupsi medan resonansi! Hipotesis terkonfirmasi: Kopi ‘Tendangan Fajar Abadi’ mengandung partikel sub-atomik yang sensitif terhadap ritme, dan klakson bebek adalah penawarnya! Ini akan merevolusi bidang… entah bidang apa, tapi pasti merevolusi!”
+
+Wajik Slamet menghela napas lega, lalu menatap sachet-sachet kopinya dengan curiga. Maimunah Seroja merapikan duduknya, merasa puas karena setidaknya ‘ketidakteraturan yang teratur’ tadi telah berakhir, meskipun caranya sangat tidak elegan. Ia mengambil brosur Festival Sinkronisitas Sendok Garpu dari tempat sampah, menyimpannya baik-baik. Mungkin berguna lain kali.
+
+Bambang Ketaton berdiri termangu, formulirnya kosong. Bagaimana ia harus melaporkan insiden yang melibatkan kopi instan, sinkronisasi massa, patung berputar, ritme sendok, dan klakson bebek? Ia memutuskan untuk mengkategorikannya sebagai ‘Gangguan Atmosfer Minor Akibat Aktivitas Komersial Tak Berizin dan Fenomena Akustik Sporadis’. Itu terdengar cukup resmi dan cukup kabur untuk tidak menimbulkan pertanyaan lebih lanjut.
+
+Sore di Alun-Alun Paripurna Absurditas kembali ke ‘normal yang mencurigakan’, menyisakan aroma kopi instan yang samar, beberapa orang yang berjalan dengan sedikit kaku, dan Profesor Glukonimbus yang bergumam tentang potensi penggunaan klakson bebek dalam terapi musik kuantum. Wajik diam-diam mengganti nama kafenya menjadi "Kafe Getar Jiwa: Mungkin Hanya Air Panas Biasa".
+
+---
+**Illustration:** "An eccentric scientist, Professor Glukonimbus, wearing mismatched socks and a lab coat over a batik shirt, aims a bizarre contraption made of a hairdryer, TV antenna, and tuba parts (his 'Psycho-Hygrometer') at a bronze statue of an unknown hero in a town square. The statue is slightly rotated, looking towards a ridiculously modified street food cart shaped like a mini steam locomotive ('Kafe Kilat'). The cart's owner, Wajik Slamet, with a defiant horizontal mustache, looks terrified. Nearby, an elderly lady, Maimunah Seroja, sits primly on a bench, tapping a complex rhythm on her coffee cup with a small spoon, seemingly creating a bubble of calm around her amidst subtle chaos. In the background, a uniformed officer, Bambang Ketaton, looks utterly confused, holding a stack of forms and a protractor. The overall atmosphere is sunny afternoon absurdity. Style: Whimsical, slightly cartoonish, detailed."

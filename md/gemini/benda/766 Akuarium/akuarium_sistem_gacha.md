@@ -1,0 +1,120 @@
+# Riwayat Gelembung Harapan Berbayar
+
+## Pertemuan Pertama dengan Mesin Penguras Dompet Berlendir
+
+Baskoro "Bas" Gumilang, seorang pria yang kesehariannya diwarnai oleh spektrum warna antara abu-abu kantor dan biru menenangkan dari akuarium di sudut ruang tamunya, menganggap dirinya sebagai individu yang rasional. Setidaknya, cukup rasional untuk tidak percaya pada iklan obat kuat di spam email atau janji politisi saat kampanye. Kecintaannya pada ikan hias adalah sebuah pelarian yang terkontrol; sebuah hobi yang melibatkan pemahaman siklus nitrogen, pemilihan filter yang tepat, dan seni menata batu agar terlihat alami sekaligus artistik—sebuah bentuk meditasi Zen dengan sisik dan sirip. Setidaknya, begitulah awalnya.
+
+Semua berubah pada suatu Selasa sore yang lembap dan tidak istimewa, ketika Bas, dalam perjalanannya mencari pelet ikan jenis baru yang konon bisa membuat ikan mas koki-nya, Si Jendral Puffy, berhenti menatap dinding dengan tatapan kosong penuh pertanyaan filosofis, tersandung masuk ke sebuah toko yang tidak pernah ia perhatikan sebelumnya. Toko itu terjepit di antara laundry koin yang selalu berbau deterjen berlebihan dan warung makan padang dengan plang nama yang huruf 'N'-nya sudah menyerah pada gravitasi. Nama toko itu sendiri cukup mencurigakan: "Tirta Undian Jaya". Tirta berarti air, Jaya berarti sukses, tapi Undian? Itu adalah kata yang biasanya diasosiasikan dengan arisan RT atau harapan palsu mendapatkan mobil dari tutup botol minuman bersoda.
+
+Interior toko itu remang-remang, berbau campuran antara air akuarium yang sedikit terlalu matang dan sesuatu yang samar-samar seperti ozon dari mesin fotokopi tua. Dindingnya dipenuhi rak-rak berisi akuarium berbagai ukuran, beberapa dihuni ikan-ikan yang tampak biasa saja, yang lain kosong melompong seolah menunggu takdir. Namun, pusat perhatian—magnet yang menarik mata Bas seperti lubang hitam menarik cahaya—adalah sebuah mesin besar yang berkilauan aneh di sudut ruangan. Mesin itu tampak seperti persilangan antara mesin penjual otomatis minuman ringan, lemari pajangan porselen antik, dan bagian internal kapal selam yang terlalu rumit. Di atasnya terpampang tulisan neon berkedip: "GACHA IKAN HOKI: Tarik Sirip Keberuntungan Anda!"
+
+Seorang pria kurus dengan kemeja batik lengan panjang yang warnanya sudah menyerah pada waktu, rambut klimis disisir ke belakang memperlihatkan dahi yang luas, dan senyum yang terlalu lebar untuk ukuran wajahnya, muncul dari balik rak tanaman air plastik. Di kerah kemejanya tersemat sebuah bros berbentuk udang yang aneh, terbuat dari logam kusam yang warnanya tidak jelas, seolah-olah udang itu sendiri sedang mengalami krisis identitas logam.
+
+"Selamat datang, selamat datang di Tirta Undian Jaya, Mas! Surga bagi para pencari sensasi akuatik!" sapanya dengan nada antusias yang terdengar sedikit dipaksakan, seperti penyiar radio yang baru saja minum kopi tiga teko. "Saya Jatmiko, sang kurator keajaiban bersisik ini."
+
+Bas, yang biasanya memiliki kemampuan sosial setara batu karang pemalu, mendapati dirinya tertarik. "Gacha... ikan?" tanyanya, alis terangkat. "Maksudnya, saya bayar, terus dapat ikan acak?"
+
+"Tepat sekali! Tapi bukan sekadar acak, Mas," Pak Jatmiko mengedipkan sebelah matanya, gerakan yang membuat bros udangnya bergoyang sedikit. "Ini adalah *probabilitas terkurasi*! Kesempatan untuk mendapatkan ikan langka, ikan eksotis, bahkan ikan *legendaris* yang hanya ada dalam bisik-bisik para pehobi paling berdedikasi! Mulai dari Ikan Neon Biasa yang Sinarnya Stabil (Common), Guppy Galau Platinum yang Ekornya Mengembang Sesuai Mood Pasar Saham (Rare), sampai... yah, siapa tahu?" Pak Jatmiko memberi isyarat ke arah mesin gacha dengan dagunya.
+
+Mesin itu memiliki slot koin dan layar kecil yang menampilkan animasi ikan kartun berenang dalam lingkaran tanpa henti. Di bawahnya ada daftar "Tier Hadiah": Common (C), Uncommon (UC), Rare (R), Super Rare (SR), dan yang paling mencolok, ditulis dengan huruf emas menyala: Ultra Mythical Legend (UML). Peluang mendapatkan UML tertera jelas: 0.0001%. Peluang yang secara statistik lebih kecil daripada tersambar petir saat sedang memenangkan lotre sambil digigit hiu putih besar di tengah gurun Sahara.
+
+"Berapa sekali tarik?" tanya Bas, merasakan secuil rasa ingin tahu yang tidak rasional mulai menggelegak di perutnya. Ini konyol. Ini tidak masuk akal. Ini adalah eksploitasi terang-terangan terhadap hasrat kolektor.
+
+"Hanya lima puluh ribu rupiah saja, Mas! Investasi kecil untuk kemungkinan kebahagiaan akuatik seumur hidup!" jawab Pak Jatmiko riang.
+
+Lima puluh ribu untuk seekor ikan acak? Bas bisa mendapatkan seekor Guppy Endler berkualitas di toko langganannya dengan harga separuhnya. Tapi... bagaimana jika ia mendapatkan sesuatu yang luar biasa? Sesuatu yang akan membuat teman-teman di forum ikan hias online-nya iri setengah mati? Sesuatu yang bahkan Si Jendral Puffy akan hormati?
+
+Logika Bas, yang biasanya sekokoh beton cor, mulai menunjukkan retakan halus. Ia merogoh sakunya, mengeluarkan selembar uang lima puluh ribuan yang sedikit lecek. "Oke, saya coba sekali," katanya, lebih kepada dirinya sendiri daripada kepada Pak Jatmiko.
+
+Ia memasukkan uang itu ke dalam slot. Mesin berdengung, layarnya menampilkan animasi pusaran air digital, lalu sebuah kapsul plastik bening meluncur keluar dari lubang di bagian bawah, mendarat dengan bunyi 'pluk' yang antiklimaks di nampan pengambilan. Di dalam kapsul itu, mengambang dalam sedikit air, adalah seekor ikan kecil berwarna perak kusam.
+
+"Ah, selamat! Anda mendapatkan Seekor Tetra Normalitas Absolut!" seru Pak Jatmiko, mengambil kapsul itu dan memeriksanya seolah itu adalah berlian Hope. "Spesies yang terkenal karena kemampuannya untuk... yah, menjadi sangat normal. Sangat bisa diandalkan! Dia tidak akan pernah mengejutkan Anda dengan perilaku aneh atau warna mencolok. Konsisten! Itu kekuatannya!"
+
+Bas menatap ikan kecil itu. Itu memang tampak sangat, sangat normal. Hampir membosankan. Tapi ada sesuatu dalam cara Pak Jatmiko membingkainya, dalam kilauan mesin gacha, dalam absurditas seluruh situasi ini, yang membuatnya... menarik. Ia merasa sedikit kecewa, tapi juga sedikit tergelitik. Mungkin lain kali?
+
+## Candu Sisik Berkilau dan Janji Kepuasan Probabilistik
+
+"Lain kali" datang lebih cepat dari yang Bas perkirakan. Keesokan harinya, ia kembali ke Tirta Undian Jaya, lalu lusa, lalu setiap hari sepulang kerja. Alasan awalnya – mencari pelet ikan spesial untuk Si Jendral Puffy – sudah lama terlupakan, tergantikan oleh dengungan mesin gacha dan janji probabilistik Pak Jatmiko. Dompet Bas mulai terasa lebih ringan, sementara akuarium cadangan di rumahnya mulai terisi oleh koleksi ikan-ikan "biasa" dan "tidak biasa" yang didapatnya dari mesin terkutuk itu. Ada Tetra Normalitas Absolut, beberapa ekor Platy Polos Permanen (Uncommon), seekor Komet Kemarin Sore (Common), dan yang paling mendingan, seekor Corydoras Kebingungan Kronis (Rare) yang hobinya menabrak kaca akuarium seolah lupa di mana batas dunianya.
+
+Bas mulai terobsesi. Ia membaca forum-forum online bukan lagi untuk tips merawat ikan, tapi untuk mencari bocoran tentang "pola" mesin gacha Tirta Undian Jaya. Tentu saja tidak ada pola, itu inti dari sistem gacha, tapi otaknya yang kecanduan menolak menerima fakta itu. Ia mulai melihat koneksi di mana tidak ada koneksi, menganggap kedipan lampu neon toko sebagai pertanda "hari keberuntungan" atau batuk Pak Jatmiko sebagai sinyal bahwa mesin sedang dalam "mode murah hati". Narasi internalnya mulai bergeser. Ia bukan lagi korban sistem; ia adalah ahli strategi, seorang analis peluang yang lihai, yang hanya tinggal selangkah lagi dari kemenangan besar. Kemenangan itu bernama Patin Pemikir Paradoks.
+
+Rumor tentang ikan UML ini menyebar di kalangan pelanggan tetap Tirta Undian Jaya (sebuah kelompok kecil yang menyedihkan terdiri dari orang-orang seperti Bas, yang matanya bersinar aneh setiap kali mendengar bunyi koin masuk ke mesin). Konon, Patin Pemikir Paradoks bukan hanya ikan biasa. Ukurannya sedang, warnanya perak kehijauan yang tampak biasa saja, tapi matanya... matanya dikatakan menyimpan kebijaksanaan alam semesta akuatik. Legenda urban (atau lebih tepatnya, legenda toko ikan pojok) mengatakan bahwa ikan ini bisa memecahkan teka-teki silang tingkat lanjut hanya dengan menatap kolom-kolom kosong. Beberapa bahkan berbisik bahwa ikan itu bisa memberikan nasihat keuangan yang solid, meskipun tidak ada yang bisa menjelaskan bagaimana seekor ikan akan mengkomunikasikan tips saham tersebut.
+
+"Ah, Sang Patin..." desah Pak Jatmiko suatu hari, ketika Bas menanyakan tentang makhluk mitos itu. "Dia adalah puncak evolusi ikan gacha. Mendapatkannya bukan hanya soal keberuntungan, Mas. Ini soal *takdir*. Soal keselarasan kosmik antara penarik, mesin, dan arus air di alam semesta." Pak Jatmiko kemudian dengan lihai mengalihkan pembicaraan ke filter eksternal baru yang "kebetulan" sedang diskon, yang harganya setara dengan seratus kali tarikan gacha.
+
+Bas bertemu dengan sesama "penjudi sirip". Ada Bu Retno, seorang pensiunan guru yang percaya bahwa warna ikan yang didapatnya bisa meramalkan cuaca. Ada Mas Agus, seorang kurir paket yang selalu menyisihkan sebagian tipnya untuk gacha, berharap mendapatkan Cupang Cosmo-Chaos (SR) yang konon siripnya berkilauan seperti nebula. Mereka berbagi cerita; kemenangan kecil (mendapatkan Guppy Galau Platinum yang sedang *bullish*), kekalahan telak (menghabiskan gaji sebulan hanya untuk mendapatkan parade Tetra Normalitas Absolut), dan teori konspirasi tentang Pak Jatmiko (apakah dia diam-diam mengganti ikan di mesin saat malam hari?).
+
+Bas sendiri mulai merasa bahwa ikan-ikannya yang berasal dari gacha memiliki semacam kesadaran kolektif. Corydoras Kebingungan Kronis-nya mungkin tidak sengaja menabrak kaca, tapi mencoba memberitahunya sesuatu tentang batas realita gacha. Guppy Galau Platinum-nya yang kadang berenang lincah, kadang murung di pojokan, pasti sedang mencerminkan fluktuasi peluangnya sendiri di mesin itu. Ini bukan lagi sekadar hobi; ini adalah dialog sunyi antara manusia dan ikan, dimediasi oleh mesin judi berkilauan dan harapan yang semakin menipis. Kewarasannya mulai dipertanyakan, bahkan oleh Si Jendral Puffy yang biasanya apatis.
+
+## Misteri di Balik Gelembung dan Bros Udang Karatan
+
+Seiring saldo rekeningnya yang menyusut secepat es mencair di khatulistiwa, secercah rasionalitas mulai menyelinap kembali ke dalam pikiran Bas yang dipenuhi gelembung gacha. Apakah sistem ini benar-benar adil? 0.0001% untuk UML? Itu terdengar seperti angka yang dibuat-buat agar orang terus berharap tanpa pernah benar-benar mendapatkannya. Dan Pak Jatmiko... pria itu terlalu tenang, terlalu licin. Senyumnya tidak pernah mencapai matanya, dan dia selalu punya jawaban untuk setiap pertanyaan, jawaban yang biasanya mengarah pada pembelian produk akuarium lain.
+
+Bas memutuskan untuk melakukan investigasi kecil-kecilan. Ia mulai datang ke toko pada jam-jam yang berbeda, mencoba mengamati rutinitas Pak Jatmiko. Apakah dia pernah mengisi ulang mesin gacha? Dari mana ikan-ikan itu berasal? Apakah ada pintu belakang rahasia tempat ikan-ikan langka diselundupkan masuk? Pengamatannya tidak membuahkan hasil signifikan. Pak Jatmiko tampak menghabiskan sebagian besar waktunya menyeka sidik jari dari kaca akuarium kosong dan bersenandung lagu-lagu keroncong lawas dengan nada sumbang.
+
+Namun, paranoia Bas, yang kini dipupuk oleh kerugian finansial dan kurang tidur, mulai mencari target lain. Ia mendengar bisik-bisik dari Mas Agus, sang kurir, tentang "Sindikat Naga Merah", sebuah kelompok kriminal internasional yang spesialis mencuri ikan cupang aduan berharga. Konon, mereka kini mengincar ikan hias langka dari sistem gacha karena keunikannya. Mungkinkah Pak Jatmiko menjadi target? Atau lebih buruk lagi, apakah Pak Jatmiko adalah bagian dari sindikat itu, menggunakan toko sebagai kedok? Pikiran ini membuat Bas semakin gelisah. Setiap pelanggan baru yang masuk ke toko tampak mencurigakan. Pria berkacamata hitam yang hanya membeli sebungkus cacing beku? Pasti mata-mata sindikat. Wanita dengan tas besar yang melirik ke arah mesin gacha? Jelas sedang merencanakan pencurian.
+
+Logika Bas berputar liar. Sindikat Naga Merah pasti mengincar Patin Pemikir Paradoks! Mereka tahu Bas adalah salah satu penarik paling gigih. Mereka mungkin mengawasinya! Teori ini, meskipun tidak berdasar sama sekali, memberikan semacam arti pada kegagalannya. Ia tidak kalah karena sial; ia kalah karena ada kekuatan jahat yang bekerja melawannya! Ini jauh lebih mudah diterima daripada mengakui bahwa ia hanya kecanduan judi ikan.
+
+Di tengah pusaran paranoia ini, perhatian Bas kembali tertuju pada detail kecil yang selama ini ia abaikan: bros udang karatan di kerah kemeja Pak Jatmiko. Benda itu selalu ada di sana, tidak pernah diganti, tidak pernah dibersihkan. Bentuknya aneh, tidak proporsional, dengan capit yang tampak terlalu besar dan antena yang melengkung dengan sudut ganjil. Semakin Bas memperhatikannya, semakin aneh kelihatannya. Apakah itu hanya bros jelek? Atau... mungkinkah itu semacam kunci? Kunci untuk membuka kompartemen rahasia di mesin gacha? Kunci untuk memahami sistem ini? Atau mungkin... sebuah simbol keanggotaan Sindikat Naga Merah? Bas merasa ia berada di ambang penemuan besar, sebuah pencerahan yang akan mengubah segalanya. Atau mungkin ia hanya butuh tidur lebih banyak.
+
+## Alga Langka, Bisikan Sirip, dan Konspirasi Tingkat Akuarium
+
+Pencerahan datang bukan dari bros udang itu secara langsung, tetapi dari selembar brosur promosi Tirta Undian Jaya yang sudah lecek dan terlipat di saku celana Bas selama berminggu-minggu. Brosur itu mengiklankan diskon untuk pompa udara mini ("Memberikan Gelembung Kebahagiaan Ekstra!") dan lampu LED bawah air ("Ubah Akuarium Anda Menjadi Diskotik Akuatik!"). Namun, di bagian paling bawah, dicetak dengan huruf super kecil yang nyaris tak terbaca, ada catatan kaki tentang peraturan toko: "Semua transaksi bersifat final. Pengembalian dana tidak dimungkinkan. Tirta Undian Jaya tidak bertanggung jawab atas efek samping psikologis dari penggunaan mesin gacha. Mematuhi regulasi impor terbaru untuk *Algorithmus Dubius*."
+
+*Algorithmus Dubius*? Bas mengerutkan kening. Nama itu terdengar seperti campuran antara alga dan sesuatu yang berhubungan dengan komputer. Ia mencoba mencarinya di internet menggunakan ponselnya yang layarnya sudah sedikit retak (akibat terjatuh saat ia terlalu bersemangat merayakan mendapatkan seekor Neon Tetra Berkedip Tak Sinkron - Uncommon). Hasil pencarian sangat minim. Hanya ada beberapa artikel ilmiah kabur tentang spesies alga langka yang ditemukan di sumber air panas vulkanik bawah laut di dekat Kepulauan Vanuatu. Alga ini dikatakan memiliki sifat bio-luminescent yang unik dan, yang lebih aneh lagi, beberapa studi awal yang belum terverifikasi mengklaim bahwa ekstraknya dapat meningkatkan kejernihan mental pada ikan tertentu dan, secara anekdotal, pada manusia yang mengkonsumsi ikan tersebut (meskipun konsumsi langsung alganya sangat tidak dianjurkan karena rasanya seperti kaus kaki basah yang sudah difermentasi). Regulasi impornya sangat ketat karena kelangkaannya dan potensi penyalahgunaannya di pasar gelap "peningkat performa ikan hias".
+
+Kepala Bas mulai berputar. Alga langka dari Vanuatu? Regulasi impor? Pak Jatmiko? Bros udang? Bagaimana semua ini terhubung? Teorinya yang sudah liar kini berkembang menjadi epik konspirasi. Mungkinkah... mungkinkah mesin gacha ini bukan tentang ikan sama sekali? Mungkinkah ikan-ikan itu hanyalah alat pengiriman untuk sesuatu yang lain? Sesuatu yang berhubungan dengan *Algorithmus Dubius*? Dan bros udang itu... mungkinkah itu simbol terkait alga ini? Atau mungkin udang itu sendiri adalah konsumen alami alga tersebut?
+
+Ia kembali menatap akuariumnya di rumah. Corydoras Kebingungan Kronis menabrak kaca lagi, tepat di tempat bayangan brosur itu jatuh. Guppy Galau Platinum berenang membentuk angka delapan yang rumit sebelum bersembunyi di balik tanaman plastik. Apakah mereka mencoba berkomunikasi? Apakah efek samping *Algorithmus Dubius* (jika memang ada di air mereka) membuat mereka lebih... cerdas? Atau apakah Bas benar-benar sudah kehilangan akal sehatnya?
+
+"Tidak, tidak," gumam Bas pada dirinya sendiri, mencoba meyakinkan kewarasannya yang goyah. "Pasti ada sesuatu di sini. Sindikat Naga Merah itu hanya pengalih perhatian. Ini lebih besar dari sekadar ikan cupang."
+
+Hari berikutnya di Tirta Undian Jaya, Bas memperhatikan setiap detail dengan intensitas seorang detektif swasta yang dibayar per jam (dan sangat membutuhkan uang). Ia melihat seorang pria berpenampilan resmi dengan papan klip sedang berbicara dengan Pak Jatmiko. Sindikat? Bukan, setelah menguping sedikit, Bas menyadari pria itu adalah petugas dari Dinas Perikanan Lokal yang sedang melakukan sensus rutin populasi ikan guppy di kecamatan tersebut. Sebuah antiklimaks yang menyakitkan bagi teori konspirasi Bas. Namun, saat petugas itu pergi, Bas melihat Pak Jatmiko dengan hati-hati menyeka bros udangnya dengan kain lap khusus, seolah benda itu lebih berharga dari seluruh isi tokonya. Sesuatu yang besar akan terjadi, Bas bisa merasakannya di udara yang berbau klorin dan harapan palsu.
+
+## Penarikan Terakhir, Paradoks Terungkap, dan Harga Sebuah Keberuntungan Bersisik
+
+Bas sudah mencapai titik kritis. Uang tabungannya menipis, Si Jendral Puffy mulai terlihat bosan dengan teman-teman barunya yang didapat dari gacha, dan obsesinya pada Patin Pemikir Paradoks telah mencapai puncaknya. Ia memutuskan: satu tarikan terakhir. Bukan tarikan lima puluh ribu biasa. Ia akan melakukan "Tarikan Sultan Sepuluh Kali Lipat", sebuah opsi mahal yang konon sedikit meningkatkan peluang mendapatkan SR atau lebih tinggi (meskipun "sedikit" dalam bahasa Pak Jatmiko bisa berarti apa saja dari 0.0001% menjadi 0.0002%). Ia mengumpulkan sisa-sisa keberanian dan dana daruratnya.
+
+Dengan tangan sedikit gemetar, ia memasukkan sejumlah besar uang ke dalam mesin gacha yang rakus itu. Mesin berdengung lebih keras dari biasanya, layarnya menampilkan animasi tsunami digital yang spektakuler, diikuti oleh hujan meteor ikan kartun. Jantung Bas berdebar kencang. Inilah saatnya. Patin Pemikir Paradoks akan menjadi miliknya. Teka-teki silang hari Minggu tidak akan pernah sama lagi.
+
+Sepuluh kapsul meluncur keluar secara berurutan, mendarat di nampan dengan rentetan bunyi 'pluk-pluk-pluk' yang menegangkan. Sembilan kapsul pertama berisi campuran ikan Common dan Uncommon yang sudah biasa ia lihat: beberapa Tetra Normalitas Absolut lagi, Platy Polos Permanen, bahkan seekor Lele Lupa Daratan (Uncommon) yang tampak bingung. Kekecewaan mulai merayapi Bas.
+
+Lalu, kapsul kesepuluh. Kapsul ini berbeda. Warnanya agak keemasan, dan isinya tidak terlihat seperti ikan. Bas mengambilnya dengan hati-hati. Di dalamnya, mengambang dalam cairan bening berkilauan, bukanlah Patin Pemikir Paradoks. Bukan ikan sama sekali. Melainkan seekor... udang hias? Udang kecil transparan dengan bintik-bintik biru berpendar lembut. Dan bentuknya... bentuknya sangat mirip dengan bros udang karatan yang selalu dipakai Pak Jatmiko.
+
+Bas menatap udang itu, lalu ke Pak Jatmiko, yang kini berdiri di sampingnya dengan senyum penuh arti yang akhirnya mencapai matanya.
+
+"Ah, akhirnya," kata Pak Jatmiko, nadanya tenang dan puas. "Selamat, Mas Baskoro. Anda mendapatkan Hadiah Utama yang sesungguhnya. Bukan UML ikan, tapi UHL - Ultra Hidden Luxury."
+
+"Udang?" tanya Bas, masih bingung. "Ini... ini hadiahnya? Bukan Patin Pemikir Paradoks?"
+
+Pak Jatmiko tertawa kecil, tawa yang terdengar tulus untuk pertama kalinya. "Patin Pemikir Paradoks? Oh, itu hanya cerita yang saya karang untuk menambah *hype*, Mas. Cerita bagus, kan? Teka-teki silang, nasihat keuangan... siapa yang tidak mau ikan seperti itu?"
+
+Ia menunjuk ke udang di tangan Bas. "Ini adalah *Caridina Sapientiae*, atau yang biasa disebut Udang Kristal Kebijaksanaan. Spesies yang sangat langka, hampir mustahil didapatkan lewat jalur legal."
+
+"Lalu... mesin gacha ikan ini?"
+
+"Hanyalah kedok, Mas," Pak Jatmiko menjelaskan, menurunkan suaranya. "Cara paling efisien dan tidak mencolok untuk mendistribusikan udang ini ke kolektor yang tepat – kolektor yang cukup gigih, cukup... termotivasi." Ia menepuk mesin gacha itu dengan sayang. "Dan bros ini," ia menyentuh bros udangnya, "bukan kunci, tapi penanda. Hanya ada sepuluh Udang Kristal Kebijaksanaan yang saya masukkan ke sistem ini, masing-masing ditandai dengan rilis kapsul emas. Dan bros ini adalah prototipenya."
+
+"Tapi kenapa udang ini begitu spesial?" tanya Bas, otaknya berusaha memproses informasi baru ini.
+
+"Karena udang inilah satu-satunya makhluk hidup yang bisa secara alami menghasilkan dan mengkonsumsi alga *Algorithmus Dubius* tanpa efek samping negatif," bisik Pak Jatmiko. "Dan alga itu, Mas... oh, alga itu sangat berharga di pasar gelap internasional. Bukan untuk dimakan, tentu saja. Tapi ekstraknya? Digunakan dalam serum perawatan akuarium paling eksklusif, pakan ikan kontes super premium, bahkan ada rumor digunakan dalam penelitian bio-teknologi rahasia. Permintaannya tinggi, pasokannya hanya dari udang ini."
+
+Jadi, semua ini bukan tentang ikan langka atau sindikat cupang. Ini tentang alga ajaib dan udang kecil yang bisa memproduksinya. Gacha ikan hanyalah sistem distribusi yang absurd untuk komoditas bawah tanah yang lebih absurd lagi.
+
+## Epilog: Hidup di Akuarium Realita (yang Agak Aneh)
+
+Baskoro Gumilang kini adalah pemilik bangga (dan bingung) seekor Udang Kristal Kebijaksanaan. Ia menempatkannya di akuarium tersendiri, memberinya makanan terbaik (yang direkomendasikan Pak Jatmiko, tentu saja, dengan harga premium), dan menatapnya selama berjam-jam. Udang itu tampak damai, sesekali membersihkan antenanya atau menggerakkan kakinya yang mungil. Tidak ada tanda-tanda ia bisa menghasilkan alga super, apalagi memberikan kebijaksanaan.
+
+Obsesi gacha Bas telah menguap, digantikan oleh kebingungan eksistensial jenis baru. Apa yang harus ia lakukan dengan udang ini? Mencoba membudidayakan *Algorithmus Dubius* dan menjadi kaya raya di pasar gelap? Menyerahkannya ke pihak berwenang (dan menjelaskan bagaimana ia mendapatkannya dari mesin gacha ikan ilegal)? Atau просто memeliharanya sebagai udang hias biasa yang sangat mahal dan berpotensi ilegal?
+
+Pak Jatmiko, setelah pengungkapan besar itu, memberinya kartu nama dengan nomor telepon "khusus" jika Bas memutuskan untuk "memonetisasi aset akuatik barunya". Toko Tirta Undian Jaya sendiri masih beroperasi seperti biasa, mesin gacha terus berdengung, menarik korban-korban baru yang bermimpi mendapatkan Patin Pemikir Paradoks atau Cupang Cosmo-Chaos.
+
+Bas menatap udang kecil di akuariumnya. Kemudian ia melirik tumpukan koran bekas di sudut ruangan, halaman teka-teki silang yang belum terisi menatapnya balik. Sebuah ide konyol muncul di benaknya.
+
+"Hei, udang," bisiknya pelan. "Tujuh menurun, lima huruf. Ibukota negara bagian Vermont?"
+
+Udang itu hanya menggerakkan antenanya sedikit. Mungkin ia sedang berpikir keras. Atau mungkin ia hanya seekor udang. Bas tidak yakin lagi apa yang nyata dan apa yang tidak di dunia per-akuarium-an yang aneh ini. Tapi setidaknya, ia punya cerita yang jauh lebih menarik untuk diceritakan di forum ikan hias online daripada sekadar mendapatkan Tetra Normalitas Absolut lagi.
+
+---
+**Illustration:** "An absurdly complex gacha machine designed like a giant, ornate fish tank, spitting out not a capsule but a single, confused-looking goldfish into a small plastic bag held by a man (Baskoro) with wide, obsessed eyes. In the background, the shady shop owner (Pak Jatmiko) wearing a weird shrimp brooch polishes a different, much smaller, empty tank containing a single, glowing blue shrimp (*Caridina Sapientiae*) with a knowing smirk. The shop is dimly lit, filled with bubbling tanks and posters advertising 'Ultra Mythical Legend Fish - 0.0001% Chance! Patin Pemikir Paradoks! Solves Crosswords!'. Style: Cartoonish, slightly surreal, detailed, vibrant colors contrasting with the dim lighting."

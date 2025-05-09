@@ -1,0 +1,79 @@
+# Konser Kayu Manis yang Meragukan
+
+## Aroma Ambisi di Kota Asin Manis
+
+Kota Asin Manis bukanlah tempat biasa. Anda bisa mengetahuinya dari bau udaranya, campuran kompleks antara kapulaga yang baru digiling, aroma samar mobil berbahan bakar sari jahe (sebuah inovasi lokal yang, terus terang, lebih sering mogok daripada berjalan), dan bisikan lada hitam yang dibawa angin dari Pabrik Bumbu Sentosa di ujung kota. Kota ini hidup dan bernapas rempah-rempah, sedemikian rupa sehingga mata uang lokalnya pun, Keping Kemiri, benar-benar terbuat dari kemiri yang dipadatkan dengan resin misterius – membuatnya sedikit rapuh tapi sangat beraroma jika terjatuh ke dalam sup.
+
+Puncak kalender sosial Kota Asin Manis adalah Festival Tahunan Simfoni Aromatik, sebuah acara di mana musisi dari berbagai penjuru negeri (dan beberapa dari dimensi saku yang secara geografis ambigu) berkumpul untuk memamerkan kehebatan mereka memainkan instrumen yang terbuat, seluruhnya atau sebagian, dari rempah-rempah. Ada biola berdawai kulit kayu manis, drum yang kulitnya direndam air cengkeh, dan tentu saja, bintang utama bagi banyak orang: seruling. Bukan sembarang seruling, tapi seruling rempah, sebuah kerajinan yang membutuhkan keseimbangan antara keahlian tukang kayu, pengetahuan botani, dan toleransi tinggi terhadap bersin.
+
+Di tengah hiruk pikuk persiapan festival tahun ini, hiduplah Bambang Serunai. Nama belakangnya sebenarnya bukan Serunai, melainkan Supratman, tapi ia bersikeras dipanggil Serunai karena keyakinan teguhnya bahwa takdirnya adalah menjadi maestro seruling terhebat sepanjang masa. Masalahnya, bakat Bambang dalam memainkan seruling kira-kira setara dengan kemampuan seekor badak dalam merajut syal. Instrumen andalannya adalah warisan keluarga: sebuah seruling kusam berwarna cokelat gelap, yang menurut legenda keluarga (yang kemungkinan besar diciptakan oleh kakeknya setelah terlalu banyak minum wedang jahe) terbuat dari fosil pala berusia ribuan tahun. Suaranya? Mirip kombinasi antara kucing yang ekornya terjepit pintu dan alarm mobil rusak yang mencoba menyanyikan lagu kebangsaan. Namun, Bambang yakin seruling palanya memiliki kekuatan tersembunyi, mungkin bisa memanggil hujan diskon di toko kelontong, atau setidaknya, memenangkan Simfoni Aromatik.
+
+Tokoh kita yang lain adalah Profesor Algebrius Kunyit, kepala Departemen Rempah-Akustik Eksperimental di Universitas Lokal Asin Manis (ULAM – sebuah akronim yang sering menyebabkan kebingungan saat memesan makanan). Profesor Kunyit adalah pria paruh baya dengan kacamata setebal dasar botol kecap dan obsesi seumur hidup pada potensi sonik lada hitam. Teorinya, yang sebagian besar ditertawakan oleh rekan-rekannya (terutama Profesor Pala yang sinis), adalah bahwa frekuensi resonansi yang tepat dari butiran lada hitam dapat menghasilkan nada murni yang mampu menenangkan birokrat paling kaku sekalipun. Dia melihat festival ini sebagai kesempatan emas untuk membuktikan teorinya, meskipun dia belum memiliki instrumen yang cocok.
+
+Dan kemudian ada Agnes Merica. Namanya mungkin terdengar pedas, tapi penampilannya kaku dan tanpa ekspresi seperti formulir pajak. Agnes adalah agen lapangan untuk Lembaga Audit Aroma Nasional (LAAN), sebuah badan pemerintah yang tugasnya memastikan tidak ada penggunaan rempah-rempah ilegal atau aroma sintetis berbahaya dalam kehidupan sehari-hari warga. Rumor tentang "seruling performa tinggi" yang melanggar Batas Ambang Aroma (BAA) Peraturan Pemerintah No. 42/Th. Kapan Saja Itu Terbit telah membawanya ke Kota Asin Manis, menyamar sebagai penggemar musik etnik yang antusias (penyamaran yang buruk, mengingat antusiasme terakhir yang ia tunjukkan adalah saat berhasil mengaudit struk belanja tetangganya). Target utamanya belum jelas, tapi semua orang yang memegang benda mirip seruling adalah tersangka potensial.
+
+## Latihan, Lada, dan Laporan Mencurigakan
+
+Bambang berlatih di kamarnya yang sempit, di atas toko roti yang selalu berbau adas manis. Setiap tiupannya menghasilkan serangkaian decitan dan pekikan yang membuat tikus-tikus di loteng mempertimbangkan untuk pindah ke lingkungan yang lebih tenang, seperti di dalam knalpot mobil berbahan bakar sari jahe. "Kau dengar itu, Pala Pusaka?" gumam Bambang pada serulingnya. "Itu adalah suara kemenangan! Tinggal sedikit polesan." Polesannya, sejauh ini, melibatkan meniup lebih keras, yang hanya menghasilkan suara lebih mirip kucing yang kini tidak hanya terjepit, tapi juga sedang disetrum ringan.
+
+Di laboratoriumnya yang berantakan di ULAM, Profesor Kunyit sedang sibuk. Dia mencoba melapisi seruling bambu biasa dengan pasta lada hitam buatannya. "Resonansi! Frekuensi! Vibrasi partikel!" serunya pada tabung reaksi yang tidak peduli. Eksperimennya sejauh ini menghasilkan seruling yang lengket, berbau menyengat, dan ketika ditiup, mengeluarkan awan kecil debu lada yang membuat sang profesor bersin selama sepuluh menit tanpa henti. Kegagalan ini membuatnya semakin putus asa mencari 'medium' yang tepat. Saat itulah ia mendengar desas-desus tentang Bambang Serunai dan seruling pala uniknya. Mungkin... mungkin saja...
+
+Sementara itu, Agnes Merica duduk di kedai kopi lokal (yang menyajikan kopi beraroma kapulaga, tentu saja), membuat catatan rapi di buku saku kecilnya. "Subjek #1 (Pria kurus, rambut gondrong, membawa benda cokelat mencurigakan) teramati menghasilkan emisi sonik anomali level 3 (Skala Desibel Aroma Meresahkan) dari kediamannya. Potensi pelanggaran Pasal 7 Ayat B tentang 'Gangguan Ketertiban Aromatik Publik'. Perlu investigasi lebih lanjut." Dia menyesap kopinya, hidungnya sedikit berkedut. Apakah ini aroma kapulaga asli, atau sintetis murahan? Sulit dikatakan tanpa spektrometer portabelnya, yang sayangnya tertinggal di kantor karena insiden kecil melibatkan sampel durian ilegal.
+
+Festival semakin dekat, dan seorang sponsor baru yang misterius muncul: Tuan Vanili. Seorang pria berperawakan besar dengan setelan putih bersih dan senyum licin yang tampak tidak mencapai matanya. Dia adalah pemilik VaniliCorp, perusahaan rempah raksasa yang baru-baru ini membeli Pabrik Bumbu Sentosa. Tuan Vanili menyumbangkan hadiah utama yang menggiurkan untuk Simfoni Aromatik: pasokan rempah-rempah seumur hidup (dengan syarat dan ketentuan berlaku, tentu saja, tertulis dalam cetakan sangat kecil di bagian bawah kontrak). Tak seorang pun tahu motif sebenarnya, tetapi kehadirannya menambahkan lapisan intrik (dan aroma vanila yang samar namun mahal) pada acara tersebut. Diam-diam, Tuan Vanili lebih tertarik pada artefak daripada musik. Dia telah mendengar legenda tentang seruling pala kuno yang tidak hanya menghasilkan suara unik, tetapi juga menyimpan rahasia teknologi pengerasan rempah yang hilang – resep resin yang digunakan untuk membuat Keping Kemiri dan artefak rempah lainnya. Dan dia punya firasat kuat siapa yang memilikinya.
+
+## Seruling yang Hampir Terbongkar
+
+Babak penyisihan Simfoni Aromatik adalah tontonan yang... beragam. Ada seorang wanita memainkan harpa yang senarnya terbuat dari batang serai kering (menghasilkan melodi yang menenangkan tapi juga mengusir nyamuk). Ada grup perkusi yang menggunakan buah pala utuh sebagai kastanyet (berisiko tinggi menyebabkan gegar otak ringan pada pemain). Lalu tibalah giliran Bambang Serunai.
+
+Dia melangkah ke panggung dengan percaya diri yang berlebihan, mengangkat seruling palanya tinggi-tinggi. Keheningan sesaat menyelimuti penonton, penuh antisipasi (atau mungkin ketakutan). Lalu Bambang mulai meniup. Suara yang keluar bahkan lebih buruk dari biasanya. Profesor Kunyit, yang menyelinap ke belakang panggung, rupanya berhasil 'memoles' seruling Bambang tanpa izin saat Bambang lengah. Dia telah menaburkan sedikit bubuk lada hitam super halusnya ke dalam lubang tiup, berharap memicu resonansi yang didambakannya. Hasilnya adalah suara seruling standar Bambang (kucing terjepit) ditambah dengan efek bersin intermiten dan semburan kecil debu hitam setiap kali ia menarik napas.
+
+Para juri tampak bingung. Salah satu dari mereka, seorang etnomusikolog terkenal bernama Dr. Nada Sumbang, mengernyitkan dahi. "Inovatif," gumamnya ragu, "atau mungkin hanya... berdebu?" Penonton terbelah; beberapa tertawa, beberapa menutup telinga, dan Agnes Merica mencatat dengan panik: "Emisi partikulat tak dikenal terdeteksi! Level aroma pedas melebihi batas aman! Subjek #1 jelas merupakan ancaman!"
+
+Di tengah kekacauan itu, Bambang, yang terlalu fokus pada 'penghayatan'-nya, tanpa sengaja menjatuhkan serulingnya. Benda itu membentur panggung dengan bunyi 'klotak' yang aneh. Untuk sesaat, sebuah gulungan kertas kecil nyaris keluar dari salah satu lubang jari, tetapi Bambang dengan cepat memungutnya kembali sebelum ada yang memperhatikan. Kecuali Tuan Vanili, yang duduk di barisan depan. Matanya menyipit. Firasatnya benar.
+
+Profesor Kunyit, merasa bersalah sekaligus penasaran setelah mendengar bunyi jatuhnya yang ganjil, mendekati Bambang setelah penampilannya. "Anak muda," katanya dengan nada berwibawa palsu, "Saya terkesan dengan... uh... potensi akustik unik instrumen Anda. Bolehkah saya meminjamnya sebentar untuk analisis ilmiah? Murni untuk kemajuan ilmu pengetahuan, tentu saja."
+
+Bambang, yang egonya sedang membengkak karena merasa penampilannya 'memukau', dengan bangga menyerahkan seruling palanya. "Tentu, Profesor! Pelajari keajaibannya!"
+
+## Kejar-Kejaran di Lorong Beraroma Jintan
+
+Di laboratoriumnya, Profesor Kunyit memeriksa seruling pala itu dengan kaca pembesar. Dia tidak menemukan tanda-tanda resonansi lada, tetapi dia merasakan ada sesuatu yang longgar di dalamnya. Saat dia mencoba menggoyangkannya, dua sosok bayangan menyelinap masuk ke laboratorium melalui jendela yang dibiarkan terbuka (untuk mengeluarkan sisa bau eksperimen lada gagal sebelumnya). Mereka adalah Kroket dan Pastel, dua anak buah Tuan Vanili yang kompetensinya berbanding terbalik dengan nama makanan ringan mereka.
+
+"Itu dia serulingnya, Pastel!" bisik Kroket, menunjuk ke meja Profesor.
+"Kau yakin, Krok? Kelihatannya seperti... cokelat?" jawab Pastel, matanya menyipit dalam cahaya redup.
+"Bos bilang warnanya cokelat kusam! Cepat ambil sebelum profesor itu menyadari isinya!"
+
+Dengan kikuk, mereka mencoba mendekat, tetapi Pastel tersandung kabel alat sentrifugal aneh milik Profesor, menyebabkan serangkaian tabung reaksi berjatuhan dan pecah, melepaskan awan bubuk kunyit pekat ke udara. Profesor Kunyit dan kedua penjahat itu langsung terbatuk-batuk dan bersin hebat. Dalam kebingungan, Kroket menyambar benda pertama berbentuk seruling yang bisa diraihnya – sebuah seruling kayu manis eksperimental lain milik profesor – dan mereka kabur sambil terus bersin. Profesor Kunyit, setelah berhasil melihat lagi, menyadari seruling pala Bambang masih aman, meskipun sekarang sedikit berlumuran bubuk kunyit. Namun, dia melihat secarik kertas kecil menyembul dari lubangnya.
+
+Sementara itu, Agnes Merica, yang mengikuti Profesor Kunyit karena menganggap aktivitas 'analisis ilmiah'-nya mencurigakan (dan karena laboratoriumnya mengeluarkan bau lada di atas ambang batas), melihat Kroket dan Pastel kabur sambil membawa 'barang bukti'. "Aha! Komplotan penyelundup aroma!" gumamnya, lalu mengejar mereka, meninggalkan Profesor Kunyit yang masih bingung dengan penemuannya. Kejar-kejaran absurd pun terjadi di lorong-lorong kampus ULAM yang remang-remang dan selalu beraroma samar jintan (karena letaknya dekat Departemen Kuliner).
+
+## Klimaks Berdebu dan Resep Nenek
+
+Malam final Simfoni Aromatik. Suasana tegang dan penuh aroma persaingan (juga aroma jahe dari stand minuman di luar). Bambang, setelah mendapatkan kembali serulingnya dari Profesor Kunyit (yang lupa menyebutkan tentang kertas di dalamnya), bersiap untuk penampilan puncaknya. Dia tidak tahu bahwa Tuan Vanili, setelah menyadari anak buahnya membawa seruling yang salah, kini mengawasinya dengan intensitas predator yang mengincar mangsanya. Agnes Merica juga ada di sana, matanya menyapu penonton, mencari 'komplotan' yang hilang.
+
+Bambang naik panggung. Kali ini, entah karena gugup atau sisa bubuk lada dari Profesor, tiupannya menjadi lebih kuat dan lebih sumbang dari sebelumnya. Getaran hebat mengguncang seruling pala itu. Dan terjadilah. Dengan bunyi 'plop' kecil yang nyaris tak terdengar di tengah kebisingan, gulungan kertas kecil itu melesat keluar dari lubang seruling, mendarat di panggung beberapa meter di depannya.
+
+Waktu seolah melambat.
+Tuan Vanili melompat dari kursinya, berteriak, "Resep itu milikku!"
+Bambang berhenti bermain, menatap kertas itu dengan bingung. "Resep?"
+Agnes Merica melihat Tuan Vanili bergerak, langsung menyimpulkan dialah pemimpin komplotan. "Berhenti! Anda ditahan atas nama LAAN!"
+Profesor Kunyit, yang juga ada di barisan depan, melihat kesempatan emas. "Kertas! Komposisi kimia! Analisis!"
+
+Kekacauan pun pecah. Tuan Vanili berlari ke panggung, mencoba merebut kertas itu. Agnes mengejarnya, meneriakkan pasal-pasal peraturan aroma yang tidak ada yang mengerti. Bambang mencoba mengambil kembali 'bagian dari serulingnya', sementara Profesor Kunyit berhasil mencapai kertas itu lebih dulu. Tanpa ragu, sang profesor menjilat sudut kertas itu. "Hmm... jejak sukrosa... Zingiber officinale... sedikit Cinnamomum verum... menarik!"
+
+Tuan Vanili akhirnya berhasil merebut kertas itu dari Profesor. Dia membukanya dengan tangan gemetar, matanya berbinar membayangkan rahasia resin pengeras rempah. Wajahnya kemudian berubah dari antisipasi menjadi kebingungan, lalu kekecewaan total.
+
+Tertulis di kertas itu, dengan tulisan tangan tua yang rapi:
+
+*Resep Kue Jahe Istimewa Nenek Sutinah*
+*1. Campurkan tepung, jahe parut, kayu manis bubuk...*
+
+Itu bukan resep resin rahasia. Itu hanya resep kue jahe warisan nenek Bambang, yang mungkin diselipkan ke dalam seruling oleh sang kakek sebagai lelucon atau tempat penyimpanan darurat.
+
+Tuan Vanili berdiri terpaku, memegang resep kue jahe. Agnes Merica, dalam kebingungannya, akhirnya berhasil 'menangkap' seseorang: salah satu juri, Dr. Nada Sumbang, karena parfumnya dianggap "melebihi ambang batas kewajaran floral". Bambang didiskualifikasi karena menyebabkan keributan dan menggunakan properti panggung secara tidak semestinya (yaitu, mengeluarkan resep kue dari serulingnya).
+
+Namun, berita tentang 'pertunjukan paling aromatik dan eksplosif' (berkat lada Profesor dan kertas resep yang terbang) menyebar cepat. Bambang mendadak jadi selebriti lokal, bukan karena musiknya, tapi karena kekacauannya. Profesor Kunyit, meskipun gagal membuktikan teori lada hitamnya, segera mulai mengerjakan makalah baru berjudul "Studi Pendahuluan tentang Potensi Akustik dan Komposisi Kimiawi Kertas Resep Berbasis Jahe". Kota Asin Manis kembali tenang, atau setidaknya, kembali ke tingkat keanehan normalnya, dengan aroma kue jahe yang samar-samar tercium dari rumah Bambang, yang akhirnya memutuskan untuk mencoba resep neneknya. Seruling palanya? Kini jadi pajangan di atas rak, di sebelah toples kue jahe pertama yang berhasil dibuatnya.
+
+---
+**Illustration:** "A chaotic scene on a stage lit for a music festival. In the center, a thin man (Bambang) looks confusedly at his ancient-looking, dull brown flute made of nutmeg. A small rolled-up paper lies on the stage floor near him. A large, well-dressed man (Tuan Vanili) is lunging for the paper with a look of desperate greed. A stern-looking woman in a stiff suit (Agnes) is trying to tackle the large man but seems about to grab a bewildered judge instead. An eccentric professor with thick glasses (Prof. Kunyit) is kneeling near the paper, attempting to lick its corner. The audience looks on in bewildered amusement. Subtle dust clouds (pepper dust) float around the flute player. The stage backdrop vaguely suggests spices."

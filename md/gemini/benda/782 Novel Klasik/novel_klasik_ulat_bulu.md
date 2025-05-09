@@ -1,0 +1,68 @@
+# Ulasan Yang Menggeliat
+
+## Profesor dan Parasit Sastranya
+
+Profesor Doktor Alim Sumirat adalah sebuah institusi. Bukan institusi dalam artian bangunan megah berdebu tempat orang-orang penting membuat keputusan tidak penting, melainkan institusi dalam artian namanya bergema di lorong-lorong sunyi fakultas sastra, dibisikkan dengan nada hormat (atau kadang iri) di kafe-kafe tempat para penulis pemula bertukar kecemasan eksistensial dan resep kopi instan. Ulasannya tentang karya sastra, yang dimuat mingguan di koran paling bergengsi (dan paling membosankan) di negeri ini, "Warta Pagi Abadi", dianggap sebagai sabda terakhir. Jika Profesor Alim berkata sebuah novel "memiliki kedalaman samudera dan keanggunan burung camar yang baru saja membayar pajak," maka novel itu akan laris manis, bahkan jika isinya hanya tentang petualangan sebiji kacang polong mencari makna hidup di dalam kalengnya. Sebaliknya, jika ia menulis bahwa sebuah buku "memiliki daya tarik intelektual setara dengan instruksi manual perakitan rak buku berbahasa Swedia yang diterjemahkan ke Bahasa Isyarat oleh seekor bajing mabuk," maka karier penulisnya bisa dipastikan akan bernasib sama seperti rak buku tersebut: reyot dan dilupakan.
+
+Namun, di balik fasad kecemerlangan akademis dan kacamata berbingkai tanduk kerbau (yang sebenarnya imitasi plastik murah dari toko diskon), Profesor Alim menyimpan rahasia. Rahasia ini tidak melibatkan skandal finansial, perselingkuhan rumit dengan dewi puisi, atau koleksi perangko bertema jamur langka. Rahasianya jauh lebih... berbulu. Di sudut ruang kerjanya yang pengap, di atas tumpukan manuskrip yang ditolak dan jurnal-jurnal akademik yang belum dibuka, bertengger sebuah terarium kaca yang sangat bersih. Di dalamnya, bukan reptil eksotis atau tanaman karnivora yang cerewet, melainkan seekor ulat bulu berwarna hijau limau dengan garis-garis oranye mencolok dan bulu-bulu halus yang tampak seperti sikat gigi malaikat. Namanya Kromo. Dan Kromo adalah otak sebenarnya di balik kerajaan kritik sastra Profesor Alim Sumirat.
+
+Interaksi mereka adalah sebuah ritual absurd yang telah berlangsung selama lima tahun terakhir. Setiap Senin pagi, Profesor Alim akan meletakkan novel terbaru yang perlu diulas di depan terarium. Ia akan membacakan sinopsisnya dengan suara datar, sesekali berhenti untuk menyesap teh melati basi. Kromo, sang maestro berbulu, akan mendengarkan (atau setidaknya tampak mendengarkan) sambil mengunyah daun spesialnya: Selada Filsuf, varietas langka yang hanya tumbuh subur di satu pot keramik retak di ambang jendela kamar Profesor, tepat di sebelah kamus Bahasa Sansekerta yang sudah lapuk. Reaksi Kromo terhadap sinopsis inilah yang menjadi kunci.
+
+Jika Kromo menggeliat ke kiri tiga kali lalu diam membeku, itu artinya "karya menjanjikan dengan sedikit kelemahan struktural." Jika ia merayap membentuk angka delapan tak sempurna, itu pertanda "metafora yang brilian namun eksekusinya goyah." Dan jika, pada kesempatan langka, Kromo mengangkat ujung depannya sedikit dan tampak seperti sedang mencoba melakukan push-up mini, itu adalah pujian tertinggi: "mahakarya yang akan dikenang generasi." Profesor Alim, dengan buku catatan dan pena antik (yang tintanya sering bocor), akan dengan cermat mencatat 'bahasa tubuh' Kromo dan menerjemahkannya ke dalam prosa berbunga-bunga yang membuat para editor menangis haru (atau frustrasi, tergantung kadar kafein dalam darah mereka). Metode ini, meskipun terdengar seperti resep bencana atau premis komedi situasi yang buruk, secara ajaib berhasil. Ulasan-ulasan 'Profesor Alim' dipuji karena wawasannya yang tajam dan kepekaannya yang luar biasa. Tidak ada yang curiga bahwa 'kepekaan' itu sebenarnya berasal dari sistem pencernaan seekor larva lepidoptera.
+
+## Krisis Selada dan Novel Buruk Rupa
+
+Semua berjalan lancar, atau selancar pergerakan ulat bulu di atas daun selada segar, hingga suatu Selasa pagi yang kelabu. Sebuah paket tiba di meja Profesor Alim. Isinya adalah novel terbaru yang sedang ramai dibicarakan, berjudul "Rindu Menggebu di Terminal Antar Galaksi". Sampulnya menampilkan astronot berotot memeluk alien wanita berwarna ungu dengan tentakel berkilauan, latar belakangnya nebula berbentuk hati. Profesor Alim menghela napas. Ini pasti akan sulit.
+
+Seperti biasa, ia membacakan sinopsisnya pada Kromo. Novel itu berkisah tentang Kapten Jagad Perkasa, seorang pilot pesawat ruang angkasa yang jatuh cinta pada Putri Xylar dari Planet Glimp-Glorp setelah mereka berdua terdampar di sebuah terminal transit antarbintang yang terkenal dengan toiletnya yang sering mampet dan mesin penjual otomatis yang hanya menjual lumut kering rasa barbekyu. Ada subplot tentang penyelundupan senjata plasma ilegal, konspirasi birokrasi galaksi, dan pencarian resep lumpia basah terenak di Bimasakti.
+
+Profesor Alim selesai membaca, menatap penuh harap ke arah terarium. Kromo, alih-alih memberikan reaksi sastranya yang biasa, malah berbalik badan dan mulai mengunyah sehelai Selada Filsuf dengan antusiasme seekor akuntan yang baru menemukan celah pajak. Profesor Alim menunggu. Lima menit. Sepuluh menit. Kromo terus makan. Tidak ada geliatan ke kiri, tidak ada angka delapan, tidak ada push-up mini. Hanya suara kunyahan lembut yang memecah kesunyian ruang kerja.
+
+"Kromo?" Profesor Alim mengetuk kaca terarium pelan. "Bagaimana? Ada... wawasan?"
+
+Kromo berhenti mengunyah sejenak, mengangkat kepalanya sedikit seolah berkata, "Wawasan tentang apa? Selada ini agak kurang renyah hari ini," lalu kembali melahap daunnya.
+
+Panik mulai menjalari Profesor Alim seperti jamur di roti tawar yang terlupakan. Batas waktu penyerahan ulasan adalah Jumat pagi. Reputasinya dipertaruhkan. Jika ia tidak memberikan ulasan, orang-orang akan bertanya-tanya. Jika ia memberikan ulasan buruk tanpa 'persetujuan' Kromo, entah bagaimana alam semesta sastra seolah tahu, dan kredibilitasnya akan runtuh.
+
+"Ayolah, Kromo," bujuk Profesor Alim, suaranya sedikit bergetar. "Ini penting. Pikirkan tentang... seni! Kebenaran! Atau setidaknya pikirkan tentang pasokan Selada Filsuf tak terbatas!"
+
+Kromo mengabaikannya. Ia malah merayap ke sudut terarium dan tampak tertidur, atau setidaknya melakukan imitasi tidur yang sangat meyakinkan bagi seekor ulat bulu.
+
+Hari Rabu datang dan pergi. Profesor Alim mencoba menulis ulasan sendiri. Hasilnya adalah tiga paragraf kalimat klise yang terdengar seperti kartu ucapan murahan yang ditulis oleh robot depresi. "Novel ini membawa pembaca pada perjalanan..." "Penulis dengan lihai meramu..." "Sebuah kisah yang akan menghangatkan hati..." Ia merobek kertas itu dengan frustrasi. Ia tidak bisa melakukannya tanpa Kromo. Kritikus sastra paling disegani di negeri ini ternyata hanyalah penerjemah bahasa tubuh serangga. Ironi ini terasa pahit, seperti teh melati basi yang tadi diminumnya.
+
+## Gembul dan Teori Konspirasi Serangga Arwah
+
+Di tengah keputusasaan, muncullah Gembul Prakoso, asisten Profesor Alim yang setia namun tidak terlalu cemerlang. Tugas utama Gembul adalah menyeduh teh (yang seringkali basi), menyusun buku (seringkali terbalik), dan mengangguk setuju pada apa pun yang dikatakan Profesor (bahkan jika itu adalah daftar belanjaan). Gembul masuk ke ruang kerja untuk mengantarkan setumpuk surat (kebanyakan tagihan dan undangan seminar tentang 'Post-Strukturalisme dalam Resep Masakan Nenek').
+
+Ia mendapati Profesor Alim sedang melakukan sesuatu yang sangat aneh. Profesor menempelkan telinganya ke kaca terarium, satu tangan memegang sehelai daun Selada Filsuf layu (persediaan mulai menipis!), sambil bergumam, "Ayolah, Kromo, satu geliatan saja? Demi Dostoevsky? Demi potongan harga di toko buku langganan?"
+
+Mata Gembul membelalak. Imajinasi liarnya, yang biasanya digunakan untuk memikirkan kombinasi rasa baru untuk mi instan, kini bekerja lembur. Profesor Alim tidak sedang berbicara dengan ulat bulu. Tidak mungkin. Pasti ada penjelasan lain. Tentu saja! Profesor sedang mencoba menghubungi arwah penulis besar dari masa lalu! Dan ulat bulu itu... ulat bulu itu adalah mediumnya! Sebuah portal mini ke alam baka sastra!
+
+Dengan keyakinan bulat pada teorinya yang fantastis, Gembul mundur perlahan dari ruangan, wajahnya pucat pasi campur takjub. Ia segera menyebarkan kabar ini ke seluruh penjuru kampus dan sekitarnya. "Profesor Alim bukan sekadar kritikus!" bisiknya pada petugas kebersihan. "Beliau adalah cenayang sastra! Beliau berbicara dengan arwah Tolstoy melalui seekor ulat gaib!" Gosip ini menyebar lebih cepat dari wabah cegukan di perpustakaan, menciptakan kehebohan baru yang sama sekali tidak membantu situasi Profesor Alim, namun sukses mengalihkan perhatian dari fakta bahwa ulasan penting belum juga terbit.
+
+## Batas Waktu, Daun Terakhir, dan Kebenaran yang Menggeliat
+
+Kamis malam. Tinggal beberapa jam sebelum batas waktu. Profesor Alim kehabisan akal dan, yang lebih penting, kehabisan Selada Filsuf. Hanya tersisa satu helai daun terakhir di pot keramik retak itu. Ia memetiknya dengan hati-hati, membawanya ke terarium seperti membawa pusaka kerajaan.
+
+"Kromo," katanya dengan suara serak putus asa. "Ini yang terakhir. Setelah ini, hanya ada selada biasa dari supermarket. Pikirkan seratnya yang kasar, pestisidanya... Kumohon, berikan aku sesuatu. Apa saja!"
+
+Ia meletakkan daun terakhir itu di depan Kromo. Sang ulat bulu tampak menimbangnya sejenak, mengendus-endus daun itu dengan antena halusnya. Lalu, ia mulai makan. Profesor Alim menahan napas. Satu gigitan, dua gigitan... Lalu Kromo berhenti. Ia mengangkat bagian depannya sedikit. Bukan push-up mini, tapi lebih seperti gerakan ragu-ragu. Kemudian, ia mulai menggeliat. Bukan ke kiri, bukan angka delapan. Ia menggeliat maju mundur dengan cepat, lalu berputar-putar tak menentu, seolah sedang mengalami kejang sastra.
+
+Profesor Alim ternganga. Apa artinya ini? Belum pernah ada gerakan seperti ini sebelumnya. Apakah ini berarti novelnya sangat buruk sampai melampaui skala penilaian Kromo? Atau sangat bagus dengan cara yang membingungkan? Atau mungkin Kromo hanya sakit perut karena makan terlalu banyak Selada Filsuf?
+
+Tiba-tiba, Kromo berhenti menggeliat. Ia merayap ke secarik kertas kecil yang secara tidak sengaja jatuh ke dalam terarium (itu adalah struk pembelian tinta pena antik Profesor Alim). Dengan rahangnya yang kecil namun presisi, Kromo mulai menggigiti kertas itu. Profesor Alim mendekat, menyipitkan matanya. Kromo tidak sedang makan. Ia sedang... menulis?
+
+Dengan serangkaian gigitan kecil yang rumit, Kromo melubangi kertas itu, membentuk huruf-huruf kasar namun dapat dibaca:
+
+**B-O-S-A-N. K-A-S-I-H. K-E-R-I-P-I-K. S-I-N-G-K-O-N-G.**
+
+Profesor Alim membacanya sekali. Dua kali. Tiga kali. Seluruh bangunan kritik sastra yang telah ia bangun runtuh dalam sekejap, digantikan oleh permintaan sederhana akan camilan gurih. Ulat bulu jeniusnya, sang oracle sastra, ternyata hanya seekor ulat bulu biasa yang bosan dengan diet monotonnya dan kebetulan memiliki kemampuan motorik halus yang luar biasa. Geliatan-geliatan tadi? Mungkin hanya peregangan biasa. Atau protes. Siapa yang tahu isi pikiran ulat bulu?
+
+Tawa gugup keluar dari tenggorokan Profesor Alim. Ia tertawa semakin keras, tawa yang berbatasan dengan histeria. Gembul, yang mengintip lagi dari celah pintu (masih yakin sedang menyaksikan ritual mistis), langsung lari terbirit-birit sambil bergumam tentang arwah Edgar Allan Poe yang merasuki ulat dan meminta keripik.
+
+Apa yang terjadi selanjutnya masih menjadi bahan perdebatan di kalangan penggemar teori konspirasi sastra. Profesor Alim tidak pernah mengirimkan ulasan untuk "Rindu Menggebu di Terminal Antar Galaksi". Sebaliknya, keesokan paginya, kolomnya di "Warta Pagi Abadi" berisi esai pendek yang sangat aneh tentang "Keindahan Tak Terduga dalam Pola Gigitan Serangga pada Struk Belanja dan Kaitannya dengan Filsafat Timur". Anehnya, esai itu menjadi hit. Orang-orang memujinya sebagai puncak baru keberanian intelektual Profesor Alim.
+
+Profesor Alim tetap menjadi kritikus sastra, namun pendekatannya sedikit berubah. Ia mulai lebih sering mengandalkan intuisinya sendiri (yang ternyata tidak seburuk dugaannya) dan sesekali memberikan Kromo sepotong kecil keripik singkong sebagai 'bonus kinerja'. Kromo, tampaknya puas dengan variasi diet barunya, terus tinggal di terariumnya, sesekali masih memberikan 'ulasan' melalui geliatan misteriusnya, yang kini ditafsirkan Profesor Alim dengan lebih skeptis dan sedikit rasa geli. Rahasia mereka tetap terjaga, tersembunyi di balik tumpukan buku dan aroma samar teh melati basi, sebuah bukti absurd bahwa sastra, seperti kehidupan, seringkali jauh lebih aneh (dan lebih lapar) daripada yang terlihat. Dan pot keramik retak tempat Selada Filsuf pernah tumbuh? Kini menjadi tempat Profesor Alim menanam cabai rawit, hanya untuk iseng.
+
+---
+**Illustration:** "A humorous scene in a cluttered study. A distinguished but frantic-looking professor (Professor Alim Sumirat) is desperately offering a single, wilting lettuce leaf (Selada Filsuf) to a large, bright green caterpillar with orange stripes (Kromo) inside a clean glass terrarium. The caterpillar looks unimpressed, perhaps even bored. Peeking through the slightly ajar door is a chubby, wide-eyed assistant (Gembul Prakoso), looking horrified and misunderstanding the scene, possibly thinking it's a mystical ritual. The study is filled with overflowing bookshelves, stacks of manuscripts, and an antique pen leaking ink. The overall style should be slightly cartoonish and absurd, capturing the Douglas Adams-esque humor."

@@ -1,0 +1,60 @@
+# Pasir Berpindah Tangan di Balik Layar Parlemen
+
+## Episode Perdana Debat Pesisir
+
+Ruang Rapat Komisi VII Setengah VIII DPR RI (nama komisi yang selalu berubah tergantung siapa yang terakhir kali mengganti papan namanya) hari itu terasa lebih lembap dari biasanya. Bukan karena pendingin ruangan yang lagi-lagi ngambek dan hanya mengeluarkan hembusan angin hangat beraroma kamper basi, melainkan karena genangan air misterius yang mulai terbentuk di sudut ruangan, tepat di bawah potret pahlawan nasional yang wajahnya tampak semakin prihatin setiap harinya. Di tengah kondisi semi-akuatik itulah, perdebatan paling krusial abad ini – setidaknya menurut notulen rapat yang ditulis dengan spidol hampir habis – sedang mencapai puncaknya.
+
+"Saya tegaskan sekali lagi, Rekan-rekan Anggota Dewan Yang Terhormat tapi kadang kurang menyimak!" suara Pak Raden Mas Kencana Mulya Adi Wibawa, atau yang lebih sering disapa Pak Kencana karena nama lengkapnya terlalu boros tinta untuk ditulis di surat suara, menggema memantul dari dinding berjamur. "Proyek Reklamasi Pantai Pasir Kahyangan ini adalah lompatan kuantum bagi peradaban pesisir kita! Bayangkan, sebuah kompleks wisata terpadu dengan lapangan golf standar internasional khusus untuk burung flamingo!"
+
+Pak Kencana, seorang pria paruh baya dengan kumis yang dipilin rapi hingga ujungnya nyaris menusuk lubang hidungnya sendiri, berdiri tegak dengan gestur meyakinkan. Di tangannya tergenggam sebuah maket proyek yang tampak mencurigakan, lebih mirip hasil karya anak SD yang baru belajar menggunakan lem daripada cetak biru megaproyek triliunan rupiah. Di atas hamparan pasir miniatur berwarna oranye neon, beberapa patung flamingo plastik berwarna pink cerah berdiri kaku, seolah bingung mengapa mereka ditempatkan di sana.
+
+"Flamingo? Di Pantai Pasir Kahyangan?" sela Bu Dra. Apolonia Laksmiwati van Djikstra, atau Bu Apolonia, satu-satunya anggota komisi yang selalu mengenakan sarung tangan beludru ungu ke mana pun pergi. Suaranya serak, bukan karena emosi, tapi karena alergi kronis terhadap hampir semua hal, termasuk udara pagi, debu arsip, dan gagasan baru. "Yang Mulia Pak Kencana, dengan segala hormat pada kumis Anda yang spektakuler itu, flamingo bahkan tidak tahu di mana letak Pantai Pasir Kahyangan! Mereka lebih sibuk mencari udang di Karibia, bukan menghindari ombak Selat Malaka!"
+
+"Ah, detail teknis!" Pak Kencana mengibaskan tangannya, nyaris mengenai miniatur mercusuar yang terbuat dari gulungan tisu toilet. "Kita impor flamingonya! Kita buat mereka betah! Kita bangunkan mereka spa lumpur khusus! Ini visi, Bu Apolonia! Visi!"
+
+"Visi atau halusinasi akibat terlalu banyak menghirup uap dari genangan di pojok sana?" Bu Apolonia membalas, hidungnya sedikit berkedut di balik saputangan sutra yang ia gunakan untuk menyaring udara ruangan. "Yang saya lihat adalah potensi bencana ekologis! Bagaimana nasib terumbu karang jenis *Acropora Cemenensis* yang hanya tumbuh di wilayah itu? Bagaimana dengan populasi kepiting pertapa pemalu yang akan kehilangan rumahnya?"
+
+"Kepiting pertapa itu bisa kita relokasi!" seru Pak Kencana. "Kita buatkan mereka perumahan khusus dari batok kelapa premium! Dengan fasilitas Wi-Fi gratis!"
+
+Perdebatan terus berlangsung alot, meliuk-liuk dari masalah flamingo impor ke kualitas batok kelapa, tanpa pernah benar-benar menyentuh inti persoalan: mengapa sebenarnya pantai yang sudah tidak terlalu indah itu perlu direklamasi dengan biaya fantastis untuk membangun fasilitas yang jelas-jelas tidak dibutuhkan oleh siapa pun kecuali mungkin kolektor flamingo plastik?
+
+Sementara itu, di luar gedung parlemen yang megah namun problematik itu, seorang pemuda bernama Guntur Halilintar Saputra, aktivis lingkungan paruh waktu dan pengantar galon air mineral paruh waktu lainnya, mencoba menggelar aksi protes tunggal. Sayangnya, spanduk yang dibawanya hari itu bertuliskan: "Turunkan Harga Cabe Rawit! Petani Menjerit!", sisa dari aksi protes minggu lalu yang temanya tertukar dengan jadwal demo kenaikan harga sembako. Ia berdiri kebingungan, tidak yakin mengapa para polisi yang berjaga malah menawarinya solusi bercocok tanam cabai di pot.
+
+## Misteri Brosur Lusuh dan Staf Ahli yang Kelewat Rajin
+
+Di tengah hiruk-pikuk perdebatan flamingo dan kepiting, ada satu detail kecil yang luput dari perhatian kebanyakan orang. Pak Kencana, di sela-sela orasinya yang berapi-api, seringkali tanpa sadar meremas-remas sebuah brosur perjalanan yang sudah tampak lusuh. Brosur itu menampilkan gambar pulau tropis kecil dengan pantai berpasir putih berkilauan, dihiasi tumpukan kerang aneka bentuk yang tampak tidak alami. Judulnya samar-samar terbaca: "Pulau Kerang Berbisik: Surga Tersembunyi Kolektor Sejati". Tak ada yang menganggapnya penting; semua orang tahu Pak Kencana punya hobi aneh mengumpulkan kerang laut, seringkali membawanya ke rapat dan menggunakannya sebagai pemberat kertas.
+
+Orang yang pertama kali menyadari keanehan ini adalah Pandu Wicaksono, seorang staf ahli junior di Komisi VII Setengah VIII. Pandu adalah tipe pemuda yang terjebak dalam pekerjaan birokrasi karena salah mengisi formulir pendaftaran kerja. Tugas utamanya adalah memastikan kopi atasannya selalu panas dan dokumen-dokumen penting tidak tertukar dengan menu makan siang. Suatu sore, saat merapikan meja Pak Kencana yang berantakan setelah rapat panjang tentang "Standarisasi Ukuran Minimal Ikan Teri untuk Pasar Ekspor", Pandu tak sengaja menemukan proposal asli Reklamasi Pantai Pasir Kahyangan yang terselip di antara tumpukan majalah otomotif lawas.
+
+Karena bosan dan penasaran, Pandu mulai membacanya. Awalnya semua tampak normal (jika 'normal' bisa digunakan untuk mendeskripsikan proyek lapangan golf flamingo). Tapi kemudian, di bagian lampiran teknis paling belakang, yang dicetak dengan huruf sangat kecil dan bahasa teknokratis yang memusingkan, Pandu menemukan sesuatu yang ganjil. Ada pasal yang menyebutkan tentang "Manajemen Surplus Material Timbunan Kategori Alfa-7" yang akan "dialokasikan ke destinasi mitra strategis tersier yang dirahasiakan demi menjaga stabilitas ekosistem kerang global".
+
+"Ekosistem kerang global?" gumam Pandu pada dirinya sendiri, sambil menggaruk kepalanya yang tidak gatal. Istilah itu terdengar sangat spesifik dan sama sekali tidak relevan dengan lapangan golf flamingo. Ia mencoba mencari informasi lebih lanjut, tapi bagian selanjutnya dari dokumen itu tampaknya sengaja ditulis terbalik dan menggunakan sandi yang melibatkan nama-nama latin spesies remis langka.
+
+Pandu merasakan firasat aneh. Ia teringat brosur lusuh yang sering dibawa Pak Kencana. Ia mencoba menghubungkan titik-titik: reklamasi menghasilkan surplus pasir (atau "Material Timbunan Kategori Alfa-7"), Pak Kencana hobi kerang, ada pasal aneh tentang "ekosistem kerang global", dan brosur "Pulau Kerang Berbisik". Mungkinkah... mungkinkah reklamasi ini sebenarnya bukan tentang flamingo atau ekonomi pesisir?
+
+Namun, Pandu hanyalah staf ahli junior. Melaporkan kecurigaan absurd seperti ini pada atasannya, Pak Kencana sendiri, sama saja dengan sukarela mendaftar untuk dipindahkan ke divisi pengarsipan dokumen di gudang bawah tanah yang terkenal angker karena dihuni oleh hantu mesin fotokopi rusak. Jadi, Pandu memutuskan untuk diam, menyimpan dokumen itu kembali, dan fokus pada tugasnya yang lebih mendesak: memastikan suhu kopi Pak Kencana tetap 78,5 derajat Celcius, tidak lebih, tidak kurang.
+
+## Sidang Paripurna Penuh Kejutan (dan Bulu Flamingo)
+
+Hari penentuan nasib Pantai Pasir Kahyangan akhirnya tiba. Sidang paripurna digelar dengan kemegahan yang hanya bisa disaingi oleh tingkat kebocoran atapnya. Pak Kencana tampil prima dengan dasi bermotif kerang nautilus, sementara Bu Apolonia hadir dengan masker anti-polutan edisi terbatas yang dihiasi kristal Swarovski (palsu).
+
+Perdebatan kembali memanas. Argumen-argumen absurd beterbangan seperti nyamuk di musim hujan. Bu Apolonia mengeluarkan data statistik tentang peningkatan kasus bersin-bersin pada ikan badut akibat getaran mesin keruk reklamasi. Pak Kencana membalas dengan presentasi PowerPoint yang menampilkan simulasi komputer tentang flamingo bermain golf sambil mengenakan topi visor.
+
+Di tengah-tengah pidato penutup Pak Kencana yang penuh semangat, terjadi insiden kecil. Salah satu patung flamingo plastik yang entah bagaimana bisa tergantung di langit-langit sebagai bagian dari dekorasi (atau mungkin hanya tersangkut di sana secara tidak sengaja), tiba-tiba jatuh. Patung itu meluncur turun, memantul dari kepala botak seorang anggota dewan terhormat yang sedang tertidur, sebelum akhirnya mendarat tepat di tumpukan sampel pasir reklamasi yang diletakkan di meja Bu Apolonia.
+
+Debu pasir oranye neon beterbangan, memicu reaksi alergi hebat pada Bu Apolonia. Ia mulai bersin-bersin tak terkendali, membuat suasana sidang menjadi kacau balau. Di tengah kebingungan itu, palu ketua sidang diketuk tiga kali (meskipun tidak ada yang yakin mengapa, atau bahkan siapa yang mengetuknya). Proyek Reklamasi Pantai Pasir Kahyangan dinyatakan… disetujui dengan beberapa catatan kaki yang ditulis dengan tinta tak terlihat.
+
+Pak Kencana tersenyum penuh kemenangan, mengabaikan kekacauan di sekitarnya. Ia mengeluarkan brosur Pulau Kerang Berbisik dari sakunya, mengelusnya lembut seolah itu adalah piala Oscar.
+
+## Epilog di Pesisir yang Semakin Aneh
+
+Beberapa bulan kemudian, proyek reklamasi Pantai Pasir Kahyangan berjalan tersendat-sendat. Tidak ada lapangan golf flamingo yang terlihat. Yang ada hanyalah tumpukan pasir oranye neon yang semakin hari semakin menyusut secara misterius. Truk-truk besar terlihat datang dan pergi di malam hari, namun tidak ada yang tahu pasti ke mana pasir itu diangkut.
+
+Pandu Wicaksono, yang kini telah berhasil menghindari mutasi ke gudang bawah tanah, sesekali melihat Pak Kencana menerima paket-paket mencurigakan berisi kerang-kerang raksasa berbentuk aneh dari kurir internasional berwajah datar. Ia juga mendengar selentingan kabar tentang sebuah pulau kecil tak berpenghuni di antah berantah yang pantainya tiba-tiba berubah menjadi putih berkilauan, dipenuhi kerang-kerang eksotis yang belum pernah terlihat sebelumnya. Pulau itu, konon, menjadi tujuan wisata eksklusif bagi anggota klub kolektor kerang super rahasia dari seluruh dunia.
+
+Bu Apolonia masih sering mengeluhkan alerginya, meskipun kini ia mengklaim alergi terhadap "aura negatif dari keputusan politik yang tidak bertanggung jawab". Guntur Halilintar Saputra akhirnya mengganti spanduknya menjadi "Selamatkan Populasi Plankton! Mereka Juga Butuh Liburan!", meskipun ia masih sering salah jadwal dan muncul di acara peresmian pabrik tahu.
+
+Tidak ada yang pernah benar-benar tahu siapa dalang di balik semua ini. Apakah Pak Kencana? Ataukah ia hanya pion dari "Asosiasi Pelestari Keong Racun Internasional" atau semacamnya, seperti yang tertera samar-samar di dokumen terbalik yang pernah dibaca Pandu? Kebenaran, seperti pasir Pantai Pasir Kahyangan itu sendiri, seolah hanyut terbawa arus kepentingan yang tak terlihat, meninggalkan pantai yang semakin aneh dan parlemen yang terus sibuk dengan rapat-rapat tentang hal-hal yang tak kalah pentingnya, seperti warna gorden baru untuk ruang karaoke anggota dewan.
+
+---
+**Illustration:** "An absurd parliamentary committee meeting. An overdressed middle-aged male politician with an exaggerated mustache (Pak Kencana) passionately gestures towards a cheap, childish model of a coastal reclamation project featuring bright pink plastic flamingos on neon orange sand. Another politician, a woman wearing purple velvet gloves and a silk handkerchief over her nose (Bu Apolonia), sneezes dramatically, allergic to a small pile of the neon sand on her desk. The meeting room looks slightly dilapidated, with a visible water puddle forming in a corner under a stained portrait. Outside the window, a confused young activist (Guntur) holds a protest sign that reads 'Lower Chili Prices!' instead of something about the environment. The overall style should be whimsical, slightly satirical, and reminiscent of bureaucratic absurdity."

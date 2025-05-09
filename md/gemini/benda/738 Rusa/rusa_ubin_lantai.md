@@ -1,0 +1,78 @@
+# Elegi Keramik Empat Kaki
+
+## Misteri di Beranda Kafetaria
+
+Taman Margasatwa Harmoni, sebuah institusi yang namanya terdengar jauh lebih damai daripada kenyataan operasional sehari-harinya, sedang menghadapi sebuah dilema zoologi yang agak... geometris. Masalahnya bukan singa yang mogok mengaum, bukan pula panda yang menolak makan bambu impor organik. Masalahnya adalah Rudolpho, seekor rusa jantan jenis *Cervus Timorensis* yang seharusnya menghabiskan waktunya merumput dengan anggun atau sesekali menanduk pohon pisang sebagai bentuk ekspresi kejantanan subtropis. Sebaliknya, Rudolpho telah mengembangkan ketertarikan yang tidak sehat, bahkan bisa dibilang obsesif, terhadap ubin lantai terakota berpola rumit di beranda Kafetaria "Kunyah Gembira".
+
+Setiap pagi, tepat setelah gerbang dibuka dan aroma kopi instan yang meragukan mulai merayap dari kafetaria, Rudolpho akan berderap anggun—seanggun makhluk berkaki empat dengan tanduk bercabang bisa berderap—melewati padang rumput sintetisnya, mengabaikan tumpukan wortel organik premium (yang harganya membuat bagian akuntansi selalu mengernyit), dan mengambil posisi di depan hamparan ubin tersebut. Dia tidak hanya berdiri di sana. Oh, tidak. Itu akan terlalu normal untuk standar Taman Margasatwa Harmoni yang belakangan ini semakin melenceng dari kurva kewajaran. Rudolpho *merenung*. Kepalanya dimiringkan pada sudut yang mustahil secara anatomis, matanya yang besar dan lembap menatap tajam pada persimpangan garis-garis dan bentuk-bentuk heksagonal berwarna krem dan cokelat tua. Sesekali, kukunya akan mengetuk-ngetuk ubin tertentu, seolah sedang menguji resonansinya atau mungkin mencoba berkomunikasi dalam kode Morse keramik.
+
+"Lihat dia," gerutu Pak Gembul, Kepala Penjaga Senior Urusan Ruminansia dan Aneka Satwa Berkuku Ganjil. Pak Gembul adalah pria tambun dengan kumis yang tampaknya memiliki kehidupan dan pendapatnya sendiri, sering berkedut tidak setuju pada hampir semua hal. Saat ini, kumisnya berkedut hebat ke arah Rudolpho. "Sudah seminggu begini. Mengabaikan sarapannya. Membuat pengunjung bertanya-tanya. Kemarin ada anak kecil menangis, mengira si Rudolpho kena kutukan Firaun karena terlalu lama menatap lantai."
+
+Pak Gembul menyeka keringat di dahinya dengan saputangan bermotif sendok teh antik—koleksi pribadinya yang terkenal di kalangan staf. "Dan jangan tanya saya soal teori pengunjung. Ada yang bilang dia sedang membaca peta harta karun tersembunyi di pola ubin. Ada yang bilang dia sedang menyusun puisi epik tentang tragedi lantai keramik. Omong kosong semua," lanjutnya, sambil melirik sebal ke arah bangku taman baru berwarna hijau lumut yang belum lama ini dia perbaiki dengan susah payah. "Padahal jelas-jelas dia cuma... aneh. Seperti lem super kuat baru yang saya pakai untuk bangku itu. Katanya tahan badai, tapi baunya bikin pusing tujuh keliling." Dia melambaikan tangannya dengan kesal, sebuah detail kecil yang tenggelam dalam keluh kesah paginya yang rutin.
+
+## Kesaksian yang Meragukan dan Eskalasi Pola
+
+Kelakuan Rudolpho segera menjadi buah bibir di Taman Margasatwa Harmoni. Pengunjung berkerumun di tepi area beranda, bukan untuk melihat rusa, tetapi untuk melihat rusa *melihat ubin*. Beberapa mencoba menafsirkan tatapannya. "Lihat, dia fokus pada ubin heksagonal ketiga dari kiri!" seru seorang pria berkacamata tebal, mencatat sesuatu di buku notes kecil. "Itu pasti kunci dari segalanya!"
+
+Situasi memburuk ketika Rudolpho mulai berinteraksi dengan lingkungannya dengan cara yang baru dan membingungkan. Dia tidak lagi hanya menatap. Dia mulai *berkreasi*. Menggunakan moncongnya yang sensitif, dia mendorong daun-daun kering, ranting kecil, bahkan sesekali tutup botol plastik yang dibuang sembarangan oleh pengunjung yang tidak bertanggung jawab, mencoba menyusunnya di atas rumput agar menyerupai pola ubin di beranda. Hasilnya, tentu saja, lebih mirip sarang burung yang gagal total daripada karya seni geometris, tetapi niatnya tampak jelas.
+
+"Saya melihatnya dengan mata kepala saya sendiri!" seru Ibu Susi Susanti suatu sore, dengan nada dramatis yang biasanya dia simpan untuk penampakan burung Sikatan Biru Langka yang ternyata hanya kantong plastik biru tersangkut di pohon. Ibu Susi adalah pengunjung tetap, seorang pensiunan guru tata boga yang kini mendedikasikan hidupnya untuk mengamati fauna taman dengan teropong opera dan memberikan komentar yang tidak diminta.
+
+"Kemarin," lanjut Ibu Susi, matanya membelalak, "saya lihat dia mencoba mengatur tiga buah kerikil dan sehelai bulu merpati. Jelas sekali dia sedang membuat replika pola *fleur-de-lis* tersembunyi yang ada di sudut kanan ubin itu! Tapi tadi pagi, saya lihat lagi, dia malah fokus ke pola kotak-kotak sederhana di dekat pintu. Mungkin dia berubah pikiran? Atau mungkin... mungkin ubin itu berkomunikasi dengannya secara berbeda setiap hari? Oh, sungguh misteri yang mendalam! Mirip seperti resep bolu kukus saya yang kadang mekar kadang tidak, padahal bahannya sama persis!" Kesaksian Ibu Susi, seperti biasa, lebih banyak menimbulkan pertanyaan daripada jawaban, dan detailnya tampak berubah setiap kali dia menceritakannya. Kemarin polanya *fleur-de-lis*, hari ini kotak-kotak, besok mungkin spiral kosmik.
+
+Manajemen taman, yang biasanya sibuk menangani keluhan tentang harga tiket atau kurangnya pilihan rasa es krim di kios, mulai panik. Seekor rusa yang terobsesi ubin bukanlah jenis publisitas yang mereka inginkan. Tagar #RusaUbin mulai trending di media sosial lokal, lengkap dengan teori konspirasi yang melibatkan alien, perkumpulan rahasia pemuja lantai, dan kemungkinan bahwa Rudolpho adalah reinkarnasi seorang arsitek Belanda yang frustrasi. Sesuatu harus dilakukan.
+
+## Kedatangan Sang Maestro Keramik
+
+Dalam upaya putus asa untuk tampak proaktif (dan mungkin untuk mengalihkan perhatian dari fakta bahwa mesin pembuat *slushie* di kafetaria kembali rusak), manajemen memutuskan untuk memanggil seorang ahli. Bukan ahli perilaku hewan, tentu saja. Itu terlalu logis. Mereka memanggil Profesor Agastya Keramiksono, Ph.D., M.Sc., B.Eng (Hons), Kepala Departemen Ubinologi Terapan dan Estetika Permukaan Keras dari Universitas Lokal Swasta Swasembada (ULSS), sebuah institusi yang reputasinya dibangun di atas fondasi yang agak goyah dan biaya kuliah yang sangat kokoh.
+
+Profesor Keramiksono tiba dengan koper kulit yang tampak lebih tua darinya, berisi bukan pakaian ganti, melainkan seperangkat alat yang membingungkan: jangka sorong digital, spektrometer genggam mini, palu kecil dengan ujung karet, dan botol-botol sampel berisi larutan kimia berwarna-warni. Dia adalah pria kurus dengan kacamata berbingkai tebal yang bertengger di ujung hidungnya, dan aura keseriusan yang begitu pekat sehingga udara di sekitarnya terasa sedikit lebih padat.
+
+"Ah, subjeknya," gumam Profesor Keramiksono, mengamati Rudolpho yang masih terpaku pada ubin. Dia tidak memedulikan rusa itu sendiri, melainkan langsung berlutut di lantai beranda, mengeluarkan kaca pembesar seukuran piring kecil. "Hmm, terakota glasir ganda, buatan lokal kemungkinan besar. Pola geometris non-periodik, menarik. Ada indikasi resonansi sub-struktural pada frekuensi rendah. Mungkin dipicu oleh getaran mesin kopi di dalam?"
+
+Pak Gembul, yang ditugaskan mendampingi sang profesor, hanya bisa menggaruk kepalanya yang tidak gatal. Kumisnya berkedut skeptis. "Profesor," katanya hati-hati, "itu cuma ubin biasa. Dibeli waktu ada diskon besar-besaran di Toko Bangunan 'Maju Mundur Jaya' lima tahun lalu."
+
+Profesor Keramiksono mendengus, seolah gagasan bahwa ubin bisa dibeli di diskonan adalah penghinaan pribadi. "Tuan Penjaga," katanya dengan nada merendahkan, "tidak ada yang namanya 'ubin biasa'. Setiap keramik adalah narasi, sebuah dialog beku antara tanah liat, api, dan niat sang seniman. Rusa ini... *Cervus Timorensis* ini... dia merasakannya. Dia menangkap getaran estetika laten yang terpancar dari matriks silikat ini."
+
+Selama dua hari berikutnya, Profesor Keramiksono melakukan serangkaian tes yang semakin membingungkan. Dia mengukur tingkat kelembapan relatif di sekitar setiap ubin. Dia mengambil sampel kikisan glasir untuk analisis spektral. Dia bahkan mencoba memainkan berbagai frekuensi suara dari pengeras suara kecil untuk melihat apakah itu mempengaruhi 'meditasi' Rudolpho. Rudolpho, sebagian besar, mengabaikannya, kecuali sesekali mendengus ketika frekuensi tinggi membuatnya sedikit terganggu dari kontemplasi keramiknya.
+
+Ibu Susi, tentu saja, selalu hadir, memberikan 'bantuan' berupa teori-teori baru. "Saya rasa Profesor benar soal getaran itu," katanya suatu pagi, sambil menyodorkan sepotong kue lapis buatannya kepada Pak Gembul (yang menerimanya dengan enggan). "Tapi bukan dari mesin kopi. Getarannya datang dari... dari konstelasi Orion! Saya baca di majalah astrologi hewan peliharaan, Orion sedang dalam posisi yang sangat berpengaruh terhadap hewan berkuku genap bulan ini, terutama yang memiliki kecenderungan artistik."
+
+Profesor Keramiksono hanya melirik sekilas pada Ibu Susi sebelum kembali ke alat ukurnya. "Metafisika adalah ranah departemen sebelah, Nyonya," ujarnya datar. "Saya berurusan dengan fakta keras. Keras seperti keramik."
+
+## Momen Pencerahan yang Lengket
+
+Puncak investigasi absurd ini terjadi pada hari ketiga. Profesor Keramiksono sedang berdiri di tengah beranda, siap mempresentasikan temuan awalnya kepada Pak Gembul dan seorang perwakilan manajemen taman yang tampak bosan (dan terus-menerus memeriksa arlojinya). Sang profesor berdeham, mengangkat sebuah grafik rumit yang penuh dengan garis-garis bergelombang dan simbol-simbol Yunani.
+
+"Setelah analisis mendalam," Profesor Keramiksono memulai dengan nada khidmat, "saya sampai pada kesimpulan tentatif bahwa kita menyaksikan fenomena langka yang saya sebut 'Sensitivitas Estetika Keramik Interspesies'. Pola ubin ini, khususnya kombinasi sudut 60 derajat pada heksagon dengan kontras warna krem-cokelat, menghasilkan frekuensi visual-haptik unik yang beresonansi secara langsung dengan korteks serebral *Cervus Timorensis* tertentu, dalam hal ini subjek kita, Rudolpho. Ini memicu keadaan meditatif yang mendalam, mirip dengan..."
+
+Penjelasannya yang rumit tiba-tiba terpotong. Bukan oleh pertanyaan skeptis Pak Gembul atau dengkuran halus dari perwakilan manajemen. Tapi oleh Rudolpho sendiri.
+
+Rusa itu, yang selama ini berdiri diam bagai patung, tiba-tiba bergerak maju. Bukan untuk menatap ubin lain. Bukan untuk menyusun ranting lagi. Melainkan, dia menundukkan kepalanya dan, dengan gerakan yang sangat tidak terduga, mulai *menjilati* salah satu ubin di dekat kaki bangku hijau lumut yang baru diperbaiki. Bukan jilatan malu-malu. Tapi jilatan penuh semangat, antusias, seolah ubin itu adalah bongkahan garam mineral raksasa rasa buah beri liar.
+
+Keheningan total menyelimuti beranda. Profesor Keramiksono membeku, mulutnya setengah terbuka, grafiknya terkulai di tangannya. Perwakilan manajemen berhenti memeriksa arlojinya. Ibu Susi terkesiap begitu keras hingga teropong operanya hampir jatuh.
+
+Hanya Pak Gembul yang tampak berpikir keras. Matanya menyipit, menatap dari Rudolpho yang asyik menjilat ke arah bangku hijau lumut, lalu kembali ke ubin yang dijilati. Sebuah ingatan samar melintas di benaknya. Lem super kuat itu... bau anehnya... saat dia memperbaikinya minggu lalu, dia ingat sedikit lem itu tumpah. Dia sudah mencoba membersihkannya, tapi mungkin tidak terlalu bersih. Dan tumpahannya... ya, tepat di ubin yang sekarang sedang dinikmati Rudolpho. Lem itu, yang diiklankan dengan slogan "Melekat Sekuat Cinta Pertama!", ternyata punya efek samping tak terduga pada fauna lokal.
+
+"Oh," kata Pak Gembul pelan, lebih pada dirinya sendiri. "Jadi bukan polanya."
+
+Profesor Keramiksono, yang otaknya tampaknya mampu melakukan jungkir balik konseptual dengan kecepatan cahaya, segera memulihkan ketenangannya. Dia merapikan kacamatanya dan berdeham lagi, kali ini dengan semangat baru.
+
+"Ah! Tentu saja!" serunya, seolah ini adalah bagian dari rencananya sejak awal. "Ini... ini adalah manifestasi fisik dari resonansi yang saya sebutkan! Bukan sekadar estetika visual, tetapi pengalaman *gustatori*! Rusa ini tidak hanya *melihat* keindahan pola, dia *merasakan* esensinya melalui kontak langsung! Ini jauh lebih mendalam dari yang saya duga! Kita tidak lagi berbicara tentang Sensitivitas Estetika Keramik Interspesies, tetapi... Fenomena Adhesif-Gustatori Neuro-Keramik Trans-Spesies! Luar biasa! Ini bisa jadi makalah terobosan!"
+
+## Kesimpulan dan Memo Internal
+
+Pak Gembul hanya bisa menghela napas panjang. Dia melirik ke arah Rudolpho yang masih asyik dengan 'camilan' barunya. Kemudian dia melirik Profesor Keramiksono yang sudah mencoret-coret grafiknya dengan antusiasme baru. Lalu dia melirik Ibu Susi yang kini menjelaskan kepada pengunjung lain bahwa dia sudah menduga ada unsur 'rasa' dalam misteri ini sejak awal, mungkin terkait dengan kandungan mineral dalam cat glasir yang mengingatkan Rudolpho pada lumut langka dari tanah leluhurnya.
+
+"Jadi," kata Pak Gembul kepada perwakilan manajemen yang tampak lega karena setidaknya ada penjelasan, meskipun absurd. "Masalahnya lem. Lem saya. Sedikit tumpah."
+
+Perwakilan manajemen mengangguk cepat. "Baik. Bagus. Kita anggap saja ini bagian dari 'pengayaan perilaku' yang tidak terduga. Tolong bersihkan sisa lemnya, Pak Gembul. Dan Profesor, terima kasih atas wawasan... adhesif-gustatori-nya. Laporan Anda akan kami arsipkan dengan saksama." Dia bergegas pergi, kemungkinan besar menuju mesin *slushie* untuk memeriksa kerusakannya.
+
+Profesor Keramiksono, sedikit kecewa karena penemuan besarnya direduksi menjadi insiden lem tumpah, mengemasi peralatannya dengan kaku. "Ingat," katanya pada Pak Gembul, "bahkan lem tumpah pun bisa menjadi jendela menuju pemahaman yang lebih dalam tentang kosmos... dan keramik."
+
+Beberapa hari kemudian, sebuah tanda kecil tapi tegas dipasang di tepi beranda Kafetaria "Kunyah Gembira": "PERHATIAN: UBIN BUKAN UNTUK DIJILAT. MANAJEMEN TIDAK BERTANGGUNG JAWAB ATAS SENSASI RASA TAK TERDUGA ATAU KEINGINAN MENDADAK UNTUK MEMPELAJARI GEOMETRI."
+
+Rudolpho, setelah ubin favoritnya dibersihkan secara menyeluruh (dengan pembersih beraroma pinus yang jelas tidak menarik baginya), tampak sedikit murung selama beberapa hari. Namun, semangatnya segera pulih ketika Pak Gembul, atas saran dari bagian nutrisi hewan (yang berkonsultasi singkat dengan Profesor Keramiksono via email tentang "profil rasa adhesif"), mulai menambahkan beberapa tetes ekstrak licorice sintetis ke dalam ransum hariannya. Rudolpho tidak lagi merenung di depan ubin, meskipun sesekali dia masih melirik ke arah beranda dengan tatapan penuh kenangan, seolah mengenang simfoni rasa yang pernah hilang. Dan Pak Gembul? Dia kembali ke rutinitasnya, memastikan tidak ada lagi lem super kuat yang tumpah di sembarang tempat, dan sesekali mengagumi koleksi sendok teh antiknya, yang setidaknya, tidak pernah mencoba menjilat lantai.
+
+---
+**Illustration:** "A whimsical scene in a zoo cafeteria patio. A large deer (Rudolpho) is enthusiastically licking a specific floor tile with its eyes closed in pleasure. Nearby, a pompous-looking professor (Professor Keramiksono) in a lab coat dramatically gestures towards the deer while holding complex charts, seemingly explaining a grand theory. A plump, mustachioed park ranger (Pak Gembul) stands beside him, looking utterly bored and checking his wristwatch. An eccentric elderly lady (Ibu Susi) with opera glasses watches the scene with wide-eyed amazement. The floor tiles have an intricate geometric pattern. The overall style should be absurdist and humorous, reminiscent of quirky cartoons."

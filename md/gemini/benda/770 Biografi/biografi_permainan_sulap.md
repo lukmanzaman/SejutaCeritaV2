@@ -1,0 +1,74 @@
+# Riwayat Lentur Profesor Blunderbuss
+
+Ini adalah catatan, semacam upaya dokumentasi, mengenai kehidupan dan praktik membingungkan dari seorang tokoh yang, setidaknya di Kelurahan Sendang Glimbir, dianggap sebagai maestro ilusi, seorang virtuoso ketidakmungkinan, yaitu Profesor Alakadarus Blunderbuss. Kata "profesor" di sini digunakan lebih sebagai gelar kehormatan yang melekat begitu saja, seperti lumut pada batu yang lembap, ketimbang indikasi kredensial akademis formal. Biografi ini disusun berdasarkan kesaksian mata, rumor warung kopi, dan beberapa lembar catatan pribadi Profesor yang ditemukan terselip di antara resep sambal terasi dan buku panduan merakit layang-layang.
+
+## Awal Mula Sang Maestro (Atau Begitulah Katanya)
+
+Kelurahan Sendang Glimbir bukanlah tempat yang biasa Anda temukan di peta pariwisata standar. Letaknya terjepit di antara perkebunan karet yang lelah dan sungai yang alirannya sering berubah arah tanpa pemberitahuan, seolah-olah sungai itu sendiri sedang mengalami krisis identitas musiman. Sendang Glimbir terkenal karena dua hal: pertama, produksi kerupuk rambaknya yang renyahnya melampaui batas fisika akustik yang wajar; kedua, fenomena aneh di mana setiap hari Selasa Kliwon, benda-benda bulat cenderung melayang sekitar dua sentimeter lebih tinggi dari biasanya. Fenomena terakhir ini, yang oleh warga diterima dengan kepasrahan filosofis ("Yah, namanya juga Selasa Kliwon"), mungkin menjelaskan mengapa karir Profesor Blunderbuss bisa berkembang di sini.
+
+Asal-usul Profesor Blunderbuss sendiri diselimuti misteri, atau lebih tepatnya, diselimuti oleh berbagai versi cerita yang saling bertentangan. Ada yang bilang beliau adalah keturunan bangsawan Demak yang menyamar, ada yang bersikeras beliau ditemukan di dalam sebuah durian raksasa yang jatuh dari langit saat gerhana bulan parsial. Profesor sendiri, ketika ditanya, hanya akan mengelus kumisnya yang tipis dan berkata, "Ah, masa lalu itu seperti telur mata sapi setengah matang, lebih baik dinikmati saja daripada dianalisis kuningnya."
+
+Yang pasti, beliau muncul di Sendang Glimbir sekitar lima belas tahun yang lalu, membawa sebuah koper reyot berisi kaus kaki belang-belang, setumpuk kartu remi yang lengket, dan sebuah ambisi yang membara untuk "membengkokkan realitas sesuai selera". Beliau segera mendirikan panggung kecil di alun-alun kelurahan, menggunakan dua drum minyak kosong dan selembar spanduk bekas kampanye caleg gagal yang bertuliskan "MENUJU PERUBAHAN YANG MEMBINGUNGKAN!". Nama "Profesor Alakadarus Blunderbuss" pun lahir malam itu, diiringi suara jangkrik dan tawa skeptis beberapa pemuda tanggung.
+
+## Trik Pertama: Insiden Ayam Berkokok Mundur
+
+Pertunjukan perdana Profesor Blunderbuss menjadi legenda lokal, bukan karena keberhasilannya, tetapi karena tingkat kegagalannya yang begitu puitis. Trik andalannya malam itu adalah "Menghilangkan Ayam Jago Pak Tedjo". Pak Tedjo, pemilik warung mi ayam paling laris se-Sendang Glimbir, dengan enggan meminjamkan ayam jago kesayangannya, Si Jalu, setelah dibujuk rayu dengan janji sepotong roti bakar selai nanas.
+
+Profesor Blunderbuss, mengenakan jas batik yang lengannya sedikit kependekan dan topi tinggi yang penyok di satu sisi (topi ini akan menjadi elemen penting di kemudian hari, meskipun saat itu tak ada yang menyadarinya), meletakkan Si Jalu ke dalam sebuah keranjang cucian rotan yang ditutupi kain belacu kumal. Dengan gerakan teatrikal yang dipelajarinya dari buku panduan sulap edisi loak, Profesor mengucapkan mantra andalannya: "Abracadabra... eh, maksud saya... Sim Salabim Jadi Apa Prok Prok Prok... Hilang!"
+
+Terjadi keheningan yang canggung. Keranjang tetap di tempatnya. Kain belacu tidak bergerak. Dari dalam keranjang terdengar suara *kluruk* yang sangat biasa. Profesor mengulang mantranya, kali ini lebih keras, sambil menghentakkan kaki kanannya tiga kali dan kaki kirinya dua setengah kali (karena keseimbangannya agak goyah).
+
+Tidak ada yang hilang. Namun, sesuatu yang lebih aneh terjadi. Si Jalu tiba-tiba melompat keluar dari keranjang, mendarat dengan anggun di atas topi penyok Profesor, dan mulai berkokok. Bukan kokok biasa, melainkan kokok yang terdengar persis seperti rekaman suara yang diputar mundur: "...kuuuuuuruyuuuK!". Ayam itu terus berkokok mundur selama lima menit penuh sebelum akhirnya melompat turun dan berjalan mundur kembali ke kandangnya di belakang warung Pak Tedjo.
+
+Penonton terdiam, lalu perlahan-lahan bertepuk tangan. Mereka tidak mengerti apa yang terjadi, tapi itu jelas bukan sesuatu yang mereka lihat setiap hari. Pak Tedjo, meskipun bingung, merasa ayamnya kini memiliki nilai seni yang lebih tinggi. Narator biografi ini, yang saat itu masih remaja penjual es cincau, mencatat dalam buku hariannya: "Profesor Blunderbuss tidak menghilangkan ayam, ia mengubah esensi temporal kokoknya. Sungguh sebuah komentar mendalam tentang relativitas waktu dalam konteks unggas pedesaan." Profesor sendiri hanya tersenyum masam, menyeka keringat di dahinya, dan diam-diam bertanya-tanya mengapa buku panduannya tidak menyebutkan efek samping akustik pada ayam.
+
+## Perkembangan Karir dan Keranjang Cucian Ajaib
+
+Setelah insiden ayam berkokok mundur, reputasi Profesor Blunderbuss mulai terbentuk. Bukan sebagai pesulap yang mahir, melainkan sebagai sumber hiburan tak terduga. Orang-orang datang ke pertunjukannya bukan untuk melihat ilusi, tapi untuk menyaksikan hukum fisika lokal meregang sedikit lebih jauh dari biasanya.
+
+Beliau mencoba berbagai trik: memunculkan bunga dari tongkat (yang keluar malah kecambah tauge), menebak kartu pilihan penonton (selalu salah, tapi prediksinya tentang menu makan malam penonton tersebut secara ajaib selalu benar), hingga mencoba membelah Bu Menik, guru SD setempat yang bertubuh tambun, menjadi dua menggunakan gergaji tumpul dan dua meja reyot (eksperimen ini dihentikan di tengah jalan atas permintaan Bu Menik sendiri yang khawatir mejanya tidak kuat menahan beban).
+
+Namun, ada satu properti yang selalu hadir dan tampaknya menjadi pusat dari banyak keanehan: keranjang cucian rotan yang sama dari pertunjukan pertama. Keranjang itu tampak biasa saja, sedikit lapuk di beberapa bagian, dan selalu berbau samar-samar seperti kapur barus dan harapan yang pupus. Profesor menggunakannya untuk segala macam hal: menghilangkan benda (yang seringkali muncul kembali di tempat yang paling tidak terduga, seperti saku celana lurah atau di dalam panci sayur lodeh Bu RT), memunculkan benda (biasanya kaus kaki belang-belang miliknya atau bon utang dari warung sebelah), dan bahkan pernah mencoba menggunakannya sebagai mesin waktu skala kecil (yang mengakibatkan seekor cicak di dinding mengalami pubertas dini).
+
+Warga Sendang Glimbir mulai berbisik tentang "Keranjang Ajaib Profesor". Ada teori bahwa keranjang itu dibuat dari rotan yang tumbuh di tanah bekas kuburan kuno, atau bahwa keranjang itu dirasuki arwah penjahit keliling yang tidak puas dengan hasil kerjanya. Profesor Blunderbuss, tentu saja, tidak mengonfirmasi atau menyangkal. Beliau hanya akan memoles keranjang itu dengan minyak kelapa sambil bersenandung lagu dangdut lawas.
+
+Tanpa disadari oleh siapapun, termasuk Profesor sendiri, keranjang itu memang memiliki keunikan. Dibuat oleh seorang pengrajin lokal yang sedikit eksentrik bernama Mbah Karto Gendeng (yang juga bertanggung jawab atas desain kursi goyang yang bisa memprediksi cuaca dengan akurasi 73%), rotan yang digunakan berasal dari rumpun bambu unik di belakang kelurahan yang tumbuh di atas deposit mineral langka yang memiliki sifat memanipulasi probabilitas lokal dalam radius kecil, terutama jika terpapar getaran vokal pada frekuensi tertentu – frekuensi yang secara kebetulan cocok dengan nada sumbang Profesor saat mengucapkan "Sim Salabim Jadi Apa Prok Prok Prok". Ini, tentu saja, bukan sulap. Ini hanyalah fisika kuantum tingkat kelurahan yang dibalut ketidaktahuan yang membahagiakan.
+
+## Puncak Pertunjukan: Insiden Kucing Biru Fluoresen
+
+Ambisi terbesar Profesor Blunderbuss adalah melakukan "Ilusi Akbar Penghilangan Kantor Kelurahan Sendang Glimbir". Ini adalah proyek yang beliau rencanakan selama berbulan-bulan, melibatkan sketsa rumit di belakang kalender bekas, negosiasi alot dengan Pak Lurah (yang akhirnya setuju dengan syarat namanya disebut tiga kali dalam mantra), dan pengumpulan kain hitam dari sumbangan warga (yang menghasilkan koleksi kain dengan berbagai tingkat kehitaman dan aroma yang beragam).
+
+Malam pertunjukan tiba. Alun-alun penuh sesak. Warga membawa tikar, termos kopi, dan tingkat ekspektasi yang bervariasi. Profesor Blunderbuss tampak lebih gugup dari biasanya. Topi tingginya terlihat lebih penyok dari sebelumnya, dan jas batiknya tampak baru disetrika dengan metode yang melibatkan batu panas dan daun pisang. Keranjang cucian "ajaib" diletakkan di posisi sentral, tepat di depan Kantor Kelurahan yang tampak pasrah pada nasibnya.
+
+Profesor memulai dengan beberapa trik pemanasan: mengubah air putih menjadi air teh (sebenarnya sudah teh dari awal, hanya saja gelasnya kotor), dan membuat koin menghilang (jatuh ke dalam lubang di panggung). Penonton bertepuk tangan sopan.
+
+Lalu tibalah momen puncak. Profesor berdiri di depan keranjang, mengangkat tangannya secara dramatis, dan mengambil napas dalam-dalam. "Saudara-saudara warga Sendang Glimbir yang saya hormati! Pak Lurah yang terhormat! Dan Anda juga, Pak Carik! Malam ini, Anda akan menyaksikan sesuatu yang belum pernah terjadi sebelumnya! Sesuatu yang akan menantang persepsi Anda tentang ruang, waktu, dan administrasi publik!"
+
+Beliau mengarahkan tangannya ke arah Kantor Kelurahan. "Dengan kekuatan pikiran... dan sedikit bantuan dari keranjang ini... saya akan membuat bangunan ini... lenyap dari pandangan!"
+
+Beliau kemudian membungkuk ke arah keranjang dan, dengan suara paling lantang yang bisa dikerahkannya, berteriak: "SIM SALABIM JADI APA PROK PROK PROK... HILANGKAN KANTOR INI SEKARANG JUGA, DEMI PAK LURAH, PAK LURAH, PAK LURAH!"
+
+Terjadi ledakan kecil tanpa suara, lebih seperti embusan angin yang membawa debu dan confetti warna-warni (yang entah dari mana datangnya). Kantor Kelurahan tetap berdiri kokoh, tidak bergeming sedikit pun. Lampu neon di terasnya bahkan berkedip sedikit mengejek.
+
+Profesor Blunderbuss tampak pucat. Penonton mulai bergumam. Namun, sebelum kekecewaan sempat merajalela, sesuatu yang jauh lebih aneh mulai terjadi.
+
+Satu per satu, kucing-kucing yang berkeliaran di alun-alun – kucing kampung kurus, kucing anggora manja milik istri Pak Lurah, bahkan kucing garong veteran yang biasanya sangar – mulai bersinar. Bukan sekadar bersinar, tapi berpendar dengan cahaya biru kehijauan yang intens, seperti lampu neon disko murahan. Dalam beberapa detik, seluruh populasi kucing di alun-alun berubah menjadi makhluk biru fluoresen yang tampak bingung sekaligus sedikit kesal. Mereka mengeong dengan nada yang terdengar sedikit lebih tinggi dari biasanya.
+
+Keheningan total melanda alun-alun, diikuti oleh ledakan tawa, pekikan kaget, dan beberapa orang yang mulai memeriksa hewan peliharaan mereka yang lain (untungnya, anjing, kambing, dan ayam tetap pada warna aslinya).
+
+Narator biografi ini, yang kini sudah menjadi pemilik warung kopi terkemuka, mencatat dengan antusias: "Sebuah metafora visual yang brilian! Profesor tidak menghilangkan struktur fisik birokrasi, melainkan mengubah esensi tersembunyi kelurahan – kucing-kucingnya – menjadi simbol pencerahan yang bersinar! Warna biru melambangkan ketenangan dan kebijaksanaan, sementara sifat fluoresennya menandakan harapan yang tak terduga di tengah kegelapan rutinitas! Sungguh jenius!"
+
+Profesor Blunderbuss sendiri berdiri terpaku, menatap keranjang cuciannya, lalu ke arah kucing-kucing biru yang mulai mengejar ekor mereka sendiri yang berpendar. Beliau sama sekali tidak tahu bagaimana ini terjadi. Satu-satunya pikirannya adalah apakah efek ini permanen dan apakah beliau perlu menambahkan "perawatan kucing berpendar" dalam daftar layanannya.
+
+## Warisan yang Meragukan dan Topi yang Tetap Penyok
+
+Efek kucing biru fluoresen ternyata tidak permanen. Setelah sekitar 24 jam, warna mereka perlahan kembali normal, meninggalkan sedikit residu berkilauan di bulu mereka yang hilang setelah mandi. Namun, insiden itu mengukuhkan status Profesor Blunderbuss sebagai legenda lokal. Bukan sebagai pesulap hebat, tapi sebagai katalisator keanehan yang dapat diandalkan.
+
+Keranjang cucian itu, setelah insiden kucing biru, secara misterius menghilang dari gudang Profesor. Beberapa mengatakan Mbah Karto Gendeng mengambilnya kembali untuk "kalibrasi ulang". Yang lain berspekulasi keranjang itu telah mencapai kesadaran diri dan memutuskan untuk pensiun ke dimensi lain yang lebih menghargai properti sulap berbahan rotan.
+
+Profesor Blunderbuss, tanpa keranjang andalannya, sedikit kehilangan arah. Pertunjukannya menjadi lebih jarang dan melibatkan trik-trik yang lebih konvensional (dan lebih sering gagal secara biasa). Namun, topi tingginya yang penyok tetap setia menemani, menjadi semacam pengingat bisu akan hari-hari kejayaan yang membingungkan. Ada rumor baru yang beredar bahwa topi itulah yang sebenarnya memiliki kekuatan, dan penyoknya adalah antena untuk menangkap gelombang absurditas kosmik. Profesor tidak pernah membenarkannya, tapi ia terlihat lebih sering memoles penyok di topinya akhir-akhir ini.
+
+Biografi ini mungkin tidak lengkap, mungkin tidak sepenuhnya akurat, dan hampir pasti terlalu banyak menginterpretasi kegagalan sebagai keberhasilan terselubung. Tapi di Sendang Glimbir, di mana gravitasi bisa sedikit mengendur pada hari Selasa Kliwon dan ayam bisa berkokok mundur, kisah Profesor Alakadarus Blunderbuss – sang maestro ilusi yang mungkin tidak sengaja – adalah bagian dari jalinan realitas yang lentur dan penuh warna. Beliau mungkin bukan pesulap terhebat, tapi beliau jelas membuat segalanya sedikit kurang membosankan. Dan terkadang, itulah satu-satunya trik sulap yang benar-benar penting. Kabar terakhir menyebutkan beliau sedang mencoba mengembangkan trik baru: mengubah tagihan listrik menjadi voucher pulsa menggunakan sepasang sumpit dan doa lintas bahasa. Hasilnya masih ditunggu dengan napas tertahan (dan sedikit cemas oleh pihak PLN cabang setempat).
+
+---
+**Illustration:** "A whimsical, slightly surreal scene in a dusty Indonesian village square at night. A middle-aged magician, Professor Blunderbuss, wearing a ridiculously tall, dented top hat and a slightly-too-small batik tuxedo jacket, stands frozen in comical shock. Around him, numerous neighborhood cats are glowing an intense, fluorescent blue-green light. Confetti floats in the air. Onlookers (Indonesian villagers) in the background look utterly baffled, some pointing, some laughing, some checking their own pets nervously. The sturdy, plain village hall building stands unimpressed in the background."

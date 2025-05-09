@@ -1,0 +1,68 @@
+# Perlombaan Melempem di Lapangan Kebanggaan Semu
+
+## Hiruk Pikuk Pagi yang Aromanya Meragukan
+
+Alun-alun Keringatmanis, atau yang lebih dikenal oleh penduduk setempat sebagai Lapangan Kebanggaan Semu (nama yang disematkan oleh seorang penyair lokal yang kemudian pindah ke kota karena alergi terhadap optimisme berlebihan), pagi itu berdenyut dengan energi yang aneh. Bukan energi listrik statis dari kabel yang menjuntai sembarangan di tiang lampu peninggalan kolonial yang belum pernah diperbaiki sejak zaman… yah, sejak zaman kolonial. Bukan pula energi kinetik dari anak-anak yang biasanya berlarian mengejar layangan berbentuk politisi yang sedang tidak populer. Ini adalah energi yang lebih spesifik, lebih berlendir, dan jujur saja, sedikit berbau seperti tanah basah dicampur gula merah basi. Hari ini adalah hari besar: Kejuaraan Lempar Kue Lumpur Akurasi Tingkat Kecamatan Keringatmanis, atau KLKAKTK, sebuah acara yang entah bagaimana berhasil masuk kalender pariwisata kabupaten meskipun protes keras dari asosiasi pembuat kue kering yang merasa nama baik mereka tercemar.
+
+Di tengah pusaran aktivitas pra-lomba, berdirilah Pak Bambang Kipas Angin, Kepala Seksi Acara dan Seremoni Tak Terduga Kantor Kecamatan Keringatmanis. Nama julukannya bukan tanpa alasan; Pak Bambang memiliki kecenderungan untuk berkeringat deras bahkan dalam suhu ruangan ber-AC dan selalu membawa kipas lipat bermotif batik mega mendung yang sudah agak lecek. Hari ini, kipas itu bekerja lembur, mengipasi wajahnya yang tegang sambil matanya melesat ke sana kemari, memastikan setiap detail kecil berjalan sesuai rencana – rencana yang, harus diakui, lebih mirip coretan di belakang amplop tagihan listrik daripada cetak biru acara profesional.
+
+"Pengeras suara! Cek! Cek! Satu… dua… tiga… Apakah suara saya terdengar seperti kaleng sarden yang dipukul dengan sendok garpu? Bagus!" teriak Pak Bambang ke mikrofon, yang memang mengeluarkan suara persis seperti deskripsinya. "Pastikan area target bersih dari… yah, dari apa pun yang bukan target! Tahun lalu kita punya insiden memalukan dengan seekor angsa yang mengira kue lumpur itu adalah hidangan pembuka."
+
+Di sudut lain lapangan, dekat gerobak es cincau milik Mang Udin Skeptis, berdiri Joko Gembul Pengincar Prestasi. Joko adalah juara bertahan KLKAKTK dua tahun berturut-turut. Posturnya agak bulat, wajahnya penuh semangat naif, dan di tangannya tergenggam sebuah kue lumpur yang tampak lebih padat dan aerodinamis dari kue lumpur biasa. Rahasianya? Campuran tepung ketan pilihan, santan kelapa perasan pertama, dan sedikit pasir pantai selatan yang katanya memberi daya lempar ekstra. Joko menatap target – sebuah papan kayu besar berbentuk wajah tersenyum generik – dengan intensitas seorang sniper yang kelaparan.
+
+"Tenang, Joko, tenang," gumamnya pada diri sendiri, mengelap keringat di telapak tangannya ke celana trainingnya yang sudah berlumuran noda lumpur dari sesi latihan. "Ingat teknik 'Lontaran Bangau Mabuk'. Fokus pada pergelangan tangan."
+
+Dari balik gerobak es cincaunya, Mang Udin Skeptis mengamati pemandangan itu dengan senyum tipis yang sulit diartikan. Sebagai narator tidak resmi dari segala keanehan Keringatmanis, Mang Udin punya pandangan unik tentang KLKAKTK. "Acara tahunan," katanya kepada siapa saja yang mau mendengarkan (biasanya hanya tiang bendera di dekatnya), "Sebuah perayaan sempurna dari kemampuan manusia untuk menganggap serius hal-hal yang paling tidak penting sekalipun. Dan tentu saja, kesempatan bagus untuk menjual es cincau."
+
+## Babak Penyisihan yang Licin dan Penuh Kejutan Geometris
+
+Lomba pun dimulai dengan dentuman meriam bambu yang suaranya lebih mirip sendawa raksasa daripada ledakan perayaan. Para peserta, campuran antara penduduk lokal yang antusias, beberapa pegawai kantor kecamatan yang dipaksa ikut demi 'membangun kebersamaan tim', dan satu atau dua turis nyasar yang mengira ini semacam festival kuliner interaktif, maju satu per satu.
+
+Teknik melempar bervariasi secara liar. Ada yang menggunakan gaya 'Ayunan Orang Utan', ada yang mencoba 'Putaran Disko', bahkan ada seorang pensiunan guru olahraga yang bersikeras dengan 'Lemparan Tolak Peluru Modifikasi Lumpur'. Hasilnya? Kue lumpur beterbangan ke segala arah. Beberapa mendarat di target (disambut sorak-sorai meriah), beberapa mengenai penonton yang kurang waspada (disambut umpatan pelan), dan satu bahkan berhasil masuk ke dalam knalpot sepeda motor Pak Camat yang diparkir terlalu dekat. Pak Bambang, melalui pengeras suara kaleng sardennya, terus memberikan komentar yang kadang informatif, kadang hanya keluhan tentang panasnya cuaca.
+
+Joko Gembul melaju mulus melewati babak penyisihan. 'Lontaran Bangau Mabuk'-nya terbukti efektif, meskipun gerakannya memang lebih mirip bangau yang keseleo daripada yang mabuk. Namun, perhatian penonton (dan Mang Udin) mulai teralih pada peserta baru yang misterius: Bu Susi Penggaris.
+
+Bu Susi adalah seorang wanita paruh baya dengan kacamata tebal dan tatapan mata yang seolah sedang menghitung sudut inklinasi setiap objek di sekitarnya. Berbeda dengan peserta lain yang mengandalkan insting atau keberuntungan, Bu Susi mendekati lomba ini dengan pendekatan ilmiah. Sebelum melempar, ia mengeluarkan penggaris segitiga dan busur derajat dari tas tangannya, mengukur sudut angin dengan jari telunjuk yang dibasahi ludah, dan menghitung lintasan parabola kue lumpur dengan gumaman rumus-rumus fisika. Teknik lemparannya kaku, nyaris robotik, tapi hasilnya secara mengejutkan akurat. Kue lumpurnya mendarat di papan target dengan presisi yang nyaris membosankan.
+
+"Lihat itu," bisik Mang Udin pada gelas es cincaunya. "Saya dengar dia itu sebenarnya insinyur nuklir yang menyamar, dikirim dari kota sebelah untuk mempelajari aerodinamika kue lumpur kita yang superior. Atau mungkin dia hanya guru matematika yang sedang libur dan kehabisan soal untuk dikerjakan." Mang Udin mengangkat bahu. "Siapa tahu? Di Keringatmanis, kebenaran itu relatif, seperti tingkat kemanisan gula di cincau ini."
+
+Sementara itu, Pak Bambang mulai terlihat gelisah. Bukan hanya karena potensi kekalahan Joko Gembul, sang ikon lokal, tapi juga karena sesuatu yang lain. Matanya sesekali melirik ke kotak beludru berwarna merah marun di meja panitia. Di dalamnya tersimpan hadiah utama: Medali Emas KLKAKTK. Medali tahun ini memang istimewa. Dibuat secara lokal oleh pengrajin logam satu-satunya di kecamatan, Pak Karjo Solder, medali itu terbuat dari campuran unik: lelehan timah solder bekas dari proyek perbaikan radio transistor Pak Karjo, beberapa sendok perak curian dari dapur Bu Camat (fakta yang tidak diketahui Pak Bambang, untungnya), dan yang paling aneh, serpihan logam dari meteorit kecil yang jatuh di kebun singkong belakang kantor kecamatan tahun lalu. Meteorit itu tidak berbahaya, kata ahli geologi amatir setempat (yang juga merangkap sebagai tukang cukur), tapi logamnya memancarkan kilauan pelangi yang aneh saat terkena cahaya tertentu. Pak Bambang menyukainya karena terlihat 'unik' dan 'berkelas', tanpa benar-benar tahu apa implikasinya. Medali itu berkilauan menggoda di dalam kotaknya.
+
+## Final yang Menentukan dan Dengungan yang Tak Terduga
+
+Ketegangan di Lapangan Kebanggaan Semu mencapai puncaknya saat final mempertemukan Joko Gembul Pengincar Prestasi dan Bu Susi Penggaris. Penonton terbagi dua; sebagian mendukung Joko sang pahlawan lokal, sebagian lagi terpesona oleh pendekatan analitis Bu Susi. Pak Bambang Kipas Angin terlihat semakin pucat, kipasnya bergerak secepat baling-baling helikopter mini.
+
+Lemparan demi lemparan berlangsung sengit. Joko mengandalkan semangat dan 'Lontaran Bangau Mabuk'-nya, sementara Bu Susi tetap tenang menghitung variabel. Skor imbang menjelang lemparan terakhir.
+
+"Baiklah, hadirin sekalian!" seru Pak Bambang, suaranya bergetar seperti jeli. "Ini dia! Lemparan penentuan! Siapakah yang akan membawa pulang Medali Emas Kebanggaan Keringatmanis tahun ini?"
+
+Bu Susi maju lebih dulu. Ia melakukan ritual pengukurannya: angin, kelembaban (diukur dengan higrometer saku), bahkan tingkat kekenyalan kue lumpur (diuji dengan menekan-nekannya sedikit). Ia mengambil posisi, menghitung dalam hati, lalu melempar. Namun, tepat saat kue lepas dari tangannya, seekor kucing liar berwarna oranye belang-belang memutuskan untuk mengejar seekor tikus got yang nekat melintasi lapangan. Kucing itu melompat, menyenggol kaki Bu Susi. Akibatnya fatal: kue lumpur Bu Susi melenceng jauh, terbang melintasi lapangan, dan mendarat tepat di hidung patung perunggu Pahlawan Lokal Tak Dikenal yang berdiri gagah (atau setidaknya, pernah gagah sebelum hidungnya berlumur lumpur) di tengah alun-alun. Terdengar bunyi 'plok' yang memuaskan sekaligus menyedihkan. Bu Susi hanya bisa menatap nanar, lalu mengeluarkan buku catatan kecil dan mulai menulis persamaan baru tentang pengaruh gaya eksternal tak terduga (kucing liar) pada lintasan proyektil non-ideal (kue lumpur).
+
+Sekarang giliran Joko. Tekanan ada padanya. Seluruh Keringatmanis menahan napas (kecuali Mang Udin yang sedang menyeruput es cincaunya). Joko memejamkan mata, menarik napas dalam-dalam, membayangkan medali emas itu, lalu melakukan 'Lontaran Bangau Mabuk' terbaik dalam hidupnya. Kue lumpur melesat, berputar anggun di udara, dan… *PLAK!* Tepat di tengah-tengah wajah tersenyum di papan target.
+
+Sorak-sorai membahana. Pak Bambang hampir pingsan karena lega, lalu buru-buru mengipasi dirinya. Joko Gembul melompat-lompat kegirangan, perutnya bergoyang-goyang seperti puding.
+
+## Penyerahan Medali dan Kebenaran yang Berdengung
+
+Upacara penyerahan medali berlangsung khidmat, atau setidaknya sekhidmat mungkin dengan latar belakang patung pahlawan berhidung lumpur dan bau tanah basah yang masih menguar. Pak Bambang Kipas Angin, dengan senyum kaku, membuka kotak beludru merah marun. Medali emas berkilauan aneh di bawah sinar matahari sore.
+
+"Dengan bangga," kata Pak Bambang, suaranya kembali normal (meski masih sedikit mirip kaleng sarden), "Saya serahkan Medali Emas Kejuaraan Lempar Kue Lumpur Akurasi Tingkat Kecamatan Keringatmanis kepada… Joko Gembul Pengincar Prestasi!"
+
+Tepuk tangan bergemuruh saat Pak Bambang mengalungkan medali ke leher Joko. Namun, saat medali itu menyentuh dada Joko, sesuatu yang aneh terjadi. Medali itu mulai bergetar pelan. Getarannya semakin kuat, disertai dengungan rendah seperti suara lemari es tua yang sedang bekerja keras.
+
+*Bzzzzzzzz…*
+
+Joko terkejut. Penonton terdiam. Pak Bambang membelalak, wajahnya berubah dari pucat menjadi hijau pucat. Ia tahu sesuatu.
+
+"Ah… itu… itu fitur baru!" kata Pak Bambang tergagap, mencoba menyelamatkan situasi. "Medali getar! Untuk… eh… relaksasi otot setelah lomba!"
+
+Tapi Mang Udin, dari gerobaknya, menyeringai lebih lebar. Ia tahu cerita sebenarnya, atau setidaknya versi cerita yang ia pilih untuk dipercaya dan disebarkan. Logam meteorit dalam medali itu, menurut gosip yang beredar di kalangan tukang ojek pangkalan (sumber informasi paling terpercaya kedua setelah Mang Udin sendiri), ternyata memiliki sifat piezoelektrik aneh yang bereaksi terhadap gelombang otak tertentu – khususnya, gelombang alfa dan beta yang dipancarkan oleh seseorang yang merasakan ambisi membara dan kebanggaan luar biasa. Medali itu, secara tidak sengaja, adalah semacam 'Detektor Kebanggaan Pribadi'. Semakin bangga dan ambisius pemakainya, semakin keras ia berdengung dan bergetar. Pak Bambang samar-samar mengetahui keanehan ini dari Pak Karjo Solder ("Jangan dipakai dekat radio, Pak, nanti suaranya kresek-kresek," begitu pesannya), tapi ia memilih mengabaikannya demi 'keunikan' acara.
+
+Medali itu kini menempel erat di dada Joko Gembul, berdengung dan bergetar hebat seolah setuju dengan kemenangannya. Joko, terlalu bahagia untuk peduli pada dengungan aneh itu, hanya bisa tersenyum lebar, dadanya membusung (yang membuat medali itu semakin menempel). Bu Susi Penggaris sudah tidak peduli dengan lomba; ia kini sibuk mengukur sudut jatuhnya kue lumpur di hidung patung pahlawan, mencoba memasukkannya ke dalam model matematisnya.
+
+Lapangan Kebanggaan Semu perlahan kembali ke kondisi normalnya yang sedikit absurd. Pak Bambang menghela napas lega, acara 'sukses' meski dengan kejutan elektromagnetik. Mang Udin Skeptis mulai membereskan gerobaknya, sudah punya cerita baru yang lebih menarik daripada sekadar lomba lempar kue lumpur untuk dibagikan kepada pelanggannya besok.
+
+Dan Joko Gembul? Ia pulang dengan bangga, medali emas berdengung di dadanya seperti lebah logam yang puas. Ia mungkin tidak akan pernah tahu apakah ia menang murni karena 'Lontaran Bangau Mabuk'-nya, atau karena medalinya sendiri yang 'memilih' juara yang paling ambisius. Tapi di Keringatmanis, pertanyaan semacam itu jarang sekali dijawab – lebih sering hanya dijadikan bahan cerita sambil minum es cincau.
+
+---
+**Illustration:** "A whimsical, slightly chaotic scene at an outdoor town square competition. In the center, a plump, naive-looking man (Joko Gembul) beams with pride, wearing an oddly shaped, gleaming gold medal around his neck that is visibly vibrating and emitting low buzzing lines (like 'Bzzzz'). Next to him, a sweaty, flustered official in a batik shirt (Pak Bambang Kipas Angin) fans himself frantically with a worried expression. In the background, a stern-looking middle-aged woman with thick glasses (Bu Susi Penggaris) is measuring the angle of a mud splat on the nose of a bronze statue with a ruler and protractor. Slightly off to the side, a cynical-looking vendor (Mang Udin Skeptis) smirks from behind his shaved ice cart. The overall style should be colorful, slightly exaggerated, and humorously absurd, reminiscent of cartoonish illustrations for humorous novels."

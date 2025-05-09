@@ -1,0 +1,55 @@
+# Air Bah Plastik Miniatur di Gang Melati
+
+## Babak Pertama Dimana Hujan Turun dan Prioritas Dipertanyakan
+
+Purnomo Wibisono memandang ke luar jendela apartemen tipe 36-nya dengan ekspresi campuran antara kegembiraan seorang anak kecil yang baru mendapat permen kapas seukuran kepalanya dan kecemasan seorang akuntan yang menyadari baru saja salah menaruh koma di laporan pajak multinasional. Di tangannya tergenggam sebuah kotak. Bukan sembarang kotak, tentu saja. Ini adalah kotak berisi *Ksatria Kecoak Kosmik Edisi Eksklusif Konvensi Klaten: Varian Nebula Vanila*, lengkap dengan "Perisai Partikel Paradox" yang, menurut deskripsi di belakang kotak, mampu menangkis argumen logis dan serangan rayap secara bersamaan.
+
+Hujan di luar turun dengan intensitas yang biasanya hanya terlihat di film dokumenter tentang akhir zaman atau iklan deterjen yang terlalu dramatis. Selokan di depan kompleks Apartemen Griya Tentram Sentosa Sejahtera Lestari (nama yang ironisnya semakin panjang setiap kali ada kenaikan iuran bulanan) mulai mengeluarkan suara gemericik yang mencurigakan, seperti perut raksasa yang sedang mencerna makan malam berbahan dasar sampah plastik dan harapan palsu.
+
+"Akhirnya," desah Purnomo, mengabaikan suara alam yang sedang berkolaborasi menciptakan simfoni bencana skala kecil. Matanya tak lepas dari figur plastik setinggi 15 sentimeter di dalam kemasan. "Setelah berbulan-bulan berburu di forum daring yang dipenuhi para *scalper* tak berjiwa dan remaja tanggung dengan nama pengguna seperti 'PangeranPedang69', kau milikku, Ksatria!"
+
+Proses membuka kemasan adalah ritual sakral bagi Purnomo. Ia melakukannya dengan hati-hati, menggunakan gunting kuku presisi dan pinset yang biasanya digunakan untuk mencabut uban atau merakit bom waktu miniatur (meskipun Purnomo hanya pernah melakukan yang pertama, sejauh yang ia ingat). Kemasan plastik *clamshell* yang membungkus sang Ksatria Kecoak begitu tebal dan keras kepala, seolah dirancang oleh insinyur yang sama yang mendesain bungkus biskuit yang mustahil dibuka tanpa bantuan alat berat atau doa khusus. Setelah perjuangan singkat yang melibatkan beberapa umpatan tertahan dan satu jari yang nyaris teriris, Purnomo berhasil membebaskan sang pahlawan plastik. Kemasan kosong yang kini menyerupai artefak arkeologi plastik itu ia lempar begitu saja ke keranjang sampah dekat pintu, yang kebetulan sudah penuh dengan bungkus mi instan dan tagihan kartu kredit. Keranjang itu terguling sedikit, dan kemasan Ksatria Kecoak menggelinding keluar pintu, mendarat dengan sukses tepat di atas lubang selokan yang sudah megap-megap. Detail kecil yang remeh, tentu saja, seperti remah roti di lautan kosmik kekacauan.
+
+Purnomo, terlalu asyik mengagumi detail cat metalik pada antena sang Ksatria, sama sekali tidak menyadari kontribusinya pada drama hidrologi yang sedang berkembang di luar. Baginya, dunia luar hanyalah latar belakang kabur bagi epik miniatur yang terjadi di rak pajangannya.
+
+## Babak Kedua Dimana Air Naik dan Petugas Datang
+
+Rondang Siregar menghela napas panjang, embusan udara yang membawa aroma kopi basi, kelelahan eksistensial, dan sedikit bau karet perahu. Ia menatap genangan air berwarna coklat susu yang kini mencapai lutut di lobi Apartemen Griya Tentram Sentosa Sejahtera Lestari. Ini adalah banjir ketiga yang ia tangani minggu ini, dan semuanya disebabkan oleh hal-hal yang sama absurdnya: sumbatan popok bayi sekali pakai ukuran jumbo, tumpukan selebaran 'Investasi Untung Cepat Kaya Raya', dan sekarang, entah apa lagi.
+
+"Ada laporan warga terjebak, Pak Rondang," suara dari radio di bahunya berderak. "Lantai dua, unit 207. Katanya situasinya 'kritis' dan menyangkut 'aset tak ternilai'."
+
+"Aset tak ternilai?" gumam Rondang sinis. "Paling-paling koleksi perangko bergambar jamur atau sertifikat tanah palsu." Ia mengarahkan perahu karetnya dengan dayung yang sudah penyok di beberapa bagian, melewati sofa yang mengapung terbalik dan beberapa sandal jepit yang melakukan perjalanan tanpa tujuan.
+
+Pintu unit 207 terbuka sedikit, memperlihatkan mata Purnomo yang membelalak panik. Air di dalam unitnya sudah setinggi mata kaki.
+"Syukurlah Anda datang, Pak Petugas!" seru Purnomo. "Cepat, kita harus menyelamatkan mereka!"
+"Mereka?" tanya Rondang, alisnya terangkat sebelah. Ia mengintip ke dalam. Tidak ada orang lain selain Purnomo yang berdiri di atas tumpukan buku telepon (sebuah artefak langka lainnya) untuk menjaga kakinya tetap kering. Yang ada hanyalah sebuah rak kaca besar yang dipenuhi puluhan figur plastik berwarna-warni.
+
+"Koleksi saya!" Purnomo menunjuk rak itu dengan dramatis. "Para Ksatria Kecoak Kosmik! Jenderal Jangkrik Jupiter! Laksamana Laba-Laba Lunar! Dan... dan yang terbaru, Varian Nebula Vanila! Mereka tidak bisa berenang!"
+
+Rondang memijat pelipisnya. Ia pernah menyelamatkan kucing dari pohon, burung beo yang terjebak di ventilasi, bahkan seekor iguana yang dikira warga sebagai bayi komodo liar. Tapi menyelamatkan mainan plastik dari banjir? Ini mungkin akan menjadi catatan kaki yang menarik di laporan akhir tahunnya.
+
+"Pak," kata Rondang dengan nada sabar yang dipaksakan, "prioritas kami adalah keselamatan jiwa..."
+"Tapi ini jiwa koleksi saya!" potong Purnomo, wajahnya memelas. "Nilainya tak terhingga! Secara sentimental! Dan mungkin juga secara moneter jika saya terpaksa menjualnya di eBay suatu saat nanti, meskipun saya bersumpah tidak akan pernah!"
+
+Rondang melirik genangan air yang mulai merayap naik ke rak paling bawah. Ia melihat figur-figur itu. Detailnya memang mengagumkan, harus ia akui. Salah satunya, yang berwarna perak dengan enam lengan memegang alat-alat aneh, tampak menatapnya dengan tatapan menghakimi. Atau mungkin itu hanya pantulan lampu darurat di mata plastiknya.
+
+"Baiklah," desah Rondang. "Prosedur Evakuasi Aset Bernilai Sentimental Tinggi Skala Miniatur akan kita terapkan. Di mana formulir B-7J?" Tentu saja tidak ada formulir seperti itu, tapi melihat wajah Purnomo yang sedikit cerah membuatnya merasa sedikit lebih baik. Atau mungkin sedikit lebih putus asa. Sulit dibedakan akhir-akhir ini.
+
+## Babak Ketiga Dimana Perspektif Bergeser dan Penyebab Terungkap
+
+**Sudut Pandang Purnomo:**
+Ini adalah momen heroik! Aku, Purnomo Wibisono, kolektor ulung, bersama sekutu baruku, petugas tangguh bernama Rondang (yang tampaknya sedikit kurang antusias, tapi mungkin dia hanya menyembunyikan kekagumannya), sedang dalam misi penyelamatan paling krusial dalam sejarah Griya Tentram Sentosa Sejahtera Lestari. Dengan hati-hati kami memindahkan rak kaca berharga ini menuju tempat yang lebih tinggi – meja makan yang secara ajaib masih kering. Setiap langkah terasa seperti melintasi medan perang. Air bah mengancam di bawah, tetapi para Ksatria Kecoak akan selamat! Aku bisa merasakan tatapan terima kasih dari mata plastik mereka. Varian Nebula Vanila tampak berkilau ekstra, seolah mengerti betapa pentingnya misi ini. Petugas Rondang memang agak kasar saat mengangkat sisi raknya, membuat Laksamana Laba-Laba Lunar sedikit miring, tapi aku memaafkannya. Dia mungkin tidak terbiasa menangani artefak sehalus ini. Ini akan jadi cerita hebat untuk forum kolektor nanti! "Bagaimana Aku dan Petugas BPBD Pemberani Menyelamatkan Koleksiku dari Banjir Abad Ini."
+
+**Sudut Pandang Rondang:**
+Ya Tuhan, punggungku. Kenapa rak kaca ini harus seberat lemari es mini berisi batu bata? Dan kenapa pria ini terus bergumam pada mainannya? "Tenang, Jenderal Jangkrik, sebentar lagi kering," katanya tadi. Aku bersumpah jika salah satu benda ini jatuh dan pecah, dia akan menangis lebih keras daripada bayi yang kehilangan dotnya. Setidaknya airnya mulai surut sedikit. Aneh, biasanya sumbatan sebesar ini butuh waktu lebih lama untuk teratasi. Mungkin ada tim lain yang berhasil menemukan sumber masalahnya di hilir. Aku hanya ingin menyelesaikan ini, menyerahkan pria aneh ini (dan koleksi plastiknya) ke tim evakuasi lain, dan pulang. Kopi tubruk pahit tanpa gula menungguku. Dan mungkin sebungkus rokok kretek. Dan mungkin cuti sakit selama seminggu dengan alasan "trauma melihat terlalu banyak plastik".
+
+Saat mereka akhirnya berhasil menempatkan rak itu dengan selamat di atas meja makan, Rondang, sambil meregangkan punggungnya yang protes, secara tidak sengaja melirik ke arah pintu unit Purnomo yang terbuka. Sesuatu menarik perhatiannya di selokan depan yang airnya mulai surut drastis. Sesuatu yang berbentuk aneh, kaku, dan sangat, sangat plastik.
+
+Dia berjalan keluar, mengabaikan celotehan Purnomo tentang cara terbaik mengeringkan "sambungan artikulasi pinggul" Ksatria Kecoak. Dia berjongkok di tepi selokan. Di sana, tersangkut dengan kokoh di antara jeruji besi pembuangan, adalah sebuah kemasan plastik *clamshell* transparan yang besar dan tebal. Bentuknya sangat khas, seperti cangkang kura-kura futuristik yang gagal dalam uji aerodinamika. Rondang menariknya keluar dengan sedikit usaha. Ada label yang masih menempel, meskipun sebagian tulisannya sudah luntur: "*Ksatria Kecoak Kosmik Edisi Eksklusif... Varian Nebula Vanila... Peringatan: Kemasan ini 98% Lebih Sulit Dibuka Daripada Produk Kompetitor!*"
+
+Rondang berdiri, memegang kemasan plastik itu seperti seorang detektif memegang barang bukti pembunuhan. Dia menoleh ke arah Purnomo, yang kini sedang dengan penuh kasih sayang mengelap figur Ksatria Kecoak Nebula Vanila dengan kain mikrofiber. Pria itu bersenandung kecil, benar-benar tenggelam dalam dunianya sendiri, sama sekali tidak menyadari bahwa "senjata" yang hampir menenggelamkan separuh kompleks apartemen itu berasal dari "harta karun" terbarunya.
+
+Rondang tidak berkata apa-apa. Ia hanya menatap kemasan itu, lalu menatap Purnomo, lalu menatap langit yang mulai cerah. Ia membayangkan laporan yang harus ditulisnya nanti. "Penyebab Banjir Lokal: Kemasan Mainan Anak-Anak (Dewasa) Berukuran Tidak Masuk Akal." Entah atasannya akan tertawa atau justru memberinya tugas membersihkan selokan se-kecamatan sebagai hukuman karena menemukan penyebab paling bodoh dalam sejarah BPBD. Ia memutuskan untuk tidak memberitahu Purnomo. Beberapa kebenaran lebih baik dibiarkan mengapung tak terucap, seperti sofa di lobi tadi. Ia hanya memasukkan kemasan itu ke dalam karung sampah yang dibawanya. Mungkin bisa dijadikan studi kasus tentang ironi dan bahaya plastik berlebihan. Atau mungkin hanya jadi pengingat untuk selalu memesan kopi ekstra pahit setelah hari seperti ini.
+
+---
+**Illustration:** "An absurd scene inside a flooded apartment (water ankle-deep). A scrawny man (Purnomo) wearing children's ducky arm floaties is dramatically reaching towards a large glass display shelf filled with colourful, bizarre sci-fi action figures (knights resembling cockroaches, generals resembling crickets, admirals resembling spiders). A tired-looking rescue worker (Rondang) in a rain jacket and rubber boots stands beside him in a small inflatable raft (inside the apartment!), looking utterly exasperated, holding one end of the heavy shelf. Floating debris like instant noodle cups and junk mail drifts in the water around them. The style should be humorous, slightly exaggerated, reminiscent of comic book art with a touch of surrealism."

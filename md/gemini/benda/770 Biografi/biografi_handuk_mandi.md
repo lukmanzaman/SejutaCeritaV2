@@ -1,0 +1,109 @@
+# Riwayat Basah Sang Penyerap Legendaris
+
+Ini adalah kisah yang jarang diceritakan, sebagian besar karena subjeknya tidak bisa bicara, dan sebagian lagi karena kebanyakan orang cenderung tidak menganggap riwayat hidup sepotong kain penyerap sebagai topik pembicaraan yang layak di jamuan makan malam, atau bahkan saat sendirian menunggu giliran di toilet umum. Namun, setiap serat memiliki cerita, dan beberapa cerita lebih lembap dari yang lain. Inilah biografi, sejauh bisa direkonstruksi oleh narator yang memiliki terlalu banyak waktu luang dan imajinasi yang agak miring, dari sebuah handuk mandi yang kelak dikenal (oleh sangat sedikit orang dan satu lalat buah yang kebetulan hinggap di atasnya selama tiga detik krusial) sebagai Anduk Sanjaya.
+
+## Kelahiran Serat dan Ambisi Awal
+
+Sejarah mencatat, atau setidaknya seharusnya mencatat jika para sejarawan lebih tertarik pada asal-usul tekstil kamar mandi daripada perang dan perebutan kekuasaan, bahwa Anduk Sanjaya memulai hidupnya bukan sebagai entitas tunggal, melainkan sebagai triliunan serat kapas individual yang tumbuh di sebuah perkebunan di Jawa Tengah yang dikelola dengan metode pertanian yang sangat inovatif: menggunakan musik gamelan lembut untuk mendorong pertumbuhan optimal. Apakah metode ini berhasil secara ilmiah masih menjadi perdebatan sengit di kalangan ahli agronomi alternatif dan dukun tanaman, tetapi kapasnya memang tumbuh subur, meskipun beberapa mengklaim seratnya memiliki kecenderungan samar untuk bergoyang mengikuti irama kendang.
+
+Kapas-kapas pilihan ini kemudian dikirim ke sebuah fasilitas pemintalan dan penenunan yang agak tidak konvensional di pinggiran Bandung, yang dikenal sebagai Pabrik Tekstil "Kapas Ngantuk". Keunikan pabrik ini bukan terletak pada mesin-mesinnya yang, sejujurnya, agak ketinggalan zaman dan sering mengeluarkan bunyi seperti kucing tersedak bola wol, melainkan pada jajaran manajemennya. Kepala Produksi, Mandor Kualitas, bahkan Kepala Departemen Pewarnaan, semuanya adalah koala. Ya, koala. Impor khusus dari Australia, mereka ditemukan memiliki ketelitian yang luar biasa dalam memeriksa kelembutan benang (mereka sering tertidur di atasnya, yang dianggap sebagai standar emas kualitas) dan kemampuan unik untuk memilih warna yang menenangkan (meskipun pilihan mereka cenderung terbatas pada spektrum warna daun eucalyptus dan biru langit saat cuaca cerah).
+
+Di sinilah, di bawah pengawasan seekor koala bernama Pak Budi (yang fasih berbahasa Sunda logat Garut setelah bertahun-tahun berinteraksi dengan karyawan lokal), triliunan serat tadi ditenun menjadi selembar kain persegi panjang yang kokoh namun lembut. Proses pewarnaan memberinya rona biru langit yang menenangkan, warna yang menurut Pak Budi akan "ngadamel pikiran jadi tiis" (membuat pikiran jadi dingin/tenang). Sebagai sentuhan akhir, sebuah motif bebek karet kuning kecil yang sedang tersenyum riang dicetak di salah satu sudutnya. Ini bukan bagian dari desain standar; terjadi karena seorang pekerja bernama Asep tidak sengaja menjatuhkan stempel mainan anaknya ke dalam mesin cetak. Alih-alih membersihkannya, Pak Budi mengamatinya dengan saksama, mengunyah sehelai benang, dan berkata, "Hmm, nyeni oge. Lanjutkeun!" (Hmm, artistik juga. Lanjutkan!).
+
+Maka lahirlah Anduk Sanjaya, sebuah handuk mandi biru langit dengan satu bebek kuning anomali di sudutnya. Ambisinya saat itu, sejauh sepotong kain tenun bisa memiliki ambisi, mungkin sederhana: menyerap air, menjadi lembut, dan mungkin suatu hari nanti dikeringkan di bawah sinar matahari tropis yang hangat. Dia sama sekali tidak tahu betapa berliku dan basahnya jalan yang akan dilaluinya.
+
+## Era Pak Tejo dan Noda Saus Kacang Pertama
+
+Pemilik pertama Anduk Sanjaya adalah seorang pria bernama Tejo Suryokusumo, atau lebih dikenal sebagai Pak Tejo, seorang penemu paruh waktu dan pemakan lontong penuh waktu dari sebuah kota kecil yang namanya selalu salah diucapkan orang, bahkan oleh warganya sendiri. Pak Tejo memiliki mimpi besar: menciptakan mesin pembuat lontong otomatis pertama di dunia yang bisa menghasilkan lontong dengan tingkat kekenyalan sempurna dan aroma daun pisang yang otentik hanya dengan menekan satu tombol.
+
+Sayangnya, mimpi Pak Tejo jauh lebih besar daripada bakat teknik mesinnya. Prototipe mesinnya, yang memenuhi separuh garasi rumahnya dan terbuat dari campuran suku cadang sepeda bekas, kaleng biskuit, dan beberapa komponen elektronik yang tampak mencurigakan, lebih sering menghasilkan ledakan kecil beras atau semburan air panas daripada lontong yang layak. Di tengah kepulan asap dan aroma beras setengah matang yang menyedihkan inilah Anduk Sanjaya menemukan panggilan pertamanya.
+
+Pak Tejo, seorang pria berperawakan gempal dengan kecenderungan berkeringat deras saat frustrasi (yang mana sering terjadi), menjadikan Anduk Sanjaya sebagai teman setianya di garasi. Bukan sebagai inspirasi, tentu saja, tetapi sebagai penyeka dahi utama. Anduk Sanjaya dengan sabar menyerap butir-butir keringat kegagalan, tetesan oli mesin yang entah dari mana, dan sesekali, noda saus kacang dari lontong yang dibeli Pak Tejo di warung sebelah sebagai pelipur lara setelah prototipe ke-17-nya hanya berhasil melontarkan sebutir beras sejauh tiga meter sebelum korsleting.
+
+Noda saus kacang pertama itu adalah semacam inisiasi bagi Anduk Sanjaya. Itu adalah tanda bahwa hidupnya tidak akan sekadar tentang air bersih dan sabun wangi. Dunia ternyata penuh dengan bumbu-bumbu tak terduga, baik secara harfiah maupun kiasan. Bebek kuning kecil di sudutnya tampak tersenyum lebih masam setelah insiden itu, atau mungkin itu hanya efek pemutih yang coba digunakan Bu Tejo untuk menghilangkan noda tersebut, yang secara ironis hanya membuatnya sedikit lebih pudar dan lebih terlihat seperti bebek yang sedang mempertimbangkan pilihan hidupnya.
+
+Anduk Sanjaya menghabiskan beberapa tahun yang lembap dan penuh aroma kacang di garasi Pak Tejo. Ia menyaksikan kelahiran dan kematian berbagai iterasi mesin lontong, dari "Lontonginator 3000" hingga "Super Mega Lontong Express Turbo". Ia menyerap tidak hanya keringat, tetapi juga sesekali air mata frustrasi Pak Tejo. Ia belajar membedakan antara bau oli transmisi dan oli gardan (keduanya sering bocor dari komponen mesin yang salah pasang). Dan ia mulai mengembangkan apa yang oleh para filsuf tekstil (jika ada) disebut sebagai "karakter serat" – sedikit kaku di beberapa bagian, namun tetap memiliki daya serap yang mengagumkan.
+
+## Di Bawah Gemerlap Panggung Dangdut Keliling
+
+Nasib, seperti halnya mesin cuci yang rusak, seringkali membawa kita ke tempat-tempat yang tidak terduga. Setelah Pak Tejo akhirnya menyerah pada mimpi lontong otomatisnya (dan beralih ke ide bisnis yang sedikit lebih realistis: menjual es lilin rasa durian montong), Anduk Sanjaya menemukan dirinya berakhir di tumpukan barang bekas yang akan dijual kiloan. Namun, takdir punya rencana lain, rencana yang melibatkan kilauan lampu sorot murahan dan irama gendang yang memompa adrenalin.
+
+Adalah Mbak Rumi, seorang biduanita dangdut dengan nama panggung "Rumi Menggelegar", yang menyelamatkan Anduk Sanjaya dari nasib menjadi lap bengkel. Mbak Rumi sedang mencari kostum panggung baru di pasar loak ketika matanya menangkap secercah warna biru langit di antara tumpukan kaus oblong pudar dan celana jin robek. Yang benar-benar menarik perhatiannya bukanlah warna birunya, melainkan bebek kuning kecil di sudutnya.
+
+"Wah, lucu banget bebeknya! Kayak lagi joget!" seru Mbak Rumi, yang memiliki apresiasi mendalam terhadap segala sesuatu yang imut dan berpotensi membawa hoki. Ia membeli Anduk Sanjaya dengan harga yang sangat murah, mencucinya tiga kali dengan deterjen beraroma melati, dan memberinya peran baru yang gemilang: jimat keberuntungan pra-panggung.
+
+Mbak Rumi adalah penyanyi dangdut yang lebih sering tampil di hajatan pernikahan tingkat RT, sunatan massal, dan peresmian gapura desa daripada di panggung megah ibu kota. Namun, semangatnya tak kalah membara. Sebelum setiap penampilan, tidak peduli seberapa kecil panggungnya (kadang hanya berupa balai bambu reyot), Mbak Rumi akan melakukan ritual khusus. Ia akan memegang Anduk Sanjaya, menatap lekat-lekat pada bebek kuningnya (yang kini ia panggil "Si Bebek Hoki"), dan mengibarkannya tiga kali ke arah penonton sambil membisikkan mantra pribadi yang rumit, campuran antara doa keselamatan, lirik lagu andalannya, dan harapan agar sound system tidak mati di tengah lagu.
+
+Anduk Sanjaya pun memulai tur keliling Jawa bersamanya. Ia menyerap aroma parfum melati yang menyengat, keringat panggung yang berbeda dari keringat frustrasi Pak Tejo (lebih berenergi, lebih berbau harapan), dan sesekali cipratan es teh manis dari penonton yang terlalu bersemangat berjoget. Ia 'mendengarkan' ratusan versi lagu "Goyang Dombret", "Kopi Dangdut", dan lagu ciptaan Mbak Rumi sendiri yang berjudul "Cintaku Kandas di Parit Sawah".
+
+Bebek kuning di sudutnya, yang awalnya hanya kecelakaan produksi, kini menjadi fokus dari takhayul seorang biduanita. Detail kecil yang diperkenalkan secara tidak sengaja di pabrik koala kini memiliki makna baru yang absurd. Apakah Anduk Sanjaya benar-benar membawa keberuntungan? Sulit dikatakan. Penampilan Mbak Rumi memang selalu meriah, meskipun kadang diwarnai insiden kecil seperti mic yang tiba-tiba mati atau salah satu penari latarnya tersandung kabel. Namun, Mbak Rumi sangat mempercayainya. Bagi Anduk Sanjaya, ini adalah fase kehidupan yang penuh warna, musik, dan sedikit aroma bedak tabur murahan. Ia belajar bahwa bahkan objek paling biasa pun bisa diinvestasikan dengan makna luar biasa oleh imajinasi manusia.
+
+## Petualangan Tak Terduga di Lautan Jus Jambu
+
+Perjalanan Anduk Sanjaya bersama Mbak Rumi berakhir tiba-tiba di sebuah pantai terpencil di pesisir selatan Jawa. Bukan karena karir Mbak Rumi meroket atau ia memutuskan pensiun dini, tetapi karena insiden yang melibatkan angin kencang, jemuran darurat di atas perahu nelayan, dan seekor burung camar yang memiliki selera humor yang buruk (atau mungkin hanya tertarik pada warna biru langit).
+
+Saat Mbak Rumi sedang menjemur Anduk Sanjaya setelah dicuci di laut (sebuah praktik yang tidak direkomendasikan oleh para ahli tekstil, tetapi dianggap praktis oleh Mbak Rumi), angin kencang tiba-tiba bertiup. Anduk Sanjaya terlepas dari jepitan jemuran darurat, terbang melayang sejenak seperti layang-layang biru yang kebingungan, sebelum akhirnya mendarat dengan lembut di geladak sebuah perahu kecil yang tampak aneh, yang kebetulan sedang berlayar tak jauh dari pantai.
+
+Perahu itu milik Kakek Wargo, seorang pensiunan penjaga mercusuar yang menghabiskan masa tuanya dengan melakukan eksperimen maritim yang sangat eksentrik. Perahunya, yang ia beri nama "Jambu Perkasa", tidak menggunakan bensin atau solar. Bahan bakarnya adalah hasil fermentasi jus jambu biji merah, sebuah penemuan yang menurut Kakek Wargo akan merevolusi industri perkapalan (meskipun sejauh ini hanya berhasil membuatnya terdampar beberapa kali karena salah perhitungan tingkat fermentasi).
+
+Kakek Wargo, seorang pria kurus dengan janggut putih panjang yang sering tersangkut ritsleting jaketnya, awalnya mengira Anduk Sanjaya adalah sejenis ubur-ubur udara yang langka. Setelah memeriksanya lebih dekat dan menyadari itu hanyalah handuk, ia memutuskan untuk menyimpannya. "Lumayan, bisa buat lap dek atau bendera darurat," gumamnya pada dirinya sendiri, sambil menuangkan sedikit jus jambu fermentasi ke mesin perahunya yang mulai batuk-batuk.
+
+Kata "bendera darurat" ternyata lebih dari sekadar pemikiran sambil lalu. Beberapa hari kemudian, di tengah laut, mesin "Jambu Perkasa" benar-benar mogok. Kali ini bukan karena batuk biasa, tapi benar-benar berhenti, mengeluarkan asap beraroma karamel gosong yang samar-samar manis. Kakek Wargo, setelah mencoba memperbaiki mesin dengan kunci inggris dan beberapa mantra Jawa kuno tanpa hasil, teringat pada penemuan barunya.
+
+Dengan sigap (sejauh orang tua yang sedikit limbung karena uap jus jambu bisa sigap), ia mengikat Anduk Sanjaya ke ujung sebuah dayung panjang dan mulai mengibarkannya tinggi-tinggi. Biru langit handuk itu kontras dengan biru laut yang luas, dan bebek kuning kecil di sudutnya tampak seperti simbol harapan yang absurd di tengah keputusasaan bahan bakar nabati.
+
+Anduk Sanjaya, yang beberapa hari sebelumnya menjadi jimat dangdut, kini bertugas sebagai sinyal SOS maritim bertenaga jus jambu. Ia berkibar ditiup angin laut, menyerap percikan air asin dan aroma fermentasi yang aneh. Ia 'melihat' cakrawala yang tak berujung, ikan terbang yang melintas, dan awan yang berbentuk seperti tapir raksasa. Ini adalah pengalaman yang sangat berbeda dari garasi Pak Tejo atau panggung Mbak Rumi. Lebih luas, lebih asin, dan jauh lebih tidak pasti. Setelah beberapa jam yang terasa seperti keabadian (bagi Kakek Wargo dan mungkin juga bagi Anduk Sanjaya), sebuah kapal nelayan lain melihat kibaran biru langit yang putus asa itu dan datang menolong. Anduk Sanjaya telah menyelesaikan misi daruratnya.
+
+## Sebuah Interludium Tentang Filosofi Kekeringan
+
+Ada momen-momen dalam kehidupan sebuah handuk—atau kehidupan apa pun, jika kita ingin menjadi sedikit filosofis tanpa menggunakan kata-kata yang terlalu berat—ketika ia tidak basah. Momen-momen kekeringan ini sering diabaikan, dianggap sebagai jeda pasif di antara penyerapan. Namun, bagi Anduk Sanjaya, periode kering adalah waktu untuk refleksi serat, semacam meditasi tenun.
+
+Setelah diselamatkan dari petualangan jus jambu, Kakek Wargo mencuci Anduk Sanjaya dengan air tawar (sebuah kemewahan langka di perahunya) dan menjemurnya di tiang utama "Jambu Perkasa" saat kapal itu ditarik kembali ke pelabuhan. Di bawah terik matahari, air garam dan sisa-sisa aroma fermentasi menguap perlahan. Serat-serat Anduk Sanjaya meregang, melepaskan kelembapan yang telah menjadi bagian dari identitasnya.
+
+Dalam kekeringan inilah sebuah handuk benar-benar menjadi dirinya sendiri. Tidak dibebani oleh cairan eksternal, ia kembali ke bentuk aslinya, ke tekstur dasarnya. Bagi Anduk Sanjaya, ini adalah kesempatan untuk 'mengingat' kembali masa-masa di pabrik koala, kelembutan awalnya sebelum dunia (dan saus kacang) mulai meninggalkan bekasnya.
+
+Namun, kekeringan juga membawa kesadaran akan perubahan. Serat-seratnya tidak lagi sepadat dulu. Ada beberapa helai benang yang mulai menipis di bagian tengah, saksi bisu dari gesekan berulang kali di dahi Pak Tejo. Warna biru langitnya sedikit lebih pudar di beberapa area, terutama setelah dicuci di laut oleh Mbak Rumi. Dan bebek kuningnya, oh, bebek kuningnya, kini memiliki ekspresi yang tampak lebih bijaksana, atau mungkin hanya lebih lelah, dengan satu matanya yang sedikit terhapus oleh pemutih Bu Tejo.
+
+Filosofi kekeringan, jika Anduk Sanjaya bisa mengartikulasikannya, mungkin akan berbunyi seperti ini: "Keadaan basah adalah sementara, keadaan kering adalah kembali ke diri sendiri, tetapi setiap siklus basah-kering meninggalkan jejaknya. Dan bebek adalah makhluk yang tangguh." Tentu saja, ini hanyalah spekulasi narator. Mungkin yang dipikirkan Anduk Sanjaya saat kering hanyalah, "Ah, akhirnya tidak lengket." Siapa yang tahu pasti isi pikiran selembar handuk?
+
+## Senja Kala di Ambang Pintu Kamar Mandi
+
+Kehidupan bersama Kakek Wargo ternyata relatif tenang setelah insiden jus jambu. Kakek Wargo, mungkin sedikit trauma dengan kegagalan bahan bakar alternatifnya, lebih banyak menghabiskan waktu di darat, memperbaiki jala ikan dan menceritakan kisah-kisah laut yang semakin dibumbui setiap kali diceritakan ulang. Anduk Sanjaya digunakan sesekali untuk mengelap peralatan atau sebagai alas duduk saat Kakek Wargo merenung di dermaga.
+
+Namun, seperti halnya semua hal, masa ini pun berakhir. Kakek Wargo akhirnya memutuskan untuk pindah ke rumah jompo di pegunungan ("Udara laut bagus untuk paru-paru, tapi buruk untuk persendian tua," katanya). Saat berkemas, ia menatap Anduk Sanjaya yang terlipat rapi di sudut gubuknya. Warnanya sudah agak kusam, beberapa jahitannya mulai lepas, dan bebek kuningnya tampak seperti baru saja selamat dari pertarungan sengit dengan sikat cuci.
+
+"Sudah waktunya kau pensiun juga, kawan biru," gumam Kakek Wargo. Ia tidak membuangnya. Sebaliknya, ia memberikannya kepada pemilik losmen murah tempat ia kadang menginap saat urusan di kota. "Ini handuk bagus, kuat. Mungkin bisa buat keset kamar mandi atau lap apa saja," katanya kepada Pak Salim, pemilik losmen yang selalu tampak kekurangan segala jenis kain.
+
+Dan begitulah Anduk Sanjaya memasuki fase senja kalanya: sebagai keset di depan pintu kamar mandi nomor 7 di Losmen Melati Asri (yang ironisnya tidak ada melatinya sama sekali dan jauh dari kesan asri).
+
+Ini adalah pekerjaan yang kurang glamor dibandingkan menjadi jimat dangdut atau bendera darurat. Tugas utamanya sekarang adalah menyerap air kotor dari kaki para tamu losmen yang beragam: mulai dari salesman sabun colek keliling, rombongan tur ziarah yang kelelahan, hingga mahasiswa yang kabur dari rumah karena nilai ujiannya jelek.
+
+Setiap hari, puluhan pasang kaki melangkah di atasnya, meninggalkan jejak air, lumpur, dan kadang-kadang hal-hal lain yang lebih baik tidak diidentifikasi. Biru langitnya semakin meredup, tertutup lapisan kotoran yang samar. Bebek kuningnya hampir tak terlihat lagi, tersembunyi di bawah jejak sandal jepit berbagai ukuran.
+
+Namun, bahkan dalam perannya yang paling rendah ini, Anduk Sanjaya tetap menjalankan tugasnya dengan daya serap yang masih tersisa. Ia menjadi saksi bisu percakapan samar dari dalam kamar mandi, keluh kesah para tamu, dan sesekali lagu sumbang yang dinyanyikan saat mandi. Ia belajar tentang berbagai jenis sabun mandi murah dan aroma sampo sachet. Ia merasakan dinginnya lantai keramik di malam hari dan hangatnya sinar matahari pagi yang menyelinap melalui celah pintu.
+
+Ini mungkin tampak seperti akhir yang menyedihkan bagi handuk dengan sejarah yang begitu berwarna. Dari pabrik koala, ke garasi penemu, ke panggung dangdut, ke lautan jus jambu, hingga akhirnya terinjak-injak di depan kamar mandi losmen. Namun, mungkin ini hanyalah babak lain dalam sebuah riwayat panjang yang belum benar-benar berakhir.
+
+## Warisan dan Museum Benda Tak Penting
+
+Bertahun-tahun berlalu. Losmen Melati Asri akhirnya digusur untuk pembangunan pusat perbelanjaan modern dengan eskalator yang bisa bicara (meskipun kosakatanya terbatas pada "Hati-hati melangkah" dan "Selamat datang"). Barang-barang lama losmen, termasuk keset-keset kamar mandi, dibuang begitu saja.
+
+Anduk Sanjaya, kini compang-camping, kotor, dan hampir tak berbentuk, teronggok di tumpukan sampah, menunggu nasib akhir sebagai penghuni tempat pembuangan akhir. Bebek kuningnya sudah benar-benar lenyap, menyerah pada gesekan ribuan langkah kaki.
+
+Namun, seperti yang sering terjadi dalam kisah-kisah absurd, takdir sekali lagi melakukan intervensi. Seorang kurator seni eksentrik bernama Ibu Larasati, yang memiliki spesialisasi dalam "Arkeologi Kehidupan Sehari-hari yang Terlupakan", kebetulan sedang melakukan riset lapangan di lokasi penggusuran (ia mencari pola ubin lantai kamar mandi era 70-an yang menurutnya memiliki "nilai estetika proletar yang mendalam").
+
+Matanya yang terlatih menangkap seonggok kain biru pudar di antara puing-puing. Ia memungutnya dengan hati-hati menggunakan penjepit khusus. Meskipun kondisinya mengenaskan, ada sesuatu pada teksturnya, pada keausannya yang merata namun bertahan, yang menarik perhatiannya. Setelah melakukan analisis serat mikroskopis (dan mungkin sedikit konsultasi dengan cenayang tekstil), ia menyatakan bahwa ini bukan sembarang lap kotor.
+
+"Ini adalah artefak!" seru Ibu Larasati kepada asistennya yang tampak bosan. "Lihat pudar warnanya! Ini menceritakan kisah tentang matahari, deterjen murah, dan mungkin keputusasaan ringan! Dan lihat bekas lipatan ini, konsisten dengan penggunaan jangka panjang sebagai... mungkin... penyeka dahi seorang pemikir besar yang frustrasi!"
+
+Meskipun identifikasinya tidak sepenuhnya akurat (ia sama sekali tidak mendeteksi jejak saus kacang atau jus jambu fermentasi), Ibu Larasati memutuskan bahwa Anduk Sanjaya layak mendapat tempat di museumnya yang unik: Museum Benda-Benda Biasa Dengan Kisah Luar Biasa (Yang Mungkin Kami Karang Sendiri).
+
+Dan begitulah, Anduk Sanjaya, atau apa yang tersisa darinya, kini dipajang dalam sebuah kotak kaca berpendingin udara, di antara sebuah sendok garpu yang pernah digunakan oleh seorang akuntan yang diam-diam bercita-cita menjadi bajak laut, dan sebuah tutup botol limun yang ditemukan di lokasi pendaratan UFO (menurut seorang saksi mata yang juga mengaku bisa berbicara dengan tupai).
+
+Plakat di bawahnya bertuliskan: "Handuk Biru Anonim, ca. Akhir Abad ke-20. Diduga milik seorang visioner tak dikenal. Simbol ketahanan dalam menghadapi kelembapan kehidupan sehari-hari."
+
+Tidak ada yang tahu tentang Pak Tejo, Mbak Rumi, atau Kakek Wargo. Tidak ada yang tahu tentang pabrik koala atau bebek kuning yang hilang. Tapi di sana, di bawah sorotan lampu museum yang lembut, Anduk Sanjaya akhirnya mencapai semacam keabadian. Sebuah akhir yang kering, tenang, dan sangat, sangat keliru. Tapi mungkin, setelah semua petualangan basah itu, itulah jenis istirahat yang paling dibutuhkannya. Riwayatnya, meskipun sebagian besar tidak diketahui, tetap terpatri dalam setiap seratnya yang lelah.
+
+---
+
+**Illustration:** "A very worn-out, faded light blue towel with a barely visible, smudged yellow rubber duck motif in one corner, displayed inside a brightly lit glass museum case. Next to it is a small, serious-looking plaque. The museum setting looks slightly bizarre and cluttered with other ordinary objects presented as important artifacts. Style: whimsical, slightly absurd, detailed."

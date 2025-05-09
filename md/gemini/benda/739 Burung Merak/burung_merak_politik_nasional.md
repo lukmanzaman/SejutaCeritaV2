@@ -1,0 +1,86 @@
+# Insiden Ekor Warna-Warni di Kotaraya Gemuruh
+
+Seekor burung merak, makhluk yang biasanya diasosiasikan dengan keindahan yang tenang dan mungkin sedikit kesombongan ornitologis, jarang sekali menjadi pusat perhatian dalam kancah politik nasional. Namun, di Republik Kesatuan Nusantara Ganjil (sering disingkat RKNG, atau lebih sering lagi hanya "Republik Situ"), hal-hal jarang sekali berjalan sesuai ekspektasi universal. Dan Pangeran Saphire Jingga VII, seekor merak jantan dengan bulu ekor yang spektrum warnanya konon melampaui standar Pantone paling mutakhir sekalipun, mendapati dirinya, tanpa sengaja dan tanpa peduli sedikit pun, terjerat dalam pusaran pemilihan umum yang paling aneh dalam sejarah republik tersebut.
+
+## Kemunculan Tak Terduga di Podium Salah
+
+Semuanya dimulai pada suatu sore yang lembap dan penuh harap di Lapangan Megah Merdeka, Kotaraya Gemuruh. Calon Presiden nomor urut tiga, Bapak Drs. H. Bambang Soetjipto Wibawa (atau lebih dikenal sebagai "Pak Wibawa", karena namanya terlalu panjang untuk spanduk yang efisien), sedang menyampaikan pidato berapi-api tentang pentingnya infrastruktur kerupuk udang yang merata di seluruh kepulauan. Audiens, campuran antara pendukung setia, orang yang kebetulan lewat dan tertarik oleh janji kopi gratis, serta beberapa agen intelijen yang menyamar sebagai penjual balon, mendengarkan dengan tingkat perhatian yang bervariasi.
+
+Tepat ketika Pak Wibawa mencapai klimaks argumennya tentang "fondasi renyah bagi bangsa yang kokoh", sesosok makhluk megah muncul dari balik barisan tanaman hias di belakang panggung. Itu adalah Pangeran Saphire Jingga VII. Ia melangkah dengan anggun, ekornya yang luar biasa masih terlipat rapi, seolah sedang mencari tempat yang lebih nyaman untuk merenungkan makna kehidupan atau, kemungkinan besar, mencari serangga yang menarik.
+
+Keheningan menyelimuti lapangan. Pak Wibawa berhenti di tengah kalimat, mulutnya sedikit terbuka, ekspresinya campuran antara kebingungan dan kekhawatiran kalau-kalau ini adalah bagian dari strategi kampanye lawan yang sangat aneh. Pangeran Saphire Jingga VII, tampaknya tak terpengaruh oleh ribuan pasang mata yang kini tertuju padanya, berjalan santai ke tengah panggung, berhenti tepat di sebelah mikrofon Pak Wibawa, lalu, dengan gerakan teatrikal yang tak tertandingi, membuka ekornya.
+
+Ledakan warna yang tiba-tiba memenuhi panggung itu begitu spektakuler sehingga beberapa penonton di barisan depan secara refleks bertepuk tangan. Ekor Pangeran Saphire Jingga VII berkilauan di bawah sinar matahari sore, menampilkan ratusan "mata" berwarna biru kehijauan, emas, dan ungu yang seolah menatap balik ke kerumunan dengan kebijaksanaan purba (atau mungkin hanya optik bulu biasa, para ilmuwan masih memperdebatkannya). Merak itu kemudian memiringkan kepalanya, mengeluarkan suara melengking khas merak, yang kebetulan bertepatan dengan jeda dramatis dalam pidato Pak Wibawa.
+
+Kerumunan menjadi liar. Bukan karena janji kerupuk udang, tapi karena kemunculan tak terduga sang merak. Ponsel terangkat, blitz kamera menyala. Pak Wibawa, menyadari situasi yang tak terduga ini, mencoba mengambil kembali kendali. "Saudara-saudara," ia memulai, suaranya sedikit bergetar, "Ini... ini adalah pertanda! Pertanda bahwa alam semesta... mendukung visi kita untuk... kemakmuran!"
+
+Interpretasi ini, meskipun dibuat secara spontan dan mungkin didorong oleh kepanikan, diterima dengan antusias oleh kerumunan. Dalam beberapa jam, tagar #MerakWibawa menjadi trending topic nasional. Berita malam dipenuhi dengan analisis mendalam tentang makna kemunculan merak, dengan para pakar politik dadakan berspekulasi tentang warna bulu mana yang mewakili partai mana, dan apakah lengkingan merak itu berarti dukungan atau peringatan. Pangeran Saphire Jingga VII, sementara itu, telah dengan tenang meninggalkan panggung dan ditemukan sedang asyik mematuk-matuk sesuatu yang mencurigakan di dekat tempat sampah VIP.
+
+## Pak Ujang dan Misteri Biskuit Jahe
+
+Asal-usul Pangeran Saphire Jingga VII sebenarnya tidak terlalu misterius, setidaknya bagi satu orang: Pak Ujang, penjaga kebun raya kota yang terletak tidak jauh dari Lapangan Megah Merdeka. Pak Ujang adalah seorang pria paruh baya dengan wajah yang dipenuhi kerutan bijaksana dan kebiasaan berbicara hanya jika benar-benar diperlukan, yang berarti ia seringkali sangat pendiam. Ia telah merawat Pangeran Saphire Jingga VII (yang ia panggil "Si Euis", karena ia merasa nama pangeran terlalu merepotkan) sejak merak itu masih berupa telur yang entah bagaimana tertinggal di dekat kandang anoa.
+
+Menurut Pak Ujang, yang berhasil diwawancarai oleh seorang jurnalis gigih setelah pengejaran selama tiga hari yang melibatkan penyamaran sebagai pupuk kompos, Si Euis memiliki satu kelemahan: biskuit jahe merek "Cap Djago Toelen". Bukan sembarang biskuit jahe, harus merek itu. Sesuatu tentang kombinasi rasa manis, pedas, dan teksturnya yang renyah tampaknya sangat menarik bagi selera unggas sang pangeran.
+
+"Dia bisa mencium bau biskuit itu dari jarak seratus meter," kata Pak Ujang singkat, sebelum kembali menyiangi petak bunga marigold dengan konsentrasi penuh. "Kemarin sore, ada anak kecil menjatuhkan sebungkus Cap Djago Toelen dekat pagar belakang. Si Euis pasti menciumnya dan... ya, begitulah."
+
+Penjelasan sederhana dan logis ini, tentu saja, sama sekali diabaikan oleh publik dan media. Kisah tentang biskuit jahe dianggap sebagai upaya pengalihan isu oleh pihak lawan, atau paling banter, detail kecil yang tidak relevan dibandingkan dengan "pesan kosmik" yang disampaikan oleh kemunculan merak tersebut. Pak Ujang hanya bisa menghela napas dan memastikan pasokan biskuit jahe Cap Djago Toelen miliknya aman di dalam kaleng bekas susu kental manis. Dia punya firasat buruk tentang semua ini, firasat yang biasanya muncul tepat sebelum hujan deras atau ketika Si Euis berhasil mencuri kunci gudang peralatan. Sebuah detail kecil tentang biskuit ini, sepele namun nyata, melayang di udara tipis politik yang semakin aneh, menunggu saatnya untuk mendarat.
+
+## Eskalasi Merak-Sentris
+
+Fenomena #MerakWibawa berkembang pesat di luar kendali siapa pun, terutama Pak Wibawa sendiri. Tim kampanyenya dengan panik mencoba memanfaatkan momentum tersebut. Mereka merilis poster baru yang menampilkan siluet merak di belakang foto Pak Wibawa yang tersenyum canggung. Jingle kampanye diubah untuk menyertakan suara lengkingan merak (yang ternyata sangat sulit diselaraskan dengan nada dangdut koplo). Bahkan ada usulan untuk mengadopsi merak sebagai maskot resmi kampanye, sebuah ide yang segera dibatalkan ketika para ahli hukum mengingatkan bahwa menggunakan hewan liar untuk tujuan politik mungkin melanggar beberapa undang-undang perlindungan satwa dan, yang lebih penting, sangat sulit untuk membuat merak menandatangani formulir persetujuan.
+
+Sementara itu, Ibu Ratna Cendekia, calon presiden nomor urut dua dan seorang mantan profesor fisika kuantum yang terkenal dengan pendekatan rasionalnya, merasa frustrasi luar biasa. "Ini absurd!" keluhnya dalam sebuah konferensi pers yang dihadiri oleh wartawan yang tampak lebih tertarik pada kemungkinan kemunculan merak lainnya. "Kita sedang membahas masa depan bangsa, program ekonomi, kebijakan luar negeri! Dan fokus semua orang tertuju pada seekor unggas dengan masalah manajemen bulu!"
+
+Upaya Ibu Ratna untuk membawa kembali diskursus ke ranah logika menemui jalan buntu. Setiap kali ia mencoba menjelaskan kompleksitas kebijakan fiskal, moderator debat akan bertanya bagaimana kebijakannya akan mempengaruhi populasi merak liar. Ketika ia mempresentasikan data tentang perubahan iklim, seorang penanya dari audiens bertanya apakah pemanasan global akan membuat warna bulu merak menjadi lebih cerah atau lebih pudar. Kampanyenya mulai mengeluarkan pamflet berjudul "Fakta vs. Bulu: Mengapa Merak Tidak Bisa Menentukan PDB". Pamflet itu tidak laku.
+
+Pangeran Saphire Jingga VII sendiri, sang bintang utama, tampak sama sekali tidak menyadari perannya dalam drama nasional ini. Ia menghabiskan hari-harinya berkeliaran di sekitar Kebun Raya Kota, sesekali meloloskan diri untuk menjelajahi area sekitar jika ada aroma biskuit jahe Cap Djago Toelen yang cukup menggoda tercium angin. Ia menjadi atraksi turis dadakan. Orang-orang berbondong-bondong ke kebun raya, bukan untuk melihat koleksi anggrek langka atau pohon beringin berusia ratusan tahun, tetapi dengan harapan bisa melihat sekilas sang "Merak Politik". Mereka membawa persembahan berupa kacang, biji-bijian, dan, yang paling populer, biskuit jahe berbagai merek (yang kebanyakan diabaikan oleh Si Euis dengan penghinaan yang jelas).
+
+## Strategi Bulu dan Kontra-Strategi Ilmiah
+
+Menyadari bahwa popularitas merak tidak menunjukkan tanda-tanda mereda, tim kampanye Pak Wibawa memutuskan untuk melipatgandakan strategi merak mereka. Mereka menyewa seorang "pembaca aura bulu merak" bernama Ki Jatmiko Linuwih, seorang pria dengan kacamata hitam bahkan di dalam ruangan dan klaim bisa berkomunikasi dengan unggas melalui telepati getaran warna. Ki Jatmiko mulai mengeluarkan pernyataan pers harian yang menafsirkan setiap gerakan, kedipan mata, dan terutama tampilan ekor Pangeran Saphire Jingga VII.
+
+"Hari ini," Ki Jatmiko akan berkata dengan nada serius kepada kerumunan wartawan yang berkumpul di luar gerbang kebun raya, "Pangeran Saphire Jingga VII mengembangkan ekornya menghadap ke arah barat daya selama 7,3 detik. Ini jelas merupakan indikasi kuat bahwa kebijakan ekonomi Pak Wibawa, terutama yang berkaitan dengan pajak impor rotan sintetis, berada di jalur yang benar." Pernyataan-pernyataan ini, meskipun tidak memiliki dasar apa pun selain imajinasi Ki Jatmiko yang subur, dikutip secara luas dan dianalisis di acara-acara bincang-bincang politik.
+
+Di sisi lain, Ibu Ratna Cendekia mencoba serangan balasan berbasis sains. Ia mengundang Dr. Arifin Nugraha, seorang ornitolog terkemuka dengan spesialisasi perilaku *Pavo muticus*, untuk tampil dalam sebuah acara debat. Dr. Arifin dengan sabar menjelaskan bahwa merak mengembangkan ekornya sebagai bagian dari ritual kawin atau untuk menunjukkan dominasi teritorial, dan bahwa arah hadapnya kemungkinan besar ditentukan oleh posisi matahari, arah angin, atau keberadaan betina yang menarik (atau bahkan jantan saingan), bukan oleh kebijakan pajak rotan sintetis.
+
+"Jadi, Anda mengatakan bahwa kemunculan merak di panggung Pak Wibawa tidak memiliki makna politik sama sekali?" tanya moderator, tampak kecewa.
+
+"Secara ilmiah," jawab Dr. Arifin, menyesuaikan kacamatanya, "Kemungkinan besar merak itu hanya tersesat atau tertarik oleh sesuatu yang berkilauan. Atau mungkin," tambahnya, setelah berpikir sejenak, "Ia mencium bau sesuatu yang enak."
+
+Penjelasan rasional Dr. Arifin diterima dengan sopan tetapi tidak mengubah apa pun. Publik tampaknya lebih menyukai narasi yang lebih ajaib dan penuh warna. Popularitas Pak Wibawa terus menanjak, didorong oleh apa yang sekarang disebut sebagai "Efek Ekor Merak".
+
+## Hari Pemilihan dan Kudeta Biskuit
+
+Hari pemilihan tiba dengan suasana yang aneh. Tempat pemungutan suara (TPS) di seluruh negeri melaporkan jumlah pemilih yang tinggi, tetapi juga banyak insiden aneh. Beberapa pemilih datang mengenakan topeng merak. Yang lain mencoba memasukkan bulu merak ke dalam kotak suara sebagai bentuk dukungan "simbolis". Di TPS dekat Kebun Raya Kota, suasana sangat tegang. Semua orang bertanya-tanya: apakah Pangeran Saphire Jingga VII akan muncul? Akankah ia memberikan "restu terakhir"?
+
+Pak Wibawa menghabiskan pagi itu dengan cemas mondar-mandir di markas kampanyenya, sesekali melirik ke arah telepon, seolah mengharapkan panggilan dari Ki Jatmiko Linuwih dengan pembaruan telepatis dari sang merak. Ibu Ratna Cendekia, sebaliknya, memberikan suara dengan tenang, menjawab pertanyaan wartawan tentang merak dengan senyum tipis dan komentar tentang pentingnya proses demokrasi yang rasional.
+
+Sementara itu, di Kebun Raya Kota, Pak Ujang sedang menikmati istirahat siangnya. Ia duduk di bangku favoritnya di bawah pohon ketapang, membuka kaleng susu kental manis bekasnya, dan mengeluarkan sebungkus biskuit jahe Cap Djago Toelen. Ia baru saja akan menggigit biskuit pertamanya ketika ia merasakan kehadiran seseorang. Atau lebih tepatnya, kehadiran *sesuatu*.
+
+Pangeran Saphire Jingga VII berdiri beberapa meter darinya, matanya tertuju pada biskuit di tangan Pak Ujang dengan intensitas yang biasanya hanya diperuntukkan bagi ular kecil yang lezat atau betina yang sangat menarik. Merak itu mulai berjalan perlahan ke arah Pak Ujang, mengeluarkan suara "kluk-kluk" rendah di tenggorokannya.
+
+Pak Ujang menghela napas. "Kau lagi, Euis," gumamnya. Ia tahu persis apa yang diinginkan merak itu.
+
+Tepat pada saat itu, sebuah mobil van berita berhenti mendadak di jalan di luar gerbang kebun raya. Seorang reporter, dengan mikrofon di tangan dan juru kamera di belakangnya, melompat keluar. Mereka tampaknya sedang melakukan liputan langsung tentang "suasana hari pemilihan di sekitar habitat Merak Politik".
+
+Dan mereka melihatnya. Mereka melihat Pangeran Saphire Jingga VII, ikon politik nasional, mendekati seorang pria tua yang memegang sebungkus biskuit. Dengan keanggunan yang mengejutkan, merak itu merebut seluruh bungkus biskuit dari tangan Pak Ujang yang terkejut dan mulai mematuk isinya dengan rakus.
+
+Reporter itu, melihat peluang emas, segera mengarahkan mikrofonnya. "Pemirsa!" serunya dengan napas terengah-engah. "Sebuah pemandangan luar biasa terjadi di sini! Pangeran Saphire Jingga VII baru saja... menerima persembahan! Persembahan biskuit jahe Cap Djago Toelen! Merek ini... merek ini secara kebetulan adalah produk lokal dari daerah asal Calon Presiden nomor urut..." Ia berhenti, matanya membelalak saat juru kamera membisikkan sesuatu di telinganya. "...Nomor urut satu! Bapak Agus Santoso!"
+
+Bapak Agus Santoso adalah kandidat ketiga, seorang pensiunan guru yang kampanyenya berjalan datar dan hampir tidak diperhatikan, sebagian besar karena ia menolak terlibat dalam hiruk-pikuk merak dan terus berbicara tentang reformasi kurikulum pendidikan. Kebetulan, kampung halamannya memang merupakan pusat produksi biskuit jahe Cap Djago Toelen.
+
+Berita tentang "Endorsement Biskuit Jahe" menyebar seperti api liar melalui media sosial dan siaran berita kilat. Interpretasi instan adalah bahwa Pangeran Saphire Jingga VII, dalam kebijaksanaannya yang tak terduga, telah memberikan dukungannya kepada kandidat yang paling rendah hati dan mungkin paling kompeten, melalui pilihan kulinernya yang spesifik. Ki Jatmiko Linuwih mencoba membantah, mengklaim bahwa merak itu sebenarnya sedang melakukan "ritual pemurnian energi negatif dari produk kompetitor", tetapi tidak ada yang mendengarkan. "Fakta" biskuit itu terlalu kuat, terlalu aneh, terlalu *pas* untuk diabaikan.
+
+## Hasil yang Renyah dan Masa Depan Berbulu
+
+Hasil pemilihan umum Republik Kesatuan Nusantara Ganjil tahun itu tercatat dalam sejarah sebagai salah satu yang paling membingungkan. Bapak Agus Santoso, sang kuda hitam, memenangkan pemilihan dengan selisih tipis. Para analis politik menggaruk-garuk kepala, mencoba menjelaskan lonjakan suara di menit-menit terakhir yang tampaknya dipicu oleh insiden biskuit jahe.
+
+Pak Wibawa menerima kekalahannya dengan getir, menyalahkan "kampanye hitam berbasis penganan ringan". Ibu Ratna Cendekia hanya tersenyum samar dan mengumumkan rencananya untuk menulis makalah tentang "Pengaruh Faktor Ornitologis Tak Terduga dalam Proses Elektoral Demokrasi Berkembang".
+
+Presiden terpilih Agus Santoso, dalam pidato kemenangannya, berterima kasih kepada para pemilih, timnya, dan, setelah jeda yang canggung, "kontribusi tak terduga dari keanekaragaman hayati bangsa kita". Salah satu tindakan pertamanya sebagai presiden adalah menandatangani dekrit yang menyatakan biskuit jahe Cap Djago Toelen sebagai "Camilan Strategis Nasional".
+
+Dan Pangeran Saphire Jingga VII? Ia kembali ke rutinitasnya di Kebun Raya Kota, sama sekali tidak menyadari bahwa preferensinya terhadap biskuit tertentu telah mengubah arah sejarah politik sebuah negara. Ia terus mengembangkan ekornya yang indah, mematuk serangga, dan sesekali meloloskan diri untuk mencari petualangan kuliner. Pak Ujang memastikan pasokan Cap Djago Toelennya selalu aman, sekarang disimpan dalam brankas kecil yang ia beli dari toko barang bekas. Kadang-kadang, ketika tidak ada orang lain di sekitar, ia akan berbagi sebiskuit dengan Si Euis, menggelengkan kepalanya pada keanehan dunia yang tampaknya semakin menyukai bulu daripada substansi. Tapi setidaknya, biskuitnya enak.
+
+---
+**Illustration:** "A majestic peacock (Pangeran Saphire Jingga VII) with incredibly vibrant, almost psychedelic tail feathers, stands proudly on a political debate stage next to a flustered politician in a suit (Pak Wibawa). The peacock is screeching into the microphone while the politician looks on in confused horror. The background shows a large, bewildered crowd and campaign banners with nonsensical slogans like 'Kerupuk for the Future!' Style: humorous, slightly surreal, detailed feathers."

@@ -1,0 +1,108 @@
+# Misteri Tapal Kuda Yang Hilang Di Zona Intertidal
+
+## Sang Centaur Pantai dan Obsesinya yang Lembab
+
+Horatius Dengklek bukanlah centaur biasa. Sebagian besar kerabat jauhnya, jika mereka memang ada dan tidak hanya sekadar mitos yang dibesar-besarkan oleh pembuat kartu pos yang kurang kerjaan, lebih suka padang rumput yang luas, hutan teduh, atau, dalam kasus sepupunya yang agak nyentrik dari cabang keluarga urban, tempat parkir bertingkat dengan akses lift yang memadai. Horatius, sebaliknya, memilih tinggal di Pantai Karang Berbisik, sebuah bentangan pasir yang terkenal bukan karena keindahannya yang memukau (pasirnya cenderung berwarna abu-abu kusam dan mengingatkan pada debu di loteng yang terlupakan), melainkan karena fenomena pasang surutnya yang spektakuler dan, belakangan ini, semakin tidak bisa diandalkan.
+
+Tubuh kudanya, jenis *pony* Shetland yang keras kepala dengan bulu cokelat kusam yang selalu tampak sedikit lembab, terlihat kontras dengan bagian atas manusianya yang kurus, dengan rambut acak-acakan berwarna jerami dan ekspresi wajah yang permanen tampak seperti baru saja kehilangan kunci rumahnya tepat sebelum badai besar datang. Horatius menghabiskan sebagian besar harinya mondar-mandir di zona intertidal – area basah nan licin yang ditinggalkan laut saat ia memutuskan untuk mundur sejenak, seolah-olah sedang merajuk atau pergi mencari camilan.
+
+Obsesinya bukanlah studi ilmiah tentang ritme oseanik atau koleksi biota laut yang unik. Tidak, obsesi Horatius jauh lebih pribadi, lebih mendesak, dan, sejujurnya, jauh lebih membingungkan bagi siapa saja yang cukup malang untuk terlibat dalam percakapan dengannya lebih dari tiga menit. Ia mencari sesuatu. Sesuatu yang hilang. Sesuatu yang, menurut keyakinannya yang tak tergoyahkan, hanya bisa ditemukan saat air laut berada pada titik terendahnya.
+
+"Tapal kuda keberuntunganku," gumamnya pada seekor kepiting yang sedang sibuk menyeret sepotong rumput laut yang tampak mencurigakan. "Bukan sembarang tapal kuda, lho. Yang kiri depan. Ditempa khusus. Dengan ukiran kecil berbentuk… yah, itu rahasia." Kepiting itu, tidak menunjukkan minat sedikit pun pada metalurgi tapal kuda atau rahasia ukiran kecil, melanjutkan perjalanannya dengan martabat seekor krustasea yang memiliki urusan lebih penting.
+
+Setiap kali air surut memperlihatkan hamparan pasir basah, karang licin, dan genangan air yang berkilauan misterius, Horatius akan memulai patrolinya. Empat kakinya yang kokoh akan berderap di atas pasir, kadang-kadang tergelincir di atas lumut licin dengan gaya yang kurang anggun, sementara bagian atas tubuhnya membungkuk, matanya memindai setiap jengkal tanah dengan intensitas seorang ahli permata yang mencari berlian di tumpukan kerikil. Penduduk lokal Pantai Karang Berbisik – yang jumlahnya tidak banyak dan umumnya lebih peduli pada harga ikan terbaru atau gosip tentang siapa yang mengecat perahunya dengan warna yang terlalu mencolok – sebagian besar mengabaikannya. Mereka menganggapnya sebagai bagian dari pemandangan, seperti batu karang berbentuk aneh yang mirip wajah politisi yang sedang tidur, atau bau samar ikan asin yang selalu menggantung di udara.
+
+## Birokrasi Basah dan Formulir F-34B
+
+Satu-satunya orang yang secara teratur berinteraksi dengan Horatius, biasanya dengan tingkat frustrasi yang nyaris tak tertahankan, adalah Pak Basir Borang. Pak Basir adalah Penjaga Pantai Resmi (setidaknya itulah yang tertera di lencana kusam di seragam khaki-nya yang sedikit terlalu ketat), meskipun satu-satunya 'pantai' yang dia 'jaga' adalah bentangan Karang Berbisik yang relatif sepi ini. Tugasnya, sejauh yang bisa dipahami siapa pun, sebagian besar melibatkan memastikan tidak ada yang membangun istana pasir terlalu tinggi tanpa izin perencanaan yang sesuai (Formulir IP-7G), mencegah pencurian kerang secara ilegal (lihat Peraturan Daerah No. 113 ayat 4b), dan, yang paling sering, mencoba memahami apa sebenarnya yang dilakukan centaur aneh itu setiap hari.
+
+"Selamat pagi, Tuan Dengklek," sapa Pak Basir suatu pagi yang cerah namun lembab, sambil memegang sebuah papan klip yang penuh dengan kertas-kertas yang tampak mengancam. Nada suaranya memiliki efisiensi birokratis yang dipaksakan, seperti mesin fotokopi yang mencoba membacakan puisi. "Saya perhatikan Anda kembali melakukan… eh… inspeksi zona intertidal pribadi Anda."
+
+Horatius mendongak dari posisinya yang membungkuk di atas genangan air. "Bukan inspeksi, Pak Basir. Pencarian!" serunya, sedikit terengah-engah. "Tapal kuda saya! Yang kiri depan! Hilang saat pasang purnama dua bulan lalu. Pasti tersangkut di suatu tempat di sini."
+
+Pak Basir menghela napas panjang, suara yang mirip dengan udara keluar dari ban sepeda yang bocor perlahan. "Tuan Dengklek, kita sudah membahas ini. Berdasarkan Regulasi Barang Hilang dan Ditemukan di Area Pantai Publik, pasal 7, sub-bagian C, ayat 2a, barang pribadi yang hilang lebih dari empat puluh delapan jam dianggap… yah, hilang secara permanen. Kecuali jika Anda telah mengisi Formulir Kehilangan Barang Berharga F-34B dalam waktu dua puluh empat jam setelah kejadian, yang mana, sejauh catatan saya menunjukkan, belum Anda lakukan."
+
+"Tapi ini bukan barang berharga biasa, Pak Basir!" protes Horatius. "Ini tapal kuda *keberuntungan*! Keberuntungan saya ikut hilang bersamanya! Anda tahu betapa sulitnya menemukan tempat parkir yang layak untuk centaur akhir-akhir ini?"
+
+Pak Basir mengabaikan pertanyaan retoris itu. "Apakah tapal kuda tersebut memiliki nomor seri yang terdaftar di Departemen Logam Berharga dan Aksesori Kuda?"
+
+"Tentu saja tidak! Siapa yang mendaftarkan nomor seri tapal kuda?"
+
+"Kalau begitu, saya khawatir secara prosedural, tapal kuda tersebut tidak ada," kata Pak Basir dengan nada final, seolah-olah ketiadaan formulir secara ajaib bisa melenyapkan objek fisik dari alam semesta. "Sekarang, jika Anda tidak keberatan, saya harus melakukan patroli rutin untuk memastikan tidak ada pelanggaran batas ketinggian rumput laut yang diizinkan." Ia berbalik, papan klipnya terangkat seperti perisai melawan absurditas dunia.
+
+Horatius hanya bisa menggelengkan kepalanya, kombinasi antara frustrasi dan kebingungan. Birokrasi, pikirnya, adalah salah satu misteri terbesar alam semesta, bahkan lebih membingungkan daripada mengapa camar laut selalu tampak tahu persis kapan Anda baru saja membuka bekal makan siang Anda.
+
+## Munculnya Tuas Misterius dan Teori Gemitir
+
+Hari-hari berlalu menjadi minggu-minggu. Pasang surut datang dan pergi dengan keteraturan yang membosankan, kadang-kadang sedikit lebih tinggi atau lebih rendah dari biasanya, tapi tidak ada yang luar biasa. Horatius terus mencari, harapannya mulai menipis seperti kesabaran Pak Basir. Tapal kuda keberuntungannya tetap menjadi misteri, keberadaannya sama sulit dipahaminya seperti instruksi perakitan furnitur murah.
+
+Lalu, suatu sore saat air surut luar biasa rendah – lebih rendah dari yang pernah diingat siapa pun, memperlihatkan bagian dasar laut yang biasanya tersembunyi di bawah beberapa meter air asin – sesuatu yang berbeda terjadi. Horatius, saat sedang mengais-ngais di antara sekumpulan karang bergerigi yang tampak seperti gigi ompong raksasa laut, merasakan kakinya menyentuh sesuatu yang keras dan aneh. Bukan batu. Bukan cangkang. Sesuatu yang… logam?
+
+Dengan hati-hati, ia menyingkirkan lapisan ganggang licin dan pasir basah. Di sana, tertanam kokoh di antara batu karang, ada sebuah benda yang jelas-jelas buatan tangan, meskipun terlihat sangat tua dan berkarat. Bentuknya seperti tuas, atau mungkin pegangan pintu yang sangat aneh, terbuat dari logam kehijauan yang kusam karena korosi bertahun-tahun terendam air laut. Ada beberapa simbol aneh terukir di permukaannya, tidak mirip bahasa manusia atau, sejauh yang Horatius tahu, bahasa centaur kuno (yang sebagian besar terdiri dari keluhan tentang kualitas gandum).
+
+"Aneh," gumam Horatius. Ia mencoba menariknya, tapi benda itu tidak bergerak sedikit pun. Tampaknya tertanam sangat dalam. "Ini jelas bukan tapal kuda."
+
+Tepat pada saat itu, Pak Basir muncul, seperti biasa membawa papan klipnya. "Ah, Tuan Dengklek. Sedang mengagumi formasi batuan unik?"
+
+"Lihat ini, Pak Basir!" kata Horatius, menunjuk ke tuas berkarat itu. "Saya menemukannya! Apa ini?"
+
+Pak Basir mendekat, mengamati benda itu dengan tatapan menilai seorang petugas bea cukai yang memeriksa koper berisi keju selundupan. "Hmm," gumamnya. "Tidak tercantum dalam inventaris resmi fitur pantai Karang Berbisik. Tidak ada formulir untuk penemuan artefak logam tak dikenal di zona intertidal rendah ekstrem. Kemungkinan besar hanya… sampah laut. Abaikan saja, Tuan Dengklek. Tidak sesuai prosedur untuk berinteraksi dengan anomali yang tidak terdokumentasi." Dengan itu, ia mencatat sesuatu di papan klipnya (kemungkinan besar "Centaur menemukan sampah logam, disarankan untuk mengabaikan") dan melanjutkan patrolinya.
+
+Horatius menatap tuas itu sejenak, lalu mengangkat bahu. Itu jelas bukan tapal kudanya. Kecewa, ia melanjutkan pencariannya di bagian pantai yang lain, meninggalkan tuas misterius itu terlupakan di antara karang. Benda itu, yang tampak tidak penting, kini tersembunyi lagi oleh air pasang yang mulai merangkak naik, menyimpan rahasianya dalam diam. *Sebuah detail kecil yang terabaikan, ditakdirkan untuk memainkan peran yang jauh lebih besar.*
+
+Sementara itu, di laboratorium kecil yang berantakan di ujung desa, Dr. Elara Gemitir, seorang ilmuwan kelautan dengan kacamata setebal dasar botol soda dan kecenderungan untuk memakai jas lab bahkan saat membeli roti, sedang mengembangkan teori baru yang radikal. Pasang surut yang sedikit tidak menentu belakangan ini, ditambah laporan samar tentang ikan yang bersiul nada sumbang dan kepiting yang berjalan mundur lebih sering dari biasanya, telah memicu imajinasinya.
+
+"Ini bukan osilasi bulan biasa!" serunya pada asistennya, seekor kura-kura tua bernama Pythagoras yang tampaknya lebih tertarik pada selada di mejanya. "Saya curiga ada hubungannya dengan resonansi kuantum medan magnet bumi yang berinteraksi dengan konsentrasi plankton bioluminesen yang tidak biasa, menciptakan semacam… *efek akordeon* temporal pada kolom air!" Pythagoras mengunyah selada dengan tenang, tidak terkesan. Teori Dr. Gemitir cenderung berubah setiap minggu, mulai dari pengaruh alien bawah laut hingga konspirasi lumba-lumba global. Fokus semua orang tertuju pada keanehan Horatius dan teori-teori Dr. Gemitir, sementara tuas berkarat itu diam tak diperhatikan. *Pengalihan fokus berjalan sempurna.*
+
+## Perspektif Sang Penjaga Pantai: Catatan Harian Basir Borang
+
+*Cuplikan dari Buku Catatan Harian Pak Basir Borang (disalin dengan susah payah karena beberapa halaman terkena cipratan air laut dan noda saus sambal misterius):*
+
+**Senin:** Hari dimulai seperti biasa. Melakukan inspeksi rutin batas vegetasi pantai (Formulir IVP-2C). Menemukan pelanggaran kecil oleh sekelompok rumput laut yang tumbuh 1.2 cm di atas batas yang diizinkan. Mengeluarkan peringatan tertulis (Formulir P-Rumput-01). Tuan Dengklek kembali mencari tapal kudanya. Saya menjelaskan kembali prosedur F-34B. Dia tampaknya tidak mengerti konsep birokrasi yang efisien. Mengamati seekor kepiting berjalan miring dengan cara yang mencurigakan. Membuat catatan.
+
+**Selasa:** Pasang surut sedikit lebih tinggi dari perkiraan tabel. Beberapa perahu nelayan terombang-ambing sedikit lebih energik dari biasanya. Mengisi Formulir Laporan Kejadian Minor Laut LM-05. Dr. Gemitir menelepon, mengoceh tentang "fluktuasi partikel sub-oseanik". Menyarankannya mengisi Formulir Pengajuan Teori Ilmiah Alternatif TIA-99X. Dia menutup telepon. Tuan Dengklek masih mencari. Mungkin saya harus membuat formulir baru: "Formulir Pernyataan Kehilangan Harapan Menemukan Tapal Kuda PKH-MTK".
+
+**Rabu:** Air surut sangat rendah hari ini. Tuan Dengklek menemukan sepotong logam berkarat. Tampak tidak relevan dan tidak terdokumentasi. Menyarankan untuk mengabaikannya sesuai prosedur standar untuk anomali tak terjadwal. Dia tampak kecewa. Mungkin dia berharap itu tapal kudanya yang terbuat dari logam berkarat? Logika centaur sungguh membingungkan. Mengisi Formulir Penemuan Benda Tak Dikenal Sementara PBT-S.
+
+**Kamis:** Kekacauan! Pasang naik jauh lebih cepat dari biasanya. Air hampir mencapai warung kopi Pak Bejo. Pak Bejo panik. Saya mencoba menenangkannya dengan menjelaskan prosedur evakuasi darurat pantai (lihat Lampiran D, Manual Keamanan Pantai). Dia tidak terlihat tenang. Mengisi Formulir Laporan Insiden Kenaikan Air Tak Terduga LIKA-TT. Dr. Gemitir menelepon lagi, sekarang berbicara tentang "vortex temporal bawah air yang disebabkan oleh lumba-lumba nakal". Saya mulai berpikir Dr. Gemitir mungkin memerlukan formulir evaluasi kesehatan mental. Tuan Dengklek terlihat basah kuyup tapi masih mencari. Kegigihannya hampir mengagumkan, jika tidak begitu tidak prosedural.
+
+**Jumat:** Situasi semakin aneh. Beberapa nelayan melaporkan ikan sarden menyanyikan lagu dangdut lawas (meskipun nadanya fals). Saya tidak yakin ada formulir untuk ini. Mungkin Formulir Laporan Fenomena Akuatik Auditif Absurd LFA-AA? Dr. Gemitir sekarang yakin ini disebabkan oleh sinyal radio dari Atlantis yang terpantul oleh ikan paus bungkuk. Saya memutuskan untuk mengambil cuti sakit besok. Kepala saya pusing memikirkan semua formulir yang harus saya isi. Tuan Dengklek? Masih mencari. Mungkin tapal kuda itu memang *sangat* beruntung, dan kehilangannya menyebabkan semua kekacauan ini? Tidak… itu tidak logis. Dan yang paling penting, tidak ada formulir untuk itu.
+
+## Kekacauan Pasang Surut dan Momen Pencerahan (atau Tersandung)
+
+Kondisi Pantai Karang Berbisik memburuk dari aneh menjadi benar-benar kacau. Pasang surut kini tampak mengikuti jadwal yang dibuat oleh seseorang yang sedang mabuk berat dan bermain dadu dengan kalender. Suatu hari air bisa surut begitu jauh hingga memperlihatkan bangkai kapal layar kuno yang tak seorang pun tahu ada di sana, lengkap dengan kerangka bajak laut yang masih memegang botol rum kosong (Pak Basir segera mencoba mencari formulir untuk penemuan situs arkeologi maritim tak terduga, sambil bergumam tentang izin penggalian). Keesokan harinya, air pasang bisa menerjang hingga ke baris pohon kelapa terdepan, memaksa kepiting-kepiting lokal untuk mencari perlindungan di dahan-dahan seperti monyet krustasea yang kebingungan.
+
+Dr. Elara Gemitir berada di puncak keeksentrikannya. Teorinya kini melibatkan kombinasi medan energi psikis lumba-lumba, lubang cacing mikro di dasar laut, dan efek samping dari resep acar mentimun rahasia neneknya. Dia terlihat berlarian di pantai dengan alat aneh yang terbuat dari antena TV bekas, saringan teh, dan hamster yang berlari di roda (dia bersikeras hamster itu adalah "detektor fluktuasi temporal organik").
+
+Penduduk desa mulai berbisik tentang kutukan, hantu laut, atau pajak baru yang diam-diam diterapkan pemerintah melalui manipulasi pasang surut (teori terakhir ini sangat populer). Pak Basir hampir tenggelam dalam lautan formulir baru yang harus ia ciptakan dan isi: Formulir Evakuasi Kepiting dari Pohon Kelapa (EKPK-01), Formulir Klaim Kerusakan Akibat Bangkai Kapal Bajak Laut Tak Terduga (KKBK-BT-02), dan Formulir Laporan Ikan Bernyanyi Sumbang (LIBS-03, dengan lampiran untuk lirik).
+
+Di tengah semua kekacauan ini, Horatius Dengklek masih fokus pada satu hal: tapal kudanya. Namun, keputusasaan mulai merayapinya. Mungkin Pak Basir benar. Mungkin tapal kuda itu hilang selamanya. Mungkin keberuntungannya memang sudah habis. Ia berjalan gontai di sepanjang pantai saat air sedang surut secara dramatis, memperlihatkan area karang tempat ia menemukan tuas berkarat itu beberapa waktu lalu.
+
+Entah karena kelelahan, kesedihan, atau hanya karena kakinya yang kikuk tersandung akar rumput laut yang licin, Horatius kehilangan keseimbangan. Saat ia terjatuh, tangannya secara refleks mencengkeram sesuatu untuk menahan diri. Sesuatu yang keras, dingin, dan berkarat. Tuas misterius itu.
+
+Dengan berat badan penuh seorang centaur yang panik, tuas itu – yang sebelumnya kokoh tak bergerak – tiba-tiba bergeser. Ada bunyi *KLANK* yang dalam dan bergema, seolah-olah mekanisme raksasa yang telah tertidur selama berabad-abad baru saja dibangunkan dengan kasar.
+
+Untuk sesaat, tidak terjadi apa-apa. Horatius, yang kini duduk di pasir basah dengan ekspresi bingung, menatap tuas yang sedikit miring itu. Pak Basir, yang kebetulan sedang mengukur tingkat kelembaban pasir dengan alat yang tampak rumit (dan kemungkinan besar memerlukan Formulir Kalibrasi Alat Kelembaban Pasir), membeku di tempat. Dr. Gemitir, yang sedang mencoba berkomunikasi dengan seekor bintang laut menggunakan peluit anjing, menjatuhkan peluitnya.
+
+Lalu, tanah di bawah kaki mereka bergetar lembut. Air laut yang tadinya surut mulai bergolak aneh. Bukan naik atau turun, tapi… berputar? Ya, air di sepanjang garis pantai mulai membentuk pusaran-pusaran kecil, seperti bak mandi raksasa yang salurannya baru saja dibuka serentak. Kemudian, dengan suara *WHOOSH* yang memekakkan telinga, seluruh air laut di Pantai Karang Berbisik ditarik kembali ke laut lepas dalam sekejap mata, seolah-olah disedot oleh penyedot debu kosmik.
+
+Dasar laut terbuka sepenuhnya, memperlihatkan pemandangan yang surealis: karang-karang aneh berwarna-warni, ngarai bawah laut kecil, bangkai-bangkai kapal modern dan kuno yang berserakan, dan ribuan ikan yang terdampar, mengepak-ngepak kebingungan di pasir basah. Dan di sana, berkilauan di bawah sinar matahari sore, tepat di sebelah jangkar berkarat sebuah kapal galleon Spanyol, tergeletak sebuah benda logam kecil berbentuk tapal kuda. Yang kiri depan. Dengan ukiran kecil yang samar-samar terlihat.
+
+"Tapal kudaku!" seru Horatius, matanya berbinar karena sukacita yang telah lama hilang, sama sekali tidak menyadari kekacauan luar biasa yang baru saja ia sebabkan. Ia berderap gembira melintasi dasar laut yang terbuka, menuju harta karunnya yang telah ditemukan kembali.
+
+## Resolusi yang Lembab dan Formulir Baru
+
+Tepat ketika Horatius mencapai tapal kudanya, dengan suara gemuruh yang lebih keras dari sebelumnya, air laut kembali. Bukan sebagai gelombang pasang biasa, melainkan sebagai dinding air raksasa yang tampaknya memutuskan untuk mengunjungi desa. Untungnya, tepat sebelum mencapai barisan rumah pertama, dinding air itu berhenti, beriak sejenak, lalu surut kembali ke tingkat pasang normal dengan kecepatan yang sama tidak masuk akalnya.
+
+Pantai Karang Berbisik kembali tenang, setidaknya dalam arti pasang surutnya kini kembali normal. Namun, konsekuensi dari penarikan dan pengembalian air yang dramatis itu meninggalkan jejaknya. Beberapa perahu nelayan kini tersangkut di atap warung kopi Pak Bejo. Seekor gurita raksasa terlihat sedang mencoba memakai topi bowler yang entah bagaimana terdampar di pantai. Dan semua kepiting, tanpa kecuali, kini berjalan lurus ke depan, bukan menyamping, yang membuat mereka terlihat sangat canggung dan tidak efisien.
+
+Dr. Elara Gemitir segera mengumumkan bahwa teorinya tentang "reset temporal hidro-dinamis yang dipicu oleh intervensi bio-mekanis centaur" (teori terbarunya, dirumuskan dalam lima menit terakhir) telah terbukti benar. Dia sekarang sibuk mencoba mengajari kepiting cara berjalan menyamping lagi menggunakan diagram dan wortel sebagai insentif.
+
+Pak Basir Borang berdiri terpaku, papan klipnya jatuh ke pasir. Wajahnya pucat pasi. Dia melihat ke arah Horatius, yang sedang dengan gembira mencoba memasang kembali tapal kuda keberuntungannya (yang ternyata sedikit bengkok). Dia melihat ke arah tuas berkarat, yang kini kembali ke posisi semula seolah tidak terjadi apa-apa. Dia melihat ke arah laut yang tenang. Lalu, ekspresi pemahaman yang mengerikan muncul di wajahnya. Bukan pemahaman tentang mekanisme kuno atau fisika pasang surut, tetapi pemahaman tentang jumlah formulir baru yang harus ia buat dan isi.
+
+"Formulir Laporan Aktivasi Mekanisme Bawah Laut Tak Dikenal oleh Pihak Ketiga Berkaki Empat," gumamnya pelan. "Formulir Rekalibrasi Arah Jalan Kepiting. Formulir Permohonan Evakuasi Gurita dari Topi Bowler. Formulir…" Ia mengambil papan klipnya, ekspresinya kini penuh tekad birokratis yang baru ditemukan. Ada pekerjaan yang harus dilakukan. Ada formulir yang harus diisi. Dunia mungkin absurd, tapi prosedur harus tetap ditegakkan.
+
+Horatius Dengklek, setelah berhasil memasang tapal kudanya (meskipun sedikit miring), merasa keberuntungannya telah kembali. Dia tidak lagi tertarik pada pasang surut. Obsesi barunya sekarang adalah mencari tahu mengapa semua camar laut tiba-tiba mulai berbicara dengan aksen Skotlandia yang kental. Pantai Karang Berbisik mungkin telah kembali normal secara oseanografi, tetapi tingkat keanehannya tampaknya telah diatur ulang ke level yang lebih tinggi. Dan di suatu tempat di bawah pasir, tuas berkarat itu menunggu, mungkin untuk petualang (atau orang tersandung) berikutnya.
+
+---
+**Illustration:** "A highly absurd scene on a beach during extremely low tide. A confused-looking centaur (part Shetland pony, part lanky human man with messy straw-colored hair) is gleefully reaching for a rusty horseshoe lying next to a massive, ancient Spanish galleon anchor on the exposed seabed. In the background, a flustered beach warden in an ill-fitting khaki uniform (Pak Basir) stares in horror at a large, rusty lever sticking out of the rocks, his clipboard fallen to the sand. Stranded fish flap around uselessly. Crabs are walking forwards awkwardly instead of sideways. An octopus is trying to wear a bowler hat. The overall style is comical, chaotic, and slightly surreal, reminiscent of quirky British humor."

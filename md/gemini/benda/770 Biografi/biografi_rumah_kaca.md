@@ -1,0 +1,76 @@
+# Simfoni Kaca dan Klorofil
+
+Ini bukanlah biografi dalam artian konvensional, sebab tokoh utamanya bukanlah sekadar manusia, melainkan sebuah hubungan yang begitu ganjil hingga sulit dikategorikan. Ini adalah upaya merangkai kisah Profesor Agastya Wijayamulya, seorang maestro botani yang reputasinya sama lembab dan tak terduga seperti kota tempat tinggalnya, dan Kubah Kelopak, rumah kaca raksasa yang lebih dari sekadar bangunan; ia adalah mitra, misteri, dan mungkin, entitas tersendiri. Semua ini diceritakan dari sudut pandang saya, Budi Santosa, yang pernah beruntung (atau mungkin kurang beruntung, tergantung bagaimana Anda melihat gelas setengah terisi air hujan kemarin) menjadi asisten magang beliau.
+
+## Selamat Datang di Kembang Sepatu Lembab
+
+Sebelum kita menyelami kehidupan Profesor Agastya dan Kubah Kelopak, penting untuk memahami latar tempat kejadian perkara: Kota Kembang Sepatu Lembab. Terletak di suatu cekungan geografis yang para ahli cuaca hanya bisa gambarkan sebagai "anomali higroskopis permanen", kota ini diberkahi (atau dikutuk) dengan tingkat kelembapan udara yang konsisten mendekati 98% sepanjang tahun. Aspal jalanan selalu tampak berkilau basah meskipun matahari sedang terik menyengat, lumut tumbuh subur di tempat-tempat yang paling tidak sopan, dan penduduknya memiliki koleksi payung yang melampaui akal sehat.
+
+Di tengah lanskap yang selalu berkabut tipis inilah Profesor Agastya memilih untuk mendirikan mahakaryanya. Mengapa di sini? Pertanyaan itu sering diajukan, biasanya sambil mengelap kacamata yang berembun untuk kesekian kalinya. Jawaban Profesor, jika beliau sedang dalam mood untuk menjawab dan tidak sedang berdiskusi intens dengan pot geranium, biasanya berkisar antara "kondisi optimal untuk studi jamur udara" hingga "agar surat-surat tagihan cepat luntur tintanya". Apapun alasannya, Kembang Sepatu Lembab menjadi latar yang sempurna untuk keeksentrikan Profesor dan misteri Kubah Kelopak.
+
+## Kelahiran Sebuah Obsesi
+
+Agastya Wijayamulya muda, menurut catatan-catatan samar yang berhasil saya kumpulkan dari tumpukan kertas menguning di sudut laboratoriumnya (yang sebagian besar ternoda oleh getah tak dikenal), menunjukkan ketertarikan pada dunia tumbuhan sejak usia dini. Bukan ketertarikan biasa seperti anak-anak lain yang memetik bunga untuk ibu mereka. Agastya kecil dilaporkan pernah mencoba mengajari pohon mangga di halaman belakang rumahnya cara bermain catur (pohon itu, konon, selalu kalah) dan membangun rumah pohon mini yang dilengkapi sistem irigasi dari sedotan bekas.
+
+Obsesinya pada rumah kaca muncul di usia remaja, setelah mengunjungi sebuah pameran pertanian tingkat kabupaten yang menampilkan model rumah kaca sederhana. Bagi kebanyakan orang, itu hanyalah struktur kaca dan baja. Bagi Agastya muda, itu adalah portal menuju dunia lain, sebuah biosfer terkontrol di mana ia bisa menjadi sutradara agung bagi simfoni klorofil. Sejak saat itu, semua tabungannya, semua waktu luangnya, bahkan sebagian besar perhatiannya yang seharusnya untuk pelajaran matematika, dialihkan untuk merancang rumah kaca impiannya. Sketsa-sketsa awal menunjukkan desain yang semakin lama semakin ambisius, dari kubah geodesik sederhana hingga struktur multi-level yang tampak seperti perpaduan antara katedral gotik dan pesawat luar angkasa yang terdampar.
+
+Sebuah anekdot dari masa kuliahnya menceritakan bagaimana ia pernah diskors selama seminggu karena mengubah laboratorium kimia menjadi terarium darurat untuk spesies lumut langka yang ia temukan tumbuh di keran air kamar mandi dosennya. Lumut itu, klaimnya, memiliki potensi menghasilkan senyawa anti-gravitasi jika diberi makan keju basi pada malam bulan purnama. Hasil eksperimennya tidak pernah dipublikasikan, kemungkinan besar karena keju basi tersebut lebih dulu menarik perhatian koloni tikus laboratorium yang tak kalah ambisiusnya.
+
+## Konstruksi Kubah Kelopak: Pertarungan Melawan Fisika dan Kewarasan
+
+Membangun Kubah Kelopak bukanlah proyek konstruksi biasa. Itu adalah epik yang melibatkan arsitek yang putus asa, kontraktor yang mempertanyakan pilihan karirnya, dan material bangunan yang tampaknya memiliki kehendak sendiri. Profesor Agastya bersikeras menggunakan formula kaca buatannya sendiri, yang diklaimnya dapat "menyaring spektrum cahaya astral tertentu" dan tahan terhadap "serangan jamur interdimensional". Para pekerja sering mengeluh bahwa panel-panel kaca ini terasa hangat saat disentuh bahkan di malam hari, dan beberapa bersumpah mendengarnya berdengung pelan.
+
+Salah satu elemen paling menonjol dan membingungkan dari desain Kubah Kelopak adalah jaringan pipa perunggu yang rumit dan meliuk-liuk di seluruh struktur, baik di bawah tanah maupun melintasi langit-langit. Fungsinya, menurut Profesor, jauh melampaui sekadar irigasi atau pengaturan suhu. "Ini adalah sistem sirkulasi," jelasnya suatu kali kepada mandor proyek yang tampak pucat, "semacam pembuluh darah bagi Kubah." Mandor itu mengundurkan diri keesokan harinya, mengutip alasan "ketidakcocokan filosofis dengan sistem perpipaan".
+
+Insiden-insiden aneh mewarnai proses pembangunan. Sekelompok burung gereja entah bagaimana berhasil masuk dan membangun sarang kolektif raksasa tepat di titik puncak kubah, menolak untuk pindah meskipun dibujuk dengan biji-bijian kualitas terbaik dan ancaman akan diputarkan rekaman pidato politisi. Alat-alat berat sering mogok tanpa sebab jelas, terutama ketika mendekati area tertentu di fondasi. Profesor Agastya hanya tersenyum simpul menghadapi semua ini, bergumam tentang "penyesuaian energi" dan "Kubah yang sedang memilih penghuninya". Akhirnya, setelah waktu yang terasa seperti satu era geologis kecil, Kubah Kelopak berdiri – sebuah struktur kaca raksasa yang berkilauan misterius di bawah langit Kembang Sepatu Lembab yang permanen mendung.
+
+## Kehidupan di Dalam Kubah: Dialog dengan Daun dan Dengungan Pipa
+
+Memasuki Kubah Kelopak adalah seperti melangkah ke dunia lain. Udara di dalamnya hangat, lembap (bahkan lebih lembap dari luar, suatu prestasi tersendiri), dan dipenuhi aroma bunga-bunga eksotis yang bercampur dengan bau tanah basah dan sesuatu yang samar-samar seperti ozon setelah badai petir. Tanaman-tanaman di dalamnya adalah pemandangan tersendiri. Profesor Agastya tidak hanya mengoleksi spesies langka, ia menciptakannya.
+
+Di sinilah saya pertama kali bertemu dengan Anggrek Berbisik, yang kelopaknya bergetar dan mengeluarkan suara desisan lembut ketika didekati. Lalu ada Kaktus Penghasil Limunade, duri-durinya meneteskan cairan asam manis yang menyegarkan (meskipun Profesor memperingatkan untuk tidak meminumnya terlalu banyak karena "efek samping temporal yang belum terpetakan"). Belum lagi Pohon Tomat Pelangi yang buahnya berubah warna sesuai mood orang yang memandangnya, dan Pakis Menari yang bergoyang mengikuti irama musik yang hanya bisa didengar oleh dirinya sendiri.
+
+Profesor Agastya menghabiskan sebagian besar waktunya di dalam Kubah, seringkali selama berhari-hari tanpa keluar. Ia berjalan di antara lorong-lorong tanaman, kadang berhenti untuk berbicara panjang lebar dengan sekelompok jamur bercahaya atau menepuk lembut batang pohon ara kerdil yang merambat di dinding. Percakapannya seringkali sepihak, atau setidaknya begitu kelihatannya bagi telinga awam seperti saya. Namun, Profesor tampak yakin bahwa tanamannya, dan Kubah itu sendiri, mendengarkan dan bahkan merespons.
+
+Saya ingat suatu sore ketika saya sedang membantunya menyiangi petak Lobak Berpikir (yang terkenal sulit karena cenderung berdebat tentang kapan waktu terbaik untuk dicabut), Profesor tiba-tiba terdiam, menempelkan telinganya ke salah satu pipa perunggu besar yang melintang di atas kepala. "Ah, dia sedang sedikit tidak enak badan hari ini," gumamnya. "Tekanan di sektor tiga agak rendah." Saya hanya bisa mengangguk, berpura-pura mengerti, sambil diam-diam bertanya-tanya apakah "dia" yang dimaksud adalah sistem irigasi atau Kubah itu sendiri.
+
+## Penemuan yang Menggemparkan (atau Mungkin Sekadar Aneh)
+
+Profesor Agastya secara berkala mengumumkan penemuan-penemuan yang, menurutnya, akan mengubah wajah ilmu pengetahuan. Pengumumannya biasanya dilakukan secara informal, seringkali di tengah makan malam yang terdiri dari salad hasil panen Kubah yang rasanya selalu sedikit... tak terduga.
+
+Suatu kali, ia mengklaim telah berhasil memecahkan kode komunikasi brokoli. "Mereka tidak banyak bicara, terus terang," katanya sambil mengunyah kuntum hijau dengan serius. "Sebagian besar tentang kadar nitrogen tanah dan keluhan tentang ulat. Tapi sesekali, mereka berbagi wawasan filosofis yang mengejutkan." Ia kemudian mencoba mendemonstrasikannya dengan menghubungkan elektroda ke kepala brokoli dan menyambungkannya ke osiloskop tua. Hasilnya adalah serangkaian garis bergelombang acak yang, menurut Profesor, adalah puisi epik brokoli tentang keputusasaan menghadapi herbisida. Saya tidak yakin apakah harus terkesan atau khawatir.
+
+Penemuan lainnya adalah "Pupuk Simpatik", sebuah ramuan yang konon dapat membuat tanaman merasakan emosi pemiliknya. Eksperimen awal melibatkan pemberian pupuk pada dua pot tanaman mawar identik. Satu pot diletakkan di dekat jendela di mana Profesor sering merenung tentang kompleksitas alam semesta, sementara pot lainnya diletakkan di sebelah tumpukan tagihan yang belum dibayar. Mawar pertama tumbuh subur dengan kelopak berwarna cerah, sementara mawar kedua layu dan tampak depresi secara botanikal. Tentu saja, bisa jadi ini hanya karena perbedaan paparan cahaya atau aliran udara, tapi Profesor bersikeras itu adalah bukti empatinya.
+
+Sebagai asistennya, tugas saya seringkali melibatkan pencatatan hasil eksperimen yang semakin lama semakin absurd. "Subjek B (Kentang Varietas Unggul 7) menunjukkan peningkatan resistensi terhadap pembicaraan politik setelah diberi larutan sari kunyit," tulis saya di buku catatan, sambil bertanya-tanya apakah karir di bidang akuntansi mungkin tidak terlalu buruk.
+
+## Suara dari Pipa Perunggu: Kubah Mulai Bicara?
+
+Seiring berjalannya waktu, keanehan Kubah Kelopak tidak terbatas pada tanamannya saja. Struktur itu sendiri tampaknya mengembangkan kepribadian. Suhu di dalamnya bisa berfluktuasi secara dramatis tanpa alasan teknis yang jelas. Kadang-kadang, kabut tipis akan muncul entah dari mana, melayang di antara dedaunan sebelum menghilang kembali.
+
+Namun, fenomena yang paling menonjol adalah suara-suara dari jaringan pipa perunggu. Awalnya hanya berupa derit atau gemericik sesekali, seperti suara pipa ledeng biasa. Tapi lama-kelamaan, suara itu menjadi lebih kompleks. Ada dengungan berirama, ketukan-ketukan ritmis, bahkan sesuatu yang kadang-kadang terdengar seperti desahan panjang atau tawa rendah yang teredam.
+
+Profesor Agastya menjadi semakin terobsesi dengan suara-suara ini. Ia menghabiskan berjam-jam duduk di bawah persimpangan pipa utama, kepalanya dimiringkan, mendengarkan dengan penuh perhatian. Ia bahkan mulai memasang mikrofon sensitif di berbagai titik, menghubungkannya ke peralatan rekaman tua di sudut laboratoriumnya. "Kubah sedang mencoba berkomunikasi," katanya pada saya suatu hari, matanya berbinar aneh. "Ritme ini... ada pola di dalamnya. Semacam bahasa."
+
+Saya mencoba mencari penjelasan rasional. Mungkin itu hanya ekspansi termal logam, atau resonansi akustik dari pompa air, atau tikus yang mengadakan pesta disko di dalam pipa. Tapi semakin saya mencoba mencari penjelasan logis, semakin Kubah tampak menentangnya. Suara-suara itu tampaknya merespons kehadiran Profesor, menjadi lebih keras ketika ia bersemangat, atau lebih tenang ketika ia tampak murung. Pipa-pipa itu, yang dulu hanya detail arsitektur aneh, kini terasa seperti urat nadi dari organisme hidup yang besar dan misterius. Detail pipa perunggu yang dulu kuanggap remeh saat konstruksi, kini menjadi pusat perhatian.
+
+## Warisan Sang Profesor: Menghilang di Antara Kaca dan Klorofil
+
+Tidak ada momen dramatis atau pengumuman besar yang menandai akhir dari era Profesor Agastya di Kubah Kelopak. Ia tidak sakit, tidak mengalami kecelakaan laboratorium yang spektakuler (meskipun ada beberapa insiden kecil yang melibatkan ledakan pupuk kompos dan peluncuran labu yang tidak disengaja). Suatu pagi, ia просто tidak ada.
+
+Pintu Kubah Kelopak terkunci dari dalam, seperti biasa. Peralatan laboratoriumnya tertata rapi, seolah baru saja ditinggalkan sejenak. Catatan terakhir di jurnalnya hanya berisi sketsa rumit dari struktur molekul yang tidak dikenal dan sebuah kalimat: "Harmoni hampir tercapai. Frekuensi resonansi Kaca-Klorofil-Perunggu..."
+
+Pencarian dilakukan, tentu saja. Polisi setempat, yang lebih terbiasa menangani kasus kehilangan payung atau sengketa batas kebun, tampak bingung menghadapi hilangnya seorang ahli botani eksentrik di dalam rumah kacanya sendiri. Mereka menyisir setiap sudut Kubah, menginterogasi Anggrek Berbisik (yang hanya berdesis samar), dan mengambil sampel dari Kaktus Penghasil Limunade (yang menyebabkan seorang petugas cegukan selama tiga hari). Profesor Agastya tidak ditemukan.
+
+Ada banyak teori. Beberapa mengatakan ia akhirnya berhasil menciptakan portal ke dimensi lain dan melangkah masuk. Yang lain berbisik bahwa ia diculik oleh tanaman karnivora raksasa yang ia sembunyikan di bagian terlarang Kubah. Teori favorit saya, yang paling sesuai dengan absurditas seluruh situasi, adalah bahwa ia tidak benar-benar pergi. Bahwa ia, entah bagaimana, telah "menyatu" dengan Kubah Kelopak, menjadi bagian dari simfoni kaca dan klorofil yang begitu ia cintai.
+
+## Gema di Kubah Sepi
+
+Hari ini, Kubah Kelopak masih berdiri di Kembang Sepatu Lembab, sebuah monumen berkilauan untuk obsesi dan keanehan. Secara hukum, kepemilikannya jatuh ke tangan kerabat jauh Profesor yang tidak pernah berani menginjakkan kaki di dalamnya. Saya, atas permintaan samar dalam surat wasiat Profesor ("Budi tahu apa yang harus dilakukan dengan penyiram otomatis"), menjadi semacam penjaga tidak resmi.
+
+Saya masih mengunjunginya sesekali, memastikan tanaman-tanaman aneh itu mendapatkan air dan cahaya (atau apapun yang mereka butuhkan). Anggrek masih berbisik, Kaktus masih meneteskan limunade (saya masih belum berani mencicipinya lagi). Dan kadang-kadang, jika saya berdiri cukup lama di tengah keheningan yang lembap, saya bisa mendengar suara itu. Dengungan pelan dari pipa-pipa perunggu, sebuah ritme yang samar dan tak terpahami.
+
+Apakah itu hanya suara bangunan tua? Atau gema dari Profesor Agastya Wijayamulya, yang kini berdialog abadi dengan mahakaryanya? Saya tidak tahu. Dan mungkin, seperti banyak hal dalam kisah ini, jawabannya tidak sepenting misteri itu sendiri. Kubah Kelopak tetap menjadi teka-teki, sebuah biografi tak tertulis dari hubungan antara seorang ilmuwan gila dan rumah kaca yang mungkin, hanya mungkin, memiliki jiwanya sendiri.
+
+---
+**Illustration:** "Inside a gigantic, humid greenhouse filled with bizarre, glowing plants, an eccentric old botanist, Professor Agastya, affectionately touches a large, ornate bronze pipe as if listening to it. Steam subtly rises from joints. A young assistant, Budi Santosa, peeks nervously from behind a giant, patterned leaf, looking utterly bewildered. Soft, ethereal light filters through the glass panels."

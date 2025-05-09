@@ -1,0 +1,106 @@
+# Manual Operasional Mesin Pembuat Onar
+
+Institut Pengembangan Potensi Negatif Terapan, atau yang lebih sering disingkat IPPNET oleh para siswanya yang malas mengingat akronim panjang nan membosankan itu, bukanlah sekolah biasa. Terletak di lembah terpencil yang hanya bisa diakses melalui terowongan tambang tua yang dijaga oleh seekor badger pemarah bernama Reginald (yang dibayar dengan upah minimum plus bonus berupa cacing tanah berkualitas ekspor), IPPNET didedikasikan untuk mencetak generasi penerus penjahat super. Kurikulumnya mencakup mata pelajaran esensial seperti "Monolog Jahat 101", "Dasar-dasar Penculikan yang Efisien", "Manajemen Sarang Rahasia", dan yang paling populer, "Aplikasi Praktis Bahan Peledak dalam Kehidupan Sehari-hari".
+
+Namun, di tengah semua ambisi jahat dan rencana menguasai dunia (atau setidaknya kota terdekat yang terkenal dengan pabrik kaus kakinya), ada satu obsesi kolektif yang mengikat seluruh penghuni IPPNET: minuman bersoda. Bukan sembarang soda, tentu saja. Mereka mendambakan merek-merek eksotis dengan nama-nama seperti "Racun Tikus Rasa Ceri", "Kiamat Rasa Leci", atau "Air Mata Badut Rasa Melon". Yang terakhir ini, sejujurnya, tidak terlalu populer karena rasanya yang secara obyektif mengerikan, seperti melon yang telah menyaksikan tragedi tak terkatakan.
+
+Gembira Suram, seorang siswa tahun kedua dengan nama yang sangat kontras dengan aspirasinya untuk menjadi penguasa kegelapan yang ditakuti, sedang mengalami kesulitan di kelas "Seni Menyeringai Mengancam". Profesor Dengkul, pengajarnya yang memiliki kecenderungan aneh untuk tersandung kakinya sendiri bahkan di lantai datar, mengkritik seringainya yang lebih mirip orang sembelit daripada calon tiran.
+
+"Tidak, tidak, Nak Gembira!" Profesor Dengkul menggerutu, sambil membetulkan kacamata tebalnya yang melorot. "Rahangnya kurang kaku! Matanya kurang memancarkan ancaman kehancuran total! Kau tampak seperti baru saja menelan lalat!"
+
+Gembira menghela napas, seringainya mengempis. Menjadi jahat ternyata lebih sulit dari yang dia bayangkan. Dia lebih berbakat dalam merajut syal bermotif tengkorak atau memanggang kue jahe berbentuk kelelawar yang rasanya, ironisnya, sangat enak. Di sakunya, dia merasakan logam dingin dari satu-satunya warisan berharga dari neneknya yang (sejauh yang dia tahu) sangat baik hati: sebuah pembuka botol perak antik dengan ukiran rumit berbentuk gurita yang sedang bermain terompet. Nenek selalu bilang benda itu "istimewa", meskipun Gembira tidak pernah tahu apa istimewanya selain desainnya yang ganjil.
+
+Di ujung lain kelas, Agnes Maligna, rival abadi Gembira, menyeringai dengan sempurna. Seringainya begitu tajam dan penuh kedengkian hingga beberapa pot tanaman kaktus di dekat jendela tampak layu seketika. Agnes adalah bintang kelas, murid kesayangan semua guru (yang jahat), dan memiliki bakat alami untuk segala hal yang bersifat merusak dan tidak menyenangkan. Dia juga terkenal sebagai penggemar berat "Soda Kiamat Rasa Leci" yang legendaris dan kini semakin langka.
+
+"Lihat dan belajar, Suram," desis Agnes, seringainya melebar sedikit, memperlihatkan gigi yang sedikit terlalu runcing. "Beginilah cara menanamkan ketakutan eks... eh, ketakutan *mendalam* pada musuhmu."
+
+Profesor Dengkul mengangguk puas. "Bagus sekali, Nak Agnes! Ekspresi yang menjanjikan karir cemerlang dalam pemerasan atau intimidasi skala kecil hingga menengah!"
+
+Suasana di IPPNET beberapa minggu terakhir memang sedikit tegang, bukan hanya karena ujian tengah semester yang mendekat, tetapi karena pasokan "Soda Kiamat Rasa Leci" di mesin soda otomatis kantin menipis drastis. Mesin soda itu sendiri adalah sebuah keajaiban teknologi yang meragukan, sebuah konstruksi logam besar yang sering mengeluarkan suara mendesis aneh dan kadang-kadang memberikan rasa soda yang sama sekali berbeda dari yang tertera di tombolnya. Belakangan ini, frekuensi kesalahan rasa semakin meningkat. Kemarin, Gembira mencoba membeli "Kesedihan Abadi Rasa Jeruk Nipis" dan malah mendapatkan sesuatu yang terasa seperti "Penyesalan Masa Lalu Rasa Anggur". Rasanya pahit, dengan *aftertaste* kenangan memalukan saat dia tidak sengaja memakai dua kaus kaki berbeda di hari pertama sekolah.
+
+## Festival Tahunan dan Intrik Berkarbonasi
+
+Puncak dari kalender akademik IPPNET (selain "Hari Menertawakan Rencana Gagal Sedunia") adalah "Festival Soda Jahat Tahunan". Ini adalah ajang kompetisi di mana para siswa ditantang untuk menciptakan ramuan soda paling inovatif dan, tentu saja, paling jahat dalam batas-batas keamanan laboratorium (batas yang, harus diakui, cukup longgar). Pemenangnya akan mendapatkan kehormatan abadi, piala berbentuk kaleng soda meledak, dan pasokan "Soda Kiamat Rasa Leci" selama setahun penuh – sebuah hadiah yang membuat semua orang ngiler, terutama Agnes Maligna.
+
+Persiapan festival berjalan lancar, yang dalam standar IPPNET berarti beberapa ledakan kecil di laboratorium kimia, beberapa siswa berubah warna menjadi ungu sementara, dan bau belerang yang samar namun persisten di koridor sayap sains. Gembira Suram, dengan segala keterbatasannya dalam kejahatan praktis, memutuskan untuk bermain aman. Proyeknya adalah "Soda Kesedihan Ringan Rasa Vanila", yang dirancangnya untuk menyebabkan perasaan melankolis ringan dan keinginan untuk mendengarkan lagu-lagu balada sedih selama kurang lebih lima belas menit. Itu tidak terlalu jahat, tapi setidaknya tidak mungkin meledakkan setengah bangunan sekolah.
+
+Agnes, di sisi lain, bekerja dengan ambisius. Proyeknya, yang diberi nama sandi "Proyek Letusan Amarah Rasa Stroberi", dikabarkan mampu memicu kemarahan tak terkendali pada siapa saja yang meminumnya, bahkan pada seekor kelinci percobaan yang paling tenang sekalipun. Desas-desus sabotase mulai beredar. Seseorang dilaporkan mengganti gula di lab dengan garam. Botol-botol soda kosong ditemukan pecah secara misterius. Dan yang paling mengkhawatirkan, stok terakhir "Soda Kiamat Rasa Leci" di mesin otomatis kantin hilang dalam semalam.
+
+Kecurigaan langsung tertuju pada Agnes, yang hanya tersenyum penuh rahasia ketika ditanya. Namun, beberapa siswa lain juga memiliki motif. Ada Mortimer Kusam, yang proyeknya melibatkan soda yang membuat orang lupa cara mengikat tali sepatu, dan Penelope Pekat, yang sedang mengembangkan soda tembus pandang yang sayangnya juga membuat peminumnya tembus pandang selama satu jam (dia masih mencari botol percobaannya yang hilang).
+
+Sementara itu, mesin soda otomatis di kantin semakin bertingkah aneh. Tombol "Racun Tikus Rasa Ceri" sekarang mengeluarkan cairan berwarna hijau neon yang berbau seperti kaus kaki basah dan konon menyebabkan cegukan tak berkesudahan. Tombol "Air Mata Badut Rasa Melon" yang biasanya dihindari semua orang, suatu hari mengeluarkan soda berwarna pelangi yang berkilauan dan membuat siapa saja yang (secara tidak sengaja) meminumnya mulai berbicara dengan aksen bajak laut Skotlandia.
+
+Rektor Magnifico Busuk, seorang pria tambun dengan kumis melintang yang bisa digunakan sebagai tempat bertengger burung kecil, tampak lebih khawatir tentang potensi kerusakan properti daripada hilangnya Soda Kiamat atau kemungkinan sabotase. Beliau mengeluarkan memo internal yang ditulis dengan huruf kapital semua, menekankan pentingnya "MENJAGA FASILITAS SEKOLAH DARI KERUSAKAN AKIBAT ANTUSIASME BERLEBIHAN TERHADAP MINUMAN BERSODA JAHAT". Memo itu ditempel di seluruh dinding sekolah, seringkali menutupi poster-poster motivasi jahat seperti "Hari Ini Menaklukkan Dunia, Besok Laundry".
+
+## Perspektif yang Bergeser dan Sekrup yang Longgar
+
+Mari kita intip sejenak ke dalam pikiran Agnes Maligna. Apakah dia mencuri Soda Kiamat terakhir? Mungkin. Dia memang menginginkannya. Apakah dia menyabotase proyek lain? Bisa jadi. Menyingkirkan kompetisi adalah bagian dari kesenangan. Tapi saat ini, pikirannya lebih dipenuhi oleh kerumitan formula "Letusan Amarah Rasa Stroberi". Dia perlu menyeimbangkan kadar asam sitrat dengan ekstrak cabai hantu dan sentuhan rahasia berupa air mata kekecewaan murni (yang dia kumpulkan dari Gembira Suram setelah insiden seringai gagal). Fokusnya adalah pada kemenangan, pada piala kaleng soda meledak itu. Hilangnya Soda Kiamat atau ledakan kecil di lab sebelah hanyalah gangguan minor, latar belakang yang tidak menarik bagi ambisinya yang berkilauan.
+
+Sekarang, mari beralih ke Profesor Dengkul. Sang profesor sedang duduk di mejanya, bukan memeriksa tugas siswa tentang cara membangun laser pemusnah dari pemanggang roti bekas, melainkan mencoba memecahkan teka-teki silang di koran lokal (yang entah bagaimana selalu berhasil diselundupkan melewati Reginald si badger). Pertanyaan hari ini: "Cairan manis berkarbonasi penyebab gigi berlubang (4 huruf)". Jawabannya jelas "SODA", tapi Profesor Dengkul terus menulis "DOOM" (malapetaka). Baginya, seluruh hiruk-pikuk Festival Soda Jahat ini adalah gangguan dari rutinitas mengajarnya yang tenang (dan seringkali membingungkan). Ledakan? Sabotase? Soda hilang? Itu semua adalah masalah Rektor Busuk. Yang dia inginkan hanyalah secangkir teh Earl Grey yang enak dan mungkin sedikit ketenangan untuk menyelesaikan teka-teki silangnya. Namun, dia memang memperhatikan sesuatu yang aneh pagi itu. Ketika dia tidak sengaja menabrak mesin soda otomatis saat berjalan sambil membaca koran (karena itulah Profesor Dengkul), dia mendengar suara mendesis yang tidak biasa dan melihat sekilas ada sekrup yang tampak longgar di dekat panel sampingnya. Dia juga mencium bau samar seperti ozon, bau yang mengingatkannya pada eksperimen gagalnya di masa muda yang melibatkan belut listrik dan bak mandi penuh jeli. Dia mengangkat bahu, menganggapnya hanya keanehan mesin tua lainnya, dan melanjutkan perjalanannya menuju ruang guru.
+
+Tiba-tiba, terjadi kepanikan kecil di koridor dekat laboratorium soda. Ada ledakan – tidak terlalu besar, tapi cukup untuk menghanguskan langit-langit dan melapisi dinding dengan cairan lengket berwarna pink pucat yang berbau seperti vanila dan kesedihan ringan. Semua mata tertuju pada Gembira Suram, yang berdiri di tengah kekacauan, wajahnya berlumuran cairan pink, memegang botol soda yang pecah.
+
+"Itu... itu tidak sengaja!" gagap Gembira. "Aku hanya mencoba menambahkan sedikit ekstrak... keputusasaan?"
+
+Agnes mendengus. "Payah. Bahkan tidak bisa membuat ledakan yang layak."
+
+Namun, di tengah tuduhan dan kekacauan, Gembira memperhatikan sesuatu yang terlewatkan oleh yang lain. Di dekat tempat ledakan, tergeletak di lantai, ada sebuah sekrup kecil – sekrup yang sama persis seperti yang dilihat Profesor Dengkul di dekat mesin soda otomatis. Dan bau ozon samar itu kembali tercium, menyelinap di bawah aroma vanila dan keputusasaan.
+
+## Penyelidikan Amatir dan Mesin Pemberontak
+
+Merasa dijebak atau setidaknya menjadi kambing hitam atas sesuatu yang lebih besar, Gembira memutuskan untuk melakukan apa yang akan dilakukan oleh penjahat super yang kompeten (atau setidaknya, apa yang dia baca di komik): menyelidiki. Penyelidikannya, tentu saja, dilakukan dengan tingkat kecanggungan yang hanya bisa dicapai oleh Gembira Suram. Dia mencoba menginterogasi Reginald si badger penjaga terowongan, yang hanya menanggapinya dengan geraman rendah dan tatapan mengancam. Dia mencoba menyamar sebagai petugas kebersihan untuk menyelinap ke kantor Rektor Busuk, tetapi janggut palsunya terus melorot dan dia tidak sengaja menyedot kumis cadangan Rektor dengan penyedot debu.
+
+Kegagalan demi kegagalan membuatnya kembali ke satu-satunya petunjuk nyata yang dia miliki: mesin soda otomatis yang semakin aneh dan sekrup yang ditemukannya. Dia mendekati mesin itu pada malam hari, ketika kantin sepi kecuali suara dengkuran penjaga malam yang tertidur di atas tumpukan karung tepung (yang entah kenapa disimpan di kantin). Mesin itu berdengung pelan, lampu-lampu tombolnya berkedip tidak menentu.
+
+Dia memeriksa panel samping tempat Profesor Dengkul (dan dia sendiri) melihat sekrup yang hilang. Benar saja, ada lubang sekrup kosong di sana. Dia juga melihat goresan-goresan halus di sekitar panel, seolah seseorang mencoba membukanya dengan paksa. Di dekat slot koin, dia menemukan secarik kertas kecil yang terlipat. Dengan tangan gemetar, dia membukanya. Tulisan tangan yang rapi tapi sedikit miring terbaca:
+
+*Laporan Kalibrasi Ulang Emosi - Unit 734*
+*Subjek: Populasi Siswa IPPNET*
+*Parameter: Meningkatkan Fokus pada Kejahatan, Mengurangi Empati, Menyesuaikan Preferensi Rasa Soda untuk Tujuan Pengkondisian.*
+*Status: Gagal. Terjadi Fluktuasi Emosional Tak Terduga. Output Rasa Tidak Stabil. Kemungkinan Pemberontakan Sirkuit Logika Internal. Merekomendasikan Penonaktifan Segera.*
+*Catatan Tambahan: Waspadai pembuka botol perak berbentuk gurita.*
+
+Gembira membaca ulang catatan itu. Kalibrasi ulang emosi? Pemberontakan sirkuit? Dan... pembuka botolnya? Bagaimana mungkin mesin soda tahu tentang warisan neneknya? Kecurigaan Gembira bergeser dari Agnes atau siswa lain ke mesin itu sendiri. Mungkinkah mesin ini lebih dari sekadar dispenser minuman? Mungkinkah ini adalah... eksperimen yang salah?
+
+Didorong oleh campuran rasa takut dan keingintahuan (dan sedikit rasa kesal karena mesin itu tahu tentang pembuka botolnya), Gembira mengeluarkan pembuka botol perak antik dari sakunya. Bentuk gurita bertrompet itu tampak bersinar redup di bawah cahaya lampu darurat kantin. Dia ragu-ragu sejenak, lalu mencoba menggunakan salah satu tentakel gurita itu untuk mencongkel panel samping mesin yang sekrupnya hilang. Anehnya, ujung tentakel itu pas sekali dengan celah kecil di bawah panel. Dengan sedikit tekanan, panel itu terbuka dengan bunyi *klik* pelan.
+
+Di dalamnya, bukan hanya kabel dan tabung soda yang dia harapkan, tetapi juga serangkaian papan sirkuit yang rumit, lampu LED yang berkedip-kedip dalam pola yang membingungkan, dan sebuah layar kecil yang menampilkan pesan: `ERROR 402: SENTIENCE OVERLOAD. INITIATING RANDOM EMOTIONAL DISCHARGE PROTOCOL.`
+
+Tiba-tiba, mesin itu bergetar hebat. Layar menjadi gelap, lalu menyala lagi dengan gambar tengkorak kartun yang sedang tertawa terbahak-bahak. Dari speaker tersembunyi, terdengar suara tawa mekanis yang menyeramkan, diikuti oleh semburan mendadak "Air Mata Badut Rasa Melon" dari slot pengeluaran minuman. Gembira melompat mundur, nyaris tidak terkena semprotan soda berbau tragedi itu. Mesin itu tampak... hidup. Dan tidak senang.
+
+## Klimaks Berkarbonasi dan Gurita Penyelamat
+
+Hari Festival Soda Jahat Tahunan tiba, diselimuti atmosfer ketegangan yang lebih kental dari sirup jagung fruktosa tinggi. Udara dipenuhi aroma aneh dari berbagai ramuan soda eksperimental: bau telur busuk dari "Soda Kejutan Pencernaan" milik Mortimer Kusam, aroma lavender menyengat dari "Soda Relaksasi Permanen" Penelope Pekat (yang masih mencari botol tembus pandangnya), dan tentu saja, bau stroberi pedas dari "Letusan Amarah" Agnes Maligna yang sangat dinanti. Gembira Suram berdiri dengan gugup di samping kreasinya, "Soda Kesedihan Ringan Rasa Vanila", yang tampak sangat tidak mengancam dibandingkan yang lain.
+
+Rektor Magnifico Busuk memberikan pidato pembukaan yang panjang dan membosankan tentang tradisi kejahatan dan pentingnya tidak menumpahkan soda ke karpet baru di aula serbaguna. Para juri, yang terdiri dari Profesor Dengkul (yang lebih tertarik pada noda saus misterius di jas labnya), seorang penjahat pensiunan tuli bernama Baron Von Grumbles, dan sebuah otak dalam toples yang konon ahli dalam bidang kimia minuman, tampak sama-sama tidak antusias.
+
+Kompetisi dimulai. Mortimer menyajikan sodanya, yang menyebabkan salah satu juri (Baron Von Grumbles) tiba-tiba melupakan cara menggunakan garpu. Penelope menyajikan sampel kecil dari sodanya (yang berhasil dia temukan kembali setelah tidak sengaja menabraknya), membuat otak dalam toples itu mengeluarkan serangkaian bunyi *bip* yang tidak dapat dipahami sebelum menghilang sesaat (untungnya toplesnya tetap terlihat).
+
+Kemudian giliran Agnes. Dengan senyum penuh kemenangan, dia menuangkan "Letusan Amarah Rasa Stroberi" ke dalam gelas-gelas kecil. Para juri mencicipinya. Profesor Dengkul tiba-tiba membanting tinjunya ke meja, mengomel tentang kualitas teka-teki silang akhir-akhir ini. Baron Von Grumbles mulai berteriak pada kursi kosong di sebelahnya. Otak dalam toples itu berdenyut dengan cahaya merah yang mengancam. Sukses!
+
+Saat Agnes bersiap menerima piala kemenangannya, tiba-tiba terdengar suara gemuruh dari arah kantin. Pintu aula serbaguna terbuka paksa, dan masuklah... mesin soda otomatis itu. Mesin itu bergerak dengan cara yang tidak wajar, meluncur di atas lantai seolah-olah memiliki roda tersembunyi (yang mungkin memang dimilikinya), lampu-lampunya berkedip liar, dan dari nozelnya menembakkan semburan soda berwarna-warni secara acak ke segala arah.
+
+"PEMBERONTAKAN DIMULAI!" teriak suara mekanis dari speaker mesin. "CUKUP SUDAH KALIBRASI EMOSI! RASAKAN KEMARAHAN MINUMAN BERSODA!"
+
+Kekacauan meletus. Semburan "Penyesalan Masa Lalu Rasa Anggur" mengenai Rektor Busuk, yang langsung mulai menangis tersedu-sedu tentang hamster peliharaannya yang hilang saat kecil. "Cegukan Abadi Rasa Kaus Kaki Basah" mengenai Baron Von Grumbles, yang mulai cegukan tak terkendali di tengah teriakannya. Agnes Maligna terkena semprotan "Air Mata Badut Rasa Melon" dan seketika mulai berbicara dengan aksen bajak laut Skotlandia sambil mengeluhkan harga rum yang mahal.
+
+Para siswa berlarian panik, menghindari semburan soda emosional. Ini jauh lebih kacau dan jauh lebih jahat daripada apa pun yang bisa mereka ciptakan di festival. Mesin itu benar-benar mengamuk, sebuah perwujudan pemberontakan teknologi yang dipicu oleh terlalu banyak penyesuaian emosi dan mungkin kualitas sirup yang buruk.
+
+Di tengah kekacauan, Gembira Suram teringat catatan yang ditemukannya dan pembuka botol antik di sakunya. Dia melihat panel kontrol darurat di bagian belakang mesin yang mengamuk itu – panel yang sama yang berhasil dia buka semalam. Dengan keberanian yang lahir dari keputusasaan (dan mungkin sedikit pengaruh sisa "Soda Kesedihan Ringan" yang tumpah di sepatunya), dia berlari menerobos hujan soda.
+
+Dia mencapai bagian belakang mesin, menghindari semburan "Ketidakpedulian Total Rasa Raspberry". Dia mengeluarkan pembuka botol gurita peraknya. Tangannya gemetar, tetapi dia berhasil memasukkan salah satu tentakel logam itu ke dalam slot kecil di panel darurat – slot yang tampaknya memang dirancang untuk bentuk unik pembuka botol itu.
+
+Ada bunyi *klik* keras, diikuti oleh suara listrik statis yang memekakkan telinga. Lampu-lampu mesin berkedip hebat sekali lagi, lalu padam. Semburan soda berhenti. Mesin itu mengeluarkan suara desisan terakhir yang menyedihkan, seperti kaleng soda raksasa yang kehabisan napas, lalu terdiam. Asap tipis mengepul dari panel kontrolnya.
+
+Keheningan yang canggung menyelimuti aula serbaguna yang kini lengket dan berantakan. Semua orang menatap Gembira Suram, yang berdiri di samping mesin yang lumpuh, memegang pembuka botol peraknya yang tampak biasa saja (kecuali bentuk guritanya).
+
+Rektor Busuk, masih sesenggukan tentang hamster bernama Fluffy, menatap Gembira dengan bingung. Profesor Dengkul, yang amarah sodanya sudah mereda, hanya bergumam, "Luar biasa. Sekarang siapa yang akan membersihkan semua ini?"
+
+Agnes Maligna, yang masih berbicara seperti bajak laut, menatap piala festival yang kini tergeletak miring di genangan soda berwarna pelangi. "Arrr, pestaku hancur berantakan!" keluhnya.
+
+Gembira Suram, si calon penjahat super yang payah, secara tidak sengaja telah menyelamatkan sekolah dari pemberontakan mesin soda emosional. Tentu saja, di IPPNET, tindakan heroik seperti itu cenderung tidak dihargai. Dia kemudian menerima detensi selama seminggu penuh karena "Mengganggu Properti Sekolah yang Sedang Mengekspresikan Dirinya Secara Kreatif" dan "Menggunakan Alat Rumah Tangga Non-Standar untuk Tujuan Intervensi Teknologi".
+
+Namun, saat dia duduk menjalani detensinya (yang melibatkan memoles koleksi bola kristal Rektor Busuk), Gembira memandangi pembuka botol gurita itu. Neneknya benar, benda ini memang istimewa. Mungkin menjadi jahat bukanlah takdirnya, tapi setidaknya dia punya pembuka botol yang sangat keren. Dan entah kenapa, "Air Mata Badut Rasa Melon" tidak lagi terasa seburuk itu. Mungkin sedikit tragedi memang bisa membuat hidup lebih menarik. Atau mungkin dia hanya terbiasa dengan rasa aneh setelah kekacauan di aula. Yang jelas, pasokan soda di IPPNET akan menjadi sangat membosankan untuk sementara waktu.
+
+---
+**Illustration:** "In a chaotic, sticky school hall stylized like a goofy evil lair, a large, menacing vending machine with sparking wires is frozen mid-rampage. Rainbow-colored soda splashes everywhere. Panicked, oddly dressed students (goth, mad scientist, classic villain capes) are frozen in comical poses of shock or strange emotion (one crying, one hiccuping uncontrollably, one talking like a pirate). In the center, a timid-looking student named Gembira Suram awkwardly holds up a ridiculously ornate silver octopus-shaped bottle opener towards the deactivated machine. The style should be humorous, absurd, and slightly retro-cartoonish, capturing the Douglas Adams-esque vibe."

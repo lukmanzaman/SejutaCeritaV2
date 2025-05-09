@@ -1,0 +1,122 @@
+# Retribusi Debu dan Kutu Dompet
+
+## Formulir 7-Omega dan Keputusasaan Partikulat
+
+Laksmi Paramita adalah seorang seniman yang karyanya, menurut kritikus seni lokal yang hanya satu orang dan kebetulan adalah pamannya sendiri, "memiliki kehalusan yang melampaui pemahaman mata biasa." Ini adalah cara sopan untuk mengatakan bahwa patung-patung Laksmi sangat, sangat kecil. Begitu kecilnya, sehingga sebagian besar kolektor potensial membutuhkan kaca pembesar hanya untuk memastikan mereka tidak sedang menawar harga pada sebutir debu yang kebetulan berbentuk seperti gajah yang sedang bermain terompet. Studio Laksmi, sebuah ruangan bekas gudang di belakang toko roti yang terkenal dengan roti gambangnya yang kerasnya melegenda, dipenuhi rak-rak berisi diorama mini, tokoh-tokoh seukuran kuku jari kelingking, dan pemandangan kota yang muat di dalam tutup botol limun. Dan, tentu saja, debu. Banyak sekali debu. Debu adalah medium sekaligus musuh bebuyutannya.
+
+Suatu Selasa pagi yang muram, saat aroma roti gambang basi merayap masuk melalui celah jendela, kedamaian relatif Laksmi terusik oleh ketukan di pintu. Bukan ketukan biasa yang ramah, melainkan ketukan ritmis, tegas, dan memiliki aura birokrasi yang begitu kental hingga Laksmi bersumpah bisa mencium bau kertas formulir dan keputusasaan samar.
+
+Di depan pintu berdiri seorang pria bernama Gumilar Ponggok. Dia mengenakan setelan abu-abu yang tampaknya menyerap semua cahaya dan keceriaan di sekitarnya. Di kerah bajunya tersemat pin kecil berbentuk tanda tanya terbalik, lambang resmi dari Direktorat Jenderal Retribusi Hal-Hal Kecil (DJRHK), sebuah lembaga pemerintah yang keberadaannya bahkan tidak diketahui oleh sebagian besar pegawai pemerintah lainnya. Gumilar membawa sebuah tas kerja kulit imitasi yang menggembung aneh dan senyum tipis yang tidak mencapai matanya, yang tersembunyi di balik kacamata berbingkai tebal.
+
+"Selamat pagi, Ibu Laksmi Paramita?" suara Gumilar terdengar seperti kerikil yang digiling halus. "Saya Gumilar Ponggok dari DJRHK. Saya di sini sehubungan dengan implementasi kebijakan fiskal baru, khususnya Peraturan Pemerintah Nomor 42-Sigma mengenai Pajak Partikel Atmosfer Non-Esensial, atau PPANE."
+
+Laksmi mengerjap. "Pajak... partikel... apa?"
+
+Gumilar tampak bersinar. Menjelaskan regulasi yang rumit dan tidak masuk akal adalah panggilannya. "Partikel Atmosfer Non-Esensial," ulangnya dengan bangga. "Secara sederhana, ini adalah retribusi yang dikenakan pada akumulasi partikulat udara dalam ruangan yang melebihi ambang batas efisiensi sirkulasi standar, dikalikan dengan faktor okupansi estetis ruangan tersebut."
+
+Laksmi merasa otaknya mulai mengeluarkan asap tipis. "Maksud Anda... pajak debu?"
+
+Gumilar sedikit tersinggung. "Debu adalah istilah awam yang terlalu menyederhanakan, Ibu. PPANE mencakup spektrum partikulat yang lebih luas: serbuk sari ruangan, spora jamur jinak, serat tekstil lepas, fragmen kulit mati non-patogenik, dan tentu saja, debu domestik umum kategori Alfa hingga Gamma. Formulir 7-Omega akan menjelaskan detailnya." Dia menyodorkan setumpuk kertas berwarna kuning pucat yang tampak lebih tebal dari kamus saku.
+
+"Tapi... bagaimana Anda menghitungnya?" tanya Laksmi, masih mencoba memahami konsep dikenai pajak karena rumahnya berdebu. Bukankah itu seperti mengenakan pajak pada udara yang dihirup, hanya sedikit lebih kotor?
+
+Di sinilah Gumilar mengeluarkan alat andalannya dari tas kerja: sebuah benda yang tampak seperti persilangan antara saringan teh antik, antena radio rusak, dan alat pengocok telur. Dia menyebutnya "Partikulator Spektral Portabel seri Mark IV". Gumilar menyalakannya, dan alat itu mengeluarkan suara mendengung pelan dan lampu kecil berwarna oranye mulai berkedip-kedip. Dia mengayunkan alat itu di sekitar studio Laksmi dengan gaya seorang pemburu hantu yang mencari energi negatif.
+
+"Alat ini mengukur densitas partikulat per meter kubik, mengkalibrasinya berdasarkan komposisi material, dan mengkorelasikannya dengan indeks estetika ruangan berdasarkan algoritma kompleks yang melibatkan rasio emas, teori warna dasar, dan tingkat kekacauan visual subjektif," jelas Gumilar dengan lancar, seolah sedang membacakan resep kue.
+
+Laksmi hanya bisa menatap kosong. Dia melirik ke meja kerjanya yang penuh dengan alat-alat ukir mini, botol-botol cat kecil, dan potongan-potongan bahan. Di sudut meja, tergeletak sebuah kotak beludru tua berwarna merah marun, warisan dari nenek buyutnya yang eksentrik. Kotak itu berisi koleksi peniti perak antik, beberapa di antaranya sangat halus sehingga Laksmi sesekali menggunakannya untuk mengukir detail mata pada patung seukuran semut atau menambahkan kilau pada baju zirah ksatria seukuran ujung jari. Peniti-peniti itu berkilauan samar di bawah cahaya lampu neon studio yang berkedip-kedip, tampak sama sekali tidak relevan dengan drama pajak partikulat yang sedang berlangsung.
+
+"Berdasarkan pembacaan awal," kata Gumilar, mematikan Partikulatornya yang sekarang mengeluarkan bunyi *bip-bip* puas, "Studio Anda berada di kuartil atas akumulasi partikulat non-esensial. Estimasi tagihan awal Anda akan dikirim dalam tiga hingga lima hari kerja, atau mungkin enam jika mesin faksimili kami sedang ngambek lagi."
+
+Gumilar memberikan senyum birokratis terakhir, menyerahkan Formulir 7-Omega, dan pergi, meninggalkan Laksmi dalam keadaan linglung, dikelilingi oleh udara studionya yang kini terasa jauh lebih mahal.
+
+## Simfoni Dengung dan Sabotase Mikroskopis
+
+Kehidupan Laksmi setelah kunjungan Gumilar Ponggok berubah menjadi sedikit lebih aneh dari biasanya. Selain rasa cemas akan tagihan pajak debu yang akan datang, ada gangguan baru yang muncul: dengungan. Dengungan bernada rendah, hampir tak terdengar, yang tampaknya berdenyut di sudut-sudut studionya, terutama ketika dia sedang berkonsentrasi penuh pada detail patung miniaturnya. Awalnya, dia mengira itu suara kulkas tua milik toko roti di sebelah, atau mungkin sistem pendingin udara gedung yang sudah uzur. Tapi dengungan itu terasa... personal. Seolah-olah udara di sekitarnya sedang bergumam pelan tentang sesuatu yang sangat penting tapi dalam bahasa yang tidak bisa dia mengerti.
+
+Lalu, mulailah kejadian-kejadian kecil yang mengganggu. Patung ksatria mininya, yang sedang dia kerjakan dengan susah payah, tampak bergeser sepersekian milimeter ke kiri setiap kali dia memalingkan muka. Lem super yang biasa dia gunakan tiba-tiba mengering dalam hitungan detik, sebelum dia sempat menempelkan pedang mini ke tangan sang ksatria. Dan yang paling aneh, debu di sudut ruangan yang biasanya terakumulasi secara acak, kini tampak membentuk pola-pola geometris samar yang mengingatkannya pada tes Rorschach yang sangat membosankan.
+
+Laksmi, yang pada dasarnya adalah orang yang pragmatis di balik profesinya yang imajinatif, mencoba mencari penjelasan logis. Mungkin dia hanya terlalu lelah. Mungkin getaran dari jalan raya di luar menyebabkan pergeseran mikro. Mungkin lemnya sudah kedaluwarsa. Mungkin pola debu itu hanyalah pareidolia, otaknya mencoba mencari makna dalam kekacauan partikulat. Dia bahkan mulai menyalahkan roti gambang, bertanya-tanya apakah ada semacam jamur halusinogenik yang tumbuh di dalamnya dan terbawa udara. Fokusnya tertuju pada stres akibat pajak baru dan keanehan lingkungan fisiknya.
+
+Apa yang Laksmi tidak tahu adalah bahwa studionya bukan hanya tempat kerja, tetapi juga rumah bagi peradaban yang sama sekali berbeda: Komunitas Glorp. Glorp bukanlah alien dalam pengertian kapal luar angkasa dan tentakel hijau. Mereka adalah bentuk kehidupan berbasis energi kesadaran kolektif yang eksis pada skala mikroskopis, menganggap partikel debu sebagai pulau-pulau terapung yang nyaman di lautan udara. Selama bertahun-tahun, mereka hidup damai di studio Laksmi, menikmati ketenangan relatif dan pasokan "pulau debu" yang stabil.
+
+Namun, kedatangan Gumilar Ponggok dan Partikulator Spektral Portabelnya telah mengganggu keseimbangan. Getaran frekuensi rendah yang dipancarkan alat itu, ditambah dengan apa yang oleh Glorp dianggap sebagai "gelombang energi birokrasi negatif" yang pekat dari Gumilar, terasa seperti gempa bumi dan badai mental bagi mereka. Mereka merasa terusik, habitat mereka terancam oleh pengukuran dan kuantifikasi yang dingin. Dengungan yang didengar Laksmi adalah gema kolektif dari ketidaknyamanan mereka, semacam protes sonik mikroskopis. Pergeseran patung, lem yang mengering cepat, pola debu – itu semua adalah upaya canggung Komunitas Glorp untuk "berkomunikasi" atau mungkin melakukan "sabotase kecil-kecilan" sebagai bentuk perlawanan pasif. Mereka tidak bermaksud jahat, hanya sangat terganggu dan sedikit bingung tentang cara berinteraksi dengan makhluk raksasa yang tampaknya terobsesi dengan partikel tempat mereka tinggal.
+
+Beberapa hari kemudian, Gumilar Ponggok kembali untuk melakukan "inspeksi verifikasi partikulat pasca-peringatan." Kali ini dia membawa mesin kopi portabel kecil yang tampak sama muramnya dengan setelannya. "Prosedur standar," katanya, sambil mencolokkan mesin itu ke stopkontak di sudut studio. "Audit pajak yang efisien membutuhkan asupan kafein yang stabil."
+
+Saat Gumilar sedang sibuk mengukur ulang tingkat debu di dekat jendela (yang secara misterius tampak lebih bersih dari sebelumnya, hasil dari upaya Glorp untuk "menyembunyikan" beberapa pulau debu favorit mereka), mesin kopinya mulai mengeluarkan suara mendesis yang tidak menyenangkan. Laksmi dan Gumilar menoleh tepat pada waktunya untuk melihat mesin itu menyemburkan semburan air kopi panas berwarna coklat keruh, langsung mengenai tumpukan formulir pajak yang baru saja disiapkan Gumilar.
+
+"Luar biasa!" seru Gumilar, sambil mencoba menyelamatkan kertas-kertasnya yang basah kuyup. "Pasti ada yang salah dengan kualitas air di gedung ini! Terlalu banyak mineral, atau mungkin... sabotase?" Dia menatap Laksmi dengan curiga.
+
+Laksmi hanya bisa mengangkat bahu, sama bingungnya. Di sudut lain ruangan, tak terlihat dan tak terdengar oleh manusia, Komunitas Glorp merasakan gelombang kepuasan kolektif yang samar. Sabotase mesin kopi mungkin bukan bentuk protes yang paling canggih, tapi itu adalah awal.
+
+## Perak Pembungkam dan Teori Konspirasi Serbuk
+
+Hari-hari berikutnya terasa semakin berat bagi Laksmi. Dengungan di studionya kini seperti teman serumah yang tak diundang dan terus-menerus mengeluh dengan nada monoton. Patung-patungnya semakin sering menunjukkan tanda-tanda "kehidupan" mikro – kepala yang miring sedikit, lengan yang terangkat sepersekian derajat. Dia mulai merasa seperti sedang diawasi, bukan oleh manusia, tetapi oleh debu itu sendiri. Tagihan Pajak Partikel Atmosfer Non-Esensial akhirnya tiba, tercetak di atas kertas berwarna krem dengan tinta biru tua yang tegas, dan jumlahnya cukup untuk membuatnya mempertimbangkan karier alternatif sebagai pembersih cerobong asap profesional.
+
+Suatu sore, dalam keadaan putus asa dan frustrasi, Laksmi memutuskan untuk melakukan pembersihan besar-besaran. Jika dia tidak bisa membayar pajak debu, mungkin dia bisa menghilangkan subjek pajaknya. Dia menyingsingkan lengan baju dan mulai mengelap, menyapu, dan menyedot debu dengan energi seorang yang baru saja menerima tagihan yang mengancam akan menyita koleksi miniatur kesayangannya.
+
+Saat dia membersihkan sudut paling terpencil di bawah meja kerjanya, sudut yang tampaknya menjadi pusat dengungan paling keras, kain lapnya menyenggol kotak beludru merah marun itu. Kotak itu terjatuh dengan bunyi gedebuk pelan, dan peniti-peniti perak antik di dalamnya berhamburan di lantai yang berdebu.
+
+Sambil menggerutu, Laksmi berjongkok untuk memunguti harta warisan nenek buyutnya itu. Salah satu peniti, yang sangat tipis dengan kepala berbentuk bunga kecil, terguling ke celah sempit di antara papan lantai kayu, terjerat dalam gumpalan debu yang membandel. Dengan kesal, Laksmi mengambil peniti itu dan, tanpa berpikir panjang, menggunakannya ujungnya yang tajam untuk mengorek debu keluar dari celah.
+
+Saat itulah keajaiban, atau setidaknya keanehan tingkat tinggi, terjadi. Begitu ujung peniti perak murni itu menyentuh konsentrasi debu yang padat – yang sebenarnya adalah pusat pertemuan utama Komunitas Glorp – dengungan yang telah menyiksanya selama berhari-hari berhenti seketika. Bukan mereda, tapi lenyap. Seolah-olah seseorang mematikan saklar utama alam semesta. Kesunyian yang tiba-tiba terasa begitu pekat hingga hampir menyakitkan telinga. Patung-patung di rak tampak membeku dalam pose mereka. Udara terasa lebih ringan, lebih bersih.
+
+Laksmi berdiri tegak, peniti perak masih di tangannya, menatap sekeliling studio dengan bingung. Apa yang baru saja terjadi? Dia melirik peniti itu, lalu ke celah lantai yang sekarang bebas debu. Mungkinkah? Tidak, itu konyol. Itu hanya kebetulan. Mungkin dia hanya terlalu stres. Dia mengangkat bahu, mengumpulkan sisa peniti, memasukkannya kembali ke dalam kotak beludru, dan meletakkannya dengan hati-hati di rak yang lebih tinggi, jauh dari jangkauan kecerobohannya. Dia tidak menyadari bahwa dia baru saja secara tidak sengaja melakukan tindakan perang biologis skala mikro. Bagi Komunitas Glorp, kontak dengan perak murni terasa seperti disetrum dengan tegangan tinggi sambil dipaksa mendengarkan musik disko yang sangat buruk. Mereka mundur dalam kepanikan kolektif.
+
+Sementara itu, di kantor DJRHK yang suram, Gumilar Ponggok sedang menatap mikroskop dengan intensitas yang mengkhawatirkan. Di bawah lensa, ada sampel debu dari studio Laksmi (dicampur dengan sedikit serbuk kopi dari insiden mesin portabelnya). Tentu saja, yang dia lihat hanyalah debu biasa. Tapi imajinasi Gumilar, yang dipicu oleh kafein berlebih dan paparan birokrasi yang berkepanjangan, melihat lebih dari itu. Dia melihat pola. Dia melihat niat.
+
+"Ini bukan debu biasa," gumamnya pada dirinya sendiri. "Lihat struktur kristal ini... hampir terorganisir. Dan residu kafein ini... jelas merupakan upaya untuk mengkamuflase tanda energi partikulat yang sebenarnya!"
+
+Dia mulai menyusun teori konspirasi yang semakin liar. Laksmi Paramita bukanlah seniman biasa. Dia adalah agen dari sindikat internasional penghindaran pajak yang menggunakan "debu bermusuhan" yang dimanipulasi secara sonik untuk mengganggu petugas pajak dan menyembunyikan aset kena pajak mereka. Mungkin debu itu sendiri memiliki semacam kesadaran kolektif yang jahat. Dia menulis memo panjang lebar kepada atasannya, Ibu Puspita Kelana, Kepala Divisi Kebijakan Fiskal Eksotis, menguraikan teorinya tentang "Ancaman Partikulat Terorganisir".
+
+Ibu Puspita membaca memo itu dengan alis terangkat. Dia mengenal Gumilar sebagai petugas yang teliti, meskipun sedikit terlalu bersemangat. Teorinya tentang debu bermusuhan terdengar seperti plot novel fiksi ilmiah murahan. Dia membalas memo Gumilar dengan satu kalimat singkat: "Gumilar, mungkin Anda perlu mengambil cuti tahunan Anda."
+
+## Penyitaan Partikulat dan Serangan Peniti Tak Sengaja
+
+Gumilar Ponggok bukanlah tipe orang yang mudah menerima saran untuk berlibur, terutama ketika dia merasa berada di ambang pengungkapan konspirasi terbesar dalam sejarah perpajakan partikulat. Mengabaikan memo atasannya, dia memutuskan bahwa tindakan drastis diperlukan. Jika Laksmi Paramita tidak mau bekerja sama, maka aset partikulatnya harus disita untuk analisis lebih lanjut di laboratorium DJRHK (yang sebenarnya hanya sebuah lemari penyimpanan tua dengan beberapa tabung reaksi dan poster tabel periodik yang sudah menguning).
+
+Dengan surat perintah penyitaan "Aset Partikulat Kena Pajak" yang baru dicetak di atas kertas berwarna beige tebal yang berbau penting dan sedikit apak, Gumilar kembali mendatangi studio Laksmi. Kali ini, dia tidak sendirian. Dia membawa dua petugas magang yang tampak sama bingungnya dengan Laksmi, dan sebuah penyedot debu industri yang dimodifikasi khusus dengan filter berlapis-lapis dan kantong sampel steril.
+
+"Ibu Paramita," kata Gumilar dengan nada datar yang berusaha terdengar mengancam, "Sesuai dengan pasal 17 ayat 4b sub-bagian Zeta dari Peraturan PPANE, kami di sini untuk melakukan penyitaan sementara terhadap akumulasi partikulat non-esensial yang teridentifikasi di properti ini."
+
+Laksmi merasa panik. Penyitaan debu? Apa yang akan mereka lakukan selanjutnya, menyita bayangannya? "Tapi... saya belum bisa membayar! Jumlahnya tidak masuk akal!" protesnya.
+
+"Itulah mengapa kami perlu menganalisis komposisi partikulat Anda lebih lanjut," balas Gumilar, memberi isyarat kepada petugas magang untuk mulai menyalakan penyedot debu yang mengeluarkan suara gemuruh seperti pesawat jet mini.
+
+Saat petugas magang mulai mengarahkan moncong penyedot debu ke sudut-sudut ruangan, Laksmi mundur dalam kepanikan. Dia tidak tahu harus berbuat apa. Ini benar-benar absurd. Dalam gerakannya yang panik, sikunya tanpa sengaja menyenggol rak tinggi tempat dia meletakkan kotak beludru berisi peniti perak antik.
+
+Kotak itu jatuh, terbuka di udara, dan menghujani lantai dengan kilauan perak. Puluhan peniti antik menggelinding dan tersebar, beberapa di antaranya berhenti tepat di sekitar kaki Gumilar Ponggok yang sedang mengawasi proses penyitaan dengan tangan terlipat di dada.
+
+Di dunia mikroskopis Komunitas Glorp, ini adalah Kiamat. Mereka, yang dengan hati-hati mulai keluar dari persembunyian setelah insiden peniti tunggal sebelumnya, tiba-tiba terkepung oleh lusinan sumber "radiasi perak" yang menyiksa. Kebetulan, Gumilar Ponggok, dengan "aura birokrasi"-nya yang kuat, bertindak seperti magnet bagi kesadaran kolektif Glorp. Saat peniti-peniti itu mendarat di dekatnya, medan energi Glorp yang terkonsentrasi di sekelilingnya terpapar secara masif.
+
+Hasilnya adalah fenomena yang belum pernah tercatat dalam sejarah fisika partikulat atau hubungan antarspesies mikroskopis. Terdengar suara *zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzt* bernada sangat tinggi, hampir di luar jangkauan pendengaran manusia, namun cukup untuk membuat anjing di ujung jalan melolong tiba-tiba.
+
+Gumilar Ponggok merasakan sensasi yang belum pernah dia alami sebelumnya. Dunia di sekelilingnya mulai berputar liar. Warna-warna dinding studio meleleh menjadi pola kaleidoskopik ungu neon dan hijau limau. Telinganya berdenging seperti seribu lebah marah terperangkap dalam toples. Dia merasa mual dan pusing hebat, seolah-olah baru saja naik roller coaster yang dirancang oleh seniman surealis mabuk. Dia terhuyung mundur, menatap Laksmi dengan mata terbelalak ngeri.
+
+"Anda... Anda melakukannya lagi!" serunya, suaranya bergetar. "Anda... menggunakan Senjata Debu! Serangan Akustik Partikulat Frekuensi Tinggi!"
+
+Sebelum Laksmi sempat memproses tuduhan absurd itu, Gumilar Ponggok kehilangan keseimbangan dan ambruk dengan bunyi gedebuk yang tidak elegan di atas tumpukan karung berisi sampel debu sitaan. Petugas magang mematikan penyedot debu dan menatap pemandangan itu dengan mulut ternganga. Laksmi hanya bisa berdiri terpaku, dikelilingi peniti perak yang berkilauan dan seorang petugas pajak yang pingsan karena apa yang tampaknya merupakan overdosis... debu? Atau perak? Atau birokrasi?
+
+## Promosi Tak Terduga dan Migrasi Mikroskopis
+
+Gumilar Ponggok dilarikan ke Klinik Kesehatan Pegawai Negeri Sipil terdekat. Diagnosis resmi adalah "Vertigo Akut Akibat Stres Kerja Berkepanjangan dan Kemungkinan Intoleransi Kafein Tingkat Lanjut." Namun, laporan insiden yang ditulis Gumilar sebelum kesadarannya menyerah pada pusaran warna ungu dan hijau – laporan yang penuh dengan istilah seperti "Agresi Partikulat Bersenjata," "Resonansi Perak Defensif," dan "Konspirasi Debu Skala Penuh" – entah bagaimana berhasil sampai ke meja Ibu Puspita Kelana.
+
+Ibu Puspita, Kepala Divisi Kebijakan Fiskal Eksotis, membaca laporan itu sambil menyeruput teh melati dari cangkir porselen tipis. Dia adalah seorang wanita yang telah melihat banyak hal aneh dalam karirnya di bidang perpajakan (termasuk usulan pajak atas mimpi buruk dan retribusi untuk penggunaan kata sifat berlebihan), tetapi laporan Gumilar kali ini benar-benar berada di liga yang berbeda. Tentu saja, dia tidak percaya sepatah katapun tentang senjata debu atau konspirasi partikulat. Gumilar jelas sudah terlalu lama menghirup udara kantor yang pengap.
+
+Namun, Ibu Puspita juga seorang birokrat yang pragmatis dan cerdik. Dia melihat sebuah peluang dalam kegilaan ini. Kebijakan Pajak Partikel Atmosfer Non-Esensial (PPANE) mulai menimbulkan banyak keluhan dan publisitas negatif. Media menyebutnya "Pajak Napas Kotor" dan kartunis politik menggambarkannya sebagai pemerintah yang mencoba memungut pajak dari udara hampa. Insiden Gumilar, meskipun konyol, memberikan alasan sempurna untuk membatalkan kebijakan yang tidak populer ini tanpa harus mengakui bahwa kebijakan itu sendiri memang dari awal sudah konyol.
+
+Dengan beberapa goresan pena dan beberapa rapat komite yang sangat membosankan, PPANE secara resmi dibatalkan, dengan alasan "penemuan potensi risiko keamanan partikulat tak terduga yang memerlukan kajian mendalam lebih lanjut." Publik menyambut berita itu dengan kelegaan dan sedikit kebingungan.
+
+Namun, pemerintah tidak pernah melewatkan kesempatan untuk menciptakan sumber pendapatan baru. Sebagai pengganti PPANE, diperkenalkanlah "Pajak Progresif Atas Kepemilikan Benda Tajam Berbahan Dasar Logam Perak Murni Produksi Pra-Republik." Kebijakan ini, yang tampaknya muncul entah dari mana, secara kebetulan sempurna menargetkan koleksi peniti perak antik Laksmi Paramita.
+
+Laksmi menerima dua surat dalam satu hari. Yang pertama, surat pembatalan tagihan pajak debu yang membuatnya hampir menangis karena lega. Yang kedua, surat tagihan pajak baru untuk koleksi peniti nenek buyutnya, yang jumlahnya, secara kebetulan yang luar biasa, hampir sama dengan tagihan pajak debu sebelumnya. Dia duduk di studionya yang kini sunyi senyap, menatap peniti-peniti perak yang berkilauan di dalam kotak beludru, bertanya-tanya apakah dia telah terperangkap dalam semacam lelucon kosmik yang sangat rumit atau apakah dia benar-benar sudah kehilangan akal sehatnya.
+
+Sementara itu, Gumilar Ponggok, setelah pulih dari "vertigo"-nya, mendapat kejutan. Dia dipromosikan. Bukan hanya promosi biasa, tetapi dia diangkat menjadi Kepala Sub-Direktorat Ancaman Partikulat Non-Konvensional dan Interferensi Logam Mulia, sebuah posisi yang baru diciptakan khusus untuknya. Posisi itu tidak memiliki staf, tidak memiliki anggaran nyata, dan tidak memiliki tugas yang jelas selain "memantau potensi ancaman partikulat di masa depan." Gumilar menerimanya dengan bangga, yakin bahwa usahanya telah diakui dan bahwa dia sekarang berada di garis depan pertahanan nasional melawan debu jahat.
+
+Dan bagaimana dengan Komunitas Glorp? Setelah trauma ganda akibat Partikulator dan serangan peniti perak massal, mereka memutuskan bahwa studio Laksmi, yang dulunya merupakan surga partikulat, kini terlalu berbahaya. Mereka melakukan eksodus mikroskopis besar-besaran. Tujuan baru mereka: sistem ventilasi udara Gedung Pusat Arsip Pajak Nasional. Logika mereka sederhana: tempat itu penuh dengan kertas tua, udaranya jarang berganti, dan yang terpenting, kemungkinan seseorang membawa atau, lebih buruk lagi, menjatuhkan koleksi peniti perak antik di sana sangatlah kecil. Itu adalah tempat teraman, paling membosankan, dan paling tidak mungkin diganggu di seluruh negeri.
+
+Cerita berakhir dengan Laksmi Paramita memegang satu peniti perak antik di tangannya, memutarnya di bawah cahaya lampu, mencoba memahami logika bengkok alam semesta yang baru saja menimpanya. Di sisi lain kota, di dalam labirin koridor berdebu Gedung Pusat Arsip Pajak Nasional, di antara tumpukan formulir 7-Omega yang terlupakan dan laporan audit yang tak terbaca, dengungan samar yang baru mulai terdengar, sangat pelan, seolah-olah udara itu sendiri sedang berbisik tentang kebijakan pajak yang lebih aneh lagi yang akan datang.
+
+---
+**Illustration:** "A bewildered, middle-aged tax officer in a drab grey suit (Gumilar Ponggok) is collapsing onto a pile of burlap sacks labeled 'DUST SAMPLES'. He looks dizzy, seeing swirling purple and green colors. Around his feet on the dusty floor of an artist's messy studio are dozens of scattered antique silver pins glinting menacingly. In the background, a woman (Laksmi Paramita) stares in disbelief, holding an empty velvet box. The scene has a bizarre, chaotic, yet bureaucratic feel. Style: Absurdist cartoon with hints of bureaucratic realism."

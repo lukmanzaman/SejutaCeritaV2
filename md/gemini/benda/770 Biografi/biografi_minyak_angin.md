@@ -1,0 +1,112 @@
+# Riwayat Wangi Seorang Cendekiawan Roda Dua
+
+Ini adalah kisah tentang seorang pria yang mendedikasikan hidupnya untuk sebuah bidang studi yang, terus terang saja, mungkin hanya ada di kepalanya sendiri. Namun, seperti banyak hal penting dalam sejarah peradaban—penemuan roda, domestikasi alpukat, atau seni melipat serbet menjadi bentuk angsa—dedikasinya menghasilkan sesuatu yang, yah, setidaknya cukup menarik untuk diceritakan, terutama jika Anda sedang tidak punya kerjaan lain. Tokoh kita adalah Profesor Alif Nugraha Sanjaya-Puspawirata III, dan obsesinya adalah sesuatu yang biasanya hanya Anda perhatikan ketika hidung tersumbat atau digigit nyamuk nakal: minyak angin.
+
+## Kelahiran dan Aroma Pertama
+
+Alif Nugraha Sanjaya-Puspawirata III lahir pada suatu Selasa Kliwon yang lembap, di sebuah kota kecil yang terkenal karena dua hal: produksi kerupuk udang terenak se-kabupaten (menurut plakat perunggu sumbangan pabrik kerupuk itu sendiri) dan tingkat kelembapan udara yang membuat lumut tumbuh subur bahkan di gagang pintu kulkas. Kelahirannya, seperti banyak peristiwa penting lainnya, ditandai oleh sebuah insiden kecil yang kelak membentuk jalan hidupnya. Bukan penampakan bintang jatuh atau kunjungan tiga orang bijak membawa emas, kemenyan, dan voucher belanja, melainkan sebotol Minyak Angin Cap Merpati Terbang yang terguling dari meja bidan.
+
+Botol kecil berwarna hijau itu menggelinding anggun melintasi lantai ubin yang retak, berhenti tepat di dekat keranjang bayi Alif. Aromanya yang menusuk—campuran kompleks antara menthol, kamper, minyak kayu putih, dan sesuatu yang samar-samar mirip kenangan liburan ke pantai yang gagal—menguar ke udara, menjadi aroma pertama yang benar-benar terdaftar dalam sistem olfaktori sang bayi Alif. Konon, menurut catatan samar-samar dari bibi buyutnya yang cenderung melebih-lebihkan, Alif kecil tidak menangis seperti bayi normal. Ia malah bersin tiga kali dengan ritme yang aneh, seolah sedang mencoba menangkap melodi tersembunyi dalam aroma tersebut.
+
+Masa kecil Alif diwarnai oleh kehadiran konstan minyak angin. Ibunya, seorang wanita praktis yang percaya bahwa hampir semua penyakit, dari masuk angin hingga patah hati ringan, dapat disembuhkan dengan olesan minyak angin dan secangkir teh manis hangat, memastikan Alif tak pernah jauh dari botol hijau keramat itu. Insiden formatif lainnya terjadi saat Alif berusia tujuh tahun. Ketika mencoba memperbaiki rantai sepedanya yang lepas dengan antusiasme berlebih dan pengetahuan mekanik yang minim, ia tak sengaja menumpahkan sebotol penuh Minyak Angin Cap Merpati Terbang ke seluruh gir dan rantai.
+
+Alih-alih membersihkannya, Alif kecil terpana. Sepedanya kini tidak hanya berfungsi (setelah ayahnya turun tangan), tetapi juga mengeluarkan aroma khas yang menenangkan setiap kali dikayuh. Pengalaman ini menanamkan benih gagasan aneh di benaknya: ada hubungan mendalam antara aroma minyak angin dan mekanisme pergerakan roda dua. Sebuah gagasan yang, pada orang normal, akan menguap secepat aroma minyak angin itu sendiri. Tapi Alif bukanlah orang normal. Ia adalah Alif Nugraha Sanjaya-Puspawirata III, dan otaknya bekerja dengan cara yang sedikit berbeda, mungkin karena paparan dini terhadap uap menthol konsentrasi tinggi.
+
+## Lorong Akademis Universitas Terpencil Entah Berantah
+
+Setelah melalui sistem pendidikan nasional dengan nilai yang tidak terlalu mengesankan tapi juga tidak terlalu buruk—cukup untuk tidak membuat orang tuanya khawatir berlebihan tapi juga tidak cukup untuk dipamerkan di reuni keluarga—Alif menemukan pelabuhan akademisnya di Universitas Terpencil Entah Berantah (UTEB). UTEB adalah institusi pendidikan tinggi yang lokasinya, sesuai namanya, agak sulit dipastikan di peta mana pun, dan lebih terkenal karena tim catur fakultas tekniknya yang legendaris daripada kontribusi ilmiahnya.
+
+Di UTEB, Alif mengambil jurusan Sosiologi Antropologi Terapan, sebuah bidang yang cukup luas untuk menampung minatnya yang semakin spesifik dan aneh. Disertasinya, yang berjudul "Studi Kasus Etnografi Mini Mengenai Preferensi Aroma Minyak Angin di Kalangan Pedagang Pasar Pagi Kompleks Cinderamata Jaya Abadi," berhasil membuatnya lulus, meskipun dengan beberapa catatan dari dosen penguji mengenai relevansi topik dan penggunaan kata "menguar" yang berlebihan.
+
+Setelah lulus, secara mengejutkan (terutama bagi dirinya sendiri), Alif ditawari posisi sebagai dosen junior di almamaternya. Di sinilah ia mulai mendedikasikan sebagian besar waktu luangnya—dan sebagian besar waktu mengajarnya, jika kita jujur—untuk mengembangkan obsesi masa kecilnya menjadi sebuah 'bidang studi'. Ia mulai mengumpulkan data, mewawancarai pengguna minyak angin, dan menghabiskan berjam-jam mengamati orang-orang yang mengoleskan cairan beraroma itu di pelipis, dada, atau perut mereka.
+
+Di lorong-lorong UTEB yang remang-remang dan beraroma campuran kapur barus dan fotokopian basi inilah Alif bertemu dengan rival akademisnya, Dr. Esmeralda Sutjipto. Dr. Esmeralda adalah seorang ahli Psikologi Komparatif Hewan Pengerat Kecil, yang penelitian utamanya berfokus pada "Analisis Pola Ketukan Jari pada Kaleng Kerupuk Sebagai Prediktor Perilaku Agresi pada Tikus Sawah (Rattus argentiventer)". Keduanya sering terlibat dalam perdebatan sengit di kantin fakultas mengenai validitas metodologi masing-masing, yang biasanya berakhir dengan Dr. Esmeralda menuduh penelitian Alif "tidak lebih dari sekumpulan anekdot berbau menthol," sementara Alif membalas bahwa setidaknya penelitiannya tidak melibatkan risiko digigit subjek penelitiannya. Persaingan mereka menjadi legenda minor di UTEB, seringkali lebih seru daripada pertandingan catur antar-departemen itu sendiri.
+
+Salah satu poin perdebatan utama mereka adalah tentang batch produksi Minyak Angin Cap Merpati Terbang. Alif bersikeras bahwa variasi minor dalam proporsi bahan baku antar batch—yang seringkali tidak terdeteksi oleh hidung awam—memiliki dampak signifikan pada efek psikologis pengguna. Ia bahkan mulai mengoleksi botol-botol dari batch produksi yang berbeda, masing-masing diberi label tanggal dan nomor seri (yang seringkali harus ia tebak sendiri karena tintanya luntur). Dr. Esmeralda menganggap ini sebagai puncak absurditas, menyatakan bahwa "variasi aroma itu kemungkinan besar hanya karena botolnya disimpan di dekat gudang penyimpanan terasi milik pabrik sebelah." Argumen ini, tentu saja, hanya semakin memacu semangat Profesor Alif.
+
+## Teori Resonansi Aromatik dan Komunitas Setang Licin
+
+Bertahun-tahun mengajar mata kuliah yang sama ("Pengantar Teori-Teori Sosial Klasik dan Kontemporer, dengan Sedikit Singgungan pada Minyak Angin Jika Waktu Memungkinkan") dan melakukan 'penelitian lapangan' di pangkalan ojek dan pos ronda, Profesor Alif akhirnya merumuskan apa yang dianggapnya sebagai *magnum opus*-nya: Teori Resonansi Aromatik Sinkronisitas Keseimbangan Roda (TRASKBR).
+
+Teori ini, dalam istilah yang paling sederhana (yang tetap saja rumitnya bukan main), menyatakan bahwa molekul-molekul aroma tertentu dari Minyak Angin Cap Merpati Terbang (terutama dari batch produksi antara tahun 1987 hingga 1993, yang menurut Profesor Alif memiliki 'nada dasar kayu putih yang lebih bulat') dapat berinteraksi dengan medan energi halus yang dihasilkan oleh putaran roda sepeda onthel. Interaksi ini, menurutnya, menciptakan sebuah 'resonansi' yang tidak hanya meningkatkan rasa keseimbangan pengendara tetapi juga, dalam kasus yang jarang terjadi, dapat menyelaraskan pikiran pengendara dengan 'kesadaran kolektif sepeda onthel' di sekitarnya.
+
+Tentu saja, teori ini disambut dengan skeptisisme luas, bahkan di lingkungan UTEB yang sudah terbiasa dengan keanehan. Jurnal-jurnal akademis menolak manuskripnya dengan sopan (atau tidak terlalu sopan), seringkali menyarankan agar Profesor Alif mempertimbangkan untuk berlibur panjang atau mungkin mencoba hobi baru, seperti merajut atau mengumpulkan perangko.
+
+Namun, Profesor Alif tidak gentar. Ia menemukan 'bukti' teorinya di tempat yang tak terduga: sebuah komunitas penggemar sepeda onthel tua yang menyebut diri mereka "Paguyuban Setang Licin dan Beraroma". Kelompok ini, yang bertemu setiap Minggu pagi di alun-alun kota untuk bersepeda bersama dan bertukar cerita tentang karat dan suku cadang langka, ternyata memiliki ritual unik. Sebelum memulai perjalanan, mereka serempak mengoleskan Minyak Angin Cap Merpati Terbang (secara kebetulan, merek favorit mereka) pada setang sepeda masing-masing.
+
+Profesor Alif, dengan antusiasme seorang penjelajah yang menemukan suku terasing, segera bergabung dengan paguyuban ini. Ia menghabiskan waktu berbulan-bulan mengamati ritual mereka, mencatat pola olesan (ada yang melingkar, ada yang zig-zag, ada yang hanya di bagian pegangan kanan), dan mewawancarai anggota mengenai 'pengalaman bersepeda' mereka setelah ritual. Ia menemukan korelasi (yang menurut Dr. Esmeralda murni kebetulan dan efek plasebo) antara pola olesan tertentu dan laporan subjektif mengenai "perasaan lebih menyatu dengan sepeda" atau "kemampuan menghindari lubang jalan secara intuitif."
+
+Profesor Alif yakin ia telah menemukan bukti nyata TRASKBR. Para anggota Paguyuban Setang Licin, meskipun tidak sepenuhnya memahami jargon ilmiah Profesor Alif, merasa senang ada seorang 'cendekiawan' yang menganggap serius kebiasaan mereka. Mereka bahkan mengangkat Profesor Alif sebagai 'Penasihat Kehormatan Bidang Aromaterapi Peronthelan'.
+
+## Kontroversi Tutup Botol dan Bisikan Antar Fakultas
+
+Penelitian Profesor Alif mencapai titik krusial ketika ia mulai fokus pada detail yang lebih kecil: tutup botol Minyak Angin Cap Merpati Terbang. Ia memperhatikan bahwa selama bertahun-tahun, desain tutup botol telah mengalami beberapa perubahan minor. Ada yang bergerigi halus, ada yang kasar, ada yang memiliki logo merpati timbul yang sedikit berbeda ukurannya.
+
+Obsesinya pada tutup botol ini menjadi bahan gunjingan baru di UTEB. Orang-orang berbisik bahwa Profesor Alif akhirnya benar-benar kehilangan akal sehatnya. Dr. Esmeralda bahkan secara terbuka menyatakan dalam sebuah seminar fakultas (yang topiknya sebenarnya tentang etika penelitian pada amfibi) bahwa "fokus pada tutup botol minyak angin adalah tanda pasti dari keputusasaan intelektual."
+
+Namun, Profesor Alif memiliki 'alasan'. Ia mengembangkan sub-teori dalam kerangka TRASKBR, yang ia sebut "Hipotesis Segel Aromatik Resonan". Menurut hipotesis ini, desain tutup botol memengaruhi cara uap minyak angin keluar saat botol dibuka pertama kali, menciptakan 'pola pelepasan aroma awal' yang berbeda. Pola ini, klaimnya, berinteraksi secara berbeda dengan hidung pengguna dan, entah bagaimana, memengaruhi potensi resonansi dengan sepeda onthel.
+
+Ia menghabiskan waktu berbulan-bulan mencari botol-botol minyak angin tua dengan jenis tutup spesifik, terutama tutup botol produksi terbatas tahun 1989 yang memiliki gerigi asimetris dan logo merpati yang sedikit miring ke kiri. Tutup botol ini, menurut catatannya yang semakin rumit, menghasilkan 'resonansi keseimbangan optimal'. Koleksi tutup botolnya, yang kini disimpan dalam kotak beludru bekas perhiasan, menjadi harta karun pribadinya. Detail kecil ini, yang tampak seperti puncak kegilaan bagi orang luar, diam-diam menyimpan potensi yang tak terduga. Tanpa disadari oleh Profesor Alif sendiri, obsesinya pada tutup botol spesifik ini akan memainkan peran penting dalam babak selanjutnya hidupnya.
+
+## Undangan Tak Terduga ke Panggung Dunia
+
+Suatu pagi yang cerah, ketika Profesor Alif sedang sibuk mengukur diameter tutup botol minyak angin dengan jangka sorong pinjaman dari laboratorium fisika (yang dipinjam dengan alasan 'kalibrasi instrumen pengukur kebulatan'), sebuah email tiba di kotak masuk UTEB-nya yang jarang diperiksa. Email tersebut berasal dari panitia penyelenggara "Konferensi Global Tahunan ke-17 tentang Dinamika Fluida Non-Newtonian pada Permukaan Licin" (KGT17-DFNNPSL), yang akan diadakan di sebuah kota metropolis nun jauh di sana.
+
+Isi email tersebut pada dasarnya adalah undangan standar bagi para akademisi untuk mengirimkan abstrak penelitian. Bagaimana email ini bisa sampai ke Profesor Alif adalah sebuah misteri kecil; kemungkinan besar terjadi kesalahan dalam sistem mailing list panitia, atau mungkin ada campur tangan takdir yang memiliki selera humor yang aneh. Yang jelas, Profesor Alif membaca deskripsi konferensi tersebut—tentang aliran zat kental, tegangan permukaan, dan koefisien gesekan—dan otaknya langsung membuat koneksi yang hanya bisa dibuat oleh Profesor Alif.
+
+"Fluida non-Newtonian... permukaan licin... INI DIA!" serunya di ruang kerjanya yang pengap, membuat tumpukan kertas berisi diagram pola olesan minyak angin berjatuhan. "Minyak angin jelas merupakan fluida non-Newtonian dalam kondisi tertentu! Dan setang sepeda yang diolesi... itu permukaan licin! TRASKBR sangat relevan!"
+
+Dengan semangat membara, Profesor Alif segera menyusun abstrak penelitiannya, mengganti beberapa istilah kunci agar terdengar lebih 'ilmiah' dan 'sesuai' dengan tema konferensi. Ia mengganti "aroma" dengan "dispersi partikulat volatil", "keseimbangan pengendara" dengan "optimalisasi stabilitas biomekanik pada antarmuka manusia-mesin", dan "kesadaran kolektif sepeda onthel" dengan "fenomena keterhubungan kuantum-mekanis dalam sistem roda-berputar". Ia bahkan menyertakan referensi samar tentang "pengaruh geometri tutup wadah terhadap viskositas lapisan tipis fluida"—sebuah anggukan halus pada obsesi tutup botolnya.
+
+Yang lebih mengejutkan lagi, beberapa minggu kemudian, ia menerima email balasan: abstraknya diterima untuk presentasi poster. Kemungkinan besar, panitia peninjau, yang terdiri dari fisikawan dan insinyur material yang sangat serius, membaca abstrak Profesor Alif dengan kebingungan total, menganggapnya sebagai semacam metafora teoretis yang sangat canggih atau mungkin lelucon akademis yang rumit, dan memutuskan untuk menerimanya demi 'keragaman perspektif'. Atau mungkin mereka hanya kelelahan setelah meninjau ratusan abstrak tentang polimer dan suspensi koloid. Apapun alasannya, Profesor Alif Nugraha Sanjaya-Puspawirata III akan berangkat ke panggung dunia.
+
+## Sepeda Onthel, Minyak Angin, dan Dinamika Fluida
+
+Hari presentasi poster di KGT17-DFNNPSL tiba. Aula konferensi dipenuhi oleh para ilmuwan berwajah serius yang berdiskusi tentang persamaan Navier-Stokes, reologi, dan tribologi. Di sudut ruangan, di antara poster-poster yang penuh dengan grafik rumit dan rumus matematika, berdiri Profesor Alif di samping posternya yang... berbeda.
+
+Posternya menampilkan diagram skematik sepeda onthel, panah-panah bergelombang yang mewakili 'aliran energi aromatik', dan foto-foto close-up berbagai jenis tutup botol Minyak Angin Cap Merpati Terbang. Di samping poster, sebagai 'alat peraga', ia membawa sebuah sepeda onthel tua (yang berhasil ia selundupkan ke ruang konferensi dengan menyamar sebagai 'instalasi seni kinetik eksperimental') dan sekeranjang kecil berisi botol-botol Minyak Angin Cap Merpati Terbang dari berbagai batch produksi.
+
+Para peserta konferensi yang berjalan melewati posternya biasanya akan melirik, mengerutkan kening, bertukar pandang bingung dengan rekan mereka, dan kemudian mempercepat langkah menuju poster tentang simulasi aliran lumpur di pipa pengeboran minyak lepas pantai. Namun, beberapa jiwa pemberani (atau mungkin hanya tersesat) berhenti untuk bertanya.
+
+"Permisi," kata seorang fisikawan muda dengan aksen Eropa Timur yang kental, menunjuk ke diagram sepeda. "Apa hubungan... *bicycle*... ini dengan tegangan antarmuka?"
+
+Profesor Alif tersenyum lebar, matanya berbinar. "Aha! Pertanyaan bagus! Ini bukan sekadar *bicycle*, kolega muda. Ini adalah *platform* uji resonansi! Lihat," ia mengambil sebotol minyak angin dengan tutup gerigi asimetris tahun 1989 yang berharga. "Fluida non-Newtonian ini, ketika diaplikasikan ke permukaan licin setang ini," ia mendemonstrasikan dengan mengoleskan sedikit minyak ke setang sepeda onthelnya, "tidak hanya mengurangi koefisien gesekan statis, tetapi juga—dan ini kuncinya—menginduksi osilasi frekuensi tinggi pada lapisan batas molekuler volatilnya!"
+
+Fisikawan muda itu tampak semakin bingung. "Osilasi... volatil?"
+
+"Tepat!" sahut Profesor Alif. "Dan osilasi ini, yang dipengaruhi oleh geometri mikro tutup botol—perhatikan gerigi asimetris ini, sangat penting!—beresonansi dengan putaran roda, menciptakan medan stabilitas harmonik yang..."
+
+Saat Profesor Alif sedang asyik menjelaskan teorinya dengan gestur tangan yang antusias, melambaikan botol minyak angin seperti dirigen orkestra, seorang anggota panitia senior mendekat. Ia adalah Profesor Dr. Quentin Quibble, seorang pakar terkemuka dalam bidang mekanika fluida kompleks yang wajahnya selalu tampak seolah baru saja mencicipi lemon basi.
+
+"Profesor... Sanjaya-Puspawirata, bukan?" tanya Profesor Quibble, melirik curiga pada sepeda onthel dan keranjang minyak angin. "Ada sedikit kebingungan mengenai relevansi... *aplikasi*... penelitian Anda dengan tema utama konferensi kami."
+
+"Tidak ada kebingungan sama sekali, Profesor!" balas Alif dengan ceria. "Ini adalah studi kasus fundamental tentang interaksi fluida-permukaan dalam konteks sistem biomekanik dinamis! Saya bahkan membawa data empiris!" Ia menunjuk pada grafik tulisan tangan di posternya yang menunjukkan 'tingkat penghindaran lubang intuitif' versus 'tahun produksi minyak angin'.
+
+Profesor Quibble memijat pelipisnya. "Ya, tapi... minyak angin? Sepeda tua? Resonansi aromatik?"
+
+Tepat pada saat itu, terjadi sesuatu yang tak terduga. Salah satu lampu sorot di langit-langit aula, yang mungkin dipasang oleh kontraktor yang sedikit ceroboh, tiba-tiba lepas dari dudukannya dan mulai jatuh tepat ke arah Profesor Quibble. Para ilmuwan lain berteriak kaget.
+
+Namun, Profesor Alif, yang instingnya telah terasah oleh bertahun-tahun bersepeda dengan setang licin dan 'resonansi aromatik', bereaksi seketika. Dengan gerakan refleks yang mengejutkan gesitnya, ia mendorong sepeda onthelnya ke depan. Roda depan sepeda, yang masih sedikit basah oleh olesan Minyak Angin Cap Merpati Terbang batch 1989, membentur kaki Profesor Quibble, membuatnya tersandung ke belakang tepat saat lampu sorot menghantam lantai di tempat ia berdiri beberapa detik sebelumnya.
+
+Keheningan melanda aula, diikuti oleh gumaman tak percaya. Profesor Quibble, yang duduk di lantai dengan ekspresi campuran antara syok dan kebingungan, menatap Profesor Alif, lalu ke sepeda onthel, lalu ke pecahan lampu sorot.
+
+"Bagaimana... bagaimana Anda tahu?" tanyanya terbata-bata.
+
+Profesor Alif hanya tersenyum misterius, menepuk-nepuk setang sepedanya yang beraroma menthol. "Resonansi Aromatik Sinkronisitas Keseimbangan Roda, Profesor," katanya dengan nada penuh arti. "Dan tentu saja, tutup botol yang tepat."
+
+Meskipun tidak ada yang benar-benar memahami penjelasannya, insiden itu menjadi buah bibir konferensi. Poster Profesor Alif tiba-tiba ramai dikunjungi, bukan karena orang memahami teorinya, tetapi karena mereka ingin melihat 'Profesor Minyak Angin Penyelamat' dan sepeda onthel ajaibnya. Abstraknya, secara ironis, memenangkan penghargaan 'Pendekatan Paling Inovatif terhadap Keselamatan Laboratorium', meskipun tidak ada laboratorium yang terlibat sama sekali.
+
+## Warisan yang Menguar dan Sedikit Lengket
+
+Profesor Alif Nugraha Sanjaya-Puspawirata III kembali ke UTEB sebagai pahlawan lokal yang tak terduga. Kisah penyelamatan heroiknya (yang dibumbui dengan detail-detail yang semakin absurd setiap kali diceritakan ulang) mendahului kedatangannya. Ia disambut dengan spanduk sederhana bertuliskan "Selamat Datang Kembali, Pahlawan Aromatik UTEB!" yang dipasang oleh Paguyuban Setang Licin.
+
+Dr. Esmeralda Sutjipto, meskipun masih skeptis terhadap TRASKBR, harus mengakui bahwa setidaknya Profesor Alif memiliki refleks yang bagus. "Mungkin ada hubungannya dengan paparan menthol jangka panjang yang meningkatkan kewaspadaan perifer," gumamnya, sebelum kembali meneliti apakah tikus lebih suka kerupuk udang atau kerupuk bawang.
+
+Profesor Alif melanjutkan 'penelitiannya', kini dengan sedikit lebih banyak kredibilitas (atau setidaknya toleransi) dari rekan-rekannya. Ia tidak pernah berhasil membuktikan TRASKBR secara ilmiah yang dapat diterima oleh komunitas fisika global, tetapi ia berhasil menginspirasi lahirnya 'Cabang Studi Aromaterapi Kinetik' di Fakultas Sosiologi Antropologi Terapan UTEB, sebuah cabang studi yang hanya memiliki satu dosen (dirinya sendiri) dan segelintir mahasiswa yang kebanyakan mendaftar karena mengira akan ada praktik pijat gratis.
+
+Warisan Profesor Alif bukanlah teori yang merevolusi ilmu pengetahuan, melainkan sebuah pengingat bahwa obsesi, sekecil dan seaneh apapun, dapat membawa seseorang ke tempat-tempat yang tak terduga—termasuk aula konferensi internasional tentang dinamika fluida. Ia juga meninggalkan koleksi tutup botol Minyak Angin Cap Merpati Terbang terlengkap di dunia (kemungkinan besar), yang kini dipajang di sudut perpustakaan UTEB, di samping piala catur legendaris fakultas teknik.
+
+Hidupnya adalah bukti bahwa signifikansi tidak selalu diukur dari skala penemuan, tetapi kadang-kadang dari aroma khas yang ditinggalkannya dan cerita absurd yang menyertainya. Sebuah cerita yang, seperti aroma Minyak Angin Cap Merpati Terbang itu sendiri, akan menguar perlahan, meninggalkan kesan yang samar-samar hangat, sedikit lengket, dan tak dapat dijelaskan sepenuhnya.
+
+---
+**Illustration:** "An Indonesian professor, Professor Alif Nugraha Sanjaya-Puspawirata III, wearing slightly oversized glasses and a batik shirt, nervously presenting a poster at a serious scientific conference. The poster shows diagrams of an old Dutch-style bicycle ('sepeda onthel') with wavy arrows representing 'aromatic energy' flowing from a bottle of 'Minyak Angin Cap Merpati Terbang' (generic green menthol oil bottle) towards the bicycle wheels. Next to the poster is the actual bicycle and a basket full of menthol oil bottles. In the background, serious-looking international scientists in suits look utterly confused and bewildered by the presentation. One scientist, Professor Quibble, is shown stumbling backwards as a spotlight falls from the ceiling, narrowly missing him thanks to the professor pushing the bicycle. The overall style should be slightly exaggerated and humorous."

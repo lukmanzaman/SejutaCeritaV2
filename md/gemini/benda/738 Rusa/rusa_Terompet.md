@@ -1,0 +1,90 @@
+# Sang Maestro Bertanduk dari Hutan Jati Gelisah
+
+Di Kota Angin Sepoi-Sepoi Basah, sebuah pemukiman yang namanya terdengar lebih mirip ramalan cuaca ketimbang lokasi geografis, keanehan adalah menu sarapan sehari-hari. Namun, bahkan bagi standar kota yang warganya menganggap kompetisi menatap dinding sebagai olahraga ekstrem, kemunculan Rinaldo, seekor rusa jantan dengan ambisi musikal yang membingungkan, adalah sebuah catatan kaki yang cukup tebal dalam sejarah lokal yang sudah penuh dengan coretan absurd. Rinaldo bukan sekadar rusa; ia adalah calon maestro terompet yang paling tidak mungkin dalam sejarah perkakas tiup logam.
+
+## Babak Pertama: Panggilan Jiwa di Antara Semak Belukar
+
+Semua bermula di Hutan Jati Gelisah, sebuah hutan yang dinamai demikian bukan karena pohon jatinya resah, melainkan karena nyamuk-nyamuk di sana memiliki kecenderungan untuk berdengung dengan nada minor yang melankolis. Di pinggiran hutan inilah Pak Sardjono, seorang pensiunan pemain terompet dari orkes keroncong ibu kota yang kariernya terhenti akibat insiden alergi terhadap tepuk tangan meriah, menghabiskan sore harinya. Ia biasa duduk di tunggul pohon favoritnya, meniupkan nada-nada sendu dari terompet tua merk "Gema Senja" miliknya, sebuah instrumen yang kilauannya sudah lama menyerah pada karat namun suaranya masih mampu membuat daun-daun berguguran dengan gaya dramatis.
+
+Suatu sore, saat Pak Sardjono sedang melatih ulang lagu "Bengawan Solo" dengan interpretasi yang menurutnya "lebih jujur secara emosional" (yang bagi pendengar awam terdengar seperti terompetnya sedang sakit perut), sesosok makhluk mengamatinya dari balik rerimbunan pakis haji. Itu adalah Rinaldo. Rusa jantan itu berdiri mematung, telinganya yang lebar berkedut-kedut menangkap setiap vibrasi melodi. Matanya yang biasanya hanya menunjukkan minat pada pucuk daun muda atau bahaya predator kini memancarkan sesuatu yang baru: kekaguman yang mendalam, atau mungkin hanya kebingungan tingkat tinggi. Sulit dibedakan pada rusa.
+
+Selama berminggu-minggu, Rinaldo menjadi penonton setia. Ia mempelajari setiap gerakan Pak Sardjono, dari cara bibirnya mengerucut hingga cara jari-jarinya menari di atas katup-katup terompet. Tentu saja, Rinaldo tidak punya bibir seperti manusia, apalagi jari. Ia punya moncong basah dan kuku belah. Detail teknis ini tampaknya luput dari perhatiannya saat itu, terbuai oleh pesona suara logam yang melengking namun (menurut Rinaldo) penuh perasaan itu. Di dalam kepalanya yang dipenuhi pikiran-pikiran rusa seperti "di mana rumput terenak?" atau "apakah macan tutul itu sedang diet?", sebuah obsesi baru mulai berakar: ia *harus* memainkan benda berkilau itu.
+
+Pak Sardjono, yang penglihatannya sudah tidak setajam dulu dan pendengarannya selektif (terutama terhadap keluhan tetangga), awalnya tidak menyadari kehadiran penggemar setianya. Ia mengira bunyi gemerisik di semak-semak hanyalah angin, atau mungkin tupai yang sedang berlatih parkour. Hingga suatu hari, saat ia meletakkan terompetnya sejenak untuk menyeruput kopi jahe dari termos bututnya, Rinaldo mengambil langkah berani. Ia keluar dari persembunyian, mendekati terompet itu dengan hati-hati, lalu menyundulkan moncongnya ke corong terompet dengan penuh harap.
+
+Hasilnya tentu saja bukan nada merdu. Hanya bunyi "plok" basah diikuti hembusan udara hangat beraroma rumput fermentasi. Pak Sardjono terkejut bukan kepalang, hampir menumpahkan kopi jahenya yang berharga. "Astaga!" serunya. "Rusa! Sedang apa kau dengan Gema Senja-ku?"
+
+Rinaldo hanya menatapnya dengan mata bulat besar, lalu kembali mencoba menyundul corong terompet, kali ini sambil mengeluarkan suara mirip erangan putus asa. Pak Sardjono, setelah keterkejutan awalnya reda, mengamati rusa itu dengan kening berkerut. Ada semacam pemahaman aneh di mata hewan itu. "Kau... kau mau main terompet?" tanyanya, lebih pada dirinya sendiri daripada pada rusa itu. Rinaldo merespons dengan anggukan antusias, sejauh seekor rusa bisa mengangguk tanpa terlihat seperti sedang mencoba mencabut rumput dengan lehernya. Saat itulah Pak Sardjono menyadari bahwa sore harinya di Hutan Jati Gelisah akan menjadi jauh lebih menarik, dan mungkin sedikit lebih berlendir.
+
+## Babak Kedua: Tantangan Anatomi dan Solusi Tak Lazim
+
+Mengajari rusa bermain terompet ternyata lebih sulit dari yang dibayangkan. Masalah pertama dan paling mendasar adalah anatomi. Rinaldo tidak memiliki bibir yang bisa diketatkan untuk menghasilkan *buzzing* yang benar, fondasi dari semua permainan alat tiup logam. Upaya awalnya lebih mirip meniup balon yang bocor daripada memainkan instrumen. Moncongnya terlalu lebar dan basah.
+
+Masalah kedua adalah katup. Terompet Gema Senja memiliki tiga katup yang perlu ditekan dalam kombinasi berbeda untuk menghasilkan nada yang bervariasi. Rinaldo hanya punya kuku kaki depan. Mencoba menekan katup dengan kuku terbukti sia-sia. Ia hanya berhasil menggores permukaan logam dan sesekali membuat kakinya terkilir.
+
+Pak Sardjono, yang awalnya menganggap ini sebagai hiburan sore semata, mulai merasa tertantang. Ia melihat determinasi di mata Rinaldo (atau mungkin hanya pantulan sinar matahari, ia tidak yakin). Ia mulai berpikir di luar kotak. Atau, dalam kasus ini, di luar kandang.
+
+"Kita butuh solusi," gumam Pak Sardjono pada Rinaldo suatu sore, sambil mengelap liur rusa dari terompetnya dengan saputangan bermotif batik mega mendung. Rinaldo hanya mengunyah sehelai daun sambil menatap terompet dengan penuh kerinduan.
+
+Berita tentang rusa yang ingin jadi musisi menyebar cepat di Kota Angin Sepoi-Sepoi Basah. Reaksi warga beragam. Bu Lilis, pemilik warung kopi "Seduh Sendu" yang terkenal dengan Susu Kental Manis Cap "Gigi Rontok"-nya yang legendaris (konon saking manisnya bisa membuat gigi sensitif bergetar), menyatakan keprihatinannya. "Nanti kalau dia mainnya fals, bisa-bisa ayam-ayam saya berhenti bertelur!" keluhnya sambil mengaduk kopi pelanggannya dengan sendok yang agak bengkok. Susu kental manis ini, patut dicatat, memiliki kekentalan yang hampir menyerupai lem kayu dan aroma vanila yang bisa tercium dari blok sebelah.
+
+Namun, ada juga yang melihat potensi. Mas Bejo, seorang mekanik lokal serba bisa yang bengkelnya dipenuhi barang-barang aneh hasil eksperimen gagal (termasuk pemanggang roti yang bisa meramal cuaca, walau akurasinya masih kalah dengan aplikasi ponsel), merasa terpanggil. "Tantangan teknis!" serunya saat mendengar masalah Rinaldo. "Ini butuh pendekatan interdisipliner antara zoologi, akustik, dan teknik mesin rongsokan!"
+
+Mas Bejo mengunjungi sesi latihan Pak Sardjono dan Rinaldo. Setelah observasi mendalam (yang melibatkan pengukuran lingkar moncong Rinaldo dan analisis sudut optimal kuku kakinya), ia kembali ke bengkelnya dengan kepala penuh ide. Beberapa hari kemudian, ia kembali dengan sebuah prototipe.
+
+Itu adalah sebuah konstruksi aneh yang terbuat dari corong minyak bekas, selang taman, beberapa tuas dari mesin tik rusak, dan bantalan karet dari sandal jepit Swallow. Alat itu dirancang untuk dipasang di moncong Rinaldo. Corong minyak berfungsi sebagai *mouthpiece* darurat, selang taman menyalurkan udara ke terompet, dan sistem tuas memungkinkan Rinaldo mengoperasikan katup dengan gerakan menyundul atau menggesekkan tanduknya pada tuas yang tepat.
+
+"Ini 'Moncong Melodi Mark I'," jelas Mas Bejo bangga. "Agak kasar, tapi secara teori bisa bekerja."
+
+Percobaan pertama dengan Moncong Melodi Mark I menghasilkan serangkaian bunyi kentut logam yang memekakkan telinga. Namun, setelah beberapa penyesuaian (termasuk melumasi katup terompet yang macet dengan sedikit Susu Kental Manis Cap "Gigi Rontok" milik Bu Lilis yang 'dipinjam' Mas Bejo karena sifatnya yang licin dan tahan lama), Rinaldo berhasil menghasilkan nada pertamanya. Itu bukan nada yang indah. Lebih mirip suara klakson truk sekarat. Tapi itu adalah sebuah nada. Rinaldo tampak sangat bangga, mengibaskan ekornya dengan gembira. Pak Sardjono menepuk-nepuk leher Rinaldo, sementara Mas Bejo mencatat data dengan serius di buku catatannya yang sampulnya terbuat dari kaleng biskuit bekas. Kemajuan, betapapun sumbangnya, telah tercapai.
+
+## Babak Ketiga: Latihan Intensif dan Harmoni Hutan yang Terganggu
+
+Dengan bantuan Moncong Melodi Mark I (yang kemudian disempurnakan menjadi Mark II dengan tambahan pegas dari jam weker bekas dan reflektor sepeda untuk gaya), Rinaldo memulai latihan intensifnya di bawah bimbingan Pak Sardjono. Hutan Jati Gelisah kini tidak hanya dipenuhi dengungan nyamuk melankolis, tapi juga oleh suara terompet yang dimainkan dengan semangat membara namun akurasi yang, yah, masih perlu banyak perbaikan.
+
+Pak Sardjono mencoba mengajarkan tangga nada dasar. "Do... Re... Mi..." ia mencontohkan dengan sabar. Rinaldo mencoba meniru, menghasilkan sesuatu yang terdengar seperti "Moooo... Rrrr... Mbekk..." dalam versi logam. Hewan-hewan lain di hutan bereaksi dengan cara mereka sendiri. Monyet-monyet mulai menirukan suara terompet Rinaldo dengan pekikan sumbang, menciptakan paduan suara hutan yang paling aneh. Burung-burung kedasih yang biasanya bernyanyi merdu kini terdengar seperti sedang mencoba memainkan jazz avant-garde tanpa latihan. Bahkan tupai-tupai yang biasanya sibuk berlarian kini sering terlihat duduk termenung di dahan, seolah merenungkan makna di balik kebisingan baru ini.
+
+Latihan tidak selalu mulus. Suatu hari, Rinaldo terlalu bersemangat saat mencoba nada tinggi, membuat salah satu tuas di Moncong Melodi Mark II patah. Di hari lain, ia tanpa sengaja menyedot seekor kumbang badak ke dalam selang taman, menghasilkan nada tersumbat yang aneh sampai kumbang itu berhasil keluar dari corong terompet dengan ekspresi bingung.
+
+Pak Sardjono juga menghadapi tantangannya sendiri. Bagaimana menjelaskan konsep *staccato* pada makhluk yang komunikasinya terbatas pada kibasan ekor dan dengusan? Bagaimana mengajarkan ritme pada hewan yang jam internalnya diatur oleh matahari dan rasa lapar? Ia mulai menggunakan metode pengajaran yang tidak konvensional. Ia menggunakan irama ketukan biji jati yang jatuh sebagai metronom alami. Ia mencoba menghubungkan nada-nada dengan jenis-jenis daun yang berbeda (meskipun ini lebih sering berakhir dengan Rinaldo memakan alat peraganya).
+
+Di Kota Angin Sepoi-Sepoi Basah, opini publik masih terbelah. Beberapa warga mulai terbiasa dengan suara latihan Rinaldo, menganggapnya sebagai bagian dari lanskap suara kota yang unik, seperti suara penjual tahu bulat di sore hari atau dengkuran Pak RT saat rapat desa. Namun, Bu Lilis tetap skeptis. "Kemarin pelanggan saya pesan kopi pahit, tapi pas dengar suara terompet Rinaldo, kopinya jadi manis sendiri saking stresnya!" keluhnya, sambil menunjuk sekaleng Susu Kental Manis Cap "Gigi Rontok" seolah itu adalah barang bukti. Narator cerita ini sedikit meragukan klaim tersebut, namun mencatatnya demi kelengkapan anekdot lokal.
+
+Sementara itu, Mas Bejo terus melakukan inovasi. Terinspirasi oleh keluhan tentang volume suara Rinaldo yang kadang terlalu keras atau terlalu pelan, ia mulai bereksperimen dengan material akustik lokal. Ia memperhatikan bahwa Tahu Kedelai Akustik, produk tahu lokal yang terkenal karena teksturnya yang kenyal dan kemampuannya memantulkan suara dengan cara yang aneh (konon jika dijatuhkan di lantai keramik bisa menghasilkan gema selama tiga detik), mungkin bisa dimanfaatkan. Ia mulai merancang sistem amplifikasi alami menggunakan beberapa papan tahu yang disusun strategis di sekitar area latihan Rinaldo. Hasilnya? Suara terompet Rinaldo kini terdengar lebih... bergema. Dan sedikit beraroma kedelai.
+
+## Babak Keempat: Debut Panggung dan Simfoni Kekacauan
+
+Puncak dari perjalanan musikal Rinaldo datang bersamaan dengan Festival Tahunan Kota Angin Sepoi-Sepoi Basah. Festival ini biasanya diisi dengan lomba panjat pinang yang batangnya dilumuri oli bekas, balap karung zig-zag, dan tentu saja, panggung hiburan rakyat. Tahun ini, atas usulan Pak Sardjono (dan sedikit lobi dari Mas Bejo yang ingin memamerkan sistem amplifikasi tahu-nya), Rinaldo diundang untuk tampil.
+
+Kabar ini disambut dengan antusiasme bercampur kecemasan. Akankah Rinaldo membanggakan kota? Atau akankah penampilannya menjadi bencana musikal yang akan dikenang selama bertahun-tahun (kemungkinan besar yang kedua)?
+
+Malam pertunjukan tiba. Panggung sederhana didirikan di alun-alun kota, dihiasi lampu kelap-kelip dan umbul-umbul. Sistem amplifikasi Tahu Kedelai Akustik Mas Bejo berdiri megah di sisi panggung, memantulkan cahaya lampu dengan permukaan putihnya yang lembab. Udara dipenuhi aroma jagung bakar, kembang api, dan sedikit aroma tahu fermentasi dari sistem amplifikasi.
+
+Rinaldo, mengenakan Moncong Melodi Mark III (versi terbaru dengan tambahan lonceng kecil yang berbunyi setiap kali ia berhasil mencapai nada C mayor), tampak gugup. Ia menggesek-gesekkan kukunya di tanah panggung yang terbuat dari papan kayu. Pak Sardjono berdiri di sampingnya, memberikan instruksi terakhir. "Ingat, Rinaldo, mainkan dari hati. Atau dari perut. Terserahlah, yang penting tiup."
+
+MC acara, seorang pemuda lokal dengan gaya rambut mohawk yang sedikit miring, mengumumkan penampilan Rinaldo dengan penuh semangat. "Dan sekarang, penampilan yang kita tunggu-tunggu! Sebuah harmoni antara alam liar dan teknologi rongsokan! Sambutlah... Rinaldo sang Rusa Bertiup!"
+
+Rinaldo melangkah ke tengah panggung, Moncong Melodinya berkilauan di bawah lampu. Keheningan menyelimuti penonton. Ia mengambil napas dalam-dalam (sejauh rusa bisa mengambil napas dalam-dalam), menempelkan moncongnya ke corong minyak, dan mulai meniup.
+
+Nada pertama yang keluar... sebenarnya tidak terlalu buruk. Agak fals, memang, dan sedikit bergetar, tapi bisa dikenali sebagai nada pembuka lagu "Gambang Suling". Penonton menahan napas. Pak Sardjono mengangguk memberi semangat.
+
+Namun, saat Rinaldo mencoba masuk ke bagian lagu yang lebih kompleks, masalah mulai muncul. Salah satu katup, yang mungkin masih lengket karena residu Susu Kental Manis Cap "Gigi Rontok", macet. Rinaldo, dalam kepanikannya, menyundul tuas katup terlalu keras. Tuas itu tidak hanya bergerak, tapi terlepas dan terbang mengenai salah satu papan Tahu Kedelai Akustik.
+
+Papan tahu itu, yang memang terkenal resonan, bergetar hebat dan jatuh menimpa kabel mikrofon. Terjadilah *feedback* melengking yang memekakkan telinga, diperkuat oleh papan-papan tahu lainnya. Suara itu mengejutkan Rinaldo, yang secara refleks melompat mundur, menabrak tumpukan sound system di belakangnya.
+
+Kekacauan pun terjadi. Sound system roboh, menghasilkan bunyi dentuman keras. Lampu panggung berkedip-kedip lalu padam sebagian. Rinaldo, yang terkejut, mulai berlari panik di atas panggung, Moncong Melodinya masih terpasang dan sesekali mengeluarkan bunyi klakson acak saat ia bergerak. Penonton berteriak, sebagian karena kaget, sebagian karena geli. Bu Lilis terlihat pingsan di kerumunan, meskipun beberapa orang menduga ia hanya memanfaatkan situasi untuk tidur siang sejenak.
+
+Di tengah kekacauan itu, Rinaldo secara tidak sengaja menginjak pedal efek gitar yang entah bagaimana ada di panggung, menghasilkan suara *wah-wah* yang aneh dari terompetnya setiap kali ia melangkah. Selama beberapa detik, alun-alun kota dipenuhi simfoni absurd dari *feedback*, dentuman, teriakan penonton, klakson terompet rusa, dan efek *wah-wah* yang tidak disengaja. Itu adalah momen musik avant-garde yang paling murni dan tidak terencana.
+
+Akhirnya, Mas Bejo berhasil mematikan sistem suara utama. Rinaldo, melihat kesempatan, melompat dari panggung dan berlari kembali menuju Hutan Jati Gelisah, meninggalkan Moncong Melodinya yang sedikit penyok di tengah panggung.
+
+## Epilog: Gema yang Tersisa
+
+Setelah insiden Festival Tahunan, Kota Angin Sepoi-Sepoi Basah kembali ke rutinitasnya yang sedikit miring. Penampilan Rinaldo menjadi legenda lokal, diceritakan ulang dengan berbagai versi yang semakin lama semakin absurd. Ada yang bilang Rinaldo sebenarnya memainkan sonata Mozart dengan sempurna sebelum sound system meledak. Ada juga yang bersumpah mendengar Rinaldo mengumpat dalam bahasa rusa kuno.
+
+Pak Sardjono kembali memainkan terompetnya sendirian di tepi hutan, meskipun sesekali ia bersumpah mendengar gema terompet sumbang dari kejauhan. Mas Bejo menyimpan Moncong Melodi Mark III sebagai artefak berharga di bengkelnya, di sebelah pemanggang roti peramal cuaca. Tahu Kedelai Akustik kembali menjadi bahan makanan pokok, meskipun beberapa orang kini mengunyahnya dengan lebih hati-hati, takut tahu itu tiba-tiba beresonansi. Susu Kental Manis Cap "Gigi Rontok" tetap menjadi primadona di warung Bu Lilis, kekentalannya yang legendaris kini juga dianggap sebagai pelumas serbaguna.
+
+Rinaldo sendiri tidak pernah lagi terlihat mencoba mendekati terompet. Namun, para penebang kayu dan pencari jamur kadang-kadang melaporkan mendengar suara aneh dari kedalaman Hutan Jati Gelisah. Bukan suara terompet, melainkan semacam siulan melodi yang kompleks, dimainkan dengan menggunakan rongga hidung dan mungkin beberapa helai daun yang diatur sedemikian rupa. Sepertinya, sang maestro bertanduk itu telah menemukan instrumen barunya, yang lebih sesuai dengan anatominya. Musik, dalam bentuknya yang paling aneh sekalipun, selalu menemukan jalannya. Dan di Kota Angin Sepoi-Sepoi Basah, itu adalah hal yang sangat normal.
+
+---
+**Illustration:** "A wide-eyed deer (Rinaldo) stands awkwardly on a makeshift wooden stage at night, wearing a bizarre contraption on its snout made of a funnel, garden hose, and typewriter levers attached to an old, slightly rusty trumpet. Several large, slightly wobbly panels of white tofu are arranged behind him like crude amplifiers. One tofu panel is cracked. In the foreground, a small crowd of confused but mildly amused Indonesian townspeople watch, one woman dramatically fainted, and a man with a lopsided mohawk MCs into a microphone. Scattered stage lights illuminate the chaotic, slightly absurd scene."

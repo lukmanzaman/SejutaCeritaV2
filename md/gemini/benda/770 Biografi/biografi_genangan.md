@@ -1,0 +1,64 @@
+# Riwayat Hidup Sebuah Cekungan Air di Aspal Retak
+
+Ini adalah kisah tentang sebuah entitas yang sering diabaikan, namun menyimpan sejarah lebih kaya daripada buku teks sejarah paling tebal sekalipun. Sebuah biografi, bukan tentang manusia agung atau peristiwa gemilang, melainkan tentang Genangan Abadi Cikapundung VII, sebuah cekungan air yang kharismatik di sudut jalan kota kecil yang selalu lupa namanya sendiri.
+
+## Prolog: Suara dari Dasar yang Lembap
+
+Perkenalkan, saya Kancing. Bukan sembarang kancing, tapi Kancing Kemeja Flanel Motif Tartan Merah-Hijau yang tercerabut paksa dari induknya—sebuah kemeja milik seorang mahasiswa filsafat yang terlalu bersemangat saat berdebat tentang makna kerupuk udang—sekitar tiga dekade lalu, menurut perhitungan siklus bulan sabit yang terpantul di permukaan majikan saya saat ini. Sejak saat itu, saya menjadi penghuni tetap, sekaligus sejarawan tidak resmi, dari Genangan Abadi Cikapundung VII. Anda mungkin menganggap genangan air hanyalah fenomena meteorologis sementara, kumpulan air hujan yang tak punya tujuan. Ah, betapa naifnya! Genangan yang saya tinggali ini adalah monumen hidup, saksi bisu peradaban skala mikro, dan subjek biografi yang akan saya paparkan ini. Saya menulis (atau lebih tepatnya, mendiktekan getaran melalui medium air ke seekor cacing tanah simpatik bernama Budi yang berjanji akan mengetiknya) riwayat hidup Genangan yang mulia ini.
+
+## Bab I: Kelahiran Sang Legenda Cair
+
+Tidak ada catatan pasti kapan Genangan Abadi Cikapundung VII (selanjutnya disebut GAC VII demi efisiensi dan menghindari keausan pada pita suara getar saya) lahir. Legenda urban setempat—yang biasanya disebarkan oleh kucing-kucing liar yang gemar bergosip di malam hari—menyebutkan bahwa ia terbentuk akibat tangisan seorang raksasa yang sedih karena kehilangan kunci motornya. Versi lain, yang lebih diterima di kalangan akademisi lumut dan ganggang, menyatakan bahwa GAC VII adalah hasil dari kombinasi unik antara penurunan kualitas aspal jalan era Orde Baru, sistem drainase kota yang dirancang oleh seseorang yang tampaknya lebih memahami seni melipat origami daripada hidrologi, dan sebuah peristiwa hujan meteor lokal yang membawa spora kehidupan purba (salah satunya mungkin leluhur saya, tapi ini masih spekulasi).
+
+Yang pasti, GAC VII menempati sebuah depresi di persimpangan Jalan Kenangan Manis dan Gang Buntu Harapan. Lokasinya strategis: cukup dekat dengan warung kopi legendaris "Kopi Kental Mantap Djaja" untuk menangkap aroma robusta pagi, namun cukup jauh dari jalur utama untuk menghindari penguapan paksa oleh knalpot bus antarkota yang terlalu bersemangat.
+
+Masa kecil GAC VII, menurut cerita turun-temurun para protozoa, diwarnai oleh pantulan langit biru yang naif dan awan-awan berbentuk aneh (salah satunya pernah mirip persis dengan tapir yang sedang bermain ukulele). Interaksi pertamanya dengan dunia luar adalah melalui tetesan embun pagi yang membawa berita dari dedaunan pohon angsana di dekatnya, dan tentu saja, kunjungan pertama kaki-kaki mungil anak-anak sepulang sekolah yang menganggapnya sebagai danau miniatur untuk kapal kertas mereka yang ambisius namun rapuh.
+
+## Bab II: Interaksi Awal dengan Peradaban Roda Dua dan Empat
+
+Seiring waktu, GAC VII tumbuh menjadi entitas yang lebih kompleks. Ia belajar membedakan antara jejak ban sepeda kurir paket yang tergesa-gesa (seringkali membawa aroma kardus basah yang khas) dengan pola tapak ban motor bebek modifikasi yang knalpotnya meraung seperti singa ompong. Ia menjadi saksi bisu pertengkaran kecil antara pengendara motor yang bersenggolan spion, tawar-menawar alot antara ibu-ibu dan tukang sayur keliling, hingga momen-momen puitis ketika lampu jalanan mulai menyala dan permukaannya berkilauan seperti hamparan berlian imitasi murahan.
+
+Salah satu figur penting dalam periode ini adalah Pak Sobirin, seorang penjual balon gas keliling yang memiliki kebiasaan unik: setiap sore, sebelum pulang, ia akan berhenti sejenak di tepi GAC VII, menatap pantulan balon-balonnya di permukaan air, dan menghela napas panjang. Tidak ada yang tahu apa yang dipikirkannya. Mungkin ia merenungkan sifat fana kebahagiaan yang diwakili oleh balon-balonnya, atau mungkin ia hanya lelah dan kakinya pegal. GAC VII, dalam kebijaksanaannya yang tenang, tidak pernah bertanya. Ia hanya menawarkan pantulan yang setia, kadang sedikit beriak jika ada angin iseng lewat.
+
+Interaksi dengan kendaraan roda empat lebih bersifat traumatis namun membentuk karakter. Cipratan dahsyat dari mobil yang melaju kencang saat hujan adalah semacam ujian ketahanan bagi GAC VII dan penghuninya (termasuk saya, yang harus berpegangan erat pada sehelai daun busuk agar tidak terlempar ke dimensi lain). Namun, setiap cipratan juga membawa 'oleh-oleh' berupa partikel-partikel baru: serpihan debu dari kota lain, remah biskuit dari jendela mobil yang terbuka, bahkan sesekali, selembar uang kertas pecahan kecil yang segera menjadi rebutan antara saya dan beberapa kerikil oportunis.
+
+## Bab III: Zaman Keemasan Refleksi dan Krisis Kekeruhan
+
+Ada periode, yang oleh komunitas alga dikenang sebagai "Era Kejernihan Agung", di mana GAC VII mencapai puncak kejernihan estetikanya. Ini biasanya terjadi setelah hujan deras yang membersihkan, diikuti oleh beberapa hari cerah tanpa angin. Pada masa ini, permukaannya seperti cermin sempurna. Ia memantulkan fasad Warung Kopi Kental Mantap Djaja dengan detail menakjubkan, termasuk poster grup musik dangdut lawas yang sudah pudar warnanya. Ia menangkap siluet burung gereja yang bertengger di kabel listrik, membuatnya tampak seperti kaligrafi alam yang rumit.
+
+Di masa inilah GAC VII mulai mengembangkan semacam kesadaran filosofis. Melalui pantulan, ia 'melihat' dunia luar. Ia merenungkan dualitas antara realitas dan refleksi. Apakah kucing yang sedang minum di tepinya itu nyata, ataukah hanya interpretasi cair dari konsep 'kucing'? Apakah langit di atas sana benar-benar biru, ataukah itu hanya warna yang dipinjamkan sementara kepadanya? Pertanyaan-pertanyaan ini sering menjadi bahan diskusi hangat di antara saya dan seekor jentik nyamuk bernama Asep (sebelum ia mencapai kedewasaan dan terbang meninggalkan kami semua menuju takdirnya yang berdengung).
+
+Namun, zaman keemasan tidak bertahan selamanya. Musim kemarau membawa ancaman penyusutan. GAC VII akan mengerut, garis pantainya mundur, meninggalkan cincin lumpur kering sebagai tanda perjuangannya. Ini adalah masa-masa introspeksi yang kelam. Di sisi lain, musim hujan lebat membawa krisis identitas yang berbeda. GAC VII akan meluap, menyatu dengan genangan-genangan lain yang lebih kecil dan fana di sekitarnya. Batas-batas dirinya menjadi kabur. Apakah ia masih GAC VII, ataukah ia telah menjadi bagian dari sesuatu yang lebih besar, lebih anonim? Periode ini sering diwarnai dengan masuknya 'imigran' baru: tutup botol plastik, bungkus permen, bahkan sekali waktu, sebuah gigi palsu bagian atas yang menimbulkan kehebohan selama seminggu. Kekeruhan menjadi norma, kejernihan menjadi kemewahan langka.
+
+## Bab IV: GAC VII dalam Budaya Pop Lokal
+
+Meskipun sering dianggap remeh, GAC VII secara tak sadar telah menyusup ke dalam tatanan budaya lokal. Anak-anak di sekitar Jalan Kenangan Manis memiliki permainan khusus yang disebut "Lompati Genangan Keberuntungan". Aturannya sederhana: siapa yang bisa melompati GAC VII tanpa terciprat akan mendapatkan keberuntungan sepanjang hari (biasanya berupa tambahan kerupuk saat makan siang). Kegagalan berarti harus mentraktir teman-temannya es potong.
+
+Ada juga mitos urban yang beredar di kalangan remaja tanggung. Konon, jika sepasang kekasih menatap pantulan mereka bersama di permukaan GAC VII saat bulan purnama tepat di atas kepala, cinta mereka akan abadi seperti... yah, seperti genangan itu sendiri, yang kadang ada kadang tiada tapi selalu kembali. Tentu saja, keakuratan mitos ini sangat diragukan, terutama mengingat kualitas pantulan GAC VII yang seringkali lebih mirip lukisan abstrak pasca-impresionis daripada cermin romantis.
+
+Bahkan Warung Kopi Kental Mantap Djaja pun terpengaruh. Pemiliknya, Bang Jampang, pernah menciptakan menu minuman spesial bernama "Es Kopi Cikapundung VII", yang pada dasarnya adalah kopi hitam dingin dengan tambahan cincau hitam yang dipotong acak-acakan, menyerupai benda-benda misterius yang kadang mengapung di GAC VII. Rasanya? Cukup... menarik.
+
+Pengaruh terbesar GAC VII mungkin terletak pada kemampuannya untuk menjadi kanvas bagi refleksi yang tak terduga. Suatu kali, seorang seniman jalanan iseng menggambar wajah tersenyum dengan kapur di aspal tepat di tepi GAC VII. Saat air pasang, pantulan wajah itu di permukaan air tampak berkerut dan berubah-ubah ekspresi tergantung pada riak air, menciptakan karya seni kinetik yang tidak disengaja dan sangat absurd.
+
+## Bab V: Periode Kontemplasi dan Ancaman Modernisasi
+
+Memasuki dekade ketiga keberadaannya (menurut kalender Kancing Flanel saya), GAC VII tampak lebih tenang, lebih bijaksana. Ia telah menyaksikan pergantian musim yang tak terhitung jumlahnya, ribuan langkah kaki, ratusan ban yang melindas tepiannya. Ia telah menjadi rumah bagi generasi mikroorganisme, tempat minum bagi serangga dan burung, serta objek perenungan bagi manusia-manusia seperti Pak Sobirin.
+
+Namun, ancaman baru mulai muncul di cakrawala (atau lebih tepatnya, di ujung jalan). Isu tentang proyek perbaikan drainase kota mulai santer terdengar. Kata-kata seperti "pembetonan", "saluran tertutup", dan "peningkatan infrastruktur" mulai beredar di antara obrolan pelanggan warung kopi Bang Jampang. Bagi GAC VII, ini adalah ancaman pemusnahan eksistensial. Hilangnya dirinya berarti hilangnya sebuah ekosistem mikro, sebuah arsip sejarah cair, sebuah cermin alam yang unik.
+
+Saya, sebagai sejarawan setianya, merasa cemas. Bagaimana nasib koleksi tutup botol langka yang telah saya kurasi di dasar genangan? Bagaimana dengan komunitas bakteri fotosintetik yang baru saja berhasil mengembangkan varian warna ungu yang sangat modis? Dan yang terpenting, bagaimana dunia akan mengenang GAC VII jika riwayat hidup ini belum selesai ditulis (atau diketik oleh Budi si cacing)?
+
+Pak Sobirin pun tampak gelisah. Ia kini lebih sering berhenti di tepi GAC VII, tatapannya lebih kosong, helaan napasnya lebih panjang. Mungkin ia merasakan aura ketidakpastian yang sama. Atau mungkin harga gas helium untuk balonnya naik lagi. Sulit untuk memastikannya.
+
+## Bab VI: Warisan Sebuah Cekungan Air
+
+Terlepas dari masa depannya yang tidak pasti, GAC VII telah meninggalkan warisan yang tak terhapuskan di sudut kecil kota ini. Ia adalah pengingat bahwa sejarah tidak hanya milik para pahlawan atau bangunan megah, tetapi juga bisa ditemukan di tempat-tempat paling sederhana dan tak terduga. Ia adalah metafora tentang ketahanan, tentang kemampuan untuk menemukan keindahan dalam genangan keruh, tentang siklus kehidupan yang terus berputar—menguap, mengembun, jatuh, menggenang, lalu menguap lagi.
+
+Ia mengajarkan kita tentang pentingnya perspektif. Dari sudut pandang seekor semut, GAC VII adalah lautan luas. Dari sudut pandang burung di angkasa, ia hanyalah titik kecil berkilauan. Dari sudut pandang saya, sebuah kancing yang terdampar, ia adalah alam semesta, rumah, sekaligus subjek studi yang tak ada habisnya.
+
+Proyek biografi ini adalah upaya saya untuk mengabadikan kisahnya. Mungkin suatu hari nanti, ketika GAC VII sudah tiada—tergusur oleh beton atau mengering karena perubahan iklim yang aneh—seseorang akan menemukan catatan ini (semoga Budi si cacing tidak salah ketik terlalu banyak) dan menyadari bahwa bahkan genangan air paling sederhana pun memiliki cerita yang layak untuk didengarkan. Mereka akan tahu tentang Zaman Keemasan Refleksi, tentang kunjungan rutin Pak Sobirin, tentang permainan Lompati Genangan Keberuntungan, tentang Es Kopi Cikapundung VII yang rasanya... menarik.
+
+Sampai saat itu tiba, GAC VII masih di sini. Pagi ini, permukaannya memantulkan langit mendung dengan gradasi abu-abu yang dramatis. Seekor capung hinggap sejenak, sayapnya berkilauan seperti kaca patri. Beberapa anak kecil berlarian di dekatnya, tawa mereka memecah keheningan pagi. Dan di dasarnya, saya, Kancing Kemeja Flanel Motif Tartan Merah-Hijau, terus mengamati, mencatat, dan merenungkan riwayat hidup sebuah cekungan air di aspal retak. Sebuah biografi yang mungkin paling penting, namun paling sering terlewatkan.
+
+---
+**Illustration:** "A melancholic street vendor, Pak Sobirin, stands beside a charismatic puddle (Genangan Abadi Cikapundung VII) on a cracked asphalt road. The puddle reflects a slightly distorted, overly dramatic grey sky and the colorful balloons Pak Sobirin holds. Peeking from the edge of the puddle is a tiny, anthropomorphic red-and-green tartan flannel button (Kancing, the narrator), waving cheerfully. The scene has a slightly absurd, poignant, yet humorous feel."

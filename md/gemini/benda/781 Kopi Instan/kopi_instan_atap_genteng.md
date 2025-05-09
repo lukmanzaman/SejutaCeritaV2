@@ -1,0 +1,68 @@
+# Melodi Merah Bata di Atas Kepala
+
+## Peristiwa Kopi yang Disayangkan
+
+Barnabas Klopstock adalah pria yang menyukai keteraturan dalam dosis yang, menurut standar kebanyakan orang, agak berlebihan. Jadwal hariannya diukir di batu—atau setidaknya, ditulis dengan sangat rapi menggunakan pena gel ujung 0.38mm pada agenda kulit imitasi yang dibelinya saat diskon besar-besaran tahun 1997. Pensiun dari jabatannya sebagai Petugas Arsip Junior Tingkat Tiga di Departemen Klasifikasi Debu dan Dokumen Terlupakan Kota Madya memberinya lebih banyak waktu untuk mengabdikan diri pada keteraturan ini. Namun, alam semesta, dalam kebijaksanaannya yang seringkali membingungkan dan sedikit usil, tampaknya memiliki rencana lain untuk Barnabas dan keteraturannya. Semuanya dimulai pada Selasa pagi yang cerah, hari yang seharusnya dialokasikan untuk membersihkan lumut dari talang air dan merenungkan koleksi sendok teh peraknya yang mengesankan.
+
+Dalam upaya heroik namun kikuk untuk memperbaiki antena televisi model kuno yang menolak menangkap sinyal selain acara kuis Swahili berbahasa isyarat, Barnabas mendapati dirinya terhuyung-huyung di atas atap genteng rumahnya yang berwarna merah bata kusam. Di satu tangan ia memegang kunci Inggris yang terlalu besar, di tangan lain secangkir kopi instan merek "Kilat Pagi Super Extra Joss"—sebuah minuman yang dipilihnya bukan karena rasa (yang digambarkan Barnabas sebagai "sedikit mirip kaus kaki basah yang direndam air aki bekas"), tetapi karena kemasannya menampilkan gambar roket dan menjanjikan "energi tak terbatas untuk menaklukkan hari Anda!". Slogan yang, pikir Barnabas, cukup ambisius untuk secangkir air panas dan bubuk coklat yang meragukan.
+
+Takdir, atau mungkin hanya keseimbangan Barnabas yang buruk, memutuskan untuk campur tangan. Tersandung oleh seekor merpati yang tampak sama terkejutnya, Barnabas terhuyung. Kunci Inggris terbang ke taman tetangga (mendarat dengan bunyi 'pluk' yang memuaskan di tengah petunia Ibu Retno), sementara kopi "Kilat Pagi Super Extra Joss" yang masih panas tumpah, membentuk peta abstrak berwarna coklat gelap di atas hamparan genteng "Cap Kodok Melompat" buatan tahun 1978. Barnabas menggerutu, membersihkan noda seadanya dengan sapu tangan bermotif kotak-kotak, dan memutuskan bahwa acara kuis Swahili tidak sepadan dengan risiko patah tulang pinggul. Dia turun, tidak menyadari bahwa noda kopi itu lebih dari sekadar noda. Itu adalah katalis.
+
+## Dengungan Misterius di Ketinggian
+
+Keanehan dimulai keesokan harinya, saat gerimis sore yang lembut menyapu kota. Barnabas, yang sedang sibuk mengurutkan koleksi perangkonya berdasarkan warna dominan (sebuah tugas yang membutuhkan konsentrasi tinggi dan pencahayaan yang baik), pertama kali mendengarnya: suara dengungan bernada rendah yang aneh, seolah-olah sekawanan lebah yang sangat sopan sedang melakukan rapat dewan di suatu tempat di dekatnya. Setelah pencarian menyeluruh di dalam rumah (yang melibatkan pemeriksaan di balik tirai, di dalam teko, dan di bawah karpet), Barnabas menyimpulkan sumber suara itu berasal dari luar. Lebih khusus lagi, dari atas. Dari atap.
+
+Dengan hati-hati, dia memanjat tangga loteng dan mengintip melalui jendela kecil. Atap gentengnya tampak normal, kecuali area tempat kopi tumpah kemarin. Di sana, genteng-genteng itu tampak... berpendar. Samar, memang, seperti kunang-kunang yang malu-malu, tetapi jelas berpendar dengan cahaya kehijauan yang lembut. Dan dengungan itu? Pasti berasal dari sana. Barnabas Klopstock, pria yang keteraturannya kini terusik oleh atap yang berdengung dan berpendar, merasakan sensasi asing di perutnya. Itu bukan gangguan pencernaan; itu adalah awal dari sebuah misteri perkotaan yang sangat, sangat aneh.
+
+Dia mencoba menyiram area itu dengan selang, berharap air akan membersihkan apa pun penyebab fenomena tersebut. Hasilnya? Dengungan itu semakin keras untuk sesaat, pendarannya menjadi lebih terang, dan kemudian kembali ke tingkat semula saat air mengering. Upaya mengecat ulang sebagian genteng dengan cat sisa berwarna "Terakota Optimis" hanya membuat area itu terlihat belang dan tidak menghentikan dengungannya. Barnabas mulai curiga pada kopi "Kilat Pagi". Dia memeriksa kemasannya lagi. Selain gambar roket dan slogan bombastis, ada daftar bahan yang sangat panjang dalam huruf kecil yang hampir tidak terbaca. Salah satu bahannya adalah "Neuro-Stimulan Eksperimental XG-7 (dalam jumlah yang aman menurut standar laboratorium kami sendiri)". Barnabas mulai merasa sedikit khawatir.
+
+## Mata-mata Tetangga dan Kucingnya yang Ingin Tahu
+
+Di rumah sebelah, Ibu Retno Wulandari mengamati semua aktivitas Barnabas dengan teropong opera yang diwarisinya dari bibi buyutnya yang eksentrik (yang mengklaim pernah melihat Napoleon menari tango di bulan). Ibu Retno adalah pengamat lingkungan yang waspada, seorang wanita yang keyakinan konspirasinya tumbuh subur seperti jamur di musim hujan. Baginya, Barnabas yang kikuk dan terobsesi keteraturan adalah kedok sempurna untuk... yah, dia belum yakin untuk apa, tapi pasti sesuatu yang besar. Mungkin agen tidur, penyelundup marmut langka, atau—teori terbarunya—operator stasiun komunikasi alien bawah tanah.
+
+"Lihat itu, Pus Meong," gumamnya pada kucing belang tiga gemuk yang mendengkur di pangkuannya, "Pak Klopstock bertingkah aneh lagi di atapnya. Berpendar! Aku yakin itu semacam kode untuk kapal induk mereka. Atau mungkin dia sedang mengisi ulang baterai lasernya." Pus Meong III, seekor makhluk yang minat utamanya adalah tidur, makan, dan sesekali mengejar titik laser imajiner, hanya menguap sebagai jawaban.
+
+Ketika dengungan aneh mulai terdengar bahkan sampai ke ruang tamunya saat hujan, kecurigaan Ibu Retno mencapai puncaknya. Pendaran kehijauan yang samar terlihat jelas dari jendela kamar tidurnya di lantai dua. Ini bukan lagi sekadar keanehan tetangga; ini adalah ancaman potensial bagi keamanan lingkungan, atau bahkan keamanan nasional (atau mungkin hanya potensi gangguan tidur). Dia memutuskan sudah waktunya melibatkan pihak berwenang. Dengan tekad bulat, dia mengangkat telepon dan menghubungi nomor yang disimpannya di bawah judul "Situasi Suburban Mencurigakan": Dinas Tata Ruang dan Pertamanan Absurditas Perkotaan (DTAPAP).
+
+## Inspeksi Birokratis Berwarna Beige
+
+Pak Bambang Sutedjo dari DTAPAP tiba keesokan paginya, mengendarai sepeda motor dinas yang mengeluarkan suara seperti mesin pemotong rumput yang sedang sakit tenggorokan. Dia membawa sebuah tas kerja yang menggembung mencurigakan, bukan dengan peralatan inspeksi, tetapi dengan tumpukan formulir. Pak Bambang adalah perwujudan birokrasi yang berjalan; dia lebih tertarik pada nomor kode pos yang benar daripada potensi invasi alien atau atap yang berdengung.
+
+"Selamat pagi, Bapak Klopstock, Ibu Wulandari," sapanya dengan nada datar yang bisa membuat kopi paling bersemangat pun terasa hambar. "Saya menerima laporan mengenai... uhm..." dia memeriksa formulir merah mudanya, "...anomali struktural atap dengan potensi implikasi sonik dan visual non-standar."
+
+Barnabas mencoba menjelaskan tentang tumpahan kopi dan pendaran aneh. Ibu Retno menyela dengan teori-teorinya tentang komunikasi antarplanet dan laser tersembunyi. Pak Bambang mendengarkan dengan ekspresi seseorang yang mencoba memahami instruksi perakitan furnitur dalam bahasa Isyarat Mars.
+
+"Ya, ya, menarik sekali," katanya akhirnya, mengabaikan semua detail kecuali satu. "Genteng 'Cap Kodok Melompat' tahun 1978... hmm, menarik. Apakah Anda memiliki sertifikat kesesuaian warna asli sesuai Peraturan Warna Genteng Suburban No. 42B/Paragraf 7/Ayat Kecil (iii)?"
+
+Barnabas melongo. "Sertifikat warna genteng?"
+
+"Tentu saja! Sangat penting untuk keserasian estetika lingkungan," tegas Pak Bambang, mengeluarkan bagan warna yang menampilkan lima puluh variasi warna beige yang hampir identik. "Pendaran kehijauan ini jelas tidak sesuai. Dan dengungan itu? Mungkin disebabkan oleh resonansi frekuensi cat yang tidak disetujui."
+
+Dari sudut pandang Barnabas, ini adalah puncak absurditas birokratis. Dari sudut pandang Ibu Retno, ini adalah upaya pemerintah untuk menutupi kebenaran yang lebih besar (jelas Pak Bambang adalah bagian dari konspirasi!). Dari sudut pandang Pak Bambang, ini adalah kasus pelanggaran peraturan warna yang jelas dan memerlukan tindakan korektif berupa formulir tambahan dan mungkin surat peringatan.
+
+Setelah satu jam pengukuran yang tidak relevan (menggunakan meteran kain yang biasa digunakan penjahit) dan perdebatan sengit tentang apakah warna genteng itu lebih ke arah "Beige Pasir Sahara Senja" atau "Krem Keputusasaan Kantor", Pak Bambang memberikan keputusannya. "Masalahnya jelas pada ketidaksesuaian lapisan pelindung. Saya perintahkan Bapak Klopstock untuk mengecat ulang seluruh atap dengan warna 'Beige Birokratis Standar' nomor 7G dalam waktu empat belas hari kerja. Ini akan menyelesaikan masalah dengungan dan pendaran." Dia menyerahkan setumpuk formulir lagi kepada Barnabas dan pergi dengan sepeda motornya yang batuk-batuk.
+
+## Fenomena Felin Berbahasa dan Resep Mongolia
+
+Tentu saja, pengecatan ulang dengan warna beige yang membosankan tidak menyelesaikan apa pun. Atap itu kini hanya menjadi atap berwarna beige yang membosankan, yang masih berdengung dan berpendar kehijauan samar setiap kali gerimis. Barnabas hampir menyerah pada kewarasannya.
+
+Sampai suatu sore, saat hujan deras mengguyur kota. Dengungan dari atap menjadi lebih keras dari sebelumnya, hampir seperti nyanyian paduan suara lebah elektronik. Pendaran hijaunya kini cukup terang untuk membaca judul buku (jika Anda cukup berani naik ke atap saat hujan deras untuk melakukannya). Dan saat itulah Pus Meong III, kucing Ibu Retno, memutuskan untuk melakukan penyelidikan sendiri. Mungkin tertarik oleh dengungan atau pendaran, atau mungkin hanya mencari tempat berteduh yang aneh, kucing gemuk itu melompat ke atap Barnabas.
+
+Barnabas dan Ibu Retno (yang sedang mengintai dari balik jendela dengan teropongnya) melihat kucing itu berjalan ke arah area yang paling terang berpendar—bekas tumpahan kopi asli. Pus Meong III mengendus genteng itu dengan penasaran, lalu, dengan gerakan yang akan menghantui mimpi Barnabas selama berminggu-minggu, menjilat permukaan genteng yang basah dan berpendar.
+
+Keheningan sesaat. Lalu, dengan suara serak yang jelas dan artikulasi yang mengejutkan, Pus Meong III berkata, "Persediaan ikan kaleng menipis."
+
+Setelah itu, kucing itu menggelengkan kepalanya seolah baru saja menelan lalat, mengeong keras, dan melompat turun, berlari kembali ke rumah Ibu Retno seolah dikejar hantu pemakan ikan kaleng.
+
+Barnabas dan Ibu Retno berdiri terpaku, mulut ternganga. Untuk pertama kalinya, mereka sepakat tentang sesuatu: kejadian ini benar-benar di luar nalar.
+
+Dalam tindakan putus asa yang didorong oleh campuran antara kelelahan mental dan rasa ingin tahu yang morbid, Barnabas melakukan satu-satunya hal logis yang terpikirkan dalam situasi yang sangat tidak logis ini. Dia pergi ke beberapa supermarket, membeli *semua* sisa stok kopi "Kilat Pagi Super Extra Joss" yang bisa ditemukannya (yang ternyata tidak banyak, mungkin karena efek sampingnya yang tidak terduga), mencampurnya dengan air, memanjat atap (kali ini dengan lebih hati-hati), dan menyiramkan larutan kopi itu ke seluruh permukaan genteng berwarna Beige Birokratis Standar.
+
+Hasilnya tidak terduga. Dengungan berhenti. Pendaran merata menjadi cahaya lembut yang stabil. Dan atap Barnabas Klopstock kini berfungsi sebagai antena radio amatir raksasa yang sangat sensitif, tetapi anehnya hanya bisa menangkap satu stasiun: siaran program memasak larut malam dari Ulan Bator, Mongolia.
+
+Ibu Retno, setelah pulih dari keterkejutan melihat kucingnya berbicara, kini yakin Barnabas adalah mata-mata Mongolia yang menggunakan atapnya sebagai pemancar rahasia (teori aliennya terpaksa direvisi). Pak Bambang, saat melakukan inspeksi tindak lanjut (karena formulir pengecatan belum ditandatangani rangkap tiga), mendengar suara samar resep pangsit dari atap, memutuskan bahwa ini adalah "kalibrasi sonik atmosferik sesuai standar internasional non-spesifik," dan menutup kasus tersebut dengan puas.
+
+Barnabas Klopstock, pria yang mendambakan keteraturan, kini hidup dengan atap yang menyiarkan resep Mongolia setiap malam. Anehnya, dia mulai menikmatinya. Dia bahkan mulai menerjemahkan beberapa resep untuk Ibu Retno, yang meskipun masih sangat curiga, mengakui bahwa pangsit kukus ala Mongolia itu memang lezat. Pus Meong III tidak pernah berbicara lagi, tetapi terkadang terlihat menatap kaleng ikan sarden di dapur dengan ekspresi penuh perhitungan yang dalam. Dan kopi "Kilat Pagi Super Extra Joss" diam-diam ditarik dari peredaran, digantikan oleh merek baru bernama "Tenang Pagi Biasa Saja" dengan gambar domba sedang tidur di kemasannya. Keteraturan mungkin tidak tercapai, tetapi setidaknya, makan malam menjadi lebih menarik di lingkungan itu.
+
+---
+**Illustration:** "A dimly glowing, beige-colored clay tile roof under a light drizzle at dusk. On the highest point of the roof sits a chubby calico cat (Pus Meong III) looking utterly bewildered, a tiny speech bubble above its head containing a picture of a tin of sardines with a question mark. Below on the ground, an elderly, thin man in mismatched socks and sandals (Barnabas Klopstock) and a middle-aged woman peering through opera glasses (Ibu Retno) stare up at the cat, mouths agape in shock. A clueless bureaucrat nearby (Pak Bambang) studiously ignores the glowing roof and talking cat, instead consulting a ridiculously complex beige color chart against a roof tile. Whimsical, absurdist humor illustration style, detailed."

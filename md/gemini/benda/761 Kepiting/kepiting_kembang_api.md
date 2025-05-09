@@ -1,0 +1,58 @@
+# Parade Krustasea Piroteknik
+
+## Dentuman Tak Terduga di Pantai Karang Berbisik
+
+Situasi di Festival Pantai Tahunan Karang Berbisik, yang biasanya merupakan perayaan khidmat atas keberhasilan lokal dalam mengusir gerombolan ubur-ubur neon setahun sebelumnya (sebuah kemenangan yang lebih banyak diraih karena ubur-ubur tersebut bosan dan memutuskan untuk bermigrasi ke perairan yang lebih modis), kini menyerupai adegan dari film bencana anggaran rendah yang sutradaranya baru saja menemukan tombol efek suara "ledakan acak".
+
+Kembang api, bukan jenis megah yang dijadwalkan meletus di atas laut saat senja nanti, melainkan letupan-letupan kecil yang menjengkelkan dan berwarna norak, melesat dari arah yang tampaknya acak. Satu mengenai topi berbentuk nanas seorang turis. Satu lagi menghanguskan ujung taplak meja di stan "Es Kelapa Muda Organik Setengah Harga (Jika Anda Membawa Kelapa Sendiri)". Puncaknya adalah ketika sebuah roket mini berwarna ungu menyambar hidung patung perunggu Walikota Purnomo Wajibdi, meninggalkan noda jelaga yang membuatnya tampak seperti baru saja kalah dalam perkelahian dengan cerobong asap.
+
+Agnes Pringisan, Ketua Panitia Festival Seumur Hidup (atau setidaknya selama dia masih bisa menemukan formulir pendaftaran ulang tahunan), berlarian panik. Megafon di tangannya mengeluarkan suara melengking yang lebih mirip permohonan bantuan seekor angsa yang terjepit pintu otomatis daripada instruksi menenangkan. "Tenang! Semuanya tenang! Ini... ini mungkin bagian dari pertunjukan kejutan! Ya! Kejutan... piroteknik... interaktif!" teriaknya, meskipun matanya memancarkan kepanikan murni seseorang yang baru menyadari bahwa asuransi festivalnya tidak mencakup "serangan kembang api dari sumber tak dikenal yang kemungkinan besar adalah fauna lokal yang memberontak".
+
+Sementara itu, di sudut lain pantai, Detektif Guntur Sendawa sedang menatap tajam pada sebuah kotak donat kosong di pos keamanan sementara. "Kasus ini lebih rumit dari yang kuduga," gumamnya pada Sersan Polisi Tidur (nama asli, bukan pangkat metaforis). "Motifnya jelas: kenikmatan gula murni. Tapi pelakunya? Bisa siapa saja. Mungkin salah satu camar itu? Mereka terlihat licik hari ini." Ledakan kecil lainnya yang mengenai tempat sampah di dekatnya hanya membuatnya mendengus. "Gangguan kecil. Fokus, Sersan. Fokus pada glasir yang hilang."
+
+Tak seorang pun, kecuali mungkin seekor kepiting yang sangat bingung dan sedikit terstimulasi secara berlebihan, yang tahu persis apa yang sedang terjadi.
+
+## Ambisi Profesor dan Suplemen Alga yang Meragukan
+
+Beberapa hari sebelumnya, di laboratorium tepi pantai Profesor Alistair Klembak yang lebih mirip gudang peralatan selam bekas daripada fasilitas penelitian ilmiah, suasana dipenuhi aroma air laut, ozon dari peralatan listrik yang sudah tua, dan ambisi yang sedikit berlebihan. Profesor Klembak, seorang pria dengan kacamata setebal dasar botol soda dan antusiasme yang biasanya hanya ditemukan pada anak-anak yang baru diberi anak anjing bertenaga roket, sedang mengagumi karya terbarunya.
+
+"Barnaby, kau siap untuk merevolusi dunia perayaan pesisir?" Profesor Klembak berbicara pada seekor kepiting jenis *Portunus pyrophorus* (spesies yang, perlu dicatat, hanya ada dalam katalog imajinasi Profesor Klembak dan beberapa jurnal ilmiah yang sangat diragukan kredibilitasnya). Barnaby Cubit, sang kepiting, hanya menggerakkan capitnya sedikit, sebuah gerakan yang oleh Profesor Klembak diartikan sebagai persetujuan antusias.
+
+Di punggung Barnaby, dengan hati-hati direkatkan menggunakan perekat epoksi kelas kelautan dan harapan, terpasang sebuah perangkat mungil. Itu adalah peluncur kembang api mikro, mahakarya miniaturisasi Profesor Klembak, yang dirancang untuk menembakkan kembang api seukuran permen karet dalam berbagai pola yang telah diprogram. Tujuannya? Memenangkan "Penghargaan Inovasi Kelautan Paling Tidak Perlu Tahun Ini", sebuah penghargaan yang ia ciptakan sendiri tahun lalu setelah gagal memenangkan lomba memancing lokal (karena ia mencoba menggunakan sonar eksperimental yang malah menarik perhatian sekawanan lumba-lumba cerewet).
+
+"Remote kontrol ini," Profesor Klembak mengangkat sebuah alat yang tampak seperti kalkulator yang disilangkan dengan remote televisi era 80-an, "akan memastikan peluncuran yang presisi dan terkendali. Hanya aktif jika aku menekan tombol 'Luncurkan Kemeriahan Krustasea' ini."
+
+Namun, ada satu detail kecil yang Profesor Klembak anggap sebagai terobosan sampingan. "Dan untuk memastikan kau dalam kondisi prima, Barnaby," katanya sambil meneteskan cairan hijau berpendar ke dalam akuarium Barnaby, "ini suplemen alga X-Omega-Gamma-7. Meningkatkan 'semangat hidup' dan vitalitas krustasea hingga 300%! Menurut brosurnya." Brosur tersebut, yang ia cetak sendiri, menampilkan grafik batang yang sangat curam dan testimoni dari seekor lobster fiktif bernama Larry. Efek samping sebenarnya dari alga tersebut, yang tidak tercantum dalam brosur karena Profesor Klembak terlalu sibuk mendesain skema warna peluncur kembang api, adalah hipersensitivitas akut terhadap spektrum frekuensi radio tertentu. Terutama frekuensi yang biasa digunakan oleh mainan anak-anak murah. Ini adalah detail yang, dalam skema besar alam semesta atau bahkan hanya dalam skema festival pantai Karang Berbisik, akan segera menjadi sangat relevan.
+
+Sementara Profesor Klembak sibuk dengan ambisinya yang berkilauan, seluruh kota Karang Berbisik terfokus pada acara utama festival: Lomba Kembang Api Antar Kecamatan. Persaingan sengit, gosip tentang desain kembang api baru yang revolusioner, dan perdebatan sengit mengenai apakah formasi "Gurita Berkilau Memeluk Pelangi" tahun lalu bisa dikalahkan, mendominasi percakapan di warung kopi dan kantor pos. Tidak ada yang curiga bahwa ancaman piroteknik terbesar datang bukan dari langit, melainkan dari seekor kepiting yang baru saja mengonsumsi sarapan yang sangat aneh. Pengalihan fokus yang sempurna.
+
+## Frekuensi Kacau dan Kepanikan Berkapit
+
+Kembali ke kekacauan di pantai. Profesor Klembak, yang baru saja tiba dengan terengah-engah sambil membawa jaring kupu-kupu berukuran industri dan remote kontrol cadangannya, segera menyadari sumber masalahnya. Di tengah kerumunan, seorang anak kecil dengan riang gembira mengendalikan mobil mainan merah menyala. Setiap kali anak itu menekan tombol 'maju' atau 'belok', sebuah letupan kembang api kecil melesat dari arah... yah, dari arah seekor kepiting yang berlari zig-zag dengan panik di antara kaki-kaki pengunjung pantai.
+
+"Astaga! Interferensi frekuensi!" seru Profesor Klembak, menyadari kesalahannya yang brilian sekaligus mengerikan. Suplemen alga itu! Pasti itu yang membuat sistem penerima Barnaby menjadi sekacau ini. Remote mainan anak itu secara tidak sengaja memicu protokol 'Luncurkan Kemeriahan Krustasea' tanpa henti.
+
+"Barnaby! Kembali! Aku punya udang kering spesial untukmu!" teriak Profesor Klembak, mencoba mengarahkan remote cadangannya ke arah kepiting yang panik itu. Sialnya, frekuensi remote cadangannya sedikit berbeda, cukup untuk bentrok dengan sinyal mobil mainan, menciptakan semacam perang frekuensi radio skala mikro yang hanya menghasilkan lebih banyak ledakan tak menentu. Satu kembang api hijau mengenai tumpukan brosur festival di tangan Agnes Pringisan, membuatnya melompat dan mengeluarkan suara baru dari megafonnya yang terdengar seperti kucing tersedak bola wol.
+
+Detektif Guntur Sendawa, akhirnya teralihkan dari misteri donatnya oleh keributan yang semakin menjadi-jadi (dan fakta bahwa salah satu kembang api nyasar baru saja membakar catatan kasus donatnya), mulai mengamati situasi dengan minat profesional yang baru terbangun. "Sersan," katanya pada Polisi Tidur, "aku mencium adanya... unsur kesengajaan. Atau mungkin ketidaksengajaan yang sangat terstruktur. Dan melibatkan hewan bercangkang."
+
+Agnes Pringisan, melihat Profesor Klembak mengejar kepiting dengan jaring raksasa di tengah kerumunan yang panik, akhirnya kehilangan kesabarannya. "Profesor Klembak! Apa yang telah Anda lakukan?! Formulir izin untuk fauna berpesta kembang api belum saya proses!"
+
+"Ini untuk sains! Dan kemeriahan!" balas Profesor Klembak, nyaris tersandung ember pasir berbentuk kastil.
+
+## Klimaks di Tiang Bendera dan Resolusi yang Aneh
+
+Dalam puncaknya yang absurd, Barnaby Cubit, didorong oleh campuran adrenalin, kebingungan, dan kemungkinan efek psikoaktif ringan dari asap kembang apinya sendiri, melakukan satu-satunya hal yang masuk akal bagi kepiting yang sedang dikejar oleh ilmuwan berjejaring di tengah festival pantai yang kacau: ia memanjat tiang bendera utama.
+
+Dengan gesit (untuk seekor kepiting yang membawa peluncur kembang api aktif di punggungnya), ia merayap naik. Kerumunan terdiam sejenak, menyaksikan pemandangan surealis itu. Dan kemudian, sebagai grand finale yang tak terduga, kembang api terakhir di peluncur Barnaby menyala. Itu adalah "Air Mancur Perak Berkilauan Spesial Klembak", semburan percikan perak intens yang biasanya dicadangkan untuk momen kemenangan. Tiang bendera itu seketika berubah menjadi pohon Natal disko raksasa yang menyilaukan, menerangi wajah-wajah ternganga di bawahnya, sebelum akhirnya menyebabkan korsleting pada sistem kelistrikan di dekatnya dan memadamkan separuh lampu hias festival dengan bunyi 'fizz' yang menyedihkan.
+
+Dalam kegelapan parsial dan keheningan yang canggung setelahnya, Profesor Klembak, memanfaatkan momen tersebut, berhasil menekan tombol 'Nonaktifkan Semua Kegembiraan' pada remote-nya. Barnaby, akhirnya bebas dari siksaan piroteknik, berhenti bergerak di puncak tiang bendera, mungkin merenungkan pilihan hidupnya atau hanya kelelahan.
+
+Agnes Pringisan, setelah beberapa saat terdiam, mendekati Profesor Klembak. Alih-alih marah, matanya berbinar dengan visi baru. "Profesor," katanya dengan nada serius seorang manajer acara yang melihat potensi keuntungan, "ini... ini bisa jadi atraksi tahun depan. 'Parade Kepiting Kembang Api'. Tentu saja dengan protokol keselamatan yang sangat, sangat ketat. Dan formulir yang tepat."
+
+Detektif Guntur Sendawa menutup buku catatannya (yang separuh terbakar). "Kasus ditutup," umumkannya kepada Sersan Polisi Tidur. "Penyebab: Insiden Krustasea Piroteknik Tak Terduga Akibat Interferensi Frekuensi Radio dan Suplemen Alga Eksperimental. Tidak ada unsur kriminalitas, hanya keanehan ilmiah yang berlebihan. Sekarang, mari kita kembali ke kasus donat itu. Aku punya teori baru yang melibatkan teleportasi kuantum."
+
+Barnaby Cubit diturunkan dengan hati-hati dari tiang bendera dan menjadi selebriti lokal selama sekitar lima belas menit, sebelum akhirnya dikembalikan ke akuarium Profesor Klembak yang relatif tenang. Meskipun ia sekarang memiliki ketakutan irasional terhadap remote kontrol dan suplemen hijau, ia harus mengakui, sejenak di puncak tiang bendera itu, pemandangannya cukup spektakuler. Festival Pantai Karang Berbisik tahun itu akan dikenang bukan karena lomba kembang api resminya, tetapi karena parade solo tak terduga dari satu kepiting yang sangat meriah.
+
+---
+**Illustration:** "A bewildered crab named Barnaby Cubit, wearing a tiny, smoking firework launcher backpack strapped to its shell, clinging precariously to the top of a tall flagpole at a chaotic beach festival at dusk. Small, colorful firework sparks are fizzing erratically around it. Below, an eccentric professor in thick glasses (Alistair Klembak) is waving a giant butterfly net futilely. A panicked woman (Agnes Pringisan) shouts into a megaphone that looks distressed. In the background, a oblivious detective (Guntur Sendawa) examines an empty donut box amidst the mild chaos. Absurdist humor style, vibrant colors, slightly cartoonish."

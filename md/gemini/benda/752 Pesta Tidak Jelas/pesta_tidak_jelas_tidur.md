@@ -1,0 +1,73 @@
+# Balada Bantal Bebek Beraroma Jeruk Purut
+
+## Undangan yang Meragukan dan Keberangkatan yang Lebih Meragukan Lagi
+
+Raden Mas Tumenggung Kusumo Projo Diponegoro Ningrat V, yang demi efisiensi administrasi sehari-hari dan kesehatan pita suara orang-orang di sekitarnya lebih suka dipanggil Radit, menatap undangan digital di layar ponselnya dengan kerutan di dahi yang biasanya semulus permukaan kue lapis legit premium. Undangan itu berwarna ungu lavender dengan font emas keriting yang menyakitkan mata, menampilkan gambar seekor kapibara mengenakan mahkota bunga aster sambil menunggangi sepeda roda satu. Tulisannya hanya berbunyi: "Perayaan! Datanglah jika sempat. Atau tidak. Terserah." Di bawahnya tertera alamat sebuah rumah di kawasan yang dikenal Radit hanya karena pernah salah belok ke sana dan nyaris menabrak patung taman berbentuk gnome yang sedang bermain saksofon.
+
+"Perayaan apa?" gumam Radit pada dirinya sendiri, atau mungkin pada cicak yang sedang melakukan push-up di langit-langit kamarnya. Tidak ada jawaban, kecuali bunyi 'ckckck' samar dari si cicak, yang bisa diartikan sebagai simpati atau sekadar peregangan otot reptil. Pengirimnya adalah nama yang hanya samar-samar dikenalnya, seseorang bernama Barnaby Bumblefoot, yang Radit ingat pernah bertemu sekilas di antrean toilet sebuah festival musik indie lima tahun lalu. Mereka bertukar dua kata: "Permisi," kata Radit. "Oh," jawab Barnaby. Pertukaran mendalam itu rupanya cukup untuk menjamin sebuah undangan ke 'Perayaan!' lima tahun kemudian.
+
+Logika normal menyarankan untuk mengabaikan undangan absurd tersebut dan melanjutkan rencananya malam itu: menikmati semangkuk mi instan rasa rendang sambil menonton ulang serial dokumenter tentang sejarah peniti. Namun, ada sesuatu yang mengusik Radit. Mungkin rasa penasaran. Mungkin kebosanan tingkat lanjut. Atau mungkin karena lemari esnya ternyata kosong, kecuali sebotol saus sambal kedaluwarsa dan sebongkah keju misterius yang mulai mengembangkan ekosistemnya sendiri. Jadi, dengan berat hati dan harapan samar akan adanya camilan gratis, Radit mengenakan kemeja yang tingkat kekusutannya masih bisa ditoleransi standar sosial minimum, dan berangkat menuju alamat misterius itu.
+
+## Suasana Pesta yang Bahkan Tidak Yakin dengan Dirinya Sendiri
+
+Rumah Barnaby Bumblefoot (jika memang ini rumahnya) tampak seperti hasil persilangan antara kuil Maya, bunker Perang Dunia II, dan toko pernak-pernik diskon. Sebuah air mancur di halaman depan menyemburkan air berwarna hijau neon secara sporadis, dan pintu masuknya dijaga oleh dua patung flamingo plastik yang salah satunya memakai topi fedora miring. Musik terdengar dari dalam, semacam gabungan antara gamelan Bali, lagu yodeling, dan suara modem dial-up era 90-an.
+
+Di dalam, suasananya tidak kalah membingungkan. Orang-orang berdiri dalam kelompok-kelompok kecil, berbicara dengan volume suara yang tidak konsisten, seolah-olah mereka tidak yakin apakah ini pesta yang ramai atau pertemuan rahasia perpustakaan. Dekorasi dinding adalah campuran lukisan cat minyak serius bergambar buah-buahan dengan poster film B tentang monster rawa, dan sesekali, coretan krayon yang tampak mencurigakan. Tidak ada tanda-tanda tuan rumah. Tidak ada spanduk "Selamat Merayakan Apapun Ini!". Hanya suasana kebingungan yang kental dan aroma samar kapur barus bercampur vanila.
+
+Radit mengambil segelas minuman berwarna ungu dari nampan yang dibawa oleh seorang pelayan berkostum bajak laut luar angkasa (lengkap dengan penutup mata dan antena di helmnya). Rasanya seperti lavender, lemon, dan sedikit rasa penyesalan. Sambil menyesap minuman aneh itu, matanya menangkap pemandangan yang lebih aneh lagi: seorang wanita dengan gaun berkilauan sedang berbicara penuh semangat pada sebuah pot tanaman sukulen besar.
+
+"Brenda?" Radit mendekat, mengenali wanita itu sebagai Brenda Blencong, seorang kenalan dari lingkaran sosialnya yang selalu berusaha keras untuk terlihat penting di setiap acara, tak peduli seberapa tidak penting acaranya.
+
+Brenda menoleh, sedikit terkejut. "Oh, Radit, sayang! Kau di sini juga? Pesta yang *luar biasa*, bukan? Sangat... *avant-garde*. Aku baru saja mendiskusikan implikasi filosofis bentuk daun sukulen ini dengan... yah, dengan sukulen ini. Dia pendengar yang baik, meskipun sedikit pendiam."
+
+"Pesta apa ini sebenarnya, Brenda?" tanya Radit, langsung ke intinya.
+
+"Oh, kau tahu," Brenda mengibaskan tangannya dengan gaya yang dipelajarinya dari menonton sinetron. "Salah satu *event* eksklusif itu. Sangat *underground*. Aku dengar ini perayaan peluncuran... sesuatu. Mungkin konsep baru dalam seni merajut kuantum? Atau ulang tahun kucing si Barnaby? Detailnya tidak penting, yang penting *kehadiran*." Brenda menyesap minumannya sendiri, matanya memindai ruangan, mencari target berikutnya untuk diajak bicara sok tahu.
+
+Radit menghela napas. Ini akan menjadi malam yang panjang. Matanya kemudian tertumbuk pada sebuah bantal sofa berwarna oranye terang berbentuk bebek, tergeletak sendirian di kursi rotan reyot. Bantal itu tampak empuk dan memancarkan aroma samar jeruk purut yang anehnya menenangkan di tengah kekacauan ini. Radit merasa sedikit lelah. Minuman lavender itu mulai bekerja, atau mungkin hanya efek psikologis dari berada di tempat ini.
+
+## Perspektif Akademis dan Kegagalan Presentasi
+
+Di sudut lain ruangan, Profesor Agamemnon "Aga" Agleropoulus, seorang pria paruh baya dengan rambut seperti sarang burung yang baru terkena angin topan dan kacamata yang selalu melorot ke ujung hidungnya, tampak gelisah. Beliau memegang setumpuk kertas yang penuh coretan rumus dan diagram alir yang rumit. Profesor Aga diundang ke sini oleh seseorang yang mengiriminya email dengan subjek "Kesempatan Emas Menyebarkan Pencerahan!", menjanjikan audiens yang reseptif dan "minuman intelektual". Beliau menerima tanpa bertanya lebih lanjut, terlalu sibuk mencoba membuktikan secara matematis mengapa kaus kaki selalu hilang sebelah di mesin cuci.
+
+Sekarang, di tengah kerumunan yang tampak lebih tertarik pada bentuk awan debu di langit-langit daripada pencerahan akademis, Profesor Aga merasa sedikit tersesat. Beliau mencoba mendekati sekelompok orang yang sedang tertawa terbahak-bahak.
+
+"Permisi," Profesor Aga memulai dengan suara serak. "Apakah ini sesi untuk presentasi 'Analisis Komparatif Struktur Naratif dalam Resep Masakan Tradisional versus Modern'?"
+
+Salah satu pria dalam kelompok itu, yang memakai topi berbentuk ikan badut, menoleh. "Hah? Oh, tidak, Pak Tua. Kami baru saja menertawakan bagaimana Jerry mencoba minum sup pakai sedotan." Dia menunjuk seorang pria lain yang memang sedang berusaha keras menyedot cairan kental dari mangkuk dengan sedotan plastik bengkok.
+
+Profesor Aga mundur perlahan, merasa pencerahannya belum menemukan wadah yang tepat. Beliau melihat Brenda Blencong sedang menguliahi pot sukulen. "Mungkin tanaman lebih apresiatif," pikirnya. Tapi sebelum beliau sempat mendekat, perhatiannya teralih oleh pelayan berkostum bajak laut luar angkasa yang menawarinya tusuk sate marshmallow dan ikan teri. "Menarik," gumam Profesor Aga, mengambil satu tusuk. "Perpaduan tekstur yang tak terduga. Mungkin ini bisa jadi studi kasus untuk disertasi tentang disonansi kuliner."
+
+Sambil mengunyah camilan aneh itu, Profesor Aga melihat Radit yang tampak mengantuk, bersandar sejenak pada bantal bebek oranye sebelum akhirnya berdiri lagi dan berjalan gontai mencari udara segar (atau jalan keluar). "Ah, pemuda itu," pikir Profesor Aga. "Tampak seperti seseorang yang membutuhkan sedikit stimulasi intelektual." Tapi Radit sudah menghilang di balik tirai beludru berwarna magenta.
+
+Profesor Aga menghela napas. Minuman lavender yang tadi diminumnya mulai memberikan efek aneh. Ruangan terasa sedikit berputar, dan rumus-rumus di kertasnya tampak menari-nari. Beliau perlu menemukan tempat untuk duduk dan mengumpulkan pikirannya. Atau mungkin tidur sebentar.
+
+## Bantal Bebek, Kamar Mandi, dan Manekin Victoria
+
+Waktu berjalan dengan cara yang aneh di pesta ini. Rasanya seperti baru lima menit, tapi di luar jendela sudah gelap gulita. Atau mungkin baru sepuluh menit, tapi semua orang tampak jauh lebih lelah dan bingung dari sebelumnya. Minuman lavender bersoda itu, yang terus diisi ulang oleh para pelayan berkostum aneh (sekarang ada yang berkostum astronot zaman Renaisans dan penyelam laut dalam era disko), jelas memiliki efek yang lebih dari sekadar penghilang dahaga.
+
+**Sudut Pandang Radit:**
+Kepala Radit terasa berat. Dia tidak ingat lagi kenapa dia datang ke sini. Yang dia tahu hanyalah keinginan kuat untuk menemukan permukaan horizontal yang nyaman dan menutup mata. Dia melihat bantal bebek oranye itu lagi, sekarang tergeletak di bawah meja biliar mahoni besar yang entah bagaimana bisa muat di ruang tamu ini. Tanpa pikir panjang, Radit merangkak ke bawah meja, meraih bantal beraroma jeruk purut itu, memeluknya erat, dan dalam hitungan detik, tertidur pulas diiringi suara bola biliar yang saling beradu di atas kepalanya seperti musik pengantar tidur yang aneh. Dia samar-samar bermimpi tentang kapibara bersepeda dan rumus kaus kaki Profesor Aga.
+
+**Sudut Pandang Brenda:**
+Brenda merasa pusing. Upayanya untuk terlihat penting semakin sulit dilakukan ketika dia tidak yakin siapa yang harus dibuat terkesan atau tentang apa. Dia mencoba memulai percakapan tentang tren geopolitik dengan sebuah lampu lantai berbentuk nanas, tapi lampu itu tidak responsif. Merasa perlu 'menyegarkan diri' dan merencanakan strategi sosial berikutnya, Brenda masuk ke kamar mandi terdekat. Pintu kamar mandi itu, yang terbuat dari kayu jati solid dengan ukiran rumit bergambar pertarungan antara gurita dan tupai, tertutup dengan bunyi 'klik' yang meyakinkan. Terlalu meyakinkan. Ketika Brenda mencoba membukanya lagi, kenop pintunya berputar bebas tanpa hasil. Dia terkunci. Sendirian. Kecuali tumpukan majalah "Dapur Nenek Erot" edisi 1978 di sudut. Sambil mendesah putus asa, Brenda duduk di lantai keramik yang dingin, mulai membaca resep "Asinan Kelelawar Saus Teriyaki", dan tak lama kemudian, tertidur dengan kepala bersandar di toilet porselen.
+
+**Sudut Pandang Profesor Aga:**
+Profesor Aga akhirnya menemukan audiens yang sempurna. Di sebuah ruangan samping yang remang-remang, berjajar rapi serangkaian manekin berpakaian gaya Victoria. Mereka berdiri diam, penuh perhatian (atau setidaknya, tidak menyela). "Akhirnya!" seru Profesor Aga dalam hati. "Para cendekiawan sejati!" Dengan semangat baru, beliau mengeluarkan kertas-kertasnya dan mulai memberikan kuliah dadakan tentang "Implikasi Termodinamika Kuantum pada Seni Menjahit Renda: Sebuah Tinjauan Interdisipliner". Beliau berbicara dengan fasih tentang entropi benang, fluktuasi vakum pada lubang jarum, dan kemungkinan lubang cacing tercipta melalui teknik tusuk silang yang kompleks. Para manekin tetap diam membisu, yang diinterpretasikan Profesor Aga sebagai kekaguman mendalam. Di tengah kalimat tentang paradoks simetri kancing, rasa kantuk yang luar biasa menyerangnya. Beliau bersandar pada salah satu manekin wanita yang mengenakan gaun pesta megah, dan tertidur sambil berdiri, kertas-kertasnya berjatuhan di sekitar kakinya seperti daun-daun musim gugur akademis.
+
+## Pagi Setelah Perayaan Entah Apa
+
+Sinar matahari pagi menerobos masuk melalui jendela-jendela aneh rumah itu, membangunkan para korban 'Perayaan!' yang tidak jelas.
+
+Radit terbangun dengan leher kaku dan rasa haus yang luar biasa. Dia masih memeluk bantal bebek oranye itu. Dia tidak ingat bagaimana dia bisa berakhir di bawah meja biliar, atau apa yang terjadi semalam setelah minum minuman ungu aneh itu. Anehnya, dia merasa sangat terikat pada bantal bebek ini. Rasanya aman dan menenangkan. Dia memutuskan untuk membawanya pulang. Mungkin ini adalah satu-satunya hasil positif dari malam yang membingungkan ini. Bantal itu, dengan aroma jeruk purutnya yang samar, adalah satu-satunya jangkar kewarasannya.
+
+Di kamar mandi, Brenda dibangunkan oleh suara ketukan keras di pintu. Seorang petugas kebersihan dengan seragam abu-abu kusam berhasil membuka pintu yang macet. Brenda berdiri dengan gaya canggung, mencoba merapikan gaunnya yang lecek. "Oh, halo," katanya dengan suara serak. "Saya sedang... eh... melakukan meditasi mendalam tentang estetika ubin keramik era akhir 70-an. Sangat mencerahkan." Dia bergegas keluar, mencoba melupakan rasa malu dan fakta bahwa dia tidak ingat apa pun tentang pesta itu kecuali rasa haus yang tak terpuaskan akan validasi sosial.
+
+Profesor Aga terbangun ketika salah satu lengannya terlepas dari manekin tempat dia bersandar. Dia mendapati dirinya dikelilingi oleh patung-patung bisu. "Ah, kuliah yang luar biasa!" gumamnya pada diri sendiri, mengumpulkan kertas-kertasnya yang berserakan. "Diskusi yang sangat merangsang setelahnya. Mereka benar-benar memahami kompleksitas renda kuantum." Dia tidak ingat detail kuliahnya atau wajah 'audiens'-nya, tapi dia yakin itu adalah puncak karir akademisnya.
+
+Di ruang tamu utama, seorang pria gemuk berkacamata tebal, yang tak lain adalah Barnaby Bumblefoot, sang tuan rumah misterius, terbangun di sofa dengan remah-remah keripik kentang rasa rumput laut menempel di pipinya. Dia melihat sekeliling pada sisa-sisa kekacauan. "Eksperimen minuman lavender berhasil," gumamnya sambil tersenyum puas. "Efek kantuk dan amnesia jangka pendeknya sempurna. Observasi perilaku dalam kondisi kebingungan ringan sangat menarik." Sayangnya, dia sendiri tertidur di awal pesta setelah mencicipi tiga gelas minumannya sendiri untuk 'kontrol kualitas'. Dia tidak ingat apa pun yang diobservasinya.
+
+Radit menyelinap keluar dari rumah itu, memeluk erat bantal bebeknya. Brenda berjalan angkuh menuju mobilnya, berpura-pura baru saja menghadiri pertemuan tingkat tinggi. Profesor Aga melangkah keluar dengan senyum puas, yakin telah menyebarkan pencerahan. Pesta yang tidak jelas itu berakhir, meninggalkan para pesertanya dalam kondisi tidur yang aneh dan ingatan yang berlubang, hanya menyisakan aroma samar lavender, jeruk purut, dan kebingungan yang tak terpecahkan.
+
+---
+**Illustration:** "A dimly lit, messy party room aftermath. Underneath a large mahogany billiard table, a man (Radit) is sleeping soundly, clutching a bright orange duck-shaped pillow with a faint citrusy aura. In the blurry background, an absent-minded professor (Professor Aga) is leaning asleep against a Victorian-era mannequin, papers scattered around his feet. Partially visible near a bathroom door is a woman's sequined shoe and dress hem (Brenda). The overall mood is absurdly peaceful chaos. Style: Whimsical, slightly surreal, reminiscent of quirky comic illustrations."

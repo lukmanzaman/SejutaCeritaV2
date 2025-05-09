@@ -1,0 +1,92 @@
+# Warisan Elektronik Lembap Milik Paman Edgar
+
+## Benda Aneh di Sudut Ruang Tamu
+
+Pak Joko Nyaris bukanlah tipe orang yang mengharapkan kejutan dalam hidupnya. Kejutan, menurut definisinya yang cermat dan telah melalui revisi berkala setiap Selasa ketiga, adalah gangguan tak terencana pada rutinitas yang sudah nyaman membosankan. Rutinitasnya melibatkan kopi pagi yang suam-suam kuku, perjalanan ke kantor Akuntan Publik ‘Hitung Sampai Lupa’ yang jalannya selalu macet tepat di tikungan penjual gorengan aroma kemarin sore, makan siang nasi kotak dengan lauk yang identitasnya seringkali menjadi bahan perdebatan filosofis ringan, dan pulang ke rumah untuk menikmati kesunyian ditemani suara dengung samar kulkas tua yang sepertinya sedang merenungkan makna pendinginan.
+
+Maka, ketika sepucuk surat berkop notaris yang tampak lebih penting dari dirinya sendiri tiba, mengabarkan bahwa ia mewarisi "seluruh aset bergerak dan tak bergerak, termasuk namun tidak terbatas pada koleksi pribadi yang bersifat unik dan berpotensi menimbulkan percakapan" dari Paman Edgar yang eksentrik (yang Joko samar-samar ingat pernah mencoba menjelaskan teori konspirasi bahwa burung dara sebenarnya adalah drone pengintai yang dikendalikan oleh asosiasi pedagang kaki lima), ia merasakan firasat buruk yang familiar, seperti rasa ingin bersin tapi tak kunjung datang.
+
+Aset utama warisan itu, yang kini mendominasi sudut ruang tamu apartemennya yang sebelumnya hanya diisi oleh potensi debu yang belum terwujud, adalah sebuah akuarium. Tapi ini bukan akuarium biasa yang berisi ikan mas koki dengan tatapan kosong atau guppy yang sibuk berkembang biak tanpa tujuan jelas. Oh, tidak. Akuarium Paman Edgar adalah sebuah monumen kaca setebal buku telepon kota besar, berisi air yang warnanya mengingatkan pada limun yang sudah terlalu lama ditinggal di bawah sinar matahari, dihuni oleh makhluk-makhluk yang sepertinya didesain oleh komite yang mabuk cat.
+
+Ada sekawanan Ikan Neon Harmonik, yang sisiknya berpendar dengan cahaya biru elektrik yang intensitasnya berbanding lurus dengan tingkat kekesalan kolektif mereka. Saat ini, mereka tampak sangat kesal, berenang dalam formasi panah sambil mengeluarkan dengungan sumbang bernada tinggi yang membuat gigi geraham Joko terasa longgar. Di dasar, beberapa batu berwarna ungu lembayung (warna yang secara naluriah terasa ilegal) berdenyut pelan, seolah memiliki detak jantung sendiri. Dan yang paling mencolok, menempel dengan canggung namun kokoh di sisi kanan akuarium menggunakan substansi mirip campuran permen karet bekas dan medali perunggu yang dilelehkan, adalah sebuah powerbank. Bukan powerbank mungil untuk mengisi daya ponsel di kafe, melainkan sebuah kotak logam abu-abu berukuran batu bata, lengkap dengan kabel-kabel tebal yang menjulur entah ke mana di balik lapisan alga hijau lumut yang tumbuh subur di dinding akuarium. Di atasnya, tertempel stiker pudar bertuliskan "PROTOIPE: JANGAN DICOLOK KE PEMANGGANG ROTI (SERIUS)".
+
+Joko menghela napas panjang, sebuah proses yang melibatkan lebih banyak otot perut daripada yang ia perkirakan. Di suatu tempat di dasar akuarium, di antara kerikil mauve yang mencolok (Paman Edgar memang punya selera warna yang berani dan mungkin sedikit buta warna parsial), sesuatu berkilau samar. Ah ya, kunci serep rumahnya. Jatuh beberapa hari lalu saat ia mencoba memberi makan ikan-ikan aneh itu dengan pelet merek "Nutrisi Juara Dunia Antar-Dimensi (Rasa Udang Sintetis)". Ia mengangkat bahu. Paling tidak ia tahu di mana kuncinya. Detail yang sangat tidak penting saat ini, tentu saja.
+
+## Dengung yang Mengganggu Ketenangan Pagi
+
+Kehidupan bersama akuarium anomali itu berjalan relatif damai selama beberapa hari pertama, jika "damai" bisa diartikan sebagai kondisi di mana dengungan konstan dari powerbank menyatu dengan suara kulkas, menciptakan simfoni latar belakang yang membuat tidur malam Joko terasa seperti menginap di sebelah gardu listrik yang sedang mengalami krisis paruh baya. Ikan Neon Harmonik sesekali menaikkan volume dengungan mereka saat acara berita malam menampilkan politisi tertentu, tetapi selain itu, mereka cukup kooperatif. Batu-batu ungu itu terus berdenyut dengan ritme misterius mereka sendiri, mungkin sedang melakukan meditasi transendental atau sekadar mengalami gangguan pencernaan batuan.
+
+Masalah dimulai pada suatu Selasa pagi. Selasa selalu menjadi hari yang mencurigakan bagi Joko. Hari itu dimulai seperti biasa, dengan kopi suam-suam kuku dan perasaan samar bahwa dunia sedang berkomplot melawannya secara halus. Namun, saat ia hendak mengoleskan selai nanas (satu-satunya jenis selai yang menurutnya memiliki integritas struktural yang memadai untuk roti tawar murah), pemanggang rotinya tiba-tiba mengeluarkan suara *TWANG* keras dan melontarkan dua lembar roti gosong ke langit-langit dapur dengan kecepatan balistik yang mengkhawatirkan. Roti itu menempel di sana, meninggalkan bekas hangus berbentuk seperti peta Pulau Sulawesi yang agak miring.
+
+Joko menatap roti di langit-langit, lalu ke pemanggang roti yang kini berasap tipis dengan udara puas diri. Ini aneh, bahkan untuk standar rumah tangganya. Kemudian ia mendengar suara klakson bersahut-sahutan dari jalan di bawah. Lampu lalu lintas di perempatan tampak sedang disko, berkedip-kedip acak antara merah, kuning, hijau, dan sesekali warna magenta yang jelas tidak ada dalam spesifikasi standar Dinas Perhubungan.
+
+Firasat buruknya berkembang menjadi kepanikan ringan yang disertai keringat dingin. Ia melirik ke sudut ruang tamu. Powerbank di sisi akuarium tampak berdenyut lebih cepat dari biasanya, mengeluarkan dengungan yang kini lebih mirip geraman rendah seekor hewan buas digital. Cahaya dari Ikan Neon Harmonik begitu terang hingga menyilaukan, dan dengungan mereka kini mencapai frekuensi yang membuat anjing di tiga blok jauhnya melolong serempak.
+
+"Oh, tidak," gumam Joko pada dirinya sendiri, atau mungkin pada debu di sudut ruangan yang kini tampak bergetar simpatik. "Pasti ini ulahmu, ya, kotak energi sialan."
+
+Ketukan panik di pintu depan mengkonfirmasi kecurigaannya. Itu pasti Bu Ida Bingung, tetangga sebelah yang memiliki kemampuan luar biasa untuk mencium anomali domestik dari jarak jauh dan selalu datang dengan teori konspirasi yang melibatkan alien, pemerintah bayangan, atau, yang paling sering, kucing liar di gang belakang.
+
+## Manual Tersembunyi dan Intervensi Birokrasi
+
+"Pak Joko! Pak Joko!" Suara Bu Ida terdengar cempreng dan penuh urgensi, seolah ia baru saja menyaksikan invasi makhluk Mars yang mengendarai sepeda roda tiga. "Pemanggang roti saya! Kulkas saya! Semuanya menyanyikan lagu dangdut koplo! Dan televisi saya menayangkan resep membuat bolu kukus secara terbalik!"
+
+Joko membuka pintu dengan enggan. Bu Ida berdiri di sana, rambutnya acak-acakan seperti baru saja bergulat dengan pengering rambut yang kerasukan, matanya melebar penuh teori. "Ini pasti ada hubungannya dengan benda baru di rumah Bapak itu! Yang berair dan berdengung itu! Saya bilang juga apa, itu portal ke dimensi lain! Atau setidaknya, stasiun pemancar radio gelap!"
+
+"Tenang, Bu Ida," kata Joko, mencoba terdengar meyakinkan meskipun jantungnya berdebar seirama denyutan batu ungu di akuarium. "Mungkin hanya gangguan listrik biasa."
+
+"Gangguan listrik biasa tidak membuat dispenser air saya mengeluarkan jus kedondong!" sergah Bu Ida, menunjuk-nunjuk dengan jari telunjuk yang bergetar.
+
+Joko berusaha menenangkan Bu Ida dengan janji akan segera "memeriksanya" (istilah samar yang biasanya berarti ia akan menatap benda itu dengan bingung selama sepuluh menit sebelum menyerah). Ia mencoba mencabut kabel powerbank dari stopkontak, tapi kabel itu tampaknya menyatu dengan dinding melalui semacam teknologi alien atau sekadar lem super yang sangat kuat. Mencoba menghubungi layanan pelanggan nomor yang tertera di stiker pudar powerbank hanya menghubungkannya ke saluran otomatis yang membacakan puisi haiku tentang keindahan kapasitor yang rusak.
+
+Putus asa, ia kembali menatap akuarium itu. Apa yang Paman Edgar pikirkan? Di antara tumpukan barang rongsokan peninggalan pamannya, ia menemukan sebuah catatan lusuh bertuliskan "Instruksi Operasional Akuarium Voltania Mark II: Lihat Lampiran Q-Beta-7 (terselip di tempat paling jelas tapi paling diabaikan)." Joko menggaruk kepalanya. Lampiran Q-Beta-7? Tempat paling jelas tapi diabaikan? Ia memandangi akuarium itu lagi. Matanya terpaku pada stiker "DILARANG MEMANCING" yang tertempel agak miring di kaca depan. Stiker itu tampak begitu generik, begitu membosankan, begitu... diabaikan. Mungkinkah?
+
+Dengan hati-hati, ia mengupas sedikit sudut stiker itu. Di baliknya, tercetak dengan huruf mikroskopis yang nyaris tak terlihat, ada serangkaian instruksi yang sangat aneh. "Prosedur Penyetelan Ulang Darurat: 1. Berikan Ikan Neon Harmonik tiga butir pelet rasa kunyit kualitas premium tepat pada pukul 17:03. 2. Putar batu denyut ketiga dari kiri searah jarum jam sebanyak 7.2 putaran (toleransi 0.01 putaran). 3. Bersenandunglah lagu 'Mandy' oleh Barry Manilow dengan nada dasar G minor selama tepat 37 detik. 4. PERINGATAN: Kesalahan prosedur dapat menyebabkan inversi realitas lokal sementara atau keinginan tak terkendali untuk membeli furnitur rotan."
+
+Joko menatap instruksi itu dengan ngeri. Ini lebih buruk dari yang ia bayangkan. Bersenandung Barry Manilow? Di depan ikan?
+
+Sebelum ia sempat merenungkan martabatnya yang terancam, bel pintu berbunyi lagi. Kali ini, bunyinya lebih tegas, lebih resmi, dan membawa aura formulir yang harus diisi dalam rangkap tiga. Di depan pintu berdiri seorang wanita paruh baya dengan setelan abu-abu yang kaku, kacamata berbingkai tebal bertengger di hidungnya, dan ekspresi wajah yang menunjukkan bahwa senyum adalah konsep asing yang hanya ia baca di brosur wisata yang tidak menarik.
+
+"Selamat siang," katanya dengan nada datar yang bisa membekukan lahar. "Saya Ratna Ruwet dari Komite Pengawasan Sumber Daya Akuatik Tak Lazim, divisi Interferensi Elektromagnetik Domestik Skala Kecil hingga Menengah. Kami menerima laporan adanya aktivitas voltaik non-standar di properti ini." Ia melirik melewati bahu Joko ke arah akuarium yang berdengung. "Ah, ya. Spesimen yang menarik. Apakah Anda sudah mengisi formulir KPSDATL-7B/rev.4 mengenai Kepemilikan Fauna Akuatik Berpendar dengan Potensi Arus Balik?"
+
+## Operasi Penyelamatan dengan Iringan Barry Manilow
+
+Ibu Ratna Ruwet adalah perwujudan birokrasi dalam bentuk manusia. Selama satu jam berikutnya, ia mengabaikan sepenuhnya powerbank industri yang jelas-jelas menjadi sumber masalah dan fokus pada pelanggaran minor yang hanya bisa dideteksi oleh mata birokrat terlatih.
+
+"Kerikil ini," katanya, mengetuk kaca akuarium dengan ujung pulpennya, membuat Ikan Neon Harmonik berdengung semakin keras karena terganggu. "Warnanya mauve. Menurut Peraturan Daerah No. 1138/SK/VII/TAHUN ENTAH KAPAN tentang Tata Warna Substrat Akuatik, warna mauve hanya diperbolehkan untuk akuarium dengan volume di atas 75.5 liter dan dihuni oleh minimal satu jenis krustasea bercapit ganjil. Apakah Anda memiliki sertifikat kalibrasi warna kerikil ini? Dan surat pernyataan tidak keberatan dari perwakilan spesies krustasea terdekat?"
+
+Joko hanya bisa menatapnya dengan mulut ternganga. Sementara Ibu Ratna sibuk mengukur pH air menggunakan alat yang tampak seperti persilangan antara termometer daging dan detektor kebohongan, lampu di apartemen mulai berkedip-kedip liar. Di luar, suara sirene mulai terdengar mendekat. Ponsel Joko berdering – pesan dari grup WhatsApp kompleks perumahan, isinya rentetan keluhan panik tentang mesin cuci yang menolak berhenti berputar, oven microwave yang memanaskan makanan hingga ke masa depan, dan smart TV yang serempak menayangkan dokumenter tentang sejarah penjepit kertas.
+
+Situasi memburuk dengan cepat. Sebuah berita kilat di TV (yang menyala sendiri) mengabarkan pemadaman listrik bergilir di separuh kota, menyebabkan kekacauan lalu lintas, kepanikan di pasar swalayan (persediaan mi instan terancam!), dan insiden diplomatik kecil ketika lampu sorot di kedutaan besar negara sahabat tiba-tiba memproyeksikan gambar kucing menari ke gedung parlemen.
+
+Joko tahu ia harus bertindak. Instruksi aneh di balik stiker "DILARANG MEMANCING" adalah satu-satunya harapannya. Masalahnya, ia butuh pelet rasa kunyit, akses ke batu denyut yang dijaga ketat oleh seekor siput teritorial bernama Gary (yang menjabat sebagai Pengawas Kerikil Senior dan sangat serius tentang tugasnya), dan kemampuan untuk bersenandung Barry Manilow di bawah tekanan. Dan yang terburuk, ketika ia mencoba keluar untuk mencari pelet kunyit di toko hewan peliharaan terdekat (yang mungkin juga sedang mengalami krisis eksistensial akibat lonjakan listrik), ia mendapati dirinya terkunci. Kunci serepnya masih berkilauan mengejek dari dasar akuarium.
+
+"Permisi, Bu Ratna," kata Joko, mencoba menyela monolog Ibu Ratna tentang formulir Izin Pemeliharaan Alga Hijau Lumut Non-invasif. "Situasinya agak darurat."
+
+"Darurat?" Ibu Ratna mengangkat alis. "Apakah Anda belum menyerahkan formulir Pernyataan Situasi Darurat Skala Mikro-Domestik, formulir PSDSMD-01? Harus ditandatangani saksi minimal dua makhluk hidup non-mikroskopis."
+
+Joko mengabaikannya. Ia meraih pengikis alga magnetik yang tergeletak di dekat akuarium. Dengan tangan gemetar, ia mencoba mengarahkan magnet luar untuk menggerakkan pengikis di dalam air, menuju kunci serepnya. Gary si Siput, yang tampaknya merasakan adanya pelanggaran yurisdiksi teritorialnya, bergerak lambat namun mengancam untuk menghadang.
+
+"Gary, minggir!" bisik Joko mendesak. "Ini demi kebaikan kota! Demi mi instan! Aku... aku akan memberimu promosi! Jadi... Wakil Kepala Divisi Pengawasan Endapan Mineral!"
+
+Entah karena janji promosi atau sekadar bosan, Gary berhenti sejenak, cukup lama bagi Joko untuk menyenggol kunci itu dengan pengikis dan menggesernya perlahan ke sudut di mana ia bisa mengambilnya. Sementara itu, Ibu Ratna masih sibuk menulis denda untuk warna kerikil yang tidak sesuai standar.
+
+Dengan kunci di tangan, Joko berlari keluar, mengabaikan tatapan bingung Bu Ida yang kini yakin pemanggang rotinya telah mencapai kesadaran diri. Ia berhasil menemukan toko hewan peliharaan yang setengah gelap (kasirnya sedang mencoba menenangkan seekor hamster yang berputar di rodanya dengan kecepatan cahaya) dan membeli satu-satunya merek pelet yang berbau kunyit ("Pelet Zen untuk Ikan Gelisah").
+
+Kembali ke apartemen, tepat pukul 17:02 menurut jam digital microwave yang kini menampilkan angka hieroglif Mesir, Joko memulai ritual absurdnya. Ia melemparkan tiga butir pelet kunyit ke akuarium. Ikan Neon Harmonik melahapnya dengan rakus, dengungan mereka sedikit melunak menjadi nada yang kurang mengancam. Dengan hati-hati, menggunakan sumpit panjang, ia memutar batu denyut ketiga dari kiri sebanyak... yah, kira-kira 7.2 putaran. Semoga toleransinya cukup besar.
+
+Lalu, bagian tersulit. Mengambil napas dalam-dalam, mengabaikan tatapan menghakimi dari Gupi Filosofis dan dengusan skeptis dari Ibu Ratna (yang kini sedang memeriksa sertifikat kelahiran Gary si Siput), Joko mulai bersenandung. "Oh Mandy, well you came and you gave without taking..." Suaranya bergetar, sedikit fals, dan penuh rasa malu yang mendalam.
+
+## Ketenangan (Relatif) dan Wi-Fi Gratis (Tapi Buruk)
+
+Selama 37 detik yang terasa seperti keabadian, Joko bersenandung lagu cinta tahun 70-an untuk sebuah kotak logam yang menempel di akuarium berisi ikan berpendar dan batu berdenyut. Ibu Ratna berhenti menulis dan menatapnya dengan ekspresi campuran antara jijik dan keingintahuan ilmiah. Di luar, sirene perlahan mereda. Lampu berhenti berkedip liar dan kembali menyala normal. Pesan di grup WhatsApp berubah dari panik menjadi bingung, lalu lega, diikuti dengan serangkaian meme tentang pemanggang roti pemberontak.
+
+Powerbank itu tidak mati. Namun, dengungan kerasnya berubah menjadi getaran lembut yang menenangkan. Cahaya biru elektrik dari Ikan Neon Harmonik meredup menjadi pendaran lembut seperti lampu tidur. Bahkan batu-batu ungu itu tampak lebih rileks, denyutannya melambat menjadi irama yang hampir meditatif.
+
+Ajaibnya, sebuah ikon Wi-Fi baru muncul di ponsel Joko: "AkuariumNet_SinyalPayah". Ia mencoba menyambungkannya. Berhasil! Kecepatannya mengerikan, hanya cukup untuk memuat versi teks dari halaman Wikipedia tentang sejarah selai nanas, dan itu pun hanya jika ia berdiri tidak lebih dari satu meter dari akuarium. Tapi hei, Wi-Fi gratis.
+
+Ibu Ratna Ruwet, setelah pulih dari keterkejutannya (atau mungkin hanya menyelesaikan formulirnya), mendekati Joko. "Baiklah, Pak Nyaris," katanya sambil menyerahkan selembar kertas tilang. "Ini denda untuk pelanggaran warna kerikil mauve. Namun, mengingat situasi... unik ini, saya akan mengeluarkan izin sementara untuk 'Sumber Energi Akuatik Ambien, Kategori 7b: Anomali dan Agak Mengganggu'. Formulir perpanjangan akan dikirim enam bulan lagi. Pastikan Anda memiliki stempel notaris yang disahkan oleh konsulat Pluto." Ia melirik powerbank itu sekali lagi, menggelengkan kepala, dan pergi, mungkin untuk mencari pelanggaran birokrasi lainnya di gedung sebelah.
+
+Pak Joko Nyaris menatap akuarium warisan Paman Edgar. Hidupnya tidak akan pernah sama lagi. Ia kini adalah pemilik bangga sebuah akuarium yang menyediakan Wi-Fi buruk dan mungkin sesekali menyebabkan gangguan listrik skala kecil jika ia lupa bersenandung Barry Manilow. Ia menghela napas, kali ini lebih ringan. Ia melirik kunci serep di tangannya, lalu ke stiker "DILARANG MEMANCING" yang kini ia pandang dengan rasa hormat baru. Mungkin kehidupan yang sedikit absurd tidak terlalu buruk. Setidaknya, tidak membosankan. Dan siapa tahu, mungkin ia bisa mulai mengenakan biaya kecil pada tetangga untuk akses ke AkuariumNet. Bu Ida pasti tertarik.
+
+---
+**Illustration:** "A man (Pak Joko Nyaris) looking stressed, nervously humming with his eyes closed, standing in front of a bizarre aquarium. Inside the aquarium, neon blue fish glow brightly, purple rocks pulse gently, and a snail (Gary) wearing a tiny 'supervisor' hat sits on a pile of mauve gravel. A large, industrial-looking powerbank is crudely attached to the side of the aquarium with wires going everywhere. A sticker on the powerbank reads 'PROTOTYPE: DO NOT PLUG INTO TOASTER (SERIOUSLY)'. In the background, a slice of burnt toast is stuck to the ceiling. The overall style should be cartoonish, detailed, and comically absurd."

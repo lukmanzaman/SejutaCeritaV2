@@ -1,0 +1,94 @@
+# Kue Bulan Dan Konstelasi Perut Kembung
+
+Gendhis Ayu Ningrum, seorang wanita yang namanya terdengar jauh lebih megah daripada pekerjaannya sebagai Asisten Junior Petugas Klasifikasi Dokumen Tingkat Tiga di Dinas Kearsipan Kabupaten Ngantukpuro, menjalani hidup dengan tingkat kehebohan setara grafik denyut nadi batu nisan. Rutinitasnya melibatkan debu, map berwarna krem yang membosankan, dan secangkir kopi instan yang rasanya seperti penyesalan cair. Satu-satunya warisan menarik yang pernah ia terima adalah sebuah buku resep tulisan tangan dari almarhumah neneknya, Sutinah van der Wijck—nama yang selalu membuat Gendhis curiga kalau neneknya punya karir sampingan sebagai mata-mata era kolonial atau penyelundup pala antar-galaksi.
+
+Buku resep itu sendiri lebih mirip manifesto seorang alkemis yang sedang demam tinggi daripada panduan memasak. Ditulis dalam campuran Bahasa Jawa Kromo Inggil, Bahasa Belanda logat pasar terapung, dan simbol-simbol yang tampak seperti coretan alien yang mencoba menggambar spageti, resep-resepnya berjudul seperti "Oseng-Oseng Mercon Penakluk Dimensi" atau "Sup Buntut Sapi Penghilang Ingatan Mantan". Bahan-bahannya pun tak kalah eksotis: "sejumput nebula Andromeda pilihan", "air mata badut sirkus yang baru dipecat", "bubuk ketawa cekikikan kualitas premium", dan, yang paling sering muncul, "serpihan Kristal Waktu dari Lereng Gunung Purba". Gendhis selalu menganggapnya sebagai metafora puitis dari seorang wanita tua yang mungkin terlalu banyak mengonsumsi jamu gendong oplosan.
+
+## Eksperimen Dapur Yang Kurang Bijaksana
+
+Suatu Sabtu sore yang gerimis dan membosankan, ketika satu-satunya hiburan adalah menghitung jumlah tetesan air hujan yang mengenai kaca jendela divisi dokumen hilang, Gendhis memutuskan untuk mencoba salah satu resep Nenek Sutinah: "Kue Bulan Sabit Pembuka Takdir". Tentu saja, ia tak punya akses ke nebula atau air mata badut. Dengan semangat improvisasi yang biasanya hanya ia gunakan saat mencari alasan untuk terlambat masuk kerja, Gendhis melakukan substitusi.
+
+"Sejumput nebula Andromeda pilihan?" gumamnya sambil mengaduk adonan. "Ah, debu bekas amplas kayu jati dari proyek lemari Pak RT kemarin pasti mirip teksturnya."
+"Air mata badut sirkus yang baru dipecat?" Ia mengiris bawang bombay dengan brutal. "Ini cukup menyedihkan, kan?"
+"Bubuk ketawa cekikikan?" Sebotol bubuk cabai level pedas naga tergeletak di dapur. "Tertawa sampai terbatuk-batuk juga mirip cekikikan, anggap saja begitu."
+Dan untuk "serpihan Kristal Waktu dari Lereng Gunung Purba"? Gendhis mengangkat sebuah batu akik Pancawarna kusam yang ia temukan di dasar laci kaus kaki ayahnya. "Gunung Purba mana lagi yang lebih purba dari laci kaus kaki Bapak?"
+
+Dengan keyakinan seorang ilmuwan gila yang baru saja menemukan cara mengubah timah menjadi keju, Gendhis memanggang kuenya. Hasilnya adalah sebongkah penganan berwarna abu-abu kecoklatan dengan aroma aneh campuran bawang, cabai, dan sesuatu yang tak terdeskripsikan—mungkin aroma debu amplas yang berpadu dengan keputusasaan samar. Rasanya? Seperti harapan yang digilas truk semen. Gendhis menelan sepotong kecil dengan susah payah, lalu menunggu. Tak terjadi apa-apa. Hanya rasa pedas aneh yang tertinggal di tenggorokan dan sedikit kembung. "Yah," desahnya kecewa, "ternyata memang cuma metafora."
+
+## Ramalan Yang Terlalu Literal
+
+Keesokan paginya, Senin, hari yang diciptakan khusus untuk menguji kesabaran umat manusia, Gendhis membaca koran lokal bekas bungkus nasi pecel yang ia pungut di kantin kantor. Di kolom astrologi, ramalan untuk zodiaknya, Pisces, terbaca: *"Hari ini, waspadalah terhadap objek terbang tak dikenal berwarna cerah. Peluang finansial akan datang dari arah yang mekanis dan bersuara mendesis."*
+
+Gendhis mendengus. "Ramalan murahan." Ia melipat koran itu dan bersiap menghadapi tumpukan dokumen baru tentang regulasi penomoran tiang listrik di kecamatan terpencil.
+
+Namun, saat ia melangkah keluar dari gedung kantor untuk membeli makan siang, terdengar suara pekikan panik dan bunyi gedebuk keras. Seekor bebek karet raksasa berwarna oranye neon, yang biasanya nangkring di atas papan reklame toko ban "Karet Jaya Abadi" di seberang jalan, terlepas dari dudukannya dan mendarat dengan bunyi 'bluk' yang memuaskan tepat di depan Gendhis, nyaris mengenai ujung sepatunya yang sudah mengelupas. Orang-orang berteriak, pemilik toko ban meratap, tapi Gendhis hanya bisa menatap unggas karet kolosal itu dengan mulut ternganga. Objek terbang tak dikenal berwarna cerah. Cek.
+
+Masih sedikit terguncang, ia memutuskan membeli minum dari mesin penjual otomatis di lobi. Saat ia memasukkan koin dan menekan tombol es teh lemon, mesin itu berderak aneh, mengeluarkan suara mendesis seperti ular kobra yang sedang flu, lalu bukannya mengeluarkan minuman, ia malah mencetak secarik kertas struk panjang. Di atasnya tertulis: *"Saran Investasi Hari Ini: Hindari Saham PT Sandal Jepit Putus Asa Tbk. Pertimbangkan reksadana berbasis budidaya jamur kuping hibrida. Potensi cuan 300% dalam 3 kuartal. Salam Mekanis."*
+
+Gendhis memegang struk itu dengan tangan gemetar. Peluang finansial dari arah mekanis dan bersuara mendesis. Cek. Ini bukan kebetulan. Ini... ini pasti gara-gara kue terkutuk itu! Fokusnya langsung tertuju pada kekuatan aneh yang tampaknya terkandung dalam ramalan bintang harian, bagaimana mungkin kolom iseng di koran bekas bisa memiliki kekuatan presisi seperti ini? Pasti ada energi kosmik aneh yang sedang bermain-main dengannya.
+
+## Eksperimen Lanjutan dan Kepanikan Akuntan
+
+Untuk menguji hipotesisnya (yang kini sepenuhnya menyalahkan kekuatan bintang-bintang dan posisi Jupiter yang mungkin sedang iseng), Gendhis membuat batch kedua Kue Bulan Sabit Pembuka Takdir, kali ini dengan sedikit lebih banyak debu amplas untuk "efek kosmik ekstra". Ia membawa sepotong kecil untuk rekan kerjanya yang paling skeptis, Pak Bejo, seorang akuntan paruh baya yang memandang dunia sebagai serangkaian angka debit dan kredit yang membosankan, dan hanya percaya pada kebenaran angka ganjil.
+
+"Ini apa, Ndis?" tanya Pak Bejo curiga, memicingkan mata ke arah kue abu-abu itu.
+"Camilan energi, Pak. Biar semangat auditnya," sahut Gendhis dengan senyum semanis mungkin.
+
+Pak Bejo, yang tak pernah menolak makanan gratis (prinsip akuntansi dasar: aset masuk harus dimaksimalkan), melahap kue itu dalam dua gigitan. Gendhis diam-diam melirik ramalan bintang Pak Bejo (Virgo) di ponselnya: *"Kekacauan akan berubah menjadi harmoni di bawah sentuhan Anda. Keberuntungan kecil menanti dalam aroma yang manis dan menenangkan."*
+
+Setengah jam kemudian, keajaiban terjadi. Pak Bejo, yang biasanya membutuhkan waktu seminggu dan tiga cangkir kopi pahit untuk merapikan satu map saja, tiba-tiba bangkit dari kursinya. Dengan kecepatan dan efisiensi yang biasanya hanya dimiliki oleh mesin fotokopi yang sedang korslet, ia menata ulang tumpukan kuitansi, laporan keuangan, dan nota dinas setinggi anak SD di mejanya menjadi tumpukan-tumpukan rapi yang diklasifikasikan berdasarkan warna, ukuran, dan tingkat urgensi (yang terakhir ini ia tentukan dengan metode lempar dadu). Dalam lima belas menit, mejanya bersih mengkilap, sebuah pemandangan yang belum pernah terjadi sejak era prasejarah Dinas Kearsipan.
+
+"Luar biasa!" seru Pak Bejo, tampak sama terkejutnya dengan orang lain. "Saya merasa... teratur!" Lalu, seolah ditarik oleh kekuatan tak terlihat, tangannya merogoh laci meja paling bawah, tempat ia menyimpan koleksi penghapus pensil berbentuk hewan ternak. Di antara seekor babi karet dan domba plastik, tangannya menggenggam sebuah kupon undian lusuh dari supermarket. "Lho, ini kupon apa?" Ia menggosoknya dan membaca: "Selamat! Anda memenangkan pengharum mobil eksklusif aroma Vanila Lavender!"
+
+Pak Bejo terdiam, hidungnya mengendus udara. "Aroma yang manis dan menenangkan..." gumamnya, matanya melebar. Ia menatap Gendhis dengan pandangan campuran antara takjub dan ngeri. "Gendhis... apa yang ada di dalam kue itu?"
+
+Gendhis hanya bisa mengangkat bahu, mencoba tampak polos. "Mungkin... energi positif?" Tapi dalam hati, ia semakin yakin: ada kekuatan aneh yang mengalir dari bintang-bintang, dan entah bagaimana kue itu menjadi katalisnya.
+
+## Epidemi Astrologi Akurat dan Birokrasi Kosmik
+
+Berita tentang "keajaiban" Pak Bejo dan "ketepatan" ramalan bintang Gendhis menyebar lebih cepat dari gosip terbaru tentang perselingkuhan kepala dinas. Entah bagaimana, mungkin melalui Pak Bejo yang antusias menceritakan pengalamannya atau Gendhis yang tanpa sengaja meninggalkan remah kue di ruang rapat, efek Kue Bulan Sabit Pembuka Takdir mulai menjangkiti seisi kantor, lalu merembet ke seluruh kota Ngantukpuro.
+
+Kekacauan yang terjadi kemudian adalah jenis kekacauan yang hanya bisa dibayangkan oleh penulis komedi situasi yang terlalu banyak minum kopi. Seorang petugas kebersihan (Aquarius: *"Anda akan menemukan harta karun di tempat yang paling kotor"*) menemukan cincin berlian yang hilang milik istri walikota di dalam tempat sampah organik. Seorang guru SD (Gemini: *"Kata-kata Anda akan memiliki kekuatan tak terduga hari ini"*) tanpa sengaja membuat seluruh kelasnya meyakini bahwa 2+2=ikan teri, dan mereka lulus ujian matematika dengan nilai sempurna karena pengawas ujian juga terpengaruh ramalan yang menyuruhnya "percaya pada jawaban yang paling kreatif".
+
+Pasar saham lokal jungkir balik karena pialang saham (Taurus: *"Ikuti insting hewani Anda dalam berinvestasi"*) mulai membeli saham berdasarkan pola bulu kucing liar atau arah terbangnya capung. Lalu lintas macet total karena seorang polisi lalu lintas (Libra: *"Carilah keseimbangan dalam segala hal"*) memutuskan untuk mengatur lampu merah dan hijau menyala bersamaan demi "keadilan bagi semua pengendara".
+
+Pemerintah daerah, yang dipimpin oleh Walikota Purnomo Aji (Leo: *"Saatnya melepaskan sisi liarmu dan menjadi pusat perhatian!"*), bereaksi dengan cara birokrasi klasik: membentuk "Komite Penanggulangan Fenomena Astrologi Hiper-Akurat dan Implikasinya terhadap Produktivitas PNS". Komite ini kemudian membentuk tiga sub-komite (Sub-Komite Analisis Dampak Zodiak Api, Air, dan Udara/Tanah), empat gugus tugas (Gugus Tugas Pengadaan Jimat Penangkal Ramalan, Gugus Tugas Meditasi Bersama Menghadap Konstelasi Ursa Minor, Gugus Tugas Penyusunan Formulir Keluhan Takdir dalam rangkap tujuh, dan Gugus Tugas Investigasi Kue Mencurigakan), dan satu tim ahli independen yang terdiri dari dukun palsu, motivator gagal, dan seorang profesor fisika kuantum yang sudah pensiun dan kini lebih tertarik pada pola migrasi burung gereja.
+
+Sementara itu, Kompol Bagus Wrekso, kepala kepolisian resor Ngantukpuro yang terkenal dengan obsesinya pada donat dengan rasa-rasa aneh (hari itu ia sedang menikmati donat rasa soto babat), dipusingkan dengan laporan-laporan kriminal baru yang absurd: "pencurian keberuntungan", "penyerangan dengan takdir buruk", dan "penggunaan ramalan bintang secara tidak bertanggung jawab untuk memenangkan arisan RT". Ia menatap tumpukan laporan di mejanya, lalu menatap donatnya. "Mungkin," gumamnya, "jawabannya ada di lubang donat ini."
+
+## Membongkar Sandi Dangdut Koplo Nenek Sutinah
+
+Gendhis, diliputi rasa bersalah yang lebih berat dari tumpukan dokumen di mejanya, memutuskan bahwa menyalahkan bintang-bintang adalah tindakan pengecut. Ia harus mencari tahu sumber sebenarnya dari kekacauan ini: resep Nenek Sutinah. Ia kembali ke rumah peninggalan neneknya, sebuah rumah joglo tua yang dipenuhi perabotan antik dan bau minyak kayu putih yang menyengat. Di loteng berdebu, di dalam sebuah peti kayu berukir naga Jawa yang sedang bermain kendang, ia menemukan buku harian Nenek Sutinah.
+
+Masalahnya, buku harian itu ditulis dalam sandi. Bukan sandi Morse, bukan sandi Caesar, tapi sandi yang didasarkan pada lirik lagu-lagu dangdut koplo populer era 90-an. Kalimat seperti *"Birunya cinta kita berdua semoga abadi seperti birunya langit"* ternyata berarti "Koordinat penyimpanan bahan rahasia ada di sumur tua belakang rumah". Frasa *"Goyang dombret sampai pagi"* adalah instruksi untuk memutar kunci peti tertentu sebanyak tiga kali ke kanan dan dua kali ke kiri. Dan lirik legendaris *"Masa lalu biarlah berlalu..."* ternyata adalah kata sandi untuk membuka kompartemen rahasia di bawah lantai dapur.
+
+Dengan bantuan koleksi kaset dangdut lawas milik ayahnya dan banyak sekali kopi, Gendhis menghabiskan malam menerjemahkan coretan eksentrik neneknya. Apa yang ia temukan membuatnya mempertanyakan seluruh garis keturunannya. Nenek Sutinah van der Wijck bukan sekadar nenek biasa atau mata-mata kolonial. Beliau adalah anggota kehormatan dari "Paguyuban Koki Kosmik Nusantara"—sebuah perkumpulan rahasia antar-dimensi yang terdiri dari koki-koki handal dari berbagai pelosok nusantara (dan beberapa dimensi tetangga) yang bertugas menjaga keseimbangan realitas dan harmoni takdir melalui seni kuliner. Resep-resep aneh itu bukanlah metafora, melainkan formula alkimia kuliner yang dirancang untuk melakukan kalibrasi halus terhadap jalinan nasib. Kue Bulan Sabit Pembuka Takdir seharusnya menjadi alat untuk "menyelaraskan vibrasi personal dengan arus takdir universal secara harmonis", bukan menyebabkan kekacauan literal.
+
+Di halaman terakhir buku harian yang berhasil ia terjemahkan, Gendhis menemukan catatan penting: *"Peringatan Keras! Penggunaan bahan substitusi untuk Kristal Waktu dari Lereng Gunung Purba sangat tidak disarankan! Kristal tersebut berfungsi sebagai penstabil frekuensi metafisik. Tanpanya, atau dengan pengganti yang memiliki resonansi tak cocok (misalnya, batu akik Pancawarna murahan dari laci menantu lelaki saya yang payah itu), Kue Bulan Sabit akan menarik energi ramalan mentah secara acak dari noosfer kolektif dan mewujudkannya secara literal, kasar, dan seringkali ironis. Ini dapat menyebabkan disrupsi realitas skala lokal hingga menengah. Gunakan dengan bijak, atau lebih baik jangan sama sekali jika Anda hanya punya batu akik."*
+
+Gendhis menatap batu akik Pancawarna kusam yang masih tergeletak di meja dapurnya. Jadi, bukan salah bintang-bintang. Bukan salah Jupiter yang iseng. Ini semua salahnya, dan salah batu akik murahan ayahnya. Bahan yang ia anggap lelucon, *Kristal Waktu*, ternyata adalah kunci segalanya. Detail kecil yang ia abaikan telah melepaskan kekacauan astrologi literal ke kota Ngantukpuro.
+
+## Perburuan Kristal Waktu dan Guci Acar Legendaris
+
+Sekarang Gendhis tahu apa yang harus dilakukan: menemukan Kristal Waktu yang asli atau pengganti yang tepat. Tapi di mana Nenek Sutinah menyembunyikannya? Petunjuk terakhir dalam buku harian itu berbunyi (setelah diterjemahkan dari lirik *"Aku tak butuh cintamu, yang kubutuh hanyalah martabak manis keju susu"*): *"Benda paling berharga seringkali tersembunyi di tempat yang paling biasa, di bawah pengawasan sesuatu yang asam dan berlendir."*
+
+Tempat biasa? Sesuatu yang asam dan berlendir? Gendhis memutar otak. Di rumah neneknya, satu-satunya benda asam dan berlendir yang ia ingat adalah guci keramik besar berisi acar timun warisan Nenek Sutinah yang sudah berusia puluhan tahun. Gendhis selalu mengira guci itu hanya pajangan aneh atau tempat Nenek menyimpan koleksi kelereng masa kecilnya.
+
+Dengan perasaan campur aduk antara jijik dan harapan, Gendhis menuju dapur tua. Guci acar itu masih berdiri di pojok, mengeluarkan aroma cuka samar yang menusuk hidung. Dengan menahan napas, ia membuka tutup guci yang berat. Di dalamnya, di antara timun-timun keriput yang mengambang dalam cairan keruh kehijauan, tangannya menyentuh sesuatu yang keras dan dingin. Ia menariknya keluar.
+
+Benda itu adalah sebuah kristal bening seukuran telur puyuh, memancarkan cahaya lembut kebiruan dari dalamnya. Saat Gendhis memegangnya, ia merasakan getaran halus, seperti dengungan kosmik yang menenangkan. Inilah dia. Kristal Waktu dari Lereng Gunung Purba, tersembunyi di dalam guci acar legendaris. Ternyata Nenek Sutinah punya selera humor yang sangat, sangat aneh dalam hal keamanan.
+
+## Normalitas yang Sedikit Miring
+
+Dengan Kristal Waktu di tangan, Gendhis bergegas kembali ke dapurnya sendiri. Ia membuat adonan Kue Bulan Sabit Pembuka Takdir sekali lagi, kali ini dengan bahan-bahan pengganti yang lebih masuk akal (jus bit untuk nebula, air mineral untuk air mata badut, gula aren untuk bubuk ketawa) dan, yang terpenting, Kristal Waktu yang asli, yang ia tumbuk halus sesuai instruksi resep (yang kini tampak jauh lebih masuk akal).
+
+Aroma yang keluar dari oven kali ini berbeda. Bukan bau bawang dan cabai, melainkan aroma melati lembut dengan sedikit nuansa kayu manis dan sesuatu yang terasa seperti... ketenangan. Kue yang dihasilkan pun berwarna keemasan lembut, dengan tekstur yang ringan dan rasa manis yang pas.
+
+Gendhis tidak memakannya. Sebagai gantinya, ia membawa kue itu ke puncak menara air kota (setelah menyogok penjaganya dengan donat rasa rendang yang ia beli khusus dari Kompol Bagus Wrekso, yang ternyata membuka usaha sampingan donat aneh). Di sana, ia menghancurkan kue itu menjadi remah-remah halus dan menebarkannya ke angin, berharap efek penstabilnya akan menyebar ke seluruh Ngantukpuro.
+
+Perlahan tapi pasti, keanehan mulai mereda. Walikota Purnomo Aji berhenti mengaum dan kembali mengurus surat-menyurat (meskipun sesekali masih menggeram pelan saat rapat anggaran). Polisi lalu lintas kembali menggunakan lampu merah dan hijau secara bergantian (walaupun kadang masih terlihat ragu-ragu). Mesin penjual otomatis kembali mengeluarkan minuman, bukan nasihat saham (kecuali satu mesin di dekat kantor pajak yang kini hanya menjual jus pare pahit). Ramalan bintang di koran kembali menjadi omong kosong yang ambigu dan tidak berbahaya.
+
+Kota Ngantukpuro kembali normal. Atau, setidaknya, kembali ke tingkat keanehan standarnya. Gendhis kembali ke pekerjaannya di Dinas Kearsipan, namun ada sesuatu yang berubah. Ia tak lagi memandang tumpukan map krem dengan putus asa. Di laci mejanya, tersimpan buku resep Nenek Sutinah dan sebuah Kristal Waktu kecil yang tersisa. Ia melirik keluar jendela. Seekor kucing oranye sedang duduk di atap seberang, menatap konstelasi Orion dengan penuh minat, seolah sedang menghitung jarak antar bintang. Mungkin, pikir Gendhis, sedikit keanehan kosmik tidak terlalu buruk. Setidaknya hidupnya tidak lagi sedatar grafik denyut nadi batu nisan. Dan ia baru saja menemukan resep Nenek Sutinah yang lain: "Puding Pelancar Rezeki Anti Seret". Mungkin besok ia akan mencobanya. Apa salahnya sedikit petualangan kuliner antar-dimensi?
+
+---
+**Illustration:** "An Indonesian woman with a slightly panicked expression (Gendhis) standing on a sidewalk, staring in disbelief at a giant, neon-orange inflatable rubber duck that has just crash-landed in front of her. In the background, a vending machine is printing a long paper receipt with stock market advice written on it. The scene has a slightly chaotic, mundane-meets-absurd feel, typical Indonesian street background."

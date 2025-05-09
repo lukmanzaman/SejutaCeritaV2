@@ -1,0 +1,76 @@
+# Ketika Alat Tulis Menggugat Geometri
+
+Di Kota Selai Aneh, sebuah pemukiman yang reputasinya lebih dibangun di atas selai rasa durian-kemangi daripada presisi geometris, hari itu dimulai dengan sebuah insiden yang kelak akan dicatat dalam sejarah lokal sebagai "Insiden Penggaris Lembek". Kegemparan ini berpusat di SMA Harapan Sirna, sebuah institusi pendidikan yang namanya, ironisnya, seringkali menjadi kenyataan bagi para siswanya. Kekacauan tidak datang dalam bentuk meteor atau pemberontakan siswa menuntut jam istirahat lebih panjang, melainkan dari arah yang jauh lebih kecil dan mengilap.
+
+Para siswa di kelas Matematika Wajib Ibu Guru Kaku—seorang pendidik yang memandang garis lurus sebagai puncak peradaban manusia—mulai menyadari ada yang tidak beres ketika penggaris logam mereka mulai kehilangan integritas strukturalnya. Awalnya hanya sedikit lentur, seperti baru saja melakukan yoga pagi yang intens. Namun, dalam hitungan menit, penggaris-penggaris itu melunak menjadi serupa mi basah perak, menggantung lunglai di tangan siswa yang kebingungan. Kompas yang tadinya siap menusuk kertas dengan presisi, kini ujungnya tumpul dan engselnya longgar seperti sendi manula. Bahkan busur derajat pun tampak kehilangan derajat kewibawaannya, angka-angkanya memudar seolah malu pada bentuknya yang kini lebih mirip tapal kuda yang menyerah pada nasib.
+
+## ## Invasi Mikro dari Dimensi Alat Tulis
+
+Budi Waskito, seorang siswa yang lebih sering tenggelam dalam lamunan tentang resep selai terbaru daripada teorema Pythagoras, adalah salah satu yang pertama menyadari keanehan di luar fenomena logam lembek massal. Tas sekolahnya, sebuah model lawas bermerek "Gendongan Ilmu" yang telah menemaninya sejak SMP dan kini lebih mirip peta harta karun tambalan kain, tergeletak di samping kakinya. Dari sudut matanya, Budi menangkap kilatan-kilatan aneh di dekat ritsleting kantong depan tasnya, tempat ia biasa menyimpan koleksi alat tulisnya yang membanggakan—termasuk sebuah rautan pensil multi-lubang aneh yang dibelinya di pasar loak karena bentuknya mirip pesawat ruang angkasa mini.
+
+Awalnya ia mengira itu hanya debu atau serpihan penghapus yang terkena sinar matahari pagi yang menerobos jendela kelas. Namun, ketika sebuah penggaris segitiga milik teman sebangkunya, Wati Gundah, terjatuh dan mendarat di dekat tas Budi, pemandangan itu berubah menjadi horor skala mikro. Sekawanan makhluk mungil, berkilauan seperti serbuk perak dan bergerak cepat seperti kutu yang baru minum kopi espresso, mengerubungi penggaris itu. Dalam sekejap, tepi lurus penggaris itu mulai berkerut dan melunak, seolah dicerna oleh pasukan semut metalik yang kelaparan.
+
+"I... Ibu Guru!" Budi tergagap, menunjuk ke lantai. "Ada... ada kutu di penggaris Wati!"
+
+Ibu Guru Kaku, yang sedang berusaha keras mempertahankan ketenangannya sambil memandangi koleksi jangka sorong pribadinya yang kini melengkung seperti senyum joker, mendekat dengan skeptis. "Budi, jangan mengada-ada. Ini pasti karena kualitas logam murahan dari Tiongkok," desisnya, meskipun dalam hati ia mulai meragukan penjelasannya sendiri.
+
+Tetapi ketika ia membungkuk dan melihat lebih dekat, matanya membelalak. Makhluk-makhluk kecil itu nyata. Mereka bukan debu, bukan ilusi. Mereka adalah Kutu Penggaris Metalik, spesies yang belum pernah tercatat dalam buku biologi mana pun, apalagi dalam katalog hama rumah tangga. Dan yang lebih mengerikan, sumbernya tampak... dari tas-tas sekolah. Kilauan serupa terlihat samar-samar di sekitar jahitan dan ritsleting tas milik siswa lain. Tas sekolah, wadah suci ilmu pengetahuan dan bekal makan siang, telah menjadi sarang invasi.
+
+Kepanikan segera menyebar seperti gosip di ruang guru. Jeritan bercampur dengan bunyi logam yang melunak. Ibu Guru Kaku, yang garis hidupnya kini tampak lebih lurus daripada penggaris di kelasnya, pingsan dengan gaya dramatis tepat di atas tumpukan buku paket geometri yang masih utuh—untuk saat ini. SMA Harapan Sirna telah resmi menjadi titik nol wabah Kutu Penggaris Metalik.
+
+## ## Wabah Meluas: Krisis Ketajaman di Kota Selai Aneh
+
+Berita tentang hama pemakan logam aneh menyebar lebih cepat daripada diskon akhir tahun di toko kelontong Pak Mahmud. Awalnya dianggap lelucon atau paling banter histeria massal remaja yang kurang piknik. Namun, ketika gunting di salon Bu Rere tiba-tiba menolak memotong rambut dan hanya mampu membelainya dengan lembut, atau ketika pisau dapur di warung makan Mak Isot menjadi tumpul selembut mentega di siang hari bolong, warga Kota Selai Aneh mulai sadar bahwa ini bukan masalah sepele.
+
+Yang paling terpukul, tentu saja, adalah industri presisi kota itu—yang secara mengejutkan hanya terdiri dari satu bengkel reparasi jam tua milik Pak Tua Tik-Tok dan koleksi keris pusaka milik Pak Lurah Nyentrik. Jarum jam Pak Tua Tik-Tok mulai melambat dan membengkok, menunjukkan waktu yang semakin relatif bahkan menurut standar Einstein. Sementara itu, keris pusaka Pak Lurah, yang konon bisa berdiri tegak saat malam Jumat Kliwon, kini lunglai seperti daun layu, kehilangan semua aura mistisnya dan lebih cocok dijadikan pengaduk dodol.
+
+Pak Lurah Nyentrik, seorang pria dengan kumis melintang yang tampaknya menentang gravitasi dan selalu mengenakan kemeja batik bermotif buah-buahan tropis yang meragukan, segera menggelar rapat darurat di balai desa. Solusinya, seperti biasa, melibatkan produk kebanggaan kota: Selai Aneh.
+
+"Saya yakin," katanya dengan penuh wibawa, sambil mengoleskan selai rasa nangka-lada hitam ke gagang pintu balai desa, "bahwa hama ini tidak menyukai aroma khas produk lokal kita! Kita harus melapisi semua benda logam di kota ini dengan Selai Aneh! Varian apa saja, tapi saya sarankan rasa petai-cokelat untuk efek maksimal!"
+
+Usulan ini disambut dengan keheningan yang canggung. Beberapa warga mencoba membayangkan melapisi kunci motor mereka dengan selai lengket, sementara yang lain memikirkan nasib peralatan makan mereka. Upaya melapisi beberapa tiang listrik dan pagar besi dengan selai hanya menghasilkan pemandangan kota yang tampak seperti baru saja menjadi korban eksperimen kuliner yang gagal total, dan tentu saja, tidak menghentikan para Kutu Penggaris Metalik yang tampaknya tidak memiliki selera makan terhadap selai, aneh maupun tidak.
+
+Sementara itu, di pinggiran kota, Profesor Linglung, seorang fisikawan pensiunan yang menghabiskan masa tuanya mencoba membuktikan teori bahwa kucing sebenarnya adalah cairan non-Newtonian, mulai tertarik dengan fenomena ini. Dia mengamati kutu-kutu itu di bawah mikroskop pinjaman dari laboratorium sekolah yang belum sempat melunak.
+
+"Menarik," gumamnya pada Budi, yang datang berkonsultasi setelah usahanya meyakinkan Pak Lurah tentang sumber masalah (tas sekolah) hanya dibalas dengan tawaran sebotol Selai Aneh rasa Jengkol-Karambol. "Makhluk ini tidak benar-benar 'memakan' logam. Mereka tampaknya menyerap... konsep kelurusan dan ketajaman. Logam hanyalah medium, katalisator bagi mereka untuk berkembang biak. Dan konsentrasi tertinggi 'konsep rigiditas' ini," Profesor Linglung menunjuk ke Gendongan Ilmu milik Budi, "ada di dalam artefak-artefak geometris yang kalian bawa setiap hari di dalam wadah ini."
+
+Tas sekolah, menurut Profesor Linglung, berfungsi seperti inkubator konseptual, tempat benih-benih Kutu Penggaris Metalik—yang mungkin berasal dari dimensi lain di mana garis lurus adalah sumber makanan utama—menetas dan berkembang biak, terpapar pada energi laten dari penggaris, jangka, dan busur derajat yang tidak terpakai.
+
+## ## Pencarian Solusi di Tengah Kekacauan Tumpul
+
+Teori Profesor Linglung, meskipun terdengar seperti plot novel fiksi ilmiah kelas B, adalah satu-satunya penjelasan yang masuk akal di tengah ketidakmasukakalan yang melanda Kota Selai Aneh. Namun, mengetahui penyebabnya tidak serta-merta memberikan solusi. Ibu Guru Kaku, setelah siuman dan mendapati dunianya telah kehilangan semua sudut siku-sikunya, mencoba melakukan perlawanan dengan caranya sendiri. Ia menghabiskan berjam-jam menggambar lingkaran dan spiral sempurna di papan tulis, berharap bentuk-bentuk lengkung itu akan membingungkan atau mengusir para kutu. Hasilnya nihil. Kutu-kutu itu tampaknya menganggap bentuk lengkung sama tidak menariknya dengan sayur bayam bagi anak kecil.
+
+Budi Waskito merasa bertanggung jawab. Bagaimanapun, tas Gendongan Ilmu miliknya adalah salah satu 'sarang' utama. Ia teringat kata-kata Profesor Linglung tentang 'konsep rigiditas' dan 'katalisator logam'. Jika kutu itu memakan kelurusan, bagaimana cara membuatnya 'tersedak'?
+
+Ia mengamati kembali tasnya, mengeluarkan isinya satu per satu: buku tulis dengan catatan rapi (dan beberapa gambar monster iseng di pinggirnya), kotak pensil bergambar grup musik K-Pop fiktif "Para Pria Berbunga", beberapa bungkus permen jahe kesukaannya, dan tentu saja, rautan pensil multi-lubang anehnya.
+
+Rautan itu memang unik. Dibeli karena murah dan bentuknya keren, Budi jarang menggunakannya karena hasilnya tidak pernah memuaskan. Pensil yang diraut di lubang satu menjadi terlalu runcing dan mudah patah, di lubang dua menjadi agak tumpul di satu sisi, dan di lubang tiga menghasilkan ujung pensil yang... yah, tidak jelas bentuknya, seperti mencoba meraut sebatang kayu dengan sendok. Ketidaksempurnaan inilah yang membuatnya tersimpan di dasar tas.
+
+Sebuah ide mulai terbentuk di benak Budi, samar-samar seperti sinyal televisi di daerah terpencil. Ia teringat sesuatu yang Profesor Linglung gumamkan saat mengamati kutu di bawah mikroskop: "Getaran... frekuensi... mungkin mereka sensitif terhadap disonansi struktural..."
+
+Budi membawa rautan aneh itu ke Profesor Linglung. Sang profesor, yang sedang mencoba mengajari kucingnya konsep mekanika kuantum menggunakan bola benang, mengamati rautan itu dengan kening berkerut. "Ah, ya. Rautan 'Kegagalan Presisi 5000'. Saya ingat pernah melihat iklannya di majalah sains populer bekas. Dibuat dengan toleransi kesalahan yang luar biasa tinggi. Setiap lubang ini dirancang dengan sudut yang *sengaja* sedikit salah."
+
+Profesor Linglung mengambil sebatang pensil dan mencoba merautnya di salah satu lubang. Terdengar suara serutan yang tidak merata, sedikit berderit, dan menghasilkan getaran aneh yang merambat melalui meja laboratorium daruratnya. "Lihat?" kata Profesor. "Ketidaksempurnaan ini menghasilkan getaran mikro pada frekuensi yang sangat tidak harmonis. Seperti musik metal yang dimainkan oleh orkestra tuli."
+
+Ia mendekatkan rautan yang sedang bekerja itu ke wadah berisi Kutu Penggaris Metalik. Seketika, makhluk-makhluk mungil itu berhenti bergerak. Kilauan mereka meredup, dan beberapa tampak menggeliat seolah kesakitan sebelum akhirnya hancur menjadi debu logam halus yang tidak berbahaya.
+
+"Eureka!" seru Profesor Linglung, nyaris menumpahkan teh herbalnya yang beraroma lavender dan terasi. "Bukan panas, bukan dingin, bukan selai! Tapi getaran disonan! Ketidaksempurnaan sonik! Kutu ini, yang hidup dari konsep keteraturan geometris, terganggu oleh frekuensi ketidakteraturan!"
+
+## ## Orkestra Rautan Pensil Penyelamat Kota
+
+Solusinya kini jelas, meskipun terdengar lebih absurd daripada resep Selai Aneh rasa sandal jepit. Mereka harus menciptakan 'medan disonansi' di seluruh kota, menargetkan sumber utama kutu: tas sekolah.
+
+Rencana pun disusun. Budi, dengan bantuan Profesor Linglung dan beberapa siswa pemberani yang tidak takut terlihat konyol, menyebarkan instruksi darurat. Setiap siswa di Kota Selai Aneh diminta untuk menemukan rautan pensil paling jelek, paling tidak presisi, atau paling aneh yang mereka miliki. Jika tidak punya, mereka diinstruksikan untuk memodifikasi rautan biasa: mengganjal pisaunya sedikit dengan kertas, melonggarkan sekrupnya, atau apa pun yang bisa menghasilkan suara serutan yang sumbang dan getaran yang tidak harmonis.
+
+Pada jam yang ditentukan—tepat pukul tiga sore, saat biasanya para siswa sedang les atau bermain layangan—dimulailah "Operasi Serutan Sumbang". Di seluruh penjuru Kota Selai Aneh, dari ruang kelas yang kosong hingga ruang tamu dan warung kopi, terdengar suara serempak yang aneh: ribuan rautan pensil bekerja bersamaan, menghasilkan simfoni derit, seret, dan kertak yang jauh dari indah, namun penuh harapan. Para siswa meraut pensil, krayon, bahkan ranting pohon kecil, di dalam tas sekolah mereka, menciptakan getaran disonan terkonsentrasi tepat di sarang para Kutu Penggaris Metalik.
+
+Budi berdiri di alun-alun kota, Gendongan Ilmu di pangkuannya, meraut sebatang pensil 2B dengan rautan Kegagalan Presisi 5000-nya. Suara serutan yang dihasilkan mirip kucing terjepit pintu, tapi Budi melakukannya dengan khidmat. Di sekelilingnya, warga yang penasaran berkumpul, beberapa membawa rautan mereka sendiri dan ikut serta dalam ritual aneh itu. Pak Lurah Nyentrik bahkan mencoba meraut gagang sapu dengan rautan antik peninggalan kakeknya, menghasilkan suara yang lebih mirip gergaji mesin batuk-batuk.
+
+Efeknya tidak langsung terlihat. Selama beberapa menit, hanya suara bising yang memenuhi udara Kota Selai Aneh. Namun perlahan, kilauan-kilauan aneh yang menempel di pagar besi, gagang pintu, dan tiang lampu mulai meredup. Benda-benda logam yang tadinya lemas mulai tampak sedikit lebih kaku, seolah terbangun dari tidur yang aneh. Di bawah mikroskop portabel Profesor Linglung, Kutu Penggaris Metalik terakhir terlihat bergetar hebat sebelum akhirnya hancur menjadi debu.
+
+Menjelang matahari terbenam, suara serutan massal mereda. Keheningan yang kembali terasa aneh, hampir terlalu teratur. Budi mengambil penggaris logam yang tergeletak di dekatnya. Penggaris itu masih sedikit bengkok, tapi jelas lebih kokoh dari sebelumnya. Ia mencoba meluruskannya, dan berhasil. Garis lurus, konsep yang hampir punah beberapa jam lalu, perlahan kembali ke Kota Selai Aneh.
+
+Invasi Kutu Penggaris Metalik telah berakhir, dikalahkan bukan oleh senjata canggih atau mantra sakti, melainkan oleh ketidaksempurnaan kolektif dari ribuan rautan pensil murahan. Kota Selai Aneh selamat, meskipun reputasi mereka sebagai kota dengan selai terenak kini harus berbagi tempat dengan reputasi sebagai kota yang pernah diselamatkan oleh orkestra rautan pensil. Tas sekolah tidak lagi dipandang sekadar sebagai wadah buku, tapi juga sebagai resonator potensial untuk frekuensi aneh. Dan rautan pensil multi-lubang milik Budi, sang Kegagalan Presisi 5000, kini dipajang di museum mini balai desa, tepat di sebelah toples Selai Aneh rasa Kembang Sepatu-Terasi yang legendaris. Kehidupan kembali normal, atau setidaknya, senormal mungkin di Kota Selai Aneh, di mana garis lurus kini dihargai, tetapi ketidaksempurnaan sonik dikenang sebagai pahlawan.
+
+---
+**Illustration:** "A chaotic scene inside an Indonesian classroom (SMA Harapan Sirna). Metallic rulers are drooping like wet noodles over desks. A compass has collapsed limply. In the foreground, tiny, shimmering silver lice-like creatures (Kutu Penggaris Metalik) swarm over a fallen triangle ruler near a worn-out, patched school bag ('Gendongan Ilmu'). Student Budi Waskito points in bewildered horror, while the teacher (Ibu Guru Kaku) faints dramatically backward onto a stack of geometry textbooks. Outside the window, a sign for 'Kota Selai Aneh' is visible, slightly askew."

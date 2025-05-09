@@ -1,0 +1,70 @@
+# Misteri Korespondensi Digital Para Arwah Kembang Kol
+
+Di Kota Kembang Kol, sebuah kota yang terkenal bukan karena kembang kolnya yang subur (itu hanya kebetulan nama), melainkan karena tingkat keanehan warganya yang sedikit di atas rata-rata nasional, persiapan sedang mencapai puncaknya. Bukan persiapan panen raya atau lomba makan kerupuk antar-RT, melainkan Pameran Budaya Leluhur Digital Tahunan. Acara ini adalah buah pikiran—atau mungkin halusinasi—Pak Bendol, kurator utama sekaligus satu-satunya orang di kota yang menganggap antena TV parabola sebagai medium komunikasi antar-dimensi yang efektif. Pameran tahun ini menjanjikan sesuatu yang lebih spektakuler dari tahun sebelumnya, yang mana puncaknya adalah demonstrasi cara mengirim pesan WhatsApp ke nomor telepon rumah yang sudah tidak aktif.
+
+## Babak Pertama: Ribuan Surat Elektronik Menanti
+
+Pusat perhatian pameran tahun ini bukanlah keris pusaka berkarat atau koleksi perangko edisi terbatas Ratu Kalajengking dari kerajaan antah-berantah. Bukan. Atraksi utamanya adalah 7.777 akun SuratElektronik Universal (SEU) yang aktif dan konon katanya dimiliki oleh arwah para leluhur pendiri Kota Kembang Kol. Ya, Anda tidak salah baca. Menurut Pak Bendol, yang sering terlihat berbicara serius dengan mesin pembuat kopi di kantor kelurahan, para leluhur ini telah beradaptasi dengan kemajuan teknologi di alam baka dan kini lebih memilih berkomunikasi via surel daripada lewat mimpi atau kesurupan massal, yang dianggap sudah ketinggalan zaman dan kurang efisien dari segi bandwidth spiritual.
+
+"Ini adalah revolusi dalam studi akhirat!" seru Pak Bendol pada konferensi pers yang dihadiri tiga wartawan lokal (salah satunya tertidur) dan seekor kucing belang tiga yang tampak skeptis. "Para leluhur kita tidak lagi mengirim wangsit lewat kepulan asap kemenyan atau suara gemericik air di kamar mandi. Mereka kini mengirim *newsletter*, *update status*, bahkan sesekali *spam* dari alam sana! Dan semuanya terkurasi rapi dalam 7.777 akun SEU ini!"
+
+Ribuan akun ini, entah bagaimana caranya dibuat atau didapatkan—Pak Bendol hanya bergumam tentang "negosiasi alot dengan provider akhirat"—ditampilkan pada layar-layar tablet murah yang disusun membentuk mozaik wajah pendiri kota (yang ironisnya, menurut sejarah lisan, buta huruf dan tidak pernah melihat listrik seumur hidupnya). Setiap hari, akun-akun ini menerima puluhan surel baru yang isinya, menurut Pak Bendol, adalah petuah bijak, ramalan cuaca gaib, dan resep masakan spektral.
+
+Tentu saja, tidak semua orang percaya. Ibu Laksmi, Kepala Divisi Rajutan Artistik dan Dekorasi Lampu Jalan Kota Kembang Kol, adalah penentang utama proyek ini. Beliau lebih percaya pada kekuatan benang wol dan pola rajut motif mega mendung untuk berkomunikasi dengan kearifan lokal. "Sungguh tidak masuk akal!" dengus Ibu Laksmi sambil merajut syal untuk tiang bendera di depan balai kota. "Leluhur kita itu sibuk menenun kain songket dari cahaya bintang, bukan mengecek inbox SEU! Ini pasti akal-akalan Pak Bendol saja untuk menutupi kegagalannya tahun lalu saat mencoba membuat gamelan dari panci bekas."
+
+Narator cerita ini, yang kebetulan adalah saya, seorang pengamat independen yang sesekali membantu Pak Bendol menyortir surel yang masuk kategori "Promosi Alam Baka" atau "Sosial Gaib", merasa ada yang janggal. Pak Bendol memang visioner, tapi kadang visinya itu datang setelah beliau tidak sengaja meminum air rendaman aki bekas yang dikiranya infused water. Namun, harus diakui, arus surel yang masuk ke akun-akun itu memang nyata. Ribuan per hari.
+
+## Babak Kedua: Dodo dan Keripik Jengkol Mint Ajaib
+
+Mengelola 7.777 akun SEU bukanlah pekerjaan mudah, bahkan untuk arwah sekalipun. Pak Bendol, sadar akan keterbatasan teknologinya (yang mentok di kemampuan menyalakan dan mematikan komputer dengan benar), merekrut seorang asisten magang. Namanya Dodo, pemuda penuh semangat yang baru lulus dari kursus kilat "Menjadi Influencer Dunia Lain dalam 3 Hari". Dodo ditugaskan untuk membalas surel-surel penting dari para leluhur, menyortir spam ("Penawaran terbatas! Perpanjang usia spektral Anda sekarang!"), dan yang terpenting, menjaga kerahasiaan isi surel tersebut agar tidak disalahgunakan oleh pihak-pihak yang ingin menjual jimat berbasis digital.
+
+Dodo sangat antusias. Baginya, ini adalah pekerjaan impian. "Bayangkan, Mas," katanya pada saya suatu sore, matanya berbinar sambil mengunyah cemilan favoritnya, Keripik Jengkol Rasa Mint. "Saya bisa berkorespondensi langsung dengan Eyang Prabu Kembang Kol VII! Kemarin beliau kirim surel, isinya cuma emoji jempol 👍, tapi saya yakin itu artinya beliau merestui hubungan saya dengan Marni, kembang desa sebelah!"
+
+Saya hanya bisa mengangguk sopan, meskipun dalam hati bertanya-tanya apakah Eyang Prabu Kembang Kol VII benar-benar punya waktu untuk merestui percintaan antar-desa di tengah kesibukannya mengelola kerajaan digitalnya di alam sana. Atau mungkin, emoji jempol itu hanyalah balasan otomatis dari sistem SEU untuk surel yang tidak terkirim? Ah, sudahlah.
+
+Suatu hari, terjadi insiden kecil yang kelak akan mengubah jalannya pameran. Dodo, dalam upayanya membalas surel dari akun yang bernama "NyiRoroKidul_FanClub_001" (yang isinya meminta rekomendasi sunscreen tahan air garam spektral), tidak sengaja menumpahkan sekantong besar Keripik Jengkol Rasa Mint kesayangannya ke atas *server* utama yang mengelola ribuan akun SEU tersebut. Server itu—sebuah rakitan komputer tua yang mengeluarkan bunyi seperti orang mengorok dan dililit kabel warna-warni mirip spaghetti pelangi—langsung mengeluarkan asap beraroma mint campur jengkol yang aneh dan layarnya berkedip-kedip menampilkan pesan error: "Kesalahan Sistemik Aroma Tak Terduga Terdeteksi. Memulai Protokol Dekripsi Acak."
+
+Pak Bendol panik. Dodo pucat pasi. Ibu Laksmi, yang kebetulan lewat untuk menempelkan poster rajutannya di dinding dekat server, tersenyum penuh kemenangan. "Nah, kan! Sudah saya bilang teknologi itu rapuh! Tidak sekuat rajutan benang katun!"
+
+Namun, sebelum Pak Bendol sempat menyalahkan Dodo atau mencari kambing hitam (secara harfiah, karena ada seekor kambing yang sering nyasar ke area pameran), layar server berhenti berkedip. Alih-alih menampilkan pesan error, kini layar itu menunjukkan sebuah surel yang baru saja terdekripsi secara otomatis. Surel ini berasal dari akun paling senior, "Mbah_Sepuh_Digital_000", dan isinya berbeda dari biasanya yang hanya berupa teka-teki silang gaib atau pantun nasihat yang rimanya maksa.
+
+Surel itu berbunyi: "Subjek: Pemberitahuan Penting! Kepada Yth. Pengguna Layanan Peliharaan Virtual 'AstroCritters', akun Anda atas nama 'FluffyButoIjo' akan segera dinonaktifkan karena kurangnya aktivitas login selama 5 milenium terakhir. Segera login dan beri makan FluffyButoIjo dengan 10 Koin Kembang Kol Digital untuk menghindari penghapusan permanen. Oh iya, stok Keripik Jengkol Rasa Mint di kantin dimensi kami habis, ada yang bisa kirim?"
+
+Semua terdiam. Aroma mint campur jengkol masih menguar samar. Keripik Jengkol Rasa Mint, elemen trivial yang selama ini dianggap sekadar cemilan aneh Dodo, ternyata menjadi kunci dekripsi—atau mungkin hanya kebetulan kosmik yang sangat, sangat spesifik.
+
+## Babak Ketiga: Puncak Pameran dan Kebenaran yang Absurd
+
+Berita tentang surel "AstroCritters" dan permintaan Keripik Jengkol Rasa Mint dari Mbah Sepuh Digital menyebar lebih cepat dari gosip diskon batik di pasar pagi. Kota Kembang Kol gempar. Apakah leluhur mereka sebenarnya adalah gamer-gamer tua dari dimensi lain yang terjebak dalam permainan peliharaan virtual? Apakah petuah bijak selama ini hanyalah notifikasi game?
+
+Pak Bendol, setelah beberapa saat syok dan mencoba mengendus server untuk memastikan tidak ada efek halusinogen dari aroma jengkol-mint, tiba-tiba mendapatkan pencerahan (atau setidaknya, ide gila baru). "Ini dia! Ini bukan sekadar notifikasi game! Ini adalah metafora!" serunya lantang. "FluffyButoIjo melambangkan jiwa kita yang harus terus diberi makan dengan kebajikan, yaitu Koin Kembang Kol Digital! Dan permintaan keripik jengkol itu... itu adalah ujian! Ujian kesetiaan kita pada tradisi kuliner lokal!"
+
+Saya, sang narator, harus mengakui kecerdikan Pak Bendol dalam memutarbalikkan fakta. Mungkin beliau memang tidak berkomunikasi dengan arwah, tapi jelas beliau sangat ahli dalam *spin* naratif.
+
+Sementara itu, Ibu Laksmi melihat ini sebagai kesempatan emas untuk membuktikan teorinya. Beliau mengorganisir tim "Investigasi Rajut Digital" untuk menelusuri asal-usul domain SEU dan permainan "AstroCritters". Hasilnya? Cukup mengejutkan, sekaligus sangat biasa. Ribuan akun SEU itu ternyata dibeli oleh Pak Bendol dari sebuah lelang domain kedaluwarsa massal bertema "Fantasi & Folklore Murah Meriah". Dan "AstroCritters"? Itu adalah game online berbasis browser dari awal tahun 2000-an yang servernya secara ajaib masih aktif di suatu tempat di Moldova, dijalankan oleh satu orang programmer paruh baya yang kesepian. Surel-surel yang diterima selama ini adalah campuran notifikasi otomatis game yang tidak pernah dimatikan, spam dari berbagai penjuru internet yang salah alamat, dan beberapa surel percobaan yang dikirim Pak Bendol sendiri untuk mengetes sistem.
+
+Tibalah hari puncak Pameran Budaya Leluhur Digital. Panggung utama telah disiapkan. Layar raksasa menampilkan *inbox* akun "Mbah_Sepuh_Digital_000". Pak Bendol berdiri di podium, siap memberikan interpretasi filosofisnya tentang surel AstroCritters. Di sisi lain, Ibu Laksmi membawa setumpuk bukti hasil investigasinya, siap membongkar segalanya. Dodo berdiri canggung di samping server, memegang sekantong Keripik Jengkol Rasa Mint sebagai persembahan simbolis (atau mungkin jaga-jaga kalau servernya ngadat lagi).
+
+Suasana tegang. Penonton menahan napas. Apakah ini akhir dari Pameran Budaya Leluhur Digital?
+
+Pak Bendol berdehem. "Saudara-saudara warga Kota Kembang Kol yang tercerahkan secara digital! Hari ini, kita mendapatkan pesan penting dari Mbah Sepuh..."
+
+Namun, sebelum Pak Bendol melanjutkan khotbah metaforisnya, Ibu Laksmi menyela. "Hentikan sandiwara ini, Bendol! Semua ini bohong! Akun-akun ini bukan milik leluhur! Ini hanya akun bekas dan notifikasi game jadul!"
+
+Ibu Laksmi memaparkan temuannya dengan detail, menunjukkan bukti-bukti pembelian domain dan tangkapan layar situs AstroCritters. Penonton terhenyak. Ada yang kecewa, ada yang marah, namun sebagian besar... malah tertawa.
+
+Tawa itu bermula dari seorang kakek di barisan depan yang tiba-tiba berseru, "AstroCritters? Ya ampun, saya ingat game itu! Dulu peliharaan saya namanya 'NagaBonarNebula'! Susah sekali cari makanannya!"
+
+Disusul oleh ibu-ibu di sebelahnya, "Oh, jadi surel diskon sandal spektral itu bukan dari alam baka? Saya sudah hampir transfer pulsa!"
+
+Ternyata, banyak warga Kota Kembang Kol yang diam-diam juga memainkan AstroCritters di masa mudanya atau pernah menerima surel-surel aneh serupa. Kebenaran yang diungkap Ibu Laksmi, alih-alih menghancurkan pameran, malah mengubahnya menjadi ajang reuni nostalgia digital yang absurd. Orang-orang mulai berbagi cerita tentang peliharaan virtual mereka, bertukar tips melawan spam antargalaksi, dan bahkan ada yang mencoba login kembali ke akun AstroCritters mereka.
+
+Pak Bendol, melihat reaksi tak terduga ini, dengan cepat beradaptasi. "Tentu saja! Tentu saja ini adalah game! Tapi... bukankah kehidupan itu sendiri adalah sebuah permainan? Leluhur kita, dengan kearifan mereka, menggunakan platform game ini untuk menyampaikan pesan yang lebih dalam! Pesan tentang... eh... pentingnya memberi makan peliharaan virtual tepat waktu sebagai latihan tanggung jawab!"
+
+Ibu Laksmi hanya bisa menghela napas, rajutannya terkulai lemas. Usahanya membongkar kepalsuan malah membuat pameran semakin populer, meskipun dengan alasan yang sama sekali berbeda.
+
+Dodo, sang pahlawan tak sengaja, malah menjadi bintang. Orang-orang mengerumuninya, bukan untuk meminta restu leluhur, tapi untuk bertanya cara mendapatkan Keripik Jengkol Rasa Mint edisi terbatas yang konon disukai Mbah Sepuh Digital (alias programmer Moldova).
+
+Pameran Budaya Leluhur Digital tahun itu ditutup dengan rekor pengunjung tertinggi. Bukan karena orang percaya pada komunikasi digital arwah, tapi karena mereka menemukan sisi humor absurd dalam kekacauan teknologi, nostalgia game jadul, dan kelezatan Keripik Jengkol Rasa Mint. Kota Kembang Kol sekali lagi membuktikan bahwa keanehan mereka adalah aset budaya yang tak ternilai. Pak Bendol dipuji sebagai visioner (lagi), Ibu Laksmi memutuskan untuk fokus merajut pelindung server anti-jengkol-mint, dan Dodo? Dia membuka warung kecil yang menjual Keripik Jengkol Rasa Mint dengan slogan: "Cemilan Resmi Pilihan Leluhur Gamer". Dan ribuan akun SEU itu? Tetap aktif, terus menerima spam dan notifikasi AstroCritters, menjadi monumen abadi bagi absurditas digital Kota Kembang Kol. Saya sendiri? Saya masih membantu Pak Bendol sesekali, memastikan folder spam leluhur tetap bersih. Siapa tahu, mungkin ada diskon menarik untuk reinkarnasi selanjutnya.
+
+---
+**Illustration:** "A chaotic scene inside a community hall named 'Balai Kota Kembang Kol'. Center stage is an old, overheating server made of mismatched computer parts, cables like colorful spaghetti spilling out, with mint-flavored jengkol chips scattered on its keyboard. Smoke smelling faintly of mint and jengkol rises from it. An anxious young man (Dodo) holds an empty bag of the chips. An eccentric old man (Pak Bendol) with mismatched sandals beams proudly at a giant screen displaying a funny, mundane email notification from an old pet game called 'AstroCritters' addressed to 'Mbah_Sepuh_Digital_000'. A stern woman (Ibu Laksmi) stands nearby, looking defeated, holding knitting needles and a half-finished pink sweater for a lamppost. The audience, composed of quirky Indonesian townspeople, is laughing and pointing, some trying to log into the game on their phones."

@@ -1,0 +1,72 @@
+# Lomba Memanaskan Benda Dingin yang Tidak Bisa Diduga
+
+## Fenomena Konsistensi Suhu dan Ketenangan Batin Barnabas
+
+Barnabas Plumpit adalah seorang pria yang hidupnya didedikasikan untuk sebuah konsep yang oleh sebagian besar umat manusia dianggap sepele, bahkan tidak ada: konsistensi suhu benda mati. Baginya, sebuah gagang pintu yang sedikit lebih hangat dari kusennya adalah sebuah anomali kosmik yang mengganggu, sebuah sendok teh yang lebih dingin dari cangkirnya adalah bisikan kekacauan di alam semesta yang teratur. Ia bekerja di Departemen Standarisasi Suhu Benda Tidak Berguna (DSSBTB) Kota Ziggleton, sebuah lembaga pemerintah yang keberadaannya sering dipertanyakan dalam rapat anggaran tahunan, namun selalu selamat karena tidak ada yang benar-benar mengerti apa yang mereka lakukan, sehingga terlalu rumit untuk dibubarkan.
+
+Namun, obsesi terbesar Barnabas bukanlah suhu itu sendiri, melainkan apa yang ia sebut sebagai "mental baja". Ini bukan metafora ketabahan atau keberanian baginya. Oh, tidak. Barnabas meyakini, dengan keyakinan yang biasanya hanya dimiliki oleh orang-orang yang salah memahami instruksi perakitan furnitur Swedia, bahwa ia memiliki kemampuan harfiah untuk menahan suhu ekstrem berkat lapisan mental tak kasat mata di kulitnya. Ia sering mendemonstrasikannya dengan memegang panci panas selama beberapa detik lebih lama dari orang waras pada umumnya, sambil memasang ekspresi tenang yang dipaksakan. Kenyataannya, ia hanya memiliki toleransi rasa sakit yang sedikit di atas rata-rata dan kemampuan luar biasa untuk mengabaikan sinyal bahaya dari ujung sarafnya.
+
+Suatu pagi, saat sedang mengkalibrasi suhu sebongkah batu bata hias yang dikirim dari departemen lain (dengan label "Prioritas: Sangat Tidak Mendesak"), perhatian Barnabas tersedot oleh sebuah iklan di halaman belakang koran lokal, *The Ziggleton Daily Quibbler*. Iklan itu menampilkan gambar api yang menyala-nyala dan seorang pria dengan kacamata tebal serta rambut menyerupai sarang burung yang baru saja diterpa badai. Judulnya berbunyi: "MEMPERKENALKAN INFERNOMATIC 5000! Panaskan Apapun Hingga Titik Lebur Politisi dalam 30 Detik! Garansi... Sesuatu Pasti Terjadi!"
+
+Penciptanya, Profesor Alistair Fumbleknob, seorang ilmuwan lokal yang reputasinya berosilasi antara 'jenius eksentrik' dan 'bahaya publik berjalan', mengklaim kompor portabel barunya adalah puncak teknologi termal. Bagi Barnabas, ini bukan sekadar alat dapur. Ini adalah tantangan. Ini adalah arena pembuktian bagi mental bajanya. Apalagi, Lomba Memanaskan Benda Dingin Tahunan Kota Ziggleton akan segera tiba.
+
+## Lomba Tahunan dan Bongkahan Es Antartika yang Tersasar
+
+Lomba Memanaskan Benda Dingin Tahunan adalah acara paling bergengsi di Ziggleton, setidaknya menurut panitia penyelenggara yang terdiri dari anggota DSSBTB dan Klub Pecinta Termodinamika Amatir. Setiap tahun, sebuah objek yang terkenal dingin dipilih sebagai target, dan para peserta berlomba untuk menaikkan suhunya paling cepat menggunakan metode apa pun, selama metode itu tidak melibatkan ledakan nuklir skala penuh (amandemen aturan ditambahkan setelah insiden tahun 1987 yang melibatkan reaktor fisi mini buatan sendiri dan seekor hamster malang).
+
+Tahun ini, objeknya adalah sebuah bongkahan es seukuran mesin cuci, yang konon berasal dari lapisan es abadi Antartika. Bagaimana ia sampai di Ziggleton adalah misteri yang melibatkan kesalahan pengiriman epik oleh Layanan Pos Antarbenua "Selalu Tiba... Entah di Mana", yang secara keliru mengirimkannya ke Balai Kota Ziggleton alih-alih ke laboratorium kriogenik di Svalbard. Walikota, dalam kebijaksanaannya yang tak terbatas (atau kepanikannya untuk menyingkirkan benda dingin raksasa dari lobi kantornya), memutuskan untuk menjadikannya bintang utama Lomba Memanaskan tahun ini.
+
+Barnabas melihat ini sebagai takdir. InfernoMatic 5000 dan bongkahan es Antartika. Panggung sempurna untuk mendemonstrasikan supremasi mental bajanya. Ia segera memesan satu unit InfernoMatic 5000, mengabaikan klausul kecil di bagian bawah iklan yang bertuliskan: *"Efek samping mungkin termasuk, namun tidak terbatas pada, pertukaran sifat kuantum acak, anomali gravitasi lokal, keinginan tiba-tiba untuk berbicara dalam bahasa Latin kuno, dan/atau transformasi objek terdekat menjadi replika keju cheddar."*
+
+## Sudut Pandang Tetangga yang Pragmatis (dan Iguana Beraksesoris)
+
+Agnesia Tumbleweed, tetangga sebelah Barnabas, mengamati persiapan tetangganya dengan campuran antara geli dan khawatir. Dari jendela dapurnya, ia bisa melihat Barnabas di halaman belakang rumahnya, mencoba 'melatih' mental bajanya dengan memegang es batu di satu tangan dan bara api kecil (dari panggangan barbekyu) di tangan lain, sambil menggumamkan afirmasi seperti "Kau hanyalah ilusi termal" dan "Dingin dan panas adalah konstruksi sosial."
+
+"Reginald, lihat itu," kata Agnesia pada teman serumahnya, seekor iguana hijau tua bernama Reginald yang sedang bersantai di bawah lampu pemanas sambil mengenakan topi bowler mini favoritnya. Reginald hanya mengedipkan matanya perlahan, tampaknya tidak terkesan. "Pria itu akan membakar dirinya sendiri suatu hari nanti, atau membekukan dirinya, atau mungkin keduanya secara bersamaan. Aku tidak yakin mana yang lebih mungkin."
+
+Agnesia adalah seorang wanita yang sangat pragmatis. Dunia baginya terdiri dari fakta-fakta yang dapat diverifikasi dan jadwal rutin yang nyaman. Keberadaan Barnabas, dengan obsesi suhu dan keyakinan mental bajanya, adalah gangguan konstan pada pandangan dunianya yang teratur. Namun, ada bagian kecil dari dirinya yang diam-diam mengagumi ketidakpedulian Barnabas terhadap apa yang dianggap 'normal'.
+
+"Dia memesan kompor baru dari Profesor Fumbleknob," lanjut Agnesia sambil mengoleskan selai pada roti panggangnya. "Kau tahu, profesor yang tahun lalu secara tidak sengaja mengubah semua sendok garpu di kafetaria kota menjadi karet?" Reginald mendengus pelan, yang oleh Agnesia diartikan sebagai persetujuan skeptis.
+
+Agnesia sendiri memiliki hobi yang agak tidak biasa: merajut. Bukan sembarang merajut, tapi merajut pelindung teko teh super tebal. Ia sangat bangga dengan koleksinya, terutama yang terbaru, dibuat dari apa yang ia yakini sebagai benang wol alpaka ultra-halus yang ia beli dengan harga sangat murah di sebuah obralan barang bekas misterius. Benang itu terasa agak kasar dan berserat, berwarna abu-abu kusam, tapi sangat efektif menahan panas. Ia tidak tahu bahwa benang itu sebenarnya adalah surplus gulungan benang asbestos industri dari pabrik tua yang sudah lama ditutup. Detail kecil yang tampaknya tidak penting.
+
+## Uji Coba InfernoMatic dan Keajaiban Pertukaran Sifat
+
+Ketika InfernoMatic 5000 tiba dalam peti kayu yang ditandai "HATI-HATI: MUNGKIN LEBIH PANAS DARI YANG TERLIHAT (ATAU SEBALIKNYA)", Barnabas langsung membawanya ke halaman belakang. Alat itu tampak seperti persilangan antara oven microwave tahun 70-an dan mesin lokomotif uap miniatur, dengan tombol-tombol bertuliskan label membingungkan seperti "Sedikit Hangat", "Agak Panas", "Lumayan Gerah", "Neraka Miniatur", dan "Jangan Tekan Tombol Ini Kecuali Anda Bosan Dengan Keadaan Materi Saat Ini".
+
+Untuk uji coba pertama, Barnabas meletakkan sebuah apel di atas piringan pemanas kompor. Ia menyetel tombol ke "Agak Panas" dan menekan tombol aktivasi. Kompor bergetar, mengeluarkan suara mendengung rendah, dan memancarkan cahaya oranye lembut. Tiga puluh detik kemudian, kompor berhenti. Apel itu tampak tidak berubah. Barnabas mengerutkan kening. Ia menyentuhnya. Dingin. Lebih dingin dari sebelumnya. Bingung, ia melihat sekeliling. Pandangannya jatuh pada sekop kecil yang ia gunakan untuk berkebun, yang bersandar di dekat kompor. Ia menyentuh gagang logam sekop itu. Panas! Sangat panas, hampir melepuh.
+
+"Aneh," gumam Barnabas. "Sepertinya... sifatnya tertukar?" Ia mencoba lagi dengan segelas air. Kali ini ia menyetel ke "Lumayan Gerah". Setelah tiga puluh detik, air di gelas itu membeku menjadi es padat. Sementara itu, pot bunga terakota di sebelahnya mulai mengeluarkan uap tipis dan terasa hangat saat disentuh.
+
+Barnabas tidak panik. Ia adalah pria dengan mental baja (menurut definisinya sendiri). Ia hanya menganggap ini sebagai fitur tambahan yang menarik, bukan cacat desain yang berpotensi menimbulkan bencana. "Luar biasa!" serunya. "Ini bukan sekadar kompor, ini adalah Manipulator Entropi Portabel! Profesor Fumbleknob jenius!" Ia benar-benar mengabaikan peringatan kecil di manual pengguna (yang ia gunakan sebagai tatakan gelas) tentang bahaya menciptakan paradoks termodinamika lokal atau secara tidak sengaja mengubah kucing tetangga menjadi puding tapioka.
+
+## Hari Perlombaan dan Kekacauan Termal
+
+Hari Lomba Memanaskan Benda Dingin tiba. Lapangan Kota Ziggleton dipenuhi penonton yang antusias dan peserta yang gugup. Bongkahan es Antartika yang malang itu duduk di tengah panggung, berkilauan di bawah sinar matahari, tampak agung sekaligus tidak pada tempatnya. Para peserta berbaris dengan peralatan aneh mereka: ada wanita yang membawa kaca pembesar raksasa dan berharap pada matahari, seorang pria dengan puluhan selimut listrik yang disambungkan ke generator portabel yang berisik, dan bahkan seorang biarawan pertapa yang mencoba memanaskan es dengan kekuatan meditasi murni (dan sejauh ini hanya berhasil membuat dahinya sedikit berkeringat).
+
+Barnabas mendorong InfernoMatic 5000-nya ke posisi. Di sebelahnya, Agnesia berdiri memberikan dukungan moral, sambil memegang Reginald yang mengenakan topi bowler mininya. Agnesia juga membawa tas rajut besar berisi pelindung teko asbestos terbarunya, untuk jaga-jaga jika ia perlu duduk atau jika Reginald kedinginan (meskipun sebagai reptil, Reginald lebih mungkin kepanasan).
+
+"Kau yakin tentang ini, Barnabas?" tanya Agnesia, matanya menyipit melihat kompor yang tampak tidak stabil itu.
+"Tentu saja, Agnesia!" jawab Barnabas dengan percaya diri. "Hari ini, mental baja akan bertemu dengan teknologi termal canggih. Hasilnya pasti spektakuler!"
+
+Ketika lomba dimulai, Barnabas dengan mantap memutar tombol InfernoMatic 5000 ke pengaturan tertinggi: "Jangan Tekan Tombol Ini Kecuali Anda Bosan Dengan Keadaan Materi Saat Ini". Ia mengarahkannya ke bongkahan es dan menekan tombol aktivasi.
+
+Kompor itu meraung seperti seribu ceret yang marah. Cahaya menyilaukan memancar darinya. Penonton menahan napas. Selama beberapa detik, tidak terjadi apa-apa pada es itu. Kemudian, hal aneh mulai terjadi. Es itu tidak meleleh. Sebaliknya, ia mulai menyusut dengan cepat, menjadi lebih padat, dan... entah bagaimana... mulai terlihat lebih bergaya. Secara bersamaan, topi bowler mini di kepala Reginald mulai membesar, kehilangan bentuknya, dan berubah menjadi... es. Bongkahan es raksasa berbentuk topi bowler yang mulai mencair dengan cepat.
+
+"Reginald! Topimu!" pekik Agnesia.
+"Luar biasa! Pertukaran sifat lagi!" seru Barnabas, sama sekali tidak menyadari kepanikan yang mulai menyebar.
+
+Air lelehan dari topi-es raksasa mulai membanjiri panggung. Penonton berteriak. Peserta lain lari tunggang langgang. Biarawan pertapa itu akhirnya mencapai pencerahan, menyadari bahwa detasemen adalah kunci, dan melayang beberapa inci di atas genangan air.
+
+Di tengah kekacauan, Komisaris Polisi Herbert Clutterbuck tiba, lebih tertarik pada bentuk topi bowler es yang unik daripada sumber masalahnya. "Menarik sekali," gumamnya sambil mengeluarkan buku catatan. "Apakah ini termasuk seni instalasi?"
+
+Barnabas, melihat kekacauan itu, memutuskan untuk menggunakan mental bajanya. Ia berkonsentrasi pada topi-es raksasa itu. "Kau tidak mencair!" perintahnya dalam hati. "Kau adalah topi yang solid dan bergaya!" Ini tidak berpengaruh pada es, tetapi tampaknya memiliki efek tak terduga pada InfernoMatic 5000 di dekatnya. Kompor itu tiba-tiba berhenti meraung, cahayanya meredup, dan embun beku mulai terbentuk di permukaannya. Barnabas secara tidak sengaja telah meyakinkan kompor bahwa ia adalah sebuah kulkas.
+
+Sementara itu, Agnesia, dengan pragmatisme khasnya, bertindak cepat. Ia mengeluarkan pelindung teko super tebal dari benang asbestosnya dan melemparkannya ke genangan air. Secara ajaib (atau karena sifat higroskopis asbestos yang tidak diketahui Agnesia), rajutan itu mulai menyerap air dengan kecepatan luar biasa, mencegah banjir total.
+
+Profesor Fumbleknob, yang menonton dari pinggir lapangan, melihat situasinya memburuk. Dengan senyum licik, ia mengaktifkan prototipe lain dari sakunya – sepasang sepatu antigravitasi yang ditenagai oleh pertukaran sifat dengan awan kumulus terdekat. Sepatunya menjadi ringan dan mengembang seperti awan, sementara sepotong awan di langit tiba-tiba menjadi sepadat dan seberat sepatu kulit, jatuh tanpa bahaya di lapangan kosong beberapa kilometer jauhnya. Profesor melayang pergi, menghilang di balik gedung Balai Kota.
+
+Lomba dibatalkan karena "kondisi basah yang tidak terduga dan anomali properti benda." Barnabas didiskualifikasi, tetapi panitia yang bingung memberinya "Penghargaan Spesial untuk Kekacauan Paling Kreatif dan Mengubah Paradigma Termodinamika Lokal". Ia pulang ke rumah, merasa mentalnya lebih baja dari sebelumnya, meskipun sedikit bingung mengapa InfernoMatic 5000-nya sekarang hanya bisa membuat es batu berbentuk aneh. Agnesia merajut topi baru untuk Reginald dari sisa benang asbestosnya, sementara Reginald tampaknya cukup puas dengan topi es kering sementara yang diberikan Barnabas dari 'kulkas' barunya. Dan di suatu tempat, Komisaris Clutterbuck masih mencoba menulis laporan tentang insiden topi es raksasa, sambil sesekali menggigit donatnya.
+
+---
+**Illustration:** "An absurdly chaotic scene at an outdoor competition. In the center, a giant, melting ice sculpture shaped like a bowler hat floods a stage. A panicked man (Barnabas) is trying to mentally command the ice sculpture to stop melting, while nearby, a peculiar stove-like machine (InfernoMatic 5000) is covered in frost. A pragmatic woman (Agnesia) is throwing a ridiculously thick, grey knitted teapot cozy made of asbestos yarn onto the spreading puddle, which is soaking up the water like a super sponge. A green iguana (Reginald) wearing a tiny dry ice bowler hat watches calmly. In the background, a confused police officer (Clutterbuck) takes notes, more fascinated by the melting hat than the chaos. The overall style is whimsical, slightly retro-sci-fi, and comedic."

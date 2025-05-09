@@ -1,0 +1,82 @@
+# Simfoni Seng Untuk Jiwa Yang Keliru
+
+## Audisi yang Membutuhkan Lebih dari Sekadar Bakat
+
+Wignu Pambudi adalah pria yang yakin dirinya ditempa dari material yang berbeda. Bukan logam mulia, tentu saja—itu terlalu mencolok dan kemungkinan besar akan menarik perhatian petugas pajak—tetapi sesuatu yang lebih tangguh, lebih utilitarian. Baja. Ya, mental baja. Keyakinan ini tidak datang dari pengalaman perang, mengatasi trauma masa kecil yang melibatkan badut atau brokoli, atau bahkan mendaki gunung sambil membawa kulkas mini. Tidak, titik balik Wignu terjadi pada suatu Selasa sore yang gerimis ketika ia berhasil merakit lemari pakaian 'Björklik' dari sebuah perusahaan furnitur Swedia ternama hanya dengan satu obeng minus dan instruksi yang jelas-jelas diterjemahkan dari bahasa alien menggunakan perangkat lunak beta. Fakta bahwa ada tiga baut misterius dan sebuah kunci L yang tersisa ia anggap sebagai bukti efisiensi manufaktur, bukan kesalahannya. Sejak saat itu, "mental baja" menjadi mantra pribadinya, diucapkan dalam hati setiap kali dia berhasil membuka toples selai yang keras atau menahan keinginan untuk membentak mesin fotokopi kantor.
+
+Jadi, ketika matanya menangkap sebuah pamflet kumal yang tertempel miring di tiang listrik dekat warung pecel lele langganannya, jantung Wignu berdegup sedikit lebih kencang dari biasanya (yang biasanya setara dengan metronom yang disetel ke 'Adagio'). Pamflet itu, dicetak dengan tinta ungu pudar di atas kertas berwarna kuning mustard yang meragukan, mengumumkan audisi darurat untuk "Gema Harmonik Katastropik", sebuah ansambel musik instrumental avant-garde yang reputasinya hanya didahului oleh rumor tentang tingkat kebisingan yang dihasilkannya. Kualifikasi utama yang tercantum bukanlah kemampuan membaca not balok atau pengalaman bermain di orkestra simfoni, melainkan: "Memiliki Mental Sekeras Baja Tempaan Badai Nebula dan Tidak Alergi Debu."
+
+"Ini," gumam Wignu pada dirinya sendiri, mengabaikan tatapan aneh dari penjual pecel lele yang sedang mengipas arang, "adalah panggilanku." Dia tidak bisa memainkan alat musik apa pun kecuali klakson mobil (dan bahkan itu sering kali tidak sengaja), tapi bagian "mental baja" itu? Itu wilayah kekuasaannya.
+
+Audisi diadakan di sebuah gudang tua di pinggiran kota yang baunya seperti campuran kapur barus, harapan yang pupus, dan sedikit aroma keju basi. Di tengah ruangan berdiri seorang pria jangkung kurus dengan rambut perak acak-acakan yang tampak seperti baru saja bertengkar dengan pengering rambut dan kalah telak. Dia memperkenalkan diri sebagai Maestro Gustav Pretzelhoff, pemimpin, komponis, dan satu-satunya anggota asli Gema Harmonik Katastropik yang masih bertahan (anggota sebelumnya, menurut rumor yang beredar liar, telah "mengalami transendensi sonik tak terduga" atau lebih mungkin, melarikan diri ke negara lain dan mengganti nama).
+
+"Ah, calon korban—maksud saya, kandidat!" seru Maestro Pretzelhoff, aksennya merupakan perpaduan aneh antara logat Eropa Timur yang tidak spesifik dan nada bicara seorang penyiar radio yang terlalu banyak minum kopi. "Anda datang untuk menguji ketahanan sonik Anda? Untuk membuktikan bahwa jiwa Anda tidak akan remuk di bawah tekanan frekuensi ekstrem?"
+
+"Saya Wignu Pambudi," jawab Wignu, mencoba terdengar mantap. "Saya memiliki mental baja."
+
+Maestro mengamatinya dari atas ke bawah. "Baja, katamu? Bagus, bagus. Kita lihat saja." Dia menunjuk ke sebuah instrumen aneh di sudut ruangan. Itu tampak seperti persilangan antara mesin cuci tua, satu set lonceng angin raksasa yang terbuat dari velg mobil bekas, dan sesuatu yang mungkin digunakan untuk menyiksa mata-mata di film Perang Dingin kelas B. "Ini adalah *Lonceng Angin Resonansi Disorientasi*. Tugas Anda sederhana: berdiri di depannya selama lima menit penuh sementara saya memainkan 'Ode untuk Migrain'."
+
+Wignu menelan ludah. Lonceng itu mengeluarkan dengungan rendah yang membuat giginya terasa longgar. Tanpa pikir panjang, dia merogoh saku jaketnya, mengeluarkan bekal roti tawar tanpa kulit yang ia siapkan untuk makan siang, dan menyumpalkan kedua potong roti itu ke telinganya.
+
+Maestro Pretzelhoff mengangkat alis, lalu menyeringai. "Adaptif! Improvisatif! Anda menggunakan sumber daya yang tidak konvensional untuk melindungi sensorium Anda! Jenius!" Dia mulai memutar engkol besar di sisi mesin.
+
+Apa yang terjadi selanjutnya sulit digambarkan dengan kata-kata yang sopan. Suara yang keluar bukanlah musik dalam pengertian tradisional. Itu adalah serangan sonik. Gelombang suara memukul Wignu seperti pukulan fisik, membuat pandangannya kabur dan perutnya bergolak seperti sedang naik roller coaster yang dirancang oleh insinyur mabuk. Roti tawar di telinganya sedikit membantu, meredam serangan paling brutal menjadi sesuatu yang mirip suara gerinda industri yang sedang mengunyah kerikil. Wignu memejamkan mata, memfokuskan pikirannya pada gambar lemari 'Björklik' yang berdiri kokoh di kamarnya. *Mental baja*, *mental baja*, *jangan lupa pasang pintu gesernya dengan benar lain kali*, *mental baja*.
+
+Lima menit terasa seperti lima tahun di ruang tunggu dokter gigi kosmik. Ketika suara akhirnya berhenti, Wignu terhuyung-huyung, telinganya berdenging, dan dia merasa sedikit mual. Roti tawar di telinganya kini pipih dan agak lembap.
+
+Maestro Pretzelhoff bertepuk tangan pelan. "Luar biasa! Anda tidak pingsan! Anda tidak muntah di sepatu saya! Anda bahkan tidak menangis seperti pemain trombon terakhir! Anda diterima!"
+
+## Kekacauan Terstruktur (Atau Mungkin Hanya Kekacauan)
+
+Bergabung dengan Gema Harmonik Katastropik membuka mata Wignu pada dunia yang tidak pernah ia bayangkan ada. Latihan diadakan tiga kali seminggu di gudang yang sama, dan setiap sesi adalah petualangan baru dalam kekacauan sonik dan ketidaknyamanan fisik ringan. Anggota lain ansambel ini sama eksentriknya dengan pemimpin mereka.
+
+Ada Seraphina Kulkasmini, seorang wanita pucat yang selalu mengenakan tiga lapis sweter wol meskipun suhu di luar ruangan sedang tropis. Dia memainkan *Theremin Termodinamika*, sebuah instrumen elektronik yang nadanya tidak hanya dikendalikan oleh gerakan tangan di medan elektromagnetik, tetapi juga oleh suhu sekitar dan, tampaknya, tingkat kecemasan pemainnya. Semakin gugup Seraphina, semakin melengking dan tidak stabil bunyinya, sering kali mencapai frekuensi yang hanya bisa didengar oleh kelelawar dan anjing yang sangat sensitif.
+
+Lalu ada Barnaby Dengkul, mantan tukang ledeng bertubuh kekar dengan antusiasme yang berlebihan terhadap segala sesuatu yang bisa dipukul. Instrumennya adalah *Perkusi Pipa Ledeng Berkarat*, sebuah instalasi rumit dari pipa galvanis bekas, tangki air penyok, dan beberapa keran bocor yang ia pukul dengan berbagai macam kunci Inggris dan palu karet. Ritmenya tidak dapat diprediksi, sering kali lebih didorong oleh naluri destruktif daripada notasi musik.
+
+Dan Clarice Von Garpu, seorang wanita berotot dengan tatapan mata setajam silet, yang sebelumnya adalah atlet angkat besi tingkat provinsi. Dia bertanggung jawab atas *Harpa Garpu Tala Raksasa*, sebuah instrumen yang membutuhkan kekuatan Herkules untuk memetik senar-senarnya yang tebal (terbuat dari kabel lift bekas) dan ketelitian seorang ahli bedah saraf untuk memastikan garpu tala raksasa di atasnya beresonansi pada nada yang (secara teoritis) benar.
+
+Wignu sendiri ditugaskan memainkan *Simbal Sinkopasi Spontan*. Ini bukanlah simbal biasa yang terpasang pada standar. Tidak, simbal ini—berbagai ukuran dan bentuk—akan muncul secara acak dari langit-langit, dinding, atau bahkan lantai gudang melalui serangkaian mekanisme pegas dan katrol yang rumit, warisan dari anggota sebelumnya yang merupakan insinyur mekanik yang sedikit gila. Tugas Wignu adalah memukul simbal yang tepat pada saat yang tepat sebelum simbal itu ditarik kembali ke tempat persembunyiannya. Ini membutuhkan refleks secepat kilat, kesadaran spasial yang akut, dan kemampuan untuk tidak berteriak kaget setiap kali simbal seukuran tutup tong sampah muncul tiba-tiba satu inci dari hidungnya.
+
+"Musik kami," jelas Maestro Pretzelhoff pada latihan pertama Wignu, sambil mengibaskan tongkat dirigernya yang tampak seperti antena TV rusak, "bukan untuk menghibur. Bukan untuk menenangkan. Ini adalah eksplorasi batas-batas pendengaran manusia! Ini adalah dialog dengan kekacauan kosmik! Ini adalah cara untuk membuat tetangga sebelah akhirnya pindah!"
+
+Latihan adalah simfoni disonansi. Theremin Seraphina melolong seperti kucing terjepit pintu, pipa Barnaby berdentang seperti pabrik yang runtuh, harpa Clarice berdengung dengan nada bass yang bisa menggetarkan isi perut, dan simbal Wignu muncul dan menghilang seperti penampakan logam yang agresif. Di tengah semua itu, Maestro Pretzelhoff berjingkrak-jingkrak, berteriak instruksi yang tidak jelas ("Lebih banyak *angst* di bagian pipa ledeng! Seraphina, butuh lebih banyak getaran ketidakpastian eksis— eh, maksudku, ketidakpastian suhu! Wignu, antisipasi simbal nomer tujuh belas B! Itu licik!"), dan kadang-kadang berhenti untuk menyesuaikan wignya yang tampak semakin mirip sarang burung hantu yang kebingungan.
+
+Wignu bertahan. Dia menyumpal telinganya (kali ini dengan kapas apotek, lebih higienis), dia belajar menghindari simbal yang paling berbahaya, dan dia terus meyakinkan dirinya bahwa ini adalah ujian pamungkas bagi mental bajanya. Dia bahkan mulai menikmati sensasi adrenalin setiap kali berhasil memukul simbal tepat waktu. Dia tidak mengerti musiknya sama sekali, tapi dia merasa menjadi bagian dari sesuatu yang… signifikan? Atau setidaknya sangat keras.
+
+## Frekuensi Tersembunyi dan Wig yang Lepas
+
+Seiring berjalannya waktu, Wignu mulai memperhatikan beberapa keanehan. Maestro Pretzelhoff sering terlihat mengutak-atik perangkat elektronik aneh yang terhubung ke *Theremin Termodinamika* milik Seraphina. Dia juga sering mengamati bangunan di seberang jalan gudang—sebuah bank yang tampak kokoh dan membosankan—dengan teropong kecil. Dan komposisi terbaru mereka, berjudul "Sonata Pembuka Brankas dalam C Minor Minor Sekali", memiliki bagian-bagian di mana semua instrumen harus memainkan nada yang sama persis pada volume maksimal selama tiga puluh detik penuh.
+
+"Maestro," tanya Wignu suatu hari setelah latihan yang sangat memekakkan telinga, "apa sebenarnya tujuan dari bagian resonansi harmonik terkonsentrasi itu? Rasanya seperti gigi geraham saya mau copot."
+
+Maestro Pretzelhoff terkekeh, suara yang terdengar seperti kerikil di dalam blender. "Ah, Wignu, muridku yang bermata baja—eh, bermetal baja! Itu adalah inti dari magnum opus kita! Frekuensi spesifik itu, jika dimainkan dengan intensitas yang tepat dan *sedikit* bantuan dari osilator kuantum termodinamika milik Seraphina, secara teoritis dapat menciptakan getaran simpatik yang cukup kuat untuk… yah, katakanlah, membuka wadah penyimpanan yang sangat aman." Dia mengedipkan mata ke arah bank di seberang jalan.
+
+Wignu mengerjap. "Membuka… toples selai yang sangat besar?"
+
+"Sesuatu seperti itu," jawab Maestro samar. "Intinya, mental baja kalian semua sangat dibutuhkan untuk menahan efek samping sonik saat kita mencapai puncak frekuensi! Mungkin ada sedikit disorientasi, mual ringan, atau keinginan mendadak untuk menari polka. Tapi hadiahnya… ah, hadiahnya akan sangat *berharga*."
+
+Malam konser perdana sekaligus percobaan… *pembukaan wadah penyimpanan* pun tiba. Gudang itu didekorasi seadanya dengan lampu kelap-kelip murah dan beberapa spanduk bertuliskan "GEMA HARMONIK KATASTROPIK: RASAKAN GETARANNYA!". Penontonnya sedikit: beberapa seniman lokal yang tampak bosan, seorang kritikus musik dari zine independen yang terlihat ketakutan, dan beberapa kerabat anggota band yang jelas datang karena kewajiban.
+
+Pertunjukan dimulai dengan kekacauan yang biasa. Seraphina gugup, membuat Thereminnya melengking tak menentu. Barnaby memukul pipanya dengan semangat membabi buta. Clarice berjuang keras dengan harpa raksasa. Wignu, dengan kapas tersumpal erat di telinga, berhasil memukul tiga dari lima simbal pertama yang muncul.
+
+Kemudian, tibalah saatnya untuk "Sonata Pembuka Brankas". Maestro Pretzelhoff mengangkat tangannya, matanya berkilat penuh antisipasi. Dia memberi isyarat, dan gelombang suara yang memekakkan telinga menghantam ruangan. Getarannya begitu kuat hingga debu berjatuhan dari langit-langit dan salah satu lampu kelap-kelip meledak. Wignu merasa isi perutnya naik ke tenggorokan.
+
+Tepat pada saat puncak intensitas, ketika Maestro Pretzelhoff sedang mengayunkan kepalanya dengan penuh semangat, tragedi (atau komedi?) terjadi. Wignya, yang rupanya tidak terpasang dengan benar dalam kegembiraan pra-pertunjukan, terlepas dari kepalanya. Wig itu terbang melintasi ruangan dalam lintasan parabola yang menyedihkan sebelum mendarat tepat di atas antena *Theremin Termodinamika* milik Seraphina.
+
+Efeknya instan dan tidak terduga. Kontak antara wig (yang mungkin mengandung serat sintetis dengan sifat elektrostatik aneh) dan antena Theremin menyebabkan lonjakan energi yang tidak stabil. Alih-alih menghasilkan frekuensi pembuka brankas yang ditargetkan, Theremin mengeluarkan serangkaian bunyi bip dan kuak bernada tinggi yang mengerikan, mirip suara modem dial-up yang sedang disiksa oleh bebek marah.
+
+Di seberang jalan, di dalam bank, alarm keamanan yang canggih, yang dirancang untuk mendeteksi getaran frekuensi tinggi yang tidak biasa, langsung meraung-raung. Namun, karena sinyal aneh yang diterima dari Theremin yang korslet, alarm itu tidak berbunyi seperti sirene normal. Sebaliknya, ia mengeluarkan suara kuak bebek keras yang sama, bergema di seluruh jalanan.
+
+## Epilog dalam Nada Minor yang Membingungkan
+
+Polisi datang dengan cepat, tertarik oleh suara alarm bank yang tidak biasa. Mereka menyerbu gudang, siap menghadapi perampok bersenjata, namun malah menemukan sebuah ansambel musik yang tampak babak belur, seorang pemimpin botak plontos yang panik mencoba mengambil wignya dari alat musik elektronik yang berasap, dan seorang pria (Wignu) yang masih mencoba memukul simbal yang macet di langit-langit.
+
+Setelah kebingungan awal, dan penjelasan Maestro Pretzelhoff yang gagap tentang "eksperimen seni sonik radikal" (dia dengan bijaksana mengabaikan bagian tentang brankas bank), polisi tampak lebih bingung daripada marah. Tidak ada bukti percobaan perampokan—hanya banyak kebisingan.
+
+Maestro Pretzelhoff akhirnya ditahan, bukan karena percobaan kejahatan besar, tetapi karena melanggar peraturan batas kebisingan kota pasal 17 ayat 3b (tentang "polusi suara yang tidak perlu dan/atau menyerupai unggas tertekan"). Gema Harmonik Katastropik bubar seketika. Seraphina memutuskan untuk pindah ke tempat yang lebih hangat dan menekuni rajutan. Barnaby kembali menjadi tukang ledeng, menemukan kepuasan baru dalam memukul pipa yang *memang* perlu dipukul. Clarice menjual harpa garpu talanya ke tempat barang rongsokan dan membuka studio yoga.
+
+Dan Wignu? Dia pulang ke apartemennya, telinganya masih sedikit berdenging, kapasnya sedikit menghitam. Dia memandang lemari 'Björklik'-nya dengan bangga. Dia telah menghadapi kekacauan sonik, simbal spontan, dan wig terbang. Dia telah bertahan. Mental bajanya, dia menyimpulkan, tidak hanya teruji, tetapi juga terasah. Keesokan harinya, dia membeli satu set rak buku baru yang lebih rumit dari katalog online. Kali ini, dia bertekad tidak akan ada baut yang tersisa. Bagaimanapun, tantangan adalah bahan bakar bagi jiwa yang terbuat dari baja. Atau setidaknya, jiwa yang *sangat* yakin begitu.
+
+---
+**Illustration:** "A chaotic concert scene in a dingy warehouse. Center stage, a panicked, bald conductor (Maestro Pretzelhoff) reaches for his ridiculous wig which has landed on a strange electronic instrument (Theremin) played by a pale woman in sweaters (Seraphina), causing sparks. To the left, a burly man (Barnaby) enthusiastically hits a complex structure of rusty pipes with wrenches. To the right, a muscular woman (Clarice) struggles with a giant harp made of tuning forks and thick cables. In the foreground, a bewildered man in ordinary clothes (Wignu) wearing cotton balls in his ears flinches as a large cymbal swings down menacingly from the ceiling right next to his head. The air vibrates with visible sound waves, and dust falls from the rafters. Outside a window, a bank building's alarm light flashes, emitting cartoonish 'QUACK!' sound effects."

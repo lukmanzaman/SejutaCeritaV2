@@ -1,0 +1,88 @@
+# Balada Capit dan Benang Mimpi Gunung Kapur
+
+Di Desa Pasir Menguap, sebuah desa pesisir yang udaranya selalu beraroma garam dan gosip ringan, hiduplah seorang ilmuwan paruh baya bernama Profesor Agam Kuncup. Profesor Agam bukanlah ilmuwan biasa; laboratoriumnya bukan gedung megah berkaca, melainkan sebuah gubuk reyot di ujung pantai yang ditopang oleh bambu-bambu kokoh dan doa-doa tetangga. Spesialisasinya pun unik: kepiting. Bukan sekadar biologi kepiting biasa, melainkan potensi tersembunyi dalam capit dan DNA mereka. Ambisi terbesarnya adalah memenangkan Festival Capit Tahunan, bukan dengan kepiting terbesar atau terlezat, tapi dengan kepiting *paling* tak terduga. Tahun ini, rencananya melibatkan sejumput rekayasa genetika dan legenda lokal yang sudah hampir dilupakan.
+
+## ## Profesor Kuncup dan Obsesi Crustacea
+
+Profesor Agam Kuncup memiliki hubungan yang rumit dengan dunia kepiting. Sejak kecil, ia terpesona oleh cara mereka berjalan menyamping, seolah-olah selalu menghindari tatapan langsung dari masa depan. Ia mengagumi ketangguhan cangkang mereka, efisiensi capit mereka dalam memecahkan masalah (dan kerang), serta keheningan stois mereka saat direbus. "Mereka adalah filsuf laut yang paling disalahpahami," gumamnya suatu sore, sambil mengoleskan mentega pada roti bakar berbentuk capit.
+
+Laboratoriumnya, yang oleh penduduk desa dijuluki "Gubuk Berisik," dipenuhi akuarium berbagai ukuran, dari toples selai bekas hingga bak mandi porselen retak yang menampung spesimen-spesimen paling menjanjikan. Dindingnya ditempeli diagram anatomi kepiting yang rumit, poster-poster bintang film laga era 80-an yang diedit kepalanya menjadi kepala kepiting, dan sebuah papan tulis besar yang penuh dengan persamaan-persamaan kompleks yang mencoba menghubungkan kecepatan gerak kepiting dengan teori relativitas khusus (spoiler: tidak berhasil).
+
+Belakangan ini, Profesor Agam tampak lebih bersemangat dari biasanya. Ia sering terlihat menggali di kaki Gunung Kapur, sebuah formasi batuan pucat di pinggir desa yang menurut legenda adalah tempat tidur Makhluk Pemimpi, entitas mitologis yang konon tertidur ribuan tahun lalu setelah terlalu banyak makan buah lontar fermentasi. Penduduk desa menganggapnya sedikit eksentrik, tapi tidak berbahaya. Paling banter, ia hanya akan pulang membawa batu-batu aneh atau lumpur di sepatunya. Namun, kali ini berbeda. Ia kembali dengan sebuah fragmen fosil seukuran kepalan tangan, bertekstur aneh seperti tulang tapi berkilau samar seperti kulit kerang di bawah sinar bulan. "Ini dia," bisiknya pada seekor kepiting bakau tua yang menghuni toples selai di mejanya, "Kunci evolusi capit berikutnya!"
+
+## ## DNA Makhluk Pemimpi dan Sambal Pemikat Capit
+
+Teori Profesor Agam, yang ia catat dengan rapi dalam buku bersampul kulit imitasi murahan, cukup sederhana dalam keabsurdannya. Ia percaya bahwa Makhluk Pemimpi dari Gunung Kapur bukanlah sekadar legenda, melainkan spesies purba dengan struktur genetik unik yang dapat memberikan kekuatan atau ciri khas tak terduga jika digabungkan dengan DNA lain. Dan targetnya? Tentu saja, kepiting.
+
+Dengan peralatan yang tampak seperti hasil rakitan dari pasar loak dan toko elektronik bekas—sebuah blender dapur yang dimodifikasi, mikroskop mainan dengan lensa tambahan dari kacamata baca Neneknya, dan sebuah sentrifugal yang ditenagai oleh mesin bor tangan—Profesor Agam mulai bekerja. Ia berhasil (atau setidaknya ia mengklaim berhasil) mengekstraksi sekuens DNA purba dari fosil tersebut. Prosesnya melibatkan banyak suara mendesis, letupan kecil, dan aroma ozon bercampur bau amis yang samar.
+
+Langkah berikutnya adalah menyuntikkan DNA purba ini ke dalam telur-telur kepiting pilihan, yang ia kumpulkan saat bulan purnama karena ia pernah membaca di sebuah pamflet kesehatan alternatif bahwa fase bulan memengaruhi "vitalitas bio-elektrik" telur. Namun, ada satu komponen krusial lagi: katalisator. Profesor Agam percaya bahwa untuk mengaktifkan potensi penuh DNA mitologis ini, diperlukan stimulan khusus. Setelah berbulan-bulan mencoba berbagai ramuan, dari ekstrak rumput laut hingga air rendaman jimat, ia menemukan jawabannya di dapur Yu Minah, penjual gorengan legendaris di desa: Sambal Pemikat Capit.
+
+Sambal ini terkenal seantero desa karena pedasnya yang menggigit dan aromanya yang khas, konon bisa membuat kepiting paling pemalu pun keluar dari persembunyiannya hanya untuk mencium baunya. Resepnya rahasia, tapi rumor mengatakan melibatkan campuran cabai rawit gunung, terasi udang pilihan, dan sejumput bubuk mesiu (yang terakhir ini mungkin hanya gosip). Profesor Agam berhasil meyakinkan Yu Minah untuk memberinya sebotol besar dengan dalih "penelitian kuliner maritim." Ia kemudian mencampurkan sedikit sambal ini ke dalam larutan nutrisi untuk telur-telur kepiting yang telah dimodifikasi. "Kombinasi sempurna antara sains purba dan kearifan lokal!" serunya, mengabaikan tatapan bingung dari seekor kelomang yang kebetulan lewat.
+
+## ## Kelahiran Para Krabominotaur Kecil
+
+Beberapa minggu kemudian, telur-telur itu mulai menetas. Hasilnya... menarik. Kepiting-kepiting kecil yang muncul tidak seperti kepiting biasa. Mereka memiliki cangkang standar, tapi proporsi capit mereka sedikit aneh, dan yang paling mencolok, mereka memiliki tonjolan kecil di kepala mereka yang samar-samar menyerupai tanduk banteng miniatur. Langkah mereka pun tidak lagi menyamping sepenuhnya, melainkan sedikit maju-mundur ragu, seolah sedang mempertimbangkan pro dan kontra dari setiap gerakan.
+
+Profesor Agam menamai mereka "Krabominotaur minor." Mereka cenderung pemurung dan mudah tersinggung. Alih-alih bersembunyi di bawah batu, mereka sering terlihat menanduk kerikil kecil di dasar akuarium dengan tanduk mini mereka, mengeluarkan suara ‘tuk-tuk’ pelan yang penuh frustrasi. Mereka juga menunjukkan ketertarikan aneh pada labirin. Profesor Agam membuatkan beberapa labirin sederhana dari potongan bambu, dan para Krabominotaur kecil ini akan menghabiskan waktu berjam-jam mencoba menyelesaikannya, sesekali mendengus kesal jika menemui jalan buntu.
+
+Meskipun ukurannya kecil dan sifatnya agak menyusahkan (mereka sering mencoba menanduk jari Profesor Agam saat diberi makan), Profesor Agam sangat gembira. "Eksperimen berhasil!" ia mencatat dalam jurnalnya. "Integrasi DNA Makhluk Pemimpi terkonfirmasi. Menunjukkan afinitas terhadap struktur labirinoid dan perilaku menanduk defensif. Efek Sambal Pemikat Capit sebagai akselerator pertumbuhan dan ekspresi fenotip mitologis sangat signifikan." Ia memutuskan ini adalah bukti konsep yang cukup untuk melangkah ke tahap berikutnya: menciptakan spesimen raksasa untuk Festival Capit Tahunan.
+
+## ## Proyek Megalocrustacea: Ambisi di Atas Cangkang
+
+Festival Capit Tahunan tinggal sebulan lagi. Profesor Agam tahu ia perlu sesuatu yang spektakuler. Krabominotaur kecil memang unik, tapi tidak cukup mengintimidasi atau mengesankan untuk memenangkan kategori "Spesimen Paling Menggemparkan." Ia memerlukan versi yang lebih besar, lebih agung, lebih... mitologis.
+
+Ia memilih seekor Rajungan Raksasa Lokal (Paralithodes kuncupii, spesies yang ia temukan dan namai sendiri, meskipun ahli taksonomi internasional masih memperdebatkannya) sebagai subjek utama. Rajungan ini, yang ia beri nama Brutus karena tatapannya yang selalu tampak curiga, memiliki rentang capit hampir satu meter dan temperamen yang setenang batu karang.
+
+Prosesnya diulang, tapi kali ini dengan skala yang jauh lebih besar. Profesor Agam menggunakan seluruh sisa fosil Makhluk Pemimpi, mengekstrak DNA sebanyak mungkin dengan blender dapur yang kini mengeluarkan suara seperti mesin pemotong rumput sekarat. Ia menyuntikkan dosis DNA yang jauh lebih tinggi ke dalam beberapa titik di tubuh Brutus (setelah memberinya obat penenang ringan yang terbuat dari rendaman daun kecubung). Dan tentu saja, diet Brutus kini sepenuhnya terdiri dari makanan kepiting biasa yang dicampur dengan Sambal Pemikat Capit dalam jumlah industri. Profesor Agam harus memesan tiga jeriken besar dari Yu Minah, yang mulai menatapnya dengan pandangan campuran antara curiga dan geli.
+
+Pertumbuhan Brutus, atau yang kini mulai Profesor Agam sebut sebagai "Krabominotaur Agung," berlangsung dengan kecepatan yang membingungkan. Setiap hari, ia tampak sedikit lebih besar. Tanduk di kepalanya tumbuh lebih jelas, kokoh, dan melengkung anggun seperti tanduk banteng Spanyol. Anehnya, sepasang tonjolan kecil seperti kuncup sayap juga muncul di punggungnya, sesuatu yang tidak ada dalam deskripsi Makhluk Pemimpi. "Kontaminasi silang?" gumam Profesor Agam. "Mungkin ada DNA Burung Hantu Purba juga di fosil itu? Atau mungkin efek samping sambal yang tidak terduga? Ah, detail minor!"
+
+## ## Perkenalan Krabominotaur Agung dan Keraguan Warga
+
+Seminggu sebelum festival, Krabominotaur Agung mencapai ukuran puncaknya. Ia kini sebesar gerobak sapi kecil, dengan capit raksasa yang bisa dengan mudah meremukkan batok kelapa (Profesor Agam mengujinya). Tanduknya berkilauan di bawah cahaya lampu neon laboratorium, dan sayap kuncup di punggungnya sesekali berkedut pelan.
+
+Namun, ada yang aneh dengan perilakunya. Berbeda dengan versi mininya yang pemarah, Krabominotaur Agung tampak sangat... tenang. Ia menghabiskan sebagian besar waktunya duduk diam di sudut terbesar laboratorium (yang sebelumnya adalah area penyimpanan jaring ikan bekas), menatap dinding dengan ekspresi yang sulit dibaca di wajah kepiting-bercula-nya. Ia hanya menunjukkan sedikit tanda kehidupan ketika Profesor Agam mendekat membawa mangkuk berisi makanan bersambal. Saat itulah matanya akan sedikit melebar, dan ia akan menggerakkan capitnya pelan, seolah memberi isyarat sopan.
+
+Profesor Agam mulai mencoba "melatih" Krabominotaur Agung untuk festival. Latihannya sebagian besar terdiri dari membujuk makhluk itu untuk bergerak dari titik A ke titik B, atau mengangkat capitnya dalam gerakan yang bisa dianggap sebagai lambaian. Hasilnya beragam. Krabominotaur Agung patuh, tapi lamban dan tampak tidak tertarik. Usaha terbesar adalah membawanya keluar dari laboratorium untuk pertama kalinya. Makhluk itu terlalu besar untuk pintu biasa, jadi Profesor Agam harus membongkar sebagian dinding gubuknya.
+
+Saat Krabominotaur Agung akhirnya berdiri di bawah sinar matahari sore Desa Pasir Menguap, reaksinya datar. Ia hanya mengerjap beberapa kali, lalu mencoba memakan sebatang rumput liar sebelum Profesor Agam menariknya kembali. Namun, kemunculannya tidak luput dari perhatian. Beberapa anak kecil yang sedang bermain kelereng menjerit dan lari. Pak RT, yang kebetulan lewat dalam perjalanan membeli kerupuk, berhenti mendadak, menjatuhkan sepedanya, dan mengucek matanya. "Agam," katanya dengan suara bergetar, "Apa... apa itu?"
+
+"Ini mahakarya saya, Pak RT!" jawab Profesor Agam bangga. "Perpaduan sempurna antara keajaiban laut dan warisan mitologis lokal! Akan jadi bintang di Festival Capit nanti!"
+
+Pak RT tidak tampak yakin. "Saya harap tidak jadi bintang jatuh, Gam. Makhluk itu... auranya aneh. Seperti baru bangun tidur dan langsung disuruh ikut ujian matematika." Kabar tentang "Kepiting Bertanduk Raksasa Profesor Agam" menyebar cepat di desa. Ada yang kagum, ada yang takut, ada yang menganggapnya lelucon yang keterlaluan. Nenek Lumba, sesepuh desa yang dikenal bijaksana dan memiliki ingatan setajam silet, hanya menggelengkan kepala. "Bermain dengan benang mimpi itu seperti menari di atas kulit telur naga," gumamnya pada cucunya. "Indah dilihat, tapi satu langkah salah..."
+
+## ## Hari H: Festival Capit dan Kegilaan Sambal
+
+Hari Festival Capit Tahunan tiba. Udara dipenuhi aroma ikan bakar, terasi, dan antusiasme warga. Lapangan desa dihiasi umbul-umbul warna-warni, dan puluhan stan memamerkan hasil laut terbaik, kerajinan tangan dari kerang, dan tentu saja, kepiting dalam berbagai bentuk dan ukuran. Profesor Agam, dengan susah payah, berhasil menggiring Krabominotaur Agung ke area pameran utama menggunakan tali tambang besar dan umpan berupa seember kecil Sambal Pemikat Capit.
+
+Kehadiran Krabominotaur Agung sontak menjadi pusat perhatian. Orang-orang berkerumun, berbisik, dan mengambil foto dengan ponsel jadul mereka. Makhluk itu sendiri tampak tidak terpengaruh oleh keramaian. Ia berdiri diam di area yang telah disediakan, sesekali mengedipkan matanya yang besar dan majemuk. Profesor Agam berdiri di sampingnya, berseri-seri, siap menjelaskan keajaiban ilmiah di balik ciptaannya kepada para juri.
+
+Penjurian dimulai. Para juri, yang terdiri dari Kepala Desa, seorang ahli biologi kelautan dari kota sebelah (yang tampak sangat skeptis), dan Yu Minah (sebagai pakar kuliner dan penyedia sambal krusial), berkeliling menilai para kontestan. Ketika mereka mendekati Krabominotaur Agung, Profesor Agam mulai presentasinya dengan penuh semangat.
+
+Namun, malapetaka terjadi. Seorang anak kecil, yang terpesona oleh warna merah menyala dari stan Yu Minah, tanpa sengaja menyenggol sebuah jeriken besar berisi Sambal Pemikat Capit yang dipajang sebagai "produk unggulan." Jeriken itu terguling, tutupnya terbuka, dan lautan sambal pedas nan aromatik tumpah ruah di tanah, mengalir tepat ke arah Krabominotaur Agung.
+
+Dalam sekejap, ketenangan makhluk itu lenyap. Matanya melebar hingga tampak seperti dua piring makan merah. Ia mengendus udara dengan suara mendengus keras yang belum pernah terdengar sebelumnya. Aroma sambal yang pekat seolah memicu saklar tersembunyi dalam otaknya. Dengan kecepatan yang mengejutkan untuk ukurannya, ia melangkah maju, mengabaikan tali tambang dan Profesor Agam yang mencoba menahannya.
+
+Kepanikan melanda. Orang-orang menjerit dan berlarian. Krabominotaur Agung tidak mengamuk dalam artian merusak. Sebaliknya, ia mulai bergerak di antara stan-stan dengan fokus tunggal: mencari sumber aroma sambal yang lebih banyak. Ia menyingkirkan meja pameran dengan capitnya secara hati-hati, seolah sedang menata ulang perabotan. Ia mendekati stan Yu Minah, menundukkan kepalanya yang bertanduk, dan mengeluarkan suara geraman rendah yang terdengar seperti permintaan sopan akan lebih banyak sambal.
+
+## ## Intervensi Nenek Lumba dan Tidur Siang Mitologis
+
+Situasi semakin kacau. Profesor Agam mencoba menenangkan ciptaannya dengan menawarkan sepotong rumput laut (tidak berhasil). Pak RT berteriak-teriak melalui megafon yang baterainya lemah. Yu Minah pingsan di balik tumpukan kerupuk udang. Krabominotaur Agung, setelah menjilati sisa sambal di tanah, mulai terlihat gelisah, seolah mengalami penarikan kafein-sambal akut.
+
+Saat itulah Nenek Lumba maju. Dengan langkah tenang yang tidak sesuai usianya, ia berjalan mendekati Krabominotaur Agung yang mulai menggaruk-garuk tanah dengan capitnya. Orang-orang menahan napas. Nenek Lumba berhenti beberapa meter dari makhluk itu, menatap matanya yang besar, dan mulai bersenandung.
+
+Itu bukan senandung biasa. Melodinya aneh, kuno, dan memiliki kualitas yang menenangkan sekaligus sedikit melankolis. Itu adalah lagu nina bobo tua yang konon hanya diketahui oleh beberapa orang di desa, lagu yang sama yang katanya pernah dinyanyikan untuk menidurkan Makhluk Pemimpi dari Gunung Kapur itu sendiri.
+
+Ajaibnya, Krabominotaur Agung berhenti bergerak. Ia memiringkan kepalanya, mendengarkan senandung Nenek Lumba. Kegelisahannya tampak mereda. Tanduknya sedikit terkulai. Setelah beberapa menit senandung lembut itu mengalun di udara yang tegang, Krabominotaur Agung menguap lebar—memperlihatkan mulut kepiting yang anehnya tidak bergigi—lalu perlahan-lahan ambruk ke tanah dengan suara 'gedebuk' yang empuk. Ia tertidur pulas di tengah lapangan desa, mendengkur pelan dengan suara mirip ombak memecah di kejauhan.
+
+## ## Legenda Baru Desa Pasir Menguap
+
+Festival Capit Tahunan tahun itu berakhir prematur dan agak anti-klimaks, tapi menjadi legenda di Desa Pasir Menguap. Tidak ada pemenang resmi kategori "Spesimen Paling Menggemparkan," meskipun semua setuju Krabominotaur Agung layak mendapatkannya, kalau saja ia tidak tertidur di tengah acara.
+
+Krabominotaur Agung tidak pernah bangun sepenuhnya seperti semula. Ia menjadi makhluk yang sangat tenang dan lebih banyak tidur. Penduduk desa, setelah keterkejutan awal, secara bertahap menerimanya. Ia dipindahkan (dengan bantuan banyak orang dan beberapa katrol) ke sebuah area berpagar di dekat balai desa, di mana ia menghabiskan hari-harinya bermalas-malasan di bawah pohon ketapang. Ia menjadi semacam maskot desa yang aneh. Anak-anak kadang-kadang melemparkan buah mengkudu ke dalam pagarnya, yang akan ia abaikan dengan sopan. Satu-satunya hal yang bisa membuatnya sedikit terjaga adalah senandung Nenek Lumba atau aroma samar Sambal Pemikat Capit dari dapur Yu Minah di seberang jalan.
+
+Profesor Agam Kuncup, meskipun sedikit kecewa karena tidak memenangkan trofi, sangat gembira dengan data yang ia kumpulkan. Ia menulis makalah setebal 80 halaman berjudul "Pengaruh Stimulan Capsaicin Mitologis dan Frekuensi Sonik Hipnotik pada Perilaku Hibrida Crustacea-Legenda." Ia sudah merencanakan proyek berikutnya: mencoba menyilangkan DNA ikan lele dengan DNA Naga Air dari legenda sungai sebelah, dengan harapan menciptakan sistem pengiriman paket bawah air yang efisien. Desa Pasir Menguap, tampaknya, akan terus menjadi tempat di mana sains, mitos, dan sambal pedas bertemu dalam harmoni yang absurd.
+
+---
+**Illustration:** "A giant crab the size of a small cart, with large bull-like horns on its head and tiny, useless feathered wing buds on its back, sleeping peacefully in the middle of a chaotic village square. Empty chili sauce jars are scattered nearby, and an old woman in traditional Indonesian attire hums softly beside it, while villagers peek out nervously from behind overturned market stalls."

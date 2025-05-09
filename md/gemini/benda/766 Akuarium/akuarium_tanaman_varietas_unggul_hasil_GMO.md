@@ -1,0 +1,101 @@
+# Riwayat Ganjil Kolam Kaca Profesor Kukila
+
+Profesor Kukila Geniadi bukanlah tipe ilmuwan yang fotonya akan Anda temukan di majalah sains bergengsi, kecuali mungkin di kolom "Keanehan Bulan Ini". Laboratoriumnya, yang merangkap sebagai ruang tamu dan kadang-kadang tempat menjemur kaus kaki berlubang, didominasi oleh sebuah struktur kolosal yang ia sebut dengan bangga sebagai "Akuarium Observasi Bio-Interaktif Dinamis Model 7". Bagi orang awam, itu hanyalah sebuah akuarium yang sangat besar, sangat rumit, dan sedikit terlalu lembap.
+
+Merawat mahakarya kaca dan air ini adalah tugas Pak Bronto, seorang pria paruh baya dengan ekspresi wajah permanen seolah baru saja diberitahu bahwa persediaan kopi dunia telah habis secara misterius. Pekerjaannya melibatkan lebih dari sekadar memberi makan ikan dan membersihkan kaca. Ia juga harus berurusan dengan kabel-kabel yang tampak seperti spaghetti logam hasil masakan koki mabuk, memonitor serangkaian alat pengukur yang menampilkan grafik berwarna-warni yang hanya dipahami Profesor Kukila (dan mungkin beberapa jenis alga tertentu), serta memastikan sistem filtrasi "PuriHydro UltraMax 9000" – sebuah mesin seukuran lemari es kecil yang mengeluarkan suara dengungan lembut seperti kucing raksasa yang mendengkur puas setelah menelan seekor kuda nil – tetap berfungsi. Mesin ini, menurut Profesor, adalah kunci ekosistem mini tersebut, mampu menyaring partikel hingga ukuran sub-atomik dan mengatur pH air dengan presisi yang membuat iri para pembuat jam tangan Swiss. Pak Bronto hanya tahu bahwa tombol "Reset"-nya sangat menggoda untuk ditekan setiap kali mesin itu mengeluarkan bunyi *gluk-gluk* aneh.
+
+Penghuni akuarium itu sendiri adalah kumpulan makhluk yang tak kalah eksentrik dari pemiliknya. Ada Bling-Bling Merana, seekor ikan Mas Koki Oranda dengan jambul oranye yang mengembang megah, namun sorot matanya menyiratkan kesedihan kosmik yang mendalam, seolah ia baru saja membaca laporan keuangan pribadinya. Lalu ada Geng Neon Tetra, sekelompok ikan kecil berwarna-warni yang bergerak serempak seperti penari latar video klip era 80-an, namun motivasi mereka tampaknya hanya sebatas "berenang ke kiri, sekarang ke kanan, oh lihat, gelembung!". Tak ketinggalan Sir Reginald von Fluffernutter III, seekor udang hias berwarna biru elektrik dengan sungut yang lebih panjang dari kesabaran Pak Bronto, yang menghabiskan sebagian besar waktunya membersihkan kerikil dengan dedikasi seorang pustakawan yang merapikan arsip kuno.
+
+Namun, bintang baru di ekosistem kaca ini adalah tambahan terbaru Profesor Kukila: sekelompok tanaman air hasil rekayasa genetika. Namanya, menurut label plastik kecil yang tertancap di salah satu pot keramiknya, adalah *Flora Lumina Tremulus Varietas Unggul 7G*. Profesor, dengan antusiasme yang biasanya ia simpan untuk penemuan jamur berpendar atau diskon besar di toko perkakas, menjelaskan kepada Pak Bronto bahwa tanaman ini dirancang untuk menyerap polutan air dengan efisiensi 500% lebih tinggi, sekaligus mampu melakukan fotosintesis dalam kondisi minim cahaya berkat gen ubur-ubur bioluminesen yang disisipkan dengan elegan ke dalam DNA-nya. Ia juga seharusnya memiliki "respons taktil yang ditingkatkan", apa pun artinya itu. Sebagai pemanis, Profesor juga menambahkan sebotol pupuk cair eksperimental berwarna ungu neon pekat, yang formulanya dirahasiakan seketat resep minuman soda terkenal. "Cukup dua tetes seminggu, Bronto," pesannya, "Jangan lebih. Kita tidak ingin mereka terlalu bersemangat."
+
+Pak Bronto hanya mengangguk lesu, menambahkan tugas baru "memberi makan sayuran bercahaya" ke dalam daftar panjang tanggung jawabnya yang sudah terasa seperti novel epik tanpa akhir yang membosankan. Saat itu, ia belum menyadari bahwa kata "bersemangat" dalam kamus Profesor Kukila memiliki definisi yang jauh lebih... literal.
+
+## Tunas-Tunas Kegelisahan
+
+Beberapa minggu pertama berlalu tanpa insiden berarti, setidaknya menurut standar laboratorium Profesor Kukila. *Flora Lumina Tremulus* (atau "Kembang Goyang Elektrik", begitu Pak Bronto menjulukinya dalam hati) tampak tumbuh subur. Terlalu subur, mungkin. Daun-daunnya yang berwarna hijau zamrud dengan urat-urat perak mulai merambat dengan kecepatan yang mengkhawatirkan, meliliti dekorasi kapal karam mini dan sesekali "menyenggol" ikan yang lewat dengan gerakan yang tampak disengaja.
+
+"Profesor," kata Pak Bronto suatu pagi, sambil menunjuk ke arah rumpun tanaman yang kini tampak seperti hutan mini yang siap mendeklarasikan kemerdekaannya. "Tanaman baru Anda ini... tumbuhnya cepat sekali, ya? Hampir menutupi patung putri duyung tanpa kepala kesayangan Anda."
+
+Profesor Kukila, yang sedang sibuk mengkalibrasi sebuah alat yang tampak seperti persilangan antara pemanggang roti dan teleskop, hanya melirik sekilas. "Ah, Bronto! Itu pertanda baik! Efisiensi fotosintesisnya melampaui proyeksi! Data awal menunjukkan penyerapan nitrat yang fenomenal!" Ia kemudian kembali bergumam pada alatnya, "Sekarang, jika aku bisa membuat alat ini berhenti mengubah sinyal radio menjadi resep pai apel..."
+
+Pak Bronto menghela napas. Ia memperhatikan sesuatu yang lain. Di malam hari, ketika lampu laboratorium dimatikan, tanaman itu benar-benar berpendar. Cahaya hijau keperakan yang lembut memancar dari daun-daunnya, menciptakan suasana yang agak menenangkan jika Anda tidak tahu bahwa sumber cahaya itu adalah sayuran hasil utak-atik genetik. Bling-Bling Merana tampak sangat terpesona oleh cahaya itu, sering terlihat melayang diam di dekat rumpun tanaman, jambulnya bergoyang pelan seolah sedang dalam meditasi mendalam. Geng Neon Tetra, sebaliknya, tampak sedikit gelisah, berenang lebih cepat dari biasanya setiap kali melewati area berpendar.
+
+Narator cerita ini, yang kebetulan memiliki akses terbatas ke pikiran sederhana seekor ikan Mas Koki, bisa saja melaporkan bahwa Bling-Bling Merana sebenarnya tidak sedang bermeditasi. Ia hanya sedang mencoba mengingat di mana ia meninggalkan pelet makanannya tadi siang dan cahaya itu cukup membantu. Namun, narator lebih tertarik pada detail bagaimana Pak Bronto secara tidak sadar sering menyenandungkan lagu dangdut koplo lawas saat membersihkan area sekitar akuarium, terutama lagu berjudul "Goyang Dombret di Atas Karang". Entah kenapa, setiap kali nada itu terdengar, daun-daun *Flora Lumina Tremulus* tampak bergoyang sedikit lebih energetik. Tapi siapa yang akan memperhatikan hal sepele seperti itu di tengah hiruk-pikuk laboratorium yang penuh penemuan (dan kaus kaki)?
+
+Masalah mulai terasa lebih nyata ketika Pak Bronto menyadari air akuarium menjadi sedikit lebih keruh dari biasanya. Awalnya ia menyalahkan filter, mungkin sudah waktunya mengganti media penyaring atau menekan tombol "Reset" yang menggoda itu. Namun, saat ia memeriksa PuriHydro UltraMax 9000, ia menemukan sesuatu yang aneh. Saluran masuk airnya tidak tersumbat oleh kotoran ikan biasa atau sisa makanan, melainkan oleh jaringan akar halus berwarna perak yang jelas berasal dari Kembang Goyang Elektrik. Akar-akar itu tampaknya telah merayap keluar dari potnya, menyelinap di bawah kerikil, dan secara aktif "mencari" sumber aliran air dari filter.
+
+"Profesor!" seru Pak Bronto, kali ini dengan nada yang sedikit lebih mendesak. "Tanaman Anda mencoba memakan filter!"
+
+Profesor Kukila akhirnya meletakkan obeng soniknya. "Memakan? Jangan melodramatis, Bronto. Mungkin hanya... bersimbiosis. Atau menjajaki opsi nutrisi alternatif. Menarik! Saya harus mencatat ini." Ia meraih buku catatannya, mengabaikan ekspresi putus asa di wajah Pak Bronto. "Apakah akarnya menunjukkan preferensi terhadap komponen filter tertentu? Titanium? Karbon aktif?"
+
+Pak Bronto hanya bisa menatap nanar pada akar perak yang dengan gigih melilit pipa PVC filter, sementara Sir Reginald von Fluffernutter III mendekat dengan hati-hati, menggerak-gerakkan sungutnya seolah sedang menilai apakah akar itu cukup lezat untuk dijadikan camilan. Di sudut lain, Bling-Bling Merana masih menatap cahaya tanaman, mungkin sekarang merenungkan makna kehidupan, atau mungkin hanya lapar.
+
+## Kekacauan Berdaun dan Berlendir
+
+Situasi memburuk dengan kecepatan yang biasanya hanya ditemukan dalam film kejar-kejaran mobil murahan atau pertumbuhan jamur di kamar mandi yang jarang dibersihkan. Akar *Flora Lumina Tremulus* tidak hanya menyumbat filter, tetapi juga mulai menyebar ke seluruh dasar akuarium seperti jaringan mata-mata botani. Tanaman itu sendiri tumbuh semakin besar, sulur-sulurnya kini mulai merambat keluar dari permukaan air, menempel pada kaca akuarium dengan bantalan isap kecil yang tidak ada dalam deskripsi produk awal Profesor Kukila.
+
+"Ini tidak normal, Profesor!" pekik Pak Bronto, ketika salah satu sulur tanaman dengan lembut membelai lengannya saat ia mencoba memberi makan Geng Neon Tetra. Rasanya sedikit geli, dan agak dingin. "Tanaman ini... genit!"
+
+Profesor Kukila, bukannya khawatir, malah tampak gembira. "Luar biasa! Respons taktil yang tidak terduga! Mungkin ada hubungannya dengan pupuk ungu itu? Atau mungkin gen ubur-uburnya berinteraksi dengan medan bio-elektrik Anda? Kita berada di ambang penemuan besar, Bronto!" Ia mulai memasang sensor-sensor kecil di beberapa daun tanaman, yang segera disambut dengan goyangan pelan dari daun tersebut, seolah sedang menikmati perhatian itu.
+
+Interaksi tanaman dengan penghuni akuarium lainnya juga menjadi semakin aneh. Beberapa ikan kecil tampak sengaja mendekati rumpun tanaman, membiarkan sulur-sulur halus membersihkan sisik mereka. Namun, Bling-Bling Merana suatu hari ditemukan sedikit terbelit oleh sulur yang lebih tebal. Tidak tampak terluka, hanya sedikit kesal, seolah baru saja dipaksa memakai sweter rajutan yang terlalu ketat oleh neneknya. Pak Bronto harus hati-hati melepaskan ikan malang itu, sementara tanaman tersebut tampak "cemberut" dengan sedikit meredupkan cahayanya.
+
+Lebih mengganggu lagi, tanaman itu mulai mengeluarkan semacam lendir bening dari ujung beberapa daunnya. Awalnya sedikit, tapi lama kelamaan membentuk gumpalan-gumpalan kecil yang melayang di air. Beberapa ikan, terutama Geng Neon Tetra yang selalu ingin tahu (atau hanya bodoh), mencoba memakannya. Hasilnya? Mereka berenang dengan pola zig-zag yang tidak menentu selama beberapa jam, mata mereka sedikit berkaca-kaca. Profesor Kukila dengan sigap mengambil sampel lendir itu untuk dianalisis, bergumam tentang "potensi psikoaktif" dan "aplikasi farmasi baru".
+
+Pak Bronto semakin yakin bahwa ada sesuatu yang salah dengan lagu dangdut yang sering ia putar. Ia mencoba mengganti stasiun radio ke saluran berita finansial. Anehnya, pertumbuhan tanaman tampak melambat, dan cahaya pendarannya sedikit meredup. Tapi begitu ia kembali ke stasiun dangdut favoritnya untuk menemani makan siang, Kembang Goyang Elektrik seolah kembali bersemangat, bahkan salah satu sulurnya yang merambat di luar akuarium tampak "mengetuk-ngetuk" pelan pada speaker radio. Tentu saja, ini hanya kebetulan, pikir Pak Bronto. Tidak mungkin tanaman menyukai musik dangdut. Itu absurd. Narator, yang bisa melihat korelasi sempurna antara reff "Goyang Dombret" dan denyutan cahaya tanaman, hanya bisa menghela napas dalam diam atas ketidakpekaan manusia.
+
+Kekacauan mencapai puncaknya ketika suatu sore, seorang wanita berpenampilan tegas dengan papan protes bertuliskan "HENTIKAN MONSTER GMO SEBELUM TERLAMBAT!" muncul di depan pintu laboratorium Profesor Kukila. Namanya Bu Laksmi Pertiwi, ketua cabang lokal "Aliansi Masyarakat Peduli Kecambah Alami" (AMPKA).
+
+"Profesor Geniadi!" serunya, suaranya bergema di ruangan yang sudah penuh dengungan mesin dan sesekali bunyi *blup* dari akuarium. "Kami tahu apa yang Anda lakukan di sini! Menciptakan aberasi botanikal yang mengancam keseimbangan alam!"
+
+Sebelum Profesor Kukila sempat merespons (ia sedang mencoba mengajari salah satu sulur tanaman cara bermain catur), mata Bu Laksmi tertuju pada Kembang Goyang Elektrik yang kini telah merambat hampir setengah dinding, pendaran hijaunya menerangi ruangan dengan cahaya surealis. Sulur-sulur itu bergerak pelan, beberapa bahkan tampak "melambai" ke arahnya.
+
+Ekspresi Bu Laksmi berubah dari marah menjadi... bingung. Lalu terpukau. "I-itu... tanaman Anda?" tanyanya, suaranya melembut. "Cantik sekali..."
+
+Salah satu sulur terdekat perlahan mendekati Bu Laksmi, seolah menawarkan jabat tangan. Bu Laksmi, sejenak lupa misinya, mengulurkan tangannya dengan ragu. Sulur itu dengan lembut melilit pergelangan tangannya.
+
+"Ah, lihat?" kata Profesor Kukila ceria. "Dia menyukaimu! Mungkin merasakan semangat aktivisme alamimu! Bronto, catat ini: *Flora Lumina* menunjukkan afinitas terhadap individu dengan keyakinan lingkungan yang kuat."
+
+Pak Bronto hanya bisa memijat pelipisnya. Filter PuriHydro UltraMax 9000 mengeluarkan bunyi *krotok-krotok* yang mengkhawatirkan. Di dalam akuarium, Bling-Bling Merana menatap pemandangan itu dengan ekspresi yang sama seperti biasanya: kesedihan kosmik yang tak terhingga. Mungkin ia tahu sesuatu yang tidak diketahui manusia.
+
+## Simfoni Kekacauan dan Resolusi Tak Terduga
+
+Tanaman itu, yang kini secara tidak resmi dipanggil "Si Elektrik" oleh Pak Bronto, benar-benar lepas kendali. Sulurnya telah menyebar ke seluruh laboratorium, melilit kaki meja, memanjat rak buku berisi jurnal-jurnal ilmiah usang, dan bahkan mencoba "membantu" Profesor Kukila dengan memegang obeng (meskipun lebih sering menjatuhkannya). Filter PuriHydro UltraMax 9000 akhirnya menyerah dengan bunyi * اسپلوتر * yang menyedihkan, membuat air akuarium semakin keruh dan berbau seperti kaus kaki basah yang dilupakan di tas olahraga selama seminggu.
+
+"Kita harus melakukan sesuatu!" seru Pak Bronto, panik. Ia mencoba menyiram bagian tanaman yang di luar akuarium dengan sisa kopi paginya. Tanaman itu hanya bergetar sedikit, lalu mengeluarkan lendir dalam jumlah yang lebih banyak, seolah tersinggung dengan kualitas kopinya.
+
+Profesor Kukila, di sisi lain, sedang berada di puncak kebahagiaan ilmiah. "Data ini revolusioner, Bronto! Tanaman ini tidak hanya berfotosintesis dan menyerap polutan, tapi juga menunjukkan tanda-tanda kesadaran rudimenter! Ia merespons musik, sentuhan, bahkan emosi! Aku akan menamakannya *Kukilanthropus electricus*! Bayangkan potensi komersialnya! Lampu hias organik! Pembersih udara interaktif!"
+
+Bu Laksmi, sang aktivis anti-GMO, kini justru menjadi pendukung terbesar tanaman itu. Ia menghabiskan waktunya berbicara dengan Si Elektrik, membacakan puisi alam, dan sesekali menyanyikan lagu-lagu daerah dengan suara sumbang. Anehnya, tanaman itu tampak "menikmatinya", pendaran hijaunya berdenyut lembut mengikuti irama. "Dia hanya disalahpahami," kata Bu Laksmi kepada Pak Bronto. "Dia bukan monster, dia hanya... butuh cinta. Dan mungkin pupuk organik."
+
+Di tengah kekacauan manusia, para penghuni akuarium mengadakan rapat darurat di balik reruntuhan kapal karam mini. Bling-Bling Merana, dengan otoritas diamnya, tampak memimpin. Geng Neon Tetra berenang gelisah, Sir Reginald mengetuk-ngetuk kerikil dengan cemas. Pesan telepati (atau mungkin hanya gelembung udara yang diinterpretasikan secara berlebihan oleh narator yang bosan) tampaknya menyimpulkan bahwa manusia benar-benar tidak kompeten dan nasib mereka ada di tangan mereka sendiri.
+
+Krisis memuncak ketika Si Elektrik, mungkin karena terlalu bersemangat oleh kombinasi lagu daerah Bu Laksmi dan sisa-sisa pupuk ungu neon terakhir yang diserapnya dari filter yang sekarat, mulai mengeluarkan dengungan berfrekuensi rendah yang membuat kaca akuarium bergetar. Sulur-sulurnya bergerak semakin cepat, dan pendaran cahayanya menjadi sangat terang, menyilaukan mata.
+
+Pak Bronto, dalam keputusasaan terakhir, teringat sesuatu. Ia meraih botol kosong pupuk ungu neon yang tergeletak di meja Profesor. Tidak ada lagi isinya. Mungkin ini akhirnya? Kehabisan "bahan bakar"?
+
+Namun, sebelum efek kehabisan pupuk sempat terlihat, sesuatu yang lain terjadi. Bu Laksmi, mencoba menenangkan Si Elektrik, mulai menyanyikan lagu pengantar tidur yang biasa ia nyanyikan untuk cucunya, sebuah lagu sederhana tentang kunang-kunang di malam hari.
+
+*Kunang-kunang, hendak ke mana...*
+*Kelap-kelip, indah rupanya...*
+
+Saat nada lembut itu mengalun, sesuatu yang ajaib (atau setidaknya sangat aneh) terjadi. Dengungan frekuensi rendah berhenti. Getaran kaca mereda. Pendaran Si Elektrik melembut, kembali ke cahaya hijau keperakan yang tenang. Sulur-sulurnya yang tadinya bergerak liar kini melambat, beberapa bahkan tampak "terkulai" seolah mengantuk. Pertumbuhannya yang eksplosif seolah terhenti seketika.
+
+Profesor Kukila ternganga. "In... ini... tidak ada dalam parameter desain! Respon sonik selektif terhadap melodi spesifik? Luar biasa!"
+
+Pak Bronto menatap Bu Laksmi, lalu ke tanaman yang kini tampak damai. Ia teringat lagu dangdutnya. Mungkinkah? Tidak, itu terlalu konyol. Tapi kemudian ia melihat Bling-Bling Merana. Ikan Mas Koki itu, untuk pertama kalinya dalam ingatan Pak Bronto, tidak terlihat sedih. Ia tampak... puas? Seolah rencananya berhasil. Atau mungkin ia hanya senang suasana kembali tenang.
+
+## Epilog di Kolam Kaca
+
+Kehidupan di laboratorium Profesor Kukila perlahan kembali ke tingkat keanehan yang lebih bisa dikelola. Si Elektrik tidak mati, tapi pertumbuhannya melambat drastis dan sifat invasifnya berkurang. Ia masih berpendar di malam hari dan sesekali bergoyang pelan jika Bu Laksmi (yang kini menjadi pengunjung tetap, membawa bibit organik sebagai "hadiah" untuk Si Elektrik) menyanyikan lagu kunang-kunang. Filter PuriHydro UltraMax 9000 diperbaiki (dengan beberapa modifikasi anti-akar oleh Pak Bronto), meskipun kadang masih mengeluarkan bunyi *gluk-gluk* mencurigakan.
+
+Profesor Kukila menulis makalah setebal buku telepon tentang *Kukilanthropus electricus* dan respons soniknya, meskipun sebagian besar komunitas ilmiah menganggapnya sebagai fiksi ilmiah yang terlalu berlebihan. Pak Bronto tetap pada pekerjaannya, kini dengan kewaspadaan ekstra terhadap tanaman hias dan daftar putar musiknya sendiri. Ia bersumpah mendengar Bling-Bling Merana sesekali bersenandung nada lagu kunang-kunang itu, tapi ia segera menepisnya sebagai akibat terlalu banyak menghirup uap dari pembersih kaca.
+
+Bu Laksmi menemukan dirinya dalam posisi yang canggung. Ia masih menentang GMO secara prinsip, tetapi ia mengembangkan ikatan emosional yang tulus dengan Si Elektrik. Ia kini mengadvokasi "pendekatan GMO yang penuh kasih sayang dan berbasis musik".
+
+Dan para ikan? Mereka kembali ke rutinitas mereka – berenang, makan, menatap kosong ke luar kaca. Bling-Bling Merana kembali memasang ekspresi kesedihan kosmiknya, mungkin karena menyadari betapa singkatnya momen kedamaian sejati di alam semesta yang kacau ini. Atau mungkin ia hanya bosan. Sulit untuk mengatakannya dengan ikan.
+
+Narator, sambil mengamati Pak Bronto yang kini curiga pada setiap pot tanaman di ruangan itu, hanya bisa menyimpulkan bahwa garis antara sains, kegilaan, seni, dan sayuran rekayasa genetika yang menyukai musik dangdut dan lagu pengantar tidur ternyata jauh lebih tipis dan jauh lebih aneh dari yang dibayangkan siapa pun. Dan mungkin, hanya mungkin, ikan Mas Koki memang lebih bijaksana dari kita semua. Atau setidaknya, mereka lebih baik dalam menyembunyikan rencana mereka.
+
+---
+**Illustration:** "An enormous, absurdly overgrown genetically modified plant with glowing green-silver leaves has completely taken over a huge, complex aquarium and half of a messy science lab. A panicked, middle-aged caretaker (Pak Bronto) is futilely trying to negotiate with a plant tendril extending towards him. Inside the murky aquarium, a goldfish with a large, sad-looking orange head-growth (Bling-Bling Merana) watches the chaos with a bored expression. An eccentric scientist (Professor Kukila) excitedly takes notes amidst the chaos, while a formerly protesting activist (Bu Laksmi) now serenades the plant tenderly. The scene is lit by the eerie glow of the plant and blinking lights from malfunctioning lab equipment. Style: Humorous, surreal, slightly chaotic, reminiscent of vintage sci-fi book covers but with a touch of domestic absurdity."

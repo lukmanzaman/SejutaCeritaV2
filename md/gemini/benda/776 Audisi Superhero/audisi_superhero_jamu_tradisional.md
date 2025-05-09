@@ -1,0 +1,121 @@
+# Geger Jamu Adidaya Kota Megapolitan
+
+Kota Megapolitan adalah sebuah fenomena urban yang lebih mirip hasil lemparan dadu kosmik yang mabuk daripada perencanaan kota yang matang. Jalanannya berkelok seperti usus buntu yang kebingungan, sistem transportasi publiknya mengandalkan jaringan merpati pos yang seringkali mogok kerja karena masalah serikat pekerja burung, dan isu terbesarnya minggu ini adalah antrean es doger di alun-alun yang hampir memicu kerusuhan sipil skala kecil akibat perdebatan sengit tentang superioritas santan kental versus santan encer. Dalam ekosistem sosial yang unik ini, kebutuhan akan sosok pahlawan super terasa sama mendesaknya dengan kebutuhan akan tukang ledeng yang bisa datang tepat waktu.
+
+Maka, muncullah pengumuman dari kantor Walikota Pongki Purnawarman, seorang pria yang cintanya pada formulir birokrasi hanya bisa disaingi oleh kecintaannya pada stempel karet berukir lambang kota (yang ironisnya berbentuk seperti siput mengenakan helm proyek). Pengumuman itu, dicetak pada kertas berwarna kuning pucat dengan font Comic Sans ukuran 14 (atas instruksi pribadi Walikota), menyatakan akan diadakannya "Audisi Akbar Pencarian Bakat Adidaya Lokal Kota Megapolitan Periode 2024-2025 (Revisi 3b)". Tujuannya: menemukan individu berkemampuan luar biasa untuk mengatasi masalah-masalah genting kota, seperti mengatur lalu lintas merpati pos, menengahi sengketa es doger, dan mungkin, sesekali, menghentikan pencuri spesialis tutup pentil ban sepeda.
+
+## Para Kandidat dan Persiapan Absurd
+
+Di sudut kota yang lebih beraroma rempah daripada aspal, Wayan Kadek Suryaatmaja, seorang pria Bali berperawakan kurus dengan senyum secerah matahari terbit di atas sawah, sedang melakukan ritual paginya: meracik jamu. Bukan sembarang jamu, tapi ramuan legendaris keluarga yang turun-temurun dipercaya memiliki... potensi. Wayan, yang mengoperasikan gerobak jamu keliling bertuliskan "Jamu Sehat Sentosa Jaya Abadi (dan Mungkin Sedikit Sakti)", bermimpi besar. Ia yakin, dengan dosis yang tepat dan sedikit keberuntungan astronomis, jamu kunyit asam andalannya bisa memberikan kekuatan super sementara. Setidaknya, cukup kuat untuk mengangkat gerobaknya sendiri tanpa harus mendorong.
+
+Mendengar pengumuman audisi, mata Wayan berbinar. Inilah kesempatannya! "Kunyit Man," gumamnya pada bayangannya di botol kaca berisi beras kencur. Nama pahlawan yang terdengar… menyegarkan. Dengan semangat membara, ia mulai meracik batch spesial untuk audisi. Tangannya bergerak lincah, mencampur kunyit, asam jawa, gula aren, dan sejumput doa. Namun, dalam euforianya, toples jahe bubuk dan toples bubuk merica *Lada Hitam Merapi*—terkenal karena kepedasannya yang vulkanik dan efek samping gastrointestinal yang tak terduga—tertukar. Sejumput bubuk hitam pekat itu masuk ke dalam kuali ramuan emasnya. Wayan, terlalu fokus membayangkan desain kostum Kunyit Man (dominan kuning dengan aksen oranye wortel), tidak menyadarinya. Detail kecil yang tampak sepele, seperti vergul di akhir kalimat resmi yang salah tempat.
+
+Sementara itu, di jantung birokrasi kota, di sebuah kubikel berwarna krem pucat di Kantor Kelurahan Megapolitan Sektor 7G, Debora Simanjutak sedang melakukan pemanasan jari. Debora adalah manifestasi efisiensi administrasi. Rambutnya disanggul ketat, kacamatanya bertengger di ujung hidung mancungnya, dan meja kerjanya adalah oase keteraturan di tengah lautan kekacauan dokumen. Kekuatan supernya? Menggandakan dokumen apa saja dengan kecepatan pikiran, presisi absolut, dan kemampuan konversi format yang membuat Adobe Acrobat terlihat seperti mainan anak-anak. Dari Akta Kelahiran ke SPT Tahunan dalam 0,8 detik? Mudah.
+
+Debora muak dengan inefisiensi yang melingkupi hidupnya. Ia melihat audisi ini bukan sebagai ajang pamer kekuatan bombastis, tapi sebagai kesempatan untuk menerapkan keteraturan pada skala yang lebih besar. "Si Pengganda Dokumen," pikirnya. Nama yang logis, fungsional, dan jelas mendeskripsikan kemampuannya. Ia mempersiapkan diri dengan memastikan formulir pendaftarannya (Formulir Pendaftaran Calon Adidaya Lokal, kode FPCAL-001/Rev.4c/Lampiran Biru) telah digandakan menjadi tujuh salinan—masing-masing diverifikasi oleh notaris berbeda, diberi nomor registrasi unik, dan dijilid spiral emas sesuai standar pengarsipan ISO 9001:2015 (sub-seksi Pengarsipan Material Adidaya).
+
+## Balai Kota: Panggung Keanehan
+
+Balai Kota Megapolitan adalah bangunan yang arsiteknya tampaknya terinspirasi oleh mimpi demam setelah makan durian terlalu banyak. Fasadnya megah dengan pilar-pilar gaya Yunani Kuno, tetapi di puncaknya bertengger patung raksasa Walikota sebelumnya, almarhum Bapak Raden Mas Soetjipto Pranoto Diningrat VII, yang seluruhnya terbuat dari tutup botol limun bekas. Interiornya tidak kalah aneh. Lift utamanya terkenal rewel; panel kontrolnya tidak memiliki tombol angka, melainkan not balok lagu "Bengawan Solo", dan hanya mau bergerak jika ada yang menyanyikannya dengan nada yang pas. Karpet di lobi utama memiliki pola rumit yang jika dilihat dari sudut tertentu akan membentuk wajah seekor tapir yang sedang tersenyum masam.
+
+Hari audisi tiba. Antrean calon pahlawan mengular dari pintu masuk utama, melewati air mancur berbentuk teko raksasa yang menyemburkan air teh basi, hingga hampir mencapai warung sate kambing di ujung jalan. Pemandangan itu adalah parade keunikan manusia. Ada seorang pria bertubuh kekar dengan kostum ketat berwarna ungu terong yang mengaku bisa berkomunikasi dengan kecoak, tapi spesifik hanya dengan kecoak jantan bernama Budi ("Kami punya hubungan telepati yang dalam," jelasnya pada petugas keamanan yang tampak mual). Ada seorang wanita paruh baya berjubah berkelap-kelip yang mengklaim bisa meramal masa depan, "Tapi hanya lima detik ke depan, dan seringnya sih meleset," akunya sambil nyaris tersandung tali sepatunya sendiri.
+
+Wayan Kadek Suryaatmaja, mendorong gerobak jamunya yang berderit-derit, merasa semakin kecil di tengah kerumunan eksentrik ini. Aroma jamu kunyit asamnya yang khas bercampur dengan bau parfum murahan, keringat gugup, dan aroma samar kecoak dari pria ungu. Ia mengelap keringat di dahinya dengan ujung lengan bajunya yang sudah agak kusam.
+
+Debora Simanjutak, sebaliknya, berdiri tegak dengan map jilid emasnya di tangan. Ia mengamati kerumunan dengan ekspresi analisis data. Baginya, ini bukan sekadar antrean, tapi sampel populasi dengan tingkat deviasi standar yang mengkhawatirkan. Ia sudah menghitung probabilitas keberhasilan masing-masing kandidat berdasarkan postur tubuh, pilihan kostum, dan frekuensi kedipan mata. Hasilnya tidak menjanjikan.
+
+## Meja Juri yang Lebih Aneh dari Peserta
+
+Di dalam aula utama Balai Kota, di atas panggung rendah yang dilapisi karpet merah agak luntur, meja panjang telah disiapkan. Di belakangnya duduk para juri, sebuah panel yang komposisinya tampak seperti hasil undian acak di pesta kantor yang aneh.
+
+Di tengah, tentu saja, adalah Walikota Pongki Purnawarman. Ia tidak duduk di kursi empuk biasa, melainkan di atas tumpukan bundel peraturan daerah yang belum disahkan. Di depannya bukan mikrofon, tapi stempel karet raksasa dengan bantalan tinta sebesar piring makan. Ia tampak sibuk membandingkan formulir pendaftaran pertama dengan salinan karbon rangkap limanya menggunakan kaca pembesar berbingkai gading imitasi.
+
+Di sebelah kanannya, Profesor Agustomo Bin Slamet, seorang pria dengan rambut putih acak-acakan yang seolah baru saja selamat dari ledakan kecil (kemungkinan besar memang begitu). Kacamata tebalnya melorot di hidung, dan ia terus-menerus mengutak-atik sebuah alat yang mirip pengering rambut yang dimodifikasi dengan antena televisi bekas dan beberapa kabel berwarna-warni. Reputasinya sebagai "ilmuwan gila lokal" lebih banyak dibangun di atas insiden laboratorium yang memerlukan pemadam kebakaran daripada penemuan yang benar-benar mengubah dunia. Antusiasmenya hari ini jelas bukan pada kelayakan superhero, tapi pada potensi "efek samping menarik" dari para kandidat.
+
+Di sebelah kiri Walikota, duduklah Jeng Sri Rejeki, seorang sosialita kota yang kiprahnya lebih dikenal di kolom gosip majalah gaya hidup daripada di bidang pelayanan publik. Ia mengenakan gaun payet gemerlapan yang mungkin lebih cocok untuk pesta malam tahun baru, dan sibuk memoles kuku palsunya yang panjang dan berwarna emas mawar. Fokus utamanya jelas pada estetika: "Apakah kostumnya *Instagrammable*? Apakah dia punya potensi jadi bintang iklan sabun cuci piring?" gumamnya pada asistennya yang berdiri membungkuk di belakang kursi.
+
+## Audisi Dimulai: Efisiensi vs Ekspektasi
+
+Audisi dimulai dengan kandidat nomor urut 001, pria kecoak bernama Budi itu. Demonstrasinya melibatkan percakapan satu arah yang intens dengan seekor kecoak yang ia keluarkan dari kotak korek api. "Budi bilang, lalu lintas hari ini padat merayap, terutama di jalur selokan utama," lapornya dengan serius. Para juri bertukar pandang bingung. Profesor Agustomo bertanya apakah Budi bisa dilatih untuk mengirim pesan rahasia. Jeng Sri bertanya apakah kecoak itu punya akun media sosial. Walikota Pongki menanyakan apakah Budi memiliki Kartu Tanda Penduduk (KTP) yang valid. Pria itu dan Budinya didiskualifikasi karena masalah administrasi kependudukan serangga.
+
+Kemudian, giliran Debora Simanjutak, kandidat nomor 007. Ia melangkah maju dengan percaya diri, map emasnya berkilau di bawah lampu gantung aula yang berbentuk seperti nanas raksasa.
+"Nama: Debora Simanjutak. Nama alias yang diusulkan: Si Pengganda Dokumen," lapornya dengan suara datar namun jelas. "Kekuatan: Penggandaan instan dan manipulasi format dokumen dengan presisi seratus persen."
+Walikota Pongki mengangkat alis. "Dokumen apa saja, Nona Simanjutak?"
+"Apa saja, Bapak Walikota. Dari sertifikat tanah hingga resep rahasia keluarga," jawab Debora. Ia mengambil formulir pendaftaran Wayan yang tergeletak di meja (Wayan baru mengisi nama dan alamat, sisanya masih kosong karena bingung). Dalam sekejap mata, *Zuuussshh!*, seribu lembar salinan formulir itu muncul beterbangan di udara, lalu dengan anggun melipat diri menjadi seribu origami bangau kertas, lalu *Plop!*, berubah kembali menjadi tumpukan rapi formulir Pajak Bumi dan Bangunan (PBB) tahun anggaran sebelumnya.
+Para juri terperangah. Profesor Agustomo bergumam, "Implikasi kuantum yang menarik pada struktur selulosa..."
+Jeng Sri bertanya, "Bisakah Anda menggandakan tas Hermes edisi terbatas?"
+Debora menjawab datar, "Secara teknis bisa, tapi itu akan melanggar hak kekayaan intelektual dan hukum pemalsuan barang mewah."
+Walikota Pongki tampak berpikir keras. "Sangat impresif, Nona Simanjutak. Sangat... prosedural. Pertanyaan krusial: bisakah Anda menggandakan materai tempel Rp 10.000?"
+Debora menghela napas tipis. "Bisa, Bapak Walikota. Tapi itu ilegal menurut Undang-Undang Bea Meterai Nomor 10 Tahun 2020."
+Walikota tampak sedikit kecewa. "Ah, sayang sekali. Potensinya besar untuk efisiensi anggaran... Baiklah, status Anda... kami 'tunda pertimbangkan'. Silakan tunggu di ruang tunggu sektor 3C, jangan lupa mengisi formulir evaluasi pasca-audisi." Debora mengangguk patuh, menggandakan formulir evaluasi untuk dirinya sendiri (lengkap dengan kolom tambahan untuk saran perbaikan prosedur audisi), lalu melangkah mundur dengan tertib.
+
+## Kunyit Man Beraksi (atau Bereaksi)
+
+Akhirnya, giliran Wayan Kadek Suryaatmaja. Dengan lutut sedikit gemetar, ia mendorong gerobak jamunya ke tengah panggung. Aroma kunyit asam yang kini terasa lebih tajam (berkat Lada Hitam Merapi) memenuhi udara.
+"Nama... Wayan Kadek Suryaatmaja," ia memulai, suaranya sedikit bergetar. "Nama... nama pahlawan... Kunyit Man!"
+Jeng Sri mendengus pelan. "Kuning? Agak pucat untuk superhero, ya?"
+Wayan menelan ludah. "Kekuatan saya berasal dari... jamu pusaka keluarga. Satu tegukan, dan... *boom*! Kekuatan super!" Ia mengangkat botol jamu berwarna emas pekat itu tinggi-tinggi.
+Mata Profesor Agustomo berbinar di balik kacamata tebalnya. "Menarik! Sangat menarik! Komposisi kimianya apa? Sudah melalui uji klinis fase tiga? Bagaimana dengan potensi efek samping mutagenik?" Ia mengeluarkan alat mirip pengering rambutnya dan mengarahkannya ke botol jamu. Alat itu mengeluarkan bunyi *bip-bip* aneh.
+"Eh... ini resep rahasia, Profesor," jawab Wayan gugup. "Tapi dijamin alami! Efek samping paling... mungkin sedikit mulas kalau perut kosong."
+"Saya mau coba!" seru Profesor Agustomo, mengabaikan protokol. Ia menyambar botol kecil sampel yang disodorkan Wayan dan menenggaknya sedikit. "Hmm... rasa familiar... tapi ada... *tendangan* tak terduga di akhir. Seperti... ledakan supernova kecil di ujung lidah."
+Jeng Sri melambaikan tangannya. "Tidak, terima kasih. Nanti lipstik saya luntur."
+Walikota Pongki mengetuk-ngetuk meja dengan stempel karetnya. "Tuan Kunyit Man, sebelum demonstrasi, mohon isi dulu Formulir Pernyataan Pelepasan Tanggung Jawab Pemerintah Kota Megapolitan Terhadap Efek Samping Tak Terduga dari Ramuan Adidaya Eksperimental, kode formulir Z-14b, rangkap tiga, bermaterai cukup."
+Wayan, dengan tangan gemetar, mencoba mengisi formulir yang disodorkan. Sementara itu, Profesor Agustomo mulai berkeringat dan matanya sedikit berair. "Sensasi... pedas... yang... *HATCHII!*... unik!" bersinnya keras, membuat rambutnya semakin acak-acakan.
+
+"Baiklah," kata Wayan setelah selesai mengisi formulir (dengan beberapa coretan). "Saatnya demonstrasi!" Ia menarik napas dalam-dalam, mengangkat botol besar jamu spesialnya, dan menenggak isinya dalam sekali tegukan besar. Dunia terasa berputar sejenak. Ada rasa hangat familiar dari kunyit dan asam, diikuti gelombang panas membakar dari Lada Hitam Merapi yang menyebar dari tenggorokannya ke seluruh tubuhnya. Ia menunggu sensasi kekuatan dahsyat mengalirinya. Ia menunggu otot-ototnya membesar atau kemampuannya untuk terbang muncul.
+
+Yang terjadi selanjutnya bukanlah ledakan kekuatan, melainkan sensasi geli luar biasa di hidungnya. Geli yang tak tertahankan.
+"*Haaaa... haaaa... HATCHUUUUUUUUUUUU!*"
+Bersin Wayan menggema di seluruh aula. Tapi bukan hanya udara yang keluar. Semburan halus bubuk kunyit berwarna emas pekat menyemprot dari hidungnya seperti meriam konfeti. Bubuk itu melayang di udara, berkilauan di bawah cahaya lampu nanas, lalu perlahan turun menyelimuti meja juri.
+"Uhuk! Uhuk!" Walikota Pongki terbatuk, matanya perih.
+"Astaga! Gaun saya!" pekik Jeng Sri, mencoba melindungi payetnya dari serbuk kuning.
+Profesor Agustomo, bukannya terganggu, malah tampak girang. "*HATCHII!* Luar biasa! Reaksi aerosol yang tak terduga! *HATCHII!* Mungkin ada potensi sebagai sistem pertahanan non-letal! *HATCHII!*"
+Wayan panik. "Maaf! Saya tidak tahu..." *HATCHUUUU!* Lagi. Kali ini lebih dahsyat. Awan kuning semakin tebal. Penonton di barisan depan mulai ikut bersin.
+"*Hatchii!* Ini... *hatchii!* ...tidak higienis!" seru Debora dari pinggir panggung, secara refleks mulai menggandakan formulir keluhan standar (Formulir Keluhan Pelanggaran Prosedur Kebersihan Acara Publik, FKPPKAP-088).
+Kekacauan pun terjadi. Aula dipenuhi suara bersin beruntun, batuk, dan pekikan kaget. Semua orang menggosok mata mereka yang perih. Bubuk kunyit menempel di mana-mana, mengubah aula megah itu menjadi pemandangan pasca-ledakan pabrik bumbu kari.
+
+## Perspektif Ganda dan Saksi Meragukan
+
+Dari sudut pandang Debora Simanjutak, situasi ini adalah puncak dari ketidakprofesionalan. Wayan jelas gagal total. Prosedur keselamatan dilanggar. Potensi tuntutan hukum melambung tinggi. Kekuatan penggandaan dokumennya secara otomatis mulai memproduksi formulir klaim asuransi, formulir laporan insiden, dan memo internal tentang perlunya penyaring udara standar industri di semua fasilitas kota. Ini bencana birokrasi yang menunggu untuk ditulis.
+
+Dari sudut pandang Profesor Agustomo, ini adalah momen Eureka! Bersin aerosol berbasis kunyit-lada! Sungguh penemuan! Ia dengan sigap mengeluarkan tabung reaksi dari saku jas labnya yang penuh noda dan mencoba mengumpulkan sampel bubuk kuning yang melayang di udara. "Perlu dianalisis spektrum partikelnya! Mungkin bisa dipatenkan! *HATCHII!* Sebagai bumbu masak instan atau... gas air mata organik!"
+
+Dari sudut pandang Wayan, ini adalah mimpi buruk sekaligus... sedikit membanggakan? Jamunya memang *bereaksi*, sangat bereaksi, meski dengan cara yang sama sekali salah. Rasa malu bercampur dengan sensasi geli tak tertahankan di hidungnya. *HATCHUUUU! HATCHUUUU!* Ia tak bisa berhenti.
+
+Di tengah hiruk-pikuk bersin massal ini, sesuatu yang lebih aneh terjadi. Patung tutup botol Walikota Soetjipto Pranoto Diningrat VII yang menjulang di salah satu sudut aula mulai bergetar hebat. Bukan getaran biasa, tapi getaran resonansi yang intens. Rupanya, frekuensi sonik unik yang dihasilkan oleh kombinasi bersin Wayan yang diperkuat oleh Lada Hitam Merapi (yang efek sampingnya ternyata termasuk modulasi pita suara saat bersin) secara tak sengaja cocok dengan frekuensi kunci mekanisme tersembunyi di dalam patung itu. Dengan bunyi *krekkk... klang!* yang keras, bagian dada patung itu terbuka, memperlihatkan sebuah panel kontrol sederhana dengan satu tombol merah besar yang mencolok. Di bawah tombol itu terukir tulisan kapital: "JANGAN DITEKAN KECUALI DARURAT KECAP BANGO".
+
+Semua mata (yang tidak terlalu perih untuk melihat) tertuju pada tombol aneh itu. Keheningan sesaat menggantikan badai bersin, hanya diselingi isak tangis Jeng Sri dan bunyi *bip-bip* antusias dari alat Profesor Agustomo.
+
+Tiba-tiba, sebuah suara serak memecah keheningan. "Saya tahu tombol apa itu!"
+Semua orang menoleh ke sumber suara: Pak Bejo, petugas kebersihan paruh baya yang dari tadi menyapu (atau lebih tepatnya, memindahkan debu dari satu tempat ke tempat lain) di sudut ruangan. Wajahnya berkerut serius, sapu ijuknya dipegang seperti tombak. "Tombol itu... untuk memanggil Pahlawan Legendaris Kota Megapolitan yang telah lama hilang! Kapten Singkong Rebus!"
+
+Keheningan kembali menyelimuti aula, kali ini diwarnai keraguan kolektif. Pak Bejo dikenal di seluruh Balai Kota karena dua hal: kebersihannya yang biasa-biasa saja, dan kecenderungannya untuk berhalusinasi tentang pahlawan super bertema makanan setelah menyantap nasi bungkus rendang porsi dobel untuk makan siang. Ditambah lagi, beberapa saat sebelumnya, ia terlihat diam-diam mencicipi sedikit jamu Wayan yang tumpah di lantai. Apakah ini momen kejernihan langka, atau sekadar efek kombinasi rendang-kunyit-lada hitam? Tidak ada yang tahu pasti.
+
+## Klimaks Soto Lamongan
+
+Walikota Pongki Purnawarman, yang wajahnya kini berwarna kuning kunyit dan matanya merah, melihat tombol itu bukan sebagai misteri, tapi sebagai... potensi solusi prosedural. Kekacauan? Ada tombol darurat. Logis.
+"Tombol Darurat Kecap Bango?" gumamnya. "Apakah... apakah ada formulir otorisasi penekanan tombol darurat ini? Mungkin Formulir TKB-01, pasal 3 ayat 2b?"
+Sebelum ada yang sempat menjawab, Debora Simanjutak, yang naluri birokratisnya kini bekerja di tingkat kuantum, secara refleks mengangkat tangannya. *Zuuussshh!* Selembar formulir TKB-01 (yang jelas tidak pernah ada sebelumnya) muncul begitu saja dari udara tipis, lengkap dengan kop surat Pemkot, kolom tanda tangan, dan ruang untuk tiga materai.
+"Ini dia, Bapak Walikota," kata Debora datar, menyerahkan formulir imajiner yang kini nyata itu.
+Walikota Pongki dengan sigap mengambil stempel karet raksasanya, membubuhkannya tiga kali di tempat yang ditentukan (meskipun tidak ada materai), lalu menandatanganinya dengan goresan gemetar. "Baiklah! Atas nama ketertiban umum dan prosedur darurat yang berlaku!"
+Dengan tekad bulat seorang birokrat yang menghadapi situasi di luar manual, Walikota Pongki Purnawarman maju ke arah patung tutup botol dan menekan tombol merah besar bertuliskan "JANGAN DITEKAN KECUALI DARURAT KECAP BANGO".
+
+Tidak ada Kapten Singkong Rebus yang gagah berani muncul dari balik awan kunyit. Tidak ada dentuman heroik atau cahaya menyilaukan. Sebaliknya, terdengar bunyi *kluk-kluk-kluk* aneh dari langit-langit aula, diikuti suara *WUUUUSSSHHHHH!* yang familiar bagi siapa saja yang pernah mengalami latihan evakuasi kebakaran.
+Sistem penyiram otomatis Balai Kota aktif.
+Namun, yang menyembur keluar dari ratusan *sprinkler* di langit-langit bukanlah air. Melainkan... kuah soto Lamongan. Encer, hangat, dengan aroma gurih kaldu ayam, serai, lengkuas, dan tentu saja, kunyit.
+
+Dalam hitungan detik, seluruh aula, beserta para juri, kandidat yang tersisa, penonton, dan petugas kebersihan yang berhalusinasi, basah kuyup oleh hujan soto Lamongan. Aroma kunyit dari bersin Wayan kini bercampur sempurna dengan aroma soto, menciptakan parfum ruangan yang... unik dan agak membingungkan selera.
+
+## Pasca-Bencana Kuliner
+
+Profesor Agustomo, meskipun basah kuyup dan kini beraroma seperti warung soto berjalan, tampak lebih antusias dari sebelumnya. Ia menadahkan tabung reaksinya ke aliran kuah soto. "Fascinating! Kombinasi aerosol kunyit-lada dengan suspensi lipid kaldu ayam! Potensi sinergis yang belum pernah terpikirkan!"
+Jeng Sri meratap histeris. "Soto?! Di gaun payet impor saya?! Ini bencana fashion!"
+Debora Simanjutak, dengan efisiensi yang nyaris tanpa emosi, sudah mulai menggandakan formulir klaim asuransi kerusakan properti akibat cairan tak terduga dari sistem pemadam kebakaran (Formulir KAKPCTTSPK-99Z) untuk semua orang yang hadir.
+Wayan Kadek Suryaatmaja berdiri terpaku di tengah hujan soto, masih sesekali bersin kecil (*hatchi-kuning-gurih*). Karir superhero-nya mungkin baru saja dimulai dan berakhir dalam satu semburan bersin dan satu guyuran soto. Tapi ia menyadari sesuatu: jamunya mungkin tidak memberinya kekuatan super, tapi jelas bisa memicu sistem keamanan paling aneh di kota. Mungkin ada potensi di sana? Sebagai konsultan keamanan kuliner?
+Pak Bejo si petugas kebersihan hanya bisa nyengir lebar, kuah soto menetes dari ujung hidungnya. "Tuh, kan! Saya bilang juga apa! Pasti ada hubungannya sama makanan! Soto Lamongan! Hampir benar kan sama Singkong Rebus?" Kesaksiannya tetap saja meragukan, tapi entah bagaimana, dalam konteks absurditas hari itu, pernyataannya terasa paling masuk akal.
+Walikota Pongki Purnawarman, setelah berhasil mengeringkan kacamatanya dengan sapu tangan berlogo Pemkot, mulai mendiktekan memo dinas kepada Debora (yang secara otomatis sudah menyiapkan drafnya). "Memo Mendesak Nomor MM/SOTO/XII/2024. Perihal: Perlunya Standarisasi Cairan Alternatif dalam Sistem Penyiram Otomatis Gedung Pemerintahan. Lampiran: Daftar rekomendasi cairan (kaldu sapi, es teh manis, wedang jahe - perlu kajian lebih lanjut)."
+
+Audisi Akbar Pencarian Bakat Adidaya Lokal Kota Megapolitan ditunda tanpa batas waktu, menunggu hasil investigasi komite khusus tentang insiden "Soto-Geddon". Wayan dan Debora pulang, basah kuyup, beraroma aneh, dan membawa pulang pengalaman yang akan sulit dijelaskan di formulir laporan mana pun. Wayan mungkin tidak akan pernah menjadi Kunyit Man, tapi ia kini punya ide bisnis baru: Jamu Pemicu Sistem Keamanan Berbasis Kuliner. Debora, di sisi lain, menyadari bahwa di kota segila Megapolitan, kemampuan menggandakan formulir di tengah hujan soto mungkin adalah kekuatan super yang paling dibutuhkan. Kota itu mungkin tidak mendapatkan pahlawan yang mereka inginkan, tapi mereka jelas mendapatkan pahlawan (atau setidaknya, biang keladi) yang sesuai dengan tingkat keabsurdannya.
+
+---
+**Illustration:** "In a chaotic, grand city hall auditorium filled with sneezing people covered in yellow turmeric powder, an automatic sprinkler system is spraying yellow Soto Lamongan soup everywhere. In the center, a skinny man in traditional Indonesian attire (Wayan 'Kunyit Man') is sneezing uncontrollably, emitting clouds of turmeric powder. Nearby, an eccentric scientist (Professor Agustomo) gleefully collects soup samples in a test tube, a glamorous socialite (Jeng Sri) cries over her ruined sequin dress, a stern-faced bureaucrat (Debora) is magically mass-producing complaint forms out of thin air, and a bewildered mayor (Walikota Pongki) looks on in bureaucratic shock next to a large statue made of bottle caps which has a secret panel open revealing a big red button. A janitor (Pak Bejo) grins widely amidst the soupy chaos. Absurd, comedic, detailed scene."

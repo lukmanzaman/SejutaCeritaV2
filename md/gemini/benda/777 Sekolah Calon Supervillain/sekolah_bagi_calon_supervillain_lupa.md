@@ -1,0 +1,71 @@
+# Akademi Amnesia Aneh Anak Jahat
+
+Institut Kejahatan Terapan Ignasius Grimaldi, atau IKTIG bagi mereka yang cukup beruntung (atau sial) untuk mengingat akronimnya lebih dari lima menit, bukanlah sekolah biasa. Tersembunyi di balik fasad pabrik pengolahan acar bawang bombay yang sudah bangkrut (sebuah kamuflase yang ironisnya sering dilupakan oleh staf pengiriman pizza), IKTIG adalah tempat para calon penjahat super mengasah keterampilan mereka. Bukan sekadar meledakkan gedung atau merampok bank—itu untuk amatir. Di IKTIG, kurikulumnya jauh lebih… spesifik. Ada Departemen Monolog Mengancam yang Bertele-tele, Divisi Desain Jubah Tidak Praktis tapi Dramatis, dan tentu saja, yang paling bergengsi dan membingungkan: Departemen Pelupaan Strategis.
+
+Saya? Oh, Anda tidak perlu tahu siapa saya. Anggap saja saya… pengamat. Atau mungkin saya salah satu debu di sudut ruang kelas yang kebetulan bisa mencatat. Atau mungkin saya Profesor Agoni Anamnesis sendiri, kepala departemen yang brilian tapi sering lupa di mana meletakkan kunci kantor, atau bahkan kantornya itu sendiri. Jujur saja, saya agak lupa detailnya pagi ini. Yang penting, cerita ini tentang Departemen Pelupaan, tempat seni kehilangan ingatan diajarkan dengan dedikasi yang… yah, kadang-kadang terlupakan juga.
+
+## Kurikulum Kekosongan Kognitif
+
+Di Departemen Pelupaan Strategis, tujuannya jelas: melatih para penjahat masa depan untuk memanfaatkan senjata paling halus namun paling merusak: amnesia. Bukan sekadar membuat musuh lupa siapa mereka, tapi juga melatih diri sendiri untuk melupakan hal-hal sepele seperti moralitas, rasa bersalah, atau di mana Anda memarkir kendaraan pelarian Anda setelah perampokan besar.
+
+Kurikulumnya sungguh inovatif. Semester pertama dimulai dengan mata kuliah dasar: "Pengantar Lupa Nama Sendiri Saat Diinterogasi." Ini dianggap sebagai fondasi penting. Bagaimana Anda bisa membocorkan rencana jahat jika Anda bahkan tidak ingat siapa Anda, apalagi rencananya? Tingkat kesulitannya bervariasi; beberapa siswa secara alami berbakat dalam hal ini, sering kali lupa datang ke kelas sama sekali.
+
+Dilanjutkan dengan "Teknik Penghapusan Memori Saksi Kunci Tingkat Menengah." Ini melibatkan penggunaan alat-alat canggih seperti Neuro-Nebulizer 3000 (yang bentuknya mencurigakan mirip pengering rambut dimodifikasi dengan kabel jumper) dan metode psikologis halus seperti mengulang-ulang lagu iklan deterjen yang paling menyebalkan sampai otak target menyerah dan melupakan segalanya kecuali cara mencuci noda membandel. Ada juga kelas praktik mingguan "Simulasi Melupakan Janji Kampanye Politik," yang selalu penuh sesak dan dianggap paling relevan dengan dunia nyata.
+
+Profesor Agoni Anamnesis, jika memang sayalah dia (saya perlu memeriksa jadwal mengajar saya, kalau saya ingat di mana menaruhnya), adalah seorang jenius di bidangnya. Rambutnya putih acak-acakan seperti awan kumulonimbus yang baru saja bertengkar dengan pengering pakaian, dan kacamatanya sering bertengger di dahinya sementara dia panik mencarinya di seluruh ruangan. “Ingat, anak-anak,” dia sering memulai kuliahnya, sebelum berhenti sejenak, mengerutkan kening. “Ingat… ingat apa, ya? Ah, tidak penting! Yang penting adalah melupakan apa yang tidak penting! Atau mungkin yang penting? Sial, saya lupa catatannya.”
+
+Para siswa adalah kumpulan individu yang sama eksentriknya. Ada Lupa Lumintu, seorang gadis yang mampu melupakan percakapan saat percakapan itu masih berlangsung. Ada Ingatan Sirna, seorang pemuda jangkung yang selalu membawa buku catatan tebal berisi semua yang perlu diingatnya, tapi sayangnya dia sering lupa membawa buku catatannya, atau lupa cara membaca tulisannya sendiri. Dan tentu saja, ada Blanko Von Hapus, keturunan bangsawan Eropa Timur yang keluarganya memiliki sejarah panjang dalam melupakan utang dan perjanjian internasional. Mereka semua bersaing untuk mendapatkan nilai tertinggi dalam ujian "Amnesia Spontan Terstruktur," di mana tujuannya adalah melupakan materi ujian tepat saat ujian dimulai.
+
+## Insiden-Insiden Ingatan Yang Tersesat
+
+Namun, belakangan ini, sesuatu yang aneh sedang terjadi di IKTIG, bahkan menurut standar IKTIG yang sudah sangat aneh. Tingkat kelupaan tampaknya meningkat secara eksponensial, melampaui sekadar latihan akademis. Ini bukan lagi pelupaan strategis; ini kekacauan kognitif.
+
+Dimulai dengan hal-hal kecil. Kantin mulai menyajikan "Menu Misteri Harian" karena koki lupa resep apa yang seharusnya mereka masak, atau bahkan lupa kalau mereka adalah koki. Lalu, ruang kelas mulai berpindah tempat secara acak. Papan pengumuman digital yang seharusnya menampilkan jadwal tiba-tiba hanya menampilkan gambar anak kucing bermain benang wol selama tiga hari berturut-turut, dan tidak ada staf IT yang ingat kata sandi untuk memperbaikinya.
+
+Salah satu insiden paling membingungkan terjadi pada Remi Oblivio, seorang siswa yang—ironisnya—memiliki ingatan yang cukup baik untuk standar Departemen Pelupaan. Dia sedang mengerjakan proyek ambisiusnya: "Alat Hipnosis Massal Portabel untuk Membuat Seluruh Kota Lupa Hari Senin." Dia yakin dia hampir berhasil, menyimpan prototipe berharganya di loker nomor 314. Keesokan harinya, loker 314 lenyap. Bukan isinya, tapi lokernya sendiri. Dinding koridor itu mulus seolah tidak pernah ada loker di sana. Yang lebih aneh, tidak ada seorang pun, termasuk petugas pemeliharaan yang seharusnya tahu setiap sudut dan baut sekolah, yang ingat pernah ada loker di tempat itu. Remi bersumpah loker itu ada, tetapi buku catatannya sendiri (yang biasanya dia gunakan untuk mencatat hal-hal penting agar tidak lupa) hanya berisi gambar doodle seekor walrus mengenakan topi bowler. Dia tidak ingat menggambar itu.
+
+"Ini tidak normal, Profesor," kata Remi kepada Profesor Agoni, menemukannya sedang mencoba membuka pintu ruang dosen dengan kartu perpustakaan. Atau mungkin itu saya yang diajak bicara? Saya agak lupa siapa yang ada di sana.
+"Normal itu konsep yang relatif, anak muda," jawab Profesor Agoni, atau mungkin saya, sambil menggaruk-garuk kepalanya. "Mungkin lokermu memutuskan untuk mengambil cuti. Loker juga butuh liburan, tahu."
+"Tapi semua catatan penelitian saya ada di sana!" seru Remi. "Tentang… tentang sesuatu yang sangat penting!"
+"Penting itu juga relatif," sang Profesor/Saya bergumam. "Apakah sepenting melupakan di mana Anda meletakkan kacamata Anda padahal ada di atas kepala Anda? Saya rasa tidak."
+
+Kemudian, kelupaan itu mulai mempengaruhi staf pengajar dengan cara yang lebih mengganggu. Profesor Grimfang dari Departemen Interogasi Brutal (tapi Sopan) tiba-tiba lupa cara menjadi brutal dan mulai menawarkan teh dan biskuit kepada boneka latihannya. Dr. Malvolia dari Divisi Racun dan Ramuan Tidak Sehat lupa perbedaan antara arsenik dan pemanis buatan, menyebabkan insiden kecil di laboratorium yang membuat tiga tikus percobaan menjadi sangat hiperaktif dan mulai menuntut hak serikat pekerja.
+
+Saya sendiri—jika memang saya adalah narator ini—mulai menemukan catatan-catatan aneh di saku jubah saya. Tulisan tangan saya, tapi saya tidak ingat menulisnya. Satu catatan berbunyi: *“Jangan percaya pada burung hantu mekanik di perpustakaan. Dia tahu terlalu banyak.”* Saya bahkan tidak tahu kami punya burung hantu mekanik di perpustakaan. Atau perpustakaan, dalam hal ini. Saya harus memeriksanya nanti, jika saya ingat.
+
+## Bisikan Sang Dalang dan Ujian Akhir Yang Terlupakan
+
+Kecurigaan mulai tumbuh di antara mereka yang masih memiliki cukup kapasitas memori untuk curiga. Teori konspirasi beredar di koridor-koridor (yang letaknya semakin sulit diprediksi). Beberapa menyalahkan gas bocor dari Departemen Senjata Kimia (yang stafnya lupa di mana mereka menyimpan antidot). Yang lain menunjuk jari pada eksperimen Dr. Erebos Memori, Kepala Sekolah IKTIG yang misterius dan jarang terlihat, yang kabarnya tinggal di menara jam sekolah dan hanya berkomunikasi melalui catatan samar yang diikatkan pada kaki kelelawar albino.
+
+Remi Oblivio, didorong oleh rasa frustrasi karena kehilangan prototipe (dan mungkin sedikit oleh rasa ingin tahu yang belum terlupakan), memutuskan untuk menyelidiki. Usahanya, bagaimanapun, terus-menerus terhambat. Setiap kali dia menemukan petunjuk—sebuah diagram aneh di buku teks yang terlupakan, kesaksian gagap dari petugas kebersihan tentang "suara-suara di ventilasi"—dia akan segera melupakan apa petunjuk itu, atau di mana dia menemukannya, atau mengapa dia mencarinya sejak awal. Rasanya seperti mencoba merakit puzzle jigsaw di tengah angin topan sambil mengenakan sarung tangan oven.
+
+Suatu sore, saat mencoba mencari tahu mengapa pintu menuju gimnasium sekarang mengarah ke lemari sapu (yang di dalamnya ada Pak Sapu Bersih, petugas kebersihan sekolah, yang sedang tidur siang dan tampaknya lupa bahwa itu bukan kamarnya), Remi menemukan sesuatu yang menarik. Di balik poster motivasi yang sudah pudar bertuliskan "Kejahatan Tidak Membayar... Kecuali Jika Anda Melakukannya dengan Benar dan Melupakan Buktinya," ada panel kontrol kecil yang tersembunyi. Panel itu memiliki satu tombol merah besar dengan label yang ditulis tangan: "JANGAN DITEKAN (ATAU MUNGKIN TEKAN SAJA, SAYA LUPA)."
+
+Tentu saja, Remi menekannya. Siapa yang tidak?
+
+Untuk sesaat, tidak terjadi apa-apa. Kemudian, sistem pengeras suara sekolah berderak hidup. Suara yang datar dan tanpa emosi, seperti robot yang bosan, menggema di seluruh gedung: "Pengingat Ujian Akhir Semester Pelupaan Total. Subjek Ujian: Melupakan eksistensi ujian ini. Lokasi: Di mana-mana dan di mana-mana. Waktu: Sudah dimulai minggu lalu. Harap segera melupakan pengumuman ini. Terima kasih."
+
+Keheningan menyelimuti IKTIG. Kemudian, kekacauan perlahan tapi pasti meletus. Para siswa saling memandang dengan bingung. "Ujian apa?" tanya Lupa Lumintu. "Minggu lalu? Tapi saya pikir hari ini hari Selasa?" sahut Ingatan Sirna, sambil panik membolak-balik buku catatannya yang kosong. Blanko Von Hapus hanya mengangkat bahu. "Ah, ujian. Konsep borjuis yang merepotkan. Saya lebih suka melupakannya secara sukarela."
+
+Profesor Agoni (atau saya?) berlari keluar dari kantornya (yang akhirnya dia temukan), melambai-lambaikan selembar kertas. "Saya menemukannya! Catatan tentang ujian! Tertulis… tertulis… hmm, sepertinya ini daftar belanjaan. Telur, susu, pelupa pikiran universal… tunggu, apa?"
+
+Situasi menjadi semakin absurd. Siswa mulai secara acak melupakan hukum fisika dasar, mencoba berjalan menembus tembok atau menuangkan teh ke langit-langit. Dosen dari Departemen Penyamaran lupa wujud asli mereka dan terjebak sebagai pot tanaman atau lampu meja. Di tengah hiruk-pikuk itu, Remi melihat Pak Sapu Bersih, si petugas kebersihan, berdiri tenang di sudut koridor, menyenandungkan nada riang sambil memoles gagang pintu yang tidak ada. Di tangannya, dia memegang sebuah remot kontrol kecil yang tampak mencurigakan mirip dengan panel yang baru saja ditekan Remi. Ada senyum tipis di wajahnya, senyum seseorang yang tahu persis apa yang sedang terjadi, dan mungkin dialah yang membuatnya terjadi.
+
+Atau mungkin saya hanya membayangkannya. Ingatan saya agak kabur akhir-akhir ini. Mungkin Pak Sapu Bersih hanya petugas kebersihan biasa yang kebetulan suka menyenandungkan nada saat dunia di sekitarnya runtuh menjadi kekacauan amnesia. Siapa yang tahu? Saya tentu tidak.
+
+## Epilog Yang Mungkin Tidak Pernah Terjadi
+
+Bagaimana semua ini berakhir? Nah, di situlah segalanya menjadi sedikit… buram. Ada beberapa versi cerita yang beredar, tergantung siapa yang Anda tanya dan seberapa banyak yang mereka ingat (yang biasanya tidak banyak).
+
+Satu versi mengatakan bahwa Remi Oblivio berhasil menghadapi Pak Sapu Bersih, yang ternyata adalah Dr. Erebos Memori yang menyamar (atau mungkin hanya petugas kebersihan yang sangat ambisius yang menemukan remot pengendali pikiran di tempat sampah daur ulang). Terjadi pertarungan epik menggunakan alat pelupa dan kain pel, yang berakhir dengan keduanya secara tidak sengaja menghapus ingatan satu sama lain dan seluruh kejadian itu.
+
+Versi lain mengklaim bahwa tombol yang ditekan Remi sebenarnya mengaktifkan protokol darurat sekolah: "Reset Kognitif Total," yang dirancang untuk menghapus semua ingatan beberapa minggu terakhir jika terjadi… yah, jika terjadi sesuatu yang semua orang sudah lupa. Sekolah kembali normal keesokan harinya, meskipun "normal" di IKTIG berarti semua orang masih sangat pelupa, hanya saja tidak secara katastropik. Loker nomor 314 muncul kembali, tetapi isinya sekarang adalah koleksi perangko antik bertema keju.
+
+Versi ketiga, yang paling saya sukai (meskipun saya tidak yakin mengapa saya menyukainya, saya lupa alasannya), adalah bahwa tidak ada yang benar-benar terjadi. Bahwa kekacauan, ujian yang terlupakan, dalang misterius, semuanya hanyalah bagian dari simulasi pelatihan lanjutan yang sangat rumit yang dirancang oleh Profesor Agoni (atau saya?). Tujuannya? Untuk membuktikan bahwa puncak kejahatan super bukanlah menguasai dunia, tetapi melupakan seluruh gagasan konyol itu dan pergi minum teh.
+
+Pada akhirnya, siapa yang peduli? Di Departemen Pelupaan Strategis IKTIG, melupakan adalah tujuan, bukan masalah. Mungkin seluruh cerita ini tidak pernah terjadi. Mungkin saya hanya mengarangnya barusan. Mungkin Anda akan melupakannya lima menit dari sekarang. Dan mungkin, hanya mungkin, itulah poin utamanya.
+
+Sekarang, permisi, saya harus mencari kacamata saya. Saya yakin saya meninggalkannya di suatu tempat… atau mungkin saya tidak pernah memakainya? Sial.
+
+---
+**Illustration:** "An absurdly chaotic classroom scene inside a gothic-looking supervillain school. Students in impractical capes are looking confused, one student is trying to walk through a solid wall, another pouring tea onto the ceiling. The professor, an eccentric old man with wild white hair and glasses perched on his forehead while he searches his pockets frantically, looks bewildered at a piece of paper that is actually a grocery list. In the background, unnoticed, a janitor with a faint, knowing smile sweeps the floor near a bizarrely missing section of lockers on the wall. The overall atmosphere is one of comedic pandemonium and forgetfulness. Style: Whimsical, slightly dark cartoon."

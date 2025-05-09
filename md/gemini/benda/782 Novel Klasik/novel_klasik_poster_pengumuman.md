@@ -1,0 +1,79 @@
+# Dekrit Kertas Krem dan Tinta Tiga Warna
+
+Di Kelurahan Mekar Jaya Sebagian, sebuah entitas administratif yang eksistensinya lebih sering dipertanyakan daripada dipahami, hari Selasa dimulai dengan kehebohan yang tidak biasa. Kehebohan ini tidak melibatkan invasi alien bersarung, diskon besar-besaran pada panci anti-lengket, atau bahkan penemuan spesies baru bekicot yang bisa meramal cuaca (meskipun insiden terakhir ini pernah terjadi tahun lalu, menyebabkan kepanikan singkat di pasar ramalan meteorologi lokal). Kehebohan kali ini berpusat pada selembar kertas berwarna krem kusam yang tertempel—dengan presisi geometris yang mencurigakan—tepat di tengah papan pengumuman utama balai desa.
+
+Papan pengumuman itu sendiri adalah artefak lokal yang menarik. Terbuat dari kayu jati yang tampaknya telah menyaksikan lebih banyak sejarah kelurahan daripada lurah mana pun, permukaannya dipenuhi lubang bekas paku payung, noda kopi misterius, dan grafiti samar yang diduga dibuat oleh generasi remaja pemberontak yang kini mungkin sudah menjadi akuntan paruh baya yang bosan. Namun, poster baru ini berbeda. Dicetak di atas kertas krem kualitas rendah yang ironisnya terasa sangat *resmi*, isinya adalah proklamasi yang akan mengubah rutinitas mingguan warga Mekar Jaya Sebagian secara fundamental, setidaknya sampai minggu depan ketika peraturan baru yang sama membingungkannya mungkin akan muncul.
+
+Teksnya, ditulis dengan font 'Times New Roman' yang seolah dipilih untuk memaksimalkan kebosanan visual, mengumumkan "Pembacaan Wajib Kolektif Karya Sastra Agung Lokal: 'Balada Sendok Garpu Mengambang di Lautan Bubur Kacang Hijau'". Pengumuman itu sarat dengan jargon birokrasi yang berbelit-belit, pasal-pasal yang saling bertentangan, dan catatan kaki yang merujuk pada peraturan daerah yang bahkan sekretaris kelurahan paling senior pun tidak yakin pernah ada. Yang paling mencolok adalah persyaratan tinta: instruksi spesifik mengharuskan judul ditulis dengan tinta biru langit, isi utama dengan tinta hitam pekat, dan semua catatan kaki—termasuk catatan kaki untuk catatan kaki—dengan tinta hijau lumut. Kegagalan mematuhi palet warna ini, menurut klausa 7b ayat 3(i), akan mengakibatkan denda administratif berupa keharusan menyanyikan lagu mars kelurahan sambil berdiri dengan satu kaki di atas tumpukan formulir yang belum diproses.
+
+Narator ini, harus diakui, memiliki sedikit prasangka terhadap birokrasi kelurahan. Mungkin karena pengalaman pribadi yang melibatkan formulir aplikasi izin membangun kandang hamster yang entah bagaimana membutuhkan tiga belas tanda tangan berbeda dan sampel DNA hamster yang bersangkutan. Atau mungkin karena memang sistemnya dirancang oleh komite yang tampaknya berkomunikasi secara eksklusif melalui memo internal yang ditulis dalam sandi Morse yang salah.
+
+## Pramono dan Seni Menatap Pengumuman
+
+Figur sentral dalam drama birokrasi ini adalah Pramono Glepung. Namanya, yang secara harfiah bisa diterjemahkan sebagai "Pramono Tepung", terasa sangat cocok untuk seorang pria yang tampaknya memiliki konsistensi emosional dan antusiasme seperti sekarung terigu yang dibiarkan terlalu lama di gudang lembap. Namun, di balik penampilannya yang biasa-biasa saja—kemeja batik lengan pendek yang sedikit pudar, celana bahan warna khaki, dan kacamata berbingkai tebal yang selalu melorot—tersembunyi semangat seorang birokrat sejati. Baginya, peraturan bukanlah sekadar pedoman; itu adalah puisi, simfoni, cetak biru alam semesta yang teratur.
+
+Tugas Pramono hari itu: memastikan setiap warga yang melintas *benar-benar* melihat dan memahami—atau setidaknya, berpura-pura memahami—isi pengumuman tersebut. Ini bukan sekadar melirik sambil lalu. O, tidak. Berdasarkan memo internal 451/PKP/II/SelasaPagi yang diterimanya (ditulis tangan di belakang struk belanja warung), ada prosedur standar: warga harus berdiri pada jarak minimum 1,2 meter dari papan, mempertahankan sudut pandang 45 derajat terhadap bidang vertikal poster, dan menatap tanpa berkedip selama minimal 7,3 detik. Pramono, bersenjatakan meteran gulung, busur derajat sekolah yang dipinjam dari keponakannya, dan stopwatch digital yang hadiah dari lomba makan kerupuk tahun lalu, berpatroli di depan papan pengumuman dengan keseriusan seorang penjaga istana.
+
+"Permisi, Pak," tegur Pramono pada seorang petani tua yang mencoba membaca pengumuman sambil mengunyah sirih. "Jarak Anda hanya 1,1 meter. Dan sudutnya... astaga, itu hampir 50 derajat! Mohon mundur sedikit dan perbaiki postur membaca Anda. Ini demi ketertiban bersama."
+
+Petani itu menatap Pramono, lalu ke poster, lalu kembali ke Pramono, ekspresinya campuran antara kebingungan dan keinginan kuat untuk berada di tempat lain, mungkin di sawahnya, berbicara dengan kerbau-kerbaunya yang setidaknya memiliki logika yang lebih konsisten.
+
+Dialog yang terjadi selanjutnya biasanya mengikuti pola yang sama:
+Warga: "Tapi isinya apa, Mas?"
+Pramono: "Intinya adalah partisipasi dalam Pembacaan Wajib Kolektif 'Balada Sendok Garpu Mengambang di Lautan Bubur Kacang Hijau' pada hari Kamis pukul 14.00 di Aula Serbaguna. Kehadiran bersifat... sangat dianjurkan." (Dia menghindari kata 'wajib' karena memo lain menyebutkan potensi masalah hukum jika terlalu memaksa).
+Warga: "Novel yang itu? Yang bikin ngantuk itu?"
+Pramono: (Menghela napas, seolah menjelaskan relativitas umum pada seekor marmut) "Ini adalah karya sastra agung lokal, Pak/Bu. Mengandung nilai-nilai... eh... kelokalan yang kental. Harap fokus pada kepatuhan prosedur penatapannya dulu."
+
+Di sudut lain alun-alun, tanpa sepengetahuan Pramono, sebuah detail kecil yang tampaknya tidak relevan sedang terjadi. Salah satu penutup lubang got di dekat air mancur kota mengeluarkan bunyi *gluk-gluk* ritmis yang aneh, disertai kepulan uap tipis beraroma samar... entah seperti kubis rebus atau kaus kaki basah. Tak seorang pun memperhatikannya. Mereka terlalu sibuk mencoba memahami mengapa pemerintah kelurahan tiba-tiba begitu peduli dengan kebiasaan membaca mereka.
+
+## Jeng Sri Mengingat Tragedi Bubur
+
+Perpustakaan Kelurahan Mekar Jaya Sebagian adalah sebuah oase ketenangan relatif, jika 'ketenangan' bisa berarti tumpukan buku yang menggunung secara prekarius dan aroma debu kertas tua yang menusuk hidung. Penguasanya adalah Jeng Sri Rejeki, seorang pustakawati paruh baya dengan tatapan mata setajam silet dan kesabaran setipis kertas tisu setelah digunakan. Namanya, yang berarti 'keberuntungan' atau 'rezeki', terasa ironis mengingat pekerjaannya yang lebih sering berurusan dengan denda keterlambatan buku dan keluhan tentang kurangnya novel roman terbaru.
+
+Ketika berita tentang pengumuman poster tiga warna itu sampai ke telinganya (dibawa oleh seorang bocah yang lebih tertarik pada komik daripada sastra agung lokal), Jeng Sri merasakan sensasi dingin yang familiar menjalari tulang punggungnya. Dia tahu novel itu. O, betapa dia mengenalnya. "Balada Sendok Garpu Mengambang di Lautan Bubur Kacang Hijau" bukan sekadar novel yang membosankan. Itu adalah senjata pemusnah massal literer, sebuah alat penyiksa psikologis yang dibungkus dalam 800 halaman prosa monoton tentang... yah, sejujurnya tidak ada yang pernah berhasil menyelesaikannya untuk tahu pasti. Rumor mengatakan bab terakhir hanya berisi kata "dan..." diulang tiga ribu kali.
+
+Jeng Sri bergidik, mengingat "Insiden Bubur Besar" lima tahun lalu, saat terakhir kali novel terkutuk itu dibacakan secara paksa di depan umum. Acara itu dimaksudkan sebagai perayaan Hari Literasi Lokal. Yang terjadi adalah epidemi narkolepsi massal. Separuh hadirin tertidur pulas dalam lima belas menit pertama. Beberapa mulai berjalan dalam tidur, satu orang ditemukan mencoba memancing ikan di pot bunga kantor lurah, dan tiga lainnya, dalam keadaan tidak sadar, berjalan lurus ke kolam bebek di belakang balai desa, menyebabkan kepanikan di antara unggas dan kebingungan di antara petugas penyelamat.
+
+"Tidak lagi," gumam Jeng Sri pada tumpukan katalog kartu yang menguning. "Pasti ada alasan lain. Mereka tidak mungkin sebodoh itu... kan?"
+
+Dia mulai mencari-cari di antara arsip-arsip lama perpustakaan, melewati bagian "Sejarah Kelurahan yang Mungkin Benar", "Kumpulan Pantun Nasihat Pernikahan", hingga akhirnya menemukan sebuah map lusuh berlabel "Proyek Sanitasi & Fenomena Akustik Tak Terjelaskan". Di dalamnya, terselip di antara diagram pipa ledeng yang rumit dan laporan tentang suara-suara aneh dari saluran pembuangan, ada sebuah memo singkat bertanggal enam tahun lalu: "Uji coba pembacaan BSFMLBK terbukti efektif menstabilkan resonansi frekuensi rendah pada sistem pipa utama Sektor 3. Efek samping: kantuk ekstrem pada subjek uji coba (tikus lab #4 tidur selama 72 jam). Rekomendasi: Gunakan hanya dalam keadaan darurat sanitasi."
+
+"Astaga," bisik Jeng Sri. Matanya terbelalak. "Jadi ini bukan tentang sastra... ini tentang *pipa*?" Dia teringat bunyi *gluk-gluk* aneh yang didengarnya pagi itu dari lubang got dekat air mancur. Semuanya mulai masuk akal, dalam cara yang paling absurd. Pengumuman itu, novel itu, keharusan membaca itu... semuanya adalah upaya putus asa untuk menenangkan sistem saluran pembuangan kota yang rewel sebelum terjadi bencana yang jauh lebih... basah dan bau.
+
+## Hari Pembacaan yang Agung (dan Mengantuk)
+
+Kamis pukul 14.00, Aula Serbaguna Kelurahan Mekar Jaya Sebagian dipenuhi oleh warga yang tampak pasrah. Udara terasa berat, bukan hanya karena kelembapan tropis, tetapi juga oleh antisipasi kolektif akan kebosanan yang monumental. Di panggung, Bapak Lurah Wajib Ketawa, yang ironisnya tampak lebih masam dari cuka, duduk dengan gelisah di samping mikrofon. Di sebelahnya, Pramono Glepung berdiri tegak, memegang salinan "Balada Sendok Garpu" dengan khidmat, seolah itu adalah kitab suci.
+
+Pembacaan dimulai. Suara Pramono monoton, datar, tanpa intonasi, persis seperti yang diharapkan dari seorang pembaca novel yang dirancang untuk menidurkan.
+"...dan sendok itu, oh, sendok perak yang berkilauan samar di bawah cahaya rembulan bubur, merenungkan nasibnya. Apakah ia ditakdirkan untuk selamanya mengapung, atau akankah suatu hari nanti ia menemukan dasar mangkuk yang kokoh? Garpu, di sisinya, hanya diam. Garpu memang jarang bicara..."
+
+Efeknya instan. Di barisan depan, seorang ibu muda yang membawa bayinya mulai menguap lebar. Bayinya, yang tadinya rewel, kini tertidur pulas. Di barisan tengah, seorang pria paruh baya terkulai lemas di kursinya, dengkuran halus mulai terdengar. Bahkan lalat yang tadi berdengung di dekat jendela tampak terbang lebih lambat, seolah terjebak dalam medan gravitasi kebosanan.
+
+Jeng Sri, yang duduk di dekat pintu keluar (untuk berjaga-jaga), memperhatikan sekeliling dengan cemas. Dia bisa merasakan getaran halus di lantai. Bukan dari dengkuran massal, tapi sesuatu yang lebih dalam, lebih... berpipa. Dia melirik ke arah jendela, ke arah lubang got di alun-alun. Asap tipis yang keluar dari sana tampak sedikit berkurang. Bunyi *gluk-gluk* aneh itu juga terdengar lebih tenang, lebih teratur.
+
+Sementara itu, Pramono terus membaca, tidak menyadari efek hipnotis massal yang dihasilkannya.
+"...bab tiga belas: Refleksi Garpu tentang Ketajaman Ujungnya. 'Apakah aku tajam?' pikir garpu, 'Atau hanya sekumpulan logam yang dibentuk menyerupai potensi ketajaman?' Pertanyaan itu menggantung di udara kental aroma santan..."
+
+Di tengah aula, sesuatu yang aneh terjadi. Sebuah tas belanjaan milik seorang nenek mulai terangkat perlahan dari lantai, melayang sekitar lima sentimeter di udara sebelum jatuh kembali dengan bunyi 'buk' pelan saat Pramono berhenti sejenak untuk minum air. Tidak ada yang memperhatikan, kecuali Jeng Sri dan mungkin seekor cicak di dinding yang memiringkan kepalanya karena penasaran. Narator ini pun agak terkejut, jujur saja. Efek samping levitasi ringan tidak tercatat dalam memo Proyek Sanitasi. Mungkin ada revisi peraturan yang terlewat.
+
+## Misteri Pipa Saluran yang Harmonis
+
+Pembacaan berlangsung selama dua jam penuh—dua jam terpanjang dalam sejarah Mekar Jaya Sebagian. Ketika Pramono akhirnya menutup buku dengan bunyi 'klek' yang seolah membangunkan seluruh aula dari trans, keheningan canggung menyelimuti ruangan. Orang-orang saling pandang dengan mata setengah terbuka, mencoba mengingat di mana mereka berada dan mengapa dagu mereka basah oleh air liur.
+
+Bapak Lurah Wajib Ketawa berdiri, tampak sedikit lebih lega, meskipun ekspresinya tetap masam. "Baiklah," katanya dengan suara serak. "Terima kasih atas... partisipasinya. Acara... selesai. Silakan... pulang." Tidak ada tepuk tangan, hanya bunyi kursi digeser dan langkah kaki yang lesu menuju pintu keluar.
+
+Jeng Sri mendekati Pramono yang sedang merapikan kertas-kertasnya. "Pramono," katanya pelan. "Anda tahu kan, ini semua bukan tentang novelnya?"
+Pramono menatapnya, kacamatanya melorot. "Tentu saja tentang novelnya, Jeng Sri. Ini kan Pembacaan Wajib Karya Sastra Agung..."
+"Tidak," potong Jeng Sri. Dia menunjuk ke arah luar jendela, ke arah lubang got yang kini tenang dan tidak berasap. "Ini tentang itu. Tentang pipa-pipa di bawah sana. Novel ini... entah bagaimana menenangkan mereka."
+
+Pramono mengerutkan kening. "Menenangkan pipa? Jeng Sri, itu... itu tidak ada di peraturan mana pun. Memo 451/PKP/II/SelasaPagi hanya menyebutkan pentingnya apresiasi sastra lokal dan kepatuhan prosedur penatapan."
+Jeng Sri menghela napas. "Kadang, Pramono, alasan sebenarnya tersembunyi di balik tumpukan formulir dan tinta tiga warna. Kadang, solusi untuk masalah infrastruktur yang rumit adalah membacakan cerita yang sangat, sangat membosankan."
+
+Pramono terdiam sejenak, memproses informasi itu. Logika birokratnya berputar keras, mencoba menemukan pasal atau ayat yang bisa menjelaskan fenomena pipa yang ditenangkan oleh prosa monoton. Akhirnya, dia mengangkat bahu sedikit. "Yah," katanya pragmatis. "Selama semua formulir kehadiran diisi dengan benar dan tidak ada yang mengajukan keluhan resmi tentang kualitas pembacaan, saya anggap misi ini berhasil."
+
+Saat warga Mekar Jaya Sebagian berjalan pulang, masih sedikit mengantuk tetapi tanpa sadar telah menyelamatkan diri dari potensi bencana sanitasi, mereka melewati papan pengumuman utama. Poster krem tiga warna itu masih tertempel di sana, sebuah monumen bisu untuk absurditas birokrasi dan kekuatan tak terduga dari sastra yang membosankan. Di bawahnya, seseorang telah menambahkan grafiti kecil dengan spidol hitam: "Bab 14: Sendok Bertanya 'Apa Gunanya Semua Ini?'"
+
+Dan di bawah tanah, dalam keheningan yang baru ditemukan, sistem saluran pembuangan Mekar Jaya Sebagian mengalir dengan lancar dan harmonis, setidaknya sampai resonansi frekuensi rendah berikutnya mulai menumpuk. Mungkin minggu depan, akan ada pengumuman baru tentang lokakarya wajib melipat origami dari formulir pajak. Siapa tahu? Di Mekar Jaya Sebagian, logika seringkali hanya saran.
+
+---
+**Illustration:** "A whimsical, slightly cartoonish illustration depicting an absurd scene in a village square. An overly officious, skinny clerk (Pramono Glepung) in an ill-fitting, slightly faded batik uniform is meticulously using a measuring tape and a school protractor to check the viewing angle of a confused elderly farmer staring at a ridiculously complicated announcement poster plastered on an old wooden notice board. The poster features text in three different ink colors (sky blue, black, moss green) and numerous footnotes. In the background, a weary-looking middle-aged librarian (Jeng Sri Rejeki) shakes her head, holding a thick, boring-looking book titled 'Balada Sendok Garpu...'. Nearby, a manhole cover is subtly emitting a thin wisp of steam, hinting at troublesome plumbing. The overall atmosphere is one of bureaucratic absurdity and gentle chaos."

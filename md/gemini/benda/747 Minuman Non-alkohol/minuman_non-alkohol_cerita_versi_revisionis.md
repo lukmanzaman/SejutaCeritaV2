@@ -1,0 +1,96 @@
+# Hikayat Cairan Hijau Berkilau
+
+Sejarah, seperti halnya selai kacang yang terlalu lama ditinggal di bawah sinar matahari tropis, punya kecenderungan untuk menjadi sedikit lengket dan sulit dipisahkan dari wadahnya. Ambil contoh, kisah penemuan Es Lumut Bulan yang legendaris itu. Versi yang biasa Anda dengar—yang terpampang di brosur pariwisata Kota Gerimis Sore dan diceritakan oleh pemandu wisata dengan senyum yang dipaksakan—berkisah tentang seorang pertapa bernama Resi Hening Sukma. Konon, sang Resi, setelah bermeditasi selama empat puluh hari empat puluh malam di bawah pohon beringin keramat (yang akarnya, entah bagaimana, tumbuh ke atas menuju langit), tiba-tiba mendapat ilham surgawi. Tetesan embun bulan purnama jatuh ke dalam mangkuk batok kelapanya yang berisi air mata air suci, dan *voila!* terciptalah minuman hijau berkilauan dengan rasa yang mengingatkan pada nostalgia masa kecil yang tak pernah Anda alami dan sensasi menggelitik seperti disengat lebah yang sopan.
+
+Cerita yang indah, bukan? Penuh kedamaian, spiritualitas, dan tentu saja, bebas dari kekacauan administratif atau keterlibatan mamalia berkantung dari Australia. Sayangnya, seperti kebanyakan cerita indah yang melibatkan pertapa dan ilham surgawi, versi ini sama akuratnya dengan ramalan cuaca yang dibuat oleh seekor hamster mabuk. Kebenaran, seperti yang sering terjadi, jauh lebih berantakan, sedikit lengket, dan melibatkan lebih banyak teriakan panik serta seekor wombat bernama Reginald.
+
+Mari kita putar kembali gulungan film sejarah yang agak kusut ini ke suatu Selasa pagi yang lembap di Departemen Regulasi Kelezatan Minuman Alternatif (DRKMA), sebuah institusi pemerintah yang keberadaannya sama membingungkannya dengan tujuannya.
+
+## Selasa Pagi yang Lembap di DRKMA
+
+Pramudya Gembul bukanlah tipe orang yang Anda bayangkan akan merevolusi dunia kuliner. Perawakannya mengingatkan pada karung kentang yang diberi kacamata tebal. Pekerjaannya di Divisi Pemeliharaan Akuarium dan Tanaman Hias Kantor DRKMA lebih sering melibatkan perjuangan melawan lumut membandel daripada penciptaan minuman ikonik. Hari itu, seperti hari-hari lainnya, Pramudya sedang berhadapan dengan musuh bebuyutannya: lapisan hijau kecokelatan yang menutupi kaca akuarium di kantor Tuan Harjono, kepala divisi yang memiliki kecintaan berlebihan pada ikan mas koki bermata teleskopik dan ketidaksukaan patologis pada segala bentuk ketidaksempurnaan visual.
+
+"Pramudya!" Suara Tuan Harjono menggelegar dari ruangannya, membuat ikan-ikan mas koki melonjak kaget sejenak sebelum kembali ke aktivitas favorit mereka: menabrak dinding kaca tanpa alasan yang jelas. "Akuarium ini terlihat seperti rawa purba! Bersihkan segera, atau saya akan mempertimbangkan ulang alokasi dana untuk penggantian spons filter Anda!"
+
+Pramudya, yang gemetar bukan hanya karena ancaman velositas rendah itu tetapi juga karena efek samping dari tiga cangkir kopi instan super-kuat yang diminumnya pagi itu, tergopoh-gopoh menuju lemari persediaan. Di sana, di antara botol-botol pembersih serbaguna beraroma pinus artifisial dan semprotan pengilat daun tanaman karet, dia mencari ramuan pembersih lumut andalannya. Sialnya, botol itu kosong.
+
+Dalam kepanikannya, Pramudya memutuskan untuk berimprovisasi. Dia mulai mencampurkan berbagai bahan sisa yang ditemukannya: sedikit cairan pemutih (yang mungkin sudah kedaluwarsa), sejumput bubuk soda kue (yang dia curi dari dapur kantor), beberapa tetes ekstrak pandan (sisa dari acara syukuran bulan lalu), dan—ini adalah momen krusial yang sering diabaikan sejarah resmi—segelas penuh air kelapa dingin yang baru saja dibelinya dari pedagang kaki lima di depan kantor. Untuk mengaduk ramuan eksperimental ini, dia menggunakan satu-satunya alat yang tersedia di mejanya: sebuah sendok perak antik peninggalan nenek buyutnya. Sendok itu istimewa, bukan hanya karena nilai sentimentalnya, tetapi juga karena gagangnya dihiasi ukiran rumit berpola spiral yang aneh, yang menurut legenda keluarga Gembul, ditemukan terkubur di bawah pohon nangka keramat di halaman belakang rumah leluhur mereka.
+
+Pramudya menuangkan sedikit 'ramuan pembersih' buatannya ke sudut akuarium. Ajaibnya, lumut itu tidak hilang. Sebaliknya, air di sudut itu mulai berpendar dengan cahaya hijau lembut yang memesona. Warnanya berkilauan, seperti zamrud cair yang diterangi cahaya bulan. Ikan-ikan mas koki, biasanya apatis, tampak tertarik dan mulai berenang mengitari area berpendar itu, mata teleskopik mereka melebar (sejauh mata teleskopik bisa melebar).
+
+"Apa ini?" gumam Pramudya, lupa sejenak pada Tuan Harjono dan ancamannya. Didorong rasa ingin tahu (dan mungkin sedikit efek kafein yang masih tersisa), dia mencelupkan ujung jarinya ke dalam air berpendar itu dan menjilatnya. Rasanya… aneh. Segar seperti mentimun, manis seperti embun pagi, dengan sedikit sensasi menggelitik di ujung lidah. Tidak seperti pembersih lumut sama sekali.
+
+Tepat saat itu, Tuan Harjono muncul di ambang pintu. "Pramudya! Apa yang kau lakukan? Kenapa akuariumku bersinar seperti lampu disko murahan?"
+
+Panik, Pramudya melakukan satu-satunya hal yang terpikir oleh seorang birokrat rendahan yang terjebak dalam situasi genting: dia berbohong. "Ini… ini minuman kesehatan baru, Pak! Namanya… uh… Es Lumut Bulan! Sangat menyegarkan dan bagus untuk pencernaan ikan mas koki!"
+
+Tuan Harjono, yang diam-diam selalu mendambakan cara untuk membuat ikan mas kokinya lebih 'bersemangat', tampak tertarik. "Es Lumut Bulan? Kedengarannya eksotis. Coba saya sedikit."
+
+Dan sisanya, seperti yang mereka katakan, adalah sejarah. Atau lebih tepatnya, versi sejarah yang mulai menyebar seperti gosip di jam makan siang kantor. Tuan Harjono sangat menyukai minuman itu (meskipun dia tidak benar-benar meminumnya, hanya mengagumi warnanya), dan segera memerintahkan Pramudya untuk membuatnya lebih banyak untuk 'dibagikan kepada kolega sebagai contoh inovasi departemen'. Pramudya, terjebak dalam kebohongannya sendiri, mati-matian mencoba mengingat rasio bahan-bahan aneh yang dicampurkannya, terutama peran sendok perak berukir neneknya dalam proses tersebut.
+
+## Klaim Tandingan dari Kedai Sedot Segar Semesta
+
+Berita tentang 'minuman ajaib' baru dari DRKMA menyebar lebih cepat daripada rumor pemotongan anggaran perjalanan dinas. Tak lama kemudian, muncullah klaim tandingan dari sumber yang sama sekali tidak terduga: Agnesia Keriting, pemilik kedai minuman kecil nan eksentrik bernama "Sedot Segar Semesta". Kedai Agnesia terkenal bukan hanya karena jus buahnya yang seringkali memiliki kombinasi rasa yang membingungkan (seperti 'Bit-Durian Delima' atau 'Pepaya-Petai Punch'), tetapi juga karena kehadiran konstan Reginald, seekor wombat peliharaan yang memiliki tatapan filosofis dan kecenderungan untuk tidur di atas mesin kasir.
+
+Agnesia, seorang wanita dengan rambut yang menentang gravitasi dan selera berpakaian yang tampaknya terinspirasi dari tabrakan antara toko barang antik dan sirkus keliling, mengumumkan kepada pers lokal (yang terdiri dari satu reporter magang dari buletin RT setempat) bahwa *dialah* penemu sejati Es Lumut Bulan.
+
+"Omong kosong birokratis!" serunya dalam konferensi pers dadakan yang diadakan di depan kedainya, sambil menggendong Reginald yang tampak bosan. "Es Lumut Bulan adalah ciptaan saya, hasil dari kecelakaan yang membahagiakan di dapur saya sendiri! Malam itu bulan purnama bersinar terang, saya sedang bereksperimen dengan resep tonik rambut baru berbahan dasar ganggang laut langka dan air kelapa beku. Tiba-tiba, Reginald, si nakal ini," katanya sambil menepuk lembut kepala wombat itu, "tersandung kabel blender dan tidak sengaja menumpahkan seluruh ramuan tonik ke dalam tong besar berisi air kelapa beku yang sedang saya siapkan untuk minuman spesial besok. Awalnya saya kesal, tapi kemudian saya melihatnya… cahaya hijau berkilauan itu! Saya mencicipinya, dan rasanya surgawi! Jelas ini takdir!"
+
+Reporter magang itu, bernama Bambang, mencatat dengan tekun. "Jadi, Anda bilang wombat Anda yang menemukannya?"
+
+"Secara teknis, ya!" jawab Agnesia dengan keyakinan penuh. "Reginald adalah katalisatornya! Dia memiliki intuisi alami terhadap kombinasi rasa yang luar biasa. Saya bahkan sedang mempertimbangkan untuk memberinya gelar 'Konsultan Kuliner Kehormatan' di kedai ini." Reginald hanya menguap lebar sebagai tanggapan.
+
+Versi Agnesia, dengan sentuhan eksentrik dan keterlibatan hewan peliharaan yang menggemaskan (meskipun agak apatis), dengan cepat mendapatkan daya tarik publik. Orang-orang mulai berdebat: apakah Es Lumut Bulan adalah produk birokrasi yang tidak disengaja atau hasil kejeniusan kuliner yang dipicu oleh wombat?
+
+## Teori Konspirasi Profesor Al G. Rithm
+
+Seolah situasi belum cukup membingungkan, muncul pemain ketiga di panggung klaim penemuan Es Lumut Bulan: Profesor Al G. Rithm. Profesor Rithm bukanlah tipe ilmuwan yang bekerja di laboratorium steril dengan jas putih bersih. Laboratoriumnya terletak di ruang bawah tanah sebuah toko buku bekas, dipenuhi tumpukan jurnal ilmiah yang menguning, papan tulis yang penuh dengan rumus-rumus tak terbaca, dan beberapa perangkat aneh yang tampak seperti hasil kawin silang antara pemanggang roti dan akselerator partikel mini.
+
+Profesor Rithm memiliki teori yang jauh lebih… kompleks. Dia percaya bahwa baik Pramudya maupun Agnesia hanyalah pion dalam skema yang jauh lebih besar.
+
+"Ini semua adalah pengalihan isu!" Profesor Rithm menyatakan dalam sebuah video buram yang diunggahnya ke platform berbagi video obskur bernama 'TeoriTube'. "Es Lumut Bulan bukanlah minuman biasa! Itu adalah produk sampingan dari proyek rahasia pemerintah untuk mengembangkan bahan bakar roket ramah lingkungan berbahan dasar ganggang bioluminesen yang dimodifikasi secara genetik! Mereka tidak sengaja melepaskan beberapa spora ke atmosfer, yang kemudian jatuh bersama embun bulan purnama!"
+
+Menurut Profesor Rithm, 'penemuan' oleh Pramudya dan Agnesia hanyalah kebetulan yang dimanfaatkan oleh 'mereka' (dia tidak pernah menjelaskan siapa 'mereka' ini) untuk menutupi jejak proyek rahasia tersebut. "Cahaya hijaunya? Itu radiasi Cherenkov tingkat rendah! Rasa menggelitiknya? Itu efek samping dari nanopartikel pendorong roket! Pikirkanlah! Mengapa Departemen Regulasi Kelezatan Minuman Alternatif tiba-tiba begitu tertarik pada minuman baru? Mengapa seekor wombat tiba-tiba mengembangkan bakat kuliner? Ini semua tidak masuk akal kecuali jika Anda melihat gambaran besarnya!"
+
+Teori Profesor Rithm, meskipun didukung oleh 'bukti' yang meragukan (seperti foto buram awan yang menurutnya berbentuk seperti molekul bahan bakar dan analisis 'spektroskopi' terhadap sampel Es Lumut Bulan yang dibelinya dari kedai Agnesia menggunakan spektroskop mainan), berhasil menarik pengikut setia di kalangan penggemar teori konspirasi dan orang-orang yang sekadar bosan.
+
+## Debat Akbar Penemu Cairan Hijau
+
+Situasi ini mencapai puncaknya ketika stasiun TV lokal, Kanal Berita Sore (KBS), memutuskan untuk menyelenggarakan debat akbar bertajuk "Siapa Penemu Sejati Es Lumut Bulan?". Acara ini dipandu oleh Ratih Kumala Sari, seorang pembawa acara yang terkenal dengan senyumnya yang kaku dan kemampuannya untuk mengajukan pertanyaan yang sama sekali tidak relevan dengan topik.
+
+Panggung debat itu sendiri adalah pemandangan yang patut dikenang. Di satu sisi duduk Pramudya Gembul, berkeringat deras di bawah lampu studio, memegangi sendok perak neneknya seolah itu adalah jimat pelindung. Di tengah, Agnesia Keriting tampil mencolok dengan gaun sequin hijaunya, memangku Reginald yang (seperti biasa) tampak tertidur. Di sisi lain, Profesor Al G. Rithm berdiri dengan gelisah di depan papan tulis portabel yang dibawanya sendiri, penuh dengan diagram alir konspirasi yang rumit.
+
+Debat dimulai dengan Ratih Kumala Sari bertanya kepada Pramudya, "Tuan Gembul, banyak yang mengatakan penampilan Anda malam ini sedikit pucat. Apakah ini efek samping dari terlalu banyak mengonsumsi Es Lumut Bulan, atau hanya karena AC studio yang terlalu dingin?"
+
+Sebelum Pramudya sempat menjawab (atau pingsan), Agnesia menyela. "Jelas dia gugup karena kebohongannya akan terbongkar! Es Lumut Bulan adalah milikku dan Reginald! Lihat saja betapa tenangnya Reginald, dia tahu kebenaran ada di pihak kita!" (Reginald mendengkur pelan).
+
+"Ketenangan itu disebabkan oleh paparan radiasi gamma tingkat rendah!" balas Profesor Rithm sambil menunjuk grafik di papan tulisnya. "Lihat kurva ini! Ini menunjukkan korelasi antara fase bulan, aktivitas spora ganggang mutan, dan peningkatan penjualan obat tidur di apotek sekitar kedai Nyonya Keriting! Ini bukan kebetulan!"
+
+Debat berlangsung kacau balau. Pramudya mencoba menjelaskan tentang pembersih lumut dan air kelapa, tetapi suaranya tenggelam oleh interupsi Agnesia tentang kehebatan intuisi Reginald dan ceramah Profesor Rithm tentang reptilian yang menyamar sebagai pejabat pemerintah. Setiap kali ditanya tentang bukti konkret, mereka bertiga memberikan versi cerita yang sama sekali berbeda mengenai malam 'penemuan' itu.
+
+Pramudya bersikeras dia sendirian di kantor, hanya ditemani ikan mas koki sebagai saksi bisu (yang kredibilitasnya sebagai saksi agak diragukan). Agnesia mengklaim dia sedang menari di bawah sinar bulan di dapurnya bersama Reginald ketika inspirasi (atau tumpahan tonik) itu datang. Profesor Rithm menyatakan dia sedang memantau aktivitas atmosfer dari ruang bawah tanahnya dan mendeteksi 'anomali energi hijau' tepat di atas wilayah DRKMA dan kedai Agnesia secara bersamaan.
+
+Narator cerita ini? Yah, mari kita akui, saya sendiri adalah penggemar berat teori Profesor Rithm. Bagaimana mungkin kebetulan semata menghasilkan minuman sehebat itu di dua tempat berbeda dalam waktu hampir bersamaan? Jelas ada konspirasi yang lebih dalam! Meskipun, harus diakui, argumen Agnesia tentang wombat itu cukup meyakinkan dalam keabsurdannya. Dan Pramudya… dia tampak begitu menyedihkan sehingga sulit untuk tidak sedikit bersimpati, meskipun ceritanya tentang pembersih lumut terdengar sangat tidak heroik. Siapa yang tahu kebenaran mana yang paling benar? Sejarah memang licin.
+
+## Penyelesaian yang Tidak Terduga (dan Sedikit Lengket)
+
+Debat berakhir tanpa kesimpulan yang jelas, hanya menyisakan kebingungan massal dan lonjakan penjualan Es Lumut Bulan (baik versi DRKMA maupun versi Kedai Sedot Segar Semesta). Misteri penemu sejati tampaknya akan tetap menjadi salah satu teka-teki besar Kota Gerimis Sore, sejajar dengan pertanyaan mengapa patung pendiri kota selalu terlihat memakai kaos kaki yang berbeda warna.
+
+Namun, beberapa minggu kemudian, terjadi sesuatu yang tidak terduga. Pramudya, dalam upaya putus asa untuk membuktikan klaimnya (atau setidaknya membersihkan namanya dari tuduhan sebagai pembohong yang tidak kompeten), membawa sendok perak neneknya ke seorang ahli barang antik lokal. Ahli antik itu, seorang pria tua bernama Pak Tjipto yang memiliki kaca pembesar sebesar piring makan, memeriksa ukiran spiral aneh di gagang sendok itu dengan saksama.
+
+"Menarik," gumam Pak Tjipto. "Ukiran ini bukan buatan manusia biasa. Polanya sangat spesifik. Ini menyerupai pola kristalisasi yang ditemukan pada beberapa jenis lumut langka yang tumbuh di… ah, ya… meteorit chondrite!"
+
+Pada saat yang hampir bersamaan, Agnesia Keriting, saat sedang membersihkan halaman belakang kedainya setelah Reginald (lagi-lagi) membuat kekacauan dengan menggali lubang di dekat petak bunga marigoldnya, menemukan sebuah batu kecil berwarna kehitaman yang sedikit hangat saat disentuh. Batu itu memancarkan cahaya hijau samar, terutama ketika terkena sinar matahari. Di permukaannya, tumbuh lapisan tipis lumut hijau berkilauan dengan pola spiral yang aneh. Pola yang, jika Anda kebetulan memiliki sendok perak antik milik nenek buyut Pramudya Gembul untuk dibandingkan, akan terlihat sangat mirip.
+
+Ternyata, malam 'penemuan' Es Lumut Bulan itu, sebuah meteorit kecil—seukuran kepalan tangan bayi—telah memasuki atmosfer di atas Kota Gerimis Sore. Pecahannya jatuh tanpa terdeteksi. Satu serpihan kecil mendarat di talang air gedung DRKMA, air hujannya mengalir dan (secara kebetulan kosmik) menetes ke dalam gelas air kelapa Pramudya tepat saat dia mengaduknya dengan sendok perak berukir itu. Serpihan lainnya, yang lebih besar, jatuh tepat di halaman belakang kedai Agnesia, tempat Reginald kemudian (secara tidak sengaja) menendangnya hingga pecah dan serpihannya tercampur ke dalam tong air kelapa beku Agnesia.
+
+Sendok perak Pramudya, yang terbuat dari campuran logam yang tidak biasa (mungkin mengandung sedikit Vibranium sisa dari pohon nangka keramat itu?), bertindak sebagai katalisator, mempercepat pelepasan senyawa bercahaya dari lumut meteorit di air kelapa. Di sisi lain, tumbukan fisik dan suhu dingin di tong Agnesia juga memicu reaksi serupa pada serpihan meteorit yang lebih besar.
+
+Jadi, siapa penemu Es Lumut Bulan? Jawabannya, dalam ironi kosmik yang hanya bisa diapresiasi oleh penggemar komedi situasi antarplanet, adalah: tidak seorang pun. Atau mungkin, semua orang. Atau lebih tepatnya, alam semesta, dengan selera humornya yang kering dan kecenderungannya untuk menjatuhkan batu dari langit pada saat-saat yang paling tidak tepat.
+
+Pramudya, Agnesia, dan Profesor Rithm tidak pernah secara terbuka mengakui kebenaran ini. Terlalu rumit, terlalu antiklimaks, dan yang terpenting, tidak sebagus cerita tentang pertapa bijak, wombat intuitif, atau konspirasi bahan bakar roket. Mereka mencapai kesepakatan diam-diam: Pramudya mendapat hak paten untuk 'Metode Pengadukan Sendok Perak', Agnesia memegang merek dagang 'Es Lumut Bulan Reginald's Touch™', dan Profesor Rithm terus menjual buku dan merchandise tentang 'Konspirasi Ganggang Kosmik'.
+
+Dan Es Lumut Bulan? Minuman itu tetap populer, sensasi hijaunya yang berkilauan terus memikat pelanggan, rasanya yang unik tetap menjadi misteri. Setiap tegukan adalah pengingat akan kebenaran universal: bahwa sejarah seringkali ditulis oleh mereka yang paling keras berteriak (atau memiliki wombat yang fotogenik), dan bahwa kadang-kadang, penemuan terbesar dalam hidup datang bukan dari ilham surgawi, tetapi dari campuran pemutih kedaluwarsa, air kelapa, sendok antik, dan sedikit debu bintang yang jatuh dari langit pada hari Selasa yang sangat lembap. Sendok perak itu sendiri? Pramudya menyimpannya dengan hati-hati, sesekali menggunakannya untuk mengaduk teh paginya, bertanya-tanya apakah suatu hari nanti tehnya akan mulai bersinar hijau juga. Sejauh ini, belum. Tapi harapan tetap ada.
+
+---
+**Illustration:** "A chaotic TV debate stage. Center stage, a dramatic woman in a green sequin dress (Agnesia) holds a bored-looking wombat (Reginald). To her left, a nervous, sweaty man in thick glasses (Pramudya) clutches an ornate silver spoon like a lifeline. To her right, an eccentric professor (Prof. Rithm) frantically points at a portable whiteboard filled with complex, nonsensical conspiracy diagrams involving aliens, algae, and rockets. Behind them, a giant, glowing green glass of 'Es Lumut Bulan' serves as the backdrop. The host looks bewildered. Style: Absurdist cartoon, vibrant colors."
