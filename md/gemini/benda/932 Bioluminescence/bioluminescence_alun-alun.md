@@ -1,0 +1,66 @@
+# Cahaya Aneh di Lapangan Kembang Gula
+
+## Rutinitas yang Tercerabut dari Akarnya (Secara Harfiah)
+
+Pak Dibyo Kartoasmoro adalah seorang pria yang hidupnya ditopang oleh keteraturan yang kokoh, seperti bangunan kantor pos tua yang menolak runtuh meski sudah miring lima belas derajat. Setiap malam, tepat pukul delapan lewat tujuh menit—tidak kurang, tidak lebih, karena angka tujuh menurutnya memiliki simetri vertikal yang menenangkan—ia akan tiba di Alun-alun Kembang Gula. Bukan untuk menikmati keramaian atau jajan cilok gerobak Mas Bejo yang konon saus kacangnya mengandung unsur kimia tak teridentifikasi yang membuat ketagihan, melainkan untuk memastikan bahwa alam semesta lokal ini masih berjalan sesuai relnya.
+
+Ritualnya meliputi: memeriksa sudut kemiringan bangku taman paling utara (harus 3,2 derajat, penyimpangan 0,1 derajat akan membuatnya gelisah semalaman), menghitung jumlah merpati yang pura-pura tidur di bawah pohon beringin keramat (jumlah ganjil membawa pertanda buruk bagi indeks harga saham gabungan, entah kenapa), dan yang paling penting, mengukur jarak antara pot bunga bougenville nomor tiga dan empat menggunakan penggaris kayu jati warisan kakeknya yang dulu bekerja sebagai penaksir gadai profesional. Malam itu, penggaris menunjukkan angka 157,4 sentimeter. Sedikit meleset dari standar 157,2 sentimeter. Pak Dibyo mendesah. "Pasti ulah anak-anak skateboard itu lagi," gumamnya, mencatat penyimpangan tersebut dalam buku catatan kecil bersampul kulit imitasi motif kulit buaya.
+
+Namun, saat ia hendak melanjutkan ritualnya ke tahap berikutnya—mengomentari kualitas penerangan lampu sorot alun-alun kepada siapa saja yang kebetulan lewat (biasanya tidak ada)—sesuatu yang sangat, sangat tidak teratur terjadi. Rumput di bawah kakinya mulai berpendar. Bukan pendaran hijau biasa seperti rumput sehat yang disinari lampu merkuri, tapi pendaran hijau kebiruan yang lembut dan berdenyut, seolah-olah lapangan itu baru saja menelan ribuan kunang-kunang dan mengalami gangguan pencernaan kosmik.
+
+Pak Dibyo mengerjap. Ia mengeluarkan saputangan dari saku celananya, membersihkan kacamatanya yang tebal, lalu memakainya lagi. Pendaran itu masih ada. Bahkan lebih terang. Menyebar. Pohon beringin keramat itu kini batangnya berpendar ungu samar. Pot bunga bougenville nomor tiga dan empat, yang jaraknya baru saja ia ukur, kini memancarkan aura jingga lembut. Bahkan gerobak cilok Mas Bejo di seberang lapangan tampak memancarkan cahaya kehijauan dari panci rebusannya. "Mustahil," bisik Pak Dibyo. "Ini tidak ada dalam peraturan daerah nomor 14 tahun 1987 tentang Tata Cahaya Ruang Publik."
+
+## Kepanikan, Wedang Ronde, dan Seorang Ilmuwan Nyentrik
+
+Alun-alun Kembang Gula, yang biasanya hanya diisi oleh pasangan muda-mudi yang mencari privasi di tempat umum dan beberapa pedagang kaki lima yang letih, mendadak menjadi pusat perhatian. Orang-orang mulai berdatangan, tertarik oleh cahaya aneh itu. Ada yang berteriak panik, mengira itu invasi alien atau pertanda kiamat sudah dekat (atau setidaknya diskon besar-besaran di toko sepatu terdekat). Ada yang malah mengeluarkan ponsel, berswafoto dengan rumput berpendar sambil memasang pose paling fotogenik. Tagar #AlunAlunGlowInTheDark langsung menjadi trending topic lokal.
+
+Di tengah kekacauan itu, hanya dua sosok yang tampak tenang. Pertama, Mbak Wati Susilowati Ningrum, penjual wedang ronde keliling dengan gerobak bernama "Cahaya Malam". Ia dengan santai menuang kuah jahe panas ke mangkuk-mangkuk kecil, sementara bola-bola ketan di dalam pancinya kini ikut berpendar lembut. "Wedang ronde edisi spesial bioluminescence, Mas?" tawarnya kepada seorang pemuda yang wajahnya pucat pasi. "Tambah seribu perak, dapat sensasi cahaya surgawi di tenggorokan."
+
+Pak Dibyo menghampiri Mbak Wati, berharap menemukan secercah kewarasan. "Mbak Wati, Anda lihat ini? Ini... ini tidak normal! Ini melanggar semua prinsip fisika dasar dan estetika perkotaan!"
+
+Mbak Wati meniup uap dari mangkuk wedangnya. "Oh, yang pendar-pendar itu, Pak Dibyo? Biasa saja. Mungkin rumputnya lagi musim kawin," jawabnya enteng, seolah-olah pendaran hayati massal di tengah kota adalah kejadian sekalas ban sepeda kempes.
+
+Sebelum Pak Dibyo sempat memproses jawaban absurd itu, sosok kedua yang tenang—atau lebih tepatnya, terlalu antusias—muncul. Dia adalah Profesor Agilaris "Agil" Purnomo Adikusumo, seorang pria paruh baya dengan rambut acak-acakan, jas lab yang ternoda sesuatu yang tampak seperti saus tomat (atau mungkin bukan), dan sebuah topi fedora yang agak miring dan, jika diperhatikan baik-baik, berkedip samar dengan cahaya biru redup secara berkala. Di tangannya ada alat-alat aneh: jaring kupu-kupu raksasa, sebuah toples selai kosong yang ditempeli antena radio rusak, dan alat pengukur yang jarumnya berputar-putar tak menentu seperti politisi yang ditanya soal dana kampanye.
+
+"Fenomenal! Sungguh fenomenal!" seru Profesor Agil, matanya berbinar-binar menatap rumput berpendar. "Ini pasti berhubungan dengan hipotesis saya tentang migrasi vertikal *aeroplankton photogenicus*! Atau mungkin efek samping tak terduga dari pupuk urea bersubsidi jenis baru yang disemprotkan Dinas Pertamanan kemarin! Saya harus mengambil sampel!"
+
+Profesor Agil segera beraksi, mencoba menangkap 'cahaya' dengan jaring kupu-kupunya, sesekali menyekop sedikit rumput berpendar ke dalam toples selainya. Pak Dibyo menatapnya ngeri. "Profesor, Anda tidak bisa begitu saja mengambil aset publik! Lagipula, cahaya tidak bisa ditangkap dengan jaring!"
+
+"Omong kosong, Dibyo!" balas Profesor Agil, tanpa menghentikan aktivitasnya. "Menurut teori kuantum foton ganda terionisasi yang saya kembangkan—yang sayangnya ditolak oleh jurnal ilmiah ternama hanya karena saya menggunakan hamster sebagai model eksperimen—cahaya dalam kondisi tertentu bisa memiliki massa dan bahkan... rasa! Mungkin seperti jeruk nipis, saya belum yakin."
+
+Pak Dibyo merasa kepalanya mulai pening. Antara pendaran aneh, ketenangan Mbak Wati yang mencurigakan, dan antusiasme Profesor Agil yang jelas-jelas sudah melewati batas kewajaran ilmiah, rutinitas malamnya benar-benar hancur berkeping-keping. Dia mencurigai adanya konspirasi. Pasti ini ulah Dinas Pertamanan yang mencoba metode penerangan baru yang murah meriah tapi gagal total. Ya, itu pasti. Narator cerita ini pun awalnya berpikir begitu, terdengar masuk akal, bukan? Hemat anggaran dan ramah lingkungan, meskipun sedikit... terlalu hijau.
+
+## Pola Aneh dan Topi yang Mencurigakan
+
+Cahaya di Alun-alun Kembang Gula tidak hanya berpendar, tapi mulai membentuk pola-pola aneh. Di satu sudut lapangan, pendaran hijau membentuk logo merek pasta gigi terkenal. Di dekat pohon beringin, cahaya ungu berdenyut membentuk sesuatu yang mirip peta rute angkot nomor 03 yang sudah tidak beroperasi sejak lima tahun lalu. Ini menambah tingkat kebingungan dan kepanikan massa. Beberapa orang mencoba menerjemahkan pola itu sebagai pesan dari leluhur, sementara yang lain yakin itu adalah iklan terselubung.
+
+Pak Dibyo, dengan sisa-sisa naluri keteraturannya, mencoba mengorganisir kerumunan. "Tolong jangan panik! Mari kita amati pola ini secara sistematis! Mungkin ada hubungannya dengan feng shui alun-alun!" teriaknya, sambil mencoba mengukur panjang gelombang cahaya pasta gigi itu dengan penggaris kayunya. Tentu saja, tidak berhasil.
+
+Profesor Agil semakin bersemangat. "Pola! Ini bukan *aeroplankton* biasa! Ini komunikasi! Mungkin mereka mencoba memberitahu kita resep rahasia saus kacang Mas Bejo!" Ia mulai mencatat pola-pola itu di buku catatannya, sesekali bergumam tentang algoritma Fourier dan konstanta Planck yang dimodifikasi.
+
+Saat itulah, perhatian narator (dan mungkin beberapa pembaca yang jeli) tertuju pada detail yang terlewatkan: topi Profesor Agil. Kedipan cahaya biru redup di topi itu kini semakin intens dan tampak sinkron dengan beberapa pola cahaya di lapangan. Mbak Wati, yang sedang melayani pelanggan wedang ronde berpendar, melirik sekilas ke arah topi itu, lalu tersenyum tipis penuh arti. Seolah dia tahu sesuatu.
+
+Pak Dibyo, yang terlalu sibuk mencoba menerapkan prinsip-prinsip birokrasi pada fenomena alam liar, tidak menyadarinya. Dia masih yakin ini semua salah Dinas Pertamanan. "Saya akan laporkan ini besok pagi! Ini jelas pelanggaran standar operasional prosedur!"
+
+Tiba-tiba, semua cahaya di alun-alun, kecuali cahaya dari topi Profesor Agil, padam seketika. Hanya menyisakan keheningan canggung dan puluhan orang yang berdiri dalam gelap dengan ponsel masih menyala, bingung harus mengarahkan ke mana. Lalu, dari topi Profesor Agil, terdengar suara statis pelan, diikuti oleh suara melengking mirip suara modem dial-up yang sedang tersedak keripik kentang.
+
+"Ups," kata Profesor Agil pelan, sambil menepuk-nepuk topinya. "Sepertinya prototipe alat komunikasi antar-dimensi saya mengalami sedikit gangguan... lagi."
+
+## Penjelasan yang Lebih Absurd dari Sebelumnya
+
+Semua mata kini tertuju pada Profesor Agil dan topinya yang berkedip-kedip gelisah. Ternyata, topi itu bukanlah topi fedora biasa. Itu adalah prototipe gagal dari sebuah alat yang dirancang untuk menerjemahkan pikiran lumba-lumba menjadi puisi haiku (sebuah proyek sampingan Profesor Agil yang juga gagal total). Entah bagaimana, alat itu secara tidak sengaja malah memancarkan sinyal frekuensi rendah yang menarik perhatian koloni masif organisme mikroskopis berpendar yang biasanya hidup damai di lapisan ionosfer, bermil-mil di atas Alun-alun Kembang Gula.
+
+Organisme-organisme ini, yang oleh Profesor Agil kemudian dinamai *Noctiluca Urbana Agilaris* (karena narsisme ilmiah adalah sifat bawaan), turun ke alun-alun karena tertarik oleh sinyal topi itu, yang secara kebetulan mirip dengan panggilan kawin spesies cacing tanah berpendar favorit mereka di dimensi lain (jangan tanya bagaimana Profesor Agil tahu ini, penjelasannya melibatkan diagram rumit dan banyak asumsi liar). Pendaran di rumput, pohon, dan gerobak cilok adalah manifestasi dari kehadiran mereka. Pola-pola aneh itu? Itu hanyalah efek samping dari organisme-organisme itu mencoba berkomunikasi satu sama lain menggunakan bahasa visual yang rumit, yang secara kebetulan mirip dengan logo pasta gigi dan peta angkot usang. Sungguh sebuah kebetulan kosmik yang sangat, sangat spesifik.
+
+Jadi, bukan salah Dinas Pertamanan. Bukan pula konspirasi pupuk bersubsidi atau rumput yang sedang musim kawin. Hanya sebuah topi rusak yang secara tidak sengaja mengundang tamu tak diundang dari langit. Narator cerita ini merasa perlu mengoreksi asumsi sebelumnya. Memang, kebenaran seringkali lebih aneh (dan lebih bodoh) dari dugaan awal.
+
+Profesor Agil berhasil mematikan topinya setelah beberapa kali memukulnya dengan penggaris Pak Dibyo (yang ternyata sangat efektif untuk mematikan teknologi antar-dimensi gagal). Organisme-organisme *Noctiluca Urbana Agilaris* pun kehilangan sinyal penuntun mereka dan perlahan-lahan kembali ke habitat asal mereka di ionosfer, meninggalkan Alun-alun Kembang Gula dalam kegelapan normalnya, meskipun dengan sedikit aroma ozon dan jeruk nipis samar di udara.
+
+Malam itu, rutinitas Pak Dibyo Kartoasmoro hancur total. Tapi anehnya, ia tidak merasa sekesal yang ia bayangkan. Kekacauan bioluminesensi itu, meskipun melanggar segala aturan, terasa... menyegarkan. Keesokan harinya, ia terlihat memasang papan kecil di sudut alun-alun: "Tur Wisata Jejak Pendaran Ionoferik - Rp 10.000,- per orang (Penggaris disediakan untuk pengukuran presisi)".
+
+Profesor Agil, meskipun gagal menangkap sampel cahaya, berhasil mengumpulkan cukup data untuk menerbitkan makalah di "Jurnal Sains Spekulatif dan Minuman Ringan", yang langsung membuatnya terkenal di kalangan penggemar teori konspirasi dan hamster laboratorium.
+
+Dan Mbak Wati? Dia tetap berjualan wedang ronde seperti biasa. Namun, jika Anda memesan edisi spesial "Cahaya Malam", jangan kaget jika bola-bola ketannya masih sedikit berpendar. Katanya, itu sisa-sisa energi ionosferik yang terserap kuah jahe. Atau mungkin itu hanya *food coloring* biasa. Dengan Mbak Wati, Anda tidak pernah bisa benar-benar yakin. Alun-alun Kembang Gula mungkin sudah kembali normal, tapi tidak akan pernah sama lagi. Setidaknya, pot bunga bougenville nomor tiga dan empat kini selalu berjarak tepat 157,2 sentimeter. Entah bagaimana caranya.
+
+---
+**Illustration:** "An absurdly chaotic night scene at a town square called 'Alun-alun Kembang Gula'. The grass, a large banyan tree, and even a street food cart (cilok cart) are glowing with an eerie green and purple bioluminescence, forming strange patterns like toothpaste logos and old bus route maps. In the middle, a frantic, wild-haired scientist (Professor Agil) wearing a stained lab coat and a fedora that's faintly blinking blue, tries to catch the glowing light with a giant butterfly net and a jam jar with an antenna. Next to him, a meticulous, grumpy-looking old man (Pak Dibyo) is trying to measure the glowing patterns on the grass with a wooden ruler, looking utterly confused. Nearby, a calm woman (Mbak Wati) casually serves glowing glutinous rice balls from her 'Cahaya Malam' (Night Light) drink cart, unfazed by the glowing chaos. People in the background react with a mix of panic and selfie-taking excitement. Style: Humorous, quirky, slightly surreal cartoonish, reminiscent of Douglas Adams' vibe but visually distinct."

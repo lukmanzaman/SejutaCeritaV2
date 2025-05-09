@@ -1,0 +1,116 @@
+# Balada Besi Tua dan Biji Ajaib
+
+## Prolog: Arsip Tutup Botol dan Mimpi Basah Soto Ayam
+
+Kliwon Sujiwo menjalani hidup yang, jika digambarkan sebagai warna, mungkin akan berwarna kelabu kecoklatan seperti air kobokan bekas mencuci piring semalam yang lupa dibuang. Bukan kelabu elegan seperti jas mahal atau coklat hangat seperti secangkir cokelat panas di hari hujan. Tidak. Kelabu kecoklatan yang membosankan, lengket, dan mungkin sedikit berbau asam. Sehari-harinya dihabiskan di Departemen Klasifikasi Benda-Benda Terlupakan (yang ironisnya, sering dilupakan keberadaannya oleh departemen lain), sebuah ruangan lembap di lantai basement gedung pemerintahan yang bahkan rayap pun enggan mengunjunginya dua kali. Tugas utamanya? Mengarsipkan tutup botol bekas. Ya, tutup botol. Mulai dari tutup botol limun jadul dengan huruf timbul yang sudah pudar, hingga tutup botol plastik air mineral modern yang desainnya berubah setiap tiga bulan sekali demi 'inovasi'.
+
+Kliwon tidak pernah mempertanyakan kenapa tutup botol perlu diarsipkan dengan begitu teliti. Dia hanya menerima formulir, mencocokkan kode tutup botol (yang sistem penomoran kodenya serumit silsilah keluarga kerajaan Eropa abad pertengahan), memasukkannya ke dalam amplop coklat kusam, lalu menyimpannya di lemari besi berkarat yang kuncinya sudah hilang entah sejak kapan (mereka hanya mendorong dan menarik pintunya dengan sekuat tenaga). Satu-satunya percikan warna dalam hidupnya adalah sepeda onthel hitam legam warisan Mbah Kakung Buyutnya, yang diberi nama bombastis "Si Kebo Bule". Nama yang sama sekali tidak akurat, mengingat warnanya yang lebih mirip malam tanpa bintang dan bentuknya yang sama sekali tidak mengingatkan pada hewan kerbau, apalagi yang berkulit terang. Si Kebo Bule adalah entitas tersendiri. Remnya terkadang berfungsi sempurna, terkadang blong total tepat di depan gerobak siomay favorit Kliwon. Belnya berbunyi 'kring-kring' standar, kecuali jika melewati area pemakaman umum, di mana ia akan secara spontan memainkan intro lagu dangdut koplo versi instrumental.
+
+Selain Si Kebo Bule, obsesi Kliwon lainnya adalah Warung Soto Ayam "Cak Mamat Selalu di Hati". Bukan sotonya saja, meskipun kuah kuningnya yang gurih dengan taburan koya melimpah memang legendaris se-kelurahan. Yang benar-benar menghantui mimpi-mimpi Kliwon (selain tumpukan tutup botol yang mengancam menelannya hidup-hidup) adalah sebuah poster lusuh yang tertempel di dinding warung Cak Mamat: "VOUCHER MAKAN SOTO GRATIS SEBULAN PENUH!" Syarat dan ketentuan berlaku, tentu saja, dan syaratnya melibatkan pengumpulan kupon yang hanya diberikan pada hari-hari tertentu dengan pembelian minimal yang selalu sedikit di atas anggaran makan siang Kliwon. Voucher itu bagaikan artefak suci, sebuah janji surga duniawi berupa soto gratis selama tiga puluh hari.
+
+Suatu Senin pagi yang sama kelabu kecoklatannya seperti biasa, sebuah surat aneh mendarat di meja kerja Kliwon, terselip di antara tumpukan formulir arsip tutup botol soda rasa sarsaparilla edisi terbatas tahun 1978. Amplopnya terbuat dari bahan yang terasa seperti kulit singkong kering, dan alamatnya ditulis dengan tinta emas yang berpendar samar. Alamatnya benar, nama Kliwon Sujiwo juga benar, tapi pengirimnya? "Panitia Penyelenggara Lomba Kayuh Lintas Chronosinklastik Infundibulum Tahunan ke-734". Kliwon mengerutkan kening. Chrono-apa? Infundibulum? Mungkin semacam merk pupuk organik baru?
+
+Isi suratnya lebih membingungkan lagi. Dengan gaya bahasa formal yang kaku dan penuh istilah teknis perbintangan serta resep masakan kuno, surat itu menyatakan bahwa Kliwon Sujiwo, sebagai perwakilan dari Sektor Temporal 7G (yang menurut pemahaman Kliwon adalah kode pos kelurahannya), secara otomatis terdaftar sebagai peserta dalam Lomba Kayuh prestisius tersebut. Sepedanya, "Si Kebo Bule", juga sudah tercatat sebagai kendaraan resmi. Hadiah utamanya? Sebiji "Kedelai Sungsang Abadi", sebuah legum purba yang konon menyimpan kebijaksanaan kosmik dan, jika direbus dengan air mata penyesalan seorang pustakawan yang salah mengklasifikasikan buku, dapat menghasilkan kaldu pencerahan. Di bagian bawah surat, terdapat catatan kecil: "Kehadiran bersifat wajib. Ketidakhadiran akan dikenai denda berupa penyerahan koleksi tutup botol paling berharga Anda dan kewajiban menyanyikan lagu mars panitia selama 12 jam nonstop di frekuensi subsonik."
+
+Kliwon menelan ludah. Koleksi tutup botolnya? Itu aset departemen! Dan menyanyi? Suaranya lebih mirip pintu berderit yang digesek amplas kasar. Pilihan tampaknya sudah jelas. Dia harus ikut. Mungkin... mungkin di sana ada yang jualan soto?
+
+## Alun-Alun Distorsi Waktu dan Roro Sang Ratu Uap
+
+Hari perlombaan tiba lebih cepat dari perkiraan Kliwon (atau mungkin waktu memang berjalan sedikit aneh akhir-akhir ini). Lokasinya adalah Alun-Alun Kota, tempat yang biasanya dipenuhi anak-anak bermain layangan, pedagang kaki lima, dan pasangan muda-mudi yang duduk canggung di bangku taman. Tapi hari ini, alun-alun itu tampak... berbeda. Udara terasa lebih padat, berbau ozon dan sedikit aroma kapur barus. Di tengah alun-alun, berdiri sebuah panggung reyot yang dihiasi bendera-bendera dari berbagai era yang tidak Kliwon kenali – ada bendera dengan gambar dinosaurus memegang obor, bendera simbol atom dengan topi fedora, bahkan bendera polos berwarna jingga terang yang sepertinya terus menerus menjeritkan slogan iklan deterjen dari masa depan.
+
+Pesertanya adalah pemandangan yang lebih kacau lagi. Ada seorang pria berhelm Viking dengan sepeda yang rangkanya terbuat dari tulang belulang (semoga bukan tulang manusia, Kliwon berdoa dalam hati). Ada wanita anggun bergaun Victoria lengkap dengan topi berhias burung awetan, mengendarai sepeda roda tiga raksasa yang digerakkan oleh mekanisme jam rumit. Ada sosok berjubah yang wajahnya tersembunyi di balik bayangan, sepedanya tampak terbuat dari cahaya bulan yang dipadatkan. Dan di antara kerumunan eksentrik itu, Kliwon merasa sangat... biasa saja dengan Si Kebo Bule-nya yang tampak semakin kusam di bawah pencahayaan aneh alun-alun.
+
+Di atas panggung, seorang pria dengan penampilan yang berubah-ubah setiap beberapa detik – kadang memakai blangkon Jawa dan beskap, sedetik kemudian berganti baju zirah Romawi, lalu tiba-tiba mengenakan setelan disko berkilauan – mengetuk-ngetuk mikrofon yang bentuknya seperti terompet kuno yang disambungkan ke sempoa. "Selamat datang, para pengayuh lintas waktu terhormat!" serunya, suaranya bergema dengan aksen yang merupakan campuran aneh antara Bahasa Indonesia baku, logat Jawa medok, dan sedikit bunyi klik seperti bahasa suku pedalaman Afrika. "Saya Pak Lurah Waktu, MC Anda untuk Lomba Kayuh Lintas Chronosinklastik Infundibulum Tahunan ke-734! Aturan main seperti biasa, tertulis lengkap di Gulungan Aturan Resmi!"
+
+Pak Lurah Waktu menunjuk ke sebuah gulungan perkamen raksasa yang terbuat dari, Kliwon menduga dari baunya, kulit kedelai fermentasi. Gulungan itu terbentang dari panggung hingga ke ujung alun-alun, penuh dengan tulisan tangan kecil-kecil dalam berbagai aksara dan bahasa. "Intinya," lanjut Pak Lurah Waktu, seolah menyadari tidak ada yang akan membaca gulungan itu, "kayuh sepeda Anda secepat mungkin, ikuti jalur yang sudah ditandai pita kuantum berwarna magenta, jangan mengganggu flora dan fauna dari era yang bukan milik Anda, dilarang keras menggunakan mesin waktu eksternal kecuali jika Anda bisa membuktikan itu adalah bagian dari desain asli sepeda Anda sejak abad ke-12 SM, dan yang paling penting... bersenang-senanglah dengan cara yang bertanggung jawab secara temporal!"
+
+Tepat saat Kliwon sedang mencoba mencerna aturan terakhir (bagaimana caranya bersenang-senang secara bertanggung jawab secara temporal?), sebuah sepeda gemerlapan yang mengeluarkan kepulan uap tipis berhenti di sebelahnya dengan decitan rem yang nyaring. Pengendaranya adalah seorang wanita muda dengan kacamata *goggle* bertengger di dahinya, rambutnya ditata model *updo* rumit ala bangsawan Eropa, namun pakaiannya adalah kombinasi korset kulit, rok renda, dan sepatu bot bertumit tinggi dengan roda gigi kecil berputar di solnya. Sepedanya sendiri adalah mahakarya logam berkilauan, penuh pipa tembaga, pengukur tekanan, dan sebuah cerobong asap mini yang mengeluarkan aroma samar kayu cendana dan minyak pelumas. Di setangnya, terpasang sebuah klakson gramofon emas.
+
+"Permisi, Bung," kata wanita itu dengan nada sedikit angkuh, menatap Si Kebo Bule dengan pandangan meremehkan. "Ini area start untuk peserta serius. Sepeda rongsokan macam itu sebaiknya menunggu di garis finis... untuk dibuang."
+
+Kliwon, yang lebih terintimidasi oleh klakson gramofon daripada kata-kata tajamnya, hanya bisa tergagap. "Ma-maaf, Mbak. Saya Kliwon Sujiwo, dari Sektor Temporal 7G."
+
+Wanita itu tertawa kecil, suara tawanya seperti dentingan sendok perak di cangkir porselen. "Ah, penduduk lokal primitif. Kenalkan, Roro Jonggrang Versi 2.0. *Influencer* gaya hidup *vintage-steampunk* terkemuka dari Era Neo-Batavia 1888 Alternatif. Dan ini," dia menepuk rangka sepedanya yang hangat, "adalah 'Si Merak Uap', pemenang tiga kali berturut-turut kategori Estetika Mesin dan Efisiensi Bahan Bakar Batu Bara Bersih." Dia melirik Kliwon lagi. "Kau di sini untuk Kedelai Sungsang Abadi, tentu saja? Jangan harap. Biji kosmik itu akan jadi milikku. Konon air rebusannya adalah *skincare* terbaik di seluruh multiverse."
+
+Kliwon hanya bisa mengangguk pelan. Kedelai? *Skincare*? Yang ada di pikirannya hanyalah bagaimana caranya melewati lomba ini tanpa sepatunya rusak dan, jika beruntung, menemukan penjual soto di salah satu tikungan waktu.
+
+Tiba-tiba, sebuah gong raksasa yang tergantung di udara tanpa tali penyangga dipukul oleh tangan tak terlihat. Dentumannya begitu keras hingga membuat gigi Kliwon bergemeletuk dan beberapa burung dara dari abad ke-21 yang kebetulan lewat jatuh pingsan.
+
+"LOMBA DIMULAI!" teriak Pak Lurah Waktu, yang kini mengenakan helm astronot model lama dengan antena kelinci.
+
+Roro Jonggrang V.2.0 langsung melesat, Si Merak Uap mengeluarkan kepulan uap tebal dan suara desisan yang impresif. Peserta lain menyusul dengan berbagai tingkat kecepatan dan keanggunan (atau ketiadaan keduanya). Kliwon, dengan sedikit dorongan panik, mengayuh Si Kebo Bule sekuat tenaga, berharap remnya tidak akan blong di tikungan pertama yang tampak menuju ke sebuah terowongan yang terbuat dari awan berwarna pelangi.
+
+## Rintangan Absurd dan Sabotase Beraroma Kemenyan
+
+Memasuki terowongan awan pelangi terasa seperti bersepeda melewati es serut raksasa rasa buah-buahan tropis. Udara dingin dan manis, dan sesekali Kliwon harus mengelak dari gumpalan awan padat yang bentuknya mirip permen kapas raksasa. Begitu keluar dari terowongan, pemandangan berubah drastis. Mereka kini berada di sebuah jalan setapak sempit yang meliuk-liuk di antara pohon-pohon jamur raksasa yang batangnya berpendar hijau dan ungu. Udara berbau tanah basah dan spora.
+
+"Hati-hati dengan jamur teriak!" seru seorang ksatria berbaju zirah yang sepedanya terbuat dari perisai dan tombak yang dilas jadi satu, sambil menunjuk ke sebuah jamur merah polkadot yang tampak berdenyut-denyut. "Kalau kau terlalu dekat, dia akan menjeritkan fakta memalukan tentang masa kecilmu!"
+
+Kliwon buru-buru menjaga jarak. Dia tidak ingin seluruh peserta lomba tahu tentang insiden celana melorot saat pentas seni SD dulu.
+
+Di depannya, Roro Jonggrang V.2.0 tampak kesulitan mengendalikan Si Merak Uap di medan yang tidak rata. Mesin uapnya sesekali batuk-batuk, mengeluarkan asap hitam pekat. Melihat Kliwon mendekat, Roro tersenyum licik. Dia meraih sebuah kantong kulit dari keranjangnya dan melemparkan isinya ke belakang – segenggam biji hitam kecil yang berjatuhan di jalan setapak.
+
+"Rasakan ranjau waktu dari Zaman Batu!" serunya.
+
+Kliwon panik, mencoba mengerem, tapi seperti biasa, rem Si Kebo Bule memilih momen krusial ini untuk mogok kerja. Dengan pasrah, Kliwon melindas biji-biji hitam itu. Anehnya, tidak terjadi apa-apa. Tidak ada ledakan, tidak ada portal waktu terbuka, tidak ada dinosaurus muncul. Biji-biji itu hanya pecah mengeluarkan aroma seperti... kemenyan?
+
+Ternyata, 'ranjau waktu' Roro adalah biji kemenyan kualitas rendah yang biasa dijual di pasar loak antar-dimensi. Efek satu-satunya adalah membuat area sekitar berbau seperti rumah duka selama lima menit. Kliwon mengayuh terus, meninggalkan Roro yang mengomel karena sabotase gagalnya.
+
+Etape berikutnya membawa mereka melintasi jembatan gantung reyot yang terbentang di atas lautan susu kental manis berwarna coklat. Jembatan itu bergoyang-goyang ditiup angin yang beraroma vanila. Beberapa peserta yang kurang beruntung terpeleset dan jatuh dengan bunyi 'cebur' yang lengket, sepeda mereka perlahan tenggelam dalam lautan manis itu. Kliwon mengayuh dengan hati-hati, matanya terpaku pada papan-papan kayu lapuk di bawah rodanya. Si Kebo Bule, anehnya, tampak sangat stabil di jembatan ini, seolah menikmati goyangannya.
+
+Setelah jembatan susu, mereka memasuki sebuah kota metropolitan yang bangunannya terbuat dari buku-buku raksasa. Jalanannya adalah halaman-halaman terbuka yang menampilkan teks dalam berbagai bahasa. Di sini, aturannya adalah mengayuh hanya di atas kalimat yang mengandung kata kerja transitif. Menginjak kata sifat atau kata keterangan akan dikenai penalti waktu berupa keharusan membaca satu bab penuh dari buku 'Sejarah Lengkap Peniti dan Klip Kertas'. Kliwon, yang nilai Bahasa Indonesianya selalu pas-pasan, mengayuh dengan sangat lambat dan penuh keraguan, sesekali melirik Roro yang melaju kencang sambil meneriakkan tata bahasa yang benar kepada para pengawas lomba (yang merupakan sekumpulan kamus berjalan).
+
+Di sinilah Kliwon melihatnya pertama kali. Sesosok pria tua kurus mendorong gerobak kayu kecil di pinggir jalan buku. Gerobak itu memiliki lonceng kecil yang berbunyi 'ting-ting-ting' lembut dan sebuah tulisan pudar: "ES POTONG KENANGAN MANIS". Aroma kelapa muda dan gula merah samar-samar tercium. Hati Kliwon berdesir. Es potong! Jajanan masa kecilnya! Tapi dia harus fokus pada lomba. Dengan berat hati, dia terus mengayuh.
+
+Upaya sabotase Roro berikutnya lebih canggih. Saat melewati sebuah gurun pasir yang pasirnya terbuat dari glitter berwarna perak, Roro menyalakan klakson gramofon Si Merak Uap. Alih-alih bunyi klakson biasa, yang keluar adalah alunan musik gamelan Jawa yang sangat lambat dan meditatif. Tujuannya jelas: membuat lawan mengantuk dan kehilangan konsentrasi. Beberapa peserta memang tampak terpengaruh, menguap lebar dan mengayuh semakin pelan. Tapi Kliwon? Dia justru merasa rileks. Musik itu mengingatkannya pada siaran wayang kulit tengah malam di radio yang sering didengarkan almarhum Mbah Kakungnya. Dia mengayuh dengan ritme yang tenang dan mantap.
+
+Justru Si Kebo Bule yang bereaksi aneh terhadap musik gamelan itu. Belnya tiba-tiba berbunyi sendiri, bukan nada dangdut koplo, tapi melodi singkat yang mirip lagu anak-anak 'Naik Sepeda'. Kliwon mengangkat bahu. Mungkin Si Kebo Bule juga punya kenangan masa kecil.
+
+## Garis Finis, Es Potong, dan Keputusan Besar
+
+Setelah melewati hutan kristal yang menyanyikan lagu-lagu pop tahun 80-an secara sumbang dan menyeberangi sungai lava dingin yang terasa seperti agar-agar blueberry, garis finis mulai terlihat di kejauhan. Garis finis itu adalah sebuah gerbang megah yang terbuat dari roti jahe raksasa, dijaga oleh dua patung kue lapis legit setinggi tiga meter. Di depan gerbang, Pak Lurah Waktu (kini memakai kostum badut sirkus dengan topi tinggi) melambai-lambaikan bendera kotak-kotak yang terbuat dari kain perca.
+
+Roro Jonggrang V.2.0 berada sedikit di depan Kliwon, Si Merak Uap mendesis penuh kemenangan. Kemenangan sudah di depan mata bagi sang *influencer* steampunk. Dia sudah bisa membayangkan konten 'Unboxing Kedelai Sungsang Abadi' yang akan viral di Neo-Batavia.
+
+Kliwon sendiri merasa lelah, sepatunya ternyata benar-benar lecet di bagian tumit, dan perutnya keroncongan hebat. Dia tidak peduli lagi soal kedelai atau kebijaksanaan kosmik. Dia hanya ingin lomba ini selesai dan mencari warung terdekat. Soto ayam Cak Mamat terasa seperti fatamorgana yang menggiurkan di benaknya.
+
+Saat itulah, sekitar lima puluh meter sebelum garis finis, Kliwon melihatnya lagi. Gerobak "ES POTONG KENANGAN MANIS". Pria tua itu sedang menyendokkan es berwarna merah muda ke dalam potongan roti tawar. Lonceng kecilnya berbunyi 'ting-ting-ting'.
+
+Tiba-tiba, sesuatu yang luar biasa terjadi. Si Kebo Bule, seolah memiliki pikirannya sendiri, berbelok tajam ke arah gerobak es potong itu. Kliwon terkejut setengah mati. "Hei! Kebo! Garis finis di sana!" teriaknya sambil mencoba menarik setang. Tapi sepeda tua itu seolah kesetanan. Pedal terasa ringan luar biasa, roda berputar lebih cepat dari sebelumnya. Si Kebo Bule melaju lurus ke arah gerobak es potong dengan kecepatan yang membuat Roro Jonggrang V.2.0 tampak seperti siput mabuk.
+
+"Apa-apaan ini?!" pekik Roro, kaget melihat sepeda onthel butut itu menyalipnya dengan mudah.
+
+Si Kebo Bule melesat melewati gerobak es potong (nyaris menyerempetnya), lalu, karena momentumnya yang luar biasa dan belokan yang aneh, sepeda itu secara tidak sengaja melintasi garis finis dari arah samping, beberapa milidetik sebelum Si Merak Uap yang masih melaju lurus.
+
+Hening sejenak. Pak Lurah Waktu menurunkan bendera kotak-kotaknya dengan bingung. Para penonton (campuran makhluk dari berbagai zaman dan dimensi) terdiam. Bahkan patung kue lapis legit tampak berhenti mengedipkan mata gula mereka.
+
+Lalu, Pak Lurah Waktu (yang kini sudah berganti kostum menjadi penyelam laut dalam lengkap dengan tabung oksigen) mengangkat mikrofon terompet-sempoanya. "Luar biasa! Sebuah manuver tak terduga! Dengan ini dinyatakan... Kliwon Sujiwo dari Sektor Temporal 7G adalah pemenang Lomba Kayuh Lintas Chronosinklastik Infundibulum Tahunan ke-734!"
+
+Kliwon, yang masih shock dan mencoba menghentikan Si Kebo Bule yang kini berputar-putar kecil di dekat gerobak es potong, hanya bisa melongo. Dia menang? Bagaimana bisa?
+
+Upacara penyerahan hadiah berlangsung canggung. Kliwon berdiri di podium tertinggi (yang terbuat dari tumpukan ensiklopedia usang), diapit oleh Roro Jonggrang V.2.0 yang wajahnya masam seperti cuka kedaluwarsa dan seorang alien berbentuk gurita yang berhasil finis ketiga (dia menggunakan tentakelnya untuk mengayuh).
+
+Tiga sosok berjubah misterius maju ke depan. Mereka adalah Juri Kedelai. Tanpa mengucapkan sepatah kata pun, salah satu dari mereka menyerahkan sebuah kotak kayu berukir rumit kepada Kliwon. Di dalamnya, beristirahat di atas bantalan beludru berwarna malam, adalah sebiji kedelai. Tapi ini bukan kedelai biasa. Ukurannya sebesar kepalan tangan orang dewasa, warnanya ungu tua berpendar dengan cahaya lembut, dan permukaannya terasa hangat saat disentuh. Kedelai Sungsang Abadi.
+
+Kliwon menatap biji ajaib itu. Kebijaksanaan kosmik? Kaldu pencerahan? Dia membayangkan harus merebusnya dengan air mata penyesalan pustakawan. Di mana dia bisa menemukan pustakawan yang sedang menyesal? Dan kalaupun ketemu, bagaimana cara memintanya menangis ke dalam panci? Terlalu merepotkan.
+
+Sementara itu, perutnya kembali bernyanyi lagu keroncong yang menyayat hati. Matanya tanpa sengaja melirik ke arah gerobak es potong, lalu membayangkan kuah soto Cak Mamat yang mengepul. Sebuah ide gila (atau mungkin sangat waras, tergantung sudut pandang) muncul di benaknya.
+
+Dia berdehem, lalu menoleh ke Pak Lurah Waktu. "Pak Lurah," katanya dengan suara agak serak. "Hadiah ini... boleh ditukar tidak?"
+
+Pak Lurah Waktu (kini berpakaian seperti Firaun Mesir lengkap dengan hiasan kepala ular kobra) tampak terkejut. "Ditukar? Dengan apa, wahai juara?"
+
+Kliwon menunjuk ke arah poster lusuh yang entah bagaimana bisa tertempel di salah satu tiang gerbang roti jahe. Poster Warung Soto Cak Mamat. "Dengan itu, Pak. Voucher makan soto gratis sebulan."
+
+Hening lagi. Lebih lama dari sebelumnya. Roro Jonggrang V.2.0 tersedak uapnya sendiri. Gurita juara ketiga mengganti warna kulitnya menjadi hijau pucat karena tidak percaya. Bahkan Juri Kedelai berhenti mengetuk-ngetukkan biji kedelai kering mereka (yang selama ini mereka lakukan tanpa henti).
+
+Pak Lurah Waktu tampak berpikir keras, kostumnya berganti-ganti dengan cepat – koboi, samurai, dokter abad pertengahan, robot – sebelum akhirnya kembali menjadi Firaun. "Sebuah permintaan yang... unik," katanya perlahan. "Tapi, semangat sportivitas antar-waktu menjunjung tinggi kebahagiaan pemenang. Baiklah! Permintaan dikabulkan!" Dengan lambaian tangannya, Kedelai Sungsang Abadi di tangan Kliwon menghilang, digantikan oleh selembar kertas mengkilap: Voucher Makan Soto Gratis Sebulan Penuh di Warung Cak Mamat, Sah dan Tidak Dapat Dipindahtangankan.
+
+Kliwon tersenyum lebar, senyum tulus pertama sepanjang hari itu. Dia melompat turun dari podium, mengabaikan tatapan tak percaya dan kemarahan Roro (yang mesin uapnya kini benar-benar mogok). Dia menuntun Si Kebo Bule (yang tampak puas dan sudah tidak tertarik lagi pada es potong) menjauh dari keramaian antar-waktu itu.
+
+Para Juri Kedelai saling berpandangan (meskipun wajah mereka tak terlihat), lalu salah satu dari mereka mulai mengetuk-ngetukkan biji kedelainya lagi. Kali ini, iramanya terdengar aneh... seperti desahan panjang yang pasrah, diikuti nada singkat yang mirip orang mengangkat bahu. Mungkin, kebijaksanaan kosmik memang tidak ada apa-apanya dibandingkan semangkuk soto ayam hangat setelah hari yang panjang dan absurd. Atau mungkin, mereka hanya berpikir, "Ya sudahlah."
+
+Malam itu, Kliwon Sujiwo duduk di bangku kayu Warung Cak Mamat, menyeruput kuah soto pertamanya dari jatah gratis sebulan. Si Kebo Bule terparkir manis di luar, belnya sesekali berbunyi pelan, memainkan nada lagu 'Naik Sepeda'. Hidup mungkin masih kelabu kecoklatan, tapi setidaknya untuk sebulan ke depan, ada kepastian semangkuk soto ayam hangat yang menantinya. Dan itu, bagi Kliwon, sudah cukup kosmik.
+
+---
+**Illustration:** "An absurd, chaotic scene at the finish line of an interdimensional bicycle race. In the foreground, Kliwon Sujiwo, a bewildered-looking Indonesian man in simple clothes, rides his ancient black Dutch-style bicycle (`sepeda onthel`) named 'Si Kebo Bule'. The bicycle has just accidentally swerved across a gingerbread arch finish line, chasing after a small, old-fashioned ice cream cart (`gerobak es potong`) pushed by an old man. In the background, slightly behind Kliwon, is 'Roro Jonggrang V.2.0', a steampunk woman on a complex, steam-emitting bicycle, looking furious. Other bizarre racers are visible: a Viking on a bone-bike, a Victorian lady on a clockwork tricycle, a cloaked figure on a light-bike. The race official, 'Pak Lurah Waktu', wearing a clown costume, looks confused holding a checkered flag. Floating near the finish line podium is a large, glowing purple soybean, the 'Kedelai Sungsang Abadi'. The overall style should be whimsical, chaotic, and humorous, reminiscent of Douglas Adams' visual absurdity but uniquely Indonesian/Southeast Asian steampunk/fantasy mix. Vibrant colors contrasting with Kliwon's mundane appearance."

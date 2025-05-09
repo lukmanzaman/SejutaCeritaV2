@@ -1,0 +1,88 @@
+# Orkestrasi Apartemen Blok Tujuh
+
+Pak Pujo Pragolo adalah seorang pria yang hidup demi presisi. Bukan sekadar presisi biasa yang Anda temukan dalam keseimbangan buku kas kecil atau kesimetrisan tumpukan kertas di meja—oh, bukan—Pak Pujo mendambakan presisi kosmik, presisi absolut yang mengatur rotasi planet dan jadwal keberangkatan kereta api antargalaksi (jika saja ada dan jika saja ia bisa mengaturnya). Karirnya selama empat puluh tahun di Departemen Regulator Regulasi Regulasi telah menempa jiwanya menjadi instrumen audit yang sempurna, mampu mendeteksi penyimpangan sepersekian milimeter dalam formulir pengajuan izin mendirikan kandang hamster atau deviasi nol koma nol nol satu persen dalam standar kelengkungan pisang yang diimpor dari Republik Pisang Tropikalia (sebuah negara yang keberadaannya masih diperdebatkan oleh divisi kartografi departemen lain).
+
+Maka, pensiun seharusnya menjadi surga ketenangan baginya. Sebuah eksistensi yang diatur oleh detak jam dinding dan keheningan yang terukur di unit apartemennya di Perumahan Presisi Paripurna Blok Tujuh—sebuah kompleks hunian yang namanya menjanjikan keteraturan namun seringkali gagal memenuhinya dengan cara-cara yang spektakuler dan birokratis. Namun, surga ketenangan Pak Pujo terusik oleh dua anomali audio yang menggerogoti kewarasannya lapis demi lapis: Jam Dinding merek KronosKonfus 3000X dan seekor jangkrik anonim.
+
+Jam dinding itu bukan sembarang penunjuk waktu. Benda itu adalah hadiah perpisahan dari rekan-rekan kerjanya, dipilih, ironisnya, oleh komite pengadaan barang yang terkenal karena ketidakbecusannya. KronosKonfus 3000X memiliki desain minimalis yang menyakitkan mata—lingkaran plastik berwarna beige kusam dengan jarum-jarum hitam tipis—tetapi perilakunya jauh dari minimal. Ia tidak hanya berdetak; detaknya seringkali tersandung ritme, kadang melambat seolah merenungkan makna waktu, kadang mempercepat seolah dikejar tenggat pajak. Lebih buruk lagi, pada interval yang tak terduga, jam itu akan mengeluarkan suara *mendesah* pelan, suara lelah seorang birokrat tua setelah rapat anggaran yang panjang. Kadang, sangat jarang, ia bahkan bersenandung—fragmen lagu mars perjuangan yang nadanya sedikit fals, atau lagu pengantar tidur anak-anak yang menyeramkan di tengah malam buta.
+
+Dan kemudian ada jangkrik itu. Suaranya bukan "krik-krik" pedesaan yang menenangkan. Tidak. Ini adalah "KRIiiiIIIIkkk-KRIK-krik-krik-KRIiiiIK?" yang tajam, menusuk, dan tampaknya muncul dari segala arah sekaligus. Yang paling menyiksa Pak Pujo adalah ketidakteraturannya. Ia bisa diam selama berjam-jam, membiarkan Pak Pujo hampir lupa akan keberadaannya, hanya untuk meledak dalam serangkaian siulan hiruk-pikuk tepat ketika jarum detik KronosKonfus mencapai angka dua belas, atau lebih buruk lagi, tepat ketika Pak Pujo sedang mencoba menghitung jumlah semut yang melintasi ubin dapurnya (sebuah hobi baru untuk menjaga ketajaman auditif dan visualnya). Di rak buku yang jarang disentuh, sebuah metronom antik berbentuk platipus kayu—warisan dari paman buyutnya yang seorang konduktor orkes gamelan avant-garde—mengumpulkan debu, saksi bisu kekacauan ritmis di apartemen itu.
+
+## Investigasi Awal dan Tetangga Eksentrik
+
+Upaya awal Pak Pujo untuk mengembalikan hegemoni keheningan di apartemennya berlangsung singkat dan memalukan. Semprotan serangga aerosol berkekuatan industri hanya berhasil membuat tirai jendelanya berbau seperti lemon kimia dan menyebabkan KronosKonfus terbatuk-batuk selama lima menit (sebuah perilaku baru yang mengkhawatirkan). Menutup ventilasi udara dengan selotip tebal hanya menciptakan efek sauna ringan dan membuat suara jangkrik terdengar lebih teredam, seolah-olah ia sekarang sedang berbisik-bisik konspirasi dari balik dinding.
+
+Kecurigaan Pak Pujo tak pelak jatuh pada tetangga sebelah, Ibu Retno Rembulan. Ibu Retno adalah seorang wanita paruh baya dengan kecintaan berlebihan pada syal berwarna cerah dan dunia artropoda. Ia dikenal di seluruh Perumahan Presisi Paripurna sebagai peternak "Jangkrik Desainer Kultural". Bukan jangkrik biasa, pikir Ibu Retno, tapi jangkrik yang dikurasi secara sonik, masing-masing dengan "profil vokal" unik yang dirancang untuk membangkitkan suasana hati tertentu—dari "Tenang Senja di Sawah Tebu" hingga "Euforia Pasar Malam Setelah Gajian".
+
+Dengan tekad membara seorang auditor yang mencium ketidakberesan dalam laporan keuangan, Pak Pujo mengetuk pintu Ibu Retno. Pintu terbuka, dan aroma lembap tanah dan sedikit mentimun (yang kemudian diketahui adalah bagian dari diet khusus jangkrik) menyambutnya.
+
+"Pak Pujo! Tumben sekali mampir," sapa Ibu Retno, syal jingganya berkibar sedikit saat ia bergerak. "Mau lihat koleksi terbaru saya? Jangkrik seri 'Meditasi Minimalis Zen', suaranya seperti pasir jatuh di kuil kuno. Sangat menenangkan."
+
+"Ibu Retno," Pak Pujo memulai dengan nada formalitas yang biasa ia gunakan saat menginterogasi kepala dinas yang diduga menyalahgunakan dana alat tulis kantor, "Saya datang sehubungan dengan gangguan sonik yang berasal dari, atau setidaknya berdekatan dengan, unit apartemen Anda."
+
+Ibu Retno mengerjap. "Gangguan sonik? Maksud Bapak... musik alam?"
+
+"Saya maksud adalah suara jangkrik," kata Pak Pujo tegas. "Seekor jangkrik. Yang sangat tidak teratur dan mengganggu jadwal presisi hidup saya."
+
+Ibu Retno tampak tersinggung. "Pak Pujo, jangkrik-jangkrik saya adalah seniman. Mereka memiliki ritme internal yang kompleks. Tidak mungkin mereka 'tidak teratur'. Mungkin Bapak salah dengar? Jangkrik 'Balada Hujan Gerimis' saya memang kadang sedikit melankolis temponya, tapi selalu konsisten." Ia membungkuk sedikit, berbisik konspiratif, "Atau... jangan-jangan ini jangkrik liar? Jangkrik tak berizin? Mereka kadang tertarik pada aura orang-orang yang terlalu... kaku. Mungkin aura presisi Bapak menarik jenis serangga anarkis?"
+
+Pak Pujo mundur selangkah, terperangah oleh logika absurd tersebut. Aura presisi menarik serangga anarkis? Ini lebih buruk dari peraturan tentang standar minimum kilauan gagang pintu kantor pemerintah. Ia menggumamkan sesuatu tentang perlunya investigasi lebih lanjut dan mundur kembali ke apartemennya, kini lebih bingung dan paranoid dari sebelumnya. Malam itu, suara jangkrik terdengar lebih mengejek, dan KronosKonfus 3000X mulai mendesah lebih sering, seolah ikut berempati pada penderitaan pemiliknya, atau mungkin menertawakannya.
+
+## Kedatangan Sang Spesialis Audio-Temporal
+
+Setelah seminggu penuh penderitaan auditif, di mana suara jangkrik tampak berkolaborasi dengan desahan KronosKonfus untuk menciptakan simfoni kegilaan pribadi, Pak Pujo menyerah pada solusi konvensional. Ia membuka buku telepon digitalnya (yang disinkronkan setiap jam dengan server waktu atomik, tentu saja) dan mencari kategori yang paling tidak masuk akal yang bisa ia temukan: "Spesialis Anomali Audio-Temporal". Hanya ada satu entri: "Mas Bejo Bengkel: Memecahkan Misteri Bunyi yang Tidak Seharusnya Ada Sejak Zaman Batu Mengeluarkan Nada Sumbang".
+
+Mas Bejo Bengkel tiba keesokan harinya, mengendarai sepeda motor modifikasi yang knalpotnya mengeluarkan kepulan asap berwarna lavender dan suara seperti kucing tersedak. Ia membawa sebuah koper aluminium besar yang tampak lebih cocok untuk berisi perangkat nuklir daripada alat reparasi. Mas Bejo sendiri adalah pria kurus dengan kacamata tebal dan senyum permanen yang tampak sedikit tidak pada tempatnya, seolah dipinjam dari iklan pasta gigi yang gagal.
+
+"Ah, Pak Pujo Pragolo," sapanya riang, menjabat tangan Pak Pujo dengan antusiasme yang berlebihan. "Kasus klasik interferensi sonik lintas-dimensi minor, saya duga? Atau mungkin sekadar resonansi frekuensi silang temporal?"
+
+Pak Pujo hanya bisa menatap kosong. "Ada... suara jangkrik. Dan jam saya... aneh."
+
+"Tentu saja!" seru Mas Bejo, membuka kopernya yang ternyata berisi serangkaian alat yang membingungkan: garpu tala raksasa yang berdengung pelan, sebuah alat mirip stetoskop dengan corong berbentuk bunga terompet, botol-botol kecil berisi cairan berwarna-warni yang diberi label seperti "Ekstrak Keheningan Sub-Atomik" dan "Pelumas Paradoks Waktu", serta sebuah perangkat genggam dengan banyak antena berkedip yang disebutnya "Detektor Disrupsi Ritmis".
+
+Selama dua jam berikutnya, Mas Bejo melakukan serangkaian tindakan diagnostik yang lebih mirip ritual perdukunan teknologi daripada perbaikan. Ia mengetuk-ngetuk dinding dengan garpu tala, mengendus udara di sekitar KronosKonfus dengan ekspresi seorang pencicip anggur profesional ("Hmm, ada sedikit aroma ketidakpastian kronologis di sini..."), dan mengarahkan Detektor Disrupsi Ritmis ke segala penjuru ruangan, yang merespons dengan serangkaian bunyi bip, bip, dan gelegar statis yang tidak berarti apa-apa bagi Pak Pujo.
+
+"Diagnosis awal saya," kata Mas Bejo akhirnya, sambil menyeka keringat di dahinya dengan sapu tangan bermotif lubang hitam. "Ada kemungkinan terjadi pergeseran kuantum lokal yang menyebabkan entitas sonik non-korporeal—seperti suara jangkrik primordial—terjebak dalam simpul temporal yang diciptakan oleh ketidakteraturan osilasi kristal jam dinding Bapak. Solusinya? Mungkin perlu rekalibrasi medan harmonik menggunakan... nah, ini," ia mengeluarkan sebuah alat yang tampak seperti pengocok telur yang dimodifikasi dengan kabel-kabel berwarna pelangi.
+
+Mas Bejo mulai 'mengkalibrasi' KronosKonfus dengan alat pengocok telur kuantumnya. Hasilnya adalah serangkaian percikan api kecil, bau ozon samar, dan jam dinding itu sekarang, selain berdetak tak menentu dan mendesah, juga mulai bersenandung lagu pengantar tidur anak-anak yang sama pada jam 3 pagi setiap malam, dengan nada yang membuat bulu kuduk berdiri. Suara jangkrik? Tetap ada, mungkin sedikit lebih keras.
+
+"Pekerjaan selesai!" kata Mas Bejo ceria, menyerahkan tagihan yang jumlah nolnya membuat Pak Pujo pusing. "Tagihan ini dihitung berdasarkan formula standar kami: Tingkat Anomali dikalikan Koefisien Kebingungan Klien, ditambah biaya Amortisasi Paradoks."
+
+## Simfoni di Ambang Kewarasan
+
+Ditinggal sendirian dengan jam dinding yang kini berperilaku lebih aneh dari sebelumnya dan suara jangkrik yang tak kunjung hilang, kewarasan Pak Pujo mulai menipis seperti anggaran departemen di akhir tahun fiskal. Ia mencoba langkah putus asa: melapisi dinding kamarnya dengan karton telur bekas dan beberapa matras yoga kedaluwarsa yang ia temukan di gudang Perumahan Presisi Paripurna (yang secara teknis melanggar setidaknya tujuh belas peraturan tata ruang dan estetika kompleks). Hasilnya? Suara jangkrik itu, entah bagaimana, terdengar lebih jernih, seolah ruangan itu kini menjadi studio rekaman pribadinya.
+
+Pak Pujo mulai merekam suara jangkrik itu dengan ponselnya, memutarnya kembali dengan kecepatan lambat, lalu sangat lambat. Ia menjadi yakin bahwa siulan dan kerikan itu bukan sekadar kebisingan acak. Itu adalah kode. Mungkin pesan dari dimensi lain? Peringatan tentang audit kosmik yang akan datang? Atau mungkin... resep rahasia acar mentimun Ibu Retno? Narator dalam kepalanya, yang terdengar semakin mirip Pak Pujo sendiri dalam mode audit penuh, mulai mempertanyakan validitas realitas. Apakah jam itu benar-benar mendesah, atau itu hanya suara pipa air tua? Apakah jangkrik itu nyata, atau manifestasi sonik dari stres pensiun dan paparan birokrasi selama puluhan tahun? Dunia luar tampak kabur, satu-satunya realitas adalah detak jam yang salah, desahan mekanis, dan KRIiiiIIIIkkk yang menusuk.
+
+Suatu sore, dalam puncak frustrasinya setelah KronosKonfus memutuskan untuk menyanyikan lagu ulang tahun (bukan hari ulang tahunnya) selama lima menit penuh, Pak Pujo menggebrak meja kerjanya. Getarannya menjalar ke rak buku, dan metronom platipus kayu itu terjatuh ke lantai dengan bunyi *gedebuk* yang lembut. Anehnya, metronom itu tidak rusak. Sebaliknya, pendulumnya mulai berayun, mengeluarkan bunyi 'tak-tok-tak-tok' yang stabil dan menenangkan.
+
+Dan kemudian keajaiban (atau mungkin hanya kebetulan statistik yang sangat tidak mungkin) terjadi. Suara jangkrik yang tadinya sporadis dan menusuk tiba-tiba berubah. KRIiiiIIIIkkk-KRIK-krik-krik-KRIiiiIK? kini mengikuti irama metronom dengan sempurna. Tak-KRIiiiIIIIkkk-tok-KRIK-tak-krik-tok-krik-tak-KRIiiiIK? Polanya menjadi jelas, teratur, hampir musikal dalam absurditasnya.
+
+Untuk pertama kalinya, Pak Pujo merasa mendapatkan petunjuk. Dengan metronom yang masih berdetak ritmis di lantai, ia mendekati KronosKonfus 3000X. Suara jangkrik yang tersinkronisasi kini terdengar jelas berasal dari *arah* jam dinding itu. Dengan mata setajam elang auditor yang mencari angka janggal di laporan setebal kamus, ia memeriksa permukaan beige kusam itu. Telinganya, yang kini terkalibrasi oleh metronom, menangkap sumber suara dengan presisi baru. Tepat di dekat angka 7, ada garis tipis yang hampir tak terlihat, seperti goresan pensil yang sangat halus.
+
+Dengan jari gemetar karena antisipasi dan sedikit ketakutan akan apa yang mungkin ia temukan (mungkin portal ke dimensi lain yang dihuni jangkrik birokrat?), Pak Pujo menyelipkan ujung pembuka surat (tentu saja, sebuah pembuka surat standar pemerintah seri P-7b) ke celah itu dan mencongkelnya dengan hati-hati.
+
+*Klik.*
+
+Sebuah panel kecil terbuka, memperlihatkan... bukan jeroan jam biasa. Bukan baterai, bukan roda gigi standar. Di dalamnya, bertengger di atas mekanisme kecil yang rumit, ada sebuah jangkrik mekanis mungil, terbuat dari kuningan dan kawat halus, dengan kaki-kaki kecil yang bergerak naik turun seiring dengan bunyi 'Krik!' yang kini ia sadari sebagai suara mekanis murni. Jangkrik itu tampak seperti produk kerajinan tangan seorang pembuat jam gila dengan terlalu banyak waktu luang. Di dasar kompartemen kecil itu, terukir tulisan tangan yang rapi namun penuh dendam: *"Salam hangat dari Divisi Keluhan Tak Terjawab. Semoga hari Anda penuh ritme!"*
+
+Jangkrik itu tidak nyata. Ia adalah sebuah lelucon mekanis. Sebuah sabotase birokratis tingkat tinggi yang tersembunyi di depan mata (atau telinga) selama ini.
+
+## Harmoni Baru yang Absurd
+
+Rasa kemenangan Pak Pujo berlangsung sekitar 4,7 detik sebelum digantikan oleh rasa absurditas yang luar biasa. Ia telah berperang melawan suara jangkrik imajiner, mencurigai tetangganya yang eksentrik, memanggil spesialis anomali audio-temporal yang jelas-jelas penipu, dan hampir kehilangan kewarasannya—semua karena lelucon kecil dari divisi yang mungkin bahkan tidak ada lagi.
+
+Ia tergoda untuk mencabut jangkrik mekanis itu, menghancurkannya menjadi debu kuningan. Tapi kemudian ia teringat klausul aneh dalam garansi KronosKonfus 3000X (yang ia baca seluruhnya saat pertama kali menerimanya, tentu saja): "Garansi mencakup *gangguan fauna mekanis minor* hanya jika mekanisme tersebut tidak dirusak atau dipindahkan oleh pihak yang tidak berwenang (termasuk, namun tidak terbatas pada, pemilik jam)." Merusak jangkrik itu akan membatalkan garansi untuk jam yang sudah jelas-jelas rusak. Logika birokrasi, bahkan dalam bentuknya yang paling absurd, tetap menang.
+
+Pak Pujo menatap jam dinding yang sesekali masih mendesah. Ia melihat jangkrik mekanis yang kini berbunyi selaras dengan metronom platipus di lantai. Sesuatu dalam dirinya bergeser. Mungkin presisi absolut bukanlah tujuan akhir. Mungkin ada keindahan—atau setidaknya, ketertarikan—dalam kekacauan yang teratur.
+
+Dengan semangat baru yang aneh, ia mengambil metronom itu dan meletakkannya dengan hati-hati di meja sebelah jam dinding. Ia menyetel temponya agar sedikit lebih lambat. Lalu, dengan menggunakan pengetahuannya yang mendalam tentang mekanisme presisi (dan sedikit keberuntungan), ia berhasil menyetel ulang jarum detik KronosKonfus agar detaknya—meskipun masih tidak sempurna—lebih sering selaras dengan metronom dan jangkrik mekanis.
+
+Hasilnya adalah sebuah orkestrasi yang aneh dan tak terduga. Detak jam yang sedikit pincang, desahan mekanis sesekali, 'tak-tok' metronom yang stabil, dan 'Krik-krik' jangkrik kuningan kini menyatu dalam sebuah ritme yang kompleks namun—anehnya—tidak lagi mengganggu. Itu adalah simfoni kecil dari absurditas apartemennya.
+
+Hari-hari berikutnya membawa kedamaian yang ganjil bagi Pak Pujo. Ia mendapati dirinya menikmati konser mini yang berlangsung di dindingnya. Ibu Retno mampir suatu hari, tertarik oleh "komposisi audio-insektomorfik yang menarik" yang samar-samar terdengar dari lorong. Ia sangat terkesan ("Sebuah dialog menarik antara temporalitas mekanis dan arketipe sonik serangga!") dan mengusulkan kolaborasi untuk pameran seni avant-garde berikutnya. Mas Bejo mengirimkan tagihan tambahan untuk "konsultasi harmonisasi pasca-anomali jarak jauh", yang Pak Pujo bayar tanpa protes, menganggapnya sebagai biaya tiket untuk pertunjukan paling aneh di kota.
+
+Pak Pujo Pragolo, mantan Regulator Regulasi Regulasi, kini adalah konduktor tak disengaja dari orkestra paling absurd di Perumahan Presisi Paripurna Blok Tujuh. Ia menemukan bahwa presisi bisa ditemukan di tempat yang paling tidak terduga, bahkan dalam harmoni antara jam dinding yang lelah, jangkrik mekanis pendendam, dan metronom berbentuk platipus. Dan entah bagaimana, itu terasa... benar. Setidaknya, cukup benar untuk saat ini.
+
+---
+**Illustration:** "An elderly, overly meticulous Indonesian man (Pak Pujo) in a slightly messy apartment room lined with egg cartons, conducting with intense focus using a standard government-issue letter opener. Before him, on a table, sits a cheap beige wall clock (KronosKonfus 3000X) with a tiny brass mechanical cricket visible inside a small open panel near the number 7, and an antique wooden platypus-shaped metronome ticking beside it. The scene should have a humorous, slightly absurd, and strangely harmonious atmosphere."

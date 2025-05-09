@@ -1,0 +1,186 @@
+# Perkara Serat dan Busa Beraroma Melati
+
+## Babak Pertama: Panggilan Tugas Suci
+
+Argyle Pipet menyesuaikan letak kacamatanya yang bertengger di ujung hidung mancungnya—sebuah hidung yang, konon menurut legenda keluarganya (yang keakuratannya selalu diragukan, terutama oleh Argyle sendiri), mampu mengendus sehelai serat kapas liar dari jarak tiga blok perkantoran. Pagi itu, hidungnya berkedut bukan karena kapas liar, melainkan karena panggilan tugas yang jauh lebih mendesak, lebih fundamental bagi tatanan alam semesta tekstil: inspeksi mendadak kebersihan kantong.
+
+Kantor Argyle, markas besar Divisi Kebersihan Kantong Internal Kota Praja Sejahtera Sentosa (yang namanya sengaja dibuat panjang dan membosankan untuk menghalau pengunjung iseng), adalah monumen bagi obsesi steril. Dindingnya berwarna putih klinis, lantainya berkilauan bagai cermin yang baru digosok dengan air mata malaikat (atau setidaknya, pembersih lantai merek "Kilap Surgawi" yang harganya membuat anggaran kota sedikit menangis), dan udaranya disaring melalui tujuh lapis filter HEPA yang masing-masing dijaga oleh petugas keamanan berjas hazmat mini yang dibayar per jam untuk terlihat mengancam pada partikel debu. Di mejanya, yang terbuat dari bahan anti-statis yang sama digunakan di ruang operasi satelit, hanya ada tiga benda: sebuah mikroskop elektron portabel dengan lensa sebesar kue bulan, satu set pinset berlapis platinum dengan ujung setipis kesabaran birokrat, dan sebuah map berwarna krem pucat yang isinya dijaga kerahasiaannya melebihi resep rahasia minuman bersoda paling terkenal di galaksi. Map itu berisi kasus hari ini: Kantong Kemeja Kiri Atas, Milik Jamhari Kancinglepas.
+
+"Jamhari Kancinglepas," gumam Argyle, membolak-balik lembaran data dalam map dengan sarung tangan katun Mesir murni. "Pekerjaan: Penyetem garpu tala independen – profesi yang secara inheren rentan terhadap akumulasi residu sonik di area kantong. Status Kantong: Tidak Terdefinisi, Berpotensi Menjadi Sarang Kekacauan Mikro, mungkin juga tempat persembunyian kuman yang bercita-cita tinggi." Hidungnya berkedut lagi, kali ini dengan intensitas yang menunjukkan kemungkinan adanya pelanggaran standar kebersihan tingkat tiga atau bahkan empat. Ini bukan sekadar pekerjaan; ini adalah panggilan jiwa, perang salib melawan kekusutan dan noda samar. Dunia mungkin tidak peduli pada ekosistem debu, remah biskuit jahe, atau serat karpet tak dikenal yang bersembunyi di lipatan saku celana atau kemeja, tetapi Argyle Pipet peduli dengan intensitas yang biasanya hanya ditemukan pada penggemar fanatik tim olahraga yang selalu kalah. Dia adalah benteng terakhir melawan entropi tekstil, ksatria penjaga kemurnian serat.
+
+Dia meraih jas inspeksinya—sebuah mahakarya sartorial berwarna abu-abu netral yang dirancang khusus tanpa kantong sama sekali, sebuah keputusan desain yang memicu perdebatan sengit selama tiga bulan di komite pengadaan seragam Divisi. Ketiadaan kantong ini, menurut Argyle, penting untuk menghindari konflik kepentingan, bias pro-kantong, atau godaan untuk menyimpan permen mint. Di kerahnya tersemat sebuah bros kecil berbentuk kaca pembesar yang terbuat dari kristal Swarosvki asli, berfungsi ganda sebagai simbol otoritas dan alat darurat untuk menyalakan api jika terjebak di alam liar (meskipun alam liar yang paling mungkin dihadapi Argyle adalah tumpukan cucian kotor). Di suatu tempat di lapisan terdalam jas itu, terselip sebuah botol semprot mungil berisi larutan pendeteksi noda ultra-violet rahasia, formula yang diwariskan dari inspektur kepala sebelumnya yang pensiun setelah mengalami trauma mendalam akibat menemukan fosil separuh roti lapis keju di saku jaket seorang walikota. Detail kecil yang tampaknya sepele, botol semprot itu, jarang sekali digunakan Argyle, lebih sering berfungsi sebagai pemberat kertas darurat ketika angin dari sistem ventilasi kantornya yang terlalu bersemangat mengancam akan menerbangkan formulir inspeksi tiga rangkapnya.
+
+Perjalanan menuju kediaman Pak Jamhari Kancinglepas adalah sebuah opera tersendiri bagi Argyle, sebuah simfoni ketidaknyamanan higienis. Dia menaiki trem kota dengan keengganan yang nyaris kasat mata, memilih berdiri di sudut paling sepi, tangannya tersembunyi di balik punggung seolah sedang menyembunyikan hadiah Nobel Kebersihan. Dia menghindari kontak fisik atau, lebih buruk lagi, kontak serat dengan sesama penumpang, yang pakaiannya tampak seperti medan pertempuran mikroorganisme. Dia membayangkan triliunan bakteri, virus, dan spora jamur berpesta pora di atas kain-kain murah yang dikenakan orang-orang di sekitarnya, sebuah pemikiran yang membuatnya sedikit mual dan memaksanya untuk melakukan latihan pernapasan anti-kontaminasi yang diajarkan dalam pelatihan lanjutan Divisi. Dia bersumpah bisa mencium aroma samar kaos kaki bekas dan harapan yang pupus dari penumpang di sebelahnya.
+
+## Interogasi Serat Halus
+
+Apartemen Pak Jamhari terletak di lantai tujuh sebuah bangunan yang tampak lelah secara arsitektural, seolah-olah bangunannya sendiri butuh tidur siang yang panjang, secangkir kopi kuat, dan mungkin sesi terapi kelompok untuk gedung-gedung apartemen yang kurang diapresiasi. Pintunya berwarna cokelat kusam dengan nomor '7G' yang sedikit miring, seolah menyerah pada gravitasi dan keputusasaan umum. Argyle mengetuk tiga kali, ketukan yang presisi dan berirama, seperti metronom yang mengukur ketidaksabaran higienisnya yang mulai menipis, setiap ketukan adalah pernyataan halus tentang standar kebersihan yang akan segera ditegakkan.
+
+Pintu terbuka dengan derit pelan yang menyiratkan engsel yang sudah lama tidak mengenal minyak pelumas, memperlihatkan seorang pria paruh baya dengan rambut acak-acakan seperti sarang burung yang ditinggalkan penghuninya secara mendadak. Ekspresi wajahnya tampak permanen terkejut, seolah-olah dia baru saja menyadari bahwa kunci mobilnya tertinggal di dalam kulkas bersama dengan makna hidup. Ini pasti Jamhari Kancinglepas, target inspeksi hari ini.
+
+"Ya? Ada yang bisa diban— oh," kata Pak Jamhari, matanya terpaku pada bros kaca pembesar berkilauan di kerah Argyle. Pengenalan seketika itu menunjukkan reputasi Divisi yang, meski sering diejek secara diam-diam, cukup menakutkan bagi warga biasa. "Anda... Anda dari Divisi itu, ya? Divisi... Saku Bersih atau semacamnya?"
+
+"Divisi Kebersihan Kantong Internal Kota Praja Sejahtera Sentosa," Argyle mengoreksi dengan nada datar yang dipenuhi otoritas steril. Nama lengkap Divisi harus selalu diucapkan untuk efek birokrasi maksimal. "Argyle Pipet. Saya di sini untuk melakukan inspeksi rutin terjadwal tak terduga pada kantong kemeja kiri atas Anda. Ini bukan latihan."
+
+Pak Jamhari tampak semakin bingung, seperti seseorang yang mencoba memahami instruksi perakitan furnitur Swedia dalam bahasa Klingon. "Kantong kemeja... kiri atas? Yang mana?" Dia melihat ke bawah, ke kemeja flanel kotak-kotak yang sedang dikenakannya, yang memiliki noda samar yang mencurigakan mirip saus spageti atau mungkin cat air. "Yang ini? Tapi saya baru pakai kemarin..."
+
+"Bukan yang itu," kata Argyle, sedikit tidak sabar, menahan keinginan untuk menyemprot kemeja flanel itu dengan larutan disinfektannya. "Menurut data kami, berdasarkan formulir pendaftaran tekstil wajib nomor FPT-1138/B/Rev.2, target inspeksi adalah kemeja katun biru langit Anda, nomor registrasi tekstil KTB-78X/JL. Mohon kenakan kemeja tersebut untuk keperluan verifikasi dan analisis mendalam."
+
+Pak Jamhari menggaruk kepalanya, menyebabkan beberapa helai rambut jatuh ke bahunya seperti konfeti kesedihan. "Oh, kemeja biru langit itu. Yang agak tipis itu ya? Sebentar." Dia menghilang ke dalam apartemen yang remang-remang, meninggalkan Argyle berdiri di ambang pintu, hidungnya sudah mulai bekerja lembur, menganalisis buket aroma kompleks yang terdiri dari kamper, debu buku tua, sisa makan malam kemarin (kemungkinan kari ayam), dan... sesuatu yang lain? Sesuatu yang bersih secara agresif, tajam, dan sedikit... floral? Melati? Aneh. Aroma melati di apartemen seorang penyetem garpu tala independen terasa sama tidak pada tempatnya seperti penguin di gurun Sahara.
+
+Beberapa menit kemudian, yang terasa seperti keabadian bagi Argyle yang sistem kekebalannya mulai panik, Pak Jamhari kembali mengenakan kemeja biru langit yang dimaksud. Kemeja itu tampak sedikit kusut, seolah baru ditarik dari dasar tumpukan cucian, tetapi kantong di dada kirinya terlihat... mencurigakan. Mencurigakan bukan karena kotor, tapi justru karena terlalu rapi. Terlalu bersih. Terlalu... kosong secara struktural. Seolah-olah kantong itu baru saja menjalani detoksifikasi spiritual.
+
+"Baiklah, Tuan Kancinglepas," ujar Argyle, mengeluarkan mikroskop elektron portabelnya dari tas anti-goncangannya. "Mohon berdiri tegak, relaks, dan jangan bernapas terlalu dekat dengan area inspeksi. Partikel aerosol dari pernapasan dapat mengkontaminasi sampel."
+
+Argyle mendekatkan mikroskopnya ke kantong dengan kehati-hatian seorang ahli bedah saraf yang sedang menangani aneurisma yang sangat pemarah. Dia menyalakan lampu LED kecil di ujungnya, yang memancarkan cahaya putih dingin ke permukaan kain katun biru. Keheningan mencekam menyelimuti ruangan, hanya terganggu oleh suara napas tertahan Pak Jamhari yang terdengar seperti peluit rusak dan dengungan samar dari mikroskop yang sedang memetakan lanskap mikro kantong tersebut.
+
+"Hmm," gumam Argyle, alisnya berkerut di balik kacamata. "Menarik. Sangat menarik."
+
+"Ap... Apa yang menarik, Pak Inspektur?" tanya Pak Jamhari, suaranya sedikit bergetar, mungkin karena takut akan temuan serat ilegal atau remah biskuit yang tidak terdaftar.
+
+"Tidak ada serat asing," kata Argyle, matanya masih terpaku pada lensa okuler, seolah sedang menatap ke dalam jiwa kantong itu sendiri. "Tidak ada remah makanan, bahkan yang mikroskopis sekalipun. Tidak ada debu standar rumah tangga tipe A maupun B. Tidak ada jejak partikel kulit mati. Bahkan tidak ada residu deterjen standar yang biasanya meninggalkan jejak fosfat samar." Dia menegakkan tubuh, menatap Pak Jamhari dengan tatapan tajam yang bisa membelah atom (atau setidaknya, membuat orang merasa sangat bersalah karena tidak menyetrika). "Kantong ini... steril. Hampir terlalu steril. Melebihi standar kebersihan Grade AAA++ yang biasanya hanya dicapai di laboratorium semikonduktor."
+
+Pak Jamhari menelan ludah, jakunnya naik turun seperti yoyo yang gugup. "Ya... saya memang baru mencucinya kemarin. Pakai sabun baru, sepertinya agak kuat."
+
+"Sabun baru?" Alis Argyle terangkat satu milimeter, sebuah ekspresi keterkejutan maksimal dalam kamus emosionalnya yang terbatas. "Merek apa? Tolong spesifik."
+
+"Eh... Bening Kilau, kalau tidak salah. Yang ada gambar bunga melatinya itu di botolnya. Baunya enak, sih."
+
+Argyle mencatat dalam buku saku digitalnya dengan stylus steril. "Bening Kilau. Varian: Aroma Melati Euforia. Komposisi kimia: dirahasiakan oleh produsen, tapi dikabarkan mengandung enzim pemakan kotoran yang sangat antusias. Dikenal karena agen pembersihnya yang agresif. Tapi se-agresif ini hingga mencapai tingkat kehampaan molekuler?" Dia kembali memeriksa kantong dengan pinset platinumnya, dengan lembut mengambil sesuatu yang nyaris tak terlihat oleh mata biasa, sesuatu yang menempel di jahitan bagian dalam. Seutas benang biru langit.
+
+"Ini benang dari jahitan asli kemeja," kata Argyle setelah memeriksanya di bawah lensa pembesar terintegrasi pinsetnya. "Tapi lihat ini." Dia menunjukkan ujung benang yang tampak terkikis secara kimiawi, rapuh, dan hampir transparan. "Tingkat degradasi serat selulosa ini tidak normal untuk pencucian biasa, bahkan dengan air panas dan pemutih. Ini seperti... seperti benangnya diserang oleh sesuatu yang sangat kuat di tingkat sub-atomik. Seperti dicelupkan ke dalam larutan asam antusias atau diteriaki oleh sersan instruktur yang sangat marah."
+
+Tiba-tiba, tepat ketika Argyle hendak mengambil sampel serat kedua, Pak Jamhari memekik. Bukan pekikan kesakitan fisik, tapi pekikan kepanikan murni khas orang yang baru saja menyadari bahwa mereka lupa mematikan kompor sebelum berangkat liburan dua minggu.
+
+"Kancing saya!" serunya, tangannya meraba-raba panik bagian atas kantong, jari-jarinya menari di atas kain biru yang kini terasa kosong dan menuduh. "Kancing Lumina saya hilang! Kancing keberuntungan saya! Kancing warisan kakek buyut!"
+
+## Aroma Melati yang Mencurigakan
+
+Kancing Lumina. Nama itu beresonansi di benak Argyle. Dia pernah membacanya di sebuah monograf tersembunyi di arsip Divisi Artefak Tekstil Langka (sub-departemen yang sangat tidak populer), di bagian tentang "Anomali Kancing dan Pengencang Garmen Lainnya". Bukan sembarang kancing. Terbuat dari mineral kristalin langka yang hanya ditemukan dalam satu meteorit spesifik – Kondrit Karbonat Tipe Z – yang jatuh di bagian paling terpencil Siberia pada musim panas tahun 1908, bertepatan dengan peristiwa Tunguska (sebuah kebetulan yang oleh beberapa ahli teori konspirasi kancing dianggap sangat signifikan). Kancing itu konon memancarkan cahaya lembut berwarna kehijauan saat disentuh oleh orang yang berhati murni, atau setidaknya, orang yang tangannya memiliki suhu tubuh normal dan tidak baru saja memegang es loli. Kancing itu adalah warisan keluarga Pak Jamhari, satu-satunya peninggalan fisik dari kakek buyutnya yang eksentrik, seorang penjelajah amatir dan kolektor lumut yang mengklaim menemukan meteorit itu saat sedang mencari jamur truffle Arktik langka yang hanya tumbuh di bawah cahaya aurora borealis.
+
+"Hilang?" ulang Argyle, fokusnya langsung beralih dari sterilitas kantong ke misteri baru yang jauh lebih materialistis ini. Prioritas bergeser dari perang melawan mikroba ke pencarian artefak hilang. "Sejak kapan Anda menyadarinya hilang? Berikan kronologi seakurat mungkin."
+
+"Baru saja! Detik ini! Tadi pagi waktu saya minum kopi sambil nonton berita soal harga lobak, masih ada, saya yakin! Saya suka memainkannya kalau lagi gugup!" Pak Jamhari tampak pucat pasi, seolah darahnya ikut menghilang bersama kancingnya. "Kancing itu... itu tak ternilai harganya! Bukan cuma nilai sentimental, tapi kolektor nawarnya gila-gilaan!"
+
+Argyle menatap kantong kemeja itu lagi, seolah mengharapkan kantong itu mengaku. Lalu pandangannya menyapu ke sekeliling apartemen Pak Jamhari yang berantakan, sebuah ekosistem kekacauan domestik yang kontras dengan sterilitas kantong kemejanya. Pandangannya akhirnya tertuju pada sebuah botol plastik bening di sudut meja dapur yang reyot, sebagian tersembunyi di balik tumpukan koran lama yang mengiklankan diskon mesin faks. Botol itu memiliki label cerah bergambar bunga melati putih yang tampak terlalu ceria untuk suasana saat ini. Sabun cuci tangan "Bening Kilau". Sumber aroma aneh tadi.
+
+"Anda bilang Anda menggunakan sabun ini untuk mencuci kemeja?" tanya Argyle, mendekati botol itu dengan langkah hati-hati, seolah mendekati hewan liar yang mungkin jinak tapi mungkin juga tidak.
+
+"Tidak, tidak!" sahut Pak Jamhari cepat, melambaikan tangannya. "Itu sabun cuci tangan, Pak Inspektur. Hanya untuk tangan. Saya pakai deterjen bubuk merek 'Cap Badak Menari' untuk kemeja, yang murah meriah itu. Tapi... ya, saya sering pakai sabun Bening Kilau itu akhir-akhir ini. Rasanya tangan saya jadi lebih bersih, lebih... berkilau, mungkin?"
+
+Argyle mengambil botol itu. Isinya tinggal setengah. Aromanya memang kuat menusuk hidung, aroma melati sintetis yang begitu intens hingga terasa seperti bunga melati itu sendiri sedang berteriak kepadamu. Namun, ada sesuatu yang lain di balik aroma floral yang dominan itu. Sesuatu yang nyaris tak tercium, seperti ozon setelah badai petir kecil di dalam botol, atau... ambisi? Tentu saja konyol. Sabun tidak punya ambisi. Sabun hanya... sabun. Campuran surfaktan dan pewangi. Kecuali... Narator cerita ini, yang telah menyaksikan banyak hal aneh dalam karirnya (termasuk perseteruan sengit antara dua staples yang memperebutkan posisi di sudut kertas), mulai curiga bahwa benda mati mungkin memiliki kehidupan rahasia yang jauh lebih kompleks daripada yang kita akui. Mungkin sabun ini bermimpi menjadi sesuatu yang lebih besar? Pembersih lantai? Atau bahkan pembersih jiwa? Siapa tahu.
+
+"Tuan Kancinglepas," kata Argyle dengan nada serius yang biasanya dia simpan untuk kasus kontaminasi lintas-serat tingkat tinggi. "Saya punya firasat buruk tentang ini. Kebersihan ekstrem pada kantong Anda, degradasi serat benang yang aneh, hilangnya kancing berharga Anda secara misterius... dan kehadiran sabun cuci tangan dengan reputasi 'agresif' dan aroma yang mencurigakan ini. Mungkin ada hubungannya. Pola ini terlalu mencolok untuk diabaikan."
+
+"Hubungan apa? Maksud Anda... sabun itu... mencuri kancing saya?" Pak Jamhari menatap botol Bening Kilau dengan campuran ngeri dan tidak percaya, seolah botol itu baru saja mengedipkan mata padanya.
+
+"Saya tidak mengatakan itu secara eksplisit," jawab Argyle hati-hati, memilih kata-katanya seperti sedang menjinakkan bom semantik. "Konsep benda mati yang melakukan pencurian masih dalam ranah spekulatif dalam manual investigasi Divisi. Tapi saya perlu menyelidiki lebih lanjut semua kemungkinan, betapapun absurdnya. Di mana Anda biasanya meletakkan botol sabun ini?"
+
+"Ya di situ, di dekat wastafel dapur," kata Pak Jamhari, menunjuk ke arah meja. "Kadang saya bawa ke kamar mandi juga kalau persediaan sabun di sana habis, atau kalau saya ingin tangan saya wangi melati saat... yah, Anda tahu."
+
+Argyle tidak mendengarkan lagi bagian terakhir. Matanya menyipit, mengamati lantai ubin vinil di sekitar meja dapur yang tampak kusam dan sedikit lengket. Di antara pola bunga-bunga pudar pada ubin, ada sesuatu yang berkilau samar di bawah cahaya lampu neon dapur yang berkedip-kedip. Bukan debu. Bukan remah roti. Bukan pula air sabun yang tercecer. Dia berjongkok dengan kelenturan yang mengejutkan untuk seseorang yang menghabiskan sebagian besar waktunya membungkuk di atas mikroskop, mengeluarkan pinset platinumnya lagi dari sarung kulit mini di ikat pinggangnya. Dengan kehati-hatian seorang arkeolog yang menemukan pecahan vas Dinasti Ming, dia mengambil objek kecil itu.
+
+Itu adalah serpihan kecil, setipis kertas nasi, berwarna merah muda pucat dengan kilau mutiara samar. Cat kuku?
+
+"Apakah Anda atau seseorang yang tinggal atau sering berkunjung ke sini menggunakan cat kuku berwarna ini, Tuan Kancinglepas?" tanya Argyle, menunjukkan serpihan itu di ujung pinsetnya.
+
+Pak Jamhari mendekat, menyipitkan matanya. "Tidak. Saya tinggal sendiri sejak istri saya kabur dengan instruktur yoga tiga tahun lalu. Dan saya jamin, saya tidak pernah pakai cat kuku, Pak Inspektur. Warna itu terlalu... ceria untuk selera saya."
+
+Argyle menyimpan serpihan itu dalam kantong bukti steril kecil berlabel "Potensi Petunjuk Eksternal #1" yang selalu dibawanya (kantong bukti ini, tentu saja, secara ironis juga harus melewati inspeksi kebersihan internal mingguan yang ketat). "Ini semakin aneh," gumamnya, lebih pada dirinya sendiri. "Kantong yang terlalu bersih seperti baru lahir kembali, kancing warisan yang lenyap tanpa jejak, sabun cuci tangan beraroma ambisius, dan sekarang serpihan cat kuku misterius di TKP. Rasanya seperti plot novel detektif murahan yang ditulis oleh AI yang sedang belajar." Dia merasa adrenalin investigasinya mulai terpompa, sebuah sensasi yang jarang dia rasakan di luar penemuan jamur jenis baru di lipatan saku celana korduroi.
+
+## Konspirasi Busa dan Kancing Lumina
+
+Investigasi Argyle membawanya ke labirin birokrasi dan lorong-lorong aneh kehidupan kota yang biasanya dia hindari. Dia mewawancarai tetangga Pak Jamhari (seorang wanita tua pensiunan pustakawati yang mengira Argyle adalah petugas sensus jamur peliharaan dan memberinya resep sup jamur kuping), memeriksa rekaman CCTV lobi apartemen (yang kualitasnya begitu buruk sehingga semua orang tampak seperti gumpalan piksel abu-abu, meskipun satu gumpalan tampak jelas-jelas adalah seekor kucing oranye yang sedang tidur siang selama delapan jam penuh), dan bahkan mengirim sampel sabun Bening Kilau ke laboratorium Divisi Analisis Deterjen Lanjutan dan Surfaktan Agresif (yang hasilnya kembali dengan catatan kaki samar: "Sangat bersih. Mungkin terlalu bersih hingga mengganggu keseimbangan kuantum lokal. Kami sarankan untuk tidak meminumnya atau menggunakannya untuk mencuci hewan peliharaan berbulu halus.").
+
+Sementara itu, Pak Jamhari Kancinglepas semakin tenggelam dalam keputusasaan. Dia menempelkan poster "DICARI: KANCING LUMINA BERHARGA. CIRI-CIRI: BULAT, BERCAHAYA LEMBUT, AGAK AJAIB. HADIAH: PELUKAN HANGAT DAN SEKERANJANG GARPU TALA BEKAS." di tiang listrik, papan pengumuman komunitas, dan bahkan di pintu lift apartemennya, lengkap dengan sketsa kancing yang dibuatnya sendiri yang tampak lebih mirip persilangan antara kentang bercahaya dan UFO mini. Respon yang didapatnya hanya telepon dari orang iseng yang menawarkan kancing baju biasa dan saran untuk mencoba peruntungan di pegadaian.
+
+Argyle kembali ke apartemen Pak Jamhari beberapa hari kemudian, wajahnya menunjukkan ekspresi seseorang yang baru saja memecahkan teka-teki silang paling sulit di alam semesta sambil menyeimbangkan setumpuk piring di atas kepalanya. Dia membawa sebuah teori yang begitu absurd, begitu di luar kebiasaan, sehingga dia sendiri nyaris tidak mempercayainya, tapi semua petunjuk tampaknya mengarah ke sana, seperti remah roti yang menuntun ke sarang semut yang sangat aneh.
+
+"Tuan Kancinglepas," katanya, nadanya khidmat seperti saat mengumumkan hasil inspeksi kantong Walikota. "Saya pikir saya tahu apa yang terjadi pada Kancing Lumina Anda. Dan ini melibatkan konspirasi yang lebih dalam dari sekadar kebersihan yang berlebihan atau pencurian biasa. Ini menyangkut fisika aneh dan, mungkin, sedikit kecerobohan manusia."
+
+Pak Jamhari, yang sedang mencoba menenangkan diri dengan menyusun puzzle jigsaw bergambar pemandangan gunung Fuji yang ironisnya kehilangan tiga perempat potongan langit birunya, mendongak dengan mata penuh harap yang lelah. "Anda menemukannya? Di mana dia?"
+
+"Belum secara fisik," kata Argyle. "Tapi saya menemukan polanya, benang merahnya, atau lebih tepatnya, jejak cat kukunya. Ingat serpihan cat kuku merah muda pucat itu?"
+
+Pak Jamhari mengangguk cepat, puzzle-nya terlupakan.
+
+"Saya melakukan analisis spektroskopi pada pigmennya dan melacak batch produksinya. Itu adalah edisi terbatas dari merek kosmetik kelas atas 'Glamour Paws', warna spesifik 'Peony Pudar Keabadian'. Hanya dijual selama dua minggu, tiga bulan yang lalu, di satu department store mewah di pusat kota."
+
+"Lalu? Apa artinya?" tanya Pak Jamhari, bingung.
+
+"Saya menyuap (secara etis, tentu saja, dengan voucher diskon inspeksi kantong masa depan) seorang pegawai di department store itu untuk mengakses data penjualan. Salah satu dari sedikit pembeli cat kuku warna langka itu adalah... Nyonya Esmeralda Pumple, presiden seumur hidup Klub Penggemar Kancing Antik dan Langka Kota Praja."
+
+Pak Jamhari mengerutkan kening. "Nyonya Pumple? Si Ratu Kancing? Saya kenal dia dari pameran filateli tahun lalu – dia mencoba menukar perangko langka saya dengan satu set kancing jaket Napoleon palsu. Wanita yang agak... bersemangat soal kancing memang. Tapi apa hubungannya dengan kancing saya yang hilang?"
+
+"Nyonya Pumple," lanjut Argyle, menurunkan suaranya seolah berbagi rahasia negara, "diketahui sangat, sangat menginginkan Kancing Lumina Anda. Dia menganggapnya sebagai 'Grail Suci' dunia perkancingan. Dia pernah menawarinya dengan harga yang bisa membeli sebuah pulau kecil di Karibia, tapi Anda menolaknya dengan sopan, kan?"
+
+"Benar. Itu warisan keluarga. Tidak untuk dijual," tegas Pak Jamhari.
+
+"Dan Nyonya Pumple," Argyle menambahkan dengan dramatis, jeda sesaat untuk efek maksimal, "adalah pelanggan setia sabun cuci tangan Bening Kilau. Dia bahkan menjadi juru bicara tidak resmi mereka di pertemuan bulanan klub kancing, sering memuji-muji 'kemampuan pembersihan ajaibnya' yang membuat jari-jarinya 'siap menyentuh kancing paling berharga sekalipun'."
+
+Pak Jamhari ternganga, mulutnya membentuk huruf 'O' sempurna. "Jadi... Nyonya Pumple... menggunakan sabun... untuk melarutkan kantong saya dan mencuri kancingnya?" Imajinasinya mulai liar.
+
+"Bukan, bukan begitu," potong Argyle, mengibaskan tangannya. "Itu terlalu melodramatis, bahkan untuk standar kasus ini. Ini lebih halus, lebih... fisika kuantum sehari-hari. Sabun Bening Kilau, terutama varian Melati Euforia, memiliki efek samping yang tidak terdokumentasi dalam brosur penjualannya, kemungkinan karena tim hukum mereka sangat kompeten. Pada konsentrasi tertentu, dan mungkin dipicu oleh interaksi resonansi dengan jenis mineral kristalin tertentu... seperti yang ada di Kancing Lumina Anda..."
+
+Argyle berhenti sejenak, membiarkan ketegangan ilmiah yang aneh terbangun di udara yang pengap. "...sabun itu dapat menciptakan medan peluruhan molekuler mikro sementara pada ikatan antar-serat kain di sekitarnya!"
+
+Keheningan total menyelimuti ruangan, hanya dipecahkan oleh suara dengungan samar dari kulkas tua Pak Jamhari. Pak Jamhari tampak seperti otaknya baru saja mencoba menghitung akar kuadrat dari buah nanas sambil melakukan jungkir balik mental.
+
+"Peluruhan... molekuler... mikro?" ulang Pak Jamhari dengan suara serak, seolah kata-kata itu terasa asing dan berduri di lidahnya.
+
+"Sederhananya," kata Argyle, mencoba menerjemahkan jargon ilmiah absurdnya ke dalam bahasa manusia biasa, "sabun itu, ketika bersentuhan atau berada dalam jarak sangat dekat dengan kancing Anda dalam kondisi yang tepat—mungkin saat Anda mencuci tangan dengan antusias terlalu dekat dengan kemeja biru Anda yang tergantung di dekat wastafel?—secara tidak sengaja membuat ikatan serat kain katun di sekitar lubang kancing menjadi... sedikit tidak stabil di tingkat atomik. Tidak cukup untuk menghancurkan kainnya seketika, tapi cukup untuk membuatnya 'licin' secara molekuler, seperti lantai dansa yang baru dipel dengan mentega. Ini memungkinkan kancing Anda, yang memiliki massa dan kepadatan spesifik, untuk 'meluncur' melalui struktur serat kain yang sudah dilemahkan oleh efek pembersihan super agresif sabun itu sendiri."
+
+"Jadi... kancing saya tidak dicuri? Tapi... secara ilmiah tergelincir keluar dari kantong?" tanya Pak Jamhari, mencoba mencerna konsep tersebut.
+
+"Tepat! Seperti sabun batangan yang licin di kamar mandi, tapi dalam skala mikroskopis dan melibatkan fisika yang meragukan!" seru Argyle. "Dan kemungkinan besar jatuh di suatu tempat di apartemen ini. Tapi di mana? Medan peluruhan itu hanya sementara." Argyle melihat sekeliling apartemen yang berantakan itu lagi. "Nyonya Pumple mungkin tidak mencurinya secara langsung. Tapi serpihan cat kukunya menunjukkan dia mungkin pernah ke sini baru-baru ini. Mungkin dia datang untuk menawar lagi, melihat kancing itu tergeletak di lantai setelah 'insiden peluruhan mikro', dan... godaan itu terlalu besar baginya? Mungkin dia mencoba mengambilnya tapi gagal karena licin juga, dan serpihan cat kukunya tertinggal saat tangannya tergores sesuatu?"
+
+Ini adalah bagian di mana narator merasa perlu menyela lagi dengan sedikit skeptisisme (tugas narator, kan?). Teori Argyle terdengar sangat ilmiah dan mengesankan dalam keabsurdannya, bukan? Peluruhan molekuler mikro yang dipicu oleh sabun cuci tangan beraroma melati? Kedengarannya seperti sesuatu dari jurnal fisika kuantum edisi April Mop. Tapi apakah itu benar? Atau apakah Argyle, dalam obsesinya mencari penjelasan logis (sekalipun logikanya dipelintir seperti pretzel) untuk setiap anomali kantong, hanya mengarang teori paling rumit dan paling memuaskan egonya yang bisa dia pikirkan? Mungkin kancing itu hanya tersangkut di lipatan sofa yang dalam. Atau mungkin dibawa kabur oleh tikus kolektor barang berkilau. Atau mungkin dimakan oleh kucing oranye di lobi yang ternyata memiliki selera aneh. Siapa yang tahu? Narator ini tentu tidak akan mengaku tahu segalanya, hanya menikmati kekacauan ini dari pinggir lapangan.
+
+Namun, Argyle tampak sangat yakin dengan teorinya. Dia mulai melakukan pencarian sistematis di apartemen Pak Jamhari, bergerak dengan efisiensi seorang robot pembersih vakum yang sangat cerdas. Dia menggunakan alat pendeteksi logam mini yang biasanya digunakan untuk mencari jarum yang hilang di tumpukan jerami (atau kancing logam di tumpukan cucian), dan lampu UV-nya (yang akhirnya berguna juga, bukan hanya sebagai pemberat kertas) untuk mencari jejak mineral atau residu sabun aneh. Dia memeriksa kolong sofa yang penuh debu dan koin hilang, celah-celah di lantai kayu yang lapuk, bagian dalam pot tanaman hias lidah mertua yang tampak bosan, bahkan di dalam teko teh keramik yang sudah lama tidak digunakan.
+
+## Resolusi Higienis
+
+Pencarian berlangsung selama hampir satu jam penuh, sebuah eksplorasi arkeologi domestik yang intens. Pak Jamhari mengikuti Argyle berkeliling dengan cemas, sesekali menginjak remah keripik kentang tak dikenal atau tersandung tumpukan majalah perkebunan tua yang diwarisinya dari bibi buyutnya.
+
+"Saya tidak mengerti," kata Pak Jamhari putus asa, menyeka keringat di dahinya. "Kalau jatuh karena 'licin molekuler', seharusnya mudah ditemukan di lantai, kan? Benda itu kan bercahaya sedikit."
+
+"Tidak selalu," jawab Argyle, perhatiannya tiba-tiba tertuju pada area gelap dan lembab di bawah wastafel dapur, tempat pipa-pipa logam berkumpul seperti ular mekanik. "Gravitasi, momentum, dan hukum pantulan benda bulat di permukaan tidak rata bisa sangat tidak terduga. Terutama jika ada jaring laba-laba yang terlibat." Dia berjongkok, menyinari sudut gelap di bawah pipa U wastafel yang berkarat dengan lampu UV-nya. Di sana, terperangkap dalam jaring laba-laba yang sudah berdebu dan tampak seperti dekorasi Halloween yang terlupakan, berkilauan lembut sebuah objek kecil bulat berwarna kehijauan. Kancing Lumina.
+
+Pak Jamhari terkesiap dengan suara mirip balon yang kempes dan bergegas maju, hampir menjatuhkan Argyle dalam antusiasmenya. Dia meraih kancing itu dengan tangan gemetar, membersihkannya dari jaring laba-laba dengan ujung kemejanya (tindakan yang pasti akan membuat Argyle meringis jika dia tidak terlalu fokus pada validasi teorinya). Cahayanya masih ada, redup tapi nyata, seperti kunang-kunang yang lelah.
+
+"Ditemukan! Dia ada di sini!" seru Pak Jamhari penuh kemenangan, memeluk kancing itu seolah anak yang hilang telah kembali. "Anda menemukannya, Pak Inspektur! Anda memang jenius!"
+
+Argyle berdiri dengan tenang, membersihkan debu imajiner dari celananya yang, tentu saja, bebas kantong dan selalu tampak bersih. "Sepertinya teori peluruhan molekuler mikro dan pergeseran melalui matriks serat kain yang dilemahkan itu terbukti benar adanya," katanya dengan nada puas yang nyaris tak kentara. "Kancing ini pasti meluncur dari kantong Anda saat Anda berada di dekat wastafel, memantul dari keran, mengenai botol sabun itu (mungkin meninggalkan sedikit residu energi kuantum?), lalu bergulir dan akhirnya terperangkap oleh arsitektur laba-laba yang efisien ini."
+
+"Tapi bagaimana dengan Nyonya Pumple dan cat kukunya?" tanya Pak Jamhari, kini sibuk menggosok-gosok Kancing Luminanya di kemeja birunya, seolah mencoba mengisi ulang cahayanya.
+
+Argyle mengangkat bahu dengan gerakan kecil. "Mungkin dia memang berkunjung hari itu. Mungkin dia melihat kancing itu jatuh dari kejauhan. Mungkin dia mencoba meraihnya di bawah wastafel tapi gagal karena ada laba-laba penjaga, dan serpihan cat kukunya tertinggal saat tangannya tergores pipa berkarat. Atau mungkin..." Argyle berhenti, seolah baru saja mendapat pencerahan kedua yang kurang dramatis. "...mungkin serpihan cat kuku itu tidak ada hubungannya sama sekali dengan hilangnya kancing. Mungkin dia memang berkunjung, tapi kehilangan serpihan cat kukunya karena alasan lain yang sama sekali tidak terkait. Sebuah kebetulan kosmik. Sebuah pengalih perhatian naratif, kalau boleh dibilang."
+
+Pak Jamhari tampaknya tidak peduli lagi soal Nyonya Pumple, cat kuku, atau fisika sabun cuci tangan. Dia terlalu bahagia karena artefak keluarganya kembali. Dia sibuk mengagumi Kancing Luminanya, memutarnya di antara jari-jarinya. Cahayanya tampak sedikit lebih terang sekarang, atau mungkin itu hanya pantulan dari lampu neon dapur.
+
+"Jadi, apa kesimpulannya, Pak Inspektur?" tanya Pak Jamhari, akhirnya teringat tujuan awal kedatangan Argyle. "Apakah kantong saya lulus inspeksi setelah semua drama ini?"
+
+Argyle menatap kantong kemeja biru langit itu sekali lagi. Kantong itu masih tampak steril secara mencurigakan, meskipun sekarang ada sedikit noda debu dari bawah wastafel di dekat lubang kancingnya yang kini kosong. Dan, tentu saja, kancingnya sudah ditemukan, meskipun belum terpasang kembali.
+
+"Kantong Anda," kata Argyle setelah berpikir sejenak, mengetuk-ngetukkan stylus di buku saku digitalnya. "Secara teknis... gagal dalam inspeksi."
+
+"Gagal?!" seru Pak Jamhari, kebahagiaannya sedikit ternoda. "Tapi kan kancingnya sudah ketemu!"
+
+"Ya. Tapi penyebab hilangnya kancing itu adalah bukti adanya kondisi berbahaya yang diciptakan oleh agen pembersih eksternal yang terlalu agresif. Kebersihan yang berlebihan ini," Argyle menjelaskan dengan nada seperti dosen, "terbukti merusak integritas struktural serat kain dan, seperti yang telah kita lihat, menyebabkan insiden kehilangan properti berharga serta potensi bahaya tersandung akibat mencari barang hilang di bawah wastafel. Saya akan merekomendasikan Anda beralih ke deterjen yang lebih lembut, mungkin yang pH-netral, dan, demi kestabilan molekuler garmen Anda, jangan pernah lagi mencuci tangan dengan sabun Bening Kilau varian Melati Euforia di dekat kemeja berharga Anda. Mungkin gunakan varian Lavender Lembut saja, yang kabarnya efek samping kuantumnya minimal."
+
+Dia mengeluarkan formulir tiga rangkap dari tasnya (tas yang juga tidak berkantong dan terbuat dari bahan anti-air mata) dan mulai menulis laporan dengan tulisan tangan yang rapi dan presisi. "Anda akan menerima peringatan resmi tertulis dalam 3-5 hari kerja dan jadwal inspeksi ulang wajib dalam enam bulan untuk memastikan kepatuhan terhadap standar keamanan serat."
+
+Pak Jamhari hanya bisa mengangguk pasrah, masih memegangi Kancing Luminanya seperti jimat pelindung. Setidaknya kancingnya kembali. Itu yang terpenting. Dia melirik ke arah botol Bening Kilau di meja dapur. Sabun itu tampak diam, tak bergerak, hanya cairan bening beraroma melati yang intens. Tapi Pak Jamhari bersumpah, untuk sepersekian detik, dia melihat gelembung udara kecil naik perlahan dari dasar botol ke permukaan, meletus tanpa suara. Seolah-olah sabun itu sedang... menghela napas lega karena tidak jadi tersangka utama? Atau mungkin... merencanakan petualangan pembersihan berikutnya? Ah, mungkin dia hanya terlalu lelah dan matanya mulai berhalusinasi akibat terlalu banyak mencium aroma melati sintetis.
+
+Argyle Pipet menyelesaikan laporannya, memberikan salinan karbonnya kepada Pak Jamhari, dan berjalan menuju pintu dengan langkah tegap seorang birokrat yang telah menunaikan tugasnya. Misinya hari ini selesai. Satu lagi kantong berhasil diidentifikasi potensi bahayanya. Satu lagi misteri kecil dalam permadani besar kehidupan tekstil yang rumit berhasil dipecahkan (atau setidaknya, diberi penjelasan yang cukup rumit dan absurd untuk memuaskan formulir laporan). Dia berhenti sejenak di ambang pintu, menoleh sedikit.
+
+"Oh, dan Tuan Kancinglepas?"
+
+"Ya, Pak Inspektur?" jawab Pak Jamhari, yang sudah mulai mencari jarum dan benang.
+
+"Sebaiknya Anda segera menjahit kembali kancing itu dengan benang yang kuat. Sebelum ia memutuskan untuk melakukan perjalanan molekuler spontan lagi saat Anda bersin terlalu keras."
+
+Dengan kata-kata perpisahan yang penuh makna (dan sedikit mengancam) itu, Argyle Pipet menghilang ke koridor apartemen yang remang-remang, meninggalkan Jamhari Kancinglepas sendirian dengan kemejanya yang kini ternoda pengalaman, kancingnya yang ajaib dan sedikit trauma, dan sebotol sabun cuci tangan beraroma melati yang mungkin (atau mungkin tidak) memiliki kesadaran dan agenda tersembunyinya sendiri. Dunia memang tempat yang aneh dan penuh kejutan tak terduga, terutama jika Anda berani melihat lebih dekat ke dalam kantong baju dan mempertanyakan sifat asli dari sabun cuci tangan Anda.
+
+---
+**Illustration:** "An overly meticulous inspector, Argyle Pipet, wearing a pristine, pocketless grey suit and thick-rimmed glasses perched precisely on his nose, is triumphantly holding up a tiny, faintly glowing green button (the Kancing Lumina) retrieved from a dusty spiderweb under a kitchen sink pipe, using a pair of delicate platinum tweezers. The apartment owner, Pak Jamhari Kancinglepas, a disheveled middle-aged man in a slightly wrinkled blue shirt (missing a button), looks on with immense relief and awe. In the foreground, slightly out of focus, sits the bottle of 'Bening Kilau' jasmine-scented hand soap on a cluttered counter, appearing innocuously normal except for perhaps a single, ambiguous bubble slowly rising within the clear liquid. The overall style is a whimsical, slightly absurd cartoon with detailed textures, capturing the bizarre climax of the mundane mystery."

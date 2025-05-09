@@ -1,0 +1,70 @@
+# Fenomena Cuaca Paling Licin Seabad Ini
+
+Kota Megapolitan Metroseptik biasanya berjalan dengan ketepatan yang membosankan, seperti jam digital tua yang baterainya mulai lemah tapi menolak untuk mati. Trotoar disapu tiga kali sehari, rumput di taman dipotong dengan presisi geometris yang membuat para matematikawan menangis terharu (atau mungkin frustrasi), dan jadwal bus kota dianggap lebih sakral daripada kitab suci mana pun yang pernah dicetak—kecuali mungkin manual instruksi perakitan furnitur Swedia. Hari itu, bagaimanapun, rutinitas yang terawat rapi itu tergelincir, secara harfiah.
+
+Semua dimulai sekitar pukul dua siang, tepat setelah jam makan siang yang diatur ketat oleh Peraturan Daerah Nomor 7 Ayat 3b tentang "Optimalisasi Produktivitas Melalui Pencernaan Terjadwal". Awalnya hanya gerimis biasa, jenis yang membuat orang sedikit mengernyit dan membuka payung dengan enggan. Tapi kemudian, tetesan air itu mulai terasa… aneh. Lebih padat. Lebih... berbusa?
+
+## Kegemparan Aroma Lavender
+
+Bambang, seorang akuntan junior yang sedang dalam perjalanan kembali ke kantor setelah makan siang yang terdiri dari roti lapis selai kacang (sesuai rekomendasi efisiensi kalori dari departemen SDM), adalah salah satu yang pertama menyadari ada yang tidak beres. Sesuatu yang keras tapi ringan menghantam kepalanya. Refleks, ia mengumpat pelan—kata "guncangan neraca" adalah pilihan umpatan terkuatnya—lalu melihat benda yang jatuh di trotoar. Itu bukan es batu biasa. Bentuknya seperti miniatur sabun batangan hotel, berwarna ungu pucat, dan mengeluarkan aroma lavender yang samar namun menusuk hidung.
+
+"Aneh," gumam Bambang. Lalu sebongkah lagi mendarat di bahunya, kali ini berwarna merah muda dengan bau mawar sintetis yang agresif. Dalam beberapa menit, langit tidak lagi menjatuhkan air, melainkan rentetan sabun batangan mini beraneka warna dan aroma: lavender, mawar, lemon palsu, "Kesegaran Lautan Antartika" (yang baunya lebih mirip pembersih toilet), dan aroma misterius bernama "Esensi Kebahagiaan Pagi Hari" (yang ternyata berbau seperti campuran vanili dan oli mesin bekas).
+
+Kota Megapolitan Metroseptik sontak dilanda kepanikan higienis. Orang-orang berlarian mencari perlindungan, bukan karena takut sakit kepala akibat hantaman es—sabun itu cukup ringan—tapi karena trotoar, jalanan, dan hampir semua permukaan horizontal lainnya dengan cepat tertutup lapisan busa licin yang berbahaya. Indeks keterpelesetan kota meroket dalam hitungan menit. Beberapa warga yang lebih pragmatis (atau mungkin hanya sangat kotor) mencoba memanfaatkan situasi dengan mandi di tempat, tetapi segera menyadari bahwa dibilas oleh hujan sabun berikutnya hanya menambah lapisan busa baru.
+
+Di Menara Meteorologi Metroseptik, Profesor Purbakala Pranoto, Kepala Divisi Fenomena Atmosfer Tak Lazim (sebuah divisi yang didirikannya sendiri dan hanya dia anggotanya), menatap layar radar dengan kening berkerut. Alat Pendeteksi Kebersihan Atmosfer (APKA) buatannya—sebuah mesin rumit yang terdiri dari sikat toilet bekas, sensor kelembaban yang diambil dari pengering rambut rusak, dan sebuah kalkulator ilmiah yang hanya bisa menampilkan angka 8—berkedip-kedip tak menentu.
+
+"Luar biasa!" seru Profesor Pranoto pada Reginald, marmut peliharaannya yang sedang asyik mengunyah kabel data cadangan. "Pembacaan saponifikasi di lapisan stratosfer melebihi skala! Ini bukan sekadar *cumulonimbus* biasa, Reginald. Ini... ini *Cumulonimbus Saponifikasi Maksima*! Teoriku benar!" Tentu saja, Profesor Pranoto memiliki sekitar 347 teori aktif yang saling bertentangan, jadi mengklaim salah satunya benar adalah strategi yang aman secara statistik. Reginald hanya mencicit, mungkin setuju, mungkin hanya ingin kabel yang lebih enak.
+
+## Perspektif Penjual Sabun Keliling
+
+Sementara itu, di tengah kekacauan licin di Jalan Protokol Utama, Barnabas Blunderbuss, seorang pria dengan optimisme yang tak tergoyahkan dan koper penuh produk pembersih yang meragukan, melihat peluang. Barnabas adalah jenis penjual door-to-door yang bisa meyakinkan seorang vegetarian untuk membeli ensiklopedia pemotongan daging. Hujan sabun? Ini bukan bencana, ini adalah demonstrasi produk gratis dari alam semesta!
+
+"Ibu-ibu, Bapak-bapak! Jangan panik!" serunya, berusaha menjaga keseimbangan di atas trotoar yang kini lebih mirip arena seluncur es raksasa. Ia membuka kopernya dengan gerakan teatrikal. "Lihatlah kekacauan ini! Sabun murahan dari langit ini membuat Anda kotor... eh, maksud saya, licin! Tapi jangan khawatir! Saya punya solusinya!"
+
+Ia mengangkat sebotol cairan hijau neon dengan label mencolok: "Sabun Cuci Tangan Super Bersih Plus Anti-Gravitasi™ - Edisi Terbatas!". "Dengan formula revolusioner kami," lanjutnya, nyaris terpeleset busa aroma mawar, "Anda tidak hanya bersih, tapi juga... mungkin tidak akan mudah jatuh! Mungkin!"
+
+Sayangnya, presentasi Barnabas terganggu ketika sebongkah sabun berbentuk bebek karet berwarna kuning mendarat tepat di atas botol demo-nya, menyebabkan cairan hijau neon itu menyemprot ke wajah seorang wanita paruh baya yang sedang panik mencari anjing pudelnya. Wanita itu menjerit, bukan karena sakit, tapi karena wajahnya kini berpendar hijau redup. Anjing pudelnya, yang ternyata sejak tadi berlindung di dalam tas belanja wanita itu, menyalak setuju pada pendaran hijau tersebut.
+
+Upaya Barnabas untuk meminta maaf dan menjelaskan manfaat tambahan "glowing in the dark" dari produknya tenggelam oleh suara sirene dan pengumuman dari pengeras suara yang parau. Di antara produk-produk yang berhamburan dari kopernya saat ia mencoba membantu wanita berpendar itu, sebotol sabun cuci tangan cair lain yang tampak biasa saja, dengan label sederhana "Harmoni Hutan Pinus Palsu", terguling tanpa menarik perhatian ke pinggir jalan. Detail kecil yang tampak tak berarti di tengah opera sabun raksasa ini.
+
+## Kekacauan Terorganisir Ibu RT
+
+Di sudut lain kota, tepatnya di kompleks perumahan Griya Asri Sejahtera Sentosa (nama yang dipilih oleh komite yang terdiri dari orang-orang yang tidak pernah setuju pada apa pun kecuali panjangnya nama), Ibu Siti Supartinah, Ketua RT 07/RW 12 yang legendaris karena efisiensinya yang menakutkan dan rapat warga yang bisa berlangsung hingga subuh, sedang mencoba mengendalikan situasi.
+
+Berbekal pengeras suara TOA model lama yang suaranya lebih mirip kaleng kerupuk digoncang daripada alat komunikasi, Ibu Siti berdiri di atas bangku taman yang licin. "Perhatian, warga RT Nggggrrrr... Tujuh! Harap tenang! Jangan krrrssskkk... panik!" suara statis menyela setiap beberapa kata. "Telah terjadi fenomena... krrrssskkk... kebersihan mendadak dari atas! Dihimbau kepada seluruh warga untuk... ssshhhh... tetap di dalam rumah dan JANGAN menggunakan air! Hemat air!"
+
+Instruksi terakhir ini agak membingungkan, mengingat masalah utama adalah kelebihan sabun, bukan kekurangan air. Tapi Ibu Siti terkenal dengan logikanya yang kadang melompat seperti katak di atas trampolin.
+
+"Bagi yang terjebak di luar," lanjutnya, suaranya kini terdengar seperti robot yang sedang berkumur, "Harap berjalan... krrrssskkk... merayap! Gunakan teknik empat titik tumpu! Seperti bayi! Atau... ssshhhh... kepiting!" Seorang warga mencoba meniru gerakan kepiting dan langsung terpeleset masuk ke dalam selokan yang sudah penuh busa aroma "Samudra Pasifik Buatan".
+
+"Petugas Keamanan Kompleks," perintah Ibu Siti pada Pak Bejo, satpam yang lebih sering tertidur daripada berjaga, "Segera data semua jenis sabun yang jatuh! Catat warna, aroma, dan perkiraan berat! Ini penting untuk laporan... krrrssskkk... akhir tahun!" Pak Bejo hanya mengangguk pasrah, mengeluarkan buku catatan dan pensil, lalu menatap langit dengan ekspresi seseorang yang diminta menghitung jumlah bintang sambil juggling bola bowling.
+
+## Teori Konspirasi dan Marmut
+
+Kembali ke Menara Meteorologi, Profesor Pranoto kini telah mengembangkan teori baru. "Ini bukan fenomena alam, Reginald!" serunya, sambil menempelkan elektroda ke kepala marmutnya (untuk membaca gelombang otaknya, atau mungkin hanya karena ia menemukan beberapa elektroda di laci). "Ini pasti ulah intelijen ekstraterestrial! Mungkin dari planet Detergonia V! Mereka mencoba membersihkan planet kita sebelum invasi! Atau... mungkin ini konspirasi produsen sabun raksasa untuk meningkatkan permintaan global!"
+
+Reginald mencicit lagi, kali ini sedikit lebih keras, saat sebuah serpihan sabun aroma pinus mendarat di dekat kandangnya. Marmut itu mengendus-endus serpihan itu, lalu tiba-tiba mulai berputar-putar dengan panik sebelum bersin hebat. Busa tipis keluar dari hidungnya.
+
+"Lihat, Reginald!" pekik Profesor Pranoto. "Reaksi biologis! Jelas ini senjata biologis berbasis surfaktan! Aku harus memperingatkan pemerintah!" Ia mulai menekan tombol-tombol acak di konsol APKA-nya, yang hanya menghasilkan serangkaian bunyi 'bip' dan 'bup' yang tidak berarti, serta menampilkan resep kue bolu kukus di layar kecilnya (salah satu fungsi tersembunyi yang belum berhasil dihilangkannya). Ia terlalu sibuk dengan teori konspirasinya untuk memperhatikan jenis sabun apa yang memicu reaksi Reginald. Pengalihan fokus klasik seorang ilmuwan brilian yang seringkali salah arah.
+
+## Solusi Tak Terduga
+
+Di tengah kota yang semakin mirip bak mandi raksasa yang meluap, Barnabas Blunderbuss akhirnya menyerah untuk menjual produk anti-gravitasinya. Wajah wanita berpendar hijau tadi masih menghantuinya. Ia memutuskan untuk membersihkan kaca depan mobilnya yang sudah buram oleh lapisan sabun warna-warni, berharap bisa kabur dari kekacauan itu. Kehabisan pembersih kaca, ia meraih satu-satunya botol yang tersisa dan tidak rusak di dekatnya: "Harmoni Hutan Pinus Palsu".
+
+Ia menyemprotkan cairan bening beraroma pinus sintetis itu ke kaca mobil dan mulai mengelapnya dengan lap mikrofiber yang selalu dibawanya (karena "Anda tidak pernah tahu kapan kesempatan demo muncul"). Anehnya, saat cairan sabun pinus itu bercampur dengan lapisan busa dari hujan sabun di kaca, reaksi kimia aneh terjadi. Busa itu tidak bertambah banyak, malah mendesis pelan dan lenyap, meninggalkan permukaan kaca yang bersih dan—yang lebih penting—tidak licin sama sekali. Bahkan, udara di sekitar mobilnya terasa sedikit berbeda, aroma sabun yang menyengat dari langit tampak ternetralisir.
+
+Di menaranya, layar APKA Profesor Pranoto tiba-tiba menunjukkan penurunan drastis tingkat saponifikasi di satu titik koordinat tertentu. "Mustahil!" gumamnya. "Anomali netralisasi spontan? Bagaimana bisa?" Ia mengarahkan teleskop optiknya (yang sebenarnya adalah teropong mainan yang dimodifikasi) ke arah koordinat tersebut dan melihat Barnabas sedang mengagumi kaca mobilnya yang bersih berkilau.
+
+"Eureka!" teriak Profesor Pranoto, meskipun ia tidak tahu apa yang ditemukannya. "Tentu saja! Emulsi terpentin sintetik dalam matriks pH basa lemah! Itu menetralkan agen pembersih atmosferik! Reginald, catat ini!" Reginald hanya memutar matanya (sejauh marmut bisa memutar mata) dan kembali mengunyah kabel.
+
+Berita tentang "sabun penetralisir" menyebar dengan kecepatan gosip di kantor. Orang-orang mulai mencari sabun beraroma pinus. Barnabas, yang hanya punya satu botol, tiba-tiba menjadi pusat perhatian, meskipun ia sama sekali tidak mengerti mengapa sabun murahannya itu bekerja.
+
+Tentu saja, hujan sabun itu akhirnya berhenti dengan sendirinya sekitar satu jam kemudian, sama misteriusnya seperti saat dimulai. Belakangan, sebuah memo internal yang bocor dari Departemen Sanitasi Langit (sebuah badan yang keberadaannya selalu disangkal pemerintah) menyebutkan tentang "insiden kecil terkait malfungsi katup dispenser pada Unit Pencucian Awan Otomatis Sektor 7G akibat seekor burung camar yang mencoba mencuri sampel pelembut kain terbaru". Memo itu dengan cepat diklasifikasikan sebagai berita bohong oleh departemen lain yang tugasnya memang menyangkal keberadaan departemen pertama.
+
+Kota Megapolitan Metroseptik perlahan kembali normal, meskipun bau samar campuran berbagai aroma sabun masih tercium selama berminggu-minggu. Profesor Pranoto mendapatkan dana penelitian tambahan untuk mempelajari "Potensi Ancaman Senjata Pembersih Ekstraterestrial", meskipun ia menghabiskan sebagian besar dana itu untuk membeli jenis kabel yang lebih disukai Reginald. Ibu Siti Supartinah berhasil menyelesaikan laporan kejadian setebal 50 halaman, lengkap dengan grafik pai yang menunjukkan persentase aroma sabun yang berhasil didata oleh Pak Bejo (mayoritas adalah "Tidak Teridentifikasi/Terlalu Licin Untuk Diambil").
+
+Dan Barnabas Blunderbuss? Ia tidak berhasil menjual satu botol sabun pun hari itu. Namun, ia mendapat julukan baru: "Pria Pinus Penyelamat". Ia tidak terlalu menyukainya, terutama karena ia tidak pernah benar-benar tahu mengapa sabun pinus palsunya itu bekerja. Mungkin memang ada sedikit keajaiban dalam aroma hutan pinus palsu. Atau mungkin, seperti banyak hal di alam semesta ini, itu hanyalah kebetulan yang sangat, sangat licin. Reginald si marmut, satu-satunya saksi reaksi kimia kunci, hanya diberi hadiah wortel ekstra dan tidak pernah diminta kesaksiannya. Mungkin memang begitu yang terbaik.
+
+---
+**Illustration:** "A chaotic city street during a bizarre hailstorm where small, colorful bars of soap and rubber ducky shaped soaps are raining down. People are slipping comically on thick layers of foam covering the pavement. In the foreground, a flustered salesman in a cheap suit (Barnabas Blunderbuss) is accidentally spraying neon green liquid soap onto a panicked woman's face, making her glow faintly. Nearby, another woman with a vintage megaphone (Ibu Siti) is shouting confusing instructions while trying to balance on a slippery bench. In the background, a nerdy professor (Professor Pranoto) inside a tower window aims a ridiculously complex contraption made of household items towards the soapy sky, looking utterly bewildered next to his pet guinea pig (Reginald). Absurdist, vibrant cartoon style, resembling the humor of Terry Pratchett illustrations."

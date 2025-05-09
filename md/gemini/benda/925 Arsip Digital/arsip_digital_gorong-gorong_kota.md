@@ -1,0 +1,108 @@
+# Perihal Keteraturan Lembap dan Logika Cair
+
+## Dunia Biner Tuan Digit
+
+Tuan Pimponius Digit adalah pria yang hidup dalam dunia yang terbuat dari nol dan satu, di mana ketidaksempurnaan adalah bidah dan debu adalah musuh bebuyutan nomor wahid, baik yang berwujud partikel halus maupun yang bersifat metaforis mengotori keteraturan datanya. Kantornya di lantai 42 Gedung Arsip Megapolitan Gligir adalah kuil kesterilan; udara disaring tiga kali, permukaan dilap setiap jam dengan larutan anti-statis beraroma pinus sintetis, dan satu-satunya tanaman hias adalah kaktus plastik yang secara berkala ia lap juga. Tuan Digit adalah Kepala Divisi Penjagaan Integritas Data untuk Sistem Klasifikasi Omnidata Ultima-7, atau yang lebih sering disingkat dengan penuh hormat (dan sedikit ketakutan) sebagai SKOU-7.
+
+SKOU-7 bukanlah sekadar database. Ia adalah entitas digital mahabesar, jantung elektronik Gligir yang berdenyut dengan informasi. Di dalamnya tersimpan setiap detail remeh-temeh hingga maha penting tentang kota itu: dari tanggal lahir setiap warga negara (termasuk waktu persisnya, dicatat hingga seperseribu detik untuk keperluan astrologi komputasional yang tidak pernah benar-benar digunakan), riwayat medis lengkap Walikota Hubertus Bumble (terutama alerginya terhadap udang dan opini politik yang kuat), hingga transkrip lengkap setiap rapat dewan kota (yang sebagian besar berisi perdebatan sengit tentang warna optimal untuk tempat sampah umum), dan, yang paling absurd, koleksi digital lengkap resep sup jamur favorit istri Walikota terdahulu, yang entah bagaimana diklasifikasikan sebagai "Aset Kultural Penting Kategori Zeta".
+
+Bagi Tuan Digit, SKOU-7 adalah simfoni keteraturan, sebuah mahakarya logika biner yang sempurna. Sampai suatu Selasa pagi yang kelabu dan sedikit berbau seperti aspal basah.
+
+Sebuah anomali kecil, hampir tak terlihat, muncul di log sistem. File berisi Peraturan Zonasi Distrik Industri Baru Nomor 47B/IX (amandemen pasal 3, ayat 2a tentang tinggi maksimum cerobong asap pabrik acar bit) tiba-tiba menghilang selama 0.72 detik, lalu muncul kembali. Namun, kemunculannya disertai metadata tambahan yang aneh: sebuah tag berbunyi "Terasa Agak Lembap" dan komentar singkat "Memerlukan Investigasi Aroma Lumut Lebih Lanjut".
+
+Tuan Digit mengerutkan kening, alisnya yang terpangkas rapi hampir menyatu. "Lembap? Lumut?" gumamnya pada terminal datanya yang berkilauan. Ia menganggapnya sebagai *glitch* sementara, mungkin semacam fluktuasi kuantum minor dalam matriks penyimpanan data, atau mungkin efek samping dari pembaruan sistem anti-virus terbaru yang dikembangkan oleh perusahaan rintisan bernama "Byte Me Hard". Ia menghapus tag aneh itu dengan jijik digital dan membuat catatan untuk memeriksa algoritma pendeteksi kelembapan metaforis sistem. Ia sama sekali tidak memikirkan sistem pendingin super-kriogenik eksperimental SKOU-7 yang terletak di ruang bawah tanah terdalam gedung, sebuah labirin pipa beku yang, menurut cetak biru asli yang sudah lama hilang di arsip *fisik* (ironisnya), beberapa salurannya secara tidak sengaja terhubung ke jaringan drainase kota yang lebih tua dan, terus terang, lebih berlendir.
+
+Narasi resmi yang selalu diulang-ulang dalam brosur Departemen Informasi (dicetak di atas kertas daur ulang yang ironisnya terasa sedikit lembap) menyatakan bahwa SKOU-7 adalah puncak keandalan, benteng data yang tak tertembus. Namun, seperti banyak narasi resmi lainnya, kebenarannya sedikit lebih rumit dan jauh lebih basah.
+
+## Filosofi Lumpur Margo Sludgebottom
+
+Jauh di bawah trotoar Gligir yang retak-retak, di kedalaman Sektor 7-Gamma-Omega dari sistem gorong-gorong kota yang rumit dan berbau seperti ambisi yang membusuk, Margo Sludgebottom menjalani harinya dengan filosofi sederhana: "Jika tidak berlendir, mungkin tidak penting." Margo adalah Teknisi Senior Pemeliharaan Infrastruktur Bawah Tanah, sebuah gelar muluk untuk pekerjaan yang pada dasarnya melibatkan pengarungan lumpur setinggi lutut dan berurusan dengan makhluk-makhluk yang evolusinya tampaknya mengambil jalan yang sangat salah.
+
+Sektor 7-Gamma-Omega bukanlah tempat wisata. Terletak tepat di bawah distrik birokrasi kota, bagian gorong-gorong ini adalah museum hidup sejarah sanitasi yang gagal. Dinding bata berlumut tebal, air limbah mengalir lamban membawa sampah peradaban urban (termasuk, pada satu kesempatan, sebuah mesin faks yang masih menyala), dan udaranya begitu kental dengan aroma metana dan keputusasaan birokratis sehingga bisa digunakan sebagai senjata kimia ringan. Tikus-tikus di sini bukan sekadar besar; beberapa di antaranya tampak memiliki pemahaman dasar tentang teori permainan dan sering terlihat mengadakan rapat sindikasi di sudut-sudut gelap.
+
+Pagi Selasa itu, saat Tuan Digit sedang berperang melawan kelembapan digital, Margo sedang menghadapi masalah yang lebih nyata. Sebuah genangan air di terowongan penghubung utama berperilaku aneh. Alih-alih coklat keruh seperti seharusnya, genangan itu berpendar dengan cahaya biru lembut yang tidak wajar, seperti minuman energi yang tumpah di pesta rave bawah tanah. Ketika Margo menyentuhnya dengan ujung sepatu bot karetnya yang tebal, sensasi aneh menjalar di lengannya, diikuti oleh kilasan visual singkat: diagram alir yang sangat rumit tentang prosedur pengajuan izin mendirikan bangunan untuk kandang hamster bertingkat.
+
+"Gas lagi," gumam Margo pada dirinya sendiri, menendang genangan itu hingga cahayanya beriak. Halusinasi visual adalah risiko pekerjaan di Sektor 7-Gamma-Omega, setara dengan kemungkinan terpeleset atau digigit sesuatu yang memiliki terlalu banyak kaki.
+
+Beberapa meter lebih jauh, ia menemukan anomali lain. Sekumpulan lumut berwarna hijau pucat tumbuh di dinding dalam pola geometris yang sempurna, menyerupai serangkaian kode batang raksasa atau mungkin cetak biru sirkuit yang sangat membosankan. Lumut itu menghalangi akses ke katup pembuangan utama yang macet. Dengan gerutuan, Margo mengikis lumut itu dengan sekopnya. Ia tidak tahu, dan mungkin tidak akan peduli jika tahu, bahwa ia baru saja menghapus cache data sementara tentang statistik curah hujan rata-rata Gligir selama lima puluh tahun terakhir. Ia hanya ingin katup itu berfungsi agar air kotor bisa mengalir ke tempat lain, idealnya tempat yang bukan sepatunya. Fokusnya tertuju pada masalah mekanis di depannya, pada realitas fisik pipa dan katup, bukan pada implikasi aneh dari genangan berpendar atau lumut terstruktur.
+
+## Ketika Nol Bertemu Lumpur
+
+Keadaan di lantai 42 semakin memburuk. Anomali data Tuan Digit bukan lagi sekadar *glitch* kecil yang mengganggu. File-file mulai menghilang secara acak, hanya untuk muncul kembali beberapa jam kemudian dengan modifikasi yang semakin absurd. Laporan keuangan kuartalan Departemen Taman dan Rekreasi kembali dengan anotasi yang menyarankan "peningkatan kadar kalsium dalam anggaran pupuk kompos". Sebuah memo internal tentang kebijakan penggunaan mesin fotokopi diubah menjadi traktat filosofis singkat tentang sifat fana kertas dan tinta. Puncaknya adalah ketika file berisi pidato sambutan Walikota untuk Festival Sosis Tahunan tergantikan seluruhnya oleh deskripsi biologis terperinci dari lima belas spesies jamur lendir yang berbeda, lengkap dengan ilustrasi yang tampak digambar dengan jari di atas permukaan lembap.
+
+Tuan Digit berada di ambang kepanikan total. Keringat dingin membasahi kerahnya yang kaku, sebuah pelanggaran berat terhadap protokol kebersihan pribadinya. Ia mencoba me-restart subsistem, menjalankan diagnostik tingkat lanjut, bahkan membacakan mantra pemrograman kuno dari buku manual yang tertutup debu (pelanggaran protokol lainnya), tetapi tidak berhasil.
+
+Panggilan tak terhindarkan harus dilakukan. Ibu Agripina Fimble-Fumble, Kepala Departemen Arsip dan Manajemen Informasi (dan Kebingungan Umum), tiba di tempat kejadian dengan gaya khasnya: terburu-buru, sedikit tersesat, dan lebih khawatir tentang potensi noda kopi di blazernya daripada kiamat data yang sedang berlangsung.
+
+"Sudah coba di-*restart*, Pimponius?" tanyanya, mengetuk-ngetuk layar utama SKOU-7 dengan jari yang kukunya baru saja di-manikur dengan warna 'Magenta Membingungkan'.
+
+"Sudah, Bu Agripina. Berulang kali. Ini lebih dari sekadar *glitch* biasa," desah Tuan Digit, menunjuk pada log error yang sekarang menampilkan pesan-pesan seperti "KESALAHAN LOGIKA: ARGUMEN 'KERING' TIDAK VALID DALAM KONTEKS 'BASAH'" dan "PERINGATAN: TINGKAT KELEMBAPAN DATA MELEBIHI AMBANG BATAS AMAN. REKOMENDASI: GUNAKAN PENGERING RAMBUT DIGITAL (BELUM TERSEDIA)."
+
+Sementara itu, di bawah tanah, Margo sedang menghadapi pemberontakan kecil. Tikus-tikus di Sektor 7-Gamma-Omega tidak lagi sekadar berdebat tentang pembagian wilayah; mereka kini terlibat dalam perdebatan sengit mengenai pro dan kontra kebijakan moneter ketat, menggunakan potongan-potongan koran bekas sebagai alat peraga. Sekelompok kecoak terlihat berbaris dalam formasi yang rapi, membentuk logo Departemen Pekerjaan Umum yang samar-samar sebelum bubar ketika Margo menyinari mereka dengan senternya.
+
+Laporan Margo tentang genangan berpendar dan lumut kode batang akhirnya sampai ke meja seseorang di lantai atas, tetapi segera diklasifikasikan sebagai "Imajinasi Petugas Lapangan Akibat Paparan Gas Berlebih" dan diarsipkan di folder berjudul "Untuk Ditertawakan Saat Rapat Berikutnya".
+
+Lalu, bencana besar itu terjadi. Dengan suara dengungan sekarat yang menyayat hati (setidaknya bagi Tuan Digit), seluruh sistem SKOU-7 *crash*. Layar menjadi hitam, lampu darurat merah berkedip-kedip, dan alarm berbunyi nyaring, memainkan melodi yang secara aneh mirip dengan lagu tema opera sabun populer tahun 80-an. Tuan Digit mencengkeram dadanya, yakin arteri koronernya baru saja memutuskan untuk pensiun dini.
+
+Teknisi darurat berkerumun, wajah mereka pucat pasi di bawah cahaya merah yang berkedip. Mereka bergumam dalam jargon teknis yang semakin tidak masuk akal, saling menyalahkan, dan pada satu titik, mencoba memperbaiki situasi dengan memukul salah satu server dengan kunci inggris (tindakan yang segera dihentikan oleh Tuan Digit dengan pekikan ngeri).
+
+Di tengah kekacauan, satu pesan terakhir berhasil muncul di layar diagnostik sebelum semuanya mati total: "KESALAHAN SISTEM KRITIS LEVEL OMEGA. DETEKSI INPUT EKSTERNAL TIDAK DIKENAL BERASAL DARI SUB-LEVEL DRAINASE 7-GAMMA-OMEGA. KORELASI TINGGI DENGAN FLUKTUASI SUHU PIPA PENDINGIN KRIOGENIK. REKOMENDASI UTAMA: PERIKSA INTEGRITAS STRUKTURAL SALURAN PENDINGIN BAWAH TANAH. REKOMENDASI SEKUNDER: HINDARI INTERAKSI LANGSUNG DENGAN FLORA DAN FAUNA LOKAL YANG MENUNJUKKAN KECERDASAN TIDAK WAJAR ATAU KEMAMPUAN BERPENDAPAT TENTANG KEBIJAKAN ZONASI."
+
+Mata semua orang tertuju pada Tuan Digit. Ibu Fimble-Fumble, setelah memastikan tidak ada kopi yang tumpah, menunjuk ke arah pintu. "Pimponius," katanya dengan nada yang tidak menerima bantahan, "Saya rasa Anda perlu melakukan sedikit... kunjungan lapangan. Bawa pemandu."
+
+Dan begitulah, Tuan Pimponius Digit, pria yang menganggap serat mikro di udara sebagai ancaman pribadi, mendapati dirinya mengenakan setelan hazmat darurat improvisasi (terdiri dari jas hujan ponco berwarna kuning cerah, masker debu N95 ganda, kacamata renang anak-anak, dan sepasang sarung tangan oven) sambil berdiri dengan gemetar di pintu masuk Sektor 7-Gamma-Omega, dipandu oleh Margo Sludgebottom yang tampak geli.
+
+## Ekspedisi ke Perut Absurditas
+
+Perjalanan ke kedalaman Sektor 7-Gamma-Omega adalah studi kontras yang menyiksa bagi Tuan Digit dan sumber hiburan tanpa henti bagi Margo. Tuan Digit melangkah dengan hati-hati seolah lantai gorong-gorong terbuat dari ranjau darat yang disamarkan sebagai kotoran tak teridentifikasi, sementara Margo berjalan santai, sesekali menendang sesuatu yang berlendir keluar dari jalan.
+
+"Apa... apa bau itu?" tanya Tuan Digit, suaranya teredam oleh masker ganda.
+
+"Oh, itu? Campuran antara harapan yang hilang, keju basi berusia seabad, dan mungkin seekor badger yang bernasib buruk," jawab Margo riang. "Anda akan terbiasa. Atau pingsan. Salah satunya."
+
+Dialog mereka adalah tarian verbal yang canggung. Tuan Digit berbicara dalam istilah teknis tentang protokol keamanan data dan algoritma enkripsi, sementara Margo merespons dengan anekdot tentang menemukan gigi palsu di saringan limbah atau menenangkan seekor cacing tanah raksasa mutan dengan menyanyikan lagu anak-anak sumbang.
+
+Tuan Digit ngeri melihat dunia fisik yang begitu kacau dan tidak terstruktur. Dinding yang seharusnya lurus tampak melengkung karena lapisan lendir. Pipa-pipa mengeluarkan suara mendesis dan berdeguk yang terdengar seperti percakapan rahasia antar mesin. Di satu sudut, ia bersumpah melihat sekelompok jamur berpendar membentuk diagram Venn yang membandingkan jenis-jenis sampah organik.
+
+"Kita hampir sampai," kata Margo, menunjuk ke sebuah terowongan yang lebih gelap dan lebih berbau dari yang lain. "Tempat di mana pipa-pipa mewah dari gedung Anda bertemu dengan pipa-pipa kami yang lebih... berpengalaman."
+
+Dan di sanalah mereka menemukannya. Bukan genangan berpendar atau lumut kode batang – itu hanyalah gejala sampingan. Sumber masalahnya jauh lebih fundamental dan, dalam skala kosmik ketidakberuntungan Gligir, sebenarnya cukup bisa diprediksi. Salah satu pipa pendingin super-kriogenik dari SKOU-7, yang seharusnya menjaga suhu prosesor kuantum tetap stabil di angka mendekati nol absolut, mengalami retakan halus. Retakan ini, kemungkinan disebabkan oleh getaran dari pembangunan jalur monorel baru di atas (proyek yang anggarannya juga tersimpan di SKOU-7, ironisnya), mengeluarkan tetesan tipis cairan pendingin berwarna perak ke lingkungan gorong-gorong yang hangat dan lembap.
+
+Cairan ini, seperti yang kemudian ditemukan Tuan Digit setelah menerjemahkan bagian paling membosankan dari manual teknis SKOU-7 menggunakan aplikasi terjemahan di tabletnya (yang secara ajaib masih mendapat sinyal lemah), bukanlah cairan pendingin biasa. Itu adalah "Fluida Data Kuantum Nano-Enkapsulasi Eksperimental", sebuah ramuan teknologi tinggi yang entah bagaimana bisa membawa fragmen data dalam struktur molekulernya. Bocor ke dalam sup primordial Sektor 7-Gamma-Omega, cairan ini bereaksi dengan cara yang tidak pernah dibayangkan oleh para insinyur yang merancangnya (yang mungkin terlalu sibuk memikirkan cara membuatnya terdengar lebih canggih dalam proposal anggaran).
+
+Di sudut tergelap terowongan, di mana tetesan cairan data bertemu dengan koloni jamur lendir purba yang telah hidup damai selama berabad-abad, sesuatu yang baru telah terbentuk. Gumpalan lendir raksasa, berdenyut lembut dengan cahaya internal berwarna pelangi, memenuhi sebagian besar ruangan. Ia tidak tampak mengancam, lebih seperti jeli kosmik yang sedikit kebingungan. Gumpalan inilah yang menyerap data yang bocor dari pipa – fragmen peraturan zonasi, potongan resep sup jamur, memo kebijakan mesin fotokopi – dan mencoba 'memahaminya' dengan logikanya sendiri yang berbasis lendir. Proses 'pemahaman' ini menghasilkan 'sampah interpretasi' – data yang rusak, anotasi aneh, deskripsi jamur – yang kemudian secara tidak sengaja dikirim kembali ke SKOU-7 melalui retakan pipa yang sama, menyebabkan sistem yang sangat logis itu mengalami korsleting eksistensial (meskipun kita sepakat untuk tidak menggunakan kata itu).
+
+"Jadi... benda itu," kata Tuan Digit, menunjuk dengan jari gemetar yang terbungkus sarung tangan oven, "yang merusak arsip digital tercanggih di kota ini?"
+
+"Sepertinya begitu," jawab Margo, mengamati gumpalan lendir itu dengan minat seorang ahli biologi amatir. "Harus kuakui, warnanya cukup bagus. Lebih menarik daripada lumut biasa."
+
+Narasi yang beredar di kepala Tuan Digit segera melabeli gumpalan itu sebagai "Anomali Bio-Organik Digital Musuh Kelas Satu", monster yang harus dimusnahkan demi keteraturan. Namun, cara gumpalan itu berdenyut lembut dan memancarkan pola cahaya yang tampak seperti mencoba meniru logo kota Gligir (meskipun sedikit miring) membuatnya tampak... hampir menyedihkan.
+
+## Solusi Lendir dan Selotip
+
+Pertanyaan selanjutnya adalah: bagaimana cara mengatasinya? Tuan Digit, kembali ke mode paniknya, segera mengusulkan solusi drastis yang melibatkan semprotan disinfektan industri dalam jumlah besar, mungkin sedikit api, dan jika perlu, peledak ringan.
+
+Margo menggelengkan kepala. "Terlalu berantakan," katanya. "Dan mungkin membuatnya marah. Aku pernah mencoba menyemprot seekor laba-laba seukuran piring makan dengan pembersih jendela. Dia tidak senang. Percayalah." Ia mendekati gumpalan lendir itu dengan hati-hati. "Hei, Sobat Lendir," sapanya dengan nada yang biasa ia gunakan untuk menenangkan petugas pajak yang tersesat di gorong-gorong. "Ada masalah kecil di atas sana gara-gara kamu, tahu?"
+
+Ajaibnya, gumpalan itu merespons. Pola cahaya di permukaannya bergeser, membentuk serangkaian gambar abstrak yang berkedip-kedip. Tuan Digit mulai mengoceh tentang protokol dekripsi visual, tetapi Margo hanya menyipitkan mata. "Dia bilang," terjemah Margo setelah beberapa saat hening yang diisi suara degukan lembut dari gumpalan itu, "dia hanya penasaran. Data itu... menarik. Terutama bagian tentang proporsi optimal cuka dalam acar bit dan kenapa Walikota alergi udang."
+
+Ternyata, 'Entitas Lendir', begitu mereka kemudian (secara tidak resmi) menamakannya, tidak punya niat jahat. Ia hanyalah bentuk kehidupan sederhana (atau mungkin kompleks dengan cara yang belum kita pahami) yang tiba-tiba terpapar pada banjir informasi aneh dari dunia luar dan mencoba memprosesnya dengan caranya sendiri. Kesalahan sistem SKOU-7 adalah efek samping yang tidak disengaja dari rasa ingin tahu lendirnya.
+
+Saat mereka sedang berdebat tentang langkah selanjutnya (Tuan Digit masih condong ke arah disinfektan, Margo menyarankan untuk menawarkan sampel acar bit), radio darurat Tuan Digit berderak hidup. Itu suara Ibu Agripina Fimble-Fumble, terdengar agak terganggu karena panggilan itu menginterupsi waktu minum teh sorenya.
+
+"Pimponius? Bagaimana situasinya? Apakah monsternya sudah dimusnahkan?"
+
+Setelah penjelasan singkat yang melibatkan kata-kata seperti "simbiosis data-lendir tak terduga" dan "kesalahpahaman antar-spesies", Ibu Fimble-Fumble terdiam sejenak, lalu memberikan solusi birokratis yang brilian. "Baiklah. Lakukan ini: Klasifikasikan entitas itu sebagai 'Aset Kota Tidak Berwujud Kategori G - Organik Digital'. Berikan nomor identifikasi pajak sementara. Lalu tutup pipanya dan kembali ke sini. Saya ingin laporan lengkap di meja saya besok pagi, rangkap tiga, diformat sesuai standar ISO 9001:2015." Klik. Panggilan berakhir.
+
+Margo dan Tuan Digit saling pandang. Solusi birokrasi itu sama sekali tidak membantu masalah teknis, tetapi setidaknya memberikan penutup administratif yang rapi.
+
+Solusi praktisnya jauh lebih sederhana, jika tidak terlalu elegan. Margo mengeluarkan gulungan selotip super kuat berwarna perak dari tas perkakasnya ("Benda ini bisa menahan alam semesta jika perlu," klaimnya) dan sepotong karet tebal yang ia potong dari sol sepatu bot cadangannya. Bersama-sama, dengan Tuan Digit memberikan instruksi higienis dari jarak aman, mereka berhasil menambal retakan di pipa pendingin kriogenik.
+
+Untuk 'menenangkan' Entitas Lendir dan mencegahnya mencoba 'menyadap' pipa lagi, Tuan Digit melakukan sesuatu yang benar-benar di luar karakternya. Ia mengeluarkan tablet tahan airnya, menghubungkannya (dengan susah payah) ke jaringan kota melalui hotspot darurat, dan mengunggah salinan digital lengkap dari "Seratus Satu Resep Sup Jamur Terbaik Nyonya Bumble" langsung ke dalam genangan berpendar terdekat, berharap data itu akan merembes ke Entitas. Gumpalan lendir itu tampak berdenyut lebih cepat, pola cahayanya berubah menjadi warna-warna hangat yang menenangkan.
+
+Kembali ke lantai 42, dengan pipa tertambal dan Entitas Lendir sibuk mempelajari seluk-beluk mirepoix digital, SKOU-7 secara ajaib kembali online. Sistem berjalan lancar, sebagian besar. Sesekali, ia masih menghasilkan anomali kecil – email pengingat rapat yang ditulis dalam gaya puisi haiku, laporan cuaca yang menyertakan analisis filosofis tentang siklus hidup kecoak, atau permintaan data acak tentang sejarah acar bit. Tuan Digit, meskipun masih sedikit trauma, mulai belajar menerima bahwa sedikit kelembapan metaforis mungkin tidak sepenuhnya buruk. Ia bahkan berhenti melap kaktus plastiknya setiap hari.
+
+Margo mendapatkan bonus berupa voucher makan siang senilai dua puluh ribu rupiah di kantin Balai Kota (yang terkenal dengan hidangan misterius bernama "Kejutan Hari Senin"). Entitas Lendir, yang kini secara resmi dikenal sebagai Aset #G-7GΩ-LNDR dalam sistem kota, tampaknya bahagia di rumah barunya. Kadang-kadang, ia membantu Margo menemukan kunci pas yang hilang dengan memproyeksikan peta holografik sederhana di dinding gorong-gorong, ditenagai oleh sisa-sisa data kuantum dan rasa ingin tahu yang tak terbatas tentang dunia di atas. Kehidupan di Megapolitan Gligir kembali normal, atau senormal mungkin di kota yang arsip digitalnya sesekali bermimpi tentang jamur.
+
+---
+**Illustration:** "A giant, rainbow-colored, softly glowing slime mold entity pulsating gently in a dark, grimy sewer tunnel (Sector 7-Gamma-Omega). A nervous man in a bright yellow poncho hazmat suit (Tuan Digit) is cautiously uploading data from a waterproof tablet into a nearby puddle glowing with faint blue light. Next to him, a pragmatic woman in dirty overalls and rubber boots (Margo Sludgebottom) watches with mild amusement, holding a roll of duct tape and a piece of rubber boot sole. Tiny, mutated rats wearing makeshift business ties are visible in the background having a heated debate. The style is humorous, slightly absurd, and detailed."

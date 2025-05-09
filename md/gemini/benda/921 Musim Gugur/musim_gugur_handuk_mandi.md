@@ -1,0 +1,120 @@
+# Misteri Serat Kapas yang Terbang ke Selatan
+
+Di Kota Angin-Angin, sebuah pemukiman yang terkenal karena koleksi penunjuk arah anginnya yang eksentrik dan kecenderungan warganya untuk berdebat sengit tentang metode terbaik melipat kaus kaki, musim gugur datang bukan hanya dengan parade warna daun-daun yang berguguran atau aroma pai labu yang terlalu manis dari Kafe Pojok. Musim gugur di sini juga menandai dimulainya fenomena tahunan yang membingungkan sekaligus diterima begitu saja: Migrasi Besar Handuk Mandi. Ketika udara mulai menggigit dan daun-daun mulai berbisik tentang musim dingin, handuk-handuk di seantero kota merasakan panggilan alamiah yang tak tertahankan untuk, yah, pergi ke suatu tempat yang lebih... menyerap? Dan bagi Profesor Klemensia Puspawarna, seorang pensiunan ahli botani spesialis klasifikasi lumut daun berdasarkan tingkat kekeraskepalaannya, musim gugur kali ini membawa tragedi personal yang setara dengan penemuan spesies lumut baru yang ternyata hanyalah bekas permen karet tua. Handuk kesayangannya, Si Bulu Emas, telah menghilang.
+
+## Pagi yang Ganjil Tanpa Kelembutan
+
+Profesor Klemensia Puspawarna memulai harinya seperti biasa: dengan secangkir teh herbal langka yang ia seduh menggunakan air hujan yang dikumpulkan secara spesifik pada hari Selasa ketiga setiap bulan (ia bersumpah rasanya berbeda), diikuti dengan inspeksi mendalam terhadap koleksi lumut daunnya yang diberi nama-nama seperti "Gregorius Si Keras Hati" dan "Filomena Si Cepat Lembap". Pagi itu, jendela laboratorium mininya menghadap ke taman belakang, menampilkan simfoni warna oranye, merah, dan cokelat kusam khas musim gugur di Kota Angin-Angin. Sehelai daun mapel berwarna jingga terang menempel di kaca, seolah mengintip aktivitas sang profesor. Klemensia mencatat dalam jurnalnya: "Spesimen *Acer pseudoplatanus* menunjukkan pigmentasi antosianin yang sangat baik tahun ini. Mungkin karena tingkat keasaman tanah yang sedikit meningkat akibat tumpahan limun minggu lalu."
+
+Setelah ritual pagi yang melibatkan pengukuran tingkat kelembapan udara dengan higrometer antik warisan bibinya (yang juga bisa meramal cuaca, meski akurasinya seringkali kalah dengan tebakan acak), Profesor Klemensia menuju kamar mandi untuk rutinitas pembersihan paginya. Di sinilah anomali terjadi. Gantungan handuk peraknya yang berkilauan, tempat Si Bulu Emas biasanya bertengger dengan anggun seperti seekor flamingo katun, kini kosong melompong. Hanya ada bekas lekukan samar di tempat handuk itu biasa menggantung, sebuah kekosongan yang terasa lebih dingin dari ubin kamar mandi di pagi hari.
+
+"Aneh," gumam Profesor Klemensia, mengelus dagunya yang ditumbuhi janggut tipis seputih kapas. "Aku yakin sekali kemarin malam Si Bulu Emas masih di sini, menyerap sisa-sisa air dengan efisiensi yang patut dipuji."
+
+Ia memeriksa seluruh kamar mandi: di balik tirai shower bermotif bebek-bebekan yang sedang bermain ski air (hadiah dari keponakannya yang selera humornya agak miring), di dalam keranjang cucian (meskipun Si Bulu Emas tidak pernah sudi berada di sana sebelum waktunya), bahkan di dalam tangki toilet (sebuah tindakan putus asa yang didorong oleh kepanikan laten). Nihil.
+
+Kemudian, sebuah kesadaran dingin menyelimutinya, lebih dingin dari angin musim gugur yang menyelinap lewat celah jendela. Ini bukan sekadar handuk hilang. Ini adalah Migrasi. Fenomena tahunan Kota Angin-Angin yang biasanya ia amati dari kejauhan dengan minat akademis yang sopan, kini telah merenggut miliknya. Si Bulu Emas, handuk Mesir super lembut dengan inisial "KP" yang disulam dengan benang emas (oleh dirinya sendiri, dalam sebuah proyek kerajinan tangan yang impulsif), telah bergabung dengan eksodus tekstil tahunan.
+
+Pikiran Profesor Klemensia berputar. Si Bulu Emas bukan sekadar handuk. Ia adalah pendengar yang baik saat Klemensia mengeluhkan perilaku Gregorius Si Keras Hati. Ia adalah saksi bisu penemuan-penemuan kecil di laboratoriumnya. Kelembutannya tak tertandingi. Dan yang terpenting, hanya Si Bulu Emas yang tahu persis tingkat kekeringan yang ideal untuk kulit sensitif sang profesor. Kehilangannya adalah sebuah bencana kecil berskala handuk.
+
+Dengan tekad baru yang membara seperti warna daun *sumac* di puncak musim gugur, Profesor Klemensia memutuskan tindakan. Ia akan melacak Si Bulu Emas. Ia akan menyisir Kota Angin-Angin, dari gang-gang sempit beraroma kayu manis hingga taman-taman kota yang dipenuhi daun gugur. Ia bahkan melirik koleksi biji ek aneh yang ia kumpulkan beberapa minggu lalu dari Pohon Ek Tua di alun-alun – entah mengapa ia punya firasat koleksi ini akan berguna, meski ia tak tahu persis bagaimana biji ek bisa membantu menemukan handuk yang kabur. Mungkin bisa dijadikan umpan? Handuk suka biji ek? Logika mulai goyah, tergantikan oleh determinasi seorang pria yang kehilangan handuk favoritnya.
+
+## Investigasi di Pasar Kain Terbang
+
+Langkah pertama Profesor Klemensia adalah mengunjungi Pasar Sentral Kota Angin-Angin, khususnya area yang dikenal secara tidak resmi sebagai "Distrik Tekstil Liar". Di sinilah gosip terbaru tentang pergerakan kain, benang kusut misterius, dan tentu saja, handuk-handuk yang memutuskan untuk mencari petualangan baru, biasanya beredar. Pasar itu sendiri adalah sebuah kaleidoskop warna dan tekstur yang hingar-bingar. Aroma kapur barus bercampur dengan bau debu kain dan parfum murah. Para pedagang meneriakkan promosi untuk segala jenis bahan, dari sutra imitasi yang terlalu berkilau hingga katun kasar yang bisa mengampelas kayu.
+
+Profesor Klemensia, dengan setelan tweed cokelatnya yang sedikit kusut dan topi fedora yang agak miring, tampak sedikit tidak pada tempatnya di antara tumpukan kain perca dan gulungan renda. Ia mendekati kios Bu Rumbai, seorang wanita bertubuh gempal dengan kacamata berbingkai tebal yang bertengger di ujung hidungnya. Kios Bu Rumbai terkenal menjual "Aksesori Anti-Migrasi Tekstil", termasuk jimat-jimat kecil berbentuk setrika mini dan semprotan beraroma lavender pekat yang diklaim dapat "menenangkan jiwa petualang kain katun".
+
+"Selamat pagi, Bu Rumbai," sapa Profesor Klemensia, mencoba terdengar santai meskipun hatinya dipenuhi kecemasan tentang Si Bulu Emas. "Saya dengar Anda ahli dalam urusan... eh... perpindahan spontan perlengkapan mandi?"
+
+Bu Rumbai memandangnya dari balik kacamata. "Ah, Profesor! Kehilangan lagi? Tahun lalu kan saputangan sutra Anda yang mencoba kabur ke sirkus keliling?"
+
+"Itu... insiden yang berbeda," jawab Profesor Klemensia, sedikit tersipu. "Kali ini Si Bulu Emas, handuk Mesir saya. Lembut sekali, daya serapnya luar biasa. Anda tidak melihatnya, kan? Mungkin berbaur dengan handuk-handuk lain?"
+
+Bu Rumbai menggeleng, membuat anting-anting berbentuk kancing besarnya bergemeletuk. "Handuk Mesir, ya? Yang warna krem pucat dengan sulaman KP emas itu? Wah, itu barang bagus, Profesor. Terlalu bagus untuk ikut migrasi rendahan begini. Biasanya yang ikut itu handuk hotel tipis atau waslap yang sudah putus asa." Ia berhenti sejenak, lalu melanjutkan dengan nada berbisik konspiratif, "Tapi pagi ini ada sedikit kehebohan. Sekelompok handuk pantai bermotif lumba-lumba terlihat terbang rendah di atas Jalan Anyelir, menuju selatan. Mungkin Si Bulu Emas Anda terbawa arus?"
+
+Informasi ini meresahkan. Si Bulu Emas yang berkelas bergaul dengan handuk pantai norak? Tidak mungkin. Profesor Klemensia mengucapkan terima kasih (dan menolak tawaran membeli sebotol semprotan "Penjinak Terrycloth"), lalu melanjutkan perjalanannya.
+
+Ia kemudian menemui Pak Lipat, seorang pria kurus kering dengan obsesi pada seni melipat. Pak Lipat mengklaim bisa membaca "niat" sebuah kain dari cara ia terlipat atau kusut. Kiosnya dipenuhi tumpukan kain yang dilipat dengan presisi geometris yang mustahil. Profesor Klemensia menjelaskan situasinya.
+
+Pak Lipat manggut-manggut serius, mengambil selembar kain lap dari sakunya dan melipatnya menjadi bentuk origami bangau yang rumit. "Handuk Mesir," gumamnya. "Mereka punya harga diri tinggi. Jarang sekali mau ikut migrasi massal. Mereka lebih suka perjalanan solo, mungkin mencari spa eksklusif atau sumber air panas tersembunyi." Ia lalu mengamati lipatan bangau kain lapnya. "Lipatan ini," katanya, menunjuk sayap kanan bangau, "menunjukkan kerinduan akan kehangatan matahari pagi. Dan kerutan di lehernya ini... ah, ini jelas indikasi ketertarikan pada area dengan vegetasi rendah dan banyak sinar matahari. Mungkin taman?"
+
+Informasi ini, meskipun disampaikan dengan cara yang sangat aneh, terasa lebih masuk akal bagi Profesor Klemensia. Si Bulu Emas memang menyukai sinar matahari pagi yang masuk lewat jendela kamar mandi. Taman. Ya, itu kemungkinan yang patut diselidiki. Sementara Pak Lipat mulai menjelaskan filosofi di balik lipatan segitiga sama kaki pada serbet makan, Profesor Klemensia sudah mengangguk sopan dan bergegas pergi, pikirannya tertuju pada Taman Rontok Daun, taman terbesar di Kota Angin-Angin. Sang narator, yang seharusnya fokus pada pencarian penting ini, malah terdistraksi sejenak oleh kilauan menarik dari sebuah tatakan gelas berbahan gabus di kios sebelah Pak Lipat. Bentuknya bulat sempurna, sungguh memuaskan.
+
+## Jejak Benang di Taman Rontok Daun
+
+Taman Rontok Daun di musim gugur adalah pemandangan yang spektakuler, bahkan menurut standar Profesor Klemensia yang sehari-hari berurusan dengan keindahan mikroskopis lumut. Pohon-pohon mapel, ek, dan *ginkgo biloba* berlomba memamerkan warna-warni terakhir mereka sebelum menyerah pada musim dingin. Karpet tebal daun beraneka warna menutupi jalan setapak, berkeresak merdu di bawah langkah kaki Profesor Klemensia. Udara segar beraroma tanah lembap dan sesuatu yang samar-samar seperti... deterjen?
+
+Dan benar saja, di antara dahan-dahan pohon yang mulai meranggas dan bangku-bangku taman yang kosong, terlihat pemandangan yang tidak biasa: handuk. Bukan hanya satu atau dua, tetapi puluhan. Ada handuk kecil berwarna pastel yang tersampir di patung perunggu pendiri kota (yang tampak agak kesal), handuk bergaris biru-putih yang melambai malas dari ayunan anak-anak, bahkan sekelompok waslap yang tampak sedang berdiskusi serius di bawah pohon ek besar. Ini jelas tempat persinggahan populer bagi para migran tekstil.
+
+Profesor Klemensia mulai menyisir area taman, matanya awas mencari warna krem pucat yang khas dan kilauan benang emas Si Bulu Emas. Ia memeriksa setiap handuk yang mencurigakan, mengabaikan tatapan aneh dari beberapa pejalan kaki lain yang tampaknya tidak terlalu terganggu oleh invasi handuk ini.
+
+Di dekat kolam air mancur yang airnya sudah dimatikan untuk musim dingin, ia menemukan seorang wanita muda sedang duduk di atas tikar, asyik membuat sketsa di buku gambarnya. Wanita itu, dengan rambut dikepang dua dan overall belel yang terkena bercak cat, tampak begitu fokus pada objek gambarnya: sebuah handuk mandi berwarna hijau lumut yang tersangkut di semak mawar.
+
+"Permisi," sapa Profesor Klemensia ragu-ragu. "Saya mencari handuk saya. Apakah Anda kebetulan melihat handuk Mesir berwarna krem dengan inisial KP?"
+
+Wanita itu mendongak, matanya berbinar antusias. "Profesor Klemensia Puspawarna! Ahli lumut legendaris! Saya Agni Rupa, seniman tekstil transien." Ia menjabat tangan profesor dengan penuh semangat. "Handuk krem? Hmm, saya tidak yakin. Tapi lihatlah ini!" Ia menunjukkan sketsanya. "Lihatlah keanggunan handuk hijau ini dalam menghadapi kefanaan musim gugur! Perjalanan jiwanya begitu terasa dalam setiap seratnya yang sedikit usang."
+
+Profesor Klemensia menatap sketsa itu, lalu ke handuk hijau lumut yang dimaksud. Ia harus mengakui, Agni Rupa berhasil menangkap esensi handuk itu dengan baik, meskipun ia tidak yakin handuk punya 'perjalanan jiwa'. "Sangat... ekspresif," komentarnya diplomatis. "Tapi handuk saya, Si Bulu Emas, ia lebih... megah. Lebih... menyerap."
+
+Agni Rupa tertawa. "Setiap handuk punya ceritanya sendiri, Profesor. Mungkin Si Bulu Emas Anda sedang menjalani fase pencarian jati diri? Menjelajahi sisi liarnya sebelum kembali ke kehangatan kamar mandi Anda." Ia kembali fokus pada sketsanya. "Mereka ini seperti daun, Profesor. Terlepas dari rutinitas, terbang bebas sejenak, lalu akhirnya kembali ke tanah... atau ke keranjang cucian."
+
+Percakapan filosofis tentang jiwa handuk ini tidak banyak membantu. Profesor Klemensia mengamati sekumpulan handuk yang berkumpul di area terbuka, tampak seperti sedang melakukan semacam rapat. Pola pergerakan mereka yang acak namun terkoordinasi mengingatkannya pada sesuatu. "Ini menarik," gumamnya pada diri sendiri. "Pola penyebaran mereka mirip dengan koloni *Physarum polycephalum*, jamur lendir yang saya teliti dulu. Mereka berkomunikasi melalui sinyal kimia untuk mencari sumber makanan." Mungkinkah handuk juga begitu? Berkomunikasi melalui aroma pelembut kain atau sisa sabun? Ide itu menggelitik sisi akademisnya, sejenak mengalihkan perhatiannya dari misi utamanya. Mungkin ia bisa menulis makalah tentang ini: "Pola Migrasi *Textilus absorbens* dan Korelasinya dengan Spora Jamur Lendir di Lingkungan Urban Musim Gugur". Ia bahkan mulai mencoret-coret beberapa hipotesis di buku catatannya, lupa sejenak pada Si Bulu Emas.
+
+## Departemen Urusan Handuk Liar dan Birokrasi Absurd
+
+Setelah pencarian di taman tidak membuahkan hasil dan percakapan dengan Agni Rupa hanya menghasilkan lebih banyak pertanyaan filosofis daripada jawaban praktis, Profesor Klemensia memutuskan untuk menempuh jalur resmi. Dengan enggan, ia menuju gedung Pemerintahan Kota Angin-Angin, sebuah bangunan bergaya Art Deco yang megah namun sedikit kusam, untuk mengunjungi Departemen Urusan Handuk Liar (DUHL).
+
+DUHL terletak di lantai basement, di ujung koridor remang-remang yang berbau seperti kertas tua dan sedikit apak. Pintu masuknya ditandai plakat kuningan kecil yang tulisannya sudah agak pudar. Di dalamnya, suasana terasa... stagnan. Tumpukan berkas menggunung di setiap sudut, beberapa bahkan diikat dengan tali rafia berwarna-warni. Dindingnya dihiasi poster-poster pudar berisi slogan-slogan seperti "Handuk Anda, Tanggung Jawab Anda!" dan "Kenali Tanda-Tanda Handuk Gelisah!".
+
+Seorang petugas duduk di balik meja logam besar yang penuh dengan stempel dan bantalan tinta. Nametag di mejanya bertuliskan: "Petugas Plintat-Plintut, Spesialis Tekstil Non-Kooperatif". Petugas Plintat-Plintut adalah seorang pria paruh baya dengan rambut klimis disisir ke samping dan kacamata setebal dasar botol soda. Ia sedang sibuk menstaples setumpuk formulir dengan konsentrasi tinggi, memastikan setiap staples terpasang dengan sudut presisi 45 derajat.
+
+"Permisi," Profesor Klemensia memulai, suaranya bergema pelan di ruangan yang sunyi itu. "Saya ingin melaporkan kehilangan... eh... aset penyerap air pribadi."
+
+Petugas Plintat-Plintut mendongak perlahan, ekspresinya datar seperti permukaan setrika dingin. "Formulir H-7B," katanya tanpa basa-basi, menunjuk tumpukan formulir berwarna kuning pucat di sudut meja. "Laporan Kehilangan Tekstil Penyerap Air Berpindah Tempat Secara Spontan. Isi rangkap tiga. Gunakan pulpen tinta hitam. Huruf kapital semua. Lampirkan deskripsi detail, termasuk komposisi serat, dimensi akurat, dan riwayat pencucian lima siklus terakhir."
+
+Profesor Klemensia mengambil formulir itu. Isiannya tampak lebih rumit daripada diagram klasifikasi lumut *Sphagnum*. Ada pertanyaan tentang "Tingkat Kelembapan Residual Pra-Kehilangan", "Indeks Kelembutan Skala Frotte", dan bahkan "Potensi Afinitas Terhadap Spesies Kain Lain (misal: keset, lap piring)".
+
+"Apakah ini... benar-benar perlu?" tanya Profesor Klemensia, sedikit kewalahan. "Saya hanya kehilangan handuk mandi saya."
+
+Petugas Plintat-Plintut menyesuaikan kacamatanya. "Peraturan adalah peraturan, Pak. Kami perlu data lengkap untuk analisis pola migrasi dan potensi gangguan terhadap infrastruktur pengeringan kota. Anda tahu, pernah ada insiden tahun '98, sekelompok handuk olahraga memberontak dan menyumbat sistem ventilasi stadion. Kekacauan total." Ia kembali menatap formulir di tangannya. "Bagian C, sub-bagian 4: Jelaskan aroma dominan handuk Anda. Ini penting untuk pelacakan feromon tekstil."
+
+Profesor Klemensia menghela napas. Ia mencoba mengingat aroma Si Bulu Emas. Apakah lebih ke arah "bunga kapas segar" atau "sedikit aroma teh herbal dari residu pengeringan"? Ini lebih sulit dari yang ia bayangkan. Sementara ia termenung, Petugas Plintat-Plintut mulai menjelaskan teori termodinamika penguapan air dari serat katun Mesir versus katun Turki, lengkap dengan grafik yang ia gambar di belakang formulir lain. Profesor Klemensia menyadari bahwa ia tidak akan mendapatkan bantuan praktis di sini. Birokrasi DUHL tampaknya lebih tertarik pada analisis data daripada pencarian aktif. Ia memutuskan untuk mengisi formulir seadanya ("Aroma: Menyenangkan."), menyerahkannya dengan sopan, dan kembali mengandalkan intuisinya sendiri. Dan mungkin, koleksi biji ek anehnya.
+
+## Negosiasi dengan Kawanan Serat
+
+Meninggalkan gedung pemerintahan dengan perasaan campur aduk antara frustrasi dan geli, Profesor Klemensia memutuskan mengikuti firasat terakhirnya. Pak Lipat menyebut tentang ketertarikan pada vegetasi rendah dan sinar matahari, sementara Bu Rumbai mengisyaratkan pergerakan ke arah selatan. Menggabungkan petunjuk absurd ini, Profesor Klemensia menuju pinggiran selatan Kota Angin-Angin, ke sebuah area padang rumput terbuka yang dikenal sebagai Lapangan Jemur Raksasa – tempat warga kadang-kadang menjemur cucian dalam skala besar saat cuaca cerah (dan tidak ada handuk yang bermigrasi).
+
+Saat ia mendekati lapangan itu, pemandangan yang menyambutnya cukup mengejutkan. Puluhan, mungkin ratusan, handuk berkumpul di tengah padang rumput. Mereka tidak terbang, tetapi terhampar di tanah, beberapa tampak berjemur, yang lain bergulung-gulung pelan seolah sedang bermain. Ada handuk dari segala ukuran dan warna: handuk tangan kecil berwarna cerah, handuk mandi hotel putih polos, beberapa handuk pantai dengan motif pudar, dan bahkan satu atau dua jubah mandi flanel yang tampak seperti pemimpin kelompok. Mereka membentuk formasi yang aneh, hampir seperti mandala raksasa berbahan katun.
+
+Di tengah kerumunan itu, adakah Si Bulu Emas? Profesor Klemensia menyipitkan matanya, mencoba mencari warna krem pucat yang familiar. Sulit sekali membedakan satu handuk dari yang lain dari kejauhan. Ia perlu mendekat, tetapi ia tidak ingin membuat kawanan itu panik dan bubar.
+
+Ia teringat teorinya tentang komunikasi jamur lendir dan hipotesisnya tentang feromon tekstil. Mungkin ia bisa mencoba 'berbicara' dengan mereka? Menggunakan metode yang terinspirasi dari penelitian lumutnya dan saran absurd Pak Lipat tentang 'bahasa lipatan'.
+
+Dengan hati-hati, Profesor Klemensia mengeluarkan saputangan dari sakunya. Ia melipatnya dengan gerakan lambat dan disengaja, meniru pola lipatan tertentu yang ia amati pada lumut *Marchantia* saat merespons perubahan kelembapan. Ia mengangkat saputangan terlipat itu tinggi-tinggi, berharap ada handuk yang 'memahami' pesannya (yang ia sendiri tidak yakin apa artinya).
+
+Beberapa handuk terdekat tampak 'menoleh' – atau setidaknya, ujungnya sedikit bergetar ke arahnya. Ada kemajuan! Profesor Klemensia mencoba lipatan lain, kali ini meniru cara lumut *Sphagnum* menyimpan air. Tidak ada reaksi. Mungkin pendekatannya salah.
+
+Kemudian, ia teringat koleksi biji ek anehnya yang ia bawa dalam kantong beludru kecil. Biji-biji dari Pohon Ek Tua di alun-alun, yang memiliki aroma khas, sedikit manis dan berdebu. Entah dorongan apa, ia mengeluarkan segenggam biji ek itu. Angin musim gugur yang sepoi-sepoi membawa aroma biji ek ke arah kawanan handuk.
+
+Reaksinya instan. Beberapa handuk yang tadinya diam mulai berdesir. Ujung-ujung mereka terangkat seolah mengendus udara. Sebuah handuk berwarna biru laut bahkan mulai bergulir pelan ke arah Profesor Klemensia. Ternyata benar! Handuk-handuk ini, atau setidaknya sebagian dari mereka, tertarik pada aroma biji ek spesifik ini. Mungkin ini adalah 'kaviar' bagi dunia tekstil penyerap air? Atau mungkin mengingatkan mereka pada kehangatan lemari linen kayu ek? Siapa yang tahu logika handuk? Yang penting, ini berhasil menarik perhatian mereka.
+
+## Reuni yang Agak Lembap
+
+Dengan menggunakan biji ek sebagai umpan, Profesor Klemensia perlahan mendekati pusat kerumunan handuk. Ia melemparkan beberapa biji ke tanah, dan beberapa handuk dengan antusias bergulir mendekat untuk 'memeriksanya' (mungkin mencoba menyerap aromanya?). Suasana terasa seperti memberi makan merpati di taman, hanya saja merpatinya terbuat dari katun dan bisa menyerap tumpahan kopi.
+
+Dan di sanalah ia. Bukan di tengah kerumunan, bukan memimpin migrasi atau berjemur dengan anggun. Si Bulu Emas tersangkut! Handuk kesayangannya itu terjerat pada seutas benang layangan nilon berwarna pelangi yang putus, bersama dengan sebuah keset kamar mandi bermotif kaki bebek yang tampak sama bingungnya. Mereka tergantung beberapa inci di atas tanah, bergoyang pelan ditiup angin, terjebak di antara dunia handuk bebas dan gravitasi bumi.
+
+"Si Bulu Emas!" seru Profesor Klemensia, lega sekaligus sedikit geli melihat posisi handuknya yang tidak elegan.
+
+Ia buru-buru mendekat dan dengan hati-hati melepaskan Si Bulu Emas dari jeratan benang layangan dan keset kaki bebek (yang mengeluarkan bunyi 'kwek' lembut saat dilepaskan – atau mungkin itu hanya imajinasi profesor?).
+
+Ia memegang Si Bulu Emas di tangannya. Handuk itu terasa sedikit lembap dan beraroma campuran antara tanah, biji ek, dan sedikit aroma deterjen murah (mungkin dari pergaulannya dengan handuk lain). Tidak ada sambutan hangat, tidak ada getaran kebahagiaan. Si Bulu Emas hanya tergantung lemas di tangannya, pasif seperti biasa. Mungkin 'perjalanan jiwa' yang dibicarakan Agni Rupa tadi cukup melelahkan.
+
+Profesor Klemensia mengamati handuknya. Sulaman KP emasnya sedikit ternoda lumpur. Kelembutannya terasa sedikit berkurang karena petualangan liarnya. Ia teringat obsesinya pada handuk ini, kepanikannya saat kehilangan, dan upaya absurdnya untuk menemukannya. Untuk apa? Hanya selembar kain katun. Atau mungkin lebih? Ia memeluk handuk itu erat-erat. Rasanya nyaman. Familiar.
+
+Saat ia membalik handuk itu, mencari-cari 'cedera' lain, ia melihat pola unik di salah satu sudutnya yang selama ini ia pikir adalah tanda kualitas atau semacam kode rahasia pabrikan. Setelah dibersihkan sedikit dari lumpur, pola itu terlihat jelas: noda cokelat samar berbentuk seperti benua Afrika kecil. Itu bukan kode rahasia. Itu adalah bekas tumpahan teh herbal langka Profesor Klemensia dari bulan lalu yang lupa ia bersihkan dengan benar. Misteri 'pola unik' Si Bulu Emas yang membuatnya terasa begitu istimewa ternyata hanyalah kelalaiannya sendiri.
+
+Profesor Klemensia tertawa pelan. Absurditas situasi ini – migrasi handuk, komunikasi lipatan, umpan biji ek, dan penemuan noda teh – terasa begitu khas Kota Angin-Angin. Ia memeluk Si Bulu Emas lebih erat, aroma lembapnya kini terasa seperti aroma rumah. Musim gugur akan terus datang, daun akan terus berguguran, dan handuk-handuk mungkin akan terus mencoba kabur. Tapi setidaknya untuk saat ini, handuk favoritnya sudah kembali, siap untuk menyerap air (dan mungkin tumpahan teh berikutnya) dengan efisiensi yang, meskipun tidak sempurna, sangat ia hargai. Ia pun berjalan pulang, meninggalkan kawanan handuk lain yang masih sibuk 'mengendus' biji ek di padang rumput, sementara matahari musim gugur mulai terbenam di ufuk barat.
+
+---
+**Illustration:** "A whimsical autumn park scene in the fictional Kota Angin-Angin. Fallen leaves in vibrant oranges and reds cover the ground. In the foreground, Professor Klemensia Puspawarna, a kindly looking older man in a tweed suit and fedora, is awkwardly trying to 'negotiate' with a large gathering of bath towels of various colors and sizes resting on the grass. He holds out a handful of peculiar-looking acorns. Some towels seem to perk up or roll slightly towards him. In the background, under a large oak tree, the artist Agni Rupa, wearing paint-splattered overalls, dramatically sketches a plain green towel snagged on a rose bush, oblivious to the main negotiation."

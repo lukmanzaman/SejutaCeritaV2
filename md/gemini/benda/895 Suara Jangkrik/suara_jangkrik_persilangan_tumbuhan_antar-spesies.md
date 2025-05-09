@@ -1,0 +1,118 @@
+# Simfoni Serum Semesta Sunyi
+
+## Menara dan Kegelisahan Rutin
+
+Menara Puspita Senja bukanlah tempat yang dirancang dengan mempertimbangkan kewarasan penghuninya. Dibangun pada era optimisme arsitektur yang naif, di mana sudut siku-siku dianggap ketinggalan zaman dan pipa ledeng diharapkan bisa berfungsi ganda sebagai instrumen musik perkusi ambien (meskipun tidak pernah secara eksplisit dinyatakan dalam brosur), bangunan ini menjulang canggung di antara deretan ruko fotokopi dan warung pecel lele. Liftnya memiliki kecenderungan filosofis untuk mempertanyakan tujuan hidup setiap kali diminta naik ke lantai ganjil, seringkali berakhir dengan membawa penumpang ke lantai acak atau sekadar berhenti di antara lantai sambil memainkan versi instrumental lambat dari lagu dangdut lawas. Sistem pembuangan sampahnya, sebuah konstruksi ambisius yang melibatkan serangkaian tabung pneumatik dan doa, lebih sering berfungsi sebagai portal antar-dimensi skala kecil yang secara berkala menukar sampah organik dengan kaus kaki sebelah atau manual instruksi mesin faks dari tahun 1998.
+
+Di salah satu unit apartemen yang menghadap tempat pembuangan sampah komunal (pemandangan yang oleh agen properti digambarkan sebagai "kaya tekstur urban dinamis"), tinggallah Bapak Gumilar Setiawan. Bapak Gumilar adalah seorang pria yang hidupnya diatur oleh spreadsheet dan ketakutan akut terhadap penyimpangan dari rutinitas. Pagi harinya dimulai tepat pukul 05:17 dengan tiga puluh detik peregangan pergelangan kaki, diikuti oleh penyeduhan kopi menggunakan metode pour-over dengan air yang dipanaskan hingga persis 93.4 derajat Celcius (termometer digitalnya adalah satu-satunya gadget non-akuntansi yang ia miliki dan sayangi). Sarapannya selalu dua lembar roti gandum utuh tanpa pinggiran dengan selai kacang rendah sodium yang dioleskan membentuk pola spiral searah jarum jam. Pekerjaannya sebagai akuntan junior di sebuah firma yang mengaudit perusahaan produsen jepitan jemuran memberinya kepuasan monoton yang ia dambakan. Baginya, kejutan adalah konsep teoretis yang sebaiknya tetap berada di buku fiksi ilmiah murahan atau laporan audit pesaing.
+
+Ketentraman steril kehidupan Bapak Gumilar mulai retak beberapa minggu lalu. Retakan itu tidak datang dalam bentuk surat audit pajak mendadak atau kenaikan iuran kebersihan apartemen (meskipun keduanya selalu menjadi sumber kecemasan laten). Tidak, retakan itu datang dalam bentuk suara. Suara yang dimulai samar-samar, seperti bisikan angin yang tersesat di ventilasi, lalu perlahan menguat menjadi sesuatu yang… musikal. Tapi bukan jenis musik yang menenangkan. Ini lebih mirip paduan suara serangga yang berlatih untuk opera Wagnerian setelah menenggak terlalu banyak espresso. Suara itu, mengerik nyaring dengan vibrato yang mengganggu, muncul terutama di malam hari, tepat ketika Bapak Gumilar mencoba merangkai mimpi tentang neraca keuangan yang seimbang sempurna.
+
+Sumber suara itu, setelah beberapa malam penyelidikan putus asa yang melibatkan menempelkan telinga ke dinding, lantai, dan sesekali ke pipa wastafel (yang hanya menghasilkan suara gemericik misterius yang terdengar seperti seseorang membilas koin), tampaknya berasal dari unit tepat di atasnya. Unit yang dihuni oleh individu yang keberadaannya saja sudah merupakan penyimpangan statistik dalam ekosistem Menara Puspita Senja yang sudah aneh: Profesor Aksara Bintang.
+
+## Flora Fantastis dan Fauna Fonetik
+
+Profesor Aksara Bintang—gelar "Profesor" ini diragukan keabsahannya oleh hampir semua orang kecuali dirinya sendiri dan mungkin beberapa spesies lumut langka yang berhasil ia ajak bicara—adalah seorang pria yang mengabdikan hidupnya pada seni persilangan tumbuhan yang mustahil. Rumah kacanya, yang dibangun secara ilegal di balkon unit apartemennya menggunakan rangka jemuran bekas dan lembaran plastik pembungkus sofa, adalah sebuah laboratorium biologi liar yang menentang hukum alam dan peraturan tata ruang RT setempat. Di dalamnya, tumbuh subur kreasi-kreasi botani yang akan membuat Mendel mempertanyakan pilihan karirnya dan Darwin menggaruk-garuk jenggotnya dengan bingung.
+
+Ada Kaktus Disko, varietas berduri yang memancarkan cahaya warna-warni mengikuti irama detak jantung pemiliknya (berguna untuk pesta dadakan, merepotkan saat mencoba tidur). Ada Anggrek Berita Pagi, yang kelopaknya secara ajaib menampilkan tajuk berita utama surat kabar lokal setiap subuh (dengan akurasi yang meragukan dan seringkali bias terhadap berita perkebunan). Dan yang terbaru, mahakarya Profesor Aksara, adalah sumber dari simfoni serangga yang meresahkan Bapak Gumilar: Durati Wangi.
+
+Durati Wangi adalah hasil persilangan ambisius antara pohon durian varietas Montong dan tanaman merambat melati malam. Secara teori, Profesor Aksara membayangkan tanaman yang menghasilkan buah lezat beraroma surgawi. Kenyataannya sedikit lebih… kompleks. Tanaman itu memang menghasilkan buah, tetapi ukurannya hanya sebesar kelereng, dengan kulit berduri halus yang menggelitik saat disentuh. Aromanya adalah perpaduan membingungkan antara bau kaus kaki basah, melati segar, dan sedikit aroma ban terbakar. Dan yang paling signifikan, buah Durati Wangi yang matang tidak jatuh begitu saja. Mereka… bernyanyi. Dengan suara sopran yang melengking, mereka menyanyikan aria-aria pendek dari opera Italia yang tidak jelas, tampaknya sebagai mekanisme penyebaran benih yang evolusioner (logika Profesor Aksara kadang-kadang mengambil jalan memutar yang sangat jauh).
+
+"Ah, Bapak Gumilar!" sapa Profesor Aksara suatu pagi ketika mereka berpapasan di depan lift yang sedang merenungkan makna eksistensial dari tombol 'Tutup Pintu'. Profesor Aksara, seperti biasa, mengenakan jas lab berwarna ungu terong di atas kemeja batik bermotif paramecium, rambutnya berdiri acak-acakan seolah baru saja beradu argumen sengit dengan stopkontak. "Menikmati konser alam semalam?"
+
+Bapak Gumilar, yang matanya dilingkari kantung hitam pekat menyerupai panda yang kurang tidur dan baru saja ditolak klaim asuransinya, hanya bisa menatap nanar. "Konser? Profesor, itu bukan konser. Itu… itu seperti serangan sonik teroris berskala kecil yang dilakukan oleh koloni jangkrik mutan!"
+
+Profesor Aksara terkekeh, suara tawanya mirip kerikil yang digoyang dalam kaleng biskuit. "Mutan? Istilah yang agak kasar, Bapak Gumilar. Saya lebih suka menyebut mereka 'audiens apresiatif'. Spesies *Gryllidae sonatus operaticus*, tampaknya sangat tertarik pada frekuensi harmonik yang dipancarkan oleh Durati Wangi saya yang sedang berbuah."
+
+"Mereka bernyanyi opera, Profesor! Jangkrik! Di tengah malam!" desis Bapak Gumilar, suaranya bergetar karena kurang tidur dan kelebihan kafein. "Saya tidak bisa menyusun laporan depresiasi aset tetap dalam kondisi seperti ini!"
+
+"Justru itu indahnya, Bapak Gumilar! Alam sedang berkomunikasi!" Profesor Aksara merentangkan tangannya seolah hendak memeluk udara. "Bukankah menakjubkan bagaimana persilangan sederhana antara durian dan melati bisa memicu dialog antar-spesies yang begitu merdu?" Ia berhenti sejenak, mengamati wajah pucat Bapak Gumilar. "Oh, omong-omong, apakah Bapak mencium sedikit aroma ozon terbakar pagi ini? Salah satu Kaktus Disko saya tampaknya sedikit terlalu bersemangat merayakan ulang tahun Pluto sebagai planet kerdil."
+
+Lift akhirnya tiba dengan dentingan lelah, pintunya terbuka untuk mengungkapkan seorang kurir pizza yang tampak bingung memegang kotak berisi nanas dan ikan teri, padahal ia seharusnya mengantar ke gedung sebelah dua jam yang lalu. Bapak Gumilar masuk dengan lesu, meninggalkan Profesor Aksara yang masih bergumam tentang potensi terapeutik suara jangkrik opera untuk penderita insomnia kronis. Bapak Gumilar sangat yakin ia termasuk kategori terakhir sekarang, terima kasih kepada tetangganya yang eksentrik.
+
+## Rapat Darurat dan Regulasi Absurditas
+
+Setelah tiga malam berturut-turut hanya berhasil tidur selama interval empat puluh tujuh menit di antara aria jangkrik, Bapak Gumilar mencapai titik puncaknya. Laporan depresiasi aset tetapnya mulai memasukkan entri-entri aneh seperti "Jangkrik Sopran - Nilai Buku Tidak Terhingga (Secara Harfiah Mengganggu)". Ia memutuskan bahwa tindakan drastis diperlukan. Tindakan drastis di Menara Puspita Senja biasanya berarti satu hal: mengadu ke Ibu Ratna Manikam, Ketua RT yang kekuasaannya mungkin tidak seluas alam semesta, tetapi dalam batas tembok apartemen ini, nyaris absolut.
+
+Ibu Ratna adalah seorang wanita paruh baya yang rambutnya disasak setinggi menara Eiffel miniatur dan kecintaannya pada formulir hanya dilampaui oleh kecintaannya pada gosip terbaru. Kantor RT-nya, sebuah ruangan kecil di sebelah ruang pompa air yang selalu lembab, dipenuhi tumpukan map berwarna pastel yang diberi label dengan sistem pengarsipan yang hanya bisa dipahami olehnya dan mungkin oleh pustakawan paling esoteris di perpustakaan Alexandria kuno.
+
+"Masalah kebisingan, ya, Bapak Gumilar?" ujar Ibu Ratna setelah Bapak Gumilar selesai menceritakan penderitaannya, nadanya menyiratkan bahwa masalah ini setara dengan invasi alien skala kecil. "Tentu saja, kita punya prosedur untuk ini." Ia menarik sebuah map berwarna lavender dari tumpukan berjudul "Keluhan Non-Struktural Minor (Revisi 7.2b)". "Bapak harus mengisi Formulir Keluhan Suara Bising nomor P.U.S.I.N.G/VII/alpha-9. Rangkap tujuh, kalau tidak salah ingat. Ditulis tangan dengan tinta warna nila permanen. Jangan lupa lampirkan bukti rekaman suara minimal 30 detik, meterai sepuluh ribu tiga lembar, dan fotokopi KTP, KK, Akta Kelahiran, dan sertifikat vaksinasi dosis ketiga."
+
+Bapak Gumilar menatap formulir itu dengan ngeri. Formulir itu memiliki lebih banyak kolom daripada spreadsheet paling rumit yang pernah ia tangani, dengan pertanyaan-pertanyaan seperti "Deskripsikan tingkat desibel subjektif suara menggunakan skala buah-buahan tropis (1=Salak, 10=Nangka Matang)" dan "Apakah suara tersebut memiliki implikasi metafisik yang dapat mengganggu keseimbangan karma kompleks apartemen?".
+
+"Tapi, Bu Ratna," protes Bapak Gumilar lemah, "ini kan hanya suara jangkrik dari apartemen Profesor Aksara..."
+
+"Ah, Profesor Aksara!" Mata Ibu Ratna berbinar. "Tanaman-tanamannya itu memang unik, ya? Saya dengar Kaktus Disko-nya sekarang bisa memprediksi cuaca dengan akurasi 65%. Bagus untuk merencanakan acara jemur massal kita." Ia kembali fokus. "Prosedur tetap prosedur, Bapak Gumilar. Namun, mengingat urgensinya—saya lihat Bapak tampak seperti baru saja berdebat sengit dengan mesin fotokopi—saya akan mengadakan Rapat Koordinasi Penanganan Gangguan Sonik Antar-Penghuni darurat malam ini. Pukul delapan, di aula serbaguna. Wajib hadir bagi pihak terkait."
+
+Malam itu, aula serbaguna Menara Puspita Senja—sebuah ruangan dengan akustik mengerikan yang biasanya digunakan untuk senam lansia dan arisan—dipenuhi beberapa penghuni yang tampak sama lelahnya dengan Bapak Gumilar. Profesor Aksara hadir, membawa pot kecil berisi Durati Wangi sebagai "barang bukti apresiasi alam". Bapak Gumilar duduk tegang di sudut, memeluk map berisi formulir P.U.S.I.N.G yang baru setengah terisi (ia kesulitan menentukan apakah suara jangkrik itu lebih mirip Nangka Matang atau Durian Busuk).
+
+Rapat dimulai dengan pembacaan tata tertib oleh Ibu Ratna, yang entah mengapa melibatkan larangan membawa hewan peliharaan eksotis berukuran lebih besar dari kelinci dan aturan tentang penggunaan alas kaki yang tidak menimbulkan derit berlebihan. Kemudian, Ibu Ratna mempersilakan Bapak Gumilar menyampaikan keluhannya. Bapak Gumilar, dengan suara gemetar, mencoba menjelaskan teror malam hari yang dialaminya.
+
+Profesor Aksara menyela dengan antusias. "Teror? Bapak Gumilar, itu adalah simfoni! Sebuah bio-orkestra spontan! Justru kita harus bersyukur atas keajaiban evolusi yang terjadi tepat di atas langit-langit Anda!"
+
+"Saya tidak bisa tidur, Profesor!" balas Bapak Gumilar. "Jangkrik Anda menyanyikan La Traviata jam tiga pagi!"
+
+"Itu bukan jangkrik saya," koreksi Profesor Aksara dengan sabar. "Mereka adalah makhluk bebas yang memilih untuk mengapresiasi karya botani saya. Dan sejujurnya, saya pikir mereka lebih condong ke Puccini daripada Verdi."
+
+Perdebatan memanas. Penghuni lain mulai ikut campur. Seorang ibu muda mengeluh bahwa suara jangkrik membuat bayinya menolak minum ASI dan malah bersenandung nada tinggi. Seorang pensiunan guru mengklaim suara itu membantunya mengingat kembali pelajaran bahasa Italia yang ia ambil tahun 1972. Perdebatan bergeser dari suara jangkrik ke masalah parkir liar, kualitas air keran yang berasa seperti kaporit campur mint, hingga teori konspirasi tentang mengapa lift selalu mogok di lantai empat.
+
+Di tengah kekacauan itu, Profesor Aksara menyebutkan sesuatu sambil lalu, lebih kepada dirinya sendiri daripada kepada forum. "Mungkin ini ada hubungannya dengan Serum Pertumbuhan Gembira yang baru saya coba. Katalognya bilang 'efek samping musikal tak terduga mungkin terjadi pada fauna sekitar'. Saya pikir itu hanya gimmick pemasaran..."
+
+Serum Pertumbuhan Gembira. Bapak Gumilar samar-samar ingat melihat Profesor Aksara menyiram tanaman-tanamannya dengan cairan berwarna pelangi dari botol berlabel aneh beberapa minggu lalu. Tapi perhatiannya teralihkan oleh Ibu Ratna yang sedang mengetuk-ngetuk meja dengan palu sidang kecil (yang entah dari mana ia dapatkan), mencoba mengembalikan ketertiban dengan mengumumkan pembentukan "Sub-Komite Investigasi Frekuensi Audio Nokturnal". Rapat berakhir tanpa solusi konkret, hanya menyisakan lebih banyak kebingungan dan janji rapat lanjutan minggu depan. Fokus semua orang masih tertuju pada *suara* jangkrik sebagai biang keladi utama.
+
+## Frekuensi Aneh dan Pemukul Lalat Elektrik Antik
+
+Hari-hari berikutnya, situasi tidak membaik. Malah, menjadi lebih aneh. Suara jangkrik tidak lagi hanya menyanyikan opera. Terkadang, suara itu berubah menjadi dengungan rendah seperti suara modem dial-up yang mencoba terhubung ke internet masa lalu. Di lain waktu, terdengar seperti tawa terbahak-bahak yang serak dan menular. Pernah suatu malam, Bapak Gumilar bersumpah mendengar suara jangkrik itu membisikkan resep rendang daging sapi yang otentik.
+
+Kewarasan Bapak Gumilar mulai tergerus di tepiannya. Ia mulai melapisi dinding kamarnya dengan karton telur bekas, berharap bisa meredam suara. Ia membeli penyumbat telinga industri yang biasa dipakai pekerja konstruksi jackhammer. Ia bahkan mencoba memakai helm panci saat tidur. Semua sia-sia. Suara-suara aneh itu seolah menembus materi padat dan langsung beresonansi di dalam tengkoraknya.
+
+Sementara itu, Profesor Aksara tampak semakin terpesona. Ia mulai mencatat variasi suara jangkrik dalam buku catatan tebal, memberinya judul-judul seperti "Variasi Tawa Minor dalam G kres" atau "Studi Awal Pola Komunikasi Dial-Up Gryllidae". Ia sering terlihat di balkonnya pada malam hari, bukan dengan alat penyiram, melainkan dengan sebuah alat aneh: pemukul lalat elektrik antik yang tampaknya telah dimodifikasi dengan menambahkan beberapa kenop putar, antena kecil, dan layar osiloskop mini yang berpendar hijau redup. Alat itu tampak lebih cocok untuk menangkap sinyal radio alien daripada membasmi serangga.
+
+Bapak Gumilar, dalam keputusasaannya, memutuskan untuk mengkonfrontasi Profesor Aksara sekali lagi, kali ini tanpa melibatkan birokrasi Ibu Ratna. Ia naik ke lantai atas, mengabaikan lift yang sedang memainkan lagu tema serial TV detektif tahun 80-an, dan mengetuk pintu unit Profesor Aksara.
+
+Pintu terbuka sedikit, memperlihatkan mata Profesor Aksara yang berbinar di baliknya. "Ah, Maestro Kegelisahan Akuntansi! Ada yang bisa saya bantu? Sedang ada siaran menarik malam ini, lho. Terdengar seperti monolog internal seekor kucing yang sedang mempertimbangkan fisika kuantum dari jatuhnya sehelai bulu."
+
+"Profesor," kata Bapak Gumilar, suaranya serak. "Ini sudah keterlaluan. Suara itu… bukan cuma opera lagi. Tadi malam saya dengar suara jangkrik itu mendebatkan kebijakan moneter Bank Sentral!"
+
+Profesor Aksara membuka pintu lebih lebar, mempersilakan Bapak Gumilar masuk ke apartemennya yang penuh dengan tanaman merambat bercahaya redup dan bau kompos yang anehnya menenangkan. "Tepat sekali! Menarik, bukan? Saya punya teori." Ia menunjuk ke arah pemukul lalat elektrik modifikasinya yang tergeletak di meja kerja di antara tumpukan jurnal botani dan sirkuit elektronik bekas. "Awalnya saya pikir jangkrik ini hanya merespon Durati Wangi. Tapi Serum Pertumbuhan Gembira itu… sepertinya memiliki efek yang lebih… luas."
+
+Ia mengambil pemukul lalat elektrik itu. "Ini bukan sekadar pemukul lalat, Bapak Gumilar. Ini adalah Resonator Bio-Fonetik Portabel™ buatan saya. Saya memodifikasinya dari pemukul lalat warisan kakek saya, yang dulunya seorang penyiar radio amatir."
+
+"Resonator… apa?" tanya Bapak Gumilar, merasa otaknya mulai menyerupai telur orak-arik.
+
+"Serum itu," lanjut Profesor Aksara, mengabaikan pertanyaan Bapak Gumilar, "sepertinya tidak hanya membuat tanaman 'gembira'. Ia mengandung semacam nanobot bio-aktif yang bereaksi dengan sistem saraf serangga tertentu, terutama *Gryllidae* yang tertarik pada frekuensi Durati Wangi. Nanobot ini mengubah jangkrik menjadi… yah, semacam antena biologis."
+
+"Antena?" ulang Bapak Gumilar.
+
+"Ya! Mereka tidak hanya bernyanyi opera karena buahnya. Mereka sekarang secara tidak sengaja menangkap dan menyiarkan… gelombang pikiran kolektif penghuni Menara Puspita Senja!" Profesor Aksara memutar salah satu kenop pada pemukul lalatnya. Tiba-tiba, suara dengungan modem dial-up terdengar lebih jelas dari speaker kecil yang terpasang di alat itu. "Ini, dengar? Ini adalah kecemasan laten Bapak tentang audit pajak yang akan datang, diterjemahkan ke dalam bahasa jangkrik!"
+
+Ia memutar kenop lain. Suara tawa serak terdengar. "Dan ini… yah, ini sedikit memalukan, ini adalah kesenangan schadenfreude saya setiap kali lift macet saat membawa pengacara dari firma sebelah." Ia memutar kenop lagi. Suara nyanyian opera melengking terdengar. "Dan ini, tentu saja, adalah impian terpendam Ibu Ratna untuk menjadi diva panggung."
+
+Bapak Gumilar ternganga. Jadi, suara-suara itu bukan sekadar gangguan acak. Itu adalah siaran langsung dari alam bawah sadar tetangga-tetangganya, disalurkan melalui jangkrik yang telah dimodifikasi secara tidak sengaja oleh pupuk ajaib dan tanaman hibrida aneh. Kebisingan itu bukan hanya kebisingan; itu adalah cermin sonik dari neurosis kolektif mereka. Perseteruannya dengan Profesor Aksara, fokus pada jangkriknya, ternyata hanyalah pengalih perhatian dari kebenaran yang jauh lebih absurd.
+
+## Penyetelan Ulang Kewarasan Kolektif
+
+"Jadi… apa yang akan kita lakukan?" tanya Bapak Gumilar setelah beberapa saat terdiam, mencoba memproses wahyu yang baru saja menimpanya. Gambaran jangkrik kecil yang menyiarkan ketakutannya akan formulir pajak 1770S terasa sangat mengganggu.
+
+Profesor Aksara mengelus dagunya, matanya menatap Resonator Bio-Fonetik Portabel™. "Menghilangkan jangkriknya? Tidak mungkin. Mereka sudah terpapar serum, dan Durati Wangi terus berbuah, menarik lebih banyak lagi. Membasmi tanamannya? Ibu Ratna sudah terlanjur mendeklarasikannya sebagai 'Aset Hayati Unggulan RT 07' setelah mendengar potensinya menarik turis botani." Ia tersenyum tipis. "Selain itu, saya agak terikat secara emosional padanya."
+
+"Jadi kita terjebak dengan siaran radio pikiran bawah sadar ini selamanya?" suara Bapak Gumilar naik satu oktaf.
+
+"Tidak selamanya," kata Profesor Aksara. "Hanya perlu sedikit… penyetelan ulang." Ia mengangkat Resonatornya. "Alat ini tidak hanya bisa menangkap sinyal, tapi juga bisa memancarkan frekuensi penyeimbang. Jika saya bisa menemukan frekuensi yang tepat, kita bisa 'menimpa' siaran pikiran bawah sadar itu dengan sesuatu yang lebih… netral."
+
+Maka, dimulailah operasi penyetelan ulang frekuensi jangkrik bio-radio Menara Puspita Senja. Profesor Aksara, dengan konsentrasi seorang ahli bedah saraf yang sedang mengutak-atik otak kosmik, mulai memutar kenop-kenop pada Resonatornya. Bapak Gumilar berdiri di sampingnya, bertindak sebagai "penguji kualitas audio subjektif".
+
+Percobaan pertama menghasilkan suara gemericik air yang menenangkan, tetapi juga secara tidak sengaja membuat semua keran di apartemen Bapak Gumilar menyala sendiri. Percobaan kedua menghasilkan musik gamelan Jawa yang syahdu, namun membuat pot-pot kaktus di seluruh gedung mulai bergoyang pelan mengikuti irama. Percobaan ketiga secara singkat menyiarkan suara instruktur aerobik yang terlalu bersemangat, menyebabkan beberapa penghuni lansia secara spontan melakukan gerakan jumping jack di koridor.
+
+Akhirnya, setelah beberapa jam yang terasa seperti selamanya, Profesor Aksara menemukan frekuensi yang tepat. Sebuah suara yang menenangkan, netral, dan sedikit membosankan: suara deburan ombak pantai yang tenang, diselingi sesekali oleh pekikan burung camar yang jauh. Suara itu dipancarkan terus-menerus dari Resonator yang kini diletakkan secara strategis di dekat pot Durati Wangi terbesar.
+
+Keheningan—atau lebih tepatnya, ketiadaan siaran pikiran bawah sadar—turun di Menara Puspita Senja. Bapak Gumilar merasakan gelombang kelegaan yang luar biasa menyapunya. Malam itu, ia tidur lebih nyenyak daripada yang pernah ia alami selama berminggu-minggu, meskipun apartemennya kini dipenuhi suara samar deburan ombak palsu yang merembes melalui ventilasi.
+
+Ibu Ratna, dalam kebijaksanaannya yang tak terbatas, mendeklarasikan masalah kebisingan "telah teratasi secara harmonis melalui sinergi teknologi dan kearifan lokal". Ia bahkan membentuk "Komite Pemeliharaan Saluran Frekuensi Ombak Ketenangan" (KPSFOK), dengan Profesor Aksara sebagai ketua kehormatan dan Bapak Gumilar sebagai bendahara (posisi yang diterima Bapak Gumilar dengan pasrah). Iuran baru pun ditetapkan untuk "biaya operasional gelombang suara terapeutik".
+
+Kehidupan di Menara Puspita Senja kembali ke keadaan normal—atau setidaknya, versi normalitas yang berlaku di sana. Bapak Gumilar bisa kembali fokus pada spreadsheet-nya, meskipun sesekali ia merasa mendengar bisikan samar tentang pajak pertambahan nilai di antara suara deburan ombak. Profesor Aksara terus bereksperimen di rumah kacanya, kini mencoba menyilangkan pohon bonsai dengan jamur truffle untuk menciptakan "hiasan meja yang bisa dimakan dan berfilsafat".
+
+Narator cerita ini, yang kebetulan adalah seekor jangkrik yang bertengger di dekat Resonator Profesor Aksara dan baru saja menyerap cukup banyak frekuensi ombak untuk mulai mempertimbangkan karir sebagai penulis memoar serangga, merasa bahwa semuanya berakhir dengan baik. Meskipun, ia tidak bisa tidak memperhatikan bahwa pot kaktus di jendela apartemen Bapak Gumilar baru-baru ini mulai bergumam pelan tentang pro dan kontra penggunaan santan kental versus santan encer dalam masakan gulai. Tapi itu mungkin hanya imajinasinya saja. Atau mungkin juga tidak. Di Menara Puspita Senja, batas antara kenyataan dan absurditas selalu sedikit kabur, seperti garis pantai saat senja di bawah pengaruh frekuensi radio yang aneh.
+
+---
+**Illustration:** "An eccentric, wild-haired scientist wearing a purple lab coat over a batik shirt, gleefully aiming a bizarrely modified antique electric fly swatter (with knobs, antenna, glowing oscilloscope screen) towards a small potted plant that has tiny, spiky, durian-like fruits the size of marbles, while tiny crickets wearing miniature opera masks gather around the plant. In the background, a stressed-out accountant in pajamas peers nervously from behind a door covered in egg cartons. The scene is inside a cluttered, slightly dilapidated apartment balcony greenhouse overlooking a chaotic cityscape. Style: whimsical, absurd, detailed cartoon."

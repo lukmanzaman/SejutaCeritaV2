@@ -1,0 +1,142 @@
+# Kronika Kecelakaan Temporal di Tepi Genangan Tenang
+
+Purbasari Manguncahyo, atau Purbo bagi mereka yang cukup beruntung (atau sial, tergantung sudut pandang) untuk mengenalnya lebih dari sekadar nama di daftar absensi Kantor Arsip dan Klasifikasi Dokumen Terlupakan Kota Megamendung, adalah seorang pria dengan misi. Misinya, yang ia jalani dengan kesetiaan seorang ksatria templar yang kebetulan terobsesi dengan efisiensi, adalah menaklukkan interval waktu antara pintu depan rumah susunnya yang berwarna krem pudar dan pintu masuk kantornya yang sama-sama menginspirasi. Senjata pilihannya dalam perang salib melawan detik-detik yang terbuang ini adalah sebuah entitas beroda dua yang ia sebut dengan penuh hormat, "Si Kilat Senja".
+
+Si Kilat Senja bukanlah sepeda onthel biasa. Tentu, ia memiliki kerangka besi tua yang mungkin pernah menyaksikan Perang Diponegoro dari kejauhan, setang yang melengkung seperti kumis pejabat kolonial yang terlalu banyak minum jenever, dan sadel kulit yang retak-retak menyerupai peta topografi gurun yang sangat tidak menarik. Namun, Purbo, dalam dedikasinya yang nyaris patologis terhadap ketepatan waktu, telah melakukan serangkaian 'peningkatan' yang akan membuat insinyur sepeda mana pun menangis tersedu-sedu, entah karena terharu atau ngeri. Ada dinamo yang terhubung bukan ke lampu, melainkan ke sebuah alat pengukur waktu digital besar yang dipasangnya di setang, menampilkan waktu hingga seperseratus detik. Ada keranjang depan yang dimodifikasi untuk menampung termos berisi kopi dengan suhu presisi 78,4 derajat Celcius (toleransi 0,1 derajat). Dan yang paling mencolok, meski mungkin paling tidak berguna secara aerodinamis, adalah stiker bebek karet berwarna neon hijau berpendar yang tertempel dengan bangga di bagian tengah rangka. Stiker ini, sebuah hadiah dari keponakannya yang berusia lima tahun setelah memenangkan lomba mewarnai tingkat kecamatan, dianggap Purbo sebagai 'jimat keberuntungan aerodinamis'. Logikanya? Tidak ada. Tapi Purbo teguh pada keyakinannya.
+
+Setiap pagi, tepat pukul 06:17:00, Purbo akan meluncur keluar dari gerbang rumah susunnya, mengayuh Si Kilat Senja dengan irama metronom yang sempurna. Rutenya selalu sama: menyusuri jalan aspal berlubang yang berkelok di tepi Danau Seruling Angin, sebuah perairan yang luasnya cukup untuk menenggelamkan ambisi seorang politisi muda, namun kedalamannya konon tak lebih dari tinggi rata-rata pemain basket profesional yang sedang berjinjit. Danau ini dinamai bukan karena anginnya bersiul merdu, melainkan karena legenda urban tentang seorang pemain seruling gagal yang alat musiknya secara tragis jatuh ke danau dan diduga masih mengeluarkan nada-nada sumbang setiap malam bulan purnama ganjil. Kebenarannya, seperti banyak hal di Kota Megamendung, lebih membosankan: nama itu berasal dari Pak Seruling Angin, seorang pengembang properti yang sangat tidak imajinatif yang membangun perumahan pertama di dekatnya.
+
+Pagi itu, bagaimanapun, alam semesta memutuskan untuk melemparkan kunci inggris berukuran sedang ke dalam mesin rutinitas Purbo yang diminyaki dengan baik. Pukul 06:16:58, saat ia bersiap melakukan manuver peluncuran presisinya, ia merasakan sesuatu yang salah. Sangat salah. Si Kilat Senja terasa miring, seperti seekor flamingo yang mencoba melakukan yoga setelah makan malam terlalu banyak. Ban belakangnya kempes. Bukan sekadar kurang angin, tapi kempes total, rata dengan tanah seperti harapan Purbo untuk tiba di kantor tepat waktu.
+
+Keputusasaan dingin mencengkeram hati Purbo. Ini bukan sekadar keterlambatan; ini adalah penghinaan kosmik. Ini adalah pelanggaran terhadap hukum fisika pribadinya. Saat ia berjongkok dengan panik, mengeluarkan peralatan tambal ban daruratnya (yang terdiri dari lem super, plester luka bergambar kartun, dan doa singkat), matanya secara tidak sengaja menangkap pemandangan aneh di permukaan Danau Seruling Angin yang biasanya tenang seperti air kobokan setelah makan pecel lele. Ada riak-riak konsentris yang aneh, menyebar dari titik tak terlihat di tengah danau, seolah-olah seseorang baru saja menjatuhkan kulkas dua pintu dari ketinggian yang cukup signifikan. Dan di kejauhan, berdiri kaku di ujung dermaga kayu reyot, adalah sesosok figur yang mengenakan pakaian serba ungu dari topi hingga sepatu. Sosok itu hanya berdiri, memancing atau mungkin merenungkan makna eksistensi ikan teri, Purbo tidak tahu pasti. Yang jelas, kehadiran sosok ungu dan riak misterius itu terasa seperti catatan kaki yang tidak relevan dalam tragedi pribadi ban kempesnya. Atau begitulah yang ia pikirkan saat itu. Narator cerita ini, yang kebetulan sedang menikmati secangkir teh kamomil dan sedikit pelupa, hampir yakin warna pakaian sosok itu ungu, meskipun ada kemungkinan samar itu adalah magenta gelap atau bahkan nila yang sangat berani. Detail kecil seperti ini seringkali kabur seiring waktu, bukan?
+
+## Pertemuan Tak Terduga dengan Ilmuwan Nyentrik
+
+Keterlambatan adalah konsep yang asing bagi Purbo, seperti konsep berbagi gorengan terakhir atau memakai kaus kaki dengan warna berbeda. Pukul 07:05:12, saat ia akhirnya berhasil 'menambal' ban Si Kilat Senja dengan solusi yang lebih menyerupai karya seni abstrak daripada perbaikan fungsional, ia tahu ia dalam masalah besar. Dua belas detik melewati batas toleransi keterlambatan pribadinya. Dua belas detik yang terasa seperti keabadian di neraka birokrasi.
+
+Dalam keputusasaan yang hanya bisa dipahami oleh sesama penganut aliran ketepatan waktu absolut, Purbo memutuskan untuk melakukan hal yang tak terpikirkan: mengambil jalan pintas. Jalan pintas ini bukanlah rute alternatif yang cerdas, melainkan sebuah jalur tanah berbatu yang jarang dilalui, yang menurut rumor lokal dihuni oleh koloni luwak pemarah dan seorang pertapa yang hanya makan lumut. Jalur ini memotong sebagian kecil semenanjung danau, berpotensi menghemat sekitar 3 menit 27 detik (dengan asumsi tidak ada serangan luwak atau ceramah tentang manfaat lumut).
+
+Di tengah guncangan hebat yang mengancam keutuhan tambalan ban daruratnya dan kewarasannya, Purbo melihat pemandangan yang lebih aneh dari sosok nelayan ungu tadi. Seorang pria berperawakan kurus dengan rambut putih acak-acakan yang menentang gravitasi, mengenakan jas lab yang ternoda sesuatu yang tampak seperti saus kacang dan percikan lumpur, sedang berjongkok di tepi danau. Di tangannya tergenggam sebuah alat rakitan yang membingungkan: sepasang sendok dan garpu perak yang dihubungkan dengan kabel ke radio transistor model lama yang mengeluarkan suara statis lembut. Pria itu sesekali menempelkan sendok ke tanah, lalu garpu ke permukaan air, sambil mencatat sesuatu di buku catatan lusuh dengan ekspresi konsentrasi seorang filsuf yang mencoba memahami mengapa donat memiliki lubang.
+
+"Permisi?" Purbo bertanya, ragu-ragu, suaranya sedikit bergetar karena guncangan sepeda dan kebingungan.
+
+Pria itu mendongak, matanya yang berbinar di balik kacamata tebal berbingkai tanduk menyipit. "Ah! Pengamat! Atau mungkin... subjek tak sadar dari anomali temporal lokal?" sapanya dengan nada antusias yang agak mengkhawatirkan. "Saya Profesor Eustakhius Blunderbuss, ahli danologi independen, spesialisasi fenomena akuatik subtil dan resonansi frekuensi rendah!"
+
+Purbo mengerjap. "Danologi? Itu... studi tentang danau?"
+
+"Tepat sekali! Tapi bukan sekadar geologi atau biologi yang membosankan itu," Profesor Blunderbuss melambai meremehkan. "Saya mempelajari *jiwa* danau, fluktuasi kuantumnya, bisikan ruang-waktunya! Danau Seruling Angin ini, Tuan...?"
+
+"Purbasari. Purbo saja."
+
+"Tuan Purbo! Danau ini adalah hotspot! Sebuah nexus temporal minor! Saya telah mendeteksi... fluktuasi!" Profesor itu menunjuk alat sendok-garpu-radionya. "Gas metana purba yang terperangkap di sedimen bawah danau, Tuan Purbo. Terkadang, karena tekanan barometrik tertentu dan, saya curiga, pola renang spesifik dari populasi bebek lokal, gas ini melepaskan ledakan energi sub-atomik yang sangat kecil. Tidak berbahaya, tentu saja! Tapi cukup untuk sedikit... melengkungkan... kain lokal ruang-waktu."
+
+Purbo merasa otaknya mulai mengeluarkan asap tipis. "Melengkungkan... waktu?"
+
+"Persis! Membuat waktu berjalan sepersekian detik lebih cepat, atau lebih lambat, di area terbatas di sekitar danau. Sulit dideteksi oleh instrumen konvensional, tapi 'Sendok Resonansi Harmonik' saya ini"—ia menepuk alat anehnya—"dapat menangkap distorsi frekuensi rendahnya. Terutama," tambahnya dengan nada konspiratif, "saat bebek-bebek itu berenang membentuk formasi V terbalik atau, yang lebih langka, spiral searah jarum jam."
+
+Purbo, yang dalam keadaan normal akan menganggap Profesor Blunderbuss sebagai kandidat kuat untuk sesi konseling intensif, tiba-tiba merasa secercah harapan gila. Jika waktu bisa sedikit 'melengkung', bisakah ia 'memanfaatkan' lengkungan itu untuk menebus 12 detik keterlambatannya? Ide itu absurd, tidak ilmiah, dan mungkin berbahaya. Tapi Purbo sedang putus asa.
+
+"Profesor," kata Purbo, mencoba terdengar santai padahal jantungnya berdebar seperti genderang perang suku pedalaman, "apakah... apakah ada cara untuk... memprediksi atau mungkin... *menggunakan* anomali ini?"
+
+Profesor Blunderbuss mengelus dagunya yang ditumbuhi janggut tipis. "Hmm, teorinya masih dalam pengembangan. Membutuhkan sinkronisitas yang tepat antara pelepasan gas, kondisi atmosfer, dan, tentu saja, koreografi bebek yang kooperatif. Sangat rumit. Tapi saya sedang mengerjakan beberapa hipotesis tentang 'pemanfaatan resonansi kinetik'..."
+
+Sebelum Profesor bisa menjelaskan lebih lanjut tentang teorinya yang melibatkan getaran garpu tala dan energi potensial itik, Purbo pamit dengan tergesa-gesa, pikirannya berputar lebih cepat dari dinamo Si Kilat Senja. Dia harus segera ke kantor, tapi sebuah ide gila mulai terbentuk di benaknya. Ide yang melibatkan bebek, gas metana, dan mungkin sedikit bantuan dari stiker neonnya.
+
+## Gosip Gorengan dan Kilatan Misterius
+
+Perut Purbo berkeroncong, sebuah pengingat biologis yang mengganggu di tengah krisis temporalnya. Mengabaikan protes dari jadwalnya yang sudah kacau, ia memutuskan berhenti sejenak di warung gorengan legendaris Bu Parmi, yang terletak strategis di tikungan terakhir sebelum jalan utama menuju pusat kota. Warung Bu Parmi bukan sekadar tempat membeli bakwan atau tempe mendoan; itu adalah pusat informasi tidak resmi Kota Megamendung, sebuah episentrum gosip tempat rumor menyebar lebih cepat daripada diskon akhir tahun di toko sepatu.
+
+Bu Parmi, seorang wanita paruh baya dengan senyum penuh teka-teki dan kemampuan mengupas bawang tanpa menangis yang legendaris, sedang sibuk mencelupkan irisan pisang ke dalam adonan ketika Purbo tiba dengan terengah-engah.
+
+"Wah, tumben Mas Purbo mampir agak siang?" sapa Bu Parmi, matanya yang jeli langsung menangkap ekspresi panik di wajah Purbo dan kondisi ban belakang Si Kilat Senja yang tampak meragukan. "Ada angin apa nih?"
+
+"Angin ban kempes, Bu," keluh Purbo, memesan dua bakwan jagung dan satu tahu isi sebagai kompensasi atas stres paginya. "Entah kenapa, tiba-tiba saja rata. Mana saya sudah terlambat ini."
+
+Bu Parmi menyerahkan gorengan panas dalam kantong kertas cokelat. "Ah, ban kempes di dekat danau? Biasa itu, Mas," katanya santai, sambil membalik pisang goreng di wajan. "Kadang ada saja paku nyasar atau... ya, hal-hal aneh lainnya."
+
+"Aneh seperti apa, Bu?" tanya Purbo, menggigit bakwannya dengan penuh semangat sambil tetap waspada.
+
+Bu Parmi mencondongkan tubuhnya sedikit, menurunkan suaranya seolah berbagi rahasia negara. "Yaah, seperti kilatan cahaya aneh dekat dermaga tadi malam. Terang sekali, seperti lampu sorot tapi warnanya... ungu. Lalu ada suara 'blup' aneh dari tengah danau."
+
+Purbo tersedak bakwannya. "Ungu? Seperti... pakaian nelayan di dermaga itu?" Ia menunjuk ke arah sosok misterius yang masih berdiri kaku di kejauhan.
+
+Bu Parmi mengikuti arah telunjuk Purbo dan mendengus kecil. "Oh, si Pak Ungu itu. Sudah beberapa hari dia di situ. Katanya sih nyari sesuatu yang hilang. Entah apa. Tapi kalau soal aneh," lanjutnya, kembali fokus pada Purbo, "jangan lupakan bebek-bebek danau itu, Mas."
+
+"Bebek?" Purbo teringat teori Profesor Blunderbuss.
+
+"Iya, bebek. Mereka itu pintar lho, Mas. Kadang suka iseng. Pernah ada turis yang kehilangan topi jeraminya, tahu-tahu topinya ditemukan di sarang bebek di pulau kecil tengah danau. Dan mereka itu," Bu Parmi berbisik lagi, "sensitif sama kilatan cahaya. Apalagi yang warnanya mencolok. Seperti..." matanya melirik ke stiker bebek neon di sepeda Purbo. "...seperti itu."
+
+Purbo menelan ludah. Informasi ini, alih-alih menenangkan, malah semakin memperkeruh suasana. Kilatan ungu, nelayan ungu yang mencari sesuatu, bebek iseng yang tertarik pada cahaya mencolok, dan teori anomali temporal Profesor Blunderbuss. Semuanya terasa seperti potongan puzzle dari gambar yang sangat, sangat aneh. Apakah nelayan ungu itu sengaja mengempeskan bannya? Apakah kilatan ungu itu terkait dengan riak aneh di danau? Dan apa hubungannya bebek-bebek itu dengan semua ini?
+
+"Si Pak Ungu itu," Bu Parmi menambahkan sambil membungkus beberapa tempe mendoan lagi, "dia itu kelihatan frustrasi sekali. Seperti orang yang kehilangan kunci rumah pas lagi kebelet pipis. Sama frustrasinya kayak bebek-bebek itu kalau ada yang mengganggu ketenangan pagi mereka."
+
+Purbo membayar gorengannya, otaknya kini penuh dengan teori konspirasi yang melibatkan nelayan, bebek, dan mungkin sabotase interdimensional. Ia melirik ke arah nelayan ungu itu lagi. Di dekat kakinya, tergeletak sesuatu yang kecil dan berkilauan ungu di bawah sinar matahari pagi. Mungkinkah itu... serpihan dari alat sabotase? Purbo merasa perlu menyelidiki, tapi waktu terus berjalan. Dengan perut kenyang namun pikiran semakin kalut, ia kembali mengayuh Si Kilat Senja, meninggalkan Bu Parmi yang tersenyum penuh arti di balik kepulan asap minyak panas.
+
+## Penyelidikan Absurd dan Serpihan Karet Ungu
+
+Hari itu di Kantor Arsip dan Klasifikasi Dokumen Terlupakan berjalan seperti biasanya, yang berarti sangat lambat dan dipenuhi aroma kertas tua serta keputusasaan birokratis. Namun, pikiran Purbo tidak tertuju pada formulir B-7 rangkap lima atau memo tentang penggunaan stapler yang benar. Pikirannya melayang di atas Danau Seruling Angin, dihantui oleh bebek-bebek misterius, profesor nyentrik, dan seorang nelayan berpakaian ungu yang mencurigakan.
+
+Sepulang kerja, didorong oleh campuran kafein sisa dari termos presisinya dan obsesi yang semakin membara, Purbo memutuskan untuk melakukan 'penyelidikan'. Ia kembali ke lokasi ban kempesnya pagi tadi. Dengan hati-hati, ia menyisir area tersebut seperti detektif di film noir murahan, mencari petunjuk. Dan ia menemukannya. Sebuah serpihan kecil, tidak lebih besar dari kuku jempol, berwarna ungu terang, terbuat dari bahan seperti karet atau plastik lunak. Warnanya sama persis dengan pakaian nelayan misterius itu (atau setidaknya, warna yang diingat oleh narator cerita ini).
+
+"Aha!" gumam Purbo penuh kemenangan, menyimpan serpihan itu di dalam kantong plastik kecil yang selalu dibawanya untuk keadaan darurat klasifikasi dokumen. Ini adalah bukti! Nelayan ungu itu pasti terlibat! Mungkin ia menjatuhkan ranjau paku darurat berwarna ungu? Atau mungkin ia menggunakan semacam alat sonik ungu untuk mengempeskan ban dari jauh? Teorinya semakin liar.
+
+Selanjutnya, Purbo mencoba menerapkan metode Profesor Blunderbuss. Ia duduk di tepi danau selama hampir satu jam, mencoba mengamati pola renang bebek dengan cermat. Masalahnya, bebek-bebek itu tampaknya tidak tertarik pada koreografi sinkron. Mereka lebih sibuk berebut remah roti yang dilemparkan seorang anak kecil atau sekadar mengapung malas tanpa tujuan yang jelas. Upayanya mencatat 'formasi bebek' hanya menghasilkan coretan-coretan tidak berarti di buku catatannya, yang lebih mirip analisis psikologis seekor ayam daripada data ilmiah.
+
+Tidak puas, Purbo memberanikan diri mendekati si nelayan ungu yang masih setia di posnya di ujung dermaga. "Permisi, Pak," sapa Purbo, berusaha terdengar netral. "Apakah Bapak melihat sesuatu yang aneh pagi ini? Seperti... ban sepeda kempes?"
+
+Nelayan ungu itu menoleh perlahan, wajahnya tersembunyi di balik bayangan topinya. Ia tidak menjawab dengan kata-kata, melainkan mengeluarkan suara mendengung rendah, seperti suara kulkas tua yang sedang berjuang mempertahankan hidupnya. "Mmm... Blup?"
+
+Purbo mundur selangkah. Komunikasi tampaknya tidak mungkin dilakukan. Apakah dengungan itu sebuah pengakuan? Atau sekadar efek samping terlalu lama berdiri di bawah sinar matahari dengan pakaian ungu? Semakin banyak pertanyaan, semakin sedikit jawaban yang masuk akal. Narator, yang mulai merasa sedikit mengantuk setelah makan siang, samar-samar teringat pernah membaca artikel tentang efek samping langka dari pewarna tekstil ungu tertentu pada pita suara, tapi ia tidak yakin apakah itu relevan atau hanya imajinasinya yang terlalu aktif.
+
+Purbo kembali ke rumah susunnya dengan perasaan campur aduk antara frustrasi dan determinasi. Bukti serpihan ungu mengarah pada nelayan itu, tetapi teori Profesor Blunderbuss tentang anomali waktu dan bebek terus mengganggunya. Bagaimana jika keduanya terhubung? Bagaimana jika nelayan ungu itu adalah agen rahasia dari dimensi lain yang menggunakan bebek sebagai katalisator temporal untuk tujuan jahat? Otaknya mulai terasa seperti telur orak-arik.
+
+Malam itu, alih-alih mempersiapkan pakaian kerjanya untuk besok dengan presisi militer, Purbo malah sibuk di balkon kecilnya, dikelilingi oleh peralatan aneh: botol-botol soda kue, cuka, selang plastik kecil, kaleng biskuit kosong, dan beberapa penggaris kayu. Berbekal sketsa kasar yang berhasil didapatkannya dari Profesor Blunderbuss sore tadi (setelah menyogoknya dengan sebungkus kacang atom), Purbo mulai memodifikasi Si Kilat Senja lebih jauh.
+
+Ia memasang dua botol plastik di sisi roda belakang, dihubungkan dengan selang ke sebuah 'ruang reaksi' improvisasi di bawah sadel. Teorinya, berdasarkan penjelasan Profesor yang sangat tidak jelas, adalah bahwa campuran soda kue dan cuka akan menghasilkan 'dorongan gas karbonik terkontrol' yang bisa 'memanfaatkan gradien temporal mikro' saat melewati zona anomali. Ia juga menempelkan beberapa penggaris kayu di setang dan rangka, yang ia sebut sebagai 'sirip pengatur aliran waktu'. Secara obyektif, sepeda itu kini terlihat seperti hasil persilangan antara rongsokan besi tua dan proyek sains sekolah dasar yang gagal total. Tapi di mata Purbo, itu adalah mesin waktu potensial, kunci untuk merebut kembali detik-detik berharga yang hilang. Stiker bebek neonnya kini tampak bersinar lebih terang di tengah kekacauan modifikasi baru itu, seolah-olah menyetujui kegilaan pemiliknya.
+
+## Klimaks Kekacauan di Tepi Danau
+
+Malam berikutnya membawa suasana yang berbeda ke Danau Seruling Angin. Udara terasa berat dan penuh listrik statis, seperti sesaat sebelum badai petir atau pengumuman kenaikan harga bahan pokok. Lampu-lampu dermaga yang biasanya redup mulai berkedip-kedip tak menentu, memancarkan cahaya kuning pucat yang membuat bayangan menari-nari seperti hantu mabuk. Dan dari tengah danau, terdengar suara dengungan rendah yang aneh, diselingi bunyi 'blup' sesekali, mirip suara nelayan ungu tapi dalam skala yang jauh lebih besar dan lebih mengganggu.
+
+Purbo, tentu saja, ada di sana. Didorong oleh firasat bahwa 'sesuatu yang temporal' akan terjadi, ia membawa Si Kilat Senja yang baru dimodifikasi ke tepi danau, siap untuk 'uji coba'. Profesor Blunderbuss juga hadir, Sendok Resonansi Harmoniknya bergetar hebat di tangannya, matanya berbinar liar. "Frekuensinya melonjak! Ini dia, Tuan Purbo! Anomali besar sedang terbentuk!" serunya, nyaris tidak terdengar di atas dengungan danau.
+
+Tak jauh dari mereka, Bu Parmi menutup warung gorengannya lebih awal. "Perasaan saya tidak enak, Mas, Prof," katanya, sambil mengamati air danau yang mulai berputar perlahan di dekat dermaga. "Seperti waktu mau ada banjir bandang dulu, tapi ini lebih... aneh."
+
+Tiba-tiba, dari kegelapan, sosok nelayan ungu itu muncul, berlari tergopoh-gopoh menuju dermaga dengan ekspresi panik yang jelas terlihat bahkan di bawah cahaya lampu yang berkedip. Ia tidak lagi membawa pancing, tangannya kosong dan melambai-lambai liar.
+
+"Itu dia! Pelakunya!" teriak Purbo, keyakinannya pada teori sabotase nelayan ungu menguat. "Dia pasti yang menyebabkan semua ini!"
+
+Profesor Blunderbuss mengarahkan sendoknya ke arah nelayan itu. "Atau mungkin dia adalah katalisatornya! Intervensi humanoid dalam matriks temporal!"
+
+Saat nelayan ungu itu mencapai ujung dermaga, air di sekitarnya tiba-tiba bergolak hebat. Sebuah pusaran kecil terbentuk, menyedot daun-daun kering dan sampah plastik dengan kekuatan yang mengejutkan. Lampu dermaga berkedip semakin cepat, dan suara dengungan berubah menjadi raungan rendah yang dalam, seolah-olah danau itu sendiri sedang mengerang kesakitan.
+
+"Dia akan menghancurkan nexus!" pekik Profesor Blunderbuss. "Aktifkan pendorongmu, Tuan Purbo! Mungkin kita bisa menstabilkan medan!"
+
+Purbo, dalam kepanikan dan kebingungan, melakukan persis seperti yang diperintahkan. Ia menekan tombol darurat (yang sebenarnya adalah bel sepeda tua) yang terhubung ke mekanisme soda kue dan cukanya. Terdengar suara desisan keras, diikuti semburan buih putih dari botol-botol plastik. Sepedanya bergetar, tapi tidak bergerak maju.
+
+Namun, sesuatu yang lain terjadi. Tepat ketika buih soda kue menyembur, Profesor Blunderbuss, dalam kegembiraannya, secara tidak sengaja mengarahkan getaran maksimum dari Sendok Resonansi Harmoniknya lurus ke arah Si Kilat Senja. Pada saat yang bersamaan, cahaya berkedip dari lampu dermaga dan mungkin juga semburan buih yang aneh, menarik perhatian sekelompok besar bebek danau. Bebek-bebek itu, yang biasanya acuh tak acuh, tiba-tiba menjadi tertarik pada cahaya neon berpendar dari stiker bebek di rangka sepeda Purbo. Entah karena insting, kebetulan kosmik, atau sekadar kebosanan bebek, mereka mulai berenang mengelilingi sepeda Purbo dalam formasi spiral searah jarum jam yang sempurna.
+
+Kombinasi dari getaran sendok-garpu, formasi bebek spiral, cahaya neon stiker, dan mungkin juga efek plasebo dari pendorong soda kue yang gagal, menciptakan momen yang... aneh. Selama beberapa detik yang terasa sangat panjang bagi Purbo, dunia di sekitarnya tampak kabur dan melaju. Ia merasa Si Kilat Senja melesat maju dengan kecepatan luar biasa, angin menderu di telinganya (meskipun tidak ada angin sama sekali), dan ia merasa telah melompati beberapa detik ke depan.
+
+Sementara itu, kekacauan yang sebenarnya di dermaga mencapai puncaknya. Nelayan ungu itu berteriak frustrasi, menunjuk ke arah pusaran air. "Bebekku! Pelampung bebek raksasaku hilang!"
+
+Ternyata, 'fenomena temporal' dan 'sabotase jahat' itu tidak lebih dari akibat instalasi seni bawah air eksperimental berjudul "Refleksi Kebebasan Ungu dalam Medium Akuatik" yang dipasang oleh Dewan Kesenian Kota Megamendung. Instalasi itu terdiri dari serangkaian lampu LED ungu dan sebuah pelampung bebek karet raksasa berwarna ungu neon sebagai pusatnya. Sayangnya, karena kesalahan pemasangan (dan kemungkinan besar pemotongan anggaran yang signifikan), sistem kelistrikannya korslet, menciptakan efek lampu disko dan suara dengungan, sementara arus air yang tidak terduga menyeret pelampung bebek raksasa itu ke dasar danau, menciptakan pusaran kecil. Nelayan ungu itu adalah senimannya, Agapetus Merdiko, yang panik karena mahakaryanya (dan sumber pendanaannya) rusak dan bagian utamanya hilang. Serpihan ungu yang ditemukan Purbo? Itu adalah potongan kecil dari sirip karet bebek raksasa itu yang terlepas. Ban kempes Purbo? Murni kebetulan, tertusuk sekrup longgar dari papan iklan wisata baru yang dipasang serampangan di dekat lokasi.
+
+Purbo, yang baru saja 'mendarat' dari 'lompatan waktunya', terlalu bingung untuk memahami penjelasan Agapetus yang panik. Ia hanya merasa lega karena berhasil 'menggunakan' anomali waktu dan kini yakin bisa tiba di kantor tepat waktu besok. Profesor Blunderbuss, di sisi lain, dengan cepat menyesuaikan teorinya. "Ah, tentu saja! Instalasi seni! Medan elektromagnetik yang dihasilkan pasti berinteraksi dengan pelepasan gas metana dan resonansi bebek! Ini lebih kompleks dari yang saya duga!"
+
+Narator cerita ini, yang kini sudah benar-benar terjaga, harus mengakui bahwa ingatannya tentang warna bebek karet raksasa itu mungkin sedikit keliru. Apakah benar-benar ungu neon? Atau mungkin hijau limau? Detail seperti itu cenderung memudar menjadi latar belakang ketika ada pusaran air dan seorang seniman yang panik.
+
+## Epilog: Kembali ke Normalitas Absurd
+
+Keesokan paginya, Purbo tiba di Kantor Arsip dan Klasifikasi Dokumen Terlupakan tepat pukul 07:00:00. Tidak sedetik pun terlambat. Ia memarkir Si Kilat Senja (yang masih berbau samar cuka dan dihiasi sisa-sisa buih soda kue) dengan bangga, yakin bahwa modifikasi absurdnya telah berhasil menaklukkan tirani waktu. Keyakinan baru ini memberinya aura percaya diri yang aneh, yang membuat rekan-rekan kerjanya sedikit bingung, terutama ketika ia mulai menjelaskan tentang 'optimalisasi aliran temporal melalui propulsi karbonik'.
+
+Profesor Eustakhius Blunderbuss sedang sibuk di tepi danau, kini dengan peralatan yang lebih canggih: sebuah saringan teh yang dihubungkan ke kalkulator bekas dan antena TV rusak. Ia sedang menyusun draf awal makalah ilmiahnya yang berjudul: "Studi Kasus Interaksi Sinkronistik antara Bebek Danau, Stiker Neon, Peralatan Makan Perak, dan Instalasi Seni Gagal dalam Mempengaruhi Kontinum Ruang-Waktu Lokal: Sebuah Analisis Frekuensi Rendah."
+
+Bu Parmi, selalu jeli melihat peluang bisnis, mulai menjual edisi terbatas gorengannya: "Bakwan Pusaran Waktu" (bakwan biasa dengan sedikit tambahan pewarna makanan biru) dan "Tahu Isi Anomali" (tahu isi dengan isian sayur yang dipotong sangat tidak beraturan). Anehnya, laku keras.
+
+Agapetus Merdiko, sang seniman, masih terlihat sesekali berkeliaran di tepi Danau Seruling Angin, kadang-kadang menyewa perahu dayung kecil, matanya nanar mencari pelampung bebek karet raksasanya yang hilang ditelan misteri (atau lebih tepatnya, lumpur) danau. Rumor mengatakan ia sedang merencanakan instalasi seni baru yang melibatkan flamingo plastik dan jaring ikan bekas.
+
+Danau Seruling Angin sendiri kembali tenang, riak-riak aneh menghilang, lampu dermaga kembali normal. Bebek-bebek kembali ke rutinitas mereka yang membosankan: mengapung, makan remah roti, dan mengabaikan teori-teori rumit tentang peran mereka dalam fisika kuantum lokal. Kehidupan di Kota Megamendung kembali normal, yang dalam konteks kota ini, berarti tetap sedikit miring, agak membingungkan, dan dipenuhi oleh karakter-karakter yang logikanya berjalan di jalur yang sangat berbeda dari kebanyakan orang. Purbo terus mengayuh Si Kilat Senja setiap pagi, kini dengan keyakinan seorang penjelajah waktu amatir, stiker bebek neonnya bersinar sebagai pengingat bisu akan petualangan temporalnya yang mungkin hanya ada di kepalanya sendiri. Dan narator? Ia memutuskan untuk membuat secangkir teh lagi, bertanya-tanya apakah warna tehnya benar-benar cokelat atau hanya persepsinya saja.
+
+---
+**Illustration:** "A humorous, slightly chaotic scene at the edge of a calm lake at dusk. In the foreground, a man (Purbo) in office attire is frantically adjusting absurd contraptions (plastic bottles with hoses, wooden rulers taped on) on a very old, Dutch-style bicycle (Si Kilat Senja) which has a bright neon green rubber duck sticker on its frame. White foam is fizzing out of the bottles. Nearby, an eccentric, wild-haired scientist (Professor Blunderbuss) in a stained lab coat excitedly points a bizarre device made of spoons, forks, and an old transistor radio towards the bicycle. In the middle ground, a flock of ducks is swimming in a perfect spiral formation around the bicycle, seemingly attracted to the neon sticker. In the background, on a rickety wooden pier under flickering lights, a man dressed entirely in purple (Agapetus Merdiko) looks distressed, pointing towards a small whirlpool in the water. The overall style should be whimsical, absurd, and reminiscent of quirky British humor illustrations, with slightly exaggerated features and a vibrant color palette despite the dusk setting."

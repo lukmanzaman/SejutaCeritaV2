@@ -1,0 +1,95 @@
+# Tragedi Dua Di Pesta Gemerlap Satu
+
+## Gala Malam Tutup Botol dan Awal Mula Kegelisahan Aritmatika
+
+Dunia mungkin berputar pada porosnya karena gravitasi, setidaknya itulah yang dikatakan buku-buku teks membosankan yang lebih sering dijadikan ganjal pintu daripada sumber ilmu pengetahuan. Namun, bagi kaum sosialita kelas kakap Kota Megapolitan Jaya Abadi Sentosa (nama kota yang dipilih oleh komite yang jelas dibayar per huruf), dunia berputar pada satu hal fundamental: Penganugerahan Piala Tutup Botol Limun Paling Berkilau Sedunia ke-37. Acara ini, yang diadakan setiap tahun di ballroom Hotel Grand Merana yang ironisnya sangat mewah, adalah puncak dari segala puncak, klimaks dari segala kemewahan artifisial, momen di mana kilauan perhiasan bersaing sengit dengan kilauan tutup botol limun yang diperebutkan.
+
+Tahun ini, seperti tahun-tahun sebelumnya, acara diselenggarakan oleh Agnes Pudjiastuti, seorang wanita yang usianya menjadi misteri seketat anggaran belanja negara dan seleranya terhadap fesyen terjebak di era disko yang bertemu dengan barok. Gaun malamnya malam itu adalah sebuah mahakarya berwarna fuchsia menyilaukan dengan rimpel yang tampaknya memiliki kehendak sendiri, ditambah aksen bulu burung unta sintetis yang seolah siap terbang jika ada angin sepoi-sepoi. Di kerah gaunnya tersemat sebuah bros unik – sebuah kalkulator mini berlapis emas imitasi, hadiah dari keponakannya yang kuliah jurusan akutansi dan gagal paham konsep hadiah yang ‘berkelas’. Agnes memakainya lebih karena rasa wajib daripada suka, sesekali meliriknya seolah berharap benda itu bisa menghitung berapa banyak lagi senyum palsu yang harus ia tebarkan malam ini.
+
+Suasana ballroom berdengung seperti sarang lebah yang diberi pemanis buatan. Para tamu, dibalut gaun malam yang harganya bisa membeli beberapa hektar sawah produktif atau setidaknya satu pulau kecil tak berpenghuni, berbaur, berbisik, dan yang paling penting, menilai gaun satu sama lain dalam diam. Di antara kerumunan itu, melayang-layang Gwendolyn Zwingli, atau Gwen Z., sebagaimana ia dikenal oleh jutaan pengikutnya di platform media sosial yang namanya berubah setiap tiga bulan sekali. Gwen adalah *influencer* fesyen paruh waktu, komentator sosial penuh waktu (setidaknya menurut bio-nya), dan pemegang gelar tak resmi "Ratu Selfie Sudut Strategis". Gaun malamnya, sebuah kreasi minimalis berwarna hitam legam yang kontras dengan keramaian warna di sekitarnya, lebih berfungsi sebagai latar belakang untuk perhiasan pinjaman dan *smartphone* terbarunya.
+
+"Oke, Zwinglers," bisiknya ke mikrofon tersembunyi di anting berlian palsunya, "suasana di sini *so intense*. Kalian bisa *merasakan* ketegangan fesyen di udara. Gaun Nyonya Armawati itu...hmm...berani. Sangat...ungu. Dan banyak. Sangat banyak ungu." Ia mengarahkan kameranya secara sembunyi-sembunyi ke arah seorang wanita yang gaunnya memang tampak seperti ledakan pabrik anggur. "Tapi bintang malam ini, tentu saja, Piala Tutup Botol Limun itu sendiri. Dengar-dengar tahun ini dilapisi platinum asli hasil lelehan sendok garpu kerajaan antah-berantah."
+
+Di sudut lain, tampak Profesor Ardianto Kwok, seorang akademisi spesialis filologi komparatif bahasa-bahasa Austronesia Purba yang entah bagaimana bisa menerima undangan ke acara ini. Rumor mengatakan namanya tertukar dengan Ardianto Kwok yang lain, seorang taipan properti. Profesor Kwok, dengan tuksedo pinjaman yang sedikit kebesaran dan dasi kupu-kupu yang miring permanen, tampak lebih tertarik pada barisan *petit fours* daripada percakapan tentang tren warna musim semi atau skandal terbaru keluarga konglomerat X. Ia memegang piring kecil berisi tiga kue mungil, menatapnya dengan intensitas seorang arkeolog yang menemukan artefak langka. Baginya, satu kue ditambah satu kue ditambah satu kue adalah tiga kue, sebuah kepastian matematis yang menenangkan di tengah lautan ketidakpastian sosial ini.
+
+Malam itu seharusnya berjalan mulus. Pidato sambutan dari Agnes (yang sebagian besar berisi keluhan terselubung tentang sulitnya mencari asisten rumah tangga yang kompeten), penyerahan piala (yang hampir jatuh karena pemenangnya terlalu bersemangat), sesi foto (yang diwarnai perebutan posisi strategis di depan *backdrop* sponsor), dan tentu saja, dansa-dansi canggung diiringi musik lounge yang terlalu keras. Semuanya sesuai rencana. Sampai, tentu saja, tidak lagi.
+
+## Pertanyaan Sepele yang Mengguncang Fondasi Kemewahan
+
+Semua bermula dari sebuah pertanyaan, pertanyaan yang begitu mendasar, begitu polos, begitu...matematis. Agnes Pudjiastuti sedang berada di puncak pidatonya, sebuah monolog panjang lebar tentang pentingnya kilauan dalam kehidupan sehari-hari ("Kilauan bukan hanya soal cahaya, tapi soal *jiwa*," katanya dengan penuh perasaan, mengabaikan fakta bahwa sumber kilauan utama di ruangan itu adalah lampu kristal raksasa dan perhiasan imitasi), ketika sebuah suara, nyaring dan sedikit sengau, memotong aliran kata-katanya.
+
+"Permisi, Nyonya Penyelenggara yang Terhormat," suara itu berasal dari arah meja prasmanan, dari seorang pria kurus berkacamata tebal yang mengenakan seragam pelayan yang jelas bukan miliknya – lengannya terlalu panjang, bahunya melorot. Di dadanya tersemat *nametag* bertuliskan "Bambang S.", tapi matanya memancarkan semangat intelektual yang membara, jenis semangat yang biasanya ditemukan pada orang yang baru saja menemukan lubang plot dalam serial TV favoritnya. "Saya hanya ingin memastikan sesuatu yang fundamental, sebelum kita terlalu jauh terhanyut dalam gemerlap ini."
+
+Agnes, yang tidak terbiasa diinterupsi kecuali oleh kilatan *flash* kamera atau pelayan yang menawarkan sampanye, mengerjap. "Ya? Ada apa, Tuan... Bambang S.? Apakah ada masalah dengan kaviar? Atau suhu ruangan?"
+
+Pria itu menggeleng cepat, membuat kacamatanya melorot ke ujung hidung. "Bukan, Nyonya. Ini lebih...mendasar. Saya hanya ingin konfirmasi dari forum terhormat ini. Apakah kita semua sepakat," ia berhenti sejenak, menarik napas dalam, seolah hendak mengumumkan penemuan abad ini, "bahwa satu ditambah satu itu hasilnya selalu dan mutlak dua?"
+
+Keheningan melanda ballroom. Musik lounge yang tadinya mengalun kini terasa canggung. Para tamu saling pandang. Beberapa terkekeh pelan, mengira ini bagian dari hiburan yang aneh. Yang lain mengerutkan kening, mencoba mengingat pelajaran matematika dasar dari bangku sekolah dasar. Agnes tampak bingung. "Tentu saja," jawabnya, sedikit ragu. "Satu apel ditambah satu apel jadi dua apel. Itu...kan...begitu?"
+
+"AHA!" seru pria bernama Bambang S. itu, kini tidak lagi tampak seperti pelayan kikuk, melainkan seorang filsuf jalanan yang menemukan panggungnya. "Itu asumsi yang menarik, Nyonya! Tapi bagaimana jika 'satu' yang pertama adalah apel Fuji, dan 'satu' yang kedua adalah konsep kesepian? Apakah hasilnya 'dua'? Atau bagaimana jika 'satu' yang pertama adalah lubang hitam supermasif dan 'satu' yang kedua adalah seekor hamster bernama Puffy? Apakah hasilnya 'dua'? Atau hanya Puffy yang sangat, sangat pipih?"
+
+Sebelum Agnes sempat memproses pertanyaan absurd itu, suara lain menyahut dari balik pot tanaman palem raksasa. "Argumen yang bagus, Bambang! Namun kau melupakan perspektif Post-Strukturalis! Angka 'dua' itu sendiri adalah konstruk sosial yang dipaksakan oleh hegemoni logika biner!" Kali ini, seorang wanita berambut keriting acak-acakan dan mengenakan gaun malam berbahan goni (sebuah pernyataan fesyen yang sangat berani atau sangat salah kostum) muncul, memegang sendok sup sebagai tongkat orator.
+
+Tiba-tiba, ballroom yang tadinya berisi sosialita kelas atas berubah menjadi forum debat filsafat matematika dadakan. Orang-orang yang tadinya sibuk memamerkan jam tangan Rolex atau mengomentari bentuk hidung hasil operasi plastik terbaru, kini terlibat dalam perdebatan sengit tentang aksioma Peano, teori himpunan Zermelo-Fraenkel, dan apakah angka itu nyata atau sekadar ilusi yang diciptakan oleh pikiran kolektif.
+
+Gwen Z., tentu saja, melihat ini sebagai peluang emas. "Zwinglers, *breaking news*! Pesta termewah tahun ini mendadak berubah jadi seminar filsafat aneh! Aku *live streaming* sekarang! Siapa sangka gaun malam dan teori bilangan bisa jadi kombinasi se-viral ini? #MatematikaGlamor #DebatAbsurd #GaunSobekFilsafatKusut." Ia dengan gesit bergerak di antara kerumunan, mengabadikan wajah-wajah bingung, marah, atau tercerahkan secara aneh. Narasi Gwen, bagaimanapun, lebih fokus pada siapa yang berdebat dengan siapa, gaun siapa yang paling tidak cocok dengan argumen filosofisnya, dan apakah noda saus di taplak meja itu sengaja dibuat sebagai metafora ketidakpastian kuantum. Ia sama sekali tidak mengerti inti perdebatannya, tapi ia tahu ini *konten* yang bagus.
+
+## Profesor, Kue, dan Eskalasi Tak Terhindarkan
+
+Di tengah kekacauan verbal yang semakin memanas, Profesor Ardianto Kwok, yang hingga saat itu berhasil mempertahankan zona nyamannya di dekat meja *petit fours*, mendadak terseret ke dalam pusaran debat. Seseorang, mungkin Nyonya Armawati yang gaun ungunya kini sedikit ternoda saus koktail udang akibat gerakan tangan yang terlalu antusias saat menjelaskan paradoks Russell, menunjuk ke arahnya.
+
+"Profesor! Anda orang terpelajar di sini!" serunya, suaranya melengking. "Jelaskan pada orang-orang aneh ini bahwa satu ditambah satu itu DUA! Sederhana!"
+
+Semua mata kini tertuju pada Profesor Kwok. Piring kuenya terasa berat di tangannya. Ia menelan ludah, berusaha mengumpulkan sisa-sisa keberanian akademisnya. "Eh, baiklah," mulainya, suara sedikit bergetar. "Secara aksiomatis, dalam kerangka aritmatika Peano yang standar, suksesor dari angka satu, yang kita definisikan sebagai 'dua', memang diperoleh melalui operasi penambahan satu terhadap satu. Namun," ia berhenti, melihat tatapan kosong dari sebagian besar hadirin, "mungkin lebih mudah dengan analogi..."
+
+Ia mengangkat piring kuenya. "Lihat, ini ada satu kue," ia menunjuk kue pertama. "Lalu saya ambil satu kue lagi," ia mengambil kue kedua dari meja terdekat. "Sekarang saya punya... eh..." Ia berhenti lagi, menyadari bahwa ia tadi sudah punya tiga kue di piringnya. "Maksud saya, jika saya *punya* satu kue, lalu saya *diberi* satu kue lagi, maka secara konsep kepemilikan, saya akan memiliki entitas gabungan yang kuantitasnya kita sebut 'dua'. Kecuali, tentu saja, jika salah satu kue itu adalah kue 'konsep hutang' atau kue 'ilusi optik'. Atau jika saya memakannya sebelum sempat dihitung..."
+
+Penjelasannya, alih-alih menenangkan, justru memicu lebih banyak pertanyaan.
+"Bagaimana jika kuenya berbeda rasa? Apakah itu masih 'dua kue' atau 'satu kue coklat dan satu kue vanila'?" tanya seseorang dari kerumunan.
+"Apakah 'memiliki' kue sama dengan 'menjadi' kue? Pertanyaan ontologis yang penting!" sahut yang lain.
+"Profesor, Anda jelas agen dari lobi matematika tradisionalis!" tuduh Bambang S., si pelayan palsu, yang kini diketahui adalah ketua Komunitas Filsuf Amatir Pinggir Kali (KFAPK), sebuah kelompok yang terkenal suka memperdebatkan hal-hal trivial di tempat-tempat yang tidak terduga. Rupanya, mereka menyusup ke acara ini dengan menyamar sebagai staf katering dan tamu undangan palsu.
+
+Agnes Pudjiastuti mulai panik. Acaranya hancur. Piala Tutup Botol Limun Paling Berkilau Sedunia kini terabaikan di atas panggung, kilaunya kalah oleh kilatan argumen absurd. Ia menatap Profesor Kwok dengan pandangan menuduh. "Ini pasti gara-gara Anda!" desisnya. "Anda yang memulai semua omong kosong akademis ini!"
+
+Profesor Kwok tampak terluka. "Saya? Saya hanya ingin makan kue!" protesnya. Ia menjadi kambing hitam yang sempurna, sosok intelektual yang mudah disalahkan atas kerumitan yang tak seorang pun pahami. Nyonya Sudarmi, saingan abadi Agnes, tampak tersenyum penuh kemenangan dari sudut ruangan, menikmati kekacauan ini sambil menusuk-nusuk canapé dengan garpunya – sebuah pemandangan yang bagi Gwen Z. terlihat sangat mencurigakan (dan langsung ia laporkan ke Zwinglers-nya sebagai potensi subplot persaingan sosialita).
+
+Perdebatan verbal segera meningkat menjadi ketegangan fisik. Seseorang tidak sengaja menyenggol lengan Nyonya Armawati, menyebabkan segelas minuman berwarna merah tumpah ke gaun sutra putih milik wanita lain. Jeritan terdengar. Dorongan dibalas dorongan. Argumen tentang sifat dasar angka kini diselingi dengan keluhan tentang biaya *dry cleaning* dan ancaman tuntutan hukum atas kerusakan properti (gaun dianggap properti bergerak yang sangat berharga).
+
+Kepala Keamanan, Pak Bejo – seorang pria besar berperawakan seperti lemari es dua pintu dengan masa lalu sebagai pegulat sumo tingkat kelurahan – mencoba turun tangan. "Tenang, tenang, Bapak-bapak, Ibu-ibu!" serunya dengan suara bass yang biasanya digunakan untuk menakut-nakuti preman pasar. "Mari kita selesaikan ini dengan damai. Mungkin kita bisa gunakan prinsip *sumi-otoshi*? Atau *yorikiri*?" Usahanya menerapkan filosofi gulat pada debat matematika hanya menambah kebingungan. Ia mencoba memisahkan dua pria yang sedang beradu argumen tentang Teorema Ketidaklengkapan Gödel dengan sebuah kuncian lengan yang rumit, yang justru membuat keduanya semakin marah karena merasa diperlakukan seperti karung beras.
+
+Makanan mulai beterbangan. Sebuah vol-au-vent nyasar mengenai kepala patung es angsa yang rumit. Kroket kentang menjadi amunisi. Saus tartar terciprat ke lukisan cat minyak bernilai tinggi (atau setidaknya berharga mahal). Ballroom Hotel Grand Merana berubah menjadi medan perang absurdis, di mana senjata utamanya adalah argumen filosofis dan makanan pembuka.
+
+## Bros Kalkulator dan Epifani Aritmatika yang Retak
+
+Di puncak kekacauan, ketika Pak Bejo sedang mencoba menahan seorang wanita sosialita yang bersikeras bahwa 1+1=jendela (karena bentuknya mirip), dan Gwen Z. sibuk merekam drama seorang pria yang menangis karena dasi kupu-kupunya terinjak, Agnes Pudjiastuti, dalam kepanikannya, tersandung hak sepatunya sendiri. Ia jatuh dengan kurang anggun ke lantai marmer yang licin.
+
+Saat ia jatuh, bros kalkulator emas imitasi di kerahnya terlepas dan meluncur beberapa meter, berhenti tepat di tengah area paling sengit perdebatan. Dalam sepersekian detik keheningan yang aneh, sebelum pertikaian kembali berkobar, sebuah sepatu hak tinggi berwarna perak (milik Nyonya Sudarmi, yang kebetulan sedang mundur teratur dari pusat keributan) menginjak bros malang itu.
+
+*TRRRKKK... BIIIP... ERROR!*
+
+Suara retakan plastik diikuti oleh bunyi elektronik yang nyaring dan melengking dari speaker kecil kalkulator itu, lalu sebuah suara robotik yang datar namun tegas mengucapkan kata: "ERROR!"
+
+Ajaibnya, suara itu cukup keras untuk memecah keriuhan. Semua orang berhenti. Mereka menoleh ke sumber suara – bros kalkulator yang kini retak di bagian layarnya, angka-angka acak berkedip-kedip sebelum akhirnya menampilkan pesan final: ERROR.
+
+Keheningan yang sesungguhnya kini menyelimuti ruangan, hanya dipecah oleh isak tangis tertahan dari pemilik dasi kupu-kupu yang terinjak dan dengungan samar pendingin udara. Semua mata tertuju pada artefak teknologi rendah yang rusak itu.
+
+Lalu, Pak Bejo, sambil melonggarkan kunciannya pada filsuf amatir yang tadi ia tahan, berkata dengan nada datar namun penuh perenungan, "Nah, kan. Kalkulatornya saja bilang 'Error'." Ia menggaruk kepalanya yang plontos. "Mungkin... mungkin memang benar. Kalau lagi pakai gaun malam mahal sambil dorong-dorongan begini, satu ditambah satu itu... ya... error. Tidak bisa dihitung."
+
+Terjadi jeda lagi. Lalu, anehnya, orang-orang mulai mengangguk. Perlahan pada awalnya, lalu lebih yakin. Mungkin karena lelah berdebat. Mungkin karena gaun mereka sudah terlanjur rusak. Mungkin karena logika sederhana dari seorang kepala keamanan yang bingung terasa lebih masuk akal daripada argumen tentang himpunan tak terbatas atau dualisme partikel-gelombang.
+
+"Ya... masuk akal," gumam Nyonya Armawati, melihat noda saus di gaun ungunya. "Dalam kondisi seperti ini, matematika memang bisa jadi rumit."
+
+"Konteks itu penting," tambah Bambang S., ketua KFAPK, tiba-tiba melupakan semua argumen radikalnya. "Mungkin aksioma dasar perlu penyesuaian tergantung pada kadar kemewahan dan tingkat stres emosional."
+
+Agnes Pudjiastuti, dibantu berdiri oleh Profesor Kwok (yang diam-diam menyelipkan satu *petit four* terakhir ke sakunya), menatap bros kalkulatornya yang rusak dengan ekspresi baru. Bukan lagi aksesori norak, tapi semacam oracle digital yang telah memberikan jawaban – atau setidaknya, jalan keluar dari kekacauan ini.
+
+"Baiklah," katanya dengan suara serak. "Untuk malam ini saja... kita anggap... 1+1 itu kondisional. Tergantung situasi. Sekarang, bisakah seseorang tolong ambilkan Piala Tutup Botol Limun itu sebelum ada yang menjadikannya argumen tentang geometri non-Euclidean?"
+
+Acara dilanjutkan, meskipun dengan semangat yang jauh berbeda. Para tamu, dengan gaun yang sedikit compang-camping dan riasan yang agak luntur, mencoba kembali berbaur, meskipun percakapan kini terasa lebih hati-hati, seolah takut memicu debat filosofis lainnya. Piala diserahkan dengan cepat dan tanpa banyak pidato. Dansa-dansi dibatalkan.
+
+Gwen Z. mengakhiri *live stream*-nya dengan ringkasan yang dramatis. "Jadi, Zwinglers, malam ini kita menyaksikan sejarah! Sebuah pesta glamor mengungkap kerapuhan fondasi matematika kita! Apakah ini konspirasi global? Apakah angka-angka berbohong kepada kita selama ini? Atau... apakah ini semua hanya settingan brilian untuk meningkatkan *engagement*? Aku curiga ini semua dimulai karena aku bertanya pada Profesor Kwok berapa jumlah filter Instagram yang ideal. Pertanyaan simpel, tapi lihat akibatnya! Jangan lupa like, share, dan subscribe untuk investigasi lebih lanjut! #TeoriKonspirasiMatematika #GlamorError #SatuTambahSatuTergantungMood."
+
+Sementara itu, Profesor Kwok berhasil menyelinap keluar dari ballroom, membawa tiga kue lagi di serbet kertas. Baginya, satu ditambah satu tetaplah dua, terutama jika menyangkut kue. Namun, ia memutuskan untuk menyimpan kebenaran sederhana itu untuk dirinya sendiri malam ini. Beberapa pertempuran memang tidak layak diperjuangkan, terutama jika melibatkan sosialita bersenjatakan argumen absurd dan gaun malam yang mudah terbakar. Dunia, tampaknya, jauh lebih rumit daripada sekadar angka. Atau mungkin, hanya lebih aneh.
+
+---
+**Illustration:** "A chaotic, opulent ballroom scene. Socialites in ripped, stained, high-fashion evening gowns are frozen mid-argument, looking stunned at a cracked, cheap-looking gold-plated calculator brooch lying on the marble floor displaying the word 'ERROR'. Food debris litters the floor. In the background, a large, burly security guard in a tight suit (Pak Bejo) looks thoughtfully confused, while a young fashion influencer (Gwen Z.) gleefully films the scene with her smartphone, oblivious to the spilled cocktail on her own minimalist black dress. The coveted 'Sparkling Lemonade Bottle Cap Trophy' sits ignored on a pedestal nearby. The style should be absurdist, slightly cartoonish, capturing the blend of high society and utter nonsense, reminiscent of satirical illustrations."

@@ -1,0 +1,98 @@
+# Simfoni Dinding Tipis dan Kekosongan Kata
+
+Baskoro Timbang, seorang pria yang profesinya, menurut kartu namanya yang dicetak di atas kertas daur ulang beraroma lavender samar, adalah "Arsitek Narasi Emosional" (yang dalam bahasa awam berarti penulis novel romansa picisan dengan latar belakang dunia yang akan kiamat besok lusa), sedang mengalami kebuntuan kreatif yang monumental. Ini bukan sekadar *writer's block* biasa yang bisa diatasi dengan secangkir teh kamomil hangat atau berjalan-jalan di taman sambil merenungi eksistensi tupai. Tidak, ini adalah Tembok Besar Cina versi mental, lengkap dengan penjaga imajiner yang menertawakan setiap upayanya mengetik satu suku kata pun.
+
+Keyboard komputernya, sebuah artefak teknologi berwarna krem pudar yang sudah menyaksikan lebih banyak air mata frustrasi daripada tisu di klinik patah hati, menatapnya balik dengan tatapan kosong. Kursor berkedip-kedip di layar putih bersih, sebuah penanda irama keheningan ide yang menyiksa. Keheningan, tentu saja, adalah konsep relatif di apartemen Baskoro.
+
+Apartemennya, Unit 7B di Menara Kedamaian Semu (nama yang ironisnya dipilih oleh pengembang yang jelas-jelas tuli atau memiliki selera humor yang sangat kering), adalah episentrum kebisingan kosmik skala mikro. Dindingnya setipis kertas perkamen murahan, memungkinkan setiap desahan, gumaman, atau, yang lebih sering terjadi, raungan mesin industri dari unit tetangga merembes masuk seolah-olah partisi itu hanyalah saran sopan untuk menjaga privasi.
+
+"Aku tidak bisa bekerja seperti ini!" Baskoro mengerang, suaranya tenggelam oleh simfoni disonan dari luar. Jemarinya melayang di atas keyboard, siap meluncurkan prosa puitis tentang cinta di tengah hujan asam, tapi yang keluar hanyalah getaran samar yang disebabkan oleh bor listrik Pak Jatmiko dari Unit 7A yang sepertinya sedang mencoba menembus inti bumi melalui lantai keramik kamar mandinya.
+
+## Orkestra Kekacauan Tetangga
+
+Pak Jatmiko adalah pensiunan insinyur mesin uap (setidaknya begitulah rumor yang beredar di antara penghuni) yang menghabiskan masa tuanya dengan melakukan "proyek perbaikan kecil" di apartemennya. Proyek-proyek ini, menurut pendengaran Baskoro, melibatkan penggunaan alat-alat berat yang biasanya hanya terlihat di lokasi konstruksi jembatan gantung atau peluncuran roket. Hari ini, sepertinya, adalah jadwal untuk "memasang kembali sekrup engsel pintu kamar mandi dengan presisi seismik". Suara bor itu melengking, bergetar, dan sesekali diselingi oleh umpatan Pak Jatmiko yang teredam ketika mata bornya mengenai sesuatu yang keras—mungkin pipa air, mungkin tulang dinosaurus yang terkubur di pondasi gedung.
+
+Di sisi lain, dari Unit 7C, kediaman Nyonya Prettiwinkle, seorang janda ceria dengan obsesi pada makanan penutup beku, terdengar suara dengungan ritmis yang membuat gigi Baskoro ngilu. Nyonya Prettiwinkle memiliki koleksi mesin pembuat es krim rumahan yang tampaknya berjumlah ratusan. Setiap hari, tanpa gagal, ia akan mengoperasikan setidaknya selusin mesin secara bersamaan, menciptakan rasa-rasa eksotis seperti "Es Krim Rasa Dendeng Balado Pedas Manis" atau "Sorbet Aroma Kaus Kaki Basah". Dengungan mesin-mesin ini, meskipun tidak sekeras bor Pak Jatmiko, memiliki frekuensi yang menusuk langsung ke pusat kreativitas Baskoro, membekukannya seperti es loli rasa durian basi.
+
+Dan seolah itu belum cukup, ada lagi suara-suara acak lainnya: anjing pudel Nyonya Rosmala di lantai atas yang menyalak dengan nada sopran opera setiap kali melihat bayangannya sendiri; pengantar paket yang selalu salah alamat dan membanting pintu lift dengan kekuatan Thor yang sedang kesal; dan, yang paling misterius, suara *plinking* logam lembut yang terdengar seperti seseorang sedang bermain gamelan dengan sendok teh di dalam saluran ventilasi.
+
+Narator cerita ini—yaitu saya, sosok tak terlihat yang melayang di sudut ruangan sambil mengunyah keripik kentang rasa rumput laut—harus mengakui, mungkin ada sedikit unsur subjektivitas dalam persepsi Baskoro. Mungkin bor Pak Jatmiko tidak sekuat itu, mungkin mesin es krim Nyonya Prettiwinkle hanya berdengung lembut. Tapi bagi seorang penulis yang sedang buntu, suara gesekan semut di dinding pun bisa terdengar seperti konser heavy metal yang dimainkan oleh sekawanan badak mabuk. Saya sendiri kadang-kadang mendengar suara bisikan aneh dari arah kulkas Baskoro, tapi saya memilih untuk mengabaikannya. Mungkin itu hanya gas freon yang sedang bergosip.
+
+Di tengah kekacauan sonik ini, Baskoro baru saja kembali dari pasar loak dengan sebuah benda aneh: pemecah kacang kenari antik berbentuk tupai, terbuat dari kuningan yang sudah menghijau karena usia. Matanya terbuat dari manik-manik hitam kusam, dan ekornya berfungsi sebagai tuas pemecah. Ia membelinya karena iseng, berpikir mungkin benda itu bisa menjadi pemberat kertas yang menarik atau sekadar pengalih perhatian dari layar komputernya yang kosong. Ia meletakkannya di sudut meja, di antara tumpukan buku referensi tentang "Bahasa Tubuh Alien Romantis" dan "Teknik Merajut Pelindung Radiasi". Tupai kuningan itu duduk di sana, diam membisu, seolah menyimpan rahasia alam semesta atau setidaknya resep kacang panggang yang sempurna.
+
+## Ekspedisi Meredam Dunia
+
+"Cukup!" pekik Baskoro pada suatu Selasa pagi yang sangat bising. Bor Pak Jatmiko terdengar seperti sedang mencoba mengebor lubang hitam mini, sementara Nyonya Prettiwinkle tampaknya sedang mencoba resep baru: "Es Krim Granit Rasa Beton". Ditambah lagi, pudel Nyonya Rosmala sedang menyanyikan aria tentang kekejaman eksistensial seekor anjing kecil di dunia yang besar dan membingungkan.
+
+Baskoro memutuskan untuk mengambil tindakan drastis. Solusi pertamanya adalah membeli penutup telinga. Bukan penutup telinga busa murahan yang biasa dibagikan di pesawat terbang. Oh, tidak. Ia memesan secara online "Peredam Suara Kelas Astronot Nautilus X-3000", yang iklannya menjanjikan "keheningan absolut bahkan di tengah ledakan supernova atau konser reuni boyband era 90-an". Harganya setara dengan sewa apartemennya selama sebulan, tapi Baskoro yakin ini adalah investasi untuk kewarasannya dan, yang lebih penting, novelnya.
+
+Ketika paket itu tiba—dibanting dengan keras oleh kurir yang sama—Baskoro membukanya dengan penuh semangat. Di dalamnya ada dua benda berbentuk aneh yang terbuat dari bahan yang tampak seperti campuran karet, logam, dan mungkin sedikit keju parmesan tua. Instruksinya rumit, melibatkan kalibrasi frekuensi, sinkronisasi Bluetooth dengan aplikasi ponsel yang belum ada, dan ritual pembersihan mingguan menggunakan air embun pagi yang dikumpulkan dari daun talas langka.
+
+Setelah berjuang selama satu jam, Baskoro berhasil memasang Nautilus X-3000 ke telinganya. Dan memang benar, dunia luar menjadi sunyi. Terlalu sunyi. Ia tidak bisa mendengar suara bor, dengungan mesin es krim, atau lolongan pudel. Tapi ia juga tidak bisa mendengar suara ketukan jarinya di meja, suara napasnya sendiri, atau—yang paling mengganggu—suara detak jantungnya yang kini terdengar seperti genderang perang suku pedalaman yang sedang panik. Keheningan absolut ternyata lebih memekakkan telinga daripada kebisingan itu sendiri. Ia merasa terisolasi, terputus dari realitas, seolah mengambang di ruang hampa ide. Nautilus X-3000 berakhir di laci meja, bergabung dengan koleksi penemuan gagal lainnya seperti "Pena Anti-Gravitasi" (yang selalu melayang ke langit-langit) dan "Kamus Bahasa Kucing" (yang isinya hanya "Meong" dalam berbagai font).
+
+Langkah berikutnya adalah memodifikasi apartemen. Terinspirasi oleh studio rekaman profesional (yang hanya pernah dilihatnya di film), Baskoro memutuskan untuk melapisi dinding kamarnya dengan bahan peredam suara. Karena anggaran terbatas (sebagian besar habis untuk Nautilus X-3000), ia memilih solusi DIY: karton tempat telur. Selama seminggu penuh, ia mengumpulkan karton telur bekas dari tetangga, pasar, dan bahkan tempat sampah restoran (setelah memastikan tidak ada sisa telur mentah). Ia menempelkannya ke seluruh dinding dengan selotip dua sisi, menciptakan lanskap interior yang tampak seperti sarang alien geometris berwarna abu-abu pucat.
+
+Hasilnya? Secara akustik, hampir tidak ada bedanya. Suara bor Pak Jatmiko kini terdengar sedikit lebih teredam, seolah dibungkus selimut tipis, tapi dengungan mesin es krim Nyonya Prettiwinkle justru tampak semakin jelas, mungkin karena frekuensinya beresonansi dengan baik di antara lekukan-lekukan karton telur. Selain itu, apartemennya kini berbau samar seperti ayam dan debu.
+
+Narator (saya lagi) harus menambahkan sedikit detail yang mungkin dilewatkan Baskoro dalam kepanikannya. Saat ia menempelkan karton telur terakhir di dekat jendela, ia sempat melirik ke arah pemecah kacang tupai kuningan itu. Untuk sesaat, ia merasa seolah salah satu mata manik hitam tupai itu berkedip. Tapi ia mengabaikannya, menganggapnya sebagai efek samping dari terlalu banyak menghirup uap lem atau keputusasaan murni. Mungkin saya juga hanya berhalusinasi karena bosan. Siapa tahu?
+
+## Operasi Balas Dendam Sonik dan Investigasi Absurd
+
+Frustrasi mencapai titik didih. Jika ia tidak bisa mengalahkan kebisingan, mungkin ia bisa bergabung dengannya? Atau lebih baik lagi, melawannya dengan kebisingan versinya sendiri. Ide ini muncul saat ia sedang mencoba menulis adegan ciuman pertama antara protagonisnya, Zarg, seorang pemburu mutan gurun, dan Lyra, seorang pustakawan robotik dengan kecenderungan melodrama. Suara blender dari dapur Nyonya Prettiwinkle (kali ini mungkin "Smoothie Aspal Dingin") menginterupsi momen romantis itu.
+
+"Baiklah!" seru Baskoro pada dinding karton telurnya. "Kau mau main kasar, ya?"
+
+Ia mengeluarkan sound system lamanya dari gudang, dua speaker besar yang bass-nya bisa membuat gigi palsu rontok. Ia memiliki koleksi rekaman efek suara yang dibelinya bertahun-tahun lalu untuk proyek novel audio yang tidak pernah terwujud. Setelah menggulir daftar file ("Suara Hujan di Atap Seng", "Gemuruh Kereta Api Barang", "Tawa Hiena Histeris"), ia menemukan yang sempurna: "Rekaman Lapangan: Kawanan Bebek Marah di Peternakan".
+
+Dengan volume diatur ke level maksimal, Baskoro menekan tombol 'play'. Apartemennya seketika dipenuhi oleh suara kuak-kuak serak, desisan agresif, dan kepakan sayap panik ribuan bebek virtual yang sepertinya sedang sangat tidak senang dengan kondisi kandang mereka. Getarannya begitu kuat hingga pemecah kacang tupai di mejanya bergeser beberapa milimeter.
+
+Selama beberapa menit, terjadi perang suara epik. Suara bor Pak Jatmiko melawan kuak bebek. Dengungan mesin es krim Nyonya Prettiwinkle mencoba bersaing dengan kemarahan unggas. Lolongan pudel Nyonya Rosmala terdengar seperti sedang mencoba berduet dengan bebek-bebek itu. Hasilnya adalah kekacauan sonik yang belum pernah terjadi sebelumnya, sebuah simfoni kehancuran pendengaran.
+
+Namun, alih-alih membungkam tetangganya, serangan balik Baskoro justru memicu respons yang tidak terduga. Pak Jatmiko, mungkin mengira ada invasi bebek sungguhan, mulai memukul-mukul dinding dengan palu godam (mungkin mencoba membuat lubang perlindungan). Nyonya Prettiwinkle, terinspirasi oleh suara bebek, memutuskan untuk membuat rasa es krim baru: "Es Krim Foie Gras Vegan". Kebisingan justru meningkat.
+
+Menyadari kegagalan total strateginya, Baskoro mematikan rekaman bebeknya. Keheningan (yang relatif) yang menyusul terasa aneh dan kosong. *Writer's block*-nya masih kokoh berdiri, kini mungkin sedikit geli melihat kegagalannya.
+
+Baskoro mulai curiga. Ini tidak mungkin hanya kebetulan. Bagaimana bisa semua sumber kebisingan ini berkonspirasi melawannya tepat ketika ia sedang buntu? Jangan-jangan... ini adalah sabotase terencana? Mungkin Pak Jatmiko dan Nyonya Prettiwinkle adalah agen rahasia dari penerbit saingan yang ditugaskan untuk menggagalkan novel barunya? Mungkin pudel Nyonya Rosmala adalah mata-mata terlatih?
+
+Didorong oleh paranoia dan terlalu banyak kafein, Baskoro memulai investigasi rahasianya. Ia mencoba menguping pembicaraan Pak Jatmiko melalui dinding (hanya terdengar gumaman tentang baut dan mur). Ia mencoba mewawancarai kucing Nyonya Prettiwinkle, seekor makhluk Persia gembul bernama Snowball IV, yang hanya menatapnya dengan jijik sebelum kembali tidur di atas mesin es krim rasa lumut.
+
+Ia bahkan mulai mencatat pola kebisingan, mencari kode tersembunyi. Bor Pak Jatmiko: tiga ketukan pendek, satu panjang... Morse? Mungkin pesan rahasia? Dengungan mesin es krim: selalu dimulai tepat pukul 10:17 pagi... Apakah ini waktu pertemuan rahasia mereka? Suara *plinking* logam di ventilasi... Apakah itu penyadap?
+
+Semua usahanya sia-sia. Tidak ada konspirasi. Yang ada hanyalah sekumpulan tetangga eksentrik yang hidup di gedung dengan akustik buruk, dan seorang penulis yang otaknya terlalu lelah dan terlalu bising oleh kekosongan idenya sendiri. Fokusnya pada kebisingan eksternal ini, tentu saja, adalah pengalihan sempurna dari masalah sebenarnya: kekacauan di dalam kepalanya sendiri. Saya, sebagai narator, bisa melihat ini dengan jelas, tapi Baskoro terlalu sibuk mencari kambing hitam sonik.
+
+## Pencerahan Kacang Kenari
+
+Hari-hari berlalu menjadi minggu. Baskoro semakin putus asa. Apartemennya kini menyerupai bunker kiamat yang didekorasi oleh seniman instalasi gila. Dinding karton telur mulai mengelupas. Tumpukan naskah kosong semakin tinggi. Ia mulai mempertimbangkan karir alternatif: mungkin menjadi pemandu wisata gua (setidaknya di sana sunyi), atau penguji kasur profesional.
+
+Suatu sore, saat sedang menatap nanar ke layar kosong, tangannya tanpa sadar meraih pemecah kacang tupai kuningan itu. Ia memerlukannya. Teksturnya dingin dan padat. Ekor tupai itu terasa pas di genggamannya. Iseng, ia mengambil beberapa kacang kenari sisa dari toples di mejanya (ia membelinya dengan harapan lemak omega-3 bisa membangkitkan otaknya, tapi sejauh ini hanya menambah lingkar pinggangnya).
+
+Ia meletakkan satu kacang kenari di antara 'rahang' tupai itu dan menekan ekornya. Terdengar bunyi *KRACK* yang memuaskan saat cangkang kacang itu pecah. Lalu, sesuatu yang aneh terjadi.
+
+Saat ia memecahkan kacang kedua, bersamaan dengan suara *KRACK*, bor Pak Jatmiko tiba-tiba berhenti. Hening. Ia memecahkan kacang ketiga. *KRACK*. Dengungan mesin es krim Nyonya Prettiwinkle tersendat, lalu mati. *KRACK*. Lolongan pudel Nyonya Rosmala di lantai atas berubah menjadi rengekan bingung, lalu diam. Bahkan suara *plinking* misterius di ventilasi pun lenyap.
+
+Baskoro tertegun. Ia melihat ke pemecah kacang tupai di tangannya. Mungkinkah? Tidak mungkin. Ini pasti kebetulan.
+
+Ia mencoba lagi. *KRACK*. Keheningan total menyelimuti apartemen, keheningan yang damai, bukan keheningan memekakkan dari Nautilus X-3000. Ia bisa mendengar detak jam dindingnya yang lembut, suara lemari esnya yang mendengung normal (ternyata tidak ada bisikan gosip freon), dan yang terpenting, ia bisa mendengar pikirannya sendiri.
+
+Ide-ide mulai mengalir. Bukan banjir bandang, tapi tetesan-tetesan kecil yang menjanjikan. Zarg dan Lyra tidak jadi berciuman di tengah hujan asam; mereka malah bertengkar hebat tentang metode terbaik membersihkan karat dari sendi robotik Lyra. Pertengkaran itu jauh lebih menarik.
+
+Ia mulai mengetik. Lambat pada awalnya, lalu semakin cepat. Kalimat-kalimat terbentuk, paragraf-paragraf mengalir. Tembok Besar Cina di kepalanya mulai runtuh, bata demi bata, setiap kali ia memecahkan kacang kenari dengan tupai kuningan itu.
+
+*KRACK*. Zarg menuduh Lyra menggunakan oli mesin bekas.
+*KRACK*. Lyra membalas dengan analisis statistik tentang ketidakmampuan Zarg membedakan kunci pas metrik dan imperial.
+*KRACK*. Seekor kadal gurun bermata tiga muncul entah dari mana dan mencoba mencuri kaleng oli mereka.
+
+Ternyata, pemecah kacang tupai antik itu, benda acak yang dibelinya karena iseng, adalah kuncinya. Bukan karena sihir atau teknologi alien. Narator (saya, tentu saja) punya teori sendiri, meskipun mungkin sama tidak bisa diandalkannya dengan persepsi Baskoro tentang kebisingan. Mungkin getaran frekuensi tinggi yang dihasilkan oleh pemecahan cangkang kacang dengan kuningan tua itu secara kebetulan menciptakan gelombang interferensi destruktif yang menetralkan frekuensi spesifik dari bor Pak Jatmiko dan mesin es krim Nyonya Prettiwinkle. Atau mungkin, getaran itu, entah bagaimana, merangsang bagian otak Baskoro yang bertanggung jawab untuk kreativitas naratif absurd. Atau mungkin, ini hanya efek plasebo raksasa yang dipicu oleh tindakan memecahkan sesuatu. Siapa yang peduli? Yang penting berhasil.
+
+Namun, ada satu hal lagi. Saat Baskoro sibuk mengetik, saya (narator yang jeli ini) memperhatikan sesuatu. Setiap kali ia memecahkan kacang, tidak hanya suara bising yang berhenti, tetapi juga ada perubahan halus di layar komputernya. Kata-kata yang muncul tampak sedikit... berbeda. Seolah-olah bukan hanya Baskoro yang menulis. Ada gaya bahasa yang aneh menyelinap masuk, deskripsi yang lebih surealis, dialog yang lebih tajam dan sarkastik dari biasanya. Seolah-olah... tupai itu ikut campur? Ah, tidak mungkin. Itu hanya imajinasi saya yang terlalu aktif setelah terlalu lama terkurung di apartemen berbau karton telur ini. Pasti begitu.
+
+## Epilog: Keheningan yang Produktif (dan Sedikit Aneh)
+
+Baskoro Timbang menyelesaikan novelnya dalam waktu dua minggu, didorong oleh pasokan kacang kenari yang tak ada habisnya dan irama *KRACK* yang menenangkan dari tupai kuningan ajaibnya. Novel barunya, berjudul "Ketika Kunci Pas Bertemu Hujan Asam", dianggap sebagai karya terbaiknya sejauh ini oleh editornya (yang sedikit bingung dengan subplot tentang konspirasi kadal gurun bermata tiga yang menguasai industri oli bekas).
+
+Kebisingan di Menara Kedamaian Semu tidak benar-benar hilang. Pak Jatmiko menemukan proyek baru (memasang antena parabola raksasa di balkonnya dengan baut jangkar), dan Nyonya Prettiwinkle mulai bereksperimen dengan rasa es krim gurih ("Es Krim Sup Buntut Bakar"). Tapi Baskoro tidak lagi terganggu. Setiap kali kebisingan mulai mengganggu atau *writer's block* mengancam, ia hanya perlu meraih tupai kuningan kesayangannya dan memecahkan beberapa butir kacang. *KRACK*. Keheningan (dan inspirasi) pun kembali.
+
+Tentu saja, ada efek samping kecil. Novelnya menjadi semakin aneh. Karakter-karakternya mulai berbicara dengan sarkasme yang menggigit dan sering kali terlibat dalam perdebatan filosofis tentang makna keberadaan di tengah kekacauan teknologi rendah. Dan terkadang, Baskoro bersumpah, saat ia sedang tidak melihat, ia melihat pemecah kacang tupai itu bergerak sedikit, seolah sedang meregangkan ekor kuningan-nya. Tapi itu mungkin hanya matanya yang lelah. Atau mungkin juga tidak. Saya sendiri mulai curiga kalau tupai itu diam-diam menulis bagian-bagian terbaik dari novel itu. Tapi hei, selama royalti terus mengalir, siapa yang peduli siapa (atau apa) yang sebenarnya menulis? Setidaknya sekarang sedikit lebih tenang di sini. Kebanyakan.
+
+---
+**Illustration:** "An absurdly cluttered apartment room covered haphazardly with egg cartons on the walls. In the center, a frantic-looking writer (Baskoro Timbang) is furiously typing on an old beige computer. Next to the computer sits an antique brass squirrel nutcracker. Outside the thin walls, faint outlines suggest noisy neighbors: one drilling with oversized tools, another operating multiple humming ice cream machines. The overall atmosphere is chaotic yet comedic, capturing the writer's desperate attempt to work amidst noise, with the nutcracker subtly hinted as the unlikely solution. Douglas Adams-esque humor style, detailed and whimsical."

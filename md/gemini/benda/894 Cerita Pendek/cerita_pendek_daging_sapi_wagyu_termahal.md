@@ -1,0 +1,112 @@
+# Seonggok Daging dan Kegelisahan Semesta
+
+Pak Purnomo Wibisono adalah seorang pria yang memandang dunia melalui lensa harga. Baginya, nilai intrinsik sebuah objek, pengalaman, atau bahkan makhluk hidup, berbanding lurus dengan angka nol di belakang tanda mata uang pada labelnya. Mobil tercepat, jam tangan terumit, lukisan abstrak yang tampak seperti tumpahan saus tomat tapi dilukis oleh seniman yang namanya sulit diucapkan – semua itu adalah penanda eksistensinya. Dan kini, obsesinya mencapai puncak baru, sebuah Everest kuliner yang menjulang di cakrawala seleranya: sepotong daging sapi wagyu. Tapi bukan sembarang wagyu. Ini adalah "Kencana Linuwih", primadona dari Peternakan Angin Mamiri Sejahtera Abadi Sentosa (AMSAS), sebuah nama yang diucapkan dengan nada hormat bercampur sedikit ketakutan oleh para *gourmand* dan pialang daging eksotis di seluruh kepulauan.
+
+Narator ini, yang kebetulan memiliki akses ke pikiran Pak Purnomo (atau setidaknya klaim demikian), dapat meyakinkan Anda bahwa Kencana Linuwih bukanlah sekadar sapi. Oh, jauh dari itu. Legenda beredar – dan siapa kita untuk meragukan legenda yang dibisikkan di ruang makan pribadi berpendingin udara? – bahwa sapi-sapi di AMSAS tidak hanya dipijat oleh terapis bersertifikat internasional (dengan spesialisasi jaringan ikat sapi), tetapi juga diperdengarkan lantunan kuartet gesek Wina secara langsung setiap senja. Diet mereka? Bukan rumput biasa, melainkan campuran biji-bijian organik pilihan yang direndam dalam embun pagi pegunungan Alpen (yang diimpor mingguan) dan sesekali, sebagai camilan, remah-remah truffle putih Alba. Air minumnya, tentu saja, disaring melalui tujuh lapisan batu vulkanik langka dan diberkahi oleh seorang pertapa buta huruf yang tinggal di gua terpencil, yang konon bisa merasakan aura ketenangan dalam molekul H2O. Hasilnya? Marbling yang bukan sekadar pola lemak, melainkan peta kosmik rasa, sebuah konstelasi kelezatan yang dijanjikan akan membawa siapa pun yang mencicipinya ke nirwana sesaat, atau setidaknya membuat tetangga mereka iri setengah mati.
+
+Misi mendapatkan sekerat Kencana Linuwih menjadi fokus tunggal Pak Purnomo. Ia mengerahkan seluruh sumber dayanya, yang sebagian besar terdiri dari saldo rekening bank yang menganga dan koneksi internet yang cukup cepat. Di sekelilingnya, seperti satelit yang mengorbit planet ego, berkerumunlah para staf setianya. Ada Joko "Peluit" Santoso, kepala keamanan merangkap pawang kecemasan. Joko adalah pria bertubuh gempal dengan kumis melintang yang tampak selalu waspada terhadap ancaman tak kasat mata. Ia memiliki keyakinan teguh bahwa dunia dipenuhi agen rahasia yang menyamar sebagai tukang pos atau pot tanaman hias. Senjata andalannya bukan pistol atau tongkat setrum, melainkan sebuah peluit perak mengkilap yang selalu menggantung di lehernya dan kaleng semprotan anti-serangga merek "Kepinding Mampus" ukuran jumbo yang selalu terselip di ikat pinggangnya. "Untuk pertahanan diri, Pak," jelasnya suatu kali, "Kepinding bisa jadi pembawa pesan mikro, Anda tahu." Tak ada yang tahu persis apa maksudnya, dan tak ada yang berani bertanya. Kehadiran kaleng semprotan itu, yang tampak begitu ganjil di tengah kemewahan rumah Pak Purnomo, adalah detail yang mudah terlewatkan, seperti titik debu di atas permadani Persia seharga sebuah pulau kecil.
+
+Lalu ada Bu Ratmi, pengurus rumah tangga yang telah mengabdi begitu lama hingga kehadirannya menyatu dengan aroma pembersih lantai beraroma lavender dan desahan pasrah. Dengan tatapan mata setajam silet dan kemampuan melontarkan komentar sarkastik yang bisa membekukan lahar, Bu Ratmi adalah jangkar realitas di tengah lautan kemewahan absurd Pak Purnomo. Ia melihat obsesi majikannya bukan dengan kekaguman, melainkan dengan campuran geli dan kasihan. "Toh ujung-ujungnya jadi kotoran juga, Pak," gumamnya suatu pagi saat membersihkan bingkai foto berlapis emas dari sapi Kencana Linuwih yang baru tiba. Pak Purnomo, tentu saja, terlalu sibuk membayangkan rasa lemak yang meleleh di lidah untuk mendengar.
+
+Narator kita, harus diakui, sedikit terpesona oleh semua kemilau ini. Skala ambisi Pak Purnomo, detail-detail perawatan sapi yang fantastis (apakah benar ada daftar putar Mozart khusus?), drama mendapatkan daging termahal di planet ini – semua tampak begitu... penting. Begitu signifikan. Keraguan Joko dianggap paranoia lucu, sinisme Bu Ratmi sebagai latar belakang humor kering. Fokusnya jelas: pada daging itu. Daging yang akan mengubah segalanya.
+
+## Misteri di Balik Marbling Sempurna
+
+Proses akuisisi Kencana Linuwih bukanlah perkara mudah. Ia tidak bisa dibeli begitu saja di supermarket lokal, bahkan yang paling mewah sekalipun. Tidak, potongan daging ini dilelang melalui platform daring eksklusif bernama "Lelang Langka Nusantara", sebuah situs web yang desainnya tampak seperti perpaduan antara rumah lelang Sotheby's dan forum penggemar reptil eksotis. Pak Purnomo, dengan jari gemetar karena adrenalin (dan mungkin sedikit kafein dari kopi luwak paginya), terlibat dalam perang penawaran sengit melawan akun-akun anonim dengan nama pengguna seperti "SultanKuliner69", "RatuRasaAsli", dan "DagingAdalahHidupku". Angka-angka melonjak lebih cepat daripada tekanan darah Joko saat melihat seekor lalat mendekati jendela. Akhirnya, dengan tawaran terakhir yang membuat akuntan pribadinya hampir menelan kalkulatornya sendiri, Pak Purnomo dinyatakan sebagai pemenang. Harga finalnya? Cukup untuk membeli beberapa hektar tanah subur, atau sebuah armada kecil mobil keluarga, atau, mungkin yang lebih relevan, pasokan seumur hidup semprotan "Kepinding Mampus".
+
+Kedatangan daging tersebut adalah sebuah peristiwa tersendiri. Bukan dikirim via kurir biasa dengan motor matic dan jaket oranye. Oh, tidak. Potongan Kencana Linuwih tiba dalam sebuah peti kriogenik titanium yang diangkut menggunakan truk lapis baja bekas militer, lengkap dengan pengawalan empat pria berjas hitam dan berkacamata gelap yang wajahnya setegang senar biola yang terlalu kencang ditarik. Satu-satunya cacat dalam operasi super aman ini adalah ketika sopir truk lapis baja tersebut, seorang pria bernama Ujang yang biasanya mengangkut sayuran ke pasar induk, lupa di mana ia meletakkan kunci kontak setelah berhenti untuk membeli gorengan di pinggir jalan. Butuh waktu empat puluh lima menit dan bantuan seorang tukang kunci lokal yang kebingungan untuk melanjutkan perjalanan epik daging tersebut ke dapur Pak Purnomo.
+
+Untuk menangani artefak kuliner ini, Pak Purnomo tidak memercayai sembarang juru masak. Ia berhasil (setelah negosiasi alot yang melibatkan janji pasokan kaviar Beluga seumur hidup) merekrut Chef Antoine Dubois, seorang maestro kuliner dengan reputasi setinggi Menara Eiffel dan aksen Prancis yang kadang terdengar sedikit... goyah, terutama saat ia sedang stres atau lupa diri. Chef Antoine, dengan rambut klimis disisir ke belakang dan jaket koki seputih salju Alpen (atau mungkin hanya pemutih yang sangat kuat), melangkah ke dapur Pak Purnomo seolah memasuki kuil suci.
+
+"Monsieur Purnomo," sapanya dengan anggukan kepala yang angkuh, matanya memindai peralatan dapur canggih dengan ekspresi campuran antara persetujuan dan sedikit kebosanan. "Kita akan ciptakan... *un chef-d'œuvre*. Sebuah mahakarya."
+
+"Pastikan itu, Chef," balas Pak Purnomo, nadanya serius. "Saya tidak membayar Anda setara PDB negara kecil hanya untuk makan malam biasa."
+
+Dialog mereka selanjutnya dipenuhi istilah-istilah kuliner Prancis yang rumit dan perdebatan sengit tentang suhu optimal untuk *searing*, jenis garam laut yang paling cocok (Fleur de Sel dari Guérande atau garam kristal Himalaya berwarna pink?), dan apakah minyak truffle akan 'menodai' kemurnian rasa wagyu. Namun, di tengah semua jargon teknis itu, Chef Antoine tampak lihai menghindari pertanyaan spesifik tentang daging itu sendiri. Ketika Pak Purnomo bertanya tentang profil rasa unik Kencana Linuwih berdasarkan informasi dari peternakan, Chef hanya melambaikan tangannya. "*Ne vous inquiétez pas*, Monsieur. Jangan khawatir. Serahkan pada intuisi sang Chef." Ada kilatan panik sesaat di matanya sebelum ia kembali memasang topeng ketenangan profesionalnya.
+
+Seluruh fokus, tentu saja, diarahkan pada persiapan mewah ini. Piring perak dipoles hingga berkilau membutakan, gelas kristal berdenting merdu saat disentuh, dan suhu ruangan diatur dengan presisi sepersepuluh derajat Celsius. Media sosial Pak Purnomo dibanjiri foto-foto persiapan, tagar #WagyuTermahal #KencanaLinuwih #Foodgasm memenuhi linimasa. Semua orang terpaku pada kemewahan, pada antisipasi gigitan pertama. Tak ada yang memperhatikan detail-detail kecil yang sumbang: kegugupan Chef Antoine yang sedikit berlebihan, atau fakta bahwa truk lapis baja tadi memiliki stiker "Angkutan Sayur Segar Jaya" yang ditutupi cat hitam seadanya. Perhatian semua orang telah dialihkan dengan sempurna.
+
+## Peluit, Kepinding, dan Konspirasi Dapur
+
+Sementara Pak Purnomo dan Chef Antoine sibuk dengan ritual pra-santap mereka, Joko "Peluit" Santoso berpatroli di sekitar properti dengan intensitas seorang agen rahasia yang baru saja menenggak tiga cangkir espresso pekat. Setiap bayangan dianggap potensi penyusup, setiap suara gemerisik daun adalah kode rahasia musuh. Peluit peraknya sesekali berbunyi nyaring – *priiit!* – memecah keheningan tegang, membuat Chef Antoine tersentak dan hampir menjatuhkan sebotol minyak zaitun extra virgin berusia 50 tahun.
+
+"Ada apa, Joko?" tanya Pak Purnomo jengkel.
+
+"Hanya pemeriksaan rutin, Pak! Ada gerakan mencurigakan di sektor bugenvil!" jawab Joko, matanya menyipit ke arah rumpun bunga yang tak berdosa. Ia kemudian terlihat menyemprotkan "Kepinding Mampus" secara royal ke arah pot anggrek di dekat jendela dapur. "Antisipasi, Pak. Serangga bisa membawa alat penyadap nano."
+
+Bu Ratmi, yang sedang mengelap konter marmer dengan gerakan lambat dan penuh perhitungan, hanya mendengus pelan. Matanya tak lepas dari Chef Antoine. Ia memperhatikan hal-hal kecil yang luput dari perhatian orang lain: cara Chef menggaruk lehernya saat ditanya detail tentang teknik *dry-aging* Kencana Linuwih, remah-remah sesuatu yang tampak seperti kerupuk udang di saku celana mahalnya, dan panggilan telepon singkat yang ia terima, di mana ia terdengar berbisik dalam logat Jawa medok yang kental, "Iyo, Mak, aman. Daginge wis siap."
+
+Kecurigaan Bu Ratmi bertemu dengan paranoia Joko di sudut dapur yang remang. "Saya curiga, Bu," bisik Joko, peluitnya berayun-ayun. "Ini pasti ada hubungannya dengan konspirasi manusia kadal dari pusat Bumi. Daging ini mungkin... alat komunikasi mereka!"
+
+Bu Ratmi menatapnya datar. "Lebih mungkin Chef itu yang kadal, Mas Joko. Tadi saya lihat dia googling 'cara masak steak biar empuk' di HP-nya."
+
+Narator kita, tentu saja, menganggap dialog ini sebagai selingan komedi yang tidak relevan. Fokus tetap pada objek agung di tengah ruangan: peti kriogenik yang berisi Kencana Linuwih. Di samping peti itu, tergeletak sebuah sertifikat keaslian yang dibingkai mewah. Kertasnya tebal seperti perkamen kuno, dicetak dengan tinta emas, menampilkan hologram rumit bergambar sapi sedang tersenyum (agak menyeramkan, sebenarnya) dan tanda tangan yang diklaim milik kepala peternak AMSAS sendiri. Sertifikat itu adalah simbol legitimasi, bukti tak terbantahkan dari status daging tersebut. Namun, jika dilihat lebih dekat – sangat dekat, dengan kaca pembesar jika perlu – ada kejanggalan kecil. Di sudut kanan bawah, tertulis dengan huruf sangat kecil: "Dicetak oleh Percetakan Kilat 'Maju Jaya', Pasar Senen". Dan logo sapi tersenyum itu, entah kenapa, sedikit miring ke kiri. Detail sepele, mudah diabaikan di tengah kemegahan sertifikat tersebut. Tapi seperti kaleng semprotan Joko, ia ada di sana, menunggu momennya.
+
+## Simfoni Aroma atau Alarm Kebakaran?
+
+Akhirnya, peti kriogenik terbuka dengan desisan dramatis, mengeluarkan kabut uap nitrogen cair yang menyelimuti dapur seperti adegan film fiksi ilmiah anggaran rendah. Di dalamnya, terbaringlah ia: potongan Kencana Linuwih. Marblingnya memang spektakuler, jaringan lemak putih halus berkelok-kelok di antara daging merah muda pucat, tampak seperti peta galaksi yang bisa dimakan. Chef Antoine mengangkatnya dengan hati-hati, seolah memegang bayi kerajaan.
+
+Proses memasak pun dimulai. Chef Antoine, kini tampak lebih berkeringat dari biasanya (mungkin karena panas panggangan, mungkin karena tekanan, mungkin karena ia sebenarnya tidak tahu apa yang ia lakukan), mulai membumbui daging dengan garam laut pilihan dan lada hitam yang baru digiling. Suara mendesis memenuhi udara saat daging menyentuh permukaan *cast iron skillet* yang panas membara. Aroma gurih yang kaya mulai menguar, membuat perut Pak Purnomo berkeroncong nyaring.
+
+Namun, di balik simfoni aroma daging panggang itu, tercium bau lain yang samar tapi persisten. Sesuatu yang tajam, kimiawi... mirip pembersih jendela, atau mungkin... semprotan anti-serangga? Pak Purnomo, terlalu terhipnotis oleh visual daging yang kecokelatan sempurna, tidak menyadarinya. Bu Ratmi mengernyitkan hidung, melirik curiga ke arah kaleng "Kepinding Mampus" di pinggang Joko. Joko sendiri sedang sibuk memeriksa ventilasi udara, yakin ada mikrofon tersembunyi di dalamnya.
+
+"Ini akan menjadi momen puncak dalam sejarah gastronomi pribadi saya!" seru Pak Purnomo, mondar-mandir di depan meja makan seperti calon ayah yang menunggu kelahiran anak pertamanya. Ia sudah membayangkan paragraf pujian yang akan ia tulis di blog kulinernya, sensasi lemak lumer yang akan ia deskripsikan dengan metafora puitis.
+
+Chef Antoine, dengan gerakan teatrikal, membalik daging, menyiramnya dengan mentega cair beraroma *thyme* dan bawang putih. Ia tampak seperti konduktor orkestra yang memimpin klimaks sebuah simfoni. Tapi tangannya sedikit gemetar, dan senyum profesionalnya tampak kaku. Di bawah tekanan ini, aksen Prancisnya mulai luntur, sesekali diselingi kata "Astaghfirullah" tanpa sadar.
+
+Di sudut, Bu Ratmi menyenggol Joko. "Mas, semprotanmu itu tadi kena area dekat panggangan nggak?"
+
+Joko menoleh, tampak bingung. "Ya sedikit, Bu. Antisipasi kalau ada lalat mata-mata."
+
+Bu Ratmi menghela napas panjang. "Ya Gusti..."
+
+Perhatian semua orang, termasuk narator yang terpesona ini, sepenuhnya tercurah pada daging yang hampir matang. Warna cokelat keemasannya sempurna, aroma harumnya memabukkan. Fokus pada kemewahan, pada penampakan luar, begitu kuat hingga mengaburkan tanda-tanda bahaya yang semakin jelas.
+
+## Momen Kebenaran (atau Sesuatu yang Menyerupainya)
+
+Dengan penuh seremoni, Chef Antoine mengangkat potongan Kencana Linuwih dari panggangan dan meletakkannya di atas talenan kayu jati berukir. Setelah diistirahatkan beberapa menit (sesuai petunjuk dari artikel 'Tips Masak Steak Anti Gagal' yang baru saja ia baca sembunyi-sembunyi), daging itu diiris dengan presisi (atau setidaknya usaha terbaik Chef Antoine). Setiap irisan memperlihatkan bagian tengah berwarna merah muda lembut yang kontras dengan kerak cokelat keemasan di luarnya.
+
+Potongan paling prima disajikan di atas piring perak berukir naga milik Pak Purnomo. Sebuah lampu sorot kecil diarahkan ke piring itu, membuatnya tampak seperti artefak suci yang baru ditemukan di kuil tersembunyi. Pak Purnomo duduk tegak, matanya berbinar. Ia mengambil garpu dan pisau emasnya – hadiah ulang tahun dari seorang syekh minyak yang berhutang budi padanya. Udara di ruangan terasa berat oleh antisipasi. Bu Ratmi berdiri di sudut, menyilangkan tangan, ekspresinya tak terbaca. Joko "Peluit" berdiri tegap di dekat pintu, kaleng "Kepinding Mampus" tergenggam erat, matanya awas mengamati setiap sudut.
+
+Pak Purnomo mengangkat pisaunya. Ia menarik napas dalam-dalam, siap merasakan surga duniawi yang dijanjikan oleh Kencana Linuwih. Ujung pisau emas itu menyentuh permukaan daging yang lembut...
+
+Dan saat itulah terjadi.
+
+Bukan ledakan rasa spektakuler yang diharapkan. Melainkan... desisan. Desisan aneh, seperti ban kempes, diikuti kepulan asap tipis berwarna... ungu lavender? Aroma gurih daging tiba-tiba tergantikan oleh bau kimia yang menyengat, sangat mirip dengan aroma semprotan "Kepinding Mampus".
+
+Secara bersamaan, Joko, yang matanya tiba-tiba melebar karena melihat sesuatu yang ia yakini sebagai 'partikel debu mata-mata' melayang di dekat piring Pak Purnomo, bereaksi sesuai nalurinya yang paling dasar. Ia mengangkat kaleng semprotannya dan – *PSSSSSHHH!* – menyemprotkan cairan anti-serangga itu langsung ke arah daging termahal di dunia.
+
+Reaksi yang terjadi selanjutnya bahkan lebih absurd. Daging Kencana Linuwih, yang beberapa detik lalu tampak begitu agung, mulai bergetar hebat. Warnanya berubah dari merah muda lembut menjadi hijau neon yang mengerikan. Permukaan marbling yang indah itu kini tampak seperti lumut yang tumbuh cepat. Asap ungu semakin tebal, memenuhi ruangan dengan bau campuran antara lavender, bahan kimia, dan sesuatu yang samar-samar seperti... daging sapi basi.
+
+Di tengah kekacauan itu, sertifikat keaslian yang dibingkai mewah di dinding tiba-tiba mengeluarkan suara melengking seperti alarm mobil murahan. Lampu hologram sapi tersenyumnya berkedip-kedip merah, dan tulisan "Percetakan Kilat 'Maju Jaya'" kini bersinar terang.
+
+## Kekacauan Pasca-Gigitan (atau Sebelum Gigitan)
+
+Ruangan itu meledak dalam kekacauan. Pak Purnomo melompat dari kursinya, wajahnya pucat pasi melihat mahakarya kulinernya berubah menjadi eksperimen sains yang gagal total. "APA YANG KAU LAKUKAN, JOKO?!" teriaknya, suaranya pecah.
+
+"Saya menetralisir ancaman, Pak! Ada partikel mata-mata!" balas Joko, masih menggenggam erat kaleng semprotannya, tampak bangga sekaligus bingung. Peluitnya terjatuh dan menggelinding di bawah meja.
+
+Chef Antoine Dubois, alias Agus Priyanto, melihat kehancuran di depannya dan tampaknya memutuskan bahwa ini adalah saat yang tepat untuk mengakhiri karir kulinernya. Dengan jeritan kecil yang sama sekali tidak beraksen Prancis, ia pingsan dramatis di lantai, untungnya mendarat di atas karpet tebal.
+
+Sementara itu, daging hijau neon di piring terus mengeluarkan asap ungu dan bau yang semakin tak tertahankan. Sertifikat di dinding masih melengking nyaring.
+
+Hanya Bu Ratmi yang tampak tenang di tengah pandemonium. Ia berjalan mendekati meja, mengamati daging hijau itu dengan ekspresi datar. "Sudah kuduga," gumamnya pelan. Ia lalu mengambil serbet kain, berjalan ke arah sertifikat yang berisik itu, dan menutup sensornya dengan serbet, menghentikan suara alarm yang memekakkan telinga. "Paling juga daging gelonggongan dikasih pewarna," tambahnya, lebih pada dirinya sendiri.
+
+Narator kita, yang tadinya siap menulis ode untuk Kencana Linuwih, kini sedikit tergagap. Bagaimana cara membingkai ini? Sebuah... insiden tak terduga yang menambah 'karakter' pada pengalaman bersantap? Sebuah 'dekonstruksi radikal' dari konsep wagyu? Ya, mungkin begitu. Sebuah malam yang penuh kejutan, sebuah *rollercoaster* sensorik yang menantang ekspektasi. Sungguh sebuah pengalaman kuliner yang tak terlupakan, walau mungkin bukan karena alasan yang diharapkan.
+
+## Epilog di Tengah Serpihan Mimpi Kuliner
+
+Beberapa jam kemudian, suasana di kediaman Pak Purnomo jauh dari kemeriahan yang dibayangkan. Dapur berantakan, bau kimia masih samar tercium di udara. Daging hijau neon itu telah diamankan (oleh Bu Ratmi, menggunakan penjepit arang dan kantong sampah ganda) sebagai 'barang bukti', meskipun tidak ada yang yakin bukti untuk kejahatan apa.
+
+Pak Purnomo duduk termenung di ruang makannya yang kini sunyi, menatap kosong ke arah piring perak yang ternoda bekas asap ungu. Obsesinya yang membara kini terasa seperti abu dingin. Mungkin ia akan beralih ke mengoleksi perangko langka. Atau lumut Antartika. Sesuatu yang tidak bisa disemprot oleh kepala keamanannya.
+
+Joko "Peluit" Santoso, setelah diberi teguran keras (yang sepertinya tidak terlalu ia pahami), kini sedang berpatroli di taman belakang, meniup peluitnya dengan interval acak, masih yakin bahwa ia telah menggagalkan plot jahat berskala global. Kaleng "Kepinding Mampus" miliknya kini hampir kosong.
+
+Chef Antoine Dubois, setelah siuman, ternyata bukanlah Chef Antoine Dubois. Ia adalah Agus Priyanto, seorang juru masak berbakat dari sebuah warung makan sederhana di pinggiran kota, yang melihat iklan lowongan Pak Purnomo sebagai kesempatan emas untuk 'naik kelas'. Ia berhasil menipu semua orang dengan aksen Prancis palsu yang dipelajari dari YouTube dan beberapa istilah kuliner yang dihafalnya. Daging yang ia masak? Bukan Kencana Linuwih asli (yang mungkin tidak pernah ada, atau hilang dalam perjalanan, atau dimakan oleh Ujang si sopir truk), melainkan potongan daging sapi biasa dari pasar lokal yang ia coba 'tingkatkan' penampilannya dengan beberapa teknik rahasia (dan mungkin sedikit ilegal). Ia kini sedang dalam perjalanan kembali ke kampung halamannya, hanya membawa serta sebuah sendok perak kecil yang berhasil ia selipkan di sakunya saat pingsan tadi.
+
+Bu Ratmi, seperti biasa, adalah orang terakhir yang membereskan kekacauan. Sambil menyapu serpihan harapan kuliner Pak Purnomo, ia menemukan sertifikat keaslian palsu itu tergeletak di lantai. Ia mengambilnya, melihat logo sapi miring dan tulisan percetakan pasar senen, lalu tersenyum tipis sebelum membuangnya ke tempat sampah.
+
+Narator kita? Masih mencoba mencari sudut pandang positif. Mungkin ini adalah pelajaran berharga tentang ekspektasi dan realitas? Atau mungkin, hanya sebuah cerita aneh tentang seorang pria kaya, seorang koki palsu, seorang petugas keamanan paranoid dengan semprotan serangga, dan seonggok daging yang nasibnya jauh lebih rumit dari yang terlihat. Sebuah pengingat bahwa hal termahal tidak selalu berarti yang terbaik, dan kadang-kadang, kegelisahan semesta bisa terpicu oleh hal paling sepele sekalipun. Seperti kaleng semprotan anti-kepinding. Sungguh, sebuah malam yang... berwarna.
+
+---
+**Illustration:** "An absurdly luxurious dining room in chaos. In the center, on a silver platter, sits a steak that has turned bright neon green and is emitting puffs of purple smoke. A wealthy man in a silk robe stares in horror. A security guard in a slightly-too-tight uniform proudly holds a giant can of bug spray labeled 'Kepinding Mampus'. A chef in a pristine white jacket has fainted dramatically on the floor. A cynical-looking housekeeper calmly sweeps up debris nearby. An elaborate, framed certificate on the wall shows a crooked smiling cow logo and is flashing red like an alarm. Style: cartoonish, surreal, humorous."

@@ -1,0 +1,99 @@
+# Kronik Absurditas Flora di Lorong Tujuh Belas Setengah
+
+Gang Sempit Nomor Tujuh Belas Setengah bukanlah tempat yang dirancang dengan ambisi arsitektural yang membara. Ia lebih mirip jeda tak terduga antara dua bangunan yang lupa berjabat tangan, sebuah keraguan urban yang diberi lapisan paving block tipis dan nomor rumah yang ditulis tangan dengan spidol permanen yang hampir pudar. Bagi sebagian besar kosmos, keberadaannya sama signifikannya dengan sebutir debu di sofa galaksi yang tak terpakai. Namun, bagi Pak Probo Sulinggih, pensiunan auditor pajak tingkat kecamatan divisi pengecekan nota warung makan, Gang Sempit Nomor Tujuh Belas Setengah adalah dunianya, kanvas presisinya, dan, baru-baru ini, sumber kekesalan botanikal yang monumental.
+
+Pak Probo memiliki rutinitas. Setiap pagi, tepat pukul 06:17 (waktu yang menurutnya paling optimal secara Feng Shui untuk pengukuran presisi), ia akan keluar dari pintu rumahnya yang lebarnya nyaris sama dengan bahunya sendiri, membawa meteran gulung bermerek "Akurat Sekali!", dan mengukur lebar gang di tiga titik strategis. Hasilnya dicatat dalam buku agenda bersampul kulit imitasi kerbau dengan judul "Observasi Dimensi Spasial Gang Sempit No. 17½ - Volume IX". Selama bertahun-tahun, lebarnya konsisten di angka 1,87 meter (di titik terlebar) dan 1,53 meter (di titik tersempit, dekat tempat sampah komunal yang selalu misterius isinya). Keajegan inilah yang memberi Pak Probo rasa damai, sebuah konstanta di alam semesta yang penuh variabel pajak tak terduga dan diskon minimarket yang membingungkan.
+
+Semua kedamaian itu buyar pada suatu Selasa pagi yang cerah namun mengkhawatirkan. Di titik pengukuran kedua (1,68 meter, biasanya), meteran Pak Probo membentur sesuatu yang jelas bukan dinding bata ekspos milik rumah Ibu Retno Wulandari, pemilik warung kelontong "Sumber Rejeki Tapi Harga Pas". Sesuatu itu berwarna hijau kecoklatan, bertekstur kasar, dan jelas-jelas *tumbuh* dari celah paving block yang selama ini hanya dihuni lumut pemalu dan kerikil apatis.
+
+"Mustahil," gumam Pak Probo, menyipitkan mata. "Secara struktural, ini anomali." Ia mengetuk benda itu dengan ujung meterannya. Keras. Solid. Hidup. Dalam semalam, sebuah tunas pohon telah muncul entah dari mana, tepat di tengah gang sempit kesayangannya.
+
+## Pertumbuhan yang Mencurigakan dan Keajaiban Linguistik
+
+Pohon itu, yang kemudian diidentifikasi oleh Ibu Retno (setelah berkonsultasi dengan aplikasi identifikasi tanaman di ponsel pintar cucunya yang sedang liburan) sebagai *Ficus carica* alias Pohon Ara, tumbuh dengan kecepatan yang mengkhawatirkan. Bukan kecepatan pertumbuhan normal yang sopan dan bertahap, melainkan pertumbuhan agresif ala film horor tanaman-menguasai-dunia dengan anggaran rendah. Dalam tiga hari, tingginya sudah mencapai pinggang Pak Probo. Dalam seminggu, ia sudah mulai mengembangkan cabang-cabang yang mengancam jendela lantai dua.
+
+"Ini tidak alami, Probo," kata Ibu Retno sambil menyapu teras warungnya, matanya melirik waspada ke arah pohon yang kini mulai menaungi sebagian etalase kacangnya. "Kemarin cuma setinggi botol kecap, sekarang sudah lebih tinggi dari tumpukan galon air mineral."
+
+"Tentu saja tidak alami!" balas Pak Probo, suaranya bergetar karena campuran kemarahan dan kepanikan terstruktur. "Ini mengganggu konstanta spasial! Pengukuran pagiku jadi tidak valid! Kemarin lebarnya menyusut jadi 1,42 meter di titik itu. Ini bencana geometris!"
+
+Gang Sempit Nomor Tujuh Belas Setengah, yang sebelumnya hanya cukup untuk dilewati satu orang dengan postur rata-rata (atau dua orang sangat kurus yang bersedia berjalan miring sambil menahan napas), kini menjadi tantangan logistik. Orang harus memilih: memepet dinding Pak Probo atau dinding Ibu Retno, dengan risiko menggesek cat atau etalase. Pengantar paket harus memutar jauh. Kucing-kucing lokal terlihat bingung, jalur patroli malam mereka terinterupsi oleh vegetasi yang tak terduga.
+
+Namun, keanehan tak berhenti di situ. Ketika pohon itu mulai berbuah – buah ara berukuran jumbo, lebih besar dari kepalan tangan Pak Probo, dengan warna ungu kemerahan yang menggoda – dimensi baru absurditas terbuka. Ibu Retno, dengan jiwa dagangnya yang tak pernah padam, mencoba menjual beberapa buah pertama di warungnya dengan label "Ara Segar Organik Lokal Gang 17½ (Edisi Terbatas)".
+
+Pembeli pertama adalah Pak Suryo, seorang pensiunan guru sejarah yang biasanya pendiam. Setelah melahap satu buah ara, ia tiba-tiba berdiri tegak, menatap kosong ke arah kaleng kerupuk, dan mulai mendeklamasikan Piagam Normandia tahun 1204 dalam bahasa Prancis Kuno dengan aksen yang, menurut seorang turis Prancis yang kebetulan lewat dan terperangah, "sangat otentik untuk petani gandum dari wilayah Calvados abad pertengahan". Efek ini berlangsung selama tiga jam sebelum Pak Suryo kembali normal, hanya menyisakan rasa bingung dan keinginan samar untuk makan keju Camembert.
+
+Kejadian serupa menimpa pembeli lain. Seorang mahasiswi yang membeli ara untuk camilan sore tiba-tiba menjadi sangat mahir merajut penutup teko teh bermotif bunga dandelion, meskipun ia tak pernah memegang jarum rajut seumur hidupnya. Seorang bapak-bapak penggemar dangdut koplo mendadak bisa memainkan komposisi harpsichord Bach yang rumit menggunakan sisir dan gelas kosong. Efeknya selalu acak, spesifik secara aneh, dan bersifat sementara.
+
+"Ini pasti semacam... kutukan gang," bisik Bu Menik, tetangga paling baru yang baru pindah dua minggu lalu dari kota lain dan mengklaim memiliki "kepekaan supranatural" (yang biasanya bertepatan dengan keinginannya meminjam gula). "Saya merasakan aura kuno di sekitar pohon ini. Mungkin ada hubungannya dengan penunggu gang yang marah karena paving block-nya diganggu."
+
+Teori Bu Menik, meski tanpa dasar faktual sedikit pun, menyebar lebih cepat dari pertumbuhan pohon ara itu sendiri. Gang Sempit Nomor Tujuh Belas Setengah mendadak menjadi pusat perhatian mistis lokal. Orang-orang mulai meletakkan sesajen kecil di pangkal pohon (kopi hitam pahit, bunga tujuh rupa, dan sekali waktu, sebuah voucher pulsa bekas). Rumor tentang kutukan ini menjadi topik hangat, mengalahkan gosip tentang perselingkuhan ketua RT sebelah atau kenaikan harga telur. Pak Probo, meskipun seorang penganut logika dan angka yang taat, mulai merasa goyah. Mungkinkah ada dimensi lain yang mengganggu presisi gangnya? Namun, ia lebih cenderung menyalahkan sesuatu yang lebih duniawi, meskipun ia belum tahu apa.
+
+## Eskalasi Birokrasi dan Alat Pembersih Jendela Misterius
+
+Pak Probo, didorong oleh gangguan pada rutinitasnya dan ketidakpercayaan fundamental pada hal-hal non-terukur seperti kutukan, memutuskan untuk menempuh jalur resmi. Ia mendatangi kantor Kelurahan Ketlingsut, sebuah bangunan berwarna krem pudar yang aromanya merupakan perpaduan unik antara kertas tua, debu, dan keputusasaan birokratis tingkat rendah.
+
+Di sana, ia bertemu dengan Pak Djarwo Klemak-Klemek, Kepala Seksi Urusan Gang Sempit dan Hal-Hal Tak Terduga Lainnya. Pak Djarwo adalah perwujudan birokrasi itu sendiri: berkacamata tebal, kemeja lengan panjang yang sedikit lusuh meskipun baru hari Senin, dan tumpukan formulir di mejanya yang tingginya menyaingi pohon ara di gang Pak Probo.
+
+"Pohon ara tumbuh liar di gang sempit?" Pak Djarwo mengulang keluhan Pak Probo dengan nada datar, seolah sedang membahas fluktuasi harga gabah kering giling. "Apakah sudah mengisi Formulir PIPA-ARPT/XIII-b, Pak? Permohonan Investigasi Pertumbuhan Flora Anomali di Ruang Publik Terbatas?"
+
+"Formulir apa?" tanya Pak Probo bingung.
+
+"PIPA-ARPT/XIII-b," jawab Pak Djarwo sabar, mengeluarkan selembar kertas berwarna kuning pucat dari tumpukan. "Harus diisi lengkap, Pak. Nama pohon (jika diketahui), perkiraan usia (dalam hari), diameter batang di pangkal (dalam milimeter), potensi gangguan terhadap lalu lintas pejalan kaki (skala 1-5), potensi gangguan terhadap Feng Shui gang (opsional tapi disarankan), dan pernyataan tidak memiliki konflik kepentingan dengan pohon tersebut. Ditandatangani di atas materai."
+
+Pak Probo menatap formulir itu dengan nanar. "Tapi... pohon ini tumbuh begitu saja! Saya hanya ingin pohon ini dipindahkan!"
+
+"Semua ada prosedurnya, Pak," kata Pak Djarwo sambil menyerahkan formulir. "Setelah formulir diterima dan diverifikasi (biasanya 3-5 hari kerja), kami akan membentuk tim survei lapangan (menunggu jadwal kosong, bisa 1-2 minggu). Tim akan membuat laporan (sekitar 1 minggu). Laporan akan dirapatkan di tingkat kelurahan (tergantung ketersediaan ruang rapat dan konsumsi). Jika disetujui, baru kami bisa mengeluarkan surat perintah... mungkin untuk studi kelayakan pemindahan."
+
+Pak Probo keluar dari kantor kelurahan dengan perasaan lebih pusing daripada saat ia masuk, menggenggam Formulir PIPA-ARPT/XIII-b seolah itu adalah peta menuju labirin Minotaur. Birokrasi, pikirnya getir, bahkan lebih absurd daripada pohon ara berbahasa Prancis Kuno.
+
+Sementara itu, di ujung lain gang, Mas Bambang "Si Kidal" Prakoso, seniman patung abstrak gagal yang karyanya lebih sering disalahartikan sebagai tempat jemuran darurat atau sarang burung mutan, tampak gelisah. Pohon ara itu, selain menghalangi satu-satunya sumber cahaya (remang) ke studionya (yang sebenarnya adalah gudang sempit di belakang rumah kontrakannya), juga membuatnya merasa... bersalah? Tidak, mungkin bukan bersalah. Lebih seperti... khawatir ketahuan?
+
+Mas Bambang memiliki sebuah rahasia, sebuah alat yang ia beli secara impulsif dari situs belanja online bernama "PeralatanAnehUntukKebutuhanYangTakPernahAndaPikirkan.net". Alat itu adalah pembersih jendela teleskopik ultra-panjang, mampu memanjang hingga 15 meter, dibelinya dengan niat membersihkan bagian atas patung "Ekspresi Jiwa Tertindas No. 7" miliknya yang menjulang tinggi dan terbuat dari rongsokan sepeda dan kaleng biskuit. Patung itu sendiri berdiri di halaman belakang rumahnya yang sempit, menjulang canggung di atas atap tetangga.
+
+Belakangan ini, Mas Bambang sering terlihat mengutak-atik alat pembersih jendela itu di malam hari, kadang-kadang mengarahkannya ke atas, ke arah puncak patungnya yang hampir tak terlihat dalam gelap. Tak ada yang terlalu memperhatikan; Mas Bambang memang terkenal aneh. Pak Probo, dalam narasinya yang mulai dipenuhi kecurigaan tak berdasar akibat frustrasi, kadang berpikir Mas Bambang mungkin sengaja menanam pohon itu sebagai bentuk "seni instalasi provokatif" atau semacamnya. Sebuah pemikiran yang sama sekali keliru, tentu saja, tetapi sangat menghibur bagi Pak Probo dalam kekesalannya.
+
+## Insiden Diplomatik Kecil dan Manuver Penggaris Meter
+
+Situasi di Gang Sempit Nomor Tujuh Belas Setengah mencapai titik kritis. Pohon ara itu kini begitu besar hingga hampir menyumbat gang sepenuhnya. Untuk melewatinya, orang harus melakukan manuver akrobatik yang melibatkan penarikan perut, pemiringan bahu, dan doa singkat agar tidak tersangkut. Pak Djarwo Klemak-Klemek akhirnya datang bersama Tim Survei Lapangan Kelurahan Ketlingsut, yang terdiri dari tiga orang yang lebih tertarik memperdebatkan jenis tanah liat di bawah paving block daripada mengukur pohon.
+
+"Ini jelas aluvial endapan kuarter," kata salah satu anggota tim sambil mengorek celah paving block dengan obeng.
+"Saya lebih cenderung ke arah lempung organik pengaruh sedimen sungai purba," bantah yang lain.
+"Apakah ini relevan dengan pohonnya?" tanya Pak Djarwo lelah.
+"Semua relevan dalam survei komprehensif, Pak!" jawab anggota tim ketiga dengan bangga. Mereka pergi tanpa solusi, hanya meninggalkan beberapa lubang kecil di paving block dan janji akan "kajian lanjutan".
+
+Klimaks terjadi ketika seorang atase kebudayaan dari kedutaan besar sebuah negara Eropa (yang kebetulan sedang mencari "pengalaman otentik pinggiran kota") tersesat dan ditawari buah ara oleh Ibu Retno yang pragmatis ("Diskon khusus untuk diplomat!"). Setelah memakannya, sang atase, seorang pria parlente bernama Jean-Pierre Dubois, tiba-tiba menelepon duta besarnya dan mulai menguliahi beliau dengan fasih tentang teknik pertanian gandum abad ke-12 di Normandia, diselingi kritik tajam terhadap kebijakan subsidi pertanian Uni Eropa saat ini, semuanya dalam bahasa Prancis Kuno yang kental. Insiden ini menyebabkan kebingungan diplomatik minor dan beberapa panggilan telepon panik antar kementerian.
+
+Pak Probo sudah di ambang batas kesabarannya. Prosedur birokrasi berjalan selambat pertumbuhan geologis benua. Rumor kutukan semakin liar (sekarang melibatkan klaim bahwa pohon itu adalah reinkarnasi petugas sensus yang tersesat di gang itu tahun 1973). Gang kesayangannya, simbol keteraturan hidupnya, telah berubah menjadi sirkus botanikal-linguistik-mistis. Obsesinya pada ketertiban, ditambah dengan ketidaksukaannya pada gaya hidup bohemian Mas Bambang, membuatnya semakin yakin bahwa seniman itulah biang keroknya, entah bagaimana caranya. Mungkin alat pembersih jendela itu digunakan untuk menyiramkan ramuan aneh?
+
+Malam itu, didorong oleh keputusasaan dan teori konspirasi pribadinya, Pak Probo memutuskan untuk bertindak. Berbekal meteran gulung "Akurat Sekali!" (yang ia anggap sebagai senjata logikanya) dan sebuah senter, ia menyelinap keluar. Tujuannya: "menginterogasi" pohon itu, atau setidaknya, mengukur diameternya sekali lagi dengan harapan menemukan anomali yang bisa ia laporkan (kali ini mungkin menggunakan Formulir Laporan Anomali Mendesak Tanpa Menunggu Tim Survei, jika formulir itu ada).
+
+Ia mendekati pohon raksasa itu, yang kini tampak menakutkan di bawah cahaya bulan sabit. Udara terasa berat dengan aroma manis buah ara dan ketegangan yang hanya bisa dirasakan oleh pensiunan auditor pajak yang rutinitasnya terganggu. Ia mengulurkan meterannya ke pangkal batang...
+
+Tiba-tiba, terdengar suara berisik dari ujung gang, dekat rumah Mas Bambang. Sesosok bayangan terlihat sedang berjuang dengan benda panjang... sangat panjang... yang diarahkan ke atas, ke arah patung rongsokan sepeda yang menjulang. Itu Mas Bambang, dan alat pembersih jendela teleskopik ultra-panjangnya!
+
+"Aha!" bisik Pak Probo penuh kemenangan (dalam hati, tentu saja, karena ia adalah narator cerita ini dan cenderung melebih-lebihkan momen dramatisnya sendiri). "Tertangkap basah!"
+
+Namun, saat ia hendak mengkonfrontasi Mas Bambang, sesuatu yang lain menarik perhatiannya. Di dekat pangkal pohon ara, di celah paving block yang sama tempat tunas itu pertama kali muncul, ada noda basah yang berkilauan samar di bawah cahaya senternya. Noda itu tampak berasal dari... atas?
+
+Pak Probo mendongak. Ia mengikuti jalur pandang hipotetis dari noda itu ke atas, melewati cabang-cabang pohon ara, lebih tinggi lagi... menuju puncak patung "Ekspresi Jiwa Tertindas No. 7" milik Mas Bambang. Dan di puncak patung itu, tersangkut di antara setang sepeda tua dan rangka kaleng biskuit, ada sebuah botol plastik kecil yang miring, meneteskan cairan bening secara perlahan... tepat ke bawah, ke arah pangkal pohon ara.
+
+Di saat yang sama, Mas Bambang, yang rupanya sedang mencoba mengambil botol itu dengan alat pembersih jendelanya yang kikuk, kehilangan keseimbangan. Alat itu terlepas dari genggamannya, meluncur turun dengan suara berdebam, dan menimpa tempat sampah komunal, menyebarkan isinya yang misterius (termasuk beberapa kulit buah ara dan selembar kertas bertuliskan "Resep Rahasia Serum Pertumbuhan Super PATEN!!! - Beli di PupukAjaibUntukTanamanRumahAndaYangSedangBosan.co.biz").
+
+Kebenaran, seperti sering terjadi dalam hidup, ternyata jauh lebih banal (namun tetap absurd) daripada kutukan kuno atau konspirasi artistik.
+
+## Resolusi Formalitas dan Kenormalan Baru yang Ganjil
+
+Pengakuan Mas Bambang datang dengan cepat, terbata-bata, dan penuh penyesalan. Ternyata, ia membeli serum pertumbuhan eksperimental super-konsentrat itu secara online dengan harapan bisa membuat bonsai kaktusnya tumbuh lebih "ekspresif". Karena tidak ada tempat aman di studio gudangnya yang sempit, ia menyimpannya di puncak patungnya, berpikir itu adalah tempat paling aman dan paling tidak terjangkau. Naas, saat mencoba memeriksanya beberapa minggu lalu menggunakan alat pembersih jendela teleskopiknya (karena ia takut ketinggian), ia secara tidak sengaja menyenggol botol itu hingga miring dan mulai menetes perlahan. Tetesan serum super itulah yang mengenai biji ara liar yang kebetulan tertidur di celah paving block, memicu pertumbuhan eksplosif dan, entah bagaimana, efek samping linguistik-kreatif yang aneh pada buahnya (sains memang penuh misteri, terutama jika melibatkan produk dari situs ".co.biz").
+
+Alat pembersih jendela teleskopik ultra-panjang, detail yang tampak sepele dan hanya diasosiasikan dengan keanehan Mas Bambang, ternyata adalah kunci dari seluruh misteri. Pak Probo, sang narator yang terobsesi pada pengukuran dan kecurigaan tak berdasar pada tetangganya, telah melewatkan petunjuk paling jelas karena biasnya sendiri. Rumor kutukan Bu Menik hanyalah asap tanpa api, pengalih perhatian yang efektif.
+
+Dengan terungkapnya penyebab sebenarnya, birokrasi akhirnya bisa bergerak – meskipun tetap dengan kecepatannya sendiri. Pak Djarwo Klemak-Klemek, setelah serangkaian rapat internal darurat dan penemuan formulir baru yang sangat spesifik ("Formulir Relokasi Flora Tak Terduga Akibat Tumpahan Serum Pertumbuhan Eksperimental di Zona Peruntukan Gang Sempit" atau FRFTATSPEDZPG/XVII-final-revisi2), akhirnya mengerahkan tim Dinas Pertamanan (dan Kebingungan Kota).
+
+Pohon ara itu, dengan susah payah dan melibatkan tiga derek kecil serta perdebatan sengit tentang sudut pengangkatan optimal, akhirnya dipindahkan ke sebuah sudut terlupakan di taman kota. Di sana, ia terus tumbuh subur, menghasilkan buah ara jumbo yang kadang-kadang menyebabkan pengunjung taman tiba-tiba fasih berdebat tentang filsafat Stoikisme dalam bahasa Latin Vulgar atau mampu meniru suara semua jenis burung air tawar secara akurat.
+
+Gang Sempit Nomor Tujuh Belas Setengah perlahan kembali ke keadaan yang mendekati normal. Paving block kini memiliki noda permanen berbentuk aneh di tengahnya, pengingat abadi akan insiden botanikal tersebut. Para penghuni, meskipun sedikit trauma, kini memiliki kemampuan tersembunyi yang aneh; Ibu Retno kadang tanpa sadar menata kaleng sardennya berdasarkan sistem klasifikasi perpustakaan Dewey, sementara Pak Suryo sesekali memesan kopi dengan aksen Normandia abad ke-12.
+
+Pak Probo Sulinggih kembali pada rutinitas paginya, mengukur lebar gang dengan meteran "Akurat Sekali!". Angkanya kembali stabil, meskipun ia kini melakukannya dengan sedikit paranoia, matanya selalu melirik waspada ke arah rumah Mas Bambang dan setiap benda panjang yang menyerupai alat pembersih jendela. Konstanta spasialnya telah pulih, tetapi kepastian absolutnya telah retak oleh absurditas yang bisa tumbuh dari celah paving block terkecil sekalipun. Ia mencatat pengukuran hari itu di Volume X buku agendanya, menambahkan catatan kaki kecil: "Lebar: 1,68m. Kondisi: Stabil, namun tetap waspada terhadap potensi anomali serum dan/atau bahasa Prancis Kuno." Hidup di Gang Sempit Nomor Tujuh Belas Setengah, ternyata, jauh lebih tidak terduga daripada yang bisa diukur oleh meteran mana pun.
+
+---
+**Illustration:** "An extremely narrow alleyway barely wide enough for one person. In the exact middle, a comically oversized fig tree is growing directly out of a crack in the paving stones, its giant purple figs brushing against the walls. A flustered, meticulous-looking old man in slightly-too-small clothes (Pak Probo) is trying to measure the remaining width of the alley with a tape measure, looking annoyed. Nearby, a quirky, bohemian-looking man (Mas Bambang) is sheepishly trying to hide an absurdly long, telescopic window-cleaning pole behind his back. In the background, a woman at a small shop stall (Ibu Retno) looks on with amusement. The overall style should be whimsical, slightly absurd, and detailed, reminiscent of quirky European comics."

@@ -1,0 +1,94 @@
+# Perburuan Histeris Penyegar Udara Oktan Tinggi
+
+Kliwon Sugondo adalah seorang pria dengan misi yang, di mata sebagian besar alam semesta yang rasional, mungkin tampak sedikit… spesifik secara berlebihan. Kliwon mendedikasikan hidupnya untuk mengoleksi benda-benda yang dianggapnya 'normal secara agresif'. Bukan antik, bukan unik, bukan berharga. Hanya normal. Sangat, sangat normal. Garpu yang bentuknya persis seperti garpu seharusnya. Kaus kaki abu-abu tanpa motif yang tingkat keabu-abuannya berada tepat di tengah spektrum. Buku telepon dari kota yang bahkan tidak pernah ia kunjungi. Koleksinya adalah sebuah monumen bagi mediokritas yang disengaja. Namun, ada satu duri dalam daging kenormalannya: rak buku di ruang tamunya sedikit miring ke kiri. Hanya sekitar 0,7 derajat, tapi bagi Kliwon, itu adalah sebuah penghinaan kosmik terhadap keteraturan. Solusi normal (memanggil tukang, mengganjal dengan kertas) terasa terlalu… biasa. Tidak, Kliwon membutuhkan solusi yang normal *secara agresif*. Dan itulah mengapa ia kini berada di ambang sebuah perjalanan darat epik: mencari "Pembasmi Ultima XYZ", sebuah semprotan serangga legendaris yang menurut rumor obskur di forum internet pecinta perabot rumah tangga statis, memiliki kemampuan unik untuk membuat benda mati merespon perintah vokal sederhana selama tepat 3,7 detik. Cukup lama, pikir Kliwon, untuk menyuruh rak buku sialan itu meluruskan dirinya sendiri.
+
+## Rekrutmen yang Tidak Disengaja dan Kendaraan yang Meragukan
+
+Setiap petualangan besar membutuhkan rekan seperjalanan, atau setidaknya seseorang untuk diajak mengeluh tentang kualitas camilan di pinggir jalan. Pilihan Kliwon jatuh pada Paimo, tetangganya yang memiliki antusiasme tak terbatas untuk dua hal: tidur siang dan makanan gratis. Kliwon memancing Paimo dengan janji yang kabur namun menggiurkan: sebuah perjalanan melintasi Pulau Jawa untuk mencicipi es dawet terenak yang pernah ada, sebagaimana diiklankan dalam brosur pariwisata mengkilap dari tahun 1978 yang Paimo gunakan sebagai tatakan gelas. Paimo, yang filosofi hidupnya berkisar pada "jika gratis dan bisa dimakan, mengapa tidak?", langsung setuju tanpa banyak bertanya tentang tujuan sebenarnya.
+
+Kendaraan mereka untuk ekspedisi ambisius ini adalah "Si Kencana Lunglai", sebuah mahakarya (atau bencana, tergantung sudut pandang) otomotif yang dirakit oleh almarhum kakek Kliwon. Konon, komponen utamanya berasal dari tiga mesin jahit Singer era kolonial, sebuah blender Phillips yang sudah pensiun, sasis gerobak sapi, dan sejumlah besar optimisme yang mungkin sedikit salah tempat. Si Kencana Lunglai memiliki kepribadiannya sendiri, yang sebagian besar termanifestasi dalam sistem kemudinya yang unik. Untuk berbelok ke kiri, pengemudi harus memutar lagu keroncong spesifik berjudul "Rindu di Bawah Pohon Asam Jawa" oleh Orkes Melayu Rembulan Senja. Untuk berbelok ke kanan, diperlukan dentuman energik lagu dangdut koplo "Janda Pirang Goyang Karawang" versi remix DJ Kondang dari Pantura. Jalan lurus? Hanya bisa dicapai dalam kondisi keheningan absolut, sebuah tantangan tersendiri ketika Paimo ada di kursi penumpang, karena Paimo memiliki kecenderungan untuk menyanyikan lagu-lagu iklan deterjen dari masa kecilnya dengan nada sumbang setiap kali suasana menjadi terlalu tenang.
+
+Peta mereka? Selembar tagihan listrik Perusahaan Listrik Negara yang sudah kedaluwarsa tiga tahun, yang di baliknya terdapat gambar kasar rute menuju dusun terpencil bernama Lembah Kesunyian Sengau. Menurut catatan kaki yang ditulis dengan pensil 2B yang hampir habis, di sanalah Toko Kelontong Pak Sobirin "Barokah Jaya Abadi Selamanya Amin" berada – benteng terakhir peradaban yang diketahui masih menyimpan stok "Pembasmi Ultima XYZ". Dengan perbekalan berupa lima bungkus keripik singkong rasa bawang, dua botol air mineral merek "Tirta Segar Bugar Walafiat", dan antusiasme Paimo yang mulai fokus pada rasa manis santan dan gula merah, perjalanan pun dimulai.
+
+## Ujian Pertama: Krisis Musik dan Pantomim Kebingungan
+
+Masalah pertama muncul bahkan sebelum mereka keluar dari batas kota. Paimo, dalam usahanya mencari posisi duduk yang lebih nyaman (yang melibatkan banyak gerakan menggeliat dan desahan), tanpa sengaja menyenggol tumpukan kaset di dashboard. Kaset keroncong "Rindu di Bawah Pohon Asam Jawa" meluncur keluar jendela dan mendarat dengan sukses di bawah roda truk pengangkut ayam yang melaju kencang. Si Kencana Lunglai, yang saat itu sedang membutuhkan belokan ke kiri untuk menghindari penjual balon karakter yang tiba-tiba menyeberang jalan sambil meniup terompet, langsung mogok total. Mesinnya berdehem sopan, lalu diam.
+
+"Astaga, Paimo!" seru Kliwon, lebih kesal daripada panik. "Itu satu-satunya kaset keroncong kita!"
+"Maaf, Kliwon," kata Paimo, tampak tulus menyesal. "Tapi lihat sisi baiknya, ayam-ayam di truk itu tadi sepertinya menikmati iramanya sebentar sebelum... yah, sebelum terlindas."
+
+Situasi ini memaksa mereka melakukan manuver darurat: mendorong Si Kencana Lunglai ke bahu jalan sambil menahan klakson dari pengendara lain yang tampaknya sangat terganggu oleh keberadaan mobil rakitan mesin jahit di jalan raya utama. Mereka membutuhkan kaset keroncong baru, dan segera. Pencarian online (menggunakan ponsel Kliwon yang sinyalnya timbul tenggelam seperti harapan Paimo akan es dawet dalam waktu dekat) mengarahkan mereka ke sebuah kota kecil bernama Klithikan Wagu, yang terkenal memiliki toko kaset antik langka.
+
+Toko kaset itu, 'Gema Masa Silam yang Agak Sumbang', terletak di antara toko reparasi jam kukuk bisu dan kedai yang menjual khusus minuman rasa debu. Lebih aneh lagi, seluruh penduduk Klithikan Wagu tampaknya telah mengambil sumpah bisu kolektif dan hanya berkomunikasi melalui pantomim yang rumit. Pemilik toko, seorang pria keriput bernama Pak Sunaryo Hening, menyambut mereka dengan anggukan kepala dan serangkaian gerakan tangan yang membingungkan.
+
+Kliwon mencoba menjelaskan kebutuhannya. "Pak, kami butuh kaset keroncong. Yang sedih, mendayu-dayu, tentang rindu di bawah pohon asam." Ia mencoba menirukan gerakan orang bermain biola sambil memasang ekspresi paling melankolis yang bisa ia kerahkan.
+Pak Sunaryo merespons dengan mengelus dagunya, menunjuk ke langit-langit toko yang penuh sarang laba-laba seukuran kepalan tangan, lalu menirukan gerakan ayam yang sedang bertelur dengan sangat dramatis.
+Paimo, setelah lima menit mengamati pertukaran bisu yang semakin absurd itu, berbisik kepada Kliwon, "Aku rasa dia bilang stoknya habis, Kliwon. Tapi dia punya rekaman langka suara hujan deras di atas atap seng pada bulan purnama tahun 1982. Atau mungkin dia menawarkan kita telur ayam kampung?"
+Kliwon memijat pelipisnya. "Kita butuh belok kiri, Paimo, bukan sarapan atau soundtrack cuaca buruk."
+Setelah negosiasi pantomim yang melelahkan (yang melibatkan Kliwon menirukan mobil belok kiri sambil bersenandung sumbang dan Pak Sunaryo merespons dengan menirukan orang memancing ikan lele), mereka akhirnya berhasil mendapatkan kaset yang dicari. Harganya? Tiga bungkus keripik singkong rasa bawang dan janji Kliwon untuk tidak pernah kembali ke Klithikan Wagu.
+
+## Perjumpaan dengan Alpukat Berjalan dan Kecap Manis Kosmik
+
+Dengan kaset keroncong baru terpasang, perjalanan dilanjutkan. Si Kencana Lunglai tampak lebih bersemangat, berbelok ke kiri dengan anggun mengikuti irama melankolis. Namun, kedamaian itu tidak bertahan lama. Di tengah hamparan sawah yang membosankan, mereka dihadang oleh pemandangan yang bahkan menurut standar perjalanan mereka yang sudah aneh, cukup menonjol: sekelompok sekitar dua puluh pengendara motor, semuanya mengenakan helm berbentuk alpukat matang dan jaket kulit berwarna hijau kusam. Mereka memarkir motor mereka membentuk formasi V yang mengintimidasi di tengah jalan.
+
+Pemimpin mereka, seorang pria kekar dengan helm alpukat yang dihiasi stiker "Mentega dari Alam", turun dari motornya dan berjalan menghampiri Si Kencana Lunglai dengan gaya yang ia yakini keren.
+"Berhenti!" serunya, suaranya sedikit teredam oleh helm alpukat. "Anda telah memasuki wilayah teritorial Klub Motor Persea Americana Purwokerto Selatan! Untuk lewat, Anda harus menjawab teka-teki kami!"
+Kliwon mengerutkan kening. "Persea... apa? Kami hanya ingin lewat. Kami sedang dalam misi penting mencari semprotan serangga."
+Pria berhelm alpukat tertawa. "Semprotan serangga? Tidak sepenting pengetahuan tentang buah kebanggaan kami! Jawab ini: Apa nama ilmiah untuk varietas alpukat 'Hass' dan mengapa teksturnya lebih lembut dibanding varietas 'Fuerte'?"
+Paimo mencondongkan tubuh ke depan. "Apakah ini ada hubungannya dengan es dawet?"
+Kliwon menghela napas. "Paimo, diam. Pak Alpukat, kami tidak tahu dan terus terang tidak peduli. Bisakah kami lewat saja?"
+"Tidak semudah itu!" seru pemimpin geng alpukat. "Atau... kalian bisa melawan saya dalam adu pantun spontan tentang manfaat lemak tak jenuh tunggal!"
+
+Situasi tampak buntu. Kliwon tidak bisa adu pantun, Paimo sibuk membayangkan es dawet alpukat, dan Si Kencana Lunglai hanya bisa jalan lurus dalam keheningan, yang sulit dicapai dengan sekelompok pengendara motor berhelm buah di depan mereka. Tiba-tiba, Kliwon mendapat ide. Ia menyalakan radio, mencari frekuensi yang tepat, dan memutar lagu dangdut koplo "Janda Pirang Goyang Karawang" dengan volume maksimal. Si Kencana Lunglai, merasakan panggilan untuk berbelok ke kanan, melaju zig-zag menghindari para pengendara motor alpukat yang terkejut oleh serangan sonik mendadak itu. Beberapa dari mereka mencoba mengejar, tetapi manuver belok kanan Si Kencana Lunglai yang erratik dan tidak terduga membuat mereka kewalahan. Mereka berhasil lolos, meninggalkan geng alpukat dalam kebingungan dan debu.
+
+Perjalanan terus berlanjut, meskipun kini diiringi paranoia ringan bahwa mereka mungkin dikejar oleh alpukat bermotor. Beberapa jam kemudian, di tengah antah berantah, Si Kencana Lunglai mulai batuk-batuk lagi. Kali ini bukan karena masalah musik, tapi karena kehabisan bahan bakar – campuran bensin, minyak jelantah daur ulang, dan sedikit perasan jeruk nipis (resep rahasia Kakek Kliwon). Mobil itu berhenti tepat di depan gerbang raksasa bertuliskan: "Pabrik Kecap Manis 'Legit Menggigit Sampai ke Hati' - Terbesar, Termanis, Terlegit Se-Asia Tenggara (Menurut Survey Internal Kami)". Bau manis yang pekat dan menyengat memenuhi udara.
+Paimo menghirup udara dalam-dalam. Matanya berbinar. "Kliwon! Kita berhasil! Ini pasti pabrik es dawet raksasa! Baunya seperti surga cair!"
+"Paimo, itu kecap manis," kata Kliwon datar. "Dan kita mogok."
+
+## Penemuan Palsu dan Sepatu yang Menghakimi
+
+Beruntung, seorang satpam pabrik kecap yang baik hati (dan mungkin sedikit kesepian) setuju untuk memberi mereka sedikit bahan bakar darurat (yang ternyata adalah campuran sisa fermentasi kedelai dan gula merah cair – Si Kencana Lunglai sepertinya tidak keberatan). Sebelum melanjutkan perjalanan, mereka memutuskan untuk bertanya arah pada satpam tersebut, menunjukkan peta tagihan listrik mereka.
+
+Satpam itu tertawa terbahak-bahak. "Lembah Kesunyian Sengau? Pakai peta ini? Wah, ini peta rute pengiriman kecap tahun kuda gigit besi, Mas! Jalan tol baru sudah memotong setengah rute ini. Kalian seharusnya belok kiri di persimpangan pohon beringin angker tiga puluh kilometer lalu."
+Kliwon merasa putus asa. Peta andalannya ternyata tidak berguna. Paimo, sementara itu, mencoba meyakinkan satpam untuk memberinya sampel kecap gratis.
+
+Saat Kliwon meratapi nasibnya, Paimo tiba-tiba berseru, "Kliwon, lihat ini!" Ia menunjuk ke brosur es dawet tahun 1978 miliknya yang sudah lecek. Di sudut kanan bawah, tercetak sangat kecil dan nyaris tak terlihat, ada peta sketsa wilayah sekitar, termasuk Lembah Kesunyian Sengau dan jalan tol baru yang disebutkan satpam. "Aku tahu brosur ini berguna!" kata Paimo bangga. Ternyata, petunjuk penting tersembunyi di depan mata mereka selama ini, tersamar sebagai iklan minuman dingin.
+
+Dengan peta baru yang (semoga) lebih akurat, mereka kembali melanjutkan perjalanan. Semangat Kliwon sedikit pulih. Mereka melewati desa-desa yang semakin aneh. Di satu desa, semua rumah dicat dengan pola polkadot ungu dan hijau. Di desa lain, penduduknya hanya berjalan mundur. Akhirnya, mereka tiba di sebuah kota kecil yang tampak normal, kecuali sebuah toko kelontong reyot dengan papan nama mencolok: "Toko Serba Ada 'Hampir Pasti Asli' - Jual Macam-Macam, Termasuk Mungkin yang Anda Cari".
+
+Merasa ini mungkin perhentian yang menjanjikan, Kliwon masuk. Toko itu penuh dengan barang-barang aneh: sisir untuk orang botak, kacamata hitam untuk ayam, dan deretan semprotan serangga dengan merek-merek ganjil seperti "Anti-Nyamuk Rasa Soto Babat" dan "Pengusir Kecoa Aroma Melati Kuburan". Di antara itu semua, ada satu kaleng yang menarik perhatian Kliwon: "Pembasmi Pseudo XYZ - Rasakan Bedanya!"
+
+Dengan hati berdebar, Kliwon bertanya pada penjaga toko yang tampak bosan. "Pak, apakah ini... apakah ini Pembasmi Ultima XYZ?"
+Penjaga toko menguap. "Oh, yang itu? Bukan. Itu yang versi gagal. Efeknya bukan bikin benda nurut, tapi bikin benda mati jadi sarkastik sama pemiliknya. Mau coba?"
+Penasaran, Kliwon membeli kaleng itu. Di luar toko, ia menyemprotkan sedikit ke sepatunya yang berdebu. Sepatunya bergetar sesaat, lalu terdengar suara datar dari arah bawah, "Yakin mau pakai kaus kaki belang-belang itu dengan kemeja kotak-kotak? Pilihan yang... berani."
+Kliwon terkejut, lalu kesal. "Sepatu sialan!"
+Paimo terkekeh. "Lumayan juga, Kliwon. Mungkin bisa kau semprot ke rak buku itu, biar dia bisa mengeluh sendiri soal kemiringannya."
+
+## Lembah Kesunyian Sengau dan Pencerahan Lalat
+
+Meskipun kecewa dengan penemuan palsu, mereka tidak menyerah. Dengan peta dari brosur es dawet, mereka akhirnya menemukan jalan menuju Lembah Kesunyian Sengau. Nama lembah itu ternyata sangat harfiah. Udara terasa berat dan hening, namun keheningan itu pecah oleh suara sengau kolektif penduduknya. Rupanya, lembah itu bersebelahan dengan pabrik biskuit gabin raksasa, dan debu gabin halus yang tertiup angin menyebabkan alergi kronis yang membuat semua orang berbicara dengan nada hidung tersumbat permanen. Komunikasi menjadi tantangan tersendiri.
+
+"Permisssiii... Kammi menccari Toko Kelontong Pak Ssssobirin?" tanya Kliwon, mencoba meniru nada bicara lokal agar lebih mudah dipahami.
+Seorang warga menunjuk dengan lesu ke arah sebuah bangunan kayu reyot di ujung jalan, sambil menjawab dengan sengau yang lebih parah, "Di sssanaaa... Hati-hatiii... Pak Ssobirin agak... eksentrikk."
+
+Toko Kelontong Pak Sobirin "Barokah Jaya Abadi Selamanya Amin" tampak persis seperti yang dibayangkan: tua, berdebu, dan penuh barang-barang yang entah bagaimana selamat dari arus waktu. Di belakang meja kasir duduk seorang pria tua dengan kumis melintang dan kacamata tebal, Pak Sobirin sendiri. Ia menatap Kliwon dan Paimo dengan curiga.
+"Kaliannn... petugas sssensusss hama dari dimennnsssi ketujuh, ya?" tanya Pak Sobirin, suaranya paling sengau di seluruh lembah. "Sudah kubilangggg... populasssi tungau debu di sini sstabil..."
+"Bukan, Pak," kata Kliwon sabar. "Kami mencari Pembasmi Ultima XYZ."
+Mata Pak Sobirin melebar. "Ohhh... barang langka ituuu... Kenapa tidak bilang dari tadiii?" Ia membungkuk dan mengambil sebuah kaleng dari bawah meja. Kemasannya kusam dan berbeda dari legenda. Labelnya bertuliskan: "Pembasmi Ultima XYZ - Edisi Terbatas Kolektor Kegagalan." Di bawahnya ada deskripsi: "Efek: Membuat serangga *terdekat* mengalami pencerahan filosofis singkat tentang makna keberadaan selama 5 detik, sebelum akhirnya pingsan karena kebingungan eksponensial." Dan di bagian paling bawah, dengan huruf sangat kecil: "P.S: Sama sekali tidak efektif untuk meluruskan rak buku. Mungkin coba beli paku dan palu?"
+
+Kliwon merasa seluruh perjalanannya sia-sia. Rak bukunya akan tetap miring. Obsesinya pada kenormalan agresif terasa konyol. Saat ia hendak mengungkapkan kekecewaannya, seekor lalat rumah besar berdengung masuk ke dalam toko, terbang berputar-putar dengan menjengkelkan di dekat wajah Paimo.
+Merasa iseng dan putus asa, Kliwon mengambil kaleng Pembasmi Ultima XYZ itu dan menyemprotkannya ke arah lalat.
+Semprotan itu mengeluarkan desisan lembut beraroma kapur barus dan melankolia. Lalat itu berhenti terbang seketika. Ia melayang di udara selama beberapa detik, kepalanya yang bersegi banyak tampak menoleh ke kiri dan ke kanan seolah merenung. Lalu, dengan suara bariton yang dalam dan penuh perasaan, lalat itu berkata, "Untuk apa semua ini? Dengungan ini? Sayap-sayap fana ini? Apakah tujuan hidup hanya untuk hinggap di sisa makanan dan menghindari pemukul lalat? Adakah makna yang lebih dalam di balik siklus metamorfosis menjijikkan ini?"
+Setelah jeda dramatis, lalat itu menghela napas panjang (sejauh lalat bisa menghela napas) dan jatuh pingsan ke lantai dengan bunyi 'pluk' yang lembut.
+Pak Sobirin mengangguk puas, senyum sengau tersungging di bibirnya. "Lihatttt? Bekerja sempurnaaa..."
+
+Kliwon terdiam, terpesona oleh drama filosofis singkat serangga tersebut. Ia membeli kaleng itu. Bukan untuk rak bukunya, tapi sebagai pengingat absurditas pencariannya. Paimo, sementara itu, berhasil menemukan penjual es dawet biasa di pinggir jalan keluar lembah. Rasanya lumayan, tapi jelas bukan yang terenak se-Pulau Jawa seperti janji brosur 1978.
+
+Dalam perjalanan pulang, sekitar lima puluh kilometer dari rumah, Si Kencana Lunglai mengeluarkan bunyi batuk terakhir yang menyedihkan dan mogok total. Kali ini, sepertinya permanen. Mereka terdampar di pinggir jalan sepi saat senja mulai turun.
+"Nah, sekarang bagaimana?" tanya Paimo, lebih lelah daripada lapar.
+Kliwon menatap kaleng Pembasmi Ultima XYZ di tangannya. Lalu ia menatap dashboard Si Kencana Lunglai yang terbuat dari campuran kayu lapis dan tutup panci. Iseng, ia menyemprotkannya sedikit.
+Dashboard itu bergetar halus. Keheningan menyelimuti interior mobil selama beberapa detik. Lalu, terdengar suara serak dari arah speaker radio yang sudah lama mati, "Sudah coba didorong?"
+Paimo menghela napas panjang. Kliwon tersenyum tipis. Mungkin solusi paling normal adalah yang paling agresif setelah semua petualangan ini. Perjalanan darat mereka yang absurd berakhir dengan prospek mendorong mobil rakitan mesin jahit di bawah cahaya bintang. Entah kenapa, Kliwon merasa itu cukup memuaskan.
+
+---
+**Illustration:** "A bizarre, homemade car made of sewing machine parts, a blender, and cart chassis (named 'Si Kencana Lunglai') stranded on a lonely Indonesian roadside at dusk. The car looks hilariously dilapidated. Inside, two men, Kliwon (looking thoughtful) and Paimo (looking exasperated), are sitting. Kliwon is holding an old, strangely labeled insect spray can ('Pembasmi Ultima XYZ'). Outside, the ghost of a large housefly wearing a tiny philosopher's robe floats near the car, looking contemplative. The overall mood is absurdly melancholic yet humorous."

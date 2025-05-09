@@ -1,0 +1,116 @@
+# Manifesto Bersayap dari Menara Pemancar
+
+Kelurahan Kembang Kertas adalah jenis tempat yang peta pun akan ragu untuk mencantumkannya, bukan karena tidak ada, tapi lebih karena keberadaannya terasa seperti sebuah catatan kaki yang ditulis dengan tinta kasat mata pada lembaran geografi yang lebih penting. Tempat ini terkenal karena dua hal: pertama, populasi capung jenis *Odonata Flamboyanus Maximum* yang jumlahnya melebihi akal sehat dan memiliki warna-warni yang membuat pelangi terlihat seperti sketsa pensil yang membosankan; kedua, cuacanya yang cenderung hiperbolis. Hujan di Kembang Kertas tidak sekadar turun, ia menderas dengan semangat seorang penagih utang yang terlambat tiga bulan. Mataharinya tidak hanya bersinar, ia memanggang dengan intensitas oven industri yang lupa dimatikan. Dan petirnya… ah, petir di Kembang Kertas adalah sebuah pertunjukan tersendiri, seringkali menyambar dengan akurasi yang membuat penembak jitu profesional merasa rendah diri.
+
+Pada suatu Selasa sore yang lembap dan berbau ozon basi, sebuah petir memutuskan untuk melakukan kunjungan mendadak ke salah satu bangunan paling tidak signifikan namun paling vokal di kelurahan itu: menara pemancar reyot milik stasiun radio AM "Suara Kembang Kertas FM" (nama yang ironis mengingat ia beroperasi di gelombang AM, sebuah detail yang selalu membuat pemiliknya, Sudarjo, sedikit defensif). Sudarjo, yang di udara dikenal dengan nama samaran flamboyan "Romi Romansa", sedang berada di tengah-tengah segmen program nasihat cintanya, "Bisikan Kalbu di Gelombang Rindu". Ia baru saja akan memberikan wejangan puitis tentang bagaimana mengatasi patah hati akibat ditinggal kekasih demi bergabung dengan sirkus keliling (sebuah masalah yang, anehnya, cukup sering muncul di Kembang Kertas), ketika petir itu datang.
+
+Sambaran itu bukan sekadar kilatan cahaya dan suara gemuruh. Itu adalah sebuah pernyataan. Langit terbelah seperti kain murahan, dan ledakan suaranya cukup keras untuk membuat gigi palsu di seluruh kelurahan bergemeletuk serempak. Listrik di studio padam selama sepersekian detik yang terasa seperti keabadian kecil, cukup lama untuk membuat piringan hitam lagu keroncong favorit Sudarjo melambat menjadi erangan mengerikan sebelum mati total. Ketika lampu darurat berkedip hidup, memandikan studio kecil itu dalam cahaya oranye yang sakit-sakitan, Sudarjo mendapati dirinya duduk tegak di kursinya, jantungnya berdebar seirama drum solo yang panik, dan telinganya berdenging.
+
+"Luar biasa," gumam Sudarjo pada mikrofon yang mati, lebih karena kebiasaan daripada maksud siaran. "Pasti sekring utama lagi. Atau mungkin generator hamster cadangan lupa diberi makan." Ini, tentu saja, adalah interpretasi yang sangat optimis, bahkan untuk Sudarjo yang cenderung melihat dunia melalui lensa filter teh melati kualitas rendah yang selalu diseduhnya terlalu lama.
+
+Narator cerita ini (yaitu saya, sosok yang serba tahu namun kadang tidak terlalu peduli dengan akurasi absolut, karena apa serunya hidup tanpa sedikit bumbu ketidakpastian?) merasa perlu menambahkan bahwa generator hamster cadangan itu sebenarnya tidak ada. Itu hanyalah metafora yang diciptakan Sudarjo untuk menggambarkan betapa rapuhnya infrastruktur stasiun radionya. Kenyataannya, sumber listrik cadangannya adalah baterai aki mobil bekas yang ia dapat dari kesepakatan barter yang melibatkan sekotak kue lapis legit dan janji tidak akan memutar lagu disko tahun 80-an selama seminggu penuh.
+
+Namun, bukan padamnya listrik yang menjadi inti masalah hari itu. Ketika Sudarjo berhasil menyalakan kembali peralatan utamanya beberapa menit kemudian, menggunakan kombinasi tendangan strategis pada panel sekring dan doa singkat kepada dewa-dewa kelistrikan, sesuatu yang jauh lebih aneh terjadi.
+
+## Suara-Suara dari Spektrum Lain
+
+Siaran kembali mengudara, tetapi ada yang berbeda. Di sela-sela suaranya sendiri yang mencoba melanjutkan nasihat cinta dengan nada sedikit gemetar, Sudarjo mendengar sesuatu yang lain. Suara-suara tipis, berdesis, seperti ribuan bisikan serempak yang dijalin menjadi permadani audio yang membingungkan. Awalnya, ia mengira itu hanyalah gangguan atmosferik pasca-petir, atau mungkin efek samping dari teh melatinya yang mungkin sudah melewati tanggal kedaluwarsa spiritualnya.
+
+"Dan ingatlah, para pendengar setia," Sudarjo mencoba melanjutkan, suaranya sedikit lebih keras untuk menutupi gangguan itu, "bahwa cinta sejati itu seperti… seperti menemukan kaus kaki yang serasi setelah dicuci. Jarang terjadi, tapi sangat memuaskan."
+
+*"...serbuk sari tahun ini agak mengecewakan, bukan begitu, Ziiii?"* desis suara tipis dari speaker.
+*"...sayap kiriku terasa sedikit kaku setelah manuver pagi tadi…" * bisik suara lain.
+*"...apakah ada yang melihat bunga teratai ungu di dekat kolam Pak RT? Kelopaknya terlihat sangat menggoda untuk dijadikan tempat merenung…" * cicit suara ketiga.
+
+Sudarjo membeku. Ia menepuk-nepuk telinganya. Ia memeriksa kabel mikrofon. Ia bahkan mengendus cangkir tehnya, curiga seseorang telah memasukkan jamur halusinogen ke dalamnya sebagai lelucon yang sangat tidak lucu. Tapi suara-suara itu tetap ada, mengalir dari speakernya seperti sungai kecil komentar-komentar aneh yang tak henti-hentinya.
+
+"...apakah itu… capung?" gumam Sudarjo pada dirinya sendiri, sebuah gagasan yang begitu absurd sehingga otaknya hampir menolak untuk memprosesnya.
+
+Narator (saya lagi) ingin mengklarifikasi: Ya, itu memang capung. Entah bagaimana, sambaran petir kosmik itu, yang mungkin memiliki selera humor yang sangat kering atau hanya sedang iseng, telah mengenai menara pemancar Sudarjo dengan cara yang sangat spesifik. Energi petir itu, berinteraksi dengan modifikasi aneh yang pernah dilakukan Sudarjo pada antenanya beberapa tahun lalu (sesuatu yang melibatkan koleksi tutup botol soda edisi terbatasnya, yang ia klaim bisa "memurnikan gelombang radio" – sebuah teori yang ditertawakan oleh semua orang kecuali Sudarjo sendiri), tampaknya telah membuka saluran komunikasi dua arah antara frekuensi AM stasiun radio dan… yah, kesadaran kolektif capung *Odonata Flamboyanus Maximum* di Kelurahan Kembang Kertas.
+
+Dan capung-capung itu, setelah berabad-abad mengamati dunia dalam keheningan bersayap mereka, ternyata memiliki banyak hal untuk dikatakan. Sebagian besar berupa keluhan tentang kualitas nektar, kritik terhadap teknik terbang capung lain, dan perdebatan filosofis tentang makna keberadaan dari sudut pandang serangga yang siklus hidupnya melibatkan metamorfosis dari monster air menjadi permata terbang.
+
+Sudarjo, alias Romi Romansa, sang pemberi nasihat cinta, kini secara tidak sengaja telah menjadi moderator dialog antarspesies yang paling tidak terduga dalam sejarah Kelurahan Kembang Kertas. Dan acaranya, "Bisikan Kalbu di Gelombang Rindu", baru saja mendapatkan dimensi makna yang sama sekali baru dan jauh lebih literal.
+
+## Profesor, Birokrasi, dan Entomologi Auditif
+
+Berita tentang "radio capung" menyebar di Kelurahan Kembang Kertas lebih cepat daripada gosip tentang perselingkuhan ketua arisan. Awalnya dianggap sebagai lelucon rumit atau gangguan teknis massal. Namun, ketika semakin banyak warga menyetel radio mereka ke frekuensi Suara Kembang Kertas FM (yang AM itu) dan mendengar sendiri aliran kesadaran capung yang berkelanjutan – mulai dari tips menghindari jaring laba-laba hingga analisis mendalam tentang pola angin muson – skeptisisme perlahan berubah menjadi kebingungan kolektif.
+
+Di sinilah Profesor Agapetus Kumbara memasuki cerita. Profesor Kumbara adalah entomolog residen kelurahan, seorang pria dengan rambut yang tampak seperti baru saja berdebat sengit dengan sisir dan kalah telak. Ia menghabiskan sebagian besar hidupnya mempelajari serangga, terutama capung flamboyan Kembang Kertas, dengan keyakinan teguh bahwa mereka memegang kunci untuk memahami… yah, hampir segalanya. Teorinya seringkali dianggap sebagai produk sampingan dari terlalu banyak menghirup asap dari pembakar nyamuk eksperimentalnya. Namun, ketika mendengar tentang radio capung, mata Profesor Kumbara berbinar dengan cahaya fanatik yang biasanya hanya terlihat pada penemu yang baru saja berhasil membuat pemanggang roti yang bisa memprediksi masa depan.
+
+"Ini dia! Sudah kubilang!" seru Profesor Kumbara kepada siapa saja yang mau mendengarkan (biasanya hanya kucing liar di gang belakang rumahnya). "Capung bukan sekadar serangga! Mereka adalah filsuf bersayap! Penyimpan kebijaksanaan kuno! Dan sekarang, berkat anomali elektromagnetik yang indah ini, kita akhirnya bisa mendengar apa yang mereka pikirkan!"
+
+Profesor Kumbara segera berkemah di depan stasiun radio Sudarjo, membawa peralatan rekamannya yang tampak seperti gabungan antara fonograf antik dan perangkap tikus raksasa. Ia mulai mencoba "mewawancarai" capung-capung itu melalui sistem interkom darurat stasiun (satu-satunya cara berkomunikasi dengan Sudarjo tanpa harus masuk ke studio yang kini penuh dengan desisan halus).
+
+"Permisi, Tuan Capung nomor registrasi 7-Alfa-Zulu?" teriak Profesor Kumbara ke interkom, menyebabkan Sudarjo tersedak teh melatinya. "Bisakah Anda menguraikan pandangan Anda tentang dualitas eksistensi antara fase larva akuatik dan fase dewasa terestrial-aeral?"
+
+Dari speaker, terdengar jawaban yang berdesis: *"...aku lebih khawatir tentang lalat hijau yang mencuri tempat berjemur favoritku di daun talas itu…"*
+
+Sementara Profesor Kumbara tenggelam dalam ekstase ilmiahnya, elemen lain dari masyarakat Kembang Kertas bereaksi dengan cara yang lebih… terstruktur. Ibu Retno Wigati, Kepala Kelurahan yang efisiensinya hanya dilampaui oleh kecintaannya pada formulir tiga rangkap, melihat fenomena ini bukan sebagai keajaiban alam atau terobosan komunikasi antarspesies, melainkan sebagai potensi krisis administratif.
+
+"Capung berbicara? Di frekuensi radio publik? Tanpa izin siaran? Tanpa mengisi formulir aplikasi? Ini tidak bisa dibiarkan!" deklarasi Ibu Retno dalam rapat darurat yang segera diadakannya. Ruang rapat kelurahan yang biasanya sepi kini penuh sesak dengan staf kelurahan yang tampak sama bingungnya, beberapa di antaranya diam-diam memegang radio transistor kecil di telinga mereka.
+
+"Kita perlu membentuk tim!" lanjut Ibu Retno, matanya berkilat dengan semangat birokrasi. "Tim Investigasi Fenomena Auditif Serangga Tak Terduga! Disingkat TIFASAT!"
+
+Maka, TIFASAT pun dibentuk, lengkap dengan ketua, wakil ketua, sekretaris I, sekretaris II (karena satu tidak pernah cukup), bendahara, dan beberapa anggota bidang studi kelayakan, bidang analisis dampak lingkungan sonik, dan bidang penyusunan formulir aduan capung. Rapat pertama TIFASAT berlangsung selama empat jam dan menghasilkan satu keputusan penting: mereka membutuhkan lebih banyak rapat untuk menentukan agenda rapat selanjutnya. Fokus utama mereka, tentu saja, adalah merancang formulir standar untuk mendokumentasikan setiap "siaran" capung, lengkap dengan kolom untuk spesies capung (jika diketahui), perkiraan lokasi geografis capung saat "bersiaran", topik pembicaraan, dan tingkat urgensi (mulai dari "Informasi Umum" hingga "Potensi Ancaman Keamanan Publik Akibat Nasihat Berkebun yang Meragukan").
+
+Sudarjo, sementara itu, terjebak di tengah-tengah. Stasiun radionya yang dulu sepi kini menjadi pusat perhatian. Teleponnya berdering tanpa henti. Beberapa orang menelepon untuk mengeluh tentang capung yang membocorkan rahasia pribadi mereka ("Capung sialan itu bilang ke seluruh kelurahan kalau aku pakai wig!"), sementara yang lain menelepon untuk meminta nasihat dari capung tentang nomor lotre atau cara terbaik memasak rendang. Popularitas "Romi Romansa" meroket, tetapi bukan karena nasihat cintanya. Ia kini lebih dikenal sebagai "Pawang Capung Udara" atau "Juru Bicara Odonata". Hidupnya menjadi absurd. Ia bahkan mulai memahami beberapa keluhan capung tentang sulitnya menangkap mangsa saat angin bertiup dari arah barat daya.
+
+## Kegilaan Mengudara dan Salep Ajaib
+
+Kelurahan Kembang Kertas memasuki era baru yang aneh. Percakapan sehari-hari kini sering diselingi dengan kutipan dari "siaran capung". Pasar saham lokal (yang sebenarnya hanya terdiri dari tiga orang yang bertukar saham perusahaan kerupuk udang keluarga) mengalami fluktuasi liar berdasarkan prediksi arah angin yang diberikan oleh seekor capung bernama Zgronk (nama yang didengar Profesor Kumbara dan segera dicatat dengan saksama). Beberapa warga mulai mengikuti resep masakan yang disiarkan capung, menghasilkan hidangan-hidangan aneh seperti "Tumis Kelopak Sepatu dengan Saus Embun Pagi" atau "Sup Akar Bakung Rebus Tujuh Purnama". Hasilnya bervariasi, dari "agak aneh tapi bisa dimakan" hingga "menyebabkan halusinasi ringan tentang bebek berbicara bahasa Prancis".
+
+Di tengah kekacauan yang membingungkan ini, Profesor Kumbara terus melakukan penelitiannya. Ia menghabiskan berjam-jam duduk di dekat menara pemancar, mencatat setiap desisan dan cicitan, mencoba memetakan struktur sosial dan hierarki intelektual komunitas capung Kembang Kertas. Ia bahkan mulai mengembangkan "kamus Capung-Indonesia" awal, meskipun sebagian besar isinya masih berupa tebakan liar dan interpretasi yang sangat subyektif.
+
+"Perhatikan ini, Sudarjo!" seru Profesor Kumbara suatu pagi melalui interkom, wajahnya berseri-seri. "Saya yakin saya telah mengidentifikasi pola vokal yang menunjukkan diskusi tentang filsafat pra-Sokratik! Atau mungkin mereka hanya membicarakan lalat buah. Detailnya masih sedikit kabur."
+
+Sudarjo hanya bisa menghela napas. Studionya kini berbau campuran aneh antara teh melati basi, ozon sisa petir, dan aroma samar dari salep anti-gatal eksperimental Profesor Kumbara. Profesor itu, dalam antusiasmenya, seringkali mengoleskan salep berwarna hijau lumut itu ke lengannya sambil berjaga di luar, dan aromanya yang aneh – campuran antara lumut basah, tanah kuburan, dan sesuatu yang samar-samar metalik seperti debu bintang – meresap ke dalam studio.
+
+Narator (halo lagi!) merasa ini saat yang tepat untuk mengingatkan pembaca tentang salep tersebut. Profesor Kumbara mengklaim salep itu dibuat dari ekstrak lumut langka yang hanya tumbuh di sisi utara batu nisan tua dan sedikit debu meteorit yang ia kumpulkan setelah hujan meteor beberapa tahun lalu (klaim yang belum diverifikasi secara independen, karena tidak ada yang cukup berani untuk bertanya terlalu detail). Salep itu sangat efektif untuk mengusir nyamuk, mengurangi gatal akibat gigitan serangga, dan, menurut Profesor, sesekali memberikan mimpi yang sangat jelas tentang algoritma kompleks. Ia selalu membawanya dalam sebuah wadah timah kecil yang penyok. Detail ini mungkin tampak tidak penting, seperti banyak hal dalam hidup, tapi kadang-kadang hal-hal paling tidak pentinglah yang diam-diam memegang kunci untuk membuka pintu paling aneh.
+
+Beberapa minggu sebelum insiden petir, Profesor Kumbara, dalam upayanya mengusir gerombolan kecoa yang tampaknya tertarik pada medan elektromagnetik residual di sekitar dasar menara pemancar (atau mungkin hanya sisa remah biskuit Sudarjo), secara tidak sengaja menumpahkan sebagian salep hijaunya di dekat salah satu kaki penyangga antena. Ia membersihkannya seadanya, bergumam tentang kecerobohannya, dan segera melupakan kejadian itu. Sama seperti Sudarjo yang lupa (atau memilih untuk lupa) bahwa ia pernah "memperkuat" sambungan antena tertentu dengan beberapa tutup botol soda edisi "Kilau Galaksi" miliknya, karena ia yakin logam misterius pada tutup botol itu memiliki sifat resonansi yang unggul.
+
+Kedua detail ini – salep tumpah dan tutup botol modifikasi – tersembunyi di depan mata, dianggap sebagai keanehan karakter belaka. Tidak ada yang menghubungkannya dengan fenomena capung berbicara. Ibu Retno dan TIFASAT terlalu sibuk merancang sub-formulir untuk kategori "Keluhan Capung Tentang Polusi Suara dari Mesin Pemotong Rumput". Warga terlalu sibuk mencoba resep capung atau bertaruh berdasarkan prediksi angin mereka. Dan Sudarjo? Ia terlalu sibuk mencoba menjaga kewarasannya di tengah simfoni desisan serangga yang kini menjadi soundtrack hidupnya.
+
+## Frekuensi Tutup Botol dan Resolusi Berminyak
+
+Misteri penyebab fenomena ini terus membayangi Kelurahan Kembang Kertas. Teori-teori bermunculan: intervensi alien, efek samping pupuk organik baru, atau bahkan kutukan dari dukun lokal yang marah karena lagunya tidak pernah diputar di radio Sudarjo. TIFASAT mengadakan lebih banyak rapat, menghasilkan diagram alir yang sangat kompleks yang menghubungkan petir, frekuensi radio, pola migrasi capung, dan fase bulan, tetapi tidak memberikan jawaban konkret.
+
+Terobosan datang dari arah yang tidak terduga, seperti kebanyakan hal di Kembang Kertas. Suatu sore, saat Profesor Kumbara sedang mencoba mengajari seekor capung konsep relativitas khusus melalui interkom (dengan hasil yang bisa ditebak), ia kehabisan salep anti-gatalnya. Merasa frustrasi karena digigit nyamuk sebesar jempol kaki, ia mulai menggeledah tasnya mencari sisa-sisa salep. Dalam prosesnya, ia tanpa sengaja menyenggol salah satu kaki penyangga menara – tepat di tempat ia pernah menumpahkan salepnya.
+
+Tiba-tiba, siaran capung di radio Sudarjo menjadi kacau. Suara-suara itu menjadi lebih keras, lebih tidak teratur, dan beberapa capung terdengar seperti sedang berteriak dalam bahasa yang bahkan Profesor Kumbara tidak bisa coba terjemahkan.
+
+"Apa yang terjadi?" tanya Sudarjo panik melalui interkom.
+
+"Saya… saya tidak sengaja menyentuh menara!" jawab Profesor Kumbara, sama bingungnya. Ia melihat ke bawah, ke noda hijau samar yang masih tersisa di logam penyangga. Lalu ia melihat ke atas, ke arah antena di puncak menara, di mana beberapa tutup botol soda berkilauan di bawah sinar matahari sore. Sebuah ide gila, bahkan menurut standarnya, mulai terbentuk di benaknya.
+
+"Sudarjo!" seru Profesor Kumbara. "Tutup botolmu! Yang kau pasang di antena! Terbuat dari apa itu?"
+
+Sudarjo, yang sedang mencoba menenangkan pendengar (dan capung) di udara, butuh beberapa saat untuk memproses pertanyaan itu. "Tutup botol? Oh, yang edisi 'Kilau Galaksi'? Entahlah, Profesor. Katanya sih 'Logam Era Antariksa'. Mungkin semacam paduan timah dan harapan palsu?"
+
+Profesor Kumbara menepuk dahinya. "Logam Era Antariksa! Dan salepku! Ada debu meteorit di dalamnya! Petir itu… energinya… tutup botolmu memfokuskannya… dan salepku yang tumpah di sini bertindak sebagai… sebagai katalis resonansi bio-elektromagnetik!"
+
+Penjelasan itu terdengar sangat ilmiah sekaligus sama sekali tidak masuk akal, kombinasi sempurna untuk Kelurahan Kembang Kertas. Tapi entah bagaimana, itu terasa benar. Sambaran petir, yang energinya difokuskan oleh logam aneh pada tutup botol koleksi Sudarjo, telah berinteraksi dengan residu salep Profesor Kumbara (yang mengandung elemen luar angkasa) di dasar menara, menciptakan semacam "jembatan frekuensi" yang memungkinkan gelombang radio AM beresonansi dengan sistem saraf primitif namun anehnya reseptif dari capung *Odonata Flamboyanus Maximum*.
+
+"Jadi… bagaimana kita menghentikannya?" tanya Sudarjo, lelah dengan semua desisan dan keluhan tentang serbuk sari.
+
+Profesor Kumbara berpikir sejenak, jarinya mengetuk-ngetuk wadah salepnya yang kini kosong. "Kita tidak bisa membatalkan petir. Kita tidak bisa begitu saja memanjat dan melepas tutup botolmu tanpa menyebabkan lebih banyak masalah. Tapi mungkin… mungkin kita bisa mengubah frekuensinya?"
+
+Idenya sederhana namun aneh: jika residu salep di dasar menara adalah bagian dari sirkuit aneh ini, mungkin menambahkan lebih banyak salep – atau salep dengan formula sedikit berbeda – bisa mengubah resonansinya?
+
+Dengan semangat coba-coba ilmiah (atau keputusasaan belaka), Profesor Kumbara mengeluarkan botol kecil berisi varian terbaru salepnya – kali ini dengan tambahan ekstrak kunyit dan sedikit glitter (untuk "efek plasebo visual", katanya). Dengan izin Sudarjo yang diberikan dengan enggan, Profesor mengoleskan salep baru itu dengan hati-hati di sekitar area tumpahan lama di kaki menara.
+
+Hasilnya tidak langsung terlihat. Selama beberapa menit, siaran capung terus berlanjut seperti biasa, mungkin dengan sedikit nada kebingungan tambahan. Lalu, perlahan, sesuatu berubah. Desisan dan cicitan itu tidak hilang, tetapi mulai terdengar… berbeda. Kurang seperti keluhan dan lebih seperti… senandung?
+
+Ya, senandung. Capung-capung itu tidak lagi berbicara tentang bunga lili air atau filsafat terbang. Mereka sekarang bersenandung secara kolektif. Nada-nadanya aneh, tidak harmonis, kadang-kadang terdengar seperti sekumpulan lebah yang mencoba menyanyikan lagu mars pemakaman, tetapi itu jelas bukan lagi bahasa. Itu adalah musik. Atau setidaknya, sesuatu yang menyerupai musik jika didengarkan melalui radio AM yang buruk di tengah badai geomagnetik.
+
+Sudarjo mendengarkan dari studionya, tercengang. Profesor Kumbara berdiri di luar, telinganya menempel ke dinding stasiun, ekspresinya campuran antara lega dan sedikit kecewa. Ibu Retno dan TIFASAT? Mereka sekarang menghadapi dilema birokrasi baru: formulir apa yang harus digunakan untuk mendokumentasikan senandung serangga kolektif?
+
+Fenomena capung berbicara di Kelurahan Kembang Kertas tidak benar-benar berakhir. Ia hanya bermutasi menjadi sesuatu yang sama anehnya, tapi mungkin sedikit lebih mudah diabaikan. Sudarjo, alias Romi Romansa, kembali membawakan acara nasihat cintanya, kini dengan latar belakang senandung capung yang konstan. Anehnya, beberapa pendengar menganggapnya menenangkan. Stasiun radionya selamat dari kebangkrutan, meskipun reputasinya kini selamanya terikat pada serangga bersayap empat.
+
+Profesor Kumbara terus mempelajari capung, kini mencoba menguraikan makna di balik senandung mereka. Ia yakin mereka sedang menyanyikan lagu-lagu tentang sejarah alam semesta, atau mungkin hanya daftar belanjaan kosmik.
+
+Dan narator ini? Yah, saya masih di sini, mengamati semuanya. Apakah cerita ini sepenuhnya akurat? Apakah salep itu benar-benar mengandung debu meteorit? Apakah tutup botol itu benar-benar kuncinya? Siapa yang tahu? Mungkin saja seluruh kejadian ini hanyalah produk dari imajinasi kolektif sebuah kelurahan yang terlalu banyak menghirup uap dari selokan yang tersumbat dan teh melati berkualitas meragukan. Tapi bukankah itu yang membuat hidup (dan cerita) menarik? Kebenaran seringkali tersembunyi di depan mata, terbungkus lapisan absurditas, menunggu seseorang tersandung di atasnya sambil mencari salep anti-gatal. Atau mungkin saya hanya salah satu capung itu, yang bosan bersenandung dan memutuskan untuk mencoba menulis. Zzzzz.
+
+---
+**Illustration:** "In a cramped, dimly lit radio studio, a middle-aged DJ named Sudarjo (Romi Romansa) sits frozen at his console, microphone in hand, eyes wide with disbelief. Tiny, iridescent dragonflies are fluttering all around him, some perched on the equipment. Outside the studio window, an eccentric scientist, Professor Agapetus Kumbara, with wild hair, excitedly tries to interview a single large dragonfly perched near the window using a comically oversized vintage microphone. In the background, visible through another window or doorway, a stern-looking bureaucrat woman, Ibu Retno Wigati, holds a massive stack of official forms, looking utterly perplexed by the chaos. The overall atmosphere is one of bizarre, humorous confusion. Style: Whimsical, slightly cartoonish, reminiscent of Terry Gilliam's animations but grounded."

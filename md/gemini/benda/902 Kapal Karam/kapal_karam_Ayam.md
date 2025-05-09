@@ -1,0 +1,68 @@
+# Kegagalan Kuliner di Surga Artifisial
+
+## Dentuman Terakhir Sang Unggas Bahagia
+
+SS *Unggas Bahagia*, sebuah nama yang dipilih oleh komite pemasaran dengan selera humor sekering kerupuk yang dibiarkan terbuka selama tiga minggu di musim kemarau, bukanlah kapal pesiar biasa. Ia dirancang dengan satu tujuan mulia: menyediakan liburan paling mewah sekaligus paling membingungkan bagi mereka yang memiliki terlalu banyak uang dan terlalu sedikit gagasan tentang apa yang harus dilakukan dengannya. Fasilitasnya termasuk kolam renang berisi jeli rasa jeruk nipis (yang secara misterius selalu menarik perhatian lumba-lumba lokal), lapangan golf mini dengan rintangan berupa replika monumen dunia yang ukurannya salah kaprah, dan sebuah restoran putar yang kadang-kadang lupa berhenti berputar.
+
+Malam itu, segalanya berjalan seperti biasa—artinya, sedikit kacau. Di dapur utama, Koki Selebriti Bambang Saptarasa sedang berdebat sengit dengan *sous-chef*-nya mengenai apakah ayam panggang lebih filosofis jika disajikan dengan saus berbasis kecemasan eksist... maksud kami, saus berbasis kecap manis yang difermentasi di bawah sinar bulan purnama. Di perpustakaan, Agnes Palugada, seorang pensiunan pustakawan yang menganggap fiksi sebagai pemborosan kertas yang bagus, sedang asyik membaca jilid ketujuh dari *Panduan Komprehensif Bertahan Hidup di Ekosistem Xylar-7*—buku yang ia yakini sangat relevan untuk segala situasi darurat, termasuk kehabisan teh di sore hari. Sementara itu, di dek observasi, Profesor Zulkifli Nontot sedang memberikan kuliah dadakan kepada tiga penumpang yang tampak mengantuk tentang "Dampak Psikologis Pola Migrasi Camar Terhadap Keputusan Investasi Jangka Pendek," sebuah topik yang hanya menarik bagi Profesor Zulkifli sendiri.
+
+Kemudian, terdengarlah bunyi *KRUUUNNCCCHHH* yang sangat tidak menyenangkan. Bunyi itu bukan bagian dari hiburan malam kapal. Bunyi itu adalah jenis bunyi yang biasanya diikuti oleh teriakan, derit logam yang menyayat hati, dan pengumuman dari kapten dengan nada yang berusaha terdengar tenang namun gagal total. SS *Unggas Bahagia* telah menabrak sesuatu yang besar, tidak terduga, dan sangat tidak kooperatif—kemungkinan besar sebuah gosong pasir raksasa yang tidak tercantum di peta karena pembuat petanya lebih tertarik menggambar naga laut di pinggiran.
+
+Kepanikan yang terjadi selanjutnya bisa digambarkan sebagai simfoni kekacauan yang terorganisir dengan buruk. Sekoci darurat diturunkan dengan antusiasme yang sama seperti orang mencoba merakit furnitur Swedia tanpa instruksi. Bambang Saptarasa terlihat panik mencoba menyelamatkan koleksi pisau dapurnya yang berharga dan beberapa lembar resep rahasia yang ia yakini akan merevolusi dunia kuliner perunggasan. Agnes Palugada dengan tenang memasukkan *Panduan Xylar-7* ke dalam tas tangannya, yakin bahwa bab tentang membangun tempat berlindung dari jamur bercahaya akan sangat berguna. Profesor Zulkifli, entah bagaimana, berhasil membawa serta sebuah kandang kecil berisi ayam jago kesayangannya, Clucky, yang ia klaim sebagai subjek penelitian utamanya mengenai "ketabahan unggas dalam menghadapi perubahan mendadak."
+
+Kapal itu tenggelam dengan anggun, atau setidaknya seanggun bongkahan logam seberat ribuan ton bisa tenggelam, meninggalkan para penumpangnya terombang-ambing di lautan pasang yang gelap, ditemani serpihan kapal dan aroma samar jeli jeruk nipis.
+
+## Pulau Kejutan dan Populasi Berbulu
+
+Saat fajar menyingsing dengan enggan, seolah-olah malu atas kejadian semalam, para penyintas mendapati diri mereka terdampar di sebuah pantai berpasir putih yang tampak begitu sempurna hingga mencurigakan. Pulau itu tropis, hijau subur, dan sunyi—kecuali satu hal.
+
+Ayam.
+
+Bukan hanya satu atau dua ayam yang mungkin terbawa arus. Tapi ratusan. Ayam-ayam dalam berbagai ukuran dan warna berkeliaran di pantai, mematuk-matuk pasir dengan ketukan ritmis yang aneh, dan menatap para pendatang baru dengan tatapan kosong yang sulit diartikan. Yang lebih aneh lagi, ayam-ayam ini tampak... terorganisir. Mereka tidak berlarian panik seperti ayam normal saat didekati manusia. Sebaliknya, mereka membentuk barisan-barisan rapi, bergerak dalam formasi yang membingungkan, seolah sedang melakukan latihan baris-berbaris rahasia.
+
+"Luar biasa!" seru Profesor Zulkifli, matanya berbinar-binar saat Clucky, ayam jago miliknya, segera bergabung dengan barisan ayam lokal, seolah menemukan kawan lama. "Perhatikan formasi echelon mereka! Ini jelas menunjukkan struktur sosial matriarkal yang kompleks, kemungkinan dipimpin oleh individu dominan yang berkomunikasi melalui feromon subtil dan ketukan paruh berfrekuensi rendah!"
+
+Agnes Palugada mengerutkan kening, membuka *Panduan Xylar-7*. "Menurut Bab 14, Sub-bagian Gamma, unggas lokal di planet dengan gravitasi 1.2g cenderung menunjukkan perilaku kolektif sebagai mekanisme pertahanan terhadap predator udara berkepala tiga. Kita harus waspada terhadap *Glargh* bersayap." Ia mulai memindai langit dengan cemas.
+
+Bambang Saptarasa, di sisi lain, melihat peluang. Matanya menyapu populasi ayam yang melimpah. "Ayam!" gumamnya dengan nada penuh hormat dan sedikit lapar. "Ini takdir! Bahan baku segar melimpah ruah! Saya bisa menciptakan *Suprême de Volaille à la Désespoir*! Atau mungkin *Coq au Vin de Fortune*! Kita hanya perlu api dan... eh, panci." Ia mulai mengumpulkan ranting kering dengan semangat baru, mengabaikan fakta bahwa 'bahan baku' tersebut tampak lebih tertarik pada kancing bajunya yang berkilau daripada pada potensi kuliner mereka.
+
+Narator cerita ini, yang kebetulan memiliki ketertarikan mendalam pada pola pasir pantai dan sejarah singkat kancing baju (sebuah topik yang, sejujurnya, jauh lebih menarik daripada kepanikan manusia), merasa perlu mencatat bahwa pasir di pulau ini memiliki komposisi silika yang tidak biasa, memberinya kilauan halus di bawah sinar matahari pagi. Kancing baju Bambang, terbuat dari bahan sintetis murah yang meniru mutiara, tampaknya sangat menarik bagi unggas setempat. Detail ini mungkin penting, mungkin juga tidak. Narator sering kali salah.
+
+## Upaya Bertahan Hidup yang Absurd
+
+Hari-hari berikutnya diisi dengan serangkaian upaya bertahan hidup yang lebih menyerupai sketsa komedi daripada perjuangan nyata melawan alam. Agnes, berpegang teguh pada panduannya, mencoba membangun perangkap untuk menangkap 'hewan pengerat bercangkang' yang dijelaskan di buku, menggunakan umpan berupa buah beri ungu yang ia temukan (yang ternyata membuat lidahnya kebas selama enam jam). Ia juga mencoba berkomunikasi dengan ayam-ayam menggunakan serangkaian siulan dan gerakan tangan rumit yang seharusnya berarti "Kami datang dengan damai, jangan panggil *Glargh*," tetapi hanya membuat ayam-ayam itu memiringkan kepala mereka secara serempak.
+
+Bambang Saptarasa menghadapi frustrasinya sendiri. Menyalakan api ternyata lebih sulit dari yang terlihat di acara televisi bertahan hidup. Ketika akhirnya ia berhasil membuat api kecil, usahanya untuk menangkap ayam untuk dimasak berakhir dengan kegagalan total. Ayam-ayam itu terlalu terorganisir. Setiap kali ia mendekat, mereka akan membentuk formasi pertahanan melingkar, mematuk-matuk tanah di depannya dengan agresif. Mereka juga mengembangkan ketertarikan yang mengganggu pada peralatan masak darurat yang dibuat Bambang dari kaleng bekas dan bambu. Sendok, garpu, bahkan tutup panci daruratnya sering kali hilang secara misterius, hanya untuk kemudian terlihat digunakan oleh seekor ayam sebagai hiasan kepala atau alat untuk menggali sesuatu yang tampak penting di pasir. Resep rahasianya yang berharga, selembar kertas yang ia jaga dengan nyawanya, hampir saja direbut oleh seekor induk ayam yang tampaknya mengira itu adalah bahan sarang yang ideal. Bambang berhasil menyelamatkannya di detik terakhir, kertas itu kini sedikit lecek dan berbau ayam.
+
+Profesor Zulkifli adalah satu-satunya yang tampak menikmati situasi ini. Ia menghabiskan waktunya mengamati ayam-ayam, membuat catatan rinci di buku notesnya yang tahan air. "Fascinating!" gumamnya pada suatu sore, sambil mengamati sekelompok ayam mengetuk-ngetukkan paruh mereka pada sebuah batu besar dengan ritme yang kompleks. "Saya yakin ini adalah bentuk komunikasi simbolik. Mungkin mereka sedang mendiskusikan filosofi, atau mungkin hanya bertukar gosip tentang cacing mana yang paling gemuk hari ini. Perlu penelitian lebih lanjut!" Ia sama sekali tidak peduli dengan upaya mencari pertolongan atau fakta bahwa persediaan biskuit darurat mereka semakin menipis. Ayam jago kesayangannya, Clucky, kini tampaknya telah naik pangkat dalam hierarki ayam pulau, sering terlihat memimpin barisan atau memberikan apa yang tampak seperti instruksi ketukan paruh kepada ayam lain.
+
+Narator harus mengakui, ada sesuatu yang aneh dengan kabut di sekitar pulau ini. Kabut itu tebal, persisten, dan tampak muncul entah dari mana setiap kali ada harapan melihat sesuatu di kejauhan. Anehnya, kabut itu berbau samar seperti... pina colada? Mungkin hanya imajinasi narator yang terlalu aktif setelah terlalu banyak mengamati pasir.
+
+## Asap Harapan dan Resor Tersembunyi
+
+Klimaks dari drama bertahan hidup yang absurd ini datang dari sumber yang tidak terduga: obsesi kuliner Bambang Saptarasa. Setelah berminggu-minggu frustrasi karena tidak bisa memasak ayam-ayam yang tidak kooperatif, ia memutuskan untuk mencoba resep lain dari kertas leceknya. Resep itu berjudul "Ayam Bakar Rempah Kejutan Nenek Penyihir" (nama yang terdengar jauh lebih menarik daripada bahan-bahannya yang sebenarnya cukup biasa, kecuali satu). Salah satu bahan kuncinya adalah "daun wangi pengusir roh jahat," yang deskripsinya secara kebetulan cocok dengan tanaman berdaun lebar yang tumbuh subur di dekat pantai.
+
+Dalam keputusasaan dan kerinduan akan makanan yang layak, Bambang mengumpulkan banyak daun tersebut, mencampurnya dengan rempah-rempah darurat yang ia temukan (garam laut dan lada hitam sisa dari sekoci), dan melemparkannya ke api unggun yang lebih besar dari biasanya. Ia berharap setidaknya aroma masakannya bisa sedikit menghibur.
+
+Efeknya sungguh tidak terduga. Daun-daun itu tidak hanya menghasilkan aroma yang kuat dan sedikit pedas, tetapi juga asap yang sangat tebal dan berwarna kehijauan. Asap itu membubung tinggi ke udara dan, yang paling aneh, tampaknya bereaksi dengan kabut pina colada yang menyelimuti pulau. Di mana asap hijau itu menyentuh kabut, kabut itu menipis dan menghilang, seperti tirai yang ditarik.
+
+Dan di balik kabut yang menghilang itu, terungkaplah pemandangan yang membuat ketiga penyintas ternganga. Kurang dari satu kilometer di seberang teluk kecil, berdiri sebuah resor mewah bintang lima, lengkap dengan pantai pribadi, payung-payung berwarna cerah, dan orang-orang yang tampak santai menikmati koktail.
+
+Sebelum mereka sempat memproses informasi ini, sebuah speedboat meluncur dari arah resor, mendekati pulau mereka. Seorang pria berseragam resor yang rapi melompat ke pantai, wajahnya masam.
+
+"Permisi!" katanya dengan nada kesal. "Apakah Anda yang membuat asap hijau aneh itu? Asap Anda mengganggu sesi yoga matahari terbenam tamu VVIP kami! Dan tolong jangan ganggu ayam-ayam kami. Mereka adalah bagian dari Paket Petualangan Pulau Terpencil Eksklusif."
+
+Agnes menjatuhkan *Panduan Xylar-7*-nya. Bambang menatap api unggunnya, lalu ke resor, lalu ke ayam-ayam yang kini tampak seperti ayam biasa yang sedikit terlalu jinak. Profesor Zulkifli tampak hancur. "Jadi... formasi echelon... ketukan paruh... hierarki matriarkal..." gumamnya lirih. "Semua hanya... atraksi turis?"
+
+Pria berseragam itu mengangguk. "Tentu saja. Kami melatih mereka sedikit. Kabut itu juga efek khusus, untuk menambah suasana. Kami biasanya mematikannya setelah beberapa hari, tapi mesin kabutnya agak rusak minggu ini. Kalian seharusnya ditemukan oleh 'tim penyelamat palsu' kami tiga hari yang lalu."
+
+Keheningan yang canggung menyelimuti pantai, hanya dipecah oleh suara deburan ombak dan seekor ayam yang mencoba mencuri kancing pria berseragam itu.
+
+Bambang Saptarasa menghela napas panjang, melihat resep lecek di tangannya. "Jadi... Ayam Bakar Rempah Kejutan Nenek Penyihir ini... benar-benar kejutan."
+
+Agnes Palugada, setelah pulih dari keterkejutannya, mengambil kembali panduannya. "Permisi, Tuan," katanya pada pria berseragam itu. "Apakah resor Anda menerima pembayaran dalam Kredit Galaksi Standar?"
+
+Profesor Zulkifli hanya bisa menatap Clucky, yang kini sedang asyik mematuk sebutir kelapa, tampak sama sekali tidak peduli dengan runtuhnya teori ilmiah seumur hidup pemiliknya. Petualangan di pulau itu berakhir bukan dengan penyelamatan heroik, melainkan dengan undangan canggung untuk minum teh sore di resor sebelah, meninggalkan narator untuk merenungkan betapa tipisnya batas antara bencana besar dan paket liburan yang dirancang dengan buruk.
+
+---
+**Illustration:** "A scene on a tropical island beach. A frantic, portly celebrity chef (Bambang Saptarasa) is looking defeated next to a smoking green fire pit, holding a crumpled recipe. Nearby, an elderly woman (Agnes Palugada) is trying to offer shiny Galactic Credits from a bizarre alien guidebook to an annoyed resort employee in uniform. A dejected professor in a safari hat (Professor Zulkifli) is staring sadly at his pet rooster (Clucky) who is pecking at a coconut. In the background, the mist has cleared revealing a luxury beach resort just across the bay. Dozens of chickens are milling about casually, some wearing stolen shiny objects like bottle caps. Absurdist humor style, vibrant colors."

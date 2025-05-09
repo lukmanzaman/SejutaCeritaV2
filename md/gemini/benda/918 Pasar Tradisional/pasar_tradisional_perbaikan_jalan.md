@@ -1,0 +1,92 @@
+# Riwayat Getar Mesin Bor dan Konspirasi Kaus Kaki
+
+Pasar Senggol Meriah, sejatinya, adalah sebuah ekosistem yang berjalan dengan presisi jarum jam yang sedikit mabuk. Hiruk pikuknya memiliki ritme tersendiri, simfoni tawar-menawar sengit, teriakan penjual ayam potong yang bersaing dengan lantunan dangdut dari lapak VCD bajakan, dan aroma campuran unik antara terasi udang, bunga kenanga, dan knalpot motor bebek yang bocor. Semua berjalan—atau lebih tepatnya, berdesakan—dalam harmoni kacau yang dipahami semua penghuninya. Sampai, tentu saja, mereka datang. "Mereka" dalam kasus ini adalah sekumpulan pria berhelm kuning pudar, sebuah mesin bor raksasa yang tampak seperti persilangan antara badak prasejarah dan mesin pembuat kopi industri, serta pengumuman singkat di papan triplek reyot: "Mohon Maaf, Ada Perbaikan Gorong-Gorong Kebahagiaan. Harap Maklum Atas Ketidaknyamanan yang Mungkin Tidak Terlalu Nyaman."
+
+Ketidaknyamanan itu, bagi Parto Gembok, pedagang kunci duplikat yang kiosnya terjepit di antara penjual obat kuat herbal dan lapak jangkrik aduan, terasa sangat-sangat tidak nyaman. Parto adalah pria yang hidup berdasarkan prinsip keteraturan absolut, sebuah ironi mengingat kiosnya sendiri tampak seperti baru saja digeledah oleh sekawanan babon yang sedang mencari resep kue lumpur. Rak-rak penuh dengan kunci dalam segala bentuk dan ukuran, banyak yang tak bertuan, beberapa tampak curiga mirip alat pembuka kaleng sarden. Namun, di tengah kekacauan visual itu, Parto memiliki jadwal internal yang kaku. Pukul 07:13 ia menyeduh kopi tubruknya (tiga sendok kopi, satu setengah sendok gula, diaduk tujuh kali searah jarum jam, lalu dua kali berlawanan arah), pukul 09:47 ia akan mengelap etalase kacanya yang retak, dan pukul 12:01 tepat ia akan menyantap nasi bungkus berisi—selalu—rendang jengkol. Jam tangannya, sebuah peninggalan kakek buyutnya yang konon pernah dipakai seorang mata-mata zaman kolonial yang menyamar jadi tukang kebun, anehnya berjalan mundur, tapi Parto telah beradaptasi, menganggapnya sebagai tantangan filosofis harian.
+
+Proyek perbaikan jalan, atau gorong-gorong kebahagiaan, atau apa pun namanya itu, telah mengacaukan segalanya. Debu beterbangan seperti konfeti di pesta ulang tahun yang muram, melapisi kunci-kunci berharganya dengan selaput kelabu yang menjengkelkan. Lebih parah lagi, getaran konstan dari mesin bor raksasa itu. Getarannya bukan jenis getaran biasa; ia memiliki resonansi aneh yang membuat gigi palsu di etalase dokter gigi sebelah bergemeletuk mengikuti irama yang tidak jelas, dan yang paling mengganggu Parto, membuat jam tangannya sesekali melompat tiga jam ke masa lalu, bukan hanya berputar mundur perlahan seperti biasanya.
+
+"Ini sabotase!" pekik Bu Laksmi Lakban, tetangga lapak Parto yang menjual sayur-mayur dengan klaim 'organik rumahan' yang meragukan. Bu Laksmi adalah seorang wanita bertubuh subur dengan suara melengking yang mampu memecahkan kaca nako dari jarak dua puluh meter. Hari ini, ia tampak lebih gelisah dari biasanya, mengipasi seikat bayam yang tampak lebih layu dari semangat tim sepak bola nasional setelah kalah adu penalti. "Lihat bayamku, Parto! Layu sebelum waktunya! Ini pasti gara-gara getaran mesin iblis itu! Mereka sengaja mau menghancurkan usaha kecil menengah seperti kita!"
+
+Parto, yang sedang mencoba mengembalikan jarum jam tangannya ke posisi 'kemarin lusa pukul tiga sore' dengan pinset, hanya mendengus. "Mungkin bayamnya memang sudah waktunya pensiun, Bu. Atau mungkin dia hanya bosan mendengar keluhan Anda."
+
+"Enak saja! Kemarin pagi dia masih segar bugar, bahkan sempat tersenyum padaku!" balas Bu Laksmi sengit, menunjuk bayam layu itu seolah-olah ia adalah saksi kunci dalam kasus pengadilan antar sayuran. "Dan bukan cuma bayam! Tahu di lapak Pak Bejo sebelah sana tadi pagi bilang kalau hari ini akan hujan meteor lokal di area parkir. Tahu kok bisa meramal? Ini pasti efek samping!"
+
+Parto mengangkat alis. Tahu meramal cuaca meteor? Itu baru. Ia melirik ke arah lokasi proyek. Para pekerja tampak bergerak dengan kelesuan yang terencana, dipimpin oleh seorang mandor bernama Mas Bejo Beton. Mas Bejo adalah antitesis dari kekacauan di sekitarnya. Ia bergerak lambat, berbicara pelan, dan memiliki ekspresi wajah setenang permukaan danau di bulan purnama. Ia hampir selalu terlihat membawa termos berwarna ungu metalik yang mencolok, yang isinya tidak pernah diketahui siapa pun, meskipun rumor pasar berkisar dari jus ubi ungu oplosan hingga air mata duyung yang diawetkan. Instruksi yang diberikannya kepada para pekerja juga seringkali membingungkan. Pagi itu, Parto sempat mendengar Mas Bejo berkata, "Oke, Jono, gali agak ke kiri, tapi jangan terlalu kiri, agak serong sedikit menuju aroma nostalgia masa kecilmu. Sudirman, kamu ratakan aspalnya sampai sehalus janji politisi sebelum pemilu."
+
+## Keluhan Membengkak dan Kunci yang Terlupakan
+
+Hari-hari berlalu, getaran mesin bor tak kunjung reda. Kekacauan di Pasar Senggol Meriah meningkat dari sekadar menjengkelkan menjadi benar-benar absurd. Seekor ayam kate milik penjual unggas tiba-tiba fasih berbahasa Perancis (meskipun logatnya sangat kental aksen Tegal). Kain batik di lapak sebelah kios Parto mulai membentuk pola-pola aneh yang jika dilihat dari sudut tertentu menyerupai diagram sirkuit pemanggang roti. Dan yang paling meresahkan, tahu Pak Bejo kini tidak hanya meramal cuaca meteor, tetapi juga mulai memberikan nasihat investasi saham yang meragukan ("Jual semua properti Anda, investasikan pada budidaya lumut kerak!").
+
+Bu Laksmi, tentu saja, berada di garis depan protes. Ia mengorganisir demo kecil-kecilan yang melibatkan tiga pedagang lain (penjual kerupuk udang, tukang sol sepatu yang setengah tuli, dan seorang wanita misterius yang hanya menjual bawang merah tunggal) dan spanduk dari daun pisang yang tulisannya entah bagaimana berubah setiap beberapa jam. Pagi hari tulisannya "HENTIKAN GETARAN PEMBUNUH BAYAM!", siang hari berubah menjadi "KAMI BUTUH SOLUSI, BUKAN DEBU KONSTRUKSI!", dan sore harinya secara misterius tertulis "DISKON 50% UNTUK SEMUA JENIS LABU SIAM!".
+
+Pak Lurah Amplas, kepala pemerintahan lokal yang lebih terkenal karena koleksi kumisnya yang mengesankan (ia sedang bersiap untuk Kompetisi Kumis Melintang Tingkat Kabupaten) daripada kebijakan publiknya, mencoba turun tangan. Ia mengadakan pertemuan darurat di tengah pasar, berdiri di atas tumpukan peti jeruk kosong.
+
+"Saudara-saudara pedagang sekalian yang saya cintai seperti anak sendiri, meskipun saya tidak ingat nama sebagian besar dari Anda," Pak Lurah memulai pidatonya dengan suara bariton yang sedikit bergetar, entah karena emosi atau karena getaran mesin bor. "Saya memahami keresahan Anda. Seperti kata pepatah, *ada asap pasti ada tukang sate*. Eh, bukan. Maksud saya, *ringan sama dijinjing, berat minta diskon*. Intinya, pemerintah tidak tinggal diam!"
+
+Ia kemudian mengumumkan "Operasi Pasar Tenang Sejahtera" yang sebagian besar terdiri dari pembagian permen jahe gratis dan janji untuk "berbicara dari hati ke hati" dengan pihak proyek. Ketika ditanya apa hasil pembicaraannya dengan Mas Bejo Beton, Pak Lurah hanya tersenyum lebar sambil memilin ujung kumisnya. "Mas Bejo orang baik. Sangat kooperatif. Dia bilang proyek ini sangat penting untuk... eh... kelancaran masa depan. Dia juga menawarkan saya mencoba minuman dari termos ungunya, tapi saya tolak. Diet."
+
+Sementara itu, Parto Gembok semakin terobsesi dengan ketidakteraturan yang dipaksakan ini. Jam tangannya kini melompat-lompat tak menentu, kadang ke masa depan beberapa menit, kadang kembali ke era dinosaurus (setidaknya begitu rasanya). Suatu sore, saat sedang merapikan tumpukan kunci tua yang berkarat di sudut kiosnya—sebuah tugas yang dilakukannya setiap tanggal ganjil di bulan genap—tangannya menyentuh sebuah kunci yang terasa berbeda. Bentuknya aneh, terbuat dari logam kusam yang tidak dikenalinya, dengan ukiran spiral rumit di bagian pegangannya dan ujung yang bergerigi tak beraturan. Ia merasa pernah melihat bentuk itu di suatu tempat, tapi tidak bisa mengingat di mana. Rasanya seperti ingatan yang tersangkut di ujung lidah. Kunci itu terasa dingin dan sedikit berdenyut di tangannya. Tanpa pikir panjang, ia memasukkannya ke saku apronnya yang sudah penuh sesak. Mungkin nanti ia bisa membersihkannya dan mencari tahu asal-usulnya. Detail kecil seperti ini seringkali menarik perhatian Parto, sebuah jangkar di tengah lautan kekacauan yang mengelilinginya.
+
+Di sisi lain pasar, dekat lokasi proyek, Mas Bejo Beton terlihat semakin sering mengisi ulang termos ungunya dari sebuah jeriken besar yang disembunyikan di bawah terpal. Ia melakukannya dengan sangat hati-hati, seolah sedang menuang ramuan alkimia kuno. Seorang pekerja, Sudirman, yang sedang meratakan aspal dengan ekspresi bingung, bertanya, "Itu minuman apa sih, Mas? Kok warnanya kayak mimpi buruk habis makan pete?"
+
+Mas Bejo menoleh perlahan, matanya yang tenang menatap Sudirman. "Ini? Oh, ini hanya... suplemen energi. Terbuat dari fermentasi kaus kaki bekas pilihan dan ekstrak buah naga kualitas ekspor. Sangat baik untuk menjaga fokus saat berurusan dengan... gorong-gorong antar-dimensi." Ia mengatakannya dengan nada datar, seolah sedang membacakan daftar belanjaan. Sudirman hanya bisa menggaruk kepalanya yang tidak gatal, memutuskan bahwa lebih baik tidak bertanya lebih lanjut dan kembali fokus meratakan aspal sehalus mungkin, berharap tidak secara tidak sengaja meratakannya menuju dimensi lain.
+
+## Senggolan Tak Sengaja dan Portal Kaus Kaki
+
+Puncak kekacauan terjadi pada suatu Selasa Kliwon yang gerah. Seekor kambing kurban yang entah bagaimana lepas dari lapak penjual hewan berhasil menyusup ke area proyek, tampaknya tertarik pada aroma samar buah naga dari jeriken Mas Bejo. Kepanikan kecil pun terjadi. Para pedagang berteriak, anak-anak kecil tertawa, dan Bu Laksmi langsung menyalahkan kambing itu atas harga cabai yang naik.
+
+Parto Gembok, yang kebetulan sedang dalam perjalanan membeli nasi rendang jengkolnya (meskipun jam tangannya menunjukkan pukul tujuh malam tiga hari yang lalu), ikut terseret dalam keributan itu. Dalam usahanya menghindari serudukan kambing yang panik dan kejaran pemiliknya yang membawa seutas tali rapia, Parto tersandung kabel listrik yang melintang rendah. Ia terhuyung, mencoba menjaga keseimbangan dengan menggapai-gapai udara, dan akhirnya menabrak sisi mesin bor raksasa dengan bunyi *gedebuk* yang cukup keras.
+
+Saat ia berusaha bangkit, menggerutu tentang kambing, kabel, dan ketidakadilan alam semesta, tangannya tanpa sengaja menyentuh permukaan logam dingin mesin itu. Dan saat itulah ia merasakannya. Sebuah lekukan kecil, tersembunyi di balik lapisan debu dan oli. Bentuknya... familiar. Sangat familiar. Dengan jantung berdebar sedikit lebih cepat dari biasanya (yang mana sulit diukur mengingat kondisi jam tangannya), Parto merogoh saku apronnya dan mengeluarkan kunci tua berkarat yang ia temukan beberapa hari lalu.
+
+Ia meniup debu dari lekukan di mesin bor itu. Itu adalah sebuah lubang kunci. Dan bentuknya... persis sama dengan kunci di tangannya. Seperti dua potongan puzzle yang memang ditakdirkan bertemu di tengah kekacauan pasar tradisional dan proyek gorong-gorong misterius.
+
+Keraguan melandanya sejenak. Apa yang harus ia lakukan? Bagaimana mungkin kunci dari tumpukan barang rongsok di kiosnya cocok dengan mesin konstruksi super canggih (atau setidaknya super besar) ini? Apakah ini semacam lelucon kosmik? Atau mungkin efek samping dari tahu peramal Pak Bejo?
+
+"Ah, persetan dengan logika," gumam Parto pada dirinya sendiri, sebuah kalimat yang jarang sekali ia ucapkan. Didorong oleh campuran rasa ingin tahu dan frustrasi akut akibat jadwalnya yang hancur lebur, ia memasukkan kunci itu ke dalam lubang. Kunci itu masuk dengan mulus, seolah memang dibuat untuk itu. Dengan sedikit usaha, ia memutarnya searah jarum jam.
+
+*KLIK!*
+
+Suara itu tidak terlalu keras, namun di tengah kebisingan pasar dan deru mesin (yang kini anehnya mereda), suara *klik* itu terdengar sangat jelas. Getaran hebat yang selama ini menyiksa Pasar Senggol Meriah berhenti seketika. Keheningan yang tiba-tiba terasa begitu asing, begitu memekakkan telinga. Bahkan ayam kate berbahasa Perancis itu pun terdiam, tampak bingung.
+
+Kemudian, sebuah layar kecil di panel kontrol mesin bor, yang tadinya gelap dan retak, tiba-tiba menyala dengan cahaya kehijauan yang lembut. Tulisan digital muncul di layar:
+
+**[ KONSORSIUM INTERDIMENSIONAL BARANG HILANG - UNIT EKSTRAKSI 7G-R ]**
+**STATUS: KUNCI CADANGAN DITEMUKAN.**
+**MODE EKSTRAKSI KAUS KAKI TUNGGAL: AKTIF.**
+**KOORDINAT TARGET: DIMENSI 7-GAMMA-RESLETING (SEKTOR KAUS KAKI BELANG HILANG).**
+**KALIBRASI ULANG RESONANSI REALITAS LOKAL: DIMULAI.**
+
+Parto Gembok membelalak. Kaus kaki tunggal? Dimensi 7-Gamma-Resleting? Apa-apaan ini?
+
+"Nah, itu dia." Suara tenang Mas Bejo Beton terdengar dari belakang Parto. Mandor itu mendekat, tidak tampak marah atau terkejut, malah terlihat sedikit lega. Ia menepuk bahu Parto. "Terima kasih, Pak. Saya sudah cari-cari kunci cadangan ini kemana-mana. Saya kira jatuh di laci kaus kaki saya waktu di rumah."
+
+## Penjelasan Gorong-Gorong dan Masa Depan Pasar
+
+Parto masih terlalu bingung untuk merespons. "Kunci... cadangan? Tapi... ini kan kunci tua dari kios saya?"
+
+Mas Bejo mengangguk pelan sambil menyeka keringat di dahinya dengan saputangan berwarna ungu, serasi dengan termosnya. "Ah, ya. Itu kunci master darurat tipe-7. Dulu sekali, sebelum ada KIBH, teknologi portal ini masih prototipe. Ada beberapa kunci yang tersebar karena... yah, katakanlah ada sedikit insiden birokrasi antar-dimensi yang melibatkan seekor platipus yang terlalu ingin tahu dan formulir yang salah isi. Salah satunya rupanya berakhir di kios Bapak."
+
+"KIBH? Konsorsium Interdimensional Barang Hilang?" tanya Parto, mencoba mencerna informasi itu.
+
+"Betul," kata Mas Bejo, kini menuang isi termos ungunya ke dalam sebuah cangkir kecil dan menawarkannya pada Parto. "Minum? Fermentasi kaus kaki dan buah naga. Bagus untuk menstabilkan medan realitas personal." Parto menggeleng sopan.
+
+Mas Bejo mengangkat bahu dan meminumnya sendiri. "Begini, Pak. Proyek ini, sejujurnya, bukan sekadar perbaikan gorong-gorong biasa. Itu hanya kedok. Kami dari KIBH, divisi Ekstraksi Barang Tekstil Hilang Secara Misterius. Tugas kami adalah melacak dan mengambil kembali kaus kaki-kaus kaki yang hilang di mesin cuci atau entah kemana. Ternyata, sebagian besar berakhir di Dimensi 7-Gamma-Resleting karena anomali kuantum saat siklus pembilasan."
+
+Ia menunjuk mesin bor raksasa itu. "Ini bukan bor biasa. Ini adalah Bor Ekstraksi Resonansi Dimensi, disingkat BERD. Ia menciptakan lubang cacing mikro terkontrol untuk 'menambang' kaus kaki dari dimensi sebelah. Sayangnya, kalibrasinya agak meleset kali ini, menyebabkan getaran realitas lokal yang... ehm... sedikit mengganggu."
+
+"Sedikit mengganggu?" sela Bu Laksmi yang tiba-tiba muncul entah dari mana, masih mengipasi bayamnya yang kini tampak pasrah pada nasib. "Bayam saya trauma! Tahu tetangga saya jadi cenayang! Ayam Pak Bejo jadi poliglot! Ini lebih dari sekadar 'sedikit mengganggu', Mas!"
+
+Mas Bejo menatap Bu Laksmi dengan tenang. "Mohon maaf atas ketidaknyamanannya, Bu. Dengan kunci cadangan ini, kami bisa mengkalibrasi ulang BERD. Getaran akan berhenti. Efek samping pada flora, fauna, dan produk kedelai lokal seharusnya akan mereda dalam beberapa siklus bulan."
+
+Dan memang benar. Saat Mas Bejo mengetik beberapa perintah di panel kontrol, mesin BERD mengeluarkan dengungan lembut, lalu diam sama sekali. Keheningan yang nyaman kini menyelimuti pasar. Ayam kate itu kembali berkokok normal (meskipun sedikit kecewa). Tahu Pak Bejo kembali menjadi tahu biasa yang membosankan. Bayam Bu Laksmi... yah, bayam Bu Laksmi tetap layu, tapi setidaknya ia berhenti mengeluh.
+
+Jalanan di depan pasar tetap saja rusak, bahkan mungkin sedikit lebih berlubang dari sebelumnya. "Soal jalan," kata Mas Bejo sambil mengemasi peralatannya, "Saya akan minta Jono dan Sudirman menambalnya sedikit sebelum kami pindah ke titik ekstraksi berikutnya. Ada laporan konsentrasi tinggi kaus kaki flanel motif kotak-kotak di bawah alun-alun kota sebelah."
+
+Pak Lurah Amplas muncul lagi, kali ini dengan senyum lebih lebar. "Nah! Saya bilang apa! Operasi Pasar Tenang Sejahtera sukses! Berkat diplomasi tingkat tinggi dan... eh... permen jahe!" Ia kemudian berbisik kepada Parto, "Ngomong-ngomong, saya dapat juara kedua lomba kumis. Juara pertamanya didiskualifikasi, kumisnya ternyata palsu, terbuat dari ijuk sapu."
+
+Pasar Senggol Meriah perlahan kembali ke ritme normalnya, meskipun kini ada sedikit aroma buah naga fermentasi yang samar-samar tertinggal di udara. Bu Laksmi masih mengomel, tapi kini targetnya adalah konspirasi KIBH dan monopoli kaus kaki antar-dimensi. Parto Gembok kembali ke kiosnya. Ia menatap jam tangannya yang kini kembali berjalan mundur dengan kecepatan normal yang aneh. Keteraturan yang absurd telah kembali. Namun, sebuah pertanyaan baru muncul di benaknya: jika kunci tua itu adalah kunci master antar-dimensi, kunci-kunci berkarat lain di kiosnya ini sebenarnya untuk apa? Mungkin ia harus mulai memeriksanya satu per satu. Siapa tahu, salah satunya cocok untuk membuka kaleng sarden... atau portal menuju dimensi tempat semua tutup pulpen yang hilang berkumpul. Di ujung jalan, Sudirman, si pekerja konstruksi, terlihat menyelinap pergi sambil membawa sekop dengan gagang berwarna pelangi cerah, bersiul riang. Entah kemana tujuannya, hanya dia dan mungkin dimensi lain yang tahu.
+
+---
+**Illustration:** "A chaotic traditional Indonesian market scene. In the foreground, a flustered middle-aged man named Parto Gembok, wearing an apron full of keys, nervously inserts a rusty, ornate key into a hidden keyhole on a ridiculously large, dusty drilling machine labeled 'BERD'. Next to the machine stands Mas Bejo, a very calm construction foreman holding a metallic purple thermos, observing with mild interest. A small screen on the machine displays glowing green text: 'KAUS KAKI EXTRACTION MODE: ACTIVE'. Market stalls with wilted but expressive vegetables, a confused chicken wearing a tiny beret, and bewildered shoppers are visible in the background under a layer of construction dust. Absurdist, humorous, detailed, slightly surreal."

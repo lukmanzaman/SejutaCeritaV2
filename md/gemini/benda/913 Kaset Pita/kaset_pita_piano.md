@@ -1,0 +1,78 @@
+# Simfoni Sengau dari Pita Kusut
+
+Di Kota Suara Sengau, sebuah kota yang lebih peduli pada kualitas decitan engsel pintu daripada stabilitas ekonomi, hiduplah Profesor Kumat. Beliau bukan profesor dalam artian akademis formal dengan gelar berderet dan jas tweed yang berbau kapur barus. Gelarnya lebih merupakan julukan kehormatan dari warga kota, diberikan karena dedikasinya yang nyaris fanatik dalam mengumpulkan, mengkatalogkan, dan kadang-kadang secara tidak sengaja menciptakan suara-suara aneh. Koleksinya meliputi rekaman gemericik air got di malam bulan purnama, dengungan neon warung kopi yang hampir padam, hingga debat sengit antara dua ekor cicak tentang kepemilikan remah roti terakhir. Suatu hari, di antara tumpukan barang rongsokan audio yang ia beli kiloan dari Pasar Loak Frekuensi Ganjil, Profesor Kumat menemukan sebuah kaset pita yang tampak biasa saja, namun labelnya ditulis tangan dengan tinta yang sudah pudar: "Melodi Pemutar Balik Waktu (atau Mungkin Sekadar Lagu Pop Biasa)".
+
+## ## Penemuan yang Menggetarkan (Secara Harfiah)
+
+Profesor Kumat, dengan rasa ingin tahu yang setara dengan seekor kucing melihat gulungan benang wol raksasa, membawa kaset itu ke laboratoriumnya—yang sebenarnya hanyalah ruang tamu apartemennya yang penuh dengan tumpukan speaker bekas dan mikrofon berkarat. Di sudut ruangan, berdiri dengan megah—atau setidaknya, berusaha tampak megah di tengah kekacauan—sebuah piano grand tua bernama Si Gema. Si Gema bukanlah piano sembarangan. Konon, tuts-tutsnya terbuat dari fosil gigi seekor tapir purba yang memiliki apresiasi mendalam terhadap musik jazz disonan, dan rangkanya pernah digunakan sebagai tempat persembunyian sementara oleh seorang mata-mata yang menyamar jadi tukang stem piano selama Perang Dingin Lokal Antar-Kelurahan.
+
+Dengan tangan sedikit gemetar (mungkin karena terlalu banyak minum kopi tubruk robusta Gayo dicampur ekstrak jangkrik), Profesor Kumat memasukkan kaset misterius itu ke dalam pemutar kaset portabel model terbaru tahun 1988 yang ia rawat dengan penuh kasih sayang. Ia menekan tombol 'Play'. Alih-alih suara musik, yang terdengar hanyalah desisan statis yang diselingi bunyi 'krek-krek' yang mencurigakan, seolah pita di dalamnya sedang melakukan senam aerobik tanpa pemanasan.
+
+Namun, sesuatu yang aneh terjadi. Si Gema, piano yang biasanya hanya bergeming kecuali disentuh tutsnya (atau kejatuhan debu tebal), mulai bergetar hebat. Bukan getaran biasa, melainkan getaran ritmis yang aneh, seolah ia sedang mencoba menahan tawa geli. Beberapa tuts hitam mulai bergerak naik turun sendiri, memainkan melodi acak yang terdengar seperti lagu anak-anak yang dinyanyikan mundur oleh seekor bebek serak. Pedal sustain tiba-tiba tertekan sendiri dengan bunyi 'dung!' yang mantap, lalu kembali ke posisi semula seolah baru saja menginjak sesuatu yang lengket.
+
+Profesor Kumat mematikan pemutar kaset. Getaran Si Gema berhenti. Tuts-tuts kembali diam. Suasana kembali normal, kecuali bau samar ozon dan sedikit aroma seperti kaus kaki basah yang tertinggal di udara. "Menarik," gumam Profesor Kumat, sambil mencatat observasinya di buku catatan bersampul kulit imitasi motif kulit salak. "Reaksi piano terhadap frekuensi subsonik dari pita magnetik yang terdegradasi? Atau... jangan-jangan label itu benar?"
+
+Ia mencoba memutar kaset itu lagi. Kali ini, Si Gema bereaksi lebih dramatis. Tutup pianonya terbanting menutup dengan keras, nyaris mengenai jari Profesor Kumat. Lalu, piano itu mengeluarkan serangkaian bunyi dentingan tinggi yang cepat, mirip suara alarm mobil yang panik, sebelum akhirnya terdiam dengan satu bunyi 'plonk' rendah yang menyedihkan, seolah baru saja menyadari bahwa ia hanyalah sebuah alat musik besar yang tidak bisa lari.
+
+"Ini bukan sekadar lagu pop biasa," Profesor Kumat menyimpulkan dengan mata berbinar. "Ini... sesuatu yang lain. Sesuatu yang membuat piano bertingkah seperti remaja labil yang baru putus cinta."
+
+## ## Kabar Angin dan Pianis Eksentrik
+
+Berita tentang kaset aneh Profesor Kumat dan reaksi Si Gema yang temperamental menyebar lebih cepat dari gosip tentang diskon sandal jepit di pusat perbelanjaan kota. Tentu saja, penyebarannya tidak melalui media konvensional. Di Kota Suara Sengau, berita penting disebarkan melalui jaringan pengeras suara masjid yang diretas secara halus untuk menyiarkan buletin komunitas di antara adzan, rantai bisik-bisik di antrean tukang cukur, dan merpati pos yang dilatih khusus untuk menjatuhkan gulungan kertas berisi rumor tepat di atas kepala target.
+
+Kabar ini akhirnya sampai ke telinga Pianis Jengkol, seorang maestro lokal yang reputasinya dibangun di atas fondasi eksentrisitas yang kokoh. Pianis Jengkol tidak hanya memainkan piano; ia 'berinteraksi' dengannya. Konser-konsernya legendaris bukan hanya karena interpretasinya yang unik terhadap komposisi klasik (bayangkan "Für Elise" dimainkan dengan tempo reggae dan diselingi teriakan Tarzan), tetapi juga karena alat bantu yang ia gunakan. Ia pernah memainkan sonata Betoven dengan sepasang spatula silikon dan kunci inggris ukuran 12. Penampilannya yang paling terkenal adalah saat ia memainkan "Flight of the Bumblebee" menggunakan semprotan serangga dan pemukul lalat elektrik, menghasilkan simfoni sengatan listrik dan dengungan panik yang membuat penonton terbagi antara terpukau dan khawatir akan keselamatan sang pianis.
+
+Bagi Pianis Jengkol, kaset Profesor Kumat bukanlah sekadar artefak aneh; itu adalah kunci menuju dimensi baru ekspresi musikal. "Melodi Pemutar Balik Waktu!" serunya dramatis kepada asistennya, seorang pemuda kurus bernama Dodo yang tugas utamanya adalah memastikan persediaan jengkol—makanan favorit sang pianis—selalu ada. "Bayangkan, Dodo! Musik yang bisa memutarbalikkan dirinya sendiri! Atau memutarbalikkan piano! Atau bahkan memutarbalikkan penonton menjadi versi mereka yang lebih muda dan kurang mengerti tentang pajak! Ini adalah puncak dari avant-garde! Ini... ini melampaui komposisi 'Ketukan Panci Bocor di Malam Hujan Gerimis' milikku!"
+
+Pianis Jengkol merasa terpanggil. Ia harus memiliki kaset itu. Bukan untuk kekayaan atau ketenaran (meskipun sedikit ketenaran tambahan tidak akan ia tolak, terutama jika itu berarti ia bisa mendapatkan sponsor dari produsen jengkol ternama), tetapi demi seni. Demi mendorong batas-batas kemungkinan sonik. Demi mencari tahu apakah piano benar-benar bisa mengalami krisis paruh baya.
+
+## ## Pengejaran Absurd Melalui Lorong Waktu (atau Hanya Gang Sempit)
+
+Mendapatkan kaset dari Profesor Kumat ternyata lebih sulit dari yang dibayangkan Pianis Jengkol. Profesor Kumat, meskipun eksentrik, sangat protektif terhadap koleksi suaranya, terutama penemuan terbarunya yang berpotensi merevolusi (atau setidaknya sedikit mengganggu) dunia permusikan piano.
+
+Upaya pertama Pianis Jengkol adalah diplomasi. Ia mengirim Dodo dengan membawa sepiring jengkol balado kualitas super sebagai tanda persahabatan. Dodo kembali dengan tangan hampa, melaporkan bahwa Profesor Kumat menghargai jengkolnya (dan memakannya dengan lahap), tetapi menolak menyerahkan kaset itu dengan alasan "masih dalam tahap penelitian intensif untuk mengukur tingkat kebosanan intrinsik pita magnetik".
+
+Upaya kedua lebih licik. Pianis Jengkol mencoba menyuap tukang pos langganan Profesor Kumat dengan tiket konser gratis seumur hidup (yang nilainya agak dipertanyakan, mengingat sifat konsernya yang tidak terduga). Tujuannya adalah mencegat surat atau paket apa pun yang mungkin berisi informasi tentang kaset itu. Rencana ini gagal total ketika tukang pos tersebut ternyata adalah penggemar berat musik dangdut koplo dan menganggap musik Pianis Jengkol "terlalu banyak mikir, kurang goyang".
+
+Akhirnya, Pianis Jengkol memutuskan untuk mengambil tindakan langsung. Ia menyewa sebuah becak kayuh yang telah dimodifikasi secara khusus. Alih-alih lampu depan, becak itu dilengkapi dengan corong gramofon raksasa yang terhubung ke pemutar piringan hitam bertenaga aki. Rencananya adalah mendekati apartemen Profesor Kumat di tengah malam, memutar rekaman suara kucing mengeong paling menyedihkan dari koleksinya, berharap Profesor Kumat yang penyayang binatang (terutama yang bersuara aneh) akan keluar dan lengah.
+
+Pengejaran pun dimulai. Profesor Kumat, yang kebetulan sedang berjalan-jalan malam untuk merekam suara langkah kaki semut di trotoar, melihat becak bermodifikasi Pianis Jengkol mendekat. Menyadari niat buruk di balik suara kucing yang terlalu dramatis itu, Profesor Kumat segera berbalik dan berlari—atau lebih tepatnya, berjalan cepat dengan gaya yang sedikit aneh karena membawa peralatan rekam yang berat.
+
+Terjadilah adegan kejar-kejaran paling absurd dalam sejarah Kota Suara Sengau. Becak gramofon Pianis Jengkol mengejar Profesor Kumat yang gesit menyelinap melalui gang-gang sempit, pasar malam dadakan, dan kerumunan orang yang sedang menonton lomba makan kerupuk tingkat RT. Suara kucing mengeong berganti menjadi musik mars yang dimainkan dengan terompet sengau, lalu tiba-tiba menjadi rekaman instruksi senam poco-poco. Profesor Kumat membalas dengan memutar rekaman suara klakson kapal feri dari speaker portabelnya, menyebabkan kepanikan sesaat di antara pedagang cilok.
+
+Pengejaran ini terhenti secara tiba-tiba ketika becak Pianis Jengkol menabrak tumpukan kaleng kerupuk bekas yang ditinggalkan oleh 'Komite Pelestarian Suara Decitan Pintu' setelah rapat evaluasi mingguan mereka. Pianis Jengkol dan Dodo terlempar dari becak, mendarat dengan selamat (relatif) di atas tumpukan karung berisi gabus bekas. Profesor Kumat berhasil melarikan diri, kaset misterius masih aman di sakunya.
+
+## ## Rahasia Bau Durian di Balik Melodi
+
+Setelah insiden pengejaran becak, Profesor Kumat memutuskan sudah waktunya untuk benar-benar mengungkap misteri kaset pita tersebut. Ia merasa sedikit bersalah telah membuat Pianis Jengkol (dan Dodo, serta beberapa pedagang cilok) mengalami malam yang menegangkan. Ia membawa kaset itu ke laboratoriumnya, kali ini dengan niat analisis yang lebih serius.
+
+Ia meminjam peralatan canggih dari temannya, Dr. Bunyi, seorang ahli akustik forensik yang spesialisasinya adalah mengidentifikasi suara kentut dalam rekaman rapat rahasia. Dengan Magnometer Audio Spektral Mark II (yang lebih mirip pemanggang roti dimodifikasi daripada alat ilmiah), Profesor Kumat mulai memindai pita magnetik kaset tersebut.
+
+Hasilnya sungguh di luar dugaan. Tidak ada jejak manipulasi waktu, tidak ada frekuensi aneh yang bisa memutarbalikkan realitas, tidak ada pesan tersembunyi dari alien penggemar musik pop tahun 80-an. Yang ditemukan adalah anomali medan magnet yang sangat tidak biasa, polanya tidak konsisten dan berfluktuasi liar. Lebih aneh lagi, analisis kimia residu mikroskopis pada permukaan pita mengungkapkan jejak senyawa sulfur organik yang kompleks. Senyawa yang... sangat familiar bagi hidung orang Indonesia.
+
+Profesor Kumat mengerutkan kening. Ia melakukan referensi silang data anomali magnetik dengan arsip sejarah Kota Suara Sengau. Dan di sanalah ia menemukannya. Sebuah catatan kaki dalam laporan logistik Pelabuhan Tanjung Perau tahun 1978, yang merinci sebuah insiden kecil namun berbau tajam: "Insiden Durian Magnetik '78". Rupanya, sebuah kontainer berisi peralatan elektronik sensitif, termasuk sejumlah besar kaset pita kosong merek 'Cap Kodok Ngorek', secara tidak sengaja disimpan bersebelahan dengan kontainer lain yang penuh dengan durian jenis Montong super matang dalam perjalanan laut yang panjang dan bergelombang. Terjadi kebocoran gas (baca: aroma) dari kontainer durian, yang entah bagaimana bereaksi dengan medan magnet lemah dari peralatan elektronik, menyebabkan beberapa kaset mengalami "paparan aroma-magnetik tingkat tinggi".
+
+Kaset yang ditemukan Profesor Kumat adalah salah satu dari korban "Insiden Durian Magnetik '78" itu. Medan magnetnya menjadi kacau balau karena paparan gas durian yang intens selama berminggu-minggu. Dan Si Gema? Piano tua itu ternyata memiliki sensitivitas yang tidak biasa terhadap medan magnet tertentu, sebuah keunikan yang mungkin berasal dari masa lalunya yang penuh misteri (atau mungkin karena salah satu senarnya pernah diganti dengan kawat jemuran bekas). Medan magnet acak dari kaset 'beraroma' durian itulah yang menyebabkan Si Gema bereaksi aneh, bergetar, memainkan nada sendiri, dan membanting tutupnya—bukan karena sihir pemutar waktu, tapi lebih mirip reaksi alergi elektronik terhadap bau durian yang terperangkap dalam bentuk medan magnet.
+
+"Jadi," Profesor Kumat bergumam sambil menatap kaset itu, lalu ke arah Si Gema yang kini tampak tenang (dan mungkin sedikit malu), "Ini bukan Melodi Pemutar Balik Waktu. Ini... Melodi Sisa Fermentasi Durian."
+
+## ## Sonata Bau Durian dan Akhir yang Wangi (Secara Subjektif)
+
+Profesor Kumat merasa perlu meluruskan kesalahpahaman ini. Ia mengundang Pianis Jengkol ke laboratoriumnya (dengan janji tidak ada pengejaran becak lagi). Dengan hati-hati, ia menjelaskan penemuannya tentang Insiden Durian Magnetik '78 dan sifat asli kaset tersebut.
+
+Pianis Jengkol mendengarkan dengan saksama, ekspresinya berubah dari antisipasi menjadi kebingungan, lalu perlahan-lahan menjadi... pencerahan?
+
+"Jadi," kata Pianis Jengkol pelan, matanya menerawang. "Bukan waktu yang terdistorsi... tapi medan magnet yang diresapi... oleh esensi... durian?"
+
+Profesor Kumat mengangguk, bersiap menghadapi kekecewaan sang maestro.
+
+Namun, Pianis Jengkol justru menepuk pahanya dengan keras. "Brilian! Ini bahkan lebih baik dari memutar balik waktu! Profesor, Anda tidak mengerti! Ini adalah perbatasan baru! Musik yang dipengaruhi oleh aura buah! Ini... ini adalah *Aroma-Sonik*!"
+
+Ia meraih kaset itu (yang kini diberikan Profesor Kumat dengan sukarela). "Bayangkan kemungkinannya, Dodo! Kita bisa membuat piano bereaksi terhadap nangka! Salak! Petai! Kita akan menciptakan genre baru: Gastronomi Akustik!"
+
+Pianis Jengkol tidak kecewa sama sekali. Ia justru terinspirasi. Ia segera pulang ke studionya (yang juga berfungsi sebagai dapur eksperimental) dan mulai mengerjakan karya terbarunya: "Sonata Bau Durian No. 3 untuk Piano Sensitif dan Medan Magnet Tak Stabil". Ia bahkan mulai bereksperimen menempelkan irisan buah-buahan beraroma kuat ke berbagai bagian pianonya, berharap bisa mereplikasi efek kaset durian tersebut (hasilnya lebih banyak menarik lalat buah daripada menghasilkan musik revolusioner, tapi ia tetap optimis).
+
+Profesor Kumat kembali ke rutinitasnya, mengarsipkan suara decitan pintu dan gemericik got, sesekali memutar kaset durian itu di dekat Si Gema hanya untuk melihat piano tuanya itu sedikit 'menggeliat' geli. Kota Suara Sengau, setelah kehebohan singkat tentang kaset pemutar waktu, kembali ke obsesi normalnya—kali ini memperdebatkan apakah suara mesin jahit tua lebih menenangkan daripada suara kipas angin gantung yang sedikit miring. Kehidupan, dalam segala keanehannya, terus berjalan dengan ritmenya sendiri yang sengau dan tidak terduga.
+
+---
+**Illustration:** "A whimsical scene in a cluttered room (Profesor Kumat's lab). An old grand piano (Si Gema) is vibrating oddly, its lid slightly askew, some keys moving on their own. Nearby, an eccentric man (Profesor Kumat) holds a vintage cassette player connected to a bizarre, makeshift scanning device resembling a modified toaster (Magnometer Audio Spektral Mark II). Floating near the cassette player are faint, stylized green-yellow wavy lines representing the 'durian magnetic field'. In the background, shelves overflow with old tapes, speakers, and miscellaneous junk. The overall mood is one of curious discovery mixed with gentle absurdity."

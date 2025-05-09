@@ -1,0 +1,72 @@
+# Anomali Servikal Atmosferik
+
+## Fenomena Dingin yang Menyangga
+
+Kota Gerimis Raya biasanya hanya terkenal karena dua hal: tingkat kelembapan udaranya yang secara konsisten membuat rambut siapa saja mengembang seperti permen kapas yang baru saja mengalami krisis identitas, dan koleksi lubang jalannya yang begitu banyak hingga beberapa ahli geologi mulai curiga itu adalah fitur topografi alami, bukan hasil kelalaian dinas pekerjaan umum. Namun, pada suatu Selasa pagi yang seharusnya sama membosankannya dengan rapat komite perencanaan kota tentang penempatan tempat sampah baru (sebuah topik yang ironisnya selalu menghasilkan lebih banyak sampah argumen daripada solusi), sesuatu yang benar-benar aneh mulai jatuh dari langit.
+
+Bukan hujan biasa. Bukan juga salju, yang akan menjadi berita utama mengingat lokasi geografis Gerimis Raya yang lebih dekat ke khatulistiwa daripada ke kutub mana pun. Ini adalah hujan es. Tapi bukan hujan es biasa yang berbentuk bongkahan tak beraturan yang mengancam atap mobil dan kepala pejalan kaki yang kurang beruntung. Tidak, yang turun ini berbentuk... bantal leher tiup. Miniatur, tepatnya. Masing-masing seukuran kepalan tangan bayi, terbuat dari es transparan yang anehnya kenyal, dan jika Anda cukup berani (atau bodoh) untuk menangkap satu dan menjilatnya, rasanya samar-samar seperti pasta gigi mint yang sudah kedaluwarsa dicampur dengan harapan palsu akan tidur nyenyak di penerbangan ekonomi.
+
+Reaksi warga Gerimis Raya terbagi. Sebagian panik, berlarian mencari perlindungan sambil meneriakkan teori konspirasi tentang invasi alien dengan selera desain interior yang buruk. Sebagian lagi, terutama anak-anak dan orang-orang yang mudah terdistraksi oleh benda berkilau (atau dalam hal ini, benda dingin berbentuk U), mencoba menangkapnya, mengumpulkan harta karun beku yang aneh ini dalam ember dan kantong plastik. Ada pula kelompok minoritas yang mencoba memakainya di leher mereka, yang segera berakhir dengan penyesalan dingin dan leher kaku yang ironis.
+
+Laksmi Mendung, reporter cuaca veteran dari stasiun TV lokal Gema Gerimis, berdiri di tengah alun-alun kota, mencoba melaporkan kejadian itu dengan profesionalisme yang semakin menipis seiring setiap butir es bantal leher yang menimpa bahunya. "Ya, pemirsa," katanya ke kamera, menyeka serpihan es dari mikrofonnya yang kini mulai terasa dingin secara tidak menyenangkan. "Seperti yang bisa Anda lihat... eh... terjadi fenomena meteorologi yang... tidak biasa. Para ahli kami di studio... mungkin sedang sama bingungnya dengan saya saat ini. Kami belum menerima pernyataan resmi, tapi saran saya sementara ini adalah... mungkin bawa bantal Anda sendiri saat keluar rumah? Kembali ke studio, Rahmat, kalau jaringan kita belum membeku jadi es berbentuk antena parabola." Angin bertiup, membawa aroma mint basi yang menusuk hidung.
+
+## Kepanikan Sang Kolektor Konkusif
+
+Di pinggiran kota, di sebuah rumah bungalow yang catnya mulai mengelupas seperti kulit jeruk yang terlalu lama dijemur, Gunawan Gulinggong sedang mengagumi koleksi kesayangannya. Gunawan bukan kolektor biasa. Dia tidak mengumpulkan prangko, koin, atau bahkan miniatur sendok teh dari berbagai negara. Gunawan Gulinggong adalah seorang kolektor bantal leher. Bukan sembarang bantal leher, tapi bantal leher dengan *karakter*. Koleksinya mencakup lebih dari tiga ratus buah, mulai dari Barty si Bantal Beludru Merah Marun yang sombong, Sponjo si Bantal Busa Memori Ortopedi yang bijaksana, hingga Blimpy si Bantal Tiup Polkadot Hijau Neon yang selalu tampak sedikit kempis dan pesimis.
+
+Ketika butiran es pertama berbentuk bantal leher menghantam jendela ruang koleksinya dengan bunyi 'pluk' yang aneh, Gunawan mengabaikannya. Mungkin hanya burung pipit yang kebingungan. Tapi ketika 'pluk' kedua dan ketiga diikuti oleh rentetan bunyi serupa yang membentuk irama perkusi absurd, dia mendekat ke jendela. Matanya melebar. Mulutnya ternganga. Di luar, halaman rumputnya yang biasanya rapi kini dipenuhi miniatur beku dari objek obsesinya.
+
+Reaksi pertamanya adalah campuran antara kengerian eksistensial seorang kolektor sejati dan kegembiraan seorang anak kecil yang menemukan pabrik permen gratis. "T-tidak mungkin!" gagapnya. "Ini... ini penistaan! Imitasi murahan dari surga servikal!" Dia memandang Barty, yang duduk angkuh di rak paling atas. "Lihat, Barty! Mereka mencoba menirumu! Tapi mereka tidak punya keanggunanmu, kelembutanmu!"
+
+Kemudian, pikiran yang lebih mengerikan menghantamnya. Bagaimana jika... bagaimana jika hujan es ini membuat nilai koleksinya anjlok? Bagaimana jika bantal leher menjadi begitu umum, begitu *biasa*, sehingga tidak ada lagi yang menghargai keunikan Sponjo atau pesimisme Blimpy yang menyentuh? Kepanikan mulai menjalari pembuluh darahnya. Dia harus melindungi koleksinya!
+
+Dengan energi seorang martir yang mempertahankan relik suci, Gunawan mulai beraksi. Dia menarik tirai, mengunci jendela, dan mulai membentengi ruang koleksinya. Sprei tua, selimut bulu angsa palsu, bahkan beberapa keset kamar mandi yang meragukan kebersihannya, semua dipaku dan direkatkan ke dinding dan jendela, menciptakan benteng pertahanan yang lebih mirip instalasi seni avant-garde yang gagal daripada struktur pelindung.
+
+Di tengah kekacauan itu, matanya tertuju pada sebuah bantal leher biru pudar yang tergeletak di sudut, nyaris terlupakan. Itu adalah bantal tiup standar, jenis yang bisa Anda beli di toko serba ada bandara mana pun seharga kopi mahal. Tidak ada nama, tidak ada karakter. Gunawan bahkan tidak ingat kapan atau di mana dia mendapatkannya. Dia hanya menyimpannya karena... yah, karena itu bantal leher. Dia mengabaikannya, kembali fokus pada upaya penyelamatan Barty dan Sponjo. Bantal biru pudar itu tetap di sana, tampak biasa saja, hampir tidak terlihat di tengah kekacauan. Sebuah detail kecil yang tidak penting dalam drama besar penyelamatan koleksi.
+
+## Birokrasi Beku dan Solusi Setengah Matang
+
+Sementara Gunawan sibuk membangun benteng sprei, Pemerintah Kota Gerimis Raya bereaksi dengan kecepatan dan efisiensi yang menjadi ciri khas birokrasi di mana pun: lambat dan membingungkan. Setelah serangkaian rapat darurat yang lebih banyak diisi dengan perdebatan tentang siapa yang berhak memesan kopi dan donat daripada diskusi substantif, dibentuklah sebuah badan khusus: Komite Investigasi Fenomena Aerometeorologis Berbentuk Alat Bantu Servikal, atau disingkat KIFABS.
+
+Rapat perdana KIFABS diadakan di ruang serbaguna balai kota yang pengap. Dipimpin oleh Bapak Purnomo Pangkas, seorang pejabat senior yang dikenal lebih piawai memangkas anggaran daripada memecahkan masalah, rapat itu berjalan persis seperti yang diharapkan: penuh jargon, minim solusi.
+
+"Baiklah, Bapak-bapak, Ibu-ibu," Purnomo memulai, mengetuk-ngetuk mikrofon yang mengeluarkan bunyi statis. "Kita menghadapi situasi... eh... unik. Data awal menunjukkan adanya presipitasi beku dengan morfologi menyerupai... alat bantu kenyamanan leher. Divisi Meteorologi sedang menganalisis komposisi kimianya, tapi sementara itu, kita perlu membentuk sub-komite."
+
+Usulan pembentukan sub-komite disambut dengan anggukan setuju. Segera, perdebatan sengit terjadi mengenai nama-nama sub-komite tersebut. Ada Sub-Komite Analisis Dampak Psikologis Bantal Es, Sub-Komite Penanganan Logistik Pengumpulan Bantal Es (jika diperlukan), Sub-Komite Kajian Potensi Pemanfaatan Komersial Bantal Es (diusulkan oleh perwakilan dari Dinas Perdagangan), dan yang paling penting, Sub-Komite Perumusan Prosedur Tetap Pelaporan Antar-Sub-Komite.
+
+Laksmi Mendung, yang berhasil menyelinap masuk ke rapat itu dengan menyamar sebagai petugas katering (setelah mikrofonnya benar-benar membeku menjadi bongkahan es berbentuk tidak jelas), hanya bisa menggelengkan kepala. Dia mencatat dalam buku notesnya: *Hari ke-1 Invasi Bantal Leher Beku. Korban: kewarasan kolektif. Solusi pemerintah: lebih banyak rapat.*
+
+Di luar, hujan es bantal leher terus turun. Beberapa warga melaporkan efek samping aneh setelah terlalu lama terpapar: dorongan tak tertahankan untuk berbicara dengan aksen Swedia palsu, atau keinginan mendadak untuk merajut penutup botol air panas. KIFABS menanggapi laporan ini dengan mengeluarkan formulir baru: Formulir Laporan Efek Samping Non-Standar Akibat Presipitasi Beku Bentuk-U (FLENSA-PBB-U), yang terdiri dari 17 halaman dan memerlukan tiga salinan bermaterai.
+
+## Wahyu di Tengah Kekacauan Bantal
+
+Kembali ke benteng sprei Gunawan Gulinggong. Setelah berjam-jam bekerja tanpa henti, Gunawan akhirnya merasa koleksinya cukup aman. Dia duduk di lantai, terengah-engah, dikelilingi oleh mahakaryanya yang kini terbungkus lapisan pelindung kain yang meragukan. Kelelahan mulai menggerogotinya. Dia butuh sandaran. Matanya menyapu ruangan, mencari sesuatu yang bisa digunakan tanpa mengganggu Barty atau Sponjo.
+
+Pandangannya jatuh pada bantal leher biru pudar standar di sudut. "Ah, kau," gumamnya. "Setidaknya kau berguna untuk sesuatu." Dia mengambil bantal itu dan mencoba meniupnya agar lebih nyaman. Saat itulah dia menyadarinya. Ada suara desisan halus yang keluar dari katupnya. Bukan suara udara biasa, tapi desisan dingin yang aneh, disertai aroma mint basi yang samar namun familier.
+
+Penasaran, Gunawan memeriksa katup itu lebih dekat. Bukan katup tiup biasa. Ada semacam tombol kecil tersembunyi di sampingnya, dengan tulisan mini yang hampir tak terbaca: *PPM-3000 - Mode Mimpi Indah Aktif. Peringatan: Jangan gunakan di dekat medan kuantum fluktuatif atau saat tekanan atmosfer rendah.*
+
+Ingatan Gunawan berputar. Dia ingat membeli bantal ini setahun lalu dari sebuah situs lelang daring obskur. Penjualnya bernama "Prof. A. Quibble (Stok Lama - Cuci Gudang Eksperimen Gagal)". Deskripsinya samar: "Alat bantu tidur revolusioner, mungkin sedikit tidak stabil. Beli risiko tanggung sendiri." Gunawan membelinya karena harganya murah dan menambah jumlah koleksinya. Dia tidak pernah benar-benar menggunakannya.
+
+"Prototipe Pengatur Mimpi 3000..." bisik Gunawan. Dia menekan tombol kecil itu. Desisan semakin keras, dan uap dingin yang lebih pekat keluar, membawa aroma mint basi yang kuat. Tiba-tiba, sebuah teori gila tapi satu-satunya yang masuk akal dalam situasi gila ini terbentuk di benaknya. Bagaimana jika... bagaimana jika uap dari bantal prototipe gagal inilah yang bocor ke atmosfer? Bagaimana jika, dalam kondisi kelembapan tinggi dan tekanan udara aneh khas Gerimis Raya, uap ini bereaksi dengan molekul air di awan, membentuk kristal es dengan struktur molekuler yang secara kebetulan meniru bentuk... bantal leher?
+
+Penyebab kekacauan kota bukanlah invasi alien atau fenomena alam yang agung. Penyebabnya adalah barang loak murahan miliknya yang bocor di sudut ruang koleksinya. Fokus semua orang pada hujan es di luar, pada rapat KIFABS yang tidak berguna, hanyalah pengalihan perhatian dari sumber masalah sebenarnya yang tersembunyi di depan mata.
+
+## Resolusi yang... Cukup Nyaman
+
+Panik (lagi), Gunawan tahu dia harus menghentikan kebocoran ini. Tapi bagaimana? Petunjuk penggunaan tidak ada. Mencoba mencari Profesor Quibble secara daring hanya menghasilkan laman "Akun Ditutup" dan beberapa ulasan negatif tentang produk lain seperti "Penyeduh Teh Telepatis" dan "Sisir Anti-Gravitasi (Hanya Berfungsi di Bulan)".
+
+Dalam keputusasaan, Gunawan melakukan apa yang akan dilakukan oleh siapa saja yang dihadapkan pada teknologi eksperimental yang gagal dan berpotensi merusak cuaca: dia mencoba menambalnya dengan selotip dan meniupnya lebih keras, berharap tekanan balik akan menutup kebocoran. Anehnya, setelah beberapa kali tiupan kuat yang membuat wajahnya memerah seperti tomat matang, desisan itu berhenti.
+
+Hampir seketika, di luar jendela, intensitas hujan es bantal leher mulai berkurang. Bentuknya mulai kehilangan definisi, berubah menjadi gumpalan es yang lebih tradisional, lalu menjadi hujan gerimis biasa yang dingin dan membosankan – jenis cuaca yang sangat dikenal warga Gerimis Raya.
+
+Beberapa jam kemudian, KIFABS mengadakan konferensi pers darurat. Bapak Purnomo Pangkas, dengan wajah berseri-seri, mengumumkan bahwa berkat "implementasi prosedur tanggap darurat berlapis dan sinergi antar-sub-komite," fenomena anomali tersebut telah berhasil diatasi. Mereka bahkan memamerkan Formulir FLENSA-PBB-U yang telah diisi oleh beberapa warga sebagai bukti kerja keras mereka.
+
+Laksmi Mendung melaporkan dari depan balai kota, senyum sinis tersungging di bibirnya. "Ya, pemirsa, keajaiban birokrasi tampaknya telah menyelamatkan hari," katanya ke kamera. "Atau mungkin... langit hanya bosan memberi kita dukungan leher gratis. Yang jelas, Kota Gerimis Raya kembali normal... atau senormal kota yang baru saja mengalami hujan bantal leher bisa diharapkan."
+
+Namun, sesuatu telah berubah. Meskipun hujan es berhenti, aroma mint basi samar tetap tertinggal di udara selama berminggu-minggu. Lebih aneh lagi, penduduk Gerimis Raya secara kolektif tampak sedikit lebih... rileks. Orang-orang mulai tertidur di halte bus, di tengah rapat, bahkan saat mengantre kopi. Permintaan bantal leher melonjak drastis, membuat toko-toko kelontong kehabisan stok.
+
+Gunawan Gulinggong tidak pernah mengaku. Dia menyimpan Prototipe Pengatur Mimpi 3000 yang kini tertutup selotip di bagian paling belakang koleksinya, di antara Blimpy yang pesimis dan sebuah bantal leher berbentuk lobster yang dia beli karena ironi semata. Kadang-kadang, ketika tidak ada yang melihat, dia menepuk lembut bantal biru pudar itu. Dia mungkin telah secara tidak sengaja menyebabkan kekacauan massal, tetapi dia juga, mungkin, telah memberi kota itu hadiah yang tak ternilai: alasan universal untuk tidur siang. Dan itu, pikirnya sambil menguap lebar, cukup nyaman.
+
+---
+**Illustration:** "A chaotic street scene in a dreary city during a bizarre hailstorm. Instead of normal hail, tiny, semi-translucent, U-shaped neck pillows made of ice are raining down. People are reacting in absurd ways: one man is trying to shield himself with a colander, a child is gleefully catching the ice pillows in a bucket, a news reporter (Laksmi Mendung) looks exasperated as an ice pillow bounces off her microphone. In the background, a man (Gunawan Gulinggong) peeks nervously from behind a window fortified with bedsheets and duct tape. The overall style is whimsical, slightly surreal, and comedic."

@@ -1,0 +1,118 @@
+# Ketika Aritmatika Tersandung Badai Guntur
+
+Profesor Agam Agler, seorang pria yang rambutnya berdiri menantang gravitasi seolah baru saja bersalaman intim dengan stopkontak berkekuatan tinggi, sedang mengamati cakrawala melalui teropong yang lebih mirip gabungan kaleng biskuit bekas dan lensa kacamata baca neneknya. Ia melakukannya dari jendela laboratorium daruratnya, yang sebenarnya adalah loteng rumahnya yang penuh dengan kabel berantakan, tabung reaksi berdebu yang isinya sudah lama mengeras menjadi substansi misterius, dan tumpukan buku yang judulnya berkisar dari "Termodinamika untuk Pemula yang Sangat Bingung" hingga "Mengapa Awan Berbentuk Seperti Kelinci Marah: Sebuah Investigasi Puitis".
+
+Di luar, langit Kota Lengkingan Sunyi sedang murka. Awan-awan berwarna ungu kebiruan bergumpal seperti memar raksasa di wajah langit, dan gelegar guntur terdengar bukan seperti dentuman agung, melainkan lebih mirip suara dewa raksasa yang perutnya keroncongan setelah makan malam berbahan dasar nebula dan lubang hitam mini.
+
+"Ah, dia datang lagi," gumam Profesor Agler, matanya berbinar seperti lampu LED yang korsleting. "Petir Logika ku yang tercinta."
+
+Istilah "Petir Logika" adalah ciptaan Profesor Agler sendiri, sebuah teori yang, sejujurnya, hanya dipahami oleh dirinya sendiri dan mungkin seekor kecoa beruntung yang kebetulan merayap di atas diagramnya saat ia tertidur di meja kerja. Menurut Profesor, ini bukan petir biasa. Ini adalah jenis lucutan listrik atmosferik yang memiliki efek samping aneh: mengganggu hukum-hukum fundamental alam semesta, terutama yang paling dasar dan membosankan, seperti matematika. Teori ini, tentu saja, ditertawakan oleh komunitas ilmiah (yang terdiri dari dua orang pensiunan guru fisika di kota sebelah dan seorang blogger anonim yang mengklaim sebagai reinkarnasi Pythagoras).
+
+Saat itu, sebuah kilatan membutakan menyambar langit, diikuti oleh dentuman yang membuat jendela loteng bergetar hebat. Petir itu, dengan presisi yang mengerikan atau mungkin hanya kebetulan statistik yang luar biasa, menghantam puncak Menara Radio "Si Bisu Berdengung" di bukit seberang kota. Menara itu adalah struktur logam berkarat yang sudah lama ditinggalkan, konon dibangun pada era ketika radio masih dianggap teknologi sihir dan orang-orang percaya bahwa mendengarkan siaran berita bisa membuat tanaman tumbuh lebih cepat. Kini, menara itu lebih berfungsi sebagai tenggeran favorit burung gagak filosofis dan, menurut Profesor Agler, sebagai titik fokus utama Petir Logika.
+
+Profesor Agler mencatat waktu sambaran dengan stopwatch yang talinya terbuat dari karet gelang. "Pukul 14:57:03 Waktu Indonesia Bagian Agak Kacau," catatnya di buku notes kumal. "Amplitudo visual: Sangat Terang Sekali. Efek auditori: Seperti seratus troli belanja didorong menuruni tangga marmer. Potensi gangguan logis: Tinggi hingga Sangat Merepotkan."
+
+Ia kemudian meraih sebuah alat aneh yang terbuat dari gagang sapu, beberapa sendok aluminium yang dibengkokkan, dan sebuah bola disko kecil yang berputar pelan. "Detektor Kebosanan Universal," jelasnya kepada dirinya sendiri (atau mungkin kepada kecoa tadi). "Jika tingkat kebosanan kosmik di area ini meningkat secara signifikan pasca-sambaran, teoriku terbukti!" Bola disko itu tidak melakukan apa-apa, hanya memantulkan cahaya suram loteng dengan cara yang agak menyedihkan. Ini adalah salah satu peralatan Profesor Agler yang seringkali lebih bersifat dekoratif daripada fungsional, sebuah fakta yang tampaknya sering ia lupakan dalam antusiasme ilmiahnya.
+
+## Kekacauan Aritmatis di Warung Mbok Darmi
+
+Keesokan paginya, efek Petir Logika mulai merayap ke dalam kehidupan sehari-hari warga Lengkingan Sunyi dengan cara yang halus namun meresahkan. Tanda-tanda pertama muncul di Warung Mbok Darmi, pusat gosip dan sarapan lontong sayur kota.
+
+Pak Gembus, seorang pria berperut buncit yang bekerja sebagai penjaga palang pintu kereta api (meskipun jalur kereta api terdekat berjarak seratus kilometer), sedang mencoba membayar dua potong tempe goreng. "Jadi berapa, Mbok? Dua tempe, satunya seribu," katanya sambil merogoh saku celananya yang tampak lebih penuh dengan struk lotre kedaluwarsa daripada uang.
+
+Mbok Darmi, wanita tangguh yang bisa memotong bawang sambil menganalisis politik global, mengerutkan keningnya. Ia menatap dua jari yang diacungkan Pak Gembus, lalu ke tumpukan tempe di piringnya. "Satu... tambah satu..." gumamnya. Otaknya, yang biasanya secepat kalkulator superkomputer dalam menghitung untung rugi, tiba-tiba terasa seperti dipenuhi kapas. "...sama dengan... hmm..." Ia memiringkan kepalanya. "...warna nila?"
+
+Pak Gembus mengerjap. "Warna nila? Maksud Mbok, dua ribu?"
+
+"Bukan, bukan dua ribu," kata Mbok Darmi, tampak bingung. "Hasilnya itu... ya, warna nila. Seperti langit sebelum hujan badai yang membawa kesialan pada panen terong."
+
+Seorang pelanggan lain, Bu Retno, guru matematika SD yang terkenal paling sabar se-kecamatan, mencoba membantu. "Sederhana, Mbok. Satu ditambah satu itu dua. Fundamental. Dasar dari segala perhitungan." Ia mengambil dua buah kerupuk dari stoples. "Ini satu kerupuk. Ini satu lagi. Kalau digabung, jadi... jadi..." Bu Retno terdiam. Matanya membelalak ngeri saat menatap kedua kerupuk di tangannya. "...jadi... seekor tapir yang sedang bermain ukulele?"
+
+Seluruh warung hening seketika. Semua orang saling pandang dengan ekspresi campuran antara bingung, geli, dan sedikit panik. Pak Gembus perlahan-lahan meletakkan uang seribu di meja. "Saya ambil satu saja, Mbok. Takutnya kalau dua, nanti jadi perlu paspor."
+
+Keanehan ini menyebar seperti virus bersin di musim hujan. Di pasar, pedagang ikan tidak bisa menghitung jumlah kembalian, malah memberikan resep gulai ikan yang rumit. Di kantor pos, petugas loket menolak menjual prangko seharga dua ribu rupiah karena "angka dua sedang tidak kooperatif hari ini", dan menyarankan pengirim surat untuk menggunakan kombinasi prangko seribu dan tiga ribu, lalu mengambil selisihnya dalam bentuk permen jahe. Di sekolah Bu Retno, pelajaran matematika berubah menjadi sesi terapi kelompok saat murid-muridnya bersikeras bahwa 1+1 = kucing oranye, dan segitiga sama sisi kini memiliki sudut tumpul imajiner yang hanya bisa dilihat jika kau memicingkan mata sambil berdiri dengan satu kaki.
+
+Profesor Agam Agler, tentu saja, sangat gembira. Ia berkeliling kota dengan Detektor Kebosanan Universal-nya (yang bola diskonya sekarang berputar sedikit lebih cepat, atau mungkin itu hanya imajinasinya) dan sebuah formulir survei yang ia buat sendiri, menanyai orang-orang tentang pengalaman aritmatis mereka yang aneh.
+
+"Apakah Anda merasa bahwa konsep 'dua' akhir-akhir ini terasa lebih... ambigu?" tanyanya kepada seorang tukang ojek yang sedang pusing tujuh keliling karena argometernya menunjukkan tarif perjalanan sejauh lima kilometer sebagai "Gratis, tapi Anda harus menyanyikan lagu kebangsaan secara terbalik".
+
+"Ambigu, Pak?" balas tukang ojek itu. "Saya cuma tahu kemarin saya beli dua liter bensin, hari ini tangki saya isinya malah pasir pantai!"
+
+"Menarik!" seru Profesor Agler, mencatat dengan antusias. "Disrupsi logika numerik yang merambah ke ranah fisika material! Hipotesis Petir Logika semakin kuat!" Ia sama sekali tidak menyadari bahwa tukang ojek itu mungkin hanya korban penipuan di pom bensin. Sebagai narator dari kisahnya sendiri di kepalanya, Agler cenderung melihat semua kejadian sebagai konfirmasi teorinya, mengabaikan penjelasan yang lebih masuk akal atau banal.
+
+## Kunjungan Birokrasi dan Kearifan Lokal
+
+Kabar tentang kekacauan aritmatis di Lengkingan Sunyi akhirnya sampai ke telinga birokrasi, dalam bentuk laporan yang sangat membingungkan dan penuh coretan dari kantor kecamatan. Maka, datanglah Pak Bejo Pranoto, Kepala Seksi Investigasi Fenomena Atmosfer Minor dan Tetek Bengek Lainnya dari Dinas Urusan Fenomena Tak Lazim tapi Tidak Terlalu Mengganggu (DUFTLTTM).
+
+Pak Bejo adalah perwujudan birokrasi berjalan. Ia mengenakan kemeja batik lengan panjang yang kancing paling atasnya selalu terpasang, bahkan di cuaca terpanas sekalipun. Ia membawa sebuah tas kerja kulit imitasi yang menggembung penuh dengan formulir untuk setiap kemungkinan situasi, dari "Formulir Laporan Serangan Meteor Skala Mikro" hingga "Prosedur Standar Penanganan Kemunculan Spontan Kawanan Penguin di Daerah Tropis".
+
+Kunjungan pertamanya adalah ke Menara Radio Si Bisu Berdengung, lokasi utama sambaran petir. Di sana, ia menemukan pemandangan yang tak kalah aneh dari laporan yang diterimanya. Seorang wanita tua dengan rambut putih disanggul tinggi, mengenakan kebaya kembang-kembang dan celana panjang batik, sedang telaten mengompres salah satu kaki penyangga menara yang hangus dengan daun sirih tumbuk. Di sampingnya, seekor kucing belang tiga dengan tatapan mata yang dalam dan misterius duduk mengamati, sesekali menjilat cakarnya seolah sedang merenungkan makna kehidupan atau mungkin hanya sisa ikan asin dari sarapannya.
+
+"Selamat siang, Ibu," sapa Pak Bejo, mengeluarkan formulir "Laporan Kerusakan Infrastruktur Akibat Fenomena Alam Non-Geologis (Revisi 7b)". "Saya Bejo Pranoto dari DUFTLTTM. Kami menerima laporan adanya aktivitas atmosferik tak biasa di area ini."
+
+Wanita tua itu menoleh. Wajahnya penuh keriput, namun matanya bersinar jenaka. "Oh, Petir Ngambek itu?" katanya santai. "Iya, kemarin sore dia mampir lagi. Kasihan Si Bisu ini, kakinya jadi gosong." Ia menepuk-nepuk kaki menara seolah itu adalah peliharaan kesayangannya. Ini adalah Simbah Jati, sosok legendaris lokal yang dipercaya bisa berbicara dengan angin dan mengerti bahasa semut (meskipun klaim kedua ini belum pernah terverifikasi secara ilmiah, atau bahkan secara waras).
+
+"Petir... Ngambek?" ulang Pak Bejo, mencoba mencari kolom yang sesuai di formulirnya. "Apakah itu klasifikasi resmi menurut BMKG?"
+
+Simbah Jati terkekeh. "BMKG mana ngerti urusan ginian, Mas. Ini urusan Entitas Atas Sana yang Sedang Bosan Menghitung Kacang Polong. Kalau bosan, ya gitu, iseng nyetrum apa saja yang kelihatan mencolok. Kemarin Si Bisu ini diceramahi soal pentingnya kerendahan hati, makanya disamber."
+
+Pak Bejo menghela napas panjang. Ia sudah terbiasa dengan penjelasan non-standar dalam pekerjaannya. "Baik, Ibu... Jati, ya? Bisa Ibu ceritakan kronologis kejadiannya? Apakah petir tersebut mengeluarkan suara spesifik? Memiliki warna tak lazim? Dan yang paling penting, apakah Ibu sempat melihat nomor registrasi awan kumulonimbus yang bertanggung jawab?"
+
+Simbah Jati menatapnya heran. "Nomor registrasi awan? Memangnya awan itu sepeda motor, Mas?" Ia lalu menunjuk kucingnya. "Tanya saja sama Schrodinger. Dia saksi mata paling akurat. Walaupun kadang ceritanya suka berubah tergantung dia lagi mood jadi partikel atau gelombang."
+
+Kucing bernama Schrodinger itu hanya mengeong pelan, suara yang ambigu, bisa berarti "Ya, saya melihat semuanya" atau "Bisakah seseorang memberiku makan lagi?". Keberadaan kucing ini, dengan nama yang begitu mencolok bagi siapa pun yang pernah membuka buku fisika populer, adalah salah satu detail yang sering membuat Profesor Agler (yang juga datang ke lokasi tak lama setelah Pak Bejo) merasa sedikit curiga sekaligus terpesona. Apakah Simbah Jati diam-diam seorang ahli fisika kuantum pensiunan? Atau hanya kebetulan kosmik yang aneh? Agler, dalam narasinya, lebih condong pada kemungkinan kedua, karena itu lebih mendukung gagasan bahwa alam semesta memang pada dasarnya absurd.
+
+"Ah, Profesor Agler!" seru Pak Bejo, sedikit lega melihat wajah yang (relatif) lebih familiar dengan konsep ilmiah. "Anda pasti punya penjelasan yang lebih... terstruktur?"
+
+Profesor Agler segera meluncurkan presentasi impromptu tentang teori Petir Logikanya, lengkap dengan gestur tangan yang berlebihan dan penggunaan analogi yang semakin lama semakin membingungkan (melibatkan sirkuit logika, adonan kue yang salah mengembang, dan teori chaos dalam pola terbang lalat buah). Pak Bejo mencoba mencatat, tapi akhirnya menyerah dan hanya menggambar doodle awan dengan wajah marah di formulirnya.
+
+Sementara itu, Simbah Jati kembali mengompres menara. "Intinya, Mas Bejo," katanya memotong penjelasan Agler yang sudah sampai pada pembahasan kemungkinan efek petir pada konstanta Planck, "Si Bisu ini cuma butuh perhatian. Dielus-elus pakai daun sirih, diajak ngobrol baik-baik. Nanti juga logikanya balik lagi."
+
+Kucing Schrodinger tiba-tiba melompat ke atas salah satu kotak peralatan Profesor Agler yang terbuka – sebuah kotak berisi kabel-kabel berwarna-warni dan sebuah perangkat yang tampak seperti pengering rambut yang dimodifikasi dengan garpu tala. Kucing itu mengendus-endus sebentar, lalu dengan santai menggeser sebuah tombol kecil bertuliskan "Polaritas Logika: Invert/Normal". Tidak ada yang memperhatikan tindakan kucing itu. Ini adalah detail kecil, tersembunyi di tengah kekacauan dialog dan teori, sebuah benih yang ditanam tanpa disadari.
+
+## Eskalasi Absurditas dan Persiapan Klimaks
+
+Hari-hari berikutnya, Lengkingan Sunyi semakin tenggelam dalam rawa absurditas aritmatis. Bank lokal terpaksa tutup sementara setelah mesin ATM mulai mengeluarkan struk berisi puisi haiku tentang kesepian angka nol. Pertandingan catur antara dua pensiunan di taman kota berakhir imbang secara aneh ketika kedua raja secara spontan berubah menjadi pion dan menolak untuk bergerak. Konsep "dua" menjadi begitu problematis sehingga orang-orang mulai menghindarinya. Mereka memesan "satu tambah satu" kopi, membeli "sepasang kurang satu" kaus kaki, dan merayakan ulang tahun pernikahan "setelah satu tahun pertama".
+
+Profesor Agler semakin yakin bahwa Petir Logika berikutnya akan segera datang, dan kali ini, ia bertekad untuk menangkapnya atau setidaknya mengukurnya dengan lebih akurat. Ia mulai merakit "Penetralisir Disrupsi Logika" di lotengnya, sebuah konstruksi mengerikan yang melibatkan tiga payung golf, sebuah sangkar burung tua, gulungan aluminium foil sepanjang lima puluh meter, dan jantung dari alat tersebut: pemanggang roti antik yang ia modifikasi dengan menambahkan kumparan Tesla mini.
+
+"Jika aku bisa menyalurkan energi petir melalui matriks pemanggang roti ini," jelasnya pada dirinya sendiri, sambil mencoba menyolder kabel ke elemen pemanas tanpa membakar alisnya (lagi), "aku mungkin bisa membalikkan efeknya! Atau setidaknya membuat roti panggang paling logis sedunia!" Keyakinannya pada alat ini, seperti banyak keyakinan lainnya, didasarkan lebih pada harapan daripada bukti empiris. Narasi internalnya penuh dengan optimisme ilmiah yang naif.
+
+Sementara itu, Simbah Jati punya pendekatannya sendiri. Ia percaya bahwa petir berikutnya akan menjadi "Petir Final" yang akan menentukan nasib logika kota. Persiapannya melibatkan pengumpulan tujuh jenis bunga berbeda yang mekar hanya saat bulan purnama (meskipun saat itu bukan bulan purnama), merebus air dari tujuh sumber mata air yang berbeda (termasuk keran dapur), dan berlatih tarian khusus yang ia sebut "Cha-Cha Penolak Kebingungan". Ia juga menjahit jubah khusus dari kain perca berwarna cerah untuk Schrodinger, meyakini bahwa kucing itu memiliki peran penting dalam ritual tersebut.
+
+Pak Bejo, di sisi lain, terjebak dalam labirin birokrasi. Setelah laporannya tentang "Anomali Aritmatis Probabilistik Akibat Fenomena Atmosferik Tak Terklasifikasi" ditolak karena "kurang lampiran data kuantitatif mengenai tingkat ke-nila-an hasil penjumlahan 1+1", ia memutuskan untuk mengambil tindakan proaktif (dalam batas-batas peraturan, tentu saja). Ia menyiapkan "Surat Peringatan Resmi Kepada Entitas Atmosferik Tak Dikenal Pelaku Gangguan Logika Publik", yang dicetak dalam rangkap lima di atas kertas segel, lengkap dengan materai. Rencananya adalah menempelkan surat ini di tempat tertinggi yang bisa ia capai saat petir berikutnya datang, sebagai bentuk teguran formal dari pemerintah. Ia bahkan sudah meminjam tangga dari dinas pemadam kebakaran terdekat.
+
+Langit di atas Lengkingan Sunyi kembali menghitam. Angin bertiup kencang, membawa aroma ozon dan firasat akan datangnya sesuatu yang lebih aneh dari biasanya. Profesor Agler menyeret Penetralisir Disrupsi Logikanya ke halaman belakang, hampir tersandung kabelnya sendiri beberapa kali. Simbah Jati berdiri di dekat Menara Si Bisu Berdengung, mengenakan topi caping lebar yang dihiasi bunga-bunga, dengan Schrodinger (yang tampak sangat tidak nyaman dalam jubah percanya) di gendongannya. Pak Bejo, dengan helm proyek kuning di kepala dan gulungan surat peringatan di tangan, bersiap di kaki tangga pemadam kebakaran yang disandarkan ke tiang listrik terdekat (karena menara radio dianggap terlalu tidak stabil dan tidak ada dalam daftar aset resmi yang boleh ditempeli surat peringatan).
+
+## Klimaks Elektrik dan Konsekuensi Pisang Goreng
+
+Kilat pertama menyambar, menerangi pemandangan sureal itu. Profesor Agler mengarahkan payung golfnya ke awan, berharap menangkap muatan petir. Simbah Jati mulai melantunkan mantra dalam bahasa yang terdengar seperti campuran Jawa kuno dan resep masakan, sambil melakukan gerakan Cha-Cha yang kaku. Pak Bejo mulai menaiki tangga, berpegangan erat pada surat peringatannya.
+
+Lalu, petir utama datang. Bukan satu, tapi tiga kilatan bercabang menyambar hampir bersamaan. Satu menghantam langsung ujung Penetralisir Disrupsi Logika Profesor Agler, membuat alat itu meledak dalam hujan percikan api dan serpihan roti gosong. Satu lagi menyambar sangat dekat dengan Simbah Jati, membuat rambutnya berdiri lebih tegak dari rambut Profesor Agler, dan menyebabkan Schrodinger melompat dari gendongannya dengan panik, mendarat tepat di atas kotak peralatan Profesor Agler yang masih tergeletak di dekat menara – kotak yang sama tempat kucing itu sebelumnya menggeser tombol "Polaritas Logika". Sambaran ketiga menghantam puncak tiang listrik tempat Pak Bejo baru saja berhasil menempelkan surat peringatannya dengan selotip super kuat.
+
+Ada keheningan sesaat yang menegangkan setelah dentuman terakhir mereda. Lalu, hal-hal aneh mulai terjadi, tetapi berbeda dari sebelumnya.
+
+Profesor Agler, yang terlempar ke belakang oleh ledakan alatnya, duduk terbatuk-batuk. Ia mengambil sepotong serpihan logam hangus dari alatnya. "Gagal total," gumamnya kecewa. Lalu ia melihat tangannya. Ada satu serpihan di tangan kanannya, dan satu lagi di tangan kirinya. Ia menyatukannya. "Satu... tambah satu..." bisiknya, bersiap untuk jawaban aneh. Tapi yang keluar dari mulutnya adalah, "...sama dengan... dua?" Ia mengerjap. Dicobanya lagi menghitung jarinya. Satu, dua, tiga, empat, lima. Semua normal. Logika aritmatika tampaknya telah pulih.
+
+Namun, sesuatu yang lain telah berubah. Tiba-tiba, Profesor Agler merasakan keinginan yang luar biasa kuat untuk makan pisang goreng. Bukan sembarang pisang goreng, tapi pisang goreng hangat dengan taburan gula halus dan sedikit kayu manis. Keinginan itu begitu kuat hingga mengalahkan kekecewaannya karena alatnya hancur.
+
+Di dekat menara, Simbah Jati merapikan rambutnya yang berdiri. Ia juga merasakan hal yang sama. "Waduh," gumamnya. "Kok tiba-tiba pengen pisang goreng ya?" Ia melihat ke arah Schrodinger, yang sedang menjilati bulunya dengan tenang di atas kotak peralatan, seolah tidak terjadi apa-apa. Kucing itu tampak normal, kecuali matanya yang sekejap tampak bersinar dengan pemahaman matematis yang mendalam sebelum kembali ke tatapan kucing biasa.
+
+Pak Bejo turun dari tangga dengan selamat, merasa puas karena tugasnya telah dilaksanakan. Namun, ia juga merasakan dorongan aneh itu. "Aneh," katanya pada dirinya sendiri. "Peraturan dinas tidak menyebutkan prosedur standar untuk keinginan mendadak akan pisang goreng pasca-penempelan surat peringatan atmosferik."
+
+Dalam beberapa menit, seluruh Kota Lengkingan Sunyi dilanda demam pisang goreng kolektif. Orang-orang keluar dari rumah mereka, bukan lagi bingung soal matematika, tetapi bertanya-tanya di mana bisa mendapatkan pisang goreng terenak saat itu juga. Warung Mbok Darmi seketika diserbu, bukan untuk lontong sayur, tapi untuk pisang goreng (yang untungnya selalu ia sediakan). Antrean mengular panjang, dan orang-orang yang tadinya bertengkar soal hasil 1+1, kini berdebat sengit tentang apakah pisang kepok atau pisang tanduk yang lebih cocok untuk digoreng.
+
+## Epilog yang Agak Berminyak
+
+Logika matematika telah kembali normal ke Lengkingan Sunyi. Angka dua kembali menjadi angka dua yang dapat diandalkan. Kalkulator berfungsi seperti semula. Guru matematika bisa mengajar lagi tanpa perlu sesi terapi. Namun, kota itu kini memiliki obsesi baru yang aneh dan tak dapat dijelaskan terhadap pisang goreng. Festival Pisang Goreng tahunan segera dicanangkan, dan mata uang lokal sempat diusulkan untuk diganti dengan standar "Tingkat Kerenyahan Pisang Goreng".
+
+Profesor Agam Agler menulis makalah baru berjudul "Studi Kasus Korelasi Antara Fenomena Lucutan Listrik Atmosferik Anomali dan Induksi Keinginan Kolektif terhadap Kudapan Berbasis Musa Acuminata Goreng". Makalah ini, tentu saja, juga ditolak oleh semua jurnal ilmiah, tetapi menjadi sangat populer di kalangan blog resep masakan. Ia tidak pernah tahu pasti apa yang memulihkan logika atau memicu demam pisang goreng. Mungkin alatnya yang meledak? Mungkin ritual Cha-Cha Simbah Jati? Atau mungkin... hanya mungkin... tombol kecil di kotaknya yang secara tidak sengaja digeser oleh seekor kucing bernama Schrodinger saat terjadi lonjakan energi Petir Logika? Sebagai narator yang tidak sepenuhnya bisa diandalkan, Agler lebih suka percaya pada penjelasan yang paling rumit dan melibatkan teorinya sendiri, meskipun bukti kuat mengarah pada intervensi felin yang tak disengaja.
+
+Simbah Jati menganggap Entitas Atas Sana sudah menemukan hobi baru selain menyetrum menara – mungkin sekarang sedang sibuk menyempurnakan resep pisang goreng kosmik. Ia kembali merawat Si Bisu Berdengung, sesekali membawakannya sepiring pisang goreng hangat.
+
+Pak Bejo menutup kasus tersebut dengan laporan akhir yang menyatakan bahwa "situasi telah kembali kondusif dengan efek samping kuliner minor yang dapat ditoleransi". Ia menerima penghargaan internal DUFTLTTM untuk "Keberanian dalam Menghadapi Fenomena Tak Terduga dengan Kertas dan Selotip".
+
+Dan Schrodinger? Kucing itu tetap menjadi misteri. Kadang, saat tidak ada yang melihat, ia terlihat sedang mencoret-coret sesuatu di debu dengan cakarnya, gambar yang samar-samar mirip persamaan diferensial. Tapi begitu ada yang mendekat, ia akan segera berguling dan meminta dielus perutnya, menyembunyikan kedalaman intelektualnya (atau kekosongannya) di balik fasad kucing biasa yang sangat menyukai pisang goreng (terutama bagian renyahnya). Mungkin 1+1 memang kembali menjadi 2, tapi alam semesta, terutama di Lengkingan Sunyi, selalu punya cara untuk tetap sedikit... pisang.
+
+---
+**Illustration:** "An eccentric old woman in traditional Javanese kebaya and batik pants doing a clumsy Cha-Cha dance near a rusty, slightly scorched radio tower under a dark stormy sky. Next to her, a slightly frazzled man resembling a mad scientist (Professor Agler) aims a bizarre contraption made of umbrellas, a birdcage, and a toaster towards the menacing purple clouds. A fat cat wearing a tiny colorful patchwork robe (Schrodinger) is perched calmly on a toolbox nearby, seemingly unfazed. In the background, a bureaucrat in a neat batik shirt and yellow hard hat (Pak Bejo) is precariously climbing a firefighter's ladder leaned against a utility pole, trying to tape a large official-looking document to it as lightning forks across the sky. Absurd, humorous, slightly chaotic scene."

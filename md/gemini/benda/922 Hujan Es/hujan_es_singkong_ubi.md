@@ -1,0 +1,60 @@
+# Krisis Kentang Goreng Salah Alamat
+
+## Fenomena Dingin yang Mengakar
+
+Di kota Gemah Ripah Loh Jinawi Tapi Jarang Mandi – sebuah nama yang dipilih oleh komite pariwisata yang jelas-jelas kehabisan ide setelah rapat maraton selama tiga hari berturut-turut hanya dengan bekal air putih dan keripik basi – cuaca biasanya hanya mengenal dua mode: panas menyengat atau sangat panas menyengat. Maka, ketika pada suatu Selasa pagi yang seharusnya sangat panas menyengat, langit malah memutuskan untuk menghujani kota dengan butiran-butiran es seukuran kelereng jumbo, kepanikan yang terjadi lebih mirip kebingungan massal daripada teror sungguhan.
+
+Orang-orang berlarian keluar rumah bukan untuk mencari perlindungan, melainkan untuk memunguti benda-benda aneh itu dengan ekspresi campuran antara takjub dan curiga. "Ini es batu gratis?" tanya seorang bocah pada ibunya, yang sedang sibuk mencoba menangkap beberapa butir dengan panci penggorengan. "Bukan, Nak," jawab ibunya, "Ini pertanda alam sedang mencoba resep baru yang kemungkinan besar gagal."
+
+Di tengah kekacauan dingin itu, Profesor Agripinus Purnomo, satu-satunya penduduk kota yang memiliki gelar akademis lebih tinggi dari "Ahli Mengeluh Profesional" (gelar tak resmi yang dipegang mayoritas warga), sedang berada di laboratoriumnya yang lebih mirip gudang barang rongsokan yang diberi label "Area Eksperimen Ilmiah - Dilarang Menyentuh Apapun, Terutama Tombol Merah Besar Itu". Listrik baru saja padam akibat badai singkat yang menyertai hujan es, membuat Akselerator Pertumbuhan Fotosintetik Berbasis Ion Negatif™ kebanggaannya mengeluarkan bunyi *'pfft'* yang menyedihkan sebelum mati total. "Sialan," gumam Profesor Agripinus, "Padahal sedikit lagi aku berhasil membuat brokoli rasa cokelat mint." Ia tidak tahu, padamnya listrik itu adalah detail minor dalam sebuah simfoni absurditas yang baru saja dimulai.
+
+Sementara itu, di ujung lain kota, Ibu Wati, pemilik legendaris "Warung Gorengan Wati Jaya Selamanya Amin", sedang menggerutu sambil membersihkan wajan raksasanya. Hujan es membuat atap seng warungnya berbunyi seperti seribu tapir sedang bermain drum. "Hujan kok es," dumelnya, "Bikin susah orang mau jualan singkong goreng saja." Untuk mempercepat pembersihan sebelum pelanggan pagi datang, ia menggunakan sedikit deterjen anti-beku eksperimental yang ia beli dari sales keliling mencurigakan (yang mengklaim produknya juga bisa membersihkan noda masa lalu). Sisa air sabun beraroma pinus aneh itu ia buang ke tumpukan kompos di belakang warung, yang sebagian besar berisi kulit singkong dan sisa adonan tepung. Kombinasi yang, dalam skema besar alam semesta, seharusnya tidak berarti apa-apa. Seharusnya.
+
+## Ledakan Umbi Tak Terkendali
+
+Keesokan paginya, matahari kembali bersinar dengan intensitas yang seolah ingin meminta maaf atas kelakuan anehnya kemarin. Namun, permintaan maaf itu datang dengan sebuah kejutan. Singkong. Di mana-mana.
+
+Bukan sekadar singkong biasa di kebun atau pasar. Singkong-singkong ini tumbuh dengan kecepatan yang membuat atlet lari paling ambisius pun merasa minder. Pucuk-pucuk hijau menembus aspal jalanan, akar-akar berumbi menggembul di pot-pot bunga warga, bahkan beberapa dilaporkan tumbuh dari dalam saluran pembuangan, menyebabkan kemacetan lalu lintas air yang belum pernah terjadi sebelumnya.
+
+Warga Gemah Ripah, yang kemarin bingung, kini terbagi menjadi dua kubu: mereka yang panik karena invasi umbi-umbian, dan mereka yang girang karena prospek singkong goreng gratis seumur hidup. Pak Lurah Basuki, seorang pria yang keahlian utamanya adalah membentuk panitia dan menyelenggarakan rapat yang tidak menghasilkan apa-apa, segera mengumumkan pembentukan "Satgas Penanggulangan Euforia Umbi-Umbian", disingkat SPLEUBU (akronim yang butuh tiga rapat hanya untuk disepakati). Rapat pertama SPLEUBU membahas tentang desain logo satgas dan warna seragam yang paling representatif.
+
+Profesor Agripinus Purnomo, setelah berhasil menyalakan kembali generator cadangannya (yang ditenagai oleh hamster yang diberi makan biji kopi), keluar dari laboratoriumnya dan langsung disambut pemandangan singkong setinggi lutut di halaman rumahnya. Matanya berbinar. "Eureka!" serunya, meskipun tidak ada yang tahu apa yang ia temukan. "Ini pasti efek residu Ion Negatif dari Akselerator ku yang bocor saat listrik padam! Ion-ion itu pasti telah meresap ke tanah saat hujan es, mengkatalisasi pertumbuhan *Manihot esculenta* pada tingkat kuantum!"
+
+Teorinya, yang ia jelaskan dengan antusiasme meluap-luap (dan jargon ilmiah yang 90% ia karang di tempat) kepada Pak Lurah dan anggota SPLEUBU, diterima dengan anggukan kepala serius. Tentu saja, tidak ada yang mengerti sepatah kata pun, tetapi kedengarannya sangat ilmiah dan meyakinkan. Profesor Agripinus segera diangkat menjadi Konsultan Ahli SPLEUBU, posisi yang memberinya akses tak terbatas pada kopi instan dan biskuit kelapa di kantor kelurahan.
+
+## Ayam, Deterjen, dan Singkong Rasa Sabun
+
+Sementara Profesor Agripinus sibuk menyusun presentasi PowerPoint berjudul "Dampak Fluktuasi Ionik Sub-Atmosferik pada Metabolisme Umbi Pasca-Presipitasi Beku", Ibu Wati mengalami dilemanya sendiri. Stok singkongnya memang melimpah ruah, tetapi ada yang aneh. Singkong-singkong yang baru tumbuh ini, ketika digoreng, mengeluarkan aroma samar... pinus? Dan rasanya sedikit... seperti sabun?
+
+"Ini tidak benar," gumamnya sambil mencicipi singkong goreng rasa deterjen kelima hari itu. Pelanggannya mulai mengeluh. Seorang pelanggan setia bahkan berkomentar, "Bu Wati, singkong gorengnya enak sih, tapi kok habis makan ini mulut saya jadi berbusa ya?"
+
+Di tengah kebingungan singkong rasa sabun, muncul masalah baru: Grombolan Ayam Hibrida. Ini adalah hasil sampingan dari eksperimen Profesor Agripinus sebelumnya untuk menciptakan ayam yang bisa bertelur emas (hasilnya: ayam yang suka mencuri sendok perak dan memiliki kecerdasan setara balita yang terlalu banyak minum kopi). Ayam-ayam ini, yang biasanya berkeliaran di pinggiran kota, kini terlihat bergerombol di area-area dengan pertumbuhan singkong paling lebat. Mereka tidak memakannya, melainkan mematuk-matuk tanah di sekitar akar dengan intensitas aneh, seolah sedang mencari sesuatu.
+
+"Lihat!" seru Profesor Agripinus kepada Pak Lurah, menunjuk ayam-ayam itu dari jendela kantor kelurahan. "Perilaku unggas anomali! Ini pasti bukti lebih lanjut dari efek Ion Negatif! Mungkin ion itu juga mempengaruhi kecerdasan ayam!" Pak Lurah mengangguk lagi, lebih tertarik pada kemungkinan menjadikan ayam hibrida sebagai maskot baru SPLEUBU. Fokus semua orang terarah pada ayam-ayam aneh itu, mengabaikan fakta bahwa singkong di alun-alun kota kini sudah setinggi tiang bendera.
+
+Narator cerita ini, yang kebetulan memiliki akses ke catatan laboratorium Profesor Agripinus yang penuh coretan dan sisa remah biskuit, serta catatan belanja Ibu Wati yang ditulis di balik struk lama, merasa perlu menyela sejenak. Perlu dicatat bahwa Profesor Agripinus, dalam antusiasmenya, sama sekali melupakan fakta bahwa Akselerator Ion Negatifnya dirancang untuk *memperlambat* pertumbuhan, bukan mempercepatnya (itu adalah prototipe awal yang gagal total). Dan Ibu Wati, dalam kesibukannya mengeluh tentang hujan es, lupa bahwa deterjen anti-beku yang ia gunakan mengandung formula "Peningkat Busa Super Aktif" yang berbasis enzim. Enzim yang, ketika bertemu dengan pati singkong dalam kompos dan diaktifkan oleh suhu rendah serta pH tanah yang sedikit berubah akibat hujan es, secara tidak sengaja menciptakan katalisator pertumbuhan singkong paling efisien (dan paling beraroma sabun) dalam sejarah botani. Ayam-ayam itu? Mereka hanya tertarik pada residu deterjen beraroma pinus yang meresap ke tanah, mengingatkan mereka pada semir sepatu favorit Profesor Agripinus yang sering mereka coba curi.
+
+## Puncak Krisis Umbi dan Solusi Menggoreng
+
+Krisis mencapai puncaknya ketika singkong di tengah alun-alun, yang kini lebih mirip menara gading berwarna cokelat daripada tanaman pangan, mulai menunjukkan tanda-tanda ketidakstabilan struktural. Akarnya yang masif merusak fondasi kantor kelurahan, membuat Pak Lurah akhirnya panik sungguhan (bukan panik birokratis yang biasa ia tunjukkan). "Profesor! Lakukan sesuatu!" teriaknya, mengabaikan rapat SPLEUBU tentang pemilihan font untuk siaran pers.
+
+Profesor Agripinus, menyadari teorinya tentang ion negatif sama sekali tidak menjelaskan singkong raksasa atau rasa sabunnya, mulai panik. Ia mencoba menyinari singkong itu dengan berbagai laser eksperimental dari laboratoriumnya, yang hanya menghasilkan efek singkong itu berpendar sedikit kehijauan dan membuat ayam-ayam hibrida semakin tertarik.
+
+Di tengah kekacauan itu, Ibu Wati, setelah melalui proses eliminasi yang melibatkan mengendus semua bahan di dapurnya dan mengingat kembali rutinitas bersih-bersihnya saat hujan es, akhirnya menyadari sumber masalahnya. "Deterjen itu!" serunya, berlari ke alun-alun sambil membawa wajan andalannya.
+
+Ia menjelaskan penemuannya kepada Profesor Agripinus dan Pak Lurah. Profesor Agripinus awalnya skeptis ("Tidak mungkin semudah itu! Pasti ada hubungannya dengan neutrino!"), tetapi Pak Lurah, yang kantornya mulai miring, bersedia mencoba apa saja.
+
+"Jadi," kata Ibu Wati, berpikir keras sambil mengetuk-ngetukkan spatula ke dagunya. "Ayam-ayam ini suka bau deterjen pinus yang ada di tanah dekat akar singkong. Dan singkong ini tumbuh karena enzim dari deterjen itu. Bagaimana kalau..."
+
+Sebuah ide cemerlang (atau mungkin hanya putus asa) terbentuk. Dengan bantuan Profesor Agripinus (yang kini lebih kooperatif setelah egonya sedikit terluka), mereka membuat larutan penetralisir menggunakan cuka dapur dalam jumlah besar dan beberapa bahan kimia rumah tangga lainnya (yang untungnya tidak meledak). Larutan ini disemprotkan ke pangkal singkong raksasa untuk menonaktifkan enzim pertumbuhan.
+
+Tapi bagaimana cara menyingkirkan umbi raksasa itu? Di sinilah peran ayam hibrida menjadi krusial. Ibu Wati, menggunakan semua sisa singkong *normal* yang masih ia miliki, mulai menggoreng besar-besaran di pinggir alun-alun. Aroma singkong goreng asli yang gurih, tanpa sedikit pun jejak pinus, menyebar ke udara.
+
+Ayam-ayam hibrida, yang indera penciumannya ternyata sangat peka terhadap gorengan berkualitas, langsung kehilangan minat pada tanah beraroma deterjen. Mereka berbalik serempak dan menyerbu singkong raksasa itu, mematuk dan menggerogotinya dengan kecepatan luar biasa, seolah itu adalah prasmanan gratis terakhir di muka bumi. Dalam waktu beberapa jam, singkong raksasa itu hanya menyisakan serpihan-serpihan kecil.
+
+Pak Lurah, dengan sigap, segera mengadakan konferensi pers, mengumumkan keberhasilan SPLEUBU dalam mengatasi "Ancaman Umbi Skala Mega" melalui "Strategi Intervensi Unggas Terpadu". Profesor Agripinus hanya bisa tersenyum masam, sementara Ibu Wati kembali ke warungnya, bersumpah hanya akan menggunakan sabun cuci piring biasa mulai sekarang.
+
+Kota Gemah Ripah Loh Jinawi Tapi Jarang Mandi kembali normal, atau senormal kota yang baru saja mengalami invasi singkong rasa sabun dan diselamatkan oleh ayam hibrida pencuri sendok. Dan meskipun hujan es tidak pernah turun lagi, warga kota jadi sedikit lebih waspada setiap kali membeli deterjen baru. Konon, sampai hari ini, ayam-ayam di sekitar kota itu masih kadang terlihat berkumpul di depan warung Ibu Wati, berharap ada sisa singkong goreng gratis.
+
+---
+**Illustration:** "A chaotic town square dominated by a ridiculously oversized cassava tuber bursting from the pavement. Several bizarrely intelligent-looking hybrid chickens with shiny spoons tucked under their wings are pecking frantically at the giant tuber. In the foreground, an eccentric, dishevelled scientist with goggles askew (Professor Agripinus), a stern-looking woman in an apron holding a large frying pan emitting fragrant steam (Ibu Wati), and a flustered, bureaucratic official in an ill-fitting safari suit (Pak Lurah) watch the scene with mixed expressions of horror, relief, and utter confusion. The sky is clear blue. Absurdist humor style, detailed, vibrant colors, slightly fish-eye lens perspective."

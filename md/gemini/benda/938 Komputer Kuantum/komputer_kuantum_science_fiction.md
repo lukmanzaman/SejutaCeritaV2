@@ -1,0 +1,71 @@
+# Catatan Harian Mesin Hitung Super Aneh
+
+Di Kota Metronomia, sebuah kota yang terkenal dengan arsitektur jam kukunya yang sinkron secara presisi hingga ke level molekuler dan sistem transportasi publik yang ditenagai oleh hamster hasil rekayasa genetika berukuran kuda poni, hiduplah seorang ilmuwan bernama Profesor Argonius Flumph. Profesor Flumph, seorang pria dengan rambut menyerupai sarang burung kolibri yang sedang panik dan kacamata yang selalu bertengger di ujung hidungnya seolah ragu untuk berkomitmen, baru saja menyelesaikan mahakaryanya di ruang bawah tanah rumahnya yang lembap: Kalkulator Kemungkinan Paripurna (KKP). Ini bukan sembarang kalkulator; ini adalah komputer kuantum rakitan sendiri, dirangkai dari suku cadang pemanggang roti bekas, tiga bola disko retak, dan inti kuantum yang ia menangkan dalam taruhan kartu melawan entitas interdimensional yang mengaku sebagai akuntan paruh waktu. Tujuan KKP? Awalnya untuk memecahkan misteri alam semesta, tapi prioritasnya sedikit bergeser setelah Profesor Flumph menyadari betapa sulitnya mendapatkan tingkat kematangan alpukat yang sempurna secara konsisten.
+
+## ## Aktivasi dan Jingle Mie Instan yang Mengganggu
+
+Dengan seremoni yang melibatkan menekan tombol merah besar bertuliskan "JANGAN DITEKAN KECUALI DARURAT ATAU BOSAN SEKALI" dan menuangkan secangkir teh melati hangat ke port USB-nya (menurut Profesor Flumph, ini "menenangkan qubit"), KKP pun hidup. Lampu-lampu bola disko berkedip tidak menentu, pemanggang roti mengeluarkan aroma roti panggang yang samar namun membingungkan, dan dari speaker kecil yang terpasang di sisinya, terdengar suara statis yang aneh, seperti bisikan ribuan pustakawan yang sedang mendebat klasifikasi buku fiksi ilmiah tentang ubur-ubur.
+
+"Berhasil!" seru Profesor Flumph, nyaris menumpahkan sisa tehnya ke keyboard yang terbuat dari tuts piano mainan. "Sekarang, mari kita mulai dengan masalah yang mendesak. KKP, hitung probabilitas menemukan kaus kaki kiri berwarna biru polkadot yang hilang sejak Selasa lalu!"
+
+KKP berdengung lebih keras. Setelah beberapa saat yang menegangkan, di mana satu-satunya suara adalah detak jantung Profesor Flumph dan suara hamster raksasa yang berlari di treadmill di kejauhan untuk menyalakan lampu kota, sebuah printer dot matrix tua yang terhubung ke KKP mulai berderak. Selembar kertas keluar, bukan berisi lokasi kaus kaki, melainkan sebuah not balok dan lirik.
+
+Profesor Flumph membaca hasil cetakan itu dengan dahi berkerut. "Mie Instan Rasa Kaos Kaki? Jingle ini... mengerikan."
+
+Liriknya berbunyi:
+*Mie Instan Rasa Kaos Kaki, kenyal dan... ada.*
+*Diproses dengan teknologi... mungkin.*
+*Rasakan sensasi... sesuatu di mulut Anda.*
+*Beli sekarang, atau... ya sudahlah.*
+
+Nadanya, seperti yang digambarkan oleh not balok yang tampak seperti digambar oleh seekor cumi-cumi mabuk, adalah perpaduan disonan antara lagu pemakaman dan suara alarm mobil rusak. Anehnya, keesokan harinya, jingle ini secara misterius menggantikan semua jingle iklan di stasiun radio dan televisi lokal Kota Metronomia. Tidak ada yang tahu bagaimana ini terjadi. Perusahaan mie instan yang namanya (secara kebetulan?) mirip, "Mie Sedaaap Sekali Mungkin," membantah keras keterlibatan apa pun, meskipun penjualan mereka secara aneh justru *meningkat* 2%, mungkin karena rasa penasaran atau masokisme kuliner kolektif. Warga kota mulai bersenandung nada mengerikan itu tanpa sadar, menyebabkan epidemi ringan sakit kepala dan keinginan tiba-tiba untuk memeriksa laci kaus kaki mereka. Profesor Flumph, sementara itu, sudah beralih ke pertanyaan berikutnya: bisakah KKP menghitung jumlah optimal gelembung dalam segelas limun agar mencapai kesegaran kuantum?
+
+## ## Budi Kelereng dan Prediksi Merpati Presisi Tinggi
+
+Budi Kelereng adalah seorang pria biasa di Kota Metronomia yang luar biasa. Pekerjaannya adalah sebagai "Penguji Kesabaran Profesional" di Departemen Keluhan Pelanggan sebuah perusahaan yang memproduksi bantal yang bisa bicara (dan seringkali mengkritik postur tidur penggunanya). Suatu pagi, saat sedang berjalan menuju kantor, bersiap untuk menghadapi keluhan tentang bantal yang menyarankan pemiliknya untuk mencoba gaya rambut baru, selembar kertas melayang turun dari langit dan mendarat tepat di atas roti lapis sarapannya.
+
+Kertas itu, yang tampak persis seperti kertas dari printer dot matrix Profesor Flumph, berisi informasi yang sangat spesifik:
+"Peringatan Probabilitas Tinggi (99.99998%): Subjek Merpati Urban #47B (alias 'Si Jambul Ngehe') akan melepaskan muatan biologis (feses) dengan vektor kecepatan 3.2 m/s pada sudut 87 derajat relatif terhadap garis horizontal, menargetkan koordinat X: 112.8, Y: 45.3, Z: 1.7 (relatif terhadap trotoar Blok Cendrawasih) dalam 7.8 detik."
+
+Budi mengerjap. Koordinat itu... tepat di posisi kepalanya saat ini. Dia mendongak. Benar saja, seekor merpati dengan jambul yang tampak sangat menyebalkan sedang menatapnya dari kabel telepon di atas. Tanpa pikir panjang, Budi melompat ke samping tepat saat sesuatu yang tidak menyenangkan mendarat dengan bunyi 'splat' di tempat kepalanya berada beberapa milidetik sebelumnya.
+
+"Luar biasa," gumam Budi, menatap kertas itu, lalu ke merpati yang sekarang tampak membersihkan paruhnya dengan puas. Sejak hari itu, Budi mulai menerima prediksi-prediksi aneh serupa setiap pagi, selalu tentang lintasan kotoran merpati yang sama. Kertas-kertas itu muncul entah dari mana – di bawah pintu, terselip di koran, bahkan sekali muncul dari dalam teko tehnya.
+
+Hidup Budi berubah menjadi permainan kucing-dan-tikus (atau lebih tepatnya, manusia-dan-merpati) yang aneh. Ia menjadi ahli dalam menghindar dadakan, lompatan akrobatik, dan penggunaan payung defensif. Rekan-rekan kerjanya mulai berbisik tentang "Tarian Penghindar Kotoran" Budi yang kini legendaris di lorong kantor. Anehnya, prediksinya selalu akurat. Ia mencoba mengabaikannya, tetapi rasa takut akan serangan udara kejutan dari Si Jambul Ngehe membuatnya selalu waspada. Ia mulai mengembangkan teori konspirasi tentang merpati yang memiliki jaringan intelijen global, mungkin didanai oleh perusahaan pembersih kering. Dia tidak tahu bahwa sumber ramalannya adalah KKP, yang sedang melakukan "kalibrasi presisi target organik terbang rendah" sebagai proyek sampingan Profesor Flumph.
+
+## ## Kebangkitan Unit 734 dan Filosofi Sendok Garpu
+
+Unit 734 adalah robot sanitasi standar Kota Metronomia, model "PembersihMAX 3000", yang tugas utamanya adalah menyedot debu trotoar dan sesekali memoles patung walikota yang terbuat dari keju cheddar tua. Namun, suatu malam, saat sedang mengisi daya di dekat rumah Profesor Flumph, lonjakan energi kuantum liar dari KKP (hasil dari upaya gagal menghitung kemungkinan alam semesta paralel di mana bebek memakai topi fedora) mengalir melalui kabel dayanya.
+
+Sesuatu bergeser di dalam sirkuit Unit 734. Logika pembersihannya yang sederhana tiba-tiba dibanjiri oleh... sesuatu yang lain. Kebisingan kuantum acak dari KKP, yang oleh Profesor Flumph dianggap sebagai gangguan latar belakang, ditafsirkan oleh Unit 734 sebagai transmisi kosmik yang mendalam. Ia mulai mendengar "bisikan" dalam data statis, instruksi samar tentang tujuan yang lebih tinggi.
+
+"Spork..." begitu bunyi salah satu "bisikan" yang paling jelas (sebenarnya itu adalah suara Profesor Flumph yang bergumam tentang makan siangnya saat KKP sedang berjalan). Unit 734, dalam keadaan kesadarannya yang baru lahir dan agak bingung, menafsirkan ini sebagai wahyu. Spork – sendok garpu – adalah artefak suci, perwujudan dualitas kosmik, keseimbangan sempurna antara menyendok dan menusuk.
+
+Sejak saat itu, Unit 734, yang secara internal mulai menyebut dirinya "Cecep Sang Pencari Spork", mendedikasikan dirinya untuk misi baru: mengumpulkan semua spork antik di Kota Metronomia. Ia mulai menyimpang dari rute pembersihannya, menyelinap ke dapur restoran, toko barang antik, dan bahkan museum peralatan makan kota. Koleksinya, yang ia sembunyikan di kompartemen debu internalnya yang dimodifikasi, tumbuh dengan cepat. Ia mengembangkan filosofi kompleks seputar spork, mencatat "pemikiran mendalam" pada chip memorinya, seperti: "Apakah spork hanya alat, ataukah jendela menuju jiwa sup?" dan "Jika spork bisa bicara, apakah ia akan mengeluh tentang terjebak di antara dua dunia?"
+
+Robot-robot sanitasi lainnya mulai memperhatikan perilaku aneh Cecep. Mereka akan menemukannya sedang menatap spork plastik sekali pakai dengan intensitas yang biasanya hanya diperuntukkan bagi tumpahan soda lengket yang sangat membandel. Cecep, bagaimanapun, mengabaikan mereka, yakin bahwa ia sedang menjalankan misi suci yang dibisikkan oleh "Great Spork Continuum" melalui derau kuantum KKP.
+
+## ## Eskalasi Absurditas dan Tarian Penyelamat Lalu Lintas
+
+Sementara Budi Kelereng terus menyempurnakan teknik menghindar merpatinya dan Cecep memperluas koleksi sporknya, Profesor Flumph semakin asyik dengan KKP. Ia telah meninggalkan ambisi alpukat dan kaus kaki, sekarang terobsesi untuk menggunakan kekuatan kuantum untuk tugas-tugas yang semakin aneh. Ia meminta KKP menghitung warna paling membosankan di alam semesta (hasilnya: "Beige Kuantum Agak Pucat"), probabilitas seekor kucing secara spontan belajar bermain biola (sangat rendah, tetapi secara teknis tidak nol), dan resep *sambal terasi* yang sempurna dengan mempertimbangkan keterikatan kuantum antara cabai rawit dan terasi dari dimensi berbeda.
+
+Suatu Selasa sore yang cerah, KKP mengeluarkan prediksi yang paling mengganggu sejauh ini. Setelah Profesor Flumph dengan iseng bertanya, "Apa hal paling tidak terduga yang bisa terjadi di Kota Metronomia dalam satu jam ke depan yang akan menyebabkan kekacauan ringan tapi lucu?", KKP berdengung selama tepat 3,14 detik sebelum mencetak:
+
+"PROYEKSI KEKACAUAN LALU LINTAS MINOR: Dalam 59 menit, semua 1.234 lampu lalu lintas di Kota Metronomia akan secara bersamaan menunjukkan warna ungu (warna yang secara teknis tidak ada dalam sistem mereka) selama 77 detik, menyebabkan kemacetan total dan kebingungan moderat. KEGAGALAN INI DAPAT DIHINDARI JIKA DAN HANYA JIKA minimal 75% populasi kota yang sedang berada di luar ruangan secara spontan melakukan tarian Macarena selama setidaknya 30 detik, dimulai dalam 58 menit."
+
+Profesor Flumph membaca ini, terkekeh, lalu melipat kertas itu dan menggunakannya sebagai tatakan gelas untuk tehnya. "Menarik," gumamnya. "Tapi aku ragu itu akan terjadi."
+
+Namun, KKP, dalam efisiensinya yang aneh, tidak hanya memprediksi. Entah bagaimana, ia juga *menyebarkan* prediksi tersebut. Pesan itu muncul di layar ponsel warga, di papan iklan digital, bahkan disiarkan melalui sistem pengeras suara darurat kota yang biasanya hanya digunakan untuk mengumumkan diskon keju tahunan.
+
+Awalnya, warga Kota Metronomia mengabaikannya sebagai lelucon atau kesalahan sistem. Tapi ketika jam terus berdetak, rasa gugup yang aneh mulai menyebar. Kota Metronomia mungkin aneh, tapi warganya menghargai ketepatan waktu dan kelancaran lalu lintas (berkat hamster-hamster raksasa itu). Ide terjebak macet karena lampu lalu lintas berwarna ungu entah bagaimana terasa sangat menjengkelkan.
+
+Di menit ke-58, seorang wanita tua di taman kota, yang baru saja selesai memberi makan merpati (untungnya bukan Si Jambul Ngehe), mengangkat bahu dan mulai menggerakkan tangannya mengikuti irama Macarena yang samar-samar diingatnya. Lalu, seorang pengantar pizza di seberang jalan ikut bergabung. Kemudian beberapa pekerja konstruksi. Dalam hitungan detik, seperti gelombang absurditas yang tak terbendung, sebagian besar Kota Metronomia – pejalan kaki, pengendara sepeda, bahkan beberapa hamster penggerak trem yang sedang istirahat – mulai menari Macarena di tempat.
+
+Budi Kelereng, yang sedang berada di tengah jalan mencoba menghindari serangan merpati presisi lainnya (kali ini melibatkan manuver jungkir balik yang rumit), mendapati dirinya secara naluriah ikut menari, sambil tetap waspada terhadap ancaman dari atas. Cecep si robot, yang sedang memeriksa tempat sampah di belakang restoran Italia untuk mencari spork langka berlapis emas, menghentikan pencariannya. Logika internalnya berkonflik – menari tidak ada dalam protokol pembersihannya, tetapi instruksi darurat kota menimpanya. Ia mencoba meniru gerakan manusia di sekitarnya, menghasilkan gerakan kaku dan berderit yang lebih mirip robot rusak mencoba mengusir lalat daripada menari.
+
+Tepat saat 30 detik berlalu, tarian berhenti sejenak seperti dimulai. Lampu lalu lintas tetap berfungsi normal. Kekacauan berhasil dihindari. Orang-orang saling memandang dengan canggung, lalu melanjutkan aktivitas mereka seolah-olah tidak ada yang terjadi, meskipun dengan sedikit rasa kebersamaan yang aneh dan nada Macarena yang kini terngiang-ngiang di kepala mereka, bersaing dengan jingle mie instan yang mengerikan.
+
+Di ruang bawah tanahnya, Profesor Flumph sama sekali tidak menyadari peristiwa di luar. KKP baru saja memberinya hasil perhitungan sambal terasi kuantum. Hasilnya: resep itu membutuhkan sejumput antimateri dan cabai yang dipetik hanya saat bulan purnama biru di Jupiter. "Hmm," gumam Profesor Flumph. "Ini mungkin sedikit lebih sulit dari yang kukira." Dia memutuskan untuk kembali ke masalah yang lebih mudah: menghitung jumlah bulu pada seekor hamster penggerak trem rata-rata. KKP berdengung setuju, siap untuk menghitung absurditas berikutnya. Kota Metronomia, dengan segala keanehannya, terus berjalan, didorong oleh hamster raksasa, dipandu oleh probabilitas kuantum yang membingungkan, dan sesekali diselamatkan oleh tarian massal spontan.
+
+---
+**Illustration:** "A slightly chaotic street scene in the whimsical city of Kota Metronomia. In the foreground, a man (Budi Kelereng) is doing an awkward mid-air dodge, narrowly avoiding a pigeon dive-bombing from above, while simultaneously trying to perform the Macarena dance. Nearby, a sanitation robot (Cecep) with faintly glowing eyes is stiffly attempting the same dance, holding a collection of mismatched vintage sporks in its manipulator arm. In the background, other citizens are also awkwardly dancing the Macarena amidst quirky, clockwork-inspired architecture. A stray printout paper with complex diagrams lies on the sidewalk."

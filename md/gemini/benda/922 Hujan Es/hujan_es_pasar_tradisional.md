@@ -1,0 +1,56 @@
+# Konspirasi Es Batu Pasar Rebo
+
+## Langit yang Mencurigakan dan Aroma Kesialan yang Samar
+
+Pasar Rebo, sebuah entitas yang lebih mirip organisme daripada sekumpulan lapak, menggeliat di bawah langit pagi yang warnanya agak keliru. Bukan biru cerah optimis, bukan pula abu-abu muram pesimis, melainkan semburat ungu kehijauan yang aneh, seolah-olah atmosfer sedang mencoba warna baru untuk musim ini dan belum terlalu yakin dengan pilihannya. Udara terasa berat, bukan hanya karena aroma campuran ikan asin, durian setengah matang, dan keringat kolektif para pejuang rupiah, tetapi juga karena firasat kolektif bahwa sesuatu yang ganjil akan terjadi. Firasat ini biasanya diabaikan, sama seperti tanggal kedaluwarsa pada kemasan kerupuk udang diskonan.
+
+Di sudut paling strategis—artinya paling dekat dengan pintu keluar tapi paling jauh dari toilet umum—Pak Ujang sedang meratapi nasib tumpukan terpal oranye neonnya. "Oranye Neon," desahnya pada seonggok terong ungu yang kebetulan diletakkan pembeli di dekat lapaknya. "Siapa yang butuh terpal secerah ini? Ini bukan penanda landasan helikopter, ini pasar tradisional! Orang mau beli terpal buat nutup jemuran, bukan buat bikin alien salah mendarat." Terong ungu itu, tentu saja, tidak menjawab, hanya berdiam diri dengan kemartabatan sayuran yang tabah.
+
+Sementara itu, beberapa gang dari sana, Bu Retno mengasah indra keenamnya—indra diskon. Matanya menyipit, telinganya menangkap bisik-bisik kenaikan harga cabai rawit dengan presisi sonar kelelawar. Tas belanjanya, sebuah artefak berbahan karung goni yang tampaknya melanggar hukum fisika ruang dan waktu, tersampir di bahunya, siap menelan barang apa pun yang harganya turun bahkan sepersekian persen. "Langitnya aneh," gumamnya pada penjual bawang merah yang sedang sibuk memisahkan bawang busuk. "Semoga saja pertanda diskon besar-besaran." Logika Bu Retno memang beroperasi pada frekuensi yang berbeda dari kebanyakan umat manusia.
+
+Dan di lapak minuman dingin, ironi terbesar hari itu sedang berlangsung. Mas Bejo, penjual es teh manis, es jeruk peras, dan es cincau legendaris yang tingkat kekenyalannya konon bisa memprediksi cuaca (semakin kenyal, semakin cerah, menurut mitos pasar), menatap langit ungu kehijauan dengan kecemasan mendalam. "Jangan bilang..." bisiknya pada deretan gelas plastiknya. "Jangan bilang mau turun *itu*." Bagi Mas Bejo, kompetisi terberat bukanlah sesama penjual minuman, melainkan fenomena alam yang bisa menyediakan es secara gratis dan, lebih buruk lagi, tanpa perlu beli minumannya.
+
+## Rentetan Kejutan Beku dan Kekacauan Terstruktur
+
+Tepat pukul sembilan lewat tujuh belas menit—waktu yang tercatat pada jam dinding digital lapak jam tangan KW Super yang selalu lebih cepat tiga menit—butir pertama jatuh. Bukan rintik hujan biasa. Bukan pula gerimis manja. Ini adalah bongkahan es. Seukuran kelereng besar. Mendarat dengan bunyi 'pluk' yang memuaskan di permukaan es cincau Mas Bejo, menciptakan riak kecil yang mengganggu ketenangan lapisan santan.
+
+"Nah, kan!" seru Mas Bejo, lebih pada dirinya sendiri daripada pada pelanggan yang baru saja memesan es teh tanpa es (sebuah permintaan yang selalu dianggap Mas Bejo sebagai penghinaan pribadi).
+
+Lalu butir kedua jatuh. Seukuran bola pingpong. Menimpa tumpukan terpal oranye neon Pak Ujang dengan bunyi 'gedebuk' yang kurang memuaskan tapi cukup mengejutkan. Pak Ujang mendongak, matanya membelalak. "Ini dia!" pekiknya, bukan karena takut, tapi karena secercah harapan bisnis yang absurd. "Terpal! Terpal anti-badai es! Diskon khusus badai!"
+
+Kemudian, langit seolah memutuskan untuk berhenti main-main. Rentetan es batu seukuran kepalan tangan bayi mulai menghujani Pasar Rebo. Bunyinya bukan lagi 'pluk' atau 'gedebuk', melainkan simfoni 'BRAK!', 'DUK!', 'PRANG!', dan sesekali 'ADUH!' dari pengunjung yang kurang beruntung.
+
+Kekacauan pun meledak, tetapi ini Pasar Rebo. Kekacauan di sini memiliki struktur tersendiri, semacam koreografi panik yang sudah dilatih secara tidak sadar selama bertahun-tahun. Para pedagang sayur dengan sigap menggunakan keranjang bambu sebagai helm darurat. Penjual ikan asin berlindung di balik tumpukan ikan terinya, berharap aroma menyengat bisa menangkal es. Penjual pakaian menggunakan manekin sebagai tameng berjalan.
+
+**Sudut Pandang Pak Ujang:** Ini adalah momennya. Dengan semangat seorang martir bisnis, Pak Ujang mulai menggelar terpal oranye neonnya yang paling besar. "Lindungi diri! Lindungi dagangan! Terpal kualitas super, tahan banting, tahan es, tahan pandangan nyinyir tetangga!" teriaknya, mencoba menyaingi suara hujan es. Beberapa orang melirik, tapi lebih banyak yang sibuk mencari perlindungan yang lebih solid, seperti kolong meja atau belakang gerobak bakso yang kebetulan lewat. Ironisnya, warna oranye neon yang dibencinya kini membuatnya terlihat jelas di tengah kekacauan, seperti mercusuar keselamatan yang terbuat dari plastik murah.
+
+**Sudut Pandang Bu Retno:** Sementara yang lain panik mencari perlindungan, Bu Retno justru bergerak *menuju* pusat kekacauan. Logikanya sederhana: pedagang panik = daya tawar lemah = diskon maksimal. Dengan tutup panci aluminium di kepala sebagai pelindung improvisasi dan tas karung goni sebagai perisai, ia menerobos kerumunan. "Pak! Terongnya jadi berapa ini kalau beli sekilo sambil kehujanan es?" tanyanya pada pedagang sayur yang sedang meringkuk di bawah meja, mencoba melindungi beberapa ikat kangkung layaknya melindungi pusaka keluarga. "Lima ribu saja, Bu! Ambil! Ambil semua!" jawab si pedagang, lebih fokus pada bongkahan es yang baru saja menghancurkan timbangannya. Mata Bu Retno berbinar. Misinya berhasil.
+
+**Sudut Pandang Mas Bejo:** Mas Bejo berdiri terpaku di depan lapaknya. Gelas-gelas plastiknya kini penuh dengan es batu gratisan dari langit. Beberapa berbentuk aneh, ada yang mirip miniatur bebek, ada yang seperti kunci Inggris kecil. Ironi situasi ini begitu menusuk hingga ia merasa ingin tertawa dan menangis secara bersamaan. Bisnis esnya hancur oleh invasi es dari dimensi lain. Atau mungkin ini hanya cuaca buruk biasa yang sedikit berlebihan. "Mungkin... mungkin ini bisa jadi peluang?" gumamnya, memungut es batu berbentuk bebek. "Es Batu Langit Organik? Edisi Terbatas?" Otaknya mulai berputar, mencari cara mengubah bencana menjadi cuan.
+
+Di tengah hiruk-pikuk, Pak Kumis, petugas keamanan pasar dengan kumis lebih tebal dari alisnya, muncul sambil meniup peluitnya dengan nada panik yang tidak ada dalam buku panduan. "Tenang! Tenang semua!" teriaknya, meskipun suaranya tenggelam oleh suara es menghantam atap seng. "Ikuti Prosedur Operasional Standar Bencana Es Batu Tak Terduga pasal satu ayat... eh... ayat berapa ya?" Ia merogoh sakunya, mengeluarkan secarik kertas lecek yang jelas baru ditulis beberapa menit lalu. "Ayat satu: Jangan panik! Ayat dua: Jika sudah terlanjur panik, usahakan panik dengan teratur!"
+
+## Terpal Oranye, Ayam Hilang, dan Resolusi yang Lembek
+
+Hujan es berlangsung selama tujuh menit yang terasa seperti tujuh puluh tahun, lalu berhenti se mendadak ia dimulai. Langit masih ungu kehijauan, seolah puas dengan eksperimennya. Pasar Rebo kini tampak seperti medan perang pasca-serangan artileri es. Lapak-lapak penyok, barang dagangan berserakan, dan lapisan es batu aneka bentuk menutupi lantai becek.
+
+Fokus pasar tiba-tiba bergeser. Bukan lagi tentang hujan es, tapi tentang hilangnya Si Jago, ayam jantan legendaris milik Mak Ijah, penjual jamu gendong. Si Jago terkenal karena kokoknya yang merdu dan kemampuannya mematuk dompet pencopet. Mak Ijah meraung-raung, menyalahkan hujan es, pemerintah, dan konspirasi pedagang daging ayam.
+
+Di sinilah terpal oranye neon Pak Ujang menemukan takdirnya. Saat Pak Kumis mencoba mengorganisir pencarian Si Jago (menggunakan "Prosedur Pencarian Aset Pasar Bernilai Tinggi yang Hilang Akibat Fenomena Atmosfer Abnormal"), warna mencolok terpal Pak Ujang terlihat dari ujung gang.
+
+"Itu! Pakai itu untuk menangkapnya!" seru seseorang, menunjuk terpal Pak Ujang.
+
+Entah bagaimana logikanya, ide itu menyebar seperti api. Sekelompok pedagang dan pembeli yang bersemangat (termasuk Bu Retno, yang melihat potensi negosiasi harga telur ayam jika Si Jago ditemukan) merebut terpal terbesar Pak Ujang. Dengan manuver yang mengingatkan pada adegan penangkapan banteng liar di film koboi kelas B, mereka berhasil menyudutkan Si Jago yang ternyata hanya bersembunyi di balik tumpukan karung beras sambil mematuki sepotong es batu berbentuk aneh. Terpal oranye neon itu dijatuhkan dari atas, menjerat Si Jago dengan aman (dan sedikit terhina).
+
+Pak Ujang, yang terpalnya kini sedikit robek dan berbau ayam, mendapati dirinya dibayar ganti rugi plus bonus "jasa kepahlawanan terpal" oleh Mak Ijah yang bersyukur. Tumpukan terpalnya yang lain mendadak laku keras, bukan untuk perlindungan, tapi karena orang-orang percaya terpal oranye neon Pak Ujang membawa keberuntungan penemuan barang hilang. Sebuah kesalahpahaman yang menguntungkan.
+
+Bu Retno, setelah berhasil menawar harga hampir semua barang di radius lima meter selama kekacauan, pulang dengan tas karung goni yang menggembung penuh barang-barang tak terduga: sekilo terong diskon hujan es, tiga sisir pisang penyok, satu set sendok garpu plastik motif bunga (yang ia yakini akan jadi barang antik suatu hari nanti), dan sepotong es batu berbentuk miniatur Menara Eiffel yang mulai mencair.
+
+Mas Bejo? Ia mengumpulkan es batu berbentuk aneh sebanyak mungkin, memasukkannya ke dalam termos super besarnya, dan mengganti papan menunya: "ES BATU LANGIT ORGANIK: Bentuk Acak, Rasa Misterius! Harga Promo Kebencanaan!" Anehnya, orang-orang penasaran dan membeli.
+
+Pak Kumis meniup peluitnya sekali lagi, kali ini dengan nada lega yang sumbang. "Situasi terkendali! Kembali beraktivitas seperti biasa! Ingat, laporkan jika menemukan es batu berbentuk mencurigakan!"
+
+Pasar Rebo perlahan kembali ke ritme normalnya, atau setidaknya, versi normal pasca-hujan-es-sebesar-kepalan-tangan. Lantai masih licin, beberapa atap masih bocor, dan aroma vanila samar (entah dari mana) masih tercium di udara. Tapi roda ekonomi harus tetap berputar, tawar-menawar harus tetap sengit, dan misteri langit ungu kehijauan tetap menjadi topik gosip paling hangat, setidaknya sampai ada diskon besar berikutnya. Pak Ujang menghitung uangnya sambil tersenyum tipis, merenungkan betapa absurdnya jalan rezeki yang melibatkan terpal oranye neon dan ayam jago pemberani.
+
+---
+**Illustration:** "An absurd scene in a chaotic traditional Indonesian market during a hailstorm with fist-sized hailstones. In the foreground, a middle-aged woman (Bu Retno) wearing a cooking pot as a helmet is enthusiastically haggling over eggplants with a terrified vendor hiding under his stall. Nearby, another vendor (Pak Ujang) is dramatically trying to sell a bright neon orange tarpaulin amidst the falling ice. In the background, people are running in panic, using baskets and random objects as shields. The sky has a strange greenish-purple hue. Style: Cartoonish, humorous, slightly surreal."

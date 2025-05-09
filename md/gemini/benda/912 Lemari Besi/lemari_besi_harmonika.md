@@ -1,0 +1,62 @@
+# Melodi Monoton dalam Perut Logam Menguap
+
+Di kota Kromatikapolis yang terkenal dengan peraturan penomoran awan kumulus berdasarkan tingkat keputihan relatif dan industri utamanya memproduksi kaus kaki yang hanya cocok untuk kaki kiri, hiduplah seorang pensiunan penemu bernama Profesor Albius Von Klept. Beliau dikenal bukan karena mesin pembuat hujan gerimis aroma melati ciptaannya (yang sayangnya lebih sering menghasilkan hujan air acar), melainkan karena sebuah lemari besi yang tampak biasa saja di sudut ruang kerjanya yang berantakan. Lemari besi ini, yang dinamainya dengan penuh ironi 'Besi Berbisik', bukanlah pusaka keluarga atau brankas bank yang canggih. Keistimewaannya terletak pada kemampuannya yang absurd: membuat siapa pun yang mencoba membukanya secara paksa akan dilanda kebosanan akut hingga tertidur atau memutuskan untuk menekuni hobi baru seperti mengumpulkan capitan kuku bekas.
+
+Di dalam Besi Berbisik yang konon tak tertembus oleh semangat membara pencuri mana pun (lebih karena mekanisme pembuat jenuhnya daripada kunci bajanya), hanya tersimpan satu benda pusaka keluarga Von Klept yang paling tidak berguna: sebuah harmonika tua yang sedikit penyok dan teroksidasi, bernama 'Si Melodi Merana'. Harmonika ini, menurut legenda keluarga yang mungkin diciptakan Profesor Klept sendiri setelah minum terlalu banyak sirup obat batuk rasa durian, mampu memainkan satu melodi spesifik yang bisa meruntuhkan pertahanan emosional semut paling tabah sekalipun, atau setidaknya membuat pendengarnya ingin segera mengecek apakah kompor sudah dimatikan.
+
+## ## Kedatangan Tamu Tak Diundang Berwarna Oranye Mencolok
+
+Suatu Selasa pagi yang warnanya—menurut papan pengumuman kota—adalah 'Abu-abu Kecewa Ringan', ketenangan laboratorium Profesor Klept terusik. Bukan oleh ledakan kecil dari eksperimen terbaru (kali ini mencoba membuat selai roti dari debu loteng), melainkan oleh kehadiran Kucing Jingga. Kucing Jingga bukanlah seekor felin harfiah, melainkan nama alias dari seorang pencuri paling terkenal—sekaligus paling tidak kompeten—di Kromatikapolis. Julukannya berasal dari pakaian terusan parasut berwarna oranye terang benderang yang selalu ia kenakan saat beraksi, dengan alasan "agar mudah ditemukan jika tersesat di lorong gelap," sebuah logika yang membuat para penegak hukum seringkali hanya perlu mengikuti jejak cahaya menyilaukan. Ironisnya lagi, Kucing Jingga memiliki alergi parah terhadap debu, yang membuat profesi menyelinap di tempat-tempat terlantar menjadi tantangan bersin tersendiri.
+
+Target Kucing Jingga hari ini adalah Si Melodi Merana. Bukan karena nilai intrinsiknya (yang diperkirakan setara dengan tiga buah klip kertas bekas), melainkan karena rumor yang beredar di kalangan dunia hitam bawah tanah (yang rapatnya sering diadakan di kedai kopi yang menjual espreso basi). Rumor tersebut—yang tanpa sengaja disebar oleh Profesor Klept saat menjelaskan konsep 'informasi tak berguna' kepada tukang posnya—menyebutkan bahwa harmonika itu menyimpan kunci menuju relaksasi ultimat, sebuah frekuensi sonik yang bisa membuat pikiran tenang seperti permukaan danau beku di bulan Juli (di belahan bumi utara, tentu saja). Kucing Jingga, yang selalu stres karena dikejar-kejar anjing pudel tetangga dan tagihan listriknya, sangat mendambakan relaksasi ini.
+
+"Profesor!" seru Kucing Jingga, suaranya sedikit teredam oleh masker anti-debu bergambar hamster tersenyum yang ia kenakan. Ia berdiri di depan Besi Berbisik, tangannya memegang linggis kecil yang lebih cocok untuk membuka kaleng biskuit daripada lemari besi. "Aku datang untuk... uh... meminjam harmonika relaksasi itu! Untuk tujuan... penelitian pribadi!"
+
+Dari balik tumpukan buku tentang 'Teori Kuantum Kaus Kaki Ganjil', suara Profesor Klept terdengar melalui sebuah pipa suara antik yang terhubung dari ruang kerjanya. "Ah, Kucing Jingga. Selamat datang. Terlambat lima menit dari jadwal perkiraan kedatangan pencuri rata-rata. Perlu kuingatkan, lemari besi itu dilindungi oleh medan kebosanan kuantum tingkat lanjut. Saran saya, coba pikirkan tentang proses pengeringan cat dinding warna krem. Itu mungkin bisa membantumu membangun toleransi."
+
+Kucing Jingga mengabaikan saran itu. Ia mendekati lemari besi, linggis terangkat. Namun, begitu ia menyentuh permukaan logam dingin itu, gelombang rasa jenuh yang aneh mulai menjalari tubuhnya. Tiba-tiba, ia merasa sangat ingin tahu tentang sejarah penjepit kertas atau pola migrasi plankton di Laut Banda.
+
+## ## Pertempuran Melawan Kejenuhan yang Menguap
+
+Percobaan pertama Kucing Jingga adalah menggunakan kekuatan kasar. Ia mengayunkan linggisnya ke arah pintu Besi Berbisik. Namun, alih-alih bunyi dentangan logam yang memekakkan telinga, yang terdengar hanyalah bunyi 'pluk' yang sangat tidak memuaskan, seolah ia baru saja memukul sebantal puding vanila raksasa. Rasa bosan semakin menjadi. Ia mulai berpikir tentang betapa menariknya jika awan punya nomor seri.
+
+"Tidak berhasil, eh?" suara Profesor Klept kembali terdengar dari pipa suara, nadanya geli. "Mungkin kau perlu pendekatan yang lebih... lembut? Coba ceritakan lelucon yang sangat tidak lucu. Siapa tahu dia punya selera humor yang buruk."
+
+Kucing Jingga, dalam keputusasaannya, mencoba taktik baru. Ia mengeluarkan sebuah kemoceng dari tasnya (selalu siap sedia karena alerginya) dan mulai menggelitik lubang kunci lemari besi. "Hei, Besi Berbisik," katanya dengan suara dibuat-buat ceria, "Kenapa ayam menyeberang jalan? Karena... karena jalanannya ada di sana?" Ia menunggu reaksi. Tidak ada. Hanya desisan halus dari dalam lemari besi, yang terdengar seperti rekaman kuliah tentang klasifikasi lumut kerak yang diputar dengan kecepatan sangat lambat. Medan kebosanan semakin kuat. Kucing Jingga mulai menguap lebar, matanya terasa berat. Ia hampir saja memutuskan untuk menyerah dan menekuni karier sebagai penata gaya rambut boneka.
+
+Selama beberapa jam berikutnya, Kucing Jingga mencoba berbagai metode absurd: membacakan puisi buruk tentang kesepian kaus kaki, mencoba menghipnotis lemari besi dengan jam saku ayahnya (yang berhenti bekerja sejak tahun 1987), bahkan mencoba 'membalas' kebosanan lemari besi dengan menceritakan detail liburannya ke pabrik pengolahan margarin tahun lalu. Setiap usahanya hanya memperkuat aura kejenuhan di sekitar Besi Berbisik. Profesor Klept sesekali memberikan komentar sarkastik atau saran yang sengaja menyesatkan melalui pipa suara, tampak menikmati pertunjukan tersebut lebih dari menikmati teh sorenya yang beraroma lavender dan baut karatan.
+
+Di tengah salah satu usahanya yang paling aneh—mencoba berkomunikasi dengan lemari besi menggunakan bahasa isyarat yang ia ciptakan sendiri berdasarkan gerakan daun tertiup angin—Kucing Jingga secara tidak sengaja menyenggol tas pinggangnya. Dari dalamnya terjatuh sebuah benda kecil: harmonika plastik murahan berwarna biru pudar. Ini adalah harmonika yang selalu ia bawa, bukan untuk musik, tapi sebagai semacam 'kartu nama sonik'. Ia biasa meniupnya dengan nada sumbang sebelum melakukan aksi (yang biasanya gagal), sebagai penanda kedatangannya yang khas.
+
+## ## Harmoni yang Tidak Disengaja dan Tidur Siang yang Tidak Direncanakan
+
+Saat Kucing Jingga membungkuk untuk mengambil harmonika plastiknya, rasa frustrasi dan kantuk akibat medan kebosanan Besi Berbisik mencapai puncaknya. Sambil menggerutu tentang betapa tidak adilnya dunia bagi pencuri yang alergi debu dan menyukai relaksasi, ia secara refleks meniup harmonika plastiknya. Bukan nada sumbang pengumumannya yang biasa, melainkan serangkaian nada acak yang keluar begitu saja—nada-nada yang lahir dari kejengkelan murni dan keinginan untuk sekadar membuat suara berisik.
+
+Anehnya, saat nada-nada itu—yang terdengar seperti kucing terjepit pintu dikombinasikan dengan bunyi alarm kebakaran rusak—mengudara, desisan halus dari Besi Berbisik berhenti. Medan kebosanan yang menyesakkan tiba-tiba lenyap, digantikan oleh keheningan yang hampir terasa aneh. Lalu, dengan bunyi 'klik' yang sangat pelan dan antiklimaks, pintu Besi Berbisik terbuka sedikit.
+
+Kucing Jingga ternganga. Profesor Klept, yang mengamati melalui lubang intip rahasia, juga sedikit terkejut. Rupanya, frekuensi acak yang dihasilkan harmonika plastik murahan itu secara kebetulan adalah 'kode pembatal kebosanan' yang Profesor Klept programkan sebagai lelucon—sebuah urutan nada yang sangat tidak mungkin terpikirkan oleh siapa pun, kecuali mungkin oleh seseorang yang meniup harmonika plastik karena kesal.
+
+Dengan jantung berdebar (lebih karena potensi relaksasi daripada keberhasilan mencuri), Kucing Jingga mendorong pintu Besi Berbisik hingga terbuka lebar. Di dalamnya, tergeletak di atas bantalan beludru berwarna ungu kusam, adalah Si Melodi Merana. Tampak tua, sedikit berkarat, namun memancarkan aura... biasa saja. Tidak ada cahaya magis, tidak ada bisikan rahasia. Hanya sebuah harmonika tua.
+
+"Akhirnya!" bisik Kucing Jingga. Ia meraih Si Melodi Merana, merasakan logam dingin di tangannya. Inilah kunci relaksasi ultimat! Ia mengangkat harmonika itu ke bibirnya, menarik napas dalam-dalam, siap memainkan melodi yang akan menenangkan jiwanya yang selalu gelisah.
+
+Ia meniup.
+
+Nada pertama yang keluar memang merdu, namun dalam cara yang aneh dan melankolis. Nada kedua lebih kompleks, seperti notasi musik yang ditulis oleh seorang filsuf yang sedang sedih karena kehilangan sendok favoritnya. Nada ketiga... Kucing Jingga bahkan tidak sempat memainkannya. Kombinasi melodi yang rumit dan nuansa kesedihan kosmik yang terkandung dalam dua nada pertama itu begitu kuat, begitu membuai, hingga Kucing Jingga merasa kelopak matanya seberat jangkar kapal tanker. Dunianya menjadi kabur, pikirannya melayang ke tempat di mana domba-domba melompat pagar dengan gerakan lambat yang hipnotis. Detik berikutnya, ia sudah tertidur pulas di lantai, harmonika Si Melodi Merana terlepas dari genggamannya, mendarat dengan bunyi 'ting' lembut di atas karpet.
+
+## ## Epilog: Siklus Kebosanan Berulang
+
+Profesor Albius Von Klept keluar dari balik tumpukan buku, senyum geli terukir di wajahnya. Ia melangkah melewati Kucing Jingga yang mendengkur halus (dengkuran yang, anehnya, terdengar mirip bunyi mesin faks rusak), dan mengambil Si Melodi Merana.
+
+"Ah, Melodi," gumamnya pada harmonika itu. "Selalu berhasil. Terlalu rumit, terlalu menyedihkan, terlalu efektif untuk membuat orang tertidur sebelum mencapai bagian yang benar-benar... membosankan."
+
+Ia meletakkan kembali harmonika itu ke dalam Besi Berbisik, di atas bantalannya. Kemudian, ia mengeluarkan sebuah kaset rekaman baru dari sakunya. "Kurasa kuliah tentang klasifikasi lumut kerak sudah agak basi," katanya pada dirinya sendiri. "Waktunya memperbarui sistem keamanan." Ia memasukkan kaset baru itu ke dalam mekanisme pemutar di dalam lemari besi. Labelnya bertuliskan: "Sejarah Lengkap Cat Dinding Warna Beige: Volume 1 dari 73".
+
+Dengan hati-hati, ia menutup pintu Besi Berbisik. Bunyi 'klik' pelan kembali terdengar saat pintu terkunci. Desisan halus yang baru, yang terdengar seperti penjelasan monoton tentang perbedaan antara krem gading dan krem pasir, mulai terdengar samar dari dalam lemari besi.
+
+Profesor Klept menatap Kucing Jingga yang masih tertidur pulas. "Mungkin sebaiknya aku biarkan dia tidur sebentar," pikirnya. "Relaksasi ultimat, katamu? Kurasa tidur siang yang nyenyak adalah hal terdekat yang bisa kau dapatkan di Kromatikapolis."
+
+Ia kembali ke ruang kerjanya, siap melanjutkan eksperimen selai debu lotengnya, meninggalkan Kucing Jingga untuk bermimpi tentang domba berserial number dan lemari besi yang menguap. Siklus absurditas di Kromatikapolis terus berlanjut, diiringi latar belakang desisan tentang nuansa warna beige.
+
+---
+**Illustration:** "A comically inept cat burglar wearing a bright orange jumpsuit and a hamster-print dust mask, fast asleep on the floor next to an old, slightly boring-looking safe. The safe door is slightly ajar. A tarnished, antique harmonica lies near the burglar's hand. In the background, an eccentric old professor with wild hair peeks out from behind a stack of books, holding a cassette tape labeled 'History of Beige Paint Vol. 1', looking amused. The room is cluttered with strange inventions and has a slightly off-key, whimsical feel."

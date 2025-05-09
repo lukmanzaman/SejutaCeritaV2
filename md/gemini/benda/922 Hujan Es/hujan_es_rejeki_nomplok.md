@@ -1,0 +1,62 @@
+# Fenomena Teko Terbang di Kembang Sepatu
+
+## Anomali Meteorologis yang Mengganggu Jadwal
+
+Jarwo Klemis adalah pria yang hidup berdasarkan presisi. Jadwalnya disusun dengan ketelitian seorang ahli bedah saraf yang juga merangkap sebagai pustakawan fanatik. Pukul 14:00 hingga 16:00 setiap Selasa adalah waktu sakral untuk mengurutkan koleksi perangkonya, sebuah ritual yang melibatkan pinset steril, kaca pembesar berkekuatan tinggi, dan daftar periksa yang lebih rumit dari manual perakitan pesawat antariksa Swedia. Hari itu, fokusnya tertuju pada seri 'Fauna Langka Burundi 1978', khususnya pada varian warna yang sedikit pudar pada gambar trenggiling pemalu.
+
+Tepat pukul 14:17, saat Jarwo sedang membandingkan tingkat kepudaran antara dua perangko trenggiling yang nyaris identik dengan intensitas seorang filsuf yang merenungkan makna keberadaan, sebuah suara menggelegar memecah keheningan steril ruang kerjanya. Bukan sekadar suara hujan biasa, melainkan rentetan benturan keras di atap seng rumahnya di Kota Kembang Sepatu, seolah-olah sekawanan tapir sedang bermain sepatu roda di atas sana.
+
+"Gangguan!" desis Jarwo, alisnya berkerut membentuk garis yang menyerupai grafik seismograf saat terjadi gempa kecil. Jadwalnya, oh jadwalnya yang berharga, kini ternoda oleh fenomena akustik yang tidak terencana. Dengan enggan, ia meletakkan pinsetnya (di tempat yang sudah ditentukan, tentu saja) dan berjalan ke jendela, siap melontarkan teguran keras pada sumber keributan, entah itu anak-anak nakal, burung camar obesitas, atau, kemungkinan yang paling masuk akal menurut pengalamannya, tetangganya yang eksentrik sedang menguji coba mesin pembuat popcorn bertenaga roket lagi.
+
+Namun, yang dilihatnya bukanlah popcorn atau tapir. Langit yang tadinya cerah kini menurunkan hujan, tapi bukan air. Benda-benda kecil berwarna putih berjatuhan dengan kecepatan mengkhawatirkan, memantul di jalan aspal dan halaman rumput dengan bunyi ‘plink-plonk’ yang aneh. Jarwo membuka jendela sedikit, hawa dingin langsung menyergap. Ia mengulurkan tangan, dan sebuah benda kecil mendarat di telapaknya. Dingin, keras, dan... berbentuk seperti teko keramik mini. Lengkap dengan pegangan mungil dan corong kecil, bahkan ada pola samar seperti bunga aster di permukaannya. Es. Hujan es berbentuk teko.
+
+"Tidak masuk akal," gumam Jarwo. Ini jelas tidak ada dalam perkiraan cuaca Dinas Meteorologi, Klimatologi, dan Geofisika Kembang Sepatu (DMKGKS), yang biasanya hanya akurat dalam memprediksi cuaca kemarin.
+
+## Kepanikan Keramik dan Keingintahuan Kuliner
+
+Pintu depan rumah sebelah terbuka dengan keras. Bu Parmi Gendut, seorang wanita yang tampaknya hidup dalam keadaan waspada permanen terhadap segala jenis konspirasi, baik yang melibatkan alien reptil maupun kenaikan harga bawang merah, melesat keluar dengan payung bermotif polkadot yang tampak kurang efektif melawan hujan benda padat.
+
+"Invasi! Sudah kuduga!" jeritnya, matanya membelalak liar ke langit. "Mereka datang! Para penguasa keramik dari dimensi ketujuh! Ini pasti ulah pemerintah yang mencoba mengendalikan pikiran kita dengan porselen subliminal!"
+
+Jarwo menghela napas. Teori Bu Parmi selalu melibatkan dimensi ketujuh atau pemerintah, seringkali keduanya. "Bu Parmi," kata Jarwo dengan nada lelah, "itu hanya hujan es. Bentuknya memang... tidak konvensional."
+
+"Tidak konvensional? Jarwo, buka matamu! Ini jelas teknologi alien! Mungkin mereka ingin kita terbiasa dengan bentuk peralatan minum mereka sebelum mereka mendarat dan memaksa kita minum teh herbal aneh mereka!" Bu Parmi mulai mengumpulkan beberapa es teko dengan panik, seolah itu adalah bukti krusial untuk persidangan antar-galaksi.
+
+Dari ujung jalan, terdengar bunyi 'ting-ting-ting' yang familiar. Pak Gembul, dengan gerobak baksonya yang legendaris (dikenal karena kuahnya yang misterius namun adiktif), mendorong gerobaknya dengan santai, tampaknya tidak terlalu terganggu oleh hujan peralatan minum beku. Ia berhenti di dekat rumah Jarwo, mengamati sebutir es teko yang mendarat di dekat rodanya.
+
+"Wah, es teko," katanya dengan nada datar, lebih seperti pengamatan daripada keterkejutan. "Lumayan ini. Kalau ukurannya pas, bisa buat cetakan es batu untuk es teh pelanggan. Gratis lagi." Ia mengambil beberapa butir, menimbangnya di tangan, lalu mengangkat bahu. "Kecil banget, ya? Nggak praktis buat kuah bakso juga."
+
+Sementara Bu Parmi terus bergumam tentang frekuensi porselen dan Pak Gembul merenungkan potensi bisnis es batu mini, Jarwo kembali menatap es teko di tangannya. Bunga aster... motif itu terasa familiar. Sangat familiar.
+
+## Teko Warisan dan Amplop Misterius
+
+Jarwo Klemis, terlepas dari kekesalannya pada jadwal yang terganggu, memiliki memori fotografis untuk detail yang tidak penting. Motif bunga aster pada es teko itu memicu sesuatu di benaknya. Ia bergegas masuk kembali ke rumah, mengabaikan teriakan Bu Parmi tentang "jangan sentuh artefak alien itu tanpa sarung tangan timah!". Ia menuju rak pajangan tinggi di sudut ruang tamu, tempat barang-barang warisan yang cenderung dilupakan bersemayam.
+
+Dan di sana, di rak paling atas, berdebu namun utuh, adalah sebuah teko keramik *asli*. Ukuran normal, tentu saja, bukan versi es mini. Tapi motifnya identik: bunga aster kecil yang sama persis dengan yang ada di butiran hujan es. Itu adalah teko warisan dari Bibi Murni, tantenya yang terkenal eksentrik, yang hobi mengoleksi sendok suvenir dari tempat-tempat yang tidak pernah ia kunjungi dan percaya bahwa kucingnya bisa meramal cuaca (ramalannya seringkali lebih akurat daripada DMKGKS). Teko itu dianggap Jarwo sebagai benda tak berguna yang hanya memenuhi rak. Sebuah detail kecil yang terlupakan. Sampai sekarang.
+
+Narator cerita ini, yang kebetulan sedang menikmati secangkir teh (bukan dari teko es, tentu saja) dan mengamati kejadian dari jendela imajiner yang nyaman, harus mengakui bahwa hubungan antara teko Bibi Murni dan hujan es teko tampak terlalu kebetulan untuk menjadi kebetulan semata. Mungkinkah Bibi Murni, dalam keeksentrikannya, entah bagaimana bertanggung jawab atas anomali cuaca ini dari alam baka? Atau mungkin ini hanya salah satu dari lelucon kosmik yang sering dimainkan alam semesta ketika sedang bosan? Sulit dikatakan. Yang jelas, warga Kembang Sepatu lainnya tidak memikirkan Bibi Murni. Mereka terlalu sibuk.
+
+Berita tentang hujan es teko menyebar lebih cepat dari gosip terbaru Bu Parmi. Stasiun TV lokal mengirim reporter magang yang tampak bingung, yang mencoba mewawancarai Pak Gembul tentang "dampak sosial-ekonomi dari presipitasi berbentuk perabot". Pak Gembul hanya menjawab bahwa baksonya tetap Rp 15.000 semangkuk, hujan teko atau tidak. Beberapa warga mulai mengumpulkan es teko dengan ember dan kantong plastik, berspekulasi tentang nilainya. Ada yang bilang itu berlian dari langit, yang lain yakin itu adalah bagian dari kampanye pemasaran sebuah merek teh baru yang sangat aneh.
+
+Sementara kekacauan mini ini berlangsung, Jarwo Klemis kembali ke luar. Bukan untuk mengumpulkan es teko, tapi karena ia menyadari sesuatu yang jauh lebih mendesak bagi seorang pemilik rumah yang terorganisir: hujan es itu, dengan benturannya yang keras, telah merusak talang air di sisi rumahnya. Bagian dari jadwal pemeliharaan rumahnya (dijadwalkan untuk bulan depan) kini harus dimajukan. Sungguh merepotkan.
+
+Ia mengambil tangga lipat (disimpan di garasi, bagian kiri belakang, sesuai denah inventarisnya) dan naik untuk memeriksa kerusakan. Talang itu memang sedikit penyok, dan yang lebih parah, tersumbat oleh akumulasi daun kering dari pohon nangka tetangga (sumber perselisihan diplomatik tingkat RT yang berlangsung selama bertahun-tahun) dan... beberapa butir es teko yang tersangkut di sana. Saat Jarwo mulai membersihkan sumbatan itu dengan tangan bersarung (kebersihan adalah kunci, bahkan saat membersihkan talang), ia merasakan sesuatu yang lain. Bukan daun, bukan es. Sesuatu yang lunak dan tebal.
+
+Dengan hati-hati, ia menariknya keluar. Sebuah amplop coklat tebal, basah kuyup dan sedikit lusuh di bagian tepinya, terjepit di antara gumpalan daun dan sebongkah es teko mini yang mulai mencair. Amplop itu tidak memiliki alamat pengirim, hanya namanya dan alamat rumahnya yang ditulis dengan tulisan tangan yang agak miring dan elegan. Tulisan tangan yang ia kenali sebagai milik Bibi Murni.
+
+## Rejeki Nomplok di Talang Air
+
+Jarwo turun dari tangga, amplop basah di tangannya, mengabaikan Bu Parmi yang kini sedang menjelaskan teorinya tentang bagaimana teko-teko itu sebenarnya adalah alat komunikasi yang disamarkan kepada seorang polisi lalu lintas yang tampak sangat ingin berada di tempat lain. Ia masuk ke rumah, mengeringkan amplop itu dengan hati-hati menggunakan pengering rambut (setelan suhu rendah, sesuai manual penggunaan untuk bahan kertas lembab).
+
+Di dalamnya, ia menemukan setumpuk dokumen legal yang tampak penting dan sepucuk surat pendek dari Bibi Murni, ditulis beberapa tahun sebelum beliau meninggal dunia beberapa bulan lalu. Surat itu menjelaskan bahwa Bibi Murni, dalam salah satu momen investasinya yang impulsif namun entah bagaimana selalu beruntung, pernah membeli sejumlah besar saham di sebuah perusahaan teknologi kecil bernama "Inovasi Semut Merah" pada awal 1990-an, sebuah perusahaan yang fokus pada pengembangan algoritma untuk mengoptimalkan jalur semut pengangkut daun. Bibi Murni sendiri lupa pernah membelinya, dan sertifikatnya terselip di antara koleksi resep kue bolu pisang miliknya.
+
+Dan ternyata, beberapa minggu lalu, Inovasi Semut Merah, yang algoritma jalur semutnya secara tak terduga menjadi kunci efisiensi logistik global, baru saja diakuisisi oleh raksasa teknologi multi-nasional "OmniCorp" dengan harga yang membuat mata uang beberapa negara kecil terlihat seperti uang saku anak sekolah. Saham Bibi Murni kini bernilai... Jarwo harus duduk sejenak. Angkanya memiliki terlalu banyak nol untuk dihitung tanpa kalkulator dan secangkir teh penenang.
+
+Jarwo Klemis, kolektor perangko metodis yang jadwalnya baru saja dirusak oleh hujan es berbentuk teko, kini menjadi sangat, sangat kaya. Bukan karena es teko ajaib itu. Rejeki nomploknya datang dari amplop tua yang entah bagaimana berakhir di atap rumahnya (mungkin dibawa burung pelatuk yang salah mengira itu bahan sarang? Atau tertiup angin dari kantor pos yang jendela lotengnya terbuka? Narator tidak punya petunjuk pasti, dan mungkin memang lebih baik begitu), dan secara kebetulan dijatuhkan ke talang air oleh hujan es aneh yang sama.
+
+Es teko itu sendiri, seperti yang sudah diduga oleh Pak Gembul, tidak terlalu berguna. Dalam beberapa jam, semuanya meleleh menjadi genangan air biasa, meninggalkan Kembang Sepatu dengan misteri meteorologis yang tak terpecahkan dan banyak ember kosong. Bu Parmi tetap pada teorinya, kini menambahkan bahwa pemerintah menggunakan teknologi alien untuk mengirimkan dokumen warisan rahasia. Pak Gembul kembali mendorong gerobak baksonya, sedikit kecewa karena tidak bisa meluncurkan lini produk es teh mini edisi terbatas.
+
+Dan Jarwo Klemis? Hal pertama yang ia lakukan dengan kekayaan barunya adalah memesan katalog perangko paling langka dan mahal di dunia, "Filateli Eksotis Antartika", dan memanggil tukang talang air terbaik di kota untuk memasang talang baru yang terbuat dari titanium anti-hujan-es-berbentuk-apapun. Prioritas tetaplah prioritas, bahkan bagi seorang miliarder baru. Teko asli Bibi Murni tetap di raknya, kini bukan hanya sebagai pajangan berdebu, tapi sebagai pengingat ironis bahwa di alam semesta yang absurd ini, keberuntungan bisa datang dari tempat paling tak terduga, seringkali dengan bantuan sedikit fenomena cuaca yang benar-benar aneh dan talang air yang tersumbat. Mungkin trenggiling pemalu di perangko Burundi tahu sesuatu, tapi ia memilih untuk tetap diam.
+
+---
+**Illustration:** "A slightly bewildered man (Jarwo Klemis) wearing meticulous, slightly old-fashioned clothes, stands on a ladder next to a suburban house's rain gutter. He's holding a dripping, thick brown envelope in one hand and a tiny, melting ice cube shaped perfectly like a miniature teapot with flower patterns in the other. Below him on the lawn, a plump woman (Bu Parmi) gestures wildly at the sky with a polka-dot umbrella, while a cheerful-looking street food vendor (Pak Gembul) with his cart curiously examines another teapot-shaped ice cube on the ground. The sky still has a few teapot ice cubes falling. Absurdist, detailed cartoon style, bright colours despite the weird weather."

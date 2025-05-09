@@ -1,0 +1,78 @@
+# Balada Bakteri Baik dan Cumi-cumi Cerdas
+
+Pak Sobirin sedang bernegosiasi alot dengan stoples kimchinya. Bukan sembarang kimchi, ini adalah Kimchi Cumi Fermentasi Kuantum, proyek terbarunya yang melibatkan partikel subatomik, kesabaran tingkat dewa, dan seekor cumi-cumi yang (menurut Pak Sobirin) memiliki pemahaman mendalam tentang fisika teoretis, meskipun belum pernah mengambil kursus formal. Kimchi di dalam stoples itu bergejolak hebat, mengeluarkan gelembung-gelembung berwarna pelangi yang sesekali tampak menembus dinding kaca stoples sebelum kembali lagi, seolah ragu untuk benar-benar kabur ke dimensi lain.
+
+## Babak Satu: Gejolak di Dapur dan Ambisi Seekor Moluska
+
+"Ayolah, Nak Kimchi," Pak Sobirin membujuk dengan suara serak berbisik, seolah takut membangunkan ragi di adonan roti tetangga. "Tenang sedikit. Bapak tahu potensimu besar, tapi lompatan antar-dimensi sebelum waktunya itu melanggar standar operasional prosedur fermentasi nomor 3B ayat 7. Ingat, stabilitas adalah kunci."
+
+Dari sudut dapur yang lain, Bu Lilis, istri Pak Sobirin yang memegang sabuk hitam kesabaran dalam menghadapi hobi suaminya, mendengus. "Sobirin, kalau kimchi itu sampai bikin ruang tamu kita pindah ke frekuensi radio AM lagi, kamu yang bersihkan sisa-sisa kekacauannya. Aku sudah capek menjelaskan ke tukang pos kenapa alamat kita kadang ada, kadang cuma suara statis."
+
+Pak Sobirin mengabaikan keluhan istrinya, fokusnya terpaku pada gelembung pelangi yang kini membentuk pola mirip konstelasi Ursa Minor, tapi dengan tambahan bintang kejora di bagian ekor beruangnya. "Lihat, Lilis? Dia mencoba berkomunikasi! Mungkin dia menemukan solusi untuk paradoks Fermi!"
+
+"Mungkin dia cuma kebanyakan gas, Sobirin. Seperti kamu kalau habis makan petai tiga papan," balas Bu Lilis sambil mengelap meja dengan energi berlebihan.
+
+Di dalam akuarium besar yang terletak strategis di antara rak bumbu dan lemari pendingin khusus fermentasi, seekor cumi-cumi bernama Cakra mengamati pemandangan itu dengan delapan lengannya terlipat (secara metaforis, tentu saja, karena melipat lengan cumi-cumi adalah tantangan anatomi tersendiri). Cakra bukanlah cumi-cumi biasa. Ukurannya sedikit lebih besar dari rata-rata cumi pasar, dan matanya memancarkan kecerdasan yang membuat ikan hias lain di toko merasa inferior. Pak Sobirin menemukannya tersangkut di jaring nelayan lokal, sedang mencoba membaca koran bekas pembungkus ikan dengan ekspresi kritis. Merasa ada potensi akademis yang belum tergali, Pak Sobirin membawanya pulang.
+
+Cakra diam-diam mengagumi Kimchi Kuantum itu. Bukan karena potensi lompatan dimensinya, tapi karena aromanya yang kompleks. Ada lapisan aroma laut dari cumi-cumi yang digunakan, berpadu dengan pedasnya gochugaru, asamnya fermentasi laktat, dan—ini yang paling menarik—ada sedikit aroma ozon dan kemungkinan teoretis. Cakra, dalam keterbatasannya sebagai moluska akuatik, bercita-cita menjadi seorang *fermentoleir*—semacam sommelier tapi untuk makanan fermentasi. Ia ingin bisa mendeskripsikan profil rasa acar lobak dengan kosakata yang melampaui "asam" atau "kriuk".
+
+Di rak paling atas lemari pendingin khusus, tersembunyi di balik barisan stoples acar bawang putih madu dan tempoyak durian berusia tujuh tahun, terdapat sebuah botol kecil berwarna gelap, terbuat dari kaca yang dilapisi timah tipis. Isinya adalah mahakarya Pak Sobirin yang lain: Tinta Cumi Ultra-Fermentasi. Konon, proses fermentasinya melibatkan paparan musik gamelan Jawa selama 40 hari 40 malam dan bisikan mantra-mantra agrikultur kuno. Pak Sobirin mengklaim tinta ini, jika diencerkan dengan benar, bisa digunakan untuk mencetak pikiran sementara ke permukaan apa saja, termasuk roti tawar. Ia jarang menyentuhnya, takut efek sampingnya akan mengubah resep nasi goreng andalannya secara permanen. Benda inilah yang sesekali mencuri perhatian Cakra, selain Kimchi Kuantum yang bergejolak. Ada sesuatu yang menarik dari botol gelap itu, sebuah potensi yang belum terucapkan.
+
+## Babak Dua: Insiden Tinta dan Pencerahan Cumi-cumi
+
+Hari itu dimulai seperti biasa di Kelurahan Ragi Basah. Udara pagi membawa aroma samar cuka apel dari pabrik sebelah, berpadu dengan wangi roti bakar dari toko roti Pak Kumis, dan tentu saja, hint fermentasi misterius dari kediaman Sobirin. Pak Sobirin sedang mencoba menenangkan sebotol kombucha yang tampaknya mengembangkan kesadaran kolektif dan menuntut hak pilih dalam pemilihan ketua RT. Bu Lilis sedang mengikuti kelas yoga online di ruang tamu, mencoba mencapai pencerahan sambil mengabaikan suara mendesis dari dapur.
+
+Cakra, merasa bosan dengan rutinitas akuariumnya (menggeser batu A ke titik B, lalu kembali lagi, sesekali menatap poster tabel periodik yang ditempel Pak Sobirin di dinding dekat akuarium), memutuskan untuk melakukan sedikit eksplorasi. Dengan kelincahan seekor ninja berlendir, ia berhasil mendorong penutup akuarium sedikit terbuka menggunakan semburan air yang terukur presisi. Ia meluncur keluar, mendarat tanpa suara di lantai dapur yang dingin. Tujuannya jelas: lemari pendingin khusus.
+
+Menggunakan tentakelnya yang lengket dan kuat, Cakra berhasil membuka pintu lemari pendingin yang sedikit longgar engselnya (Pak Sobirin selalu lupa memanggil tukang servis, terlalu sibuk dengan mikroorganisme). Udara dingin beraroma fermentasi menyambutnya. Matanya langsung tertuju pada botol gelap di rak teratas: Tinta Cumi Ultra-Fermentasi.
+
+Ada aura yang berbeda hari ini. Mungkin karena posisi planet Jupiter sedang sejajar dengan stoples acar timun terdekat, atau mungkin hanya kebetulan kosmik belaka. Botol tinta itu tampak sedikit bergetar, seolah memanggil. Dengan upaya luar biasa, menggunakan kombinasi tentakel dan hukum fisika dasar tentang tuas, Cakra berhasil menyenggol botol itu. Botol itu jatuh, bukan ke lantai, tapi—berkat keberuntungan absurd—mendarat tepat di atas setumpuk kain lap bersih yang diletakkan Bu Lilis di meja sebelah lemari es.
+
+Tutup botolnya sedikit terbuka akibat benturan. Setetes cairan hitam pekat, berbau seperti laut dalam yang dicampur dengan perpustakaan tua dan sedikit petrichor, menetes keluar. Didorong oleh rasa ingin tahu yang tak tertahankan (atau mungkin hanya refleks moluska terhadap sesuatu yang baru), Cakra mendekat dan menyentuh tetesan tinta itu dengan ujung salah satu tentakelnya.
+
+Sensasinya luar biasa. Seolah seluruh Ensiklopedia Britania Raya edisi revisi, ditambah semua episode serial dokumenter alam "Planet Biru", dan risalah filosofis tentang makna menjadi asinan, diunduh langsung ke otaknya dalam sepersekian detik. Cakra merasakan pemahaman baru tentang dunia. Ia mengerti kenapa Pak Sobirin begitu terobsesi dengan fermentasi; itu adalah tarian kehidupan dan pembusukan yang elegan. Ia mengerti kenapa Bu Lilis mendesah setiap kali melihat stoples baru; itu adalah tentang keseimbangan antara gairah dan ruang penyimpanan yang terbatas. Ia bahkan tiba-tiba mengerti plot kompleks sinetron "Asmara di Kebun Singkong" yang sering ditonton Bu Lilis.
+
+Tapi lebih dari itu, ia mendapatkan tujuan. Bukan lagi sekadar menjadi *fermentoleir*. Ia ingin lebih. Ia ingin menciptakan simfoni fermentasi sendiri. Ia ingin membuktikan bahwa cumi-cumi bisa menjadi maestro mikroba. Dan ia tahu, langkah pertama adalah memanfaatkan sumber daya yang ada: Kimchi Kuantum yang tidak stabil itu. Mungkin, hanya mungkin, ia bisa 'meminjam' sedikit energi dimensionalnya untuk mempercepat proses fermentasi impiannya.
+
+Pikirannya dipenuhi ide-ide brilian: Saus tiram yang difermentasi dengan alga bioluminescent, acar teripang yang bisa memprediksi cuaca, bahkan mungkin pasta cumi-cumi fermentasi yang bisa digunakan sebagai bahan bakar roket ramah lingkungan. Ambisinya membentang dari dasar laut hingga stratosfer.
+
+Tentu saja, efek tinta itu bersifat sementara. Pak Sobirin pernah menghitung, berdasarkan berat molekul dan konstanta peluruhan tentakel, efeknya hanya akan bertahan sekitar... yah, dia belum selesai menghitungnya karena terdistraksi oleh jamur tempe yang membentuk pola wajah aktor laga terkenal. Tapi Cakra tahu waktunya terbatas. Ia harus bergerak cepat.
+
+## Babak Tiga: Festival Fermentasi Fantastis dan Sabotase Masam
+
+Kelurahan Ragi Basah sedang bersiap untuk acara tahunannya yang paling ditunggu-tunggu: Festival Fermentasi Fantastis. Sebuah perayaan di mana warga memamerkan hasil fermentasi terbaik mereka, mulai dari tape ketan hitam legendaris Mbah Putri hingga eksperimen aneh seperti acar kaktus Pak Sobirin (yang tahun lalu menyebabkan tiga juri mengalami halusinasi ringan tentang gurun pasir yang bernyanyi).
+
+Pak Sobirin, tentu saja, adalah bintang utama acara ini. Tahun ini, ia berencana memamerkan Kimchi Kuantum-nya, meskipun ia telah berhasil menstabilkannya sedikit (dengan cara memutarkan lagu-lagu pop Korea era 90-an nonstop di dekat stoples). Ia juga membawa beberapa kreasi lain, termasuk acar bawang lanang yang diklaim bisa meningkatkan kemampuan bermain catur dan sebotol kecil Tinta Cumi Ultra-Fermentasi sebagai "pajangan edukatif" (dan karena Bu Lilis melarangnya meninggalkannya di rumah tanpa pengawasan).
+
+Sementara itu, berita tentang keajaiban fermentasi Pak Sobirin sampai ke telinga Profesor Aglerius Paitpait, rival abadi Pak Sobirin di dunia per-fermentasi-an. Profesor Paitpait adalah sosok yang sinis, selalu berpakaian hitam legam (yang ironisnya mudah ternoda oleh percikan kimchi), dan berspesialisasi dalam rasa pahit. Ia percaya bahwa puncak kenikmatan kuliner terletak pada kepahitan ekstrem, sebuah filosofi yang membuatnya kurang populer di pesta makan malam. Karya terkenalnya adalah "Pare Pahit Probio-Ekstrem" yang konon bisa membuat orang mempertanyakan pilihan hidupnya setelah satu gigitan.
+
+Mendengar tentang Kimchi Kuantum dan potensi Tinta Cumi, Profesor Paitpait dipenuhi rasa iri yang asam. Ia harus memiliki resep itu, atau setidaknya menyabotasenya. Dengan menyamar sebagai petugas kebersihan festival (lengkap dengan kumis palsu yang ditempel miring), ia menyusup ke area pameran.
+
+Di sudut lain arena festival, Cakra, yang diselundupkan Pak Sobirin dalam ember berisi air laut dan diberi label "Proyek Hidroponik Eksperimental", sedang menjalankan rencananya. Efek tinta masih terasa kuat. Ia berhasil berkomunikasi secara telepatik (atau setidaknya begitulah rasanya) dengan Kimchi Kuantum. Ia merasakan potensi energi dimensional di dalamnya, siap untuk diarahkan.
+
+Ketika Profesor Paitpait mendekati stan Pak Sobirin dengan niat jahat, membawa sebotol larutan cuka super pekat untuk merusak pH Kimchi Kuantum, Cakra bertindak. Dengan fokus mental yang intens (dibantu oleh sisa-sisa pengetahuan dari tinta), Cakra 'membujuk' Kimchi Kuantum untuk melepaskan sedikit energi dimensionalnya.
+
+Hasilnya tidak seperti yang dibayangkan siapapun. Alih-alih ledakan atau portal ke alam lain, energi itu termanifestasi sebagai gelombang sinkronisitas aneh. Tali sepatu Profesor Paitpait tiba-tiba terlepas dan menjerat kakinya sendiri. Pada saat yang sama, seekor kucing liar yang mengejar seekor tikus menabrak kaki meja stan Pak Sobirin, menyebabkan botol Tinta Cumi Ultra-Fermentasi berguling dan pecah tepat di depan Profesor Paitpait yang terjatuh.
+
+Tinta hitam pekat itu menyelimuti Profesor Paitpait. Tapi alih-alih memberinya pencerahan kosmik seperti Cakra, tinta itu tampaknya bereaksi dengan aura kepahitannya yang ekstrem. Profesor Paitpait tidak mendapatkan pengetahuan universal; ia malah mendapatkan pemahaman mendalam tentang setiap rasa pahit yang pernah ada di alam semesta, dari kulit jeruk purut hingga kekecewaan eksistensial seekor kecoa. Informasi itu terlalu banyak untuk diproses. Matanya membelalak, mulutnya menganga, dan ia mulai melantunkan daftar senyawa pahit dalam bahasa Latin kuno.
+
+Pak Sobirin dan Bu Lilis mendekat, bingung. "Aglerius? Kamu kenapa?" tanya Pak Sobirin, prihatin sekaligus curiga.
+
+"Quinin... Strychnin... Amarogentin..." gumam Profesor Paitpait, sebelum akhirnya pingsan dengan ekspresi wajah yang sangat, sangat pahit.
+
+Di embernya, Cakra merasakan efek tinta mulai memudar. Pengetahuan ensiklopedis dan ambisi kosmiknya menyusut kembali menjadi pikiran seekor cumi-cumi yang cerdas, tapi tetaplah cumi-cumi. Namun, sesuatu tetap tinggal: apresiasi yang lebih dalam terhadap fermentasi dan kepuasan karena telah menggagalkan rencana jahat dengan cara yang paling absurd. Ia juga menyadari bahwa menjadi maestro mikroba mungkin terlalu banyak pekerjaan administrasi. Mungkin menjadi *fermentoleir* sudah cukup ambisius untuk seekor moluska.
+
+## Babak Empat: Ketenangan Baru dan Aroma Ragi yang Tetap Sama
+
+Festival Fermentasi Fantastis berakhir dengan sedikit kekacauan, tapi tidak ada kerusakan permanen (kecuali mungkin pada ego Profesor Paitpait, yang setelah siuman hanya bisa berbicara tentang rasa pahit selama seminggu). Kimchi Kuantum Pak Sobirin memenangkan hadiah "Inovasi Paling Berpotensi Membahayakan Kontinum Ruang-Waktu", sebuah kategori baru yang diciptakan juri secara spontan.
+
+Kembali di rumah, suasana terasa sedikit berbeda. Pak Sobirin memandang stoples-stoples fermentasinya dengan rasa hormat baru. Mungkin mereka memang punya 'keinginan' sendiri, pikirnya. Mungkin tugasnya bukan mengendalikan, tapi memfasilitasi potensi mereka, bahkan jika potensi itu melibatkan fisika aneh. Ia memutuskan untuk mengurangi eksperimen kuantum dan fokus pada rasa. Mungkin ia akan mencoba membuat acar mentimun yang bisa bernyanyi falsetto, itu terdengar lebih aman.
+
+Bu Lilis, meskipun masih mengeluh tentang aroma dapur, tampak sedikit lebih toleran. Setidaknya, insiden di festival membuat gosip di kelurahan beralih dari keanehan suaminya ke Profesor Paitpait yang tiba-tiba menjadi pakar kepahitan. Itu adalah kemenangan kecil.
+
+Dan Cakra? Ia kembali ke rutinitas akuariumnya, tapi dengan perspektif baru. Ia masih mengamati Pak Sobirin, tapi kini dengan pemahaman seorang kolega (meskipun kolega yang tinggal di air dan berkomunikasi lewat gelembung). Ia mulai mencatat profil rasa berbagai makanan fermentasi yang diberikan Pak Sobirin sebagai camilan, menggunakan kerikil kecil untuk membuat kode di dasar akuarium. Cita-citanya sebagai *fermentoleir* mungkin belum terwujud sepenuhnya, tapi ia sedang dalam perjalanan. Kadang-kadang, ketika Pak Sobirin tidak melihat, Cakra akan mencoba 'mendorong' gelembung di Kimchi Kuantum (yang kini lebih stabil, berkat diet lagu pop Korea) ke arah pola tertentu, semacam puisi visual fermentasi.
+
+Kehidupan di Kelurahan Ragi Basah kembali normal, atau setidaknya senormal mungkin di tempat yang beraroma cuka dan dihuni oleh fermenter kuantum serta cumi-cumi calon kritikus kuliner. Aroma ragi tetap mengambang di udara, janji konstan akan transformasi, pembusukan yang terkendali, dan kemungkinan absurd yang selalu siap menggelegak di bawah permukaan. Pak Sobirin mulai mengerjakan proyek baru: Tempe yang difermentasi menggunakan spora jamur dari meteorit. Bu Lilis hanya bisa menghela napas dan memastikan persediaan pembersih lantai cukup. Cakra mengamati semuanya, menunggu kesempatan berikutnya untuk mencicipi keajaiban fermentasi, satu gelembung, satu tentakel, pada satu waktu.
+
+---
+**Illustration:** "A slightly panicked middle-aged Indonesian man (Pak Sobirin) wearing an apron, cautiously whispering to a large glass jar filled with bubbling, rainbow-hued kimchi. Inside the jar, tiny, indistinct shapes seem to phase in and out of view. Nearby, a large, intelligent-looking squid (Cakra) in an aquarium watches the scene intently, one tentacle poised thoughtfully near its beak-like mouth. In the background, a woman (Bu Lilis) wipes a counter with exaggerated exasperation."

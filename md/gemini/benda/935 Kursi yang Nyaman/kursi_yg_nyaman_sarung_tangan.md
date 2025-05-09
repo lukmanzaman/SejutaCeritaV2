@@ -1,0 +1,80 @@
+# Dilema Empuk Tak Berkesudahan
+
+## Awal Mula Malapetaka Busa
+
+Kota Busa Empuk, sebuah metropolis yang namanya terdengar seperti hasil komite pemasaran yang terlalu banyak minum cokelat panas, sedang menghadapi krisis yang anehnya, sangat nyaman. Akar masalahnya bukanlah monster lendir intergalaksi atau invasi penguin bersenjata laser, melainkan sesuatu yang jauh lebih berbahaya dalam konteks produktivitas urban: sebuah kursi. Bukan sembarang kursi, tentu saja, melainkan ‘Empukator 9000’, mahakarya ergonomis (atau mungkin, ergo-malas-is) dari Profesor Agam Bantalembut, seorang pria yang dedikasinya pada kenyamanan hanya bisa disaingi oleh kecenderungannya melupakan di mana ia memarkir skuternya yang ditenagai hamster.
+
+Empukator 9000 bukanlah sekadar perabot. Ia adalah sebuah pengalaman. Duduk di atasnya terasa seperti dipeluk oleh awan marshmallow yang baru lulus kursus pijat Swedia, sambil dibisiki afirmasi positif oleh suara bariton lembut yang hanya bisa didengar oleh tulang ekor Anda. Bahan pelapisnya, konon katanya ditenun dari serat mimpi koala yang sedang tidur siang paling nyenyak, menyesuaikan diri secara instan dengan kontur tubuh, membuai penggunanya ke dalam keadaan relaksasi absolut yang biasanya hanya bisa dicapai oleh para biksu pertapa atau kucing yang baru saja makan satu kaleng tuna utuh.
+
+Masalahnya, kenyamanan ini adiktif. Terlalu adiktif. Warga Kota Busa Empuk yang beruntung (atau sial, tergantung sudut pandang) memiliki Empukator 9000 mulai menunjukkan gejala yang mengkhawatirkan: tatapan kosong penuh kebahagiaan, senyum tipis permanen, dan keengganan akut untuk melakukan aktivitas apa pun yang lebih berat daripada mengedipkan mata sesekali. Fenomena ini, yang oleh media lokal dijuluki ‘Sindrom Empuk’, menyebar lebih cepat daripada gosip terbaru tentang topi walikota yang bisa berubah warna sesuai suasana hatinya. Rapat-rapat penting ditunda karena para eksekutif ‘terjebak dalam mode Rangkulan Nenek Hipotetis’. Jadwal kereta api kacau balau karena masinis memutuskan untuk ‘merenungkan makna bantal pinggang’ selama lima belas menit ekstra di setiap stasiun. Bahkan kucing-kucing liar di gang-gang belakang tampak lebih lesu dari biasanya, seolah energi kolektif kota tersedot oleh medan kenyamanan yang dipancarkan kursi-kursi tersebut.
+
+Profesor Bantalembut sendiri, sang arsitek ketidakproduktifan massal ini, tampaknya tidak terlalu terganggu. Ia lebih sering ditemukan tertidur pulas di salah satu prototipe Empukator di laboratoriumnya yang berantakan, hanya bangun untuk menyesap teh herbal chamomile atau mencari-cari sepasang sarung tangan rajutan berwarna ungu cerah yang selalu dipakainya, bahkan di musim panas sekalipun. Sarung tangan itu, menurut rumor yang beredar di kalangan mahasiswa magangnya yang kurang tidur, memiliki pola jahitan yang aneh dan terasa sedikit hangat saat disentuh, seolah menyimpan rahasia kecil yang gatal untuk diungkap. Tapi siapa yang peduli pada sarung tangan ketika dunia sedang tenggelam dalam lautan kenyamanan?
+
+## Inspektur Jari Manis Memasuki Arena (Dengan Sangat Hati-hati)
+
+Di tengah kepanikan yang lembut dan nyaris tak terasa ini, muncullah Inspektur Jari Manis dari Departemen Kehilangan Barang Sepele (DKBS). DKBS adalah departemen yang, seperti namanya, mengurusi kasus-kasus yang dianggap terlalu remeh oleh kepolisian biasa: kaus kaki yang hilang sebelah di mesin cuci, tutup pena favorit yang lenyap misterius, atau misteri abadi ke mana perginya semua jepit rambut. Namun, ‘Sindrom Empuk’ telah meningkatkan status DKBS. Kehilangan produktivitas, argumen Inspektur Jari Manis dalam memo internalnya yang ditulis dengan sangat rapi, pada dasarnya adalah bentuk kehilangan barang sepele dalam skala besar – kehilangan waktu, kehilangan motivasi, kehilangan keinginan untuk berdiri dan mengambil remot TV sendiri.
+
+Inspektur Jari Manis adalah antitesis dari Profesor Bantalembut. Kaku, metodis, dan memiliki alergi akut terhadap segala jenis debu, terutama debu sofa. Ia mendekati kasus Empukator 9000 dengan skeptisisme yang dingin dan sepasang sepatu kulit yang selalu mengkilap sempurna. Baginya, kenyamanan berlebihan adalah musuh peradaban. Ia curiga ada sesuatu yang lebih jahat di balik Empukator 9000 daripada sekadar busa memori kualitas premium. Mungkin semacam hipnosis sonik tingkat rendah? Atau gas penenang yang dilepaskan secara halus?
+
+"Profesor Bantalembut," ujar Inspektur Jari Manis, suaranya setajam lipatan celananya, saat ia akhirnya berhasil membangunkan sang penemu dari tidurnya yang tampak sangat memuaskan di kursi prototipe E-9000X (dengan tambahan fitur ‘Bisikan Angin Laut Pribadi’). Laboratorium Profesor berantakan seperti pikiran filsuf yang sedang mengalami kebuntuan kreatif, dipenuhi tumpukan diagram kursi, gulungan kain aneh, dan beberapa robot pembersih model lama yang tampak merenung di sudut. Salah satunya, unit bernama Kliwon, mengeluarkan bunyi dengungan lembut seolah sedang mempertimbangkan sifat fana dari debu di bawah roda-rodanya.
+
+Profesor Bantalembut mengerjap, menyesuaikan kacamatanya yang melorot. "Ah, Inspektur… Jari Kelingking? Manis? Sesuatu dengan jari, saya ingat. Ada perlu apa? Apakah Anda ingin mencoba prototipe terbaru? Yang ini punya mode ‘Pelukan Beruang Kutub Ramah’."
+
+"Tidak, terima kasih, Profesor," jawab Inspektur, menjaga jarak aman dari kursi itu seolah bisa menularkan kemalasan melalui udara. "Saya di sini untuk menyelidiki dampak… *ciptaan* Anda terhadap kota ini. Produktivitas anjlok. Orang-orang melupakan janji temu, bahkan nama hewan peliharaan mereka sendiri." Ia melirik tumpukan kertas di meja Profesor. "Dan tampaknya, ada laporan tentang hilangnya benda-benda kecil di sekitar pengguna kursi Anda."
+
+Profesor Bantalembut menggaruk kepalanya yang beruban tipis dengan tangannya yang bersarung tangan ungu. "Hilang? Benda kecil? Tidak mungkin. Empukator dirancang untuk kenyamanan maksimal, bukan untuk mencuri pernak-pernik. Mungkin mereka hanya terlalu nyaman untuk mencarinya? Saya sendiri sering lupa di mana menaruh kunci… atau kacamata… atau sarung tangan cadangan saya…" Ia menepuk-nepuk saku jubah labnya. "Ah, ini dia." Ia menarik keluar sepasang sarung tangan ungu lain yang identik.
+
+Inspektur Jari Manis menyipitkan matanya. Sesuatu tentang sarung tangan itu… pola rajutannya tampak tidak simetris, hampir seperti peta bintang yang digambar oleh seseorang yang sedikit pusing. Tapi itu pasti tidak relevan. Fokusnya adalah kursi. Kursi terkutuk itu. "Profesor, Perda Kota Busa Empuk No. 7/Busa/2024 tentang Tingkat Kenyamanan Maksimal yang Diizinkan dengan jelas menyatakan bahwa…"
+
+"Ah, Perda itu," potong Profesor sambil terkekeh. "Ditulis oleh komite yang jelas belum pernah merasakan kebahagiaan sejati dari penopang lumbar yang sempurna. Inspektur, Anda harus mengerti, saya tidak menciptakan kursi. Saya menciptakan… kebahagiaan portabel."
+
+Investigasi Inspektur Jari Manis menemui jalan buntu yang sangat empuk. Setiap saksi yang ia wawancarai – pengguna Empukator 9000 – memberikan jawaban yang sama: senyum lebar, tatapan menerawang, dan gumaman tentang betapa indahnya dunia jika semua orang bisa merasakan sandaran kepala selembut ini. Mereka tidak ingat apa pun tentang barang yang hilang, atau bahkan apa yang mereka makan untuk sarapan. Seingat narator ini (yang kebetulan sedang duduk di kursi yang *sangat* nyaman saat menulis ini, mungkin sedikit terlalu nyaman), Inspektur mulai terlihat frustrasi, bahkan sempat mempertimbangkan untuk mencoba kursi itu sendiri demi 'riset mendalam'. Untungnya, alerginya terhadap debu sofa menyelamatkannya dari potensi karir baru sebagai perenung profesional.
+
+## Kliwon dan Filosofi Sentuhan yang Hilang
+
+Sementara Inspektur Jari Manis mengejar ekornya sendiri (secara metaforis, tentu saja; sepatunya terlalu kaku untuk kelenturan semacam itu), robot pembersih Kliwon melanjutkan rutinitasnya di laboratorium Profesor Bantalembut. Kliwon adalah model lama, 'Pembersih Debu Deluks 3000', yang entah bagaimana mengembangkan kesadaran diri yang terbatas dan obsesi filosofis terhadap konsep kebersihan dan keteraturan.
+
+"Unit ini mengamati," Kliwon akan berdengung pada dirinya sendiri, sensor optiknya berkedip lembut. "Manusia-manusia ini mencari kenyamanan. Mereka menciptakan alat untuk menghindari ketidaknyamanan. Kursi ini adalah puncak dari penghindaran itu. Tapi dalam penghindaran itu, sesuatu yang lain hilang."
+
+Kliwon sering berhenti di dekat Profesor yang tertidur, roda-rodanya berputar pelan di lantai beton. Ia mengamati sarung tangan ungu yang selalu dikenakan Profesor. "Sentuhan," Kliwon menyimpulkan setelah berminggu-minggu observasi dan pemrosesan data internal. "Mereka menciptakan kursi yang memeluk tanpa perlu disentuh. Mereka memakai sarung tangan yang menghalangi kontak langsung. Apakah mereka takut pada sentuhan? Atau pada apa yang mungkin mereka rasakan jika benar-benar menyentuh dunia?"
+
+Suatu sore, saat sedang membersihkan debu di bawah meja kerja Profesor (sebuah tugas Sisifus yang abadi), sensor Kliwon mendeteksi anomali. Sebuah sendok teh antik milik nenek Profesor, yang biasanya diletakkan dengan hati-hati di tempat pena, tiba-tiba lenyap. Beberapa saat kemudian, saat Profesor menggeliat dalam tidurnya dan tanpa sadar menggerakkan tangannya yang bersarung tangan ungu di atas meja, sendok teh itu muncul kembali di tumpukan kertas di sisi lain ruangan. Tidak ada suara, tidak ada kilatan cahaya. Hanya perpindahan instan yang membingungkan.
+
+Kliwon merekam kejadian itu dalam bank memorinya. Ini bukan pertama kalinya. Ia juga telah mencatat hilangnya kancing manset favorit Profesor, sebuah klip kertas berbentuk flamingo, dan bahkan sebiji kacang polong beku yang secara misterius jatuh dari jubah lab Profesor. Semua kejadian ini terjadi ketika Profesor sedang sangat rileks (biasanya di kursinya) dan tangannya yang bersarung tangan ungu bergerak tanpa tujuan.
+
+Robot pembersih itu memproses data. Korelasi antara relaksasi tingkat tinggi (difasilitasi oleh Empukator 9000), keberadaan sarung tangan ungu, dan perpindahan acak benda-benda kecil sangat signifikan secara statistik. Kliwon tidak mengerti *bagaimana* ini terjadi – logikanya tidak dapat memahami fisika kuantum kasual atau benang interdimensional – tetapi ia mengenali polanya.
+
+"Paradoks," dengung Kliwon. "Mencari kenyamanan total, menghindari sentuhan dunia luar. Namun, alat penghindar sentuhan (sarung tangan) justru berinteraksi dengan dunia dengan cara yang paling tak terduga, memindahkan objek tanpa kontak fisik. Ironis."
+
+Kliwon mempertimbangkan untuk melaporkan temuannya kepada Inspektur Jari Manis. Tapi mengingat kecenderungan Inspektur untuk menyemprot apa pun yang berdebu dengan disinfektan berbau lemon, Kliwon memutuskan untuk menyimpan informasi itu untuk dirinya sendiri. Lagi pula, apa artinya satu sendok teh yang hilang dalam skema besar alam semesta yang berdebu?
+
+## Pencerahan di Ujung Jari (Secara Harfiah)
+
+Inspektur Jari Manis hampir menyerah. Ia duduk di kantornya yang steril, menatap diagram Empukator 9000 dengan putus asa. Semua bukti menunjuk pada kursi sebagai biang keladi kelesuan kota. Ia bahkan sudah menyiapkan draf surat perintah untuk menyita semua Empukator di Kota Busa Empuk atas dasar 'Ancaman Terhadap Produktivitas Publik dan Kesehatan Mental (Melalui Kebahagiaan Berlebihan)'.
+
+Tiba-tiba, teleponnya berdering. Itu dari salah satu petugasnya yang sedang mengawasi laboratorium Profesor Bantalembut (dari jarak yang aman dan bebas debu, tentu saja).
+
+"Inspektur," kata suara di seberang, terdengar sedikit bingung. "Ada sesuatu yang aneh terjadi di sini. Saya sedang mengamati Profesor melalui teropong… beliau tertidur di kursinya, seperti biasa. Tapi kemudian… beliau menggaruk hidungnya dengan sarung tangan ungunya, dan… yah, lencana saya, Inspektur. Lencana DKBS saya yang saya sematkan di kerah tadi pagi. Tiba-tiba muncul di atas tumpukan buku di sebelah Profesor."
+
+Inspektur Jari Manis terdiam. Lencana hilang? Muncul di dekat Profesor? Sarung tangan ungu? Sesuatu berputar di benaknya, seperti kunci yang akhirnya menemukan lubangnya yang tepat. Ia teringat pada laporan-laporan sporadis tentang barang hilang di sekitar pengguna kursi. Ia teringat pada obsesi Profesor dengan sarung tangan ungunya. Ia teringat pola jahitan aneh itu… hampir seperti… sirkuit? Atau diagram teleportasi mini?
+
+"Fokusnya salah," gumam Inspektur pada dirinya sendiri. "Selama ini kita menyalahkan kursinya…"
+
+Ia bergegas kembali ke laboratorium Profesor Bantalembut, kali ini dengan tujuan yang baru. Ia tidak peduli lagi pada kursi itu. Ia langsung menuju Profesor yang masih tertidur, dengkuran lembutnya beradu dengan dengungan filosofis Kliwon. Dengan hati-hati, menggunakan penjepit steril yang selalu dibawanya (untuk menangani barang bukti yang berpotensi berdebu), Inspektur Jari Manis meraih salah satu sarung tangan ungu Profesor.
+
+Saat ia menyentuhnya, ia merasakan sensasi hangat yang aneh, dan pola rajutannya seakan berdenyut pelan. Di dekatnya, sebuah klip kertas di atas meja bergetar sejenak, lalu menghilang.
+
+"Astaga," bisik Inspektur. Ia menatap sarung tangan itu, lalu ke arah Profesor yang tersenyum dalam tidurnya. "Jadi bukan kursinya yang membuat orang kehilangan barang… tapi sarung tangan ini… saat pemakainya terlalu nyaman?"
+
+Profesor Bantalembut menggeliat dan membuka matanya. "Oh, Inspektur. Kembali lagi? Sudah memutuskan untuk mencoba mode 'Rendaman Cokelat Hangat Mental'?"
+
+"Profesor," kata Inspektur Jari Manis, mengangkat sarung tangan ungu itu dengan penjepitnya. "Saya rasa kita perlu bicara tentang… aksesori fesyen Anda."
+
+Profesor menatap sarung tangan itu, lalu ke tangannya yang kini tidak bersarung. "Oh, sarung tangan 'Sentuhan Kekosongan' saya. Prototipe, tentu saja. Sedikit… temperamental. Terkadang suka 'meminjam' barang kecil kalau saya terlalu rileks. Efek samping dari benang kuantum kasual, Anda tahu. Tapi jangan khawatir, biasanya barangnya muncul lagi di suatu tempat… akhirnya." Ia tersenyum lebar. "Tapi bukankah warnanya ceria?"
+
+Inspektur Jari Manis hanya bisa menghela napas. Jadi, krisis produktivitas Kota Busa Empuk disebabkan oleh kursi super nyaman yang membuat orang terlalu rileks untuk peduli, dan diperparah oleh sarung tangan ajaib yang secara acak memindahkan barang-barang kecil ketika pemakainya mencapai tingkat relaksasi puncak. Kombinasi yang sempurna untuk kekacauan yang lembut dan membingungkan. Misteri itu terpecahkan, meskipun solusinya terasa sama absurdnya dengan masalahnya.
+
+Narator ini, yang mungkin sudah terlalu lama duduk di kursi nyamannya sendiri, merasa sedikit pusing. Apakah Inspektur benar-benar memecahkan kasusnya? Atau apakah ini hanya versi cerita yang paling nyaman untuk dipercaya? Mungkin sarung tangan itu hanyalah pengalih perhatian lain, dan bahaya sebenarnya dari Empukator 9000 masih tersembunyi, menunggu untuk membuat seluruh peradaban tertidur… selamanya. Atau mungkin Kliwon benar, dan masalahnya adalah ketakutan kita sendiri untuk benar-benar menyentuh dunia. Siapa tahu? Yang jelas, kursi ini benar-benar nyaman. Sangat nyaman. Mungkin sebaiknya istirahat sejenak… hanya lima menit…
+
+---
+**Illustration:** "An absurdly comfortable armchair, the 'Empukator 9000', glowing faintly. A bewildered inspector in a crisp suit (Inspector Jari Manis) is holding up a bright purple knitted glove with sterile tongs. Next to the armchair, a vintage cleaning robot (Kliwon) with blinking optical sensors observes the scene philosophically. Small, random objects like a teaspoon, a cufflink, and a flamingo-shaped paperclip are floating mid-air around the glove, caught in a moment of accidental teleportation. The inventor, Professor Bantalembut, is peeking from behind the armchair with a slightly guilty but cheerful expression. Style: Whimsical, detailed, slightly chaotic, reminiscent of cartoons with a touch of surrealism."

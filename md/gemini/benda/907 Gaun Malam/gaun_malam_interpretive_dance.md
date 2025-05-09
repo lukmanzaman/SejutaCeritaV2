@@ -1,0 +1,96 @@
+# Elegi Untuk Sebuah Resleting Macet
+
+Gundala Gumilang menatap pantulan dirinya di cermin retak logistik belakang panggung Balai Serbaguna Kelurahan Mekar Jaya Asri Sentosa (Bagian Barat). Pantulannya balas menatap dengan ekspresi campuran antara tekad membaja dan kepanikan laten yang biasanya hanya terlihat pada tupai yang baru menyadari ia meninggalkan kacangnya di seberang jalan tol saat jam sibuk. Malam ini adalah malam puncaknya. Malam di mana ia akan mempersembahkan mahakaryanya, sebuah tarian interpretif berjudul “Ratapan Eksistensial Seekor Kecoa yang Terjebak dalam Stoples Selai Kacang Kosong”, dalam ajang bergengsi Festival Seni Eksperimental Antar-Kelurahan (Divisi Tari Kontemporer Sub-Kategori Gerak Spontan Tak Beraturan).
+
+Yang membuatnya semakin gugup bukanlah potensi penilaian dari dewan juri (yang kabarnya hanya terdiri dari satu orang, itupun karena tidak ada kandidat lain yang bersedia dibayar dengan voucher pulsa dan sebungkus keripik singkong pedas), melainkan gaun malam yang sedang dikenakannya. Ini bukan sembarang gaun malam. Ini adalah “Gaun Simfoni Senja di Atas Tumpukan Kompos”—begitu Madame Serbetta, sang perancang eksentrik, menamakannya. Madame Serbetta, yang nama aslinya adalah Sri Mulyani tapi merasa nama itu kurang ‘menggigit’ untuk dunia adi busana alternatif, terkenal karena pendekatannya yang… ekologis secara radikal.
+
+Gaun tersebut merupakan perpaduan ambisius antara karung goni bekas pupuk organik (memberikan tekstur ‘kasar namun jujur’), jaring ikan yang diselamatkan dari pantai terdekat (menambah elemen ‘transparansi maritim yang tragis’), dan serpihan kulit durian Musang King yang telah dikeringkan dan dipernis (sebagai aksen ‘ketajaman tropis yang menggoda sekaligus defensif’). Semuanya disatukan dengan teknik jahitan inovatif menggunakan benang dari serat nanas yang difermentasi dan, di beberapa bagian krusial, lem tembak. Warnanya? Dominan coklat tanah, hijau lumut pudar, dengan percikan-percikan kuning pucat dari sisa-sisa durian. Yang paling mencolok adalah sebaris kancing raksasa di bagian punggung, terbuat dari tutup botol limun daur ulang yang dicat ungu neon menyala. Salah satu kancing paling atas—seukuran piring kecil—terlihat sedikit bergoyang-goyang saat Gundala menarik napas dalam-dalam, seolah mempertimbangkan untuk memulai karir solonya sendiri.
+
+“Pastikan kancing itu aman, Sri,” gumam Gundala pada pantulannya, lalu cepat-cepat meralat, “Maksudku, Madame Serbetta. Gaun ini terasa… hidup.”
+
+Dari sudut ruangan, Madame Serbetta, seorang wanita paruh baya dengan kacamata tebal bertali rantai emas imitasi dan rambut disasak menyerupai sarang burung manyar yang baru terkena angin puting beliung, mendengus. “Tentu saja hidup, Gundala, Sayang! Itu esensi dari *Haute Composture*! Setiap serat bernapas dengan sejarahnya sendiri. Karung goni itu mungkin pernah membungkus bibit terong unggul! Jaring itu mungkin pernah menangkap ikan teri yang bercita-cita jadi paus! Dan kancing ungu itu? Ah, itu dari botol limun edisi terbatas rasa leci-kemangi yang hanya diproduksi selama tiga hari di tahun 1998! Pusaka!”
+
+Gundala tidak terlalu peduli dengan sejarah intim bahan gaunnya. Yang ia khawatirkan adalah kemungkinan gaun itu akan terurai secara spontan di tengah gerakannya yang paling dramatis, “Geliat Cacing Tanah Mencari Jodoh di Bawah Terik Matahari”. Atau lebih buruk lagi, salah satu serpihan kulit durian menusuk bagian tubuh yang tidak seharusnya.
+
+Tapi kekhawatiran terbesarnya, yang ia rahasiakan bahkan dari Madame Serbetta, bukanlah tentang gaun atau penilaian juri. Pertunjukan malam ini memiliki tujuan yang jauh lebih besar, jauh lebih… pribadi. Gundala Gumilang, di balik fasad seniman tari interpretif yang penuh gairah, adalah seorang pencari kebenaran yang terobsesi. Ia memiliki teori radikal: bahwa kombinasi spesifik dari gerakan tari yang kikuk, frekuensi getaran lantai panggung yang tepat, dan resonansi emosional dari penonton (atau ketiadaan penonton), dapat membuka keretakan sementara dalam kontinum ruang-waktu. Bukan untuk perjalanan antar galaksi atau bertemu leluhur, oh tidak. Tujuan Gundala jauh lebih mendesak dan domestik: ia ingin membuka portal ke Dimensi Kaus Kaki Hilang. Tempat di mana semua kaus kaki yang lenyap secara misterius dari mesin cuci, laci, atau jemuran, berkumpul dalam kebahagiaan soliter atau berpasangan kembali. Gundala sudah kehilangan terlalu banyak kaus kaki bermotif flamingo kesayangannya. Malam ini, “Ratapan Kecoa” adalah kunci untuk reuni yang mengharukan itu.
+
+## Panggung Licin dan Juri Tunggal
+
+Panggung Balai Serbaguna Kelurahan Mekar Jaya Asri Sentosa (Bagian Barat) memiliki pesonanya sendiri. Pesona yang mengingatkan pada lantai dapur yang baru saja dipel dengan cairan pembersih beraroma pinus yang terlalu kuat, meninggalkan lapisan tipis agak lengket dan sangat licin. Petugas kebersihan, Pak Mamat, sangat bangga dengan kilauan lantai itu, meski kilauan itu lebih sering menyebabkan insiden terpeleset daripada decak kagum. Malam ini, lantainya tampak berkilauan ekstra, seolah sengaja dipersiapkan untuk menguji keseimbangan Gundala hingga batasnya. Di sudut panggung, dekat tirai beludru merah pudar yang berdebu, tergeletak sebuah ember pel dan kain pel yang belum sempat dibereskan, memancarkan aura kelembaban yang mengancam.
+
+Satu-satunya orang yang duduk di deretan kursi penonton adalah Prof. Dr. Ing. Klembak Menyan. Seorang pria kurus dengan rambut putih tipis yang disisir rapi ke samping, mengenakan setelan jas tweed yang tampak satu ukuran terlalu besar dan kacamata berlensa tebal yang membuatnya terlihat seperti burung hantu yang bijaksana namun sedikit bingung. Di pangkuannya tergeletak sebuah papan klip besar dan sebuah alat perekam suara model lama dengan mikrofon eksternal yang besar. Beliau adalah dewan juri tunggal, merangkap penonton tunggal, merangkap satu-satunya individu di radius lima puluh meter yang secara teknis *peduli* (meskipun kepeduliannya agak melenceng).
+
+Profesor Klembak Menyan bukanlah ahli tari. Spesialisasinya adalah Akustik Lingkungan Binaan, dengan disertasi doktoral berjudul “Analisis Perambatan Gelombang Suara Frekuensi Rendah Melalui Struktur Beton Bertulang Pasca-gempa Tektonik Skala Mikro”. Kehadirannya di festival ini adalah hasil dari serangkaian kesalahpahaman birokratis tingkat kelurahan yang melibatkan formulir yang salah isi, jadwal yang tertukar, dan asumsi bahwa “Seni Eksperimental” pasti ada hubungannya dengan getaran dan suara. Beliau setuju hadir karena dijanjikan data akustik mentah yang menarik dari pertunjukan.
+
+Saat lampu panggung redup (setelah beberapa kali kedip-kedip tak menentu), menyisakan satu sorotan kuning pucat ke tengah panggung yang licin, Profesor Klembak Menyan menyalakan alat perekamnya. “Tes… tes… Satu… dua… tiga… Kelembaban relatif udara sekitar 78 persen, suhu 26 derajat Celcius. Potensi gaung latar belakang dari pendingin udara minimal. Siap merekam data sonik pertunjukan,” gumamnya ke mikrofon, mengabaikan Gundala yang sudah mengambil posisi awal dengan ekspresi penuh derita artistik (atau mungkin hanya karena kulit durian di gaunnya mulai menusuk).
+
+Musik pengiring mulai mengalun. Bukan orkestra megah atau komposisi elektronik avant-garde. Melainkan suara rekaman tetesan air keran yang bocor, diputar ulang dengan kecepatan bervariasi, diselingi sesekali oleh suara decitan pintu berkarat. Madame Serbetta menyebutnya “minimalis post-industrial yang menyayat hati”. Gundala menyebutnya “sulit diikuti iramanya”. Profesor Klembak Menyan mencatat: “Sumber suara ambien tidak konvensional. Menarik.”
+
+## Geliat, Putaran, dan Gravitasi yang Kejam
+
+Gundala memulai tariannya. Gerakan pertamanya adalah “Getaran Antena Merasakan Bahaya”, yang melibatkan kedutan-kedutan kecil di seluruh tubuhnya, terutama di area bahu dan lutut. Diikuti dengan “Merangkak Putus Asa Menuju Cahaya (Lampu Panggung)”, di mana ia bergerak melintasi panggung dengan gaya merangkak yang aneh, separuh anggun, separuh seperti kepiting yang mabuk darat. Gaun Simfoni Senja di Atas Tumpukan Kompos berdesir dan bergemerisik, mengeluarkan aroma samar pupuk dan laut.
+
+Profesor Klembak Menyan mengetuk-ngetukkan penanya di papan klip. “Desahan kain menghasilkan spektrum frekuensi antara 2 hingga 4 kilohertz. Menarik. Ada sedikit *crackle* dari elemen durian kering saat terjadi torsi pada bagian pinggang.”
+
+Gundala beralih ke “Lompatan Panik Menghindari Semprotan Insektisida Imajiner”. Ini melibatkan serangkaian lompatan kecil tak terduga ke berbagai arah. Di sinilah sifat licin lantai panggung mulai menunjukkan taringnya. Pada lompatan ketiga, kaki Gundala tergelincir sedikit, membuatnya mendarat dengan kurang sempurna, hampir seperti karung beras jatuh. Ia berhasil menjaga keseimbangan, tetapi ekspresi panik di wajahnya kini bukan lagi bagian dari koreografi. Kancing ungu neon terbesar di punggungnya bergoyang semakin liar.
+
+“Hmm, suara *thud* pendaratan menghasilkan resonansi lantai yang terukur pada 55 Hertz. Cukup solid untuk struktur kayu lapis,” catat Profesor Klembak Menyan, lebih tertarik pada dampak fisik pendaratan daripada nilai artistiknya.
+
+Sementara itu, di belakang panggung, Madame Serbetta mulai gelisah. Benang serat nanas fermentasi yang digunakannya ternyata bereaksi aneh terhadap panas dari lampu sorot. Beberapa jahitan di bagian lengan gaun mulai mengendur, mengeluarkan asap tipis beraroma seperti nanas panggang yang agak gosong. “Oh, tidak, tidak, tidak! Fermentasinya terlalu cepat! Sri, kamu ceroboh!” bisiknya pada diri sendiri, sambil panik mencari selotip di dalam tas tangannya yang terbuat dari ban dalam bekas.
+
+Di atas panggung, Gundala memasuki bagian paling intens dari tariannya: “Putaran Konfusi di Dalam Stoples Kaca”. Ia mulai berputar-putar di tempat, semakin cepat dan semakin cepat, lengannya terentang, kepalanya mendongak ke langit-langit (atau setidaknya ke arah rangka atap baja ringan balai serbaguna). Gaunnya mengembang seperti rok penari sufi yang terbuat dari sampah organik. Dunia menjadi kabur baginya. Yang ia fokuskan hanyalah menghasilkan getaran yang tepat. Getaran untuk kaus kaki flamingo-nya.
+
+Pusing mulai menderanya. Lantai yang licin terasa seperti arena seluncur es. Ia bisa merasakan gaunnya mulai terasa aneh, lebih longgar di beberapa tempat. Dan kemudian, ia merasakan sensasi tergelincir yang tak terhindarkan.
+
+## Momen Ungu Neon dan Hujan Tak Terduga
+
+Dalam pusaran putaran yang membingungkan, kaki Gundala kehilangan cengkeraman sepenuhnya pada permukaan licin yang dipel dengan penuh semangat oleh Pak Mamat. Ia terlempar ke samping, bukan lagi bagian dari tarian interpretif, melainkan demonstrasi fisika dasar tentang momentum sudut dan gaya gesek yang minim. Ia berusaha menggapai sesuatu, apa saja, untuk menahan jatuh, tetapi yang ada hanyalah udara kosong dan aroma pinus yang samar.
+
+Ia mendarat dengan bunyi gedebuk yang tidak elegan di dekat sudut panggung, tepat di area yang paling lembab karena kedekatannya dengan ember pel Pak Mamat. Bunyi itu, tentu saja, dicatat dengan cermat oleh Profesor Klembak Menyan (“Imbas pendaratan lateral, frekuensi dominan 48 Hertz, durasi 0.8 detik. Menarik!”).
+
+Tetapi bukan jatuhnya Gundala yang menjadi peristiwa utama. Saat ia terjatuh, sentakan keras itu akhirnya membebaskan kancing ungu neon terbesar di punggung gaunnya. Kancing seukuran piring kecil itu terlepas dari benang nanasnya yang sudah rapuh, terbang beberapa sentimeter ke udara, lalu mendarat di lantai licin dengan bunyi ‘klak’ yang renyah.
+
+Dan kemudian, hal aneh terjadi. Kancing ungu neon itu, didorong oleh momentum sisa dari putaran Gundala dan dibantu oleh kemiringan lantai panggung yang nyaris tak terlihat, mulai menggelinding. Menggelinding dengan kecepatan yang mengejutkan, melintasi lantai kayu lapis yang berkilauan, lurus menuju sebuah panel logam kecil yang tertanam di dinding dekat tirai, yang selama ini dianggap semua orang (jika ada orang lain selain Profesor Klembak Menyan) sebagai kotak sekring tua atau hiasan industrial yang gagal.
+
+Panel itu bertuliskan huruf merah kecil yang sudah pudar: “SISTEM SPRINKLER DARURAT – JANGAN DITEKAN KECUALI KEBAKARAN (ATAU JIKA ADA KANCING UNGU NEON MENGGELINDING KE ARAHNYA DENGAN KECEPATAN TERTENTU)”. Tentu saja tidak ada tulisan seperti itu, tetapi efeknya sama saja. Kancing ungu neon itu menabrak tombol merah besar di tengah panel dengan kekuatan yang cukup.
+
+Sejenak, tidak terjadi apa-apa. Gundala mengerang pelan, mencoba bangkit. Profesor Klembak Menyan menyesuaikan posisi mikrofonnya. Madame Serbetta akhirnya menemukan selotipnya.
+
+Lalu, terdengar suara mendesis keras dari langit-langit.
+
+Kepala-kepala sprinkler yang tersembunyi di antara lampu-lampu panggung tiba-tiba hidup, menyemburkan tirai air dingin yang deras ke seluruh area panggung. Dalam hitungan detik, Gundala Gumilang, gaun Simfoni Senja di Atas Tumpukan Kompos-nya, dan sebagian besar panggung balai serbaguna, basah kuyup.
+
+Rekaman suara tetesan keran bocor masih terus diputar, kini tenggelam oleh suara gemuruh air yang sebenarnya.
+
+## Tarian Basah, Akustik Lembab, dan Portal Kaus Kaki
+
+Kaget, basah, dan kedinginan, naluri pertama Gundala adalah menjerit. Tapi naluri keduanya, naluri seorang penari interpretif sejati (yang juga sangat ingin menemukan kaus kakinya), mengambil alih. Dengan tekad baru yang lahir dari keputusasaan dan hipotermia ringan, ia bangkit berdiri di tengah hujan buatan itu. Air menetes dari rambutnya, dari gaunnya yang kini mulai tampak lebih seperti kompos basah daripada simfoni senja.
+
+Dan ia mulai menari lagi.
+
+Gerakannya kini berbeda. Lebih panik, lebih tidak menentu, lebih mirip orang yang mencoba mengibaskan air dingin dari pakaiannya sambil tetap berusaha terlihat artistik. “Ratapan Kecoa” kini telah bermetamorfosis menjadi “Gerakan Panik Amfibi di Tengah Banjir Bandang Lokal”. Ia melompat-lompat kecil untuk menghindari genangan air, lengannya mengibas-ibas tak tentu arah, tubuhnya menggigil.
+
+Anehnya, Profesor Klembak Menyan tampak sangat gembira. Wajahnya berseri-seri seperti baru saja menemukan frekuensi resonansi sempurna dari sebuah jembatan gantung. “Luar biasa! Introduksi medium air secara masif mengubah properti akustik ruangan secara drastis! Gaungnya menjadi lebih… lembab! Difusi suaranya meningkat! Saya harus mencatat ini!” Beliau mulai menulis dengan kecepatan hiruk pikuk di papan klipnya, sesekali menyeka lensa kacamatanya yang berembun karena kelembaban yang meningkat. Suara gemericik air, desahan basah Gundala, dan bunyi ‘plok-plok’ dari tetesan air yang mengenai lantai kini menjadi data sonik yang paling berharga baginya.
+
+Dari belakang panggung, terdengar jeritan pilu Madame Serbetta. “Gaunku! Kertas daur ulang dan gula halusnya! Tidak! Larut! Ini bencana adi busana!” Gaun Simfoni Senja di Atas Tumpukan Kompos, yang mengandung elemen-elemen higroskopis tak terduga (siapa sangka pernis kulit durian akan luntur jika terkena air dalam jumlah besar?), mulai melepaskan integritas strukturalnya. Warna-warnanya luntur, serat-seratnya mengendur, meninggalkan jejak berwarna keruh di lantai panggung yang tergenang air.
+
+Namun, di tengah kekacauan basah itu, sesuatu yang lebih aneh terjadi. Kombinasi antara gerakan menggigil Gundala yang tak terduga, frekuensi suara gemuruh air dari sprinkler, dan mungkin medan elektrostatik yang dihasilkan oleh kancing ungu neon yang kini terendam di sudut panggung, secara tidak sengaja *menciptakan* kondisi yang tepat seperti yang diteorikan Gundala.
+
+Tepat di atas kepalanya, udara tampak bergetar sesaat. Lalu, seperti robekan kecil pada kain realitas, sebuah lubang hitam pekat seukuran kepalan tangan terbuka. Lubang itu berdenyut lembut selama beberapa detik. Dan dari kedalamannya yang tak terduga, melayang keluar… sepasang kaus kaki. Kaus kaki belang-belang merah muda dan hijau limau. Kaus kaki flamingo kesayangan Gundala!
+
+Kaus kaki itu jatuh dengan lembut ke genangan air di kakinya. Lalu, secepat ia muncul, lubang hitam itu menutup kembali tanpa suara, meninggalkan hanya riak kecil di udara basah.
+
+Gundala berhenti menari, ternganga menatap kaus kakinya yang telah kembali. Basah, tapi utuh. Teorinya benar. Portal itu nyata.
+
+## Epilog di Lantai Basah
+
+Pertunjukan berakhir bukan dengan tepuk tangan meriah (karena tidak ada tangan lain selain tangan Profesor Klembak Menyan yang sibuk menulis), melainkan dengan suara petugas kebersihan, Pak Mamat, yang berlari masuk sambil berteriak, “Siapa yang mainin sprinkler?! Ini baru dipel, tahu!”
+
+Profesor Klembak Menyan, setelah selesai mencatat pengamatan terakhirnya tentang “efek Doppler pada suara teriakan petugas kebersihan dalam lingkungan akustik yang sangat jenuh”, akhirnya memberikan penilaiannya. Gundala Gumilang didiskualifikasi. Bukan karena tariannya dianggap buruk (“Secara sonik, bagian akhir sangat revolusioner,” komentarnya), bukan pula karena gaunnya terurai menjadi bubur berwarna-warni (“Secara visual, proses dekomposisi itu memiliki kualitas performatif tersendiri,” tambahnya dengan murah hati). Ia didiskualifikasi karena “menyebabkan kerusakan properti dan penggunaan fasilitas darurat secara tidak sah dan tidak artistik”. Pemicuan sprinkler dianggap melanggar peraturan festival nomor 17b, sub-ayat 3: “Tidak diperkenankan menimbulkan kondisi banjir lokal di area pertunjukan tanpa izin tertulis dari ketua RT setempat”.
+
+Madame Serbetta, meskipun patah hati melihat mahakaryanya larut, dengan cepat mengadaptasi situasi. Ia mengumpulkan sisa-sisa gaun yang basah kuyup itu ke dalam sebuah ember pel (yang dipinjamnya dari Pak Mamat yang masih mengomel) dan mengumumkannya sebagai instalasi seni baru berjudul “Kefanaan Material dalam Medium Akuatik: Sebuah Pernyataan Pasca-Strukturalis”. Ia bahkan berhasil menjualnya kepada seorang kolektor seni eksentrik (yang kebetulan adalah paman jauh Profesor Klembak Menyan) seharga dua voucher makan siang dan satu set perangko langka bergambar tapir.
+
+Gundala sendiri tidak terlalu kecewa dengan diskualifikasi. Ia berdiri di tengah panggung yang basah, memegang erat kaus kaki flamingo-nya yang telah kembali. Ia berhasil. Misi pribadinya tercapai. Ia menatap genangan air di kakinya, lalu ke langit-langit tempat portal tadi muncul. Mungkin lain kali, pikirnya, ia harus mencoba interpretive dance di acara renang sinkronisasi. Akan jauh lebih efisien, dan tidak akan ada yang mengeluh soal lantai basah. Sementara itu, Profesor Klembak Menyan sudah merencanakan makalah ilmiah berikutnya: “Potensi Frekuensi Ultrasonik Tersembunyi dalam Ratapan Penari Basah Kuyup: Studi Kasus Festival Seni Antar-Kelurahan”. Dunia seni dan sains mungkin tidak akan pernah sama lagi.
+
+---
+**Illustration:** "An absurdly dressed interpretive dancer (wearing a dissolving dress made of burlap, fishnets, and durian peels) is performing frantically under malfunctioning ceiling sprinklers on a very wet, slippery stage. A large neon purple button lies near a puddle. In the empty audience seats, a single, serious-looking professor in tweed furiously takes notes on a clipboard, ignoring the chaos. The overall mood is comical, chaotic, and drenched. Style: Whimsical, detailed cartoon reminiscent of humorous book illustrations."

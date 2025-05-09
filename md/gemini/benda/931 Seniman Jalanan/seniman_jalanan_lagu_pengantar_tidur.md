@@ -1,0 +1,70 @@
+# Melodi Pembujuk Beton
+
+## Gema Aneh di Distrik Bantal Empuk
+
+Distrik Bantal Empuk, ironisnya, bukanlah tempat yang terkenal dengan kenyamanannya. Namanya berasal dari insiden historis yang melibatkan truk pengangkut bantal yang mengalami kecelakaan spektakuler di alun-alun utama, menyebabkan hujan bulu angsa selama tiga hari dan mengubah nama distrik itu selamanya dari yang sebelumnya, "Kawasan Industri Berat dan Kebisingan Sporadis". Namun, belakangan ini, sebuah fenomena baru mulai mengambil alih reputasi distrik tersebut, membuatnya sedikit lebih sesuai dengan namanya, meskipun dengan cara yang agak meresahkan. Fenomena itu bernama Gembul Flamboyan.
+
+Gembul Flamboyan bukanlah nama aslinya. Nama aslinya, konon, adalah sesuatu yang jauh lebih biasa seperti Agus Purnomo atau Bambang Santoso, tetapi Gembul bersikeras bahwa nama itu "kurang memiliki resonansi sonik yang diperlukan untuk profesinya". Profesinya, seperti yang ia jelaskan kepada siapa saja yang cukup terjaga untuk bertanya, adalah "Orkestrator Hipnagogik Urban". Bagi kebanyakan orang, itu berarti dia adalah seorang musisi jalanan. Tapi Gembul bukan musisi jalanan biasa.
+
+Dia tidak memainkan gitar dengan lagu-lagu cinta yang menyayat hati atau saksofon dengan melodi jazz yang merdu. Instrumen pilihan Gembul adalah Oktarin Tidur Nyenyak, sebuah alat musik yang tampak seperti hasil persilangan yang membingungkan antara harpa kecil, seruling Andean, dan mesin pembuat kopi espresso model lama. Menurut Gembul, Oktarin itu dibuat dari kayu pohon mimpi yang hanya tumbuh di lembah terpencil yang petanya hilang bersama perpustakaan Alexandria, dengan senar yang dipintal dari sutra laba-laba yang hanya makan embun pagi di bulan purnama. Kebanyakan orang menduga itu hanya pipa PVC bekas yang dicat ulang dan diberi beberapa senar pancing.
+
+Setiap sore, tepat ketika jam pulang kantor dimulai dan tingkat stres kolektif Distrik Bantal Empuk mencapai puncaknya, Gembul akan mengambil posisi di sudut jalan paling ramai. Mengenakan piyama sutra berwarna lavender (yang menurutnya membantu menyalurkan "vibrasi kantuk"), dia akan mulai memainkan Oktarin Tidur Nyenyaknya. Melodi yang dihasilkan bukanlah sesuatu yang bisa Anda senandungkan. Itu adalah rangkaian nada rendah yang berputar-putar, diselingi oleh desisan lembut dan dentingan halus yang tampaknya masuk langsung ke batang otak pendengarnya dan menekan tombol 'tidur'.
+
+Efeknya instan dan dramatis. Pejalan kaki yang terburu-buru tiba-tiba akan melambat, menguap lebar, lalu mencari permukaan horizontal terdekat untuk merebahkan diri. Pengendara sepeda motor akan berhenti mendadak, menyandarkan kepala di setang, dan mulai mendengkur. Antrean di kedai kopi Koko Letargi—satu-satunya tempat yang tampaknya agak kebal karena aroma kafein yang pekat—akan menipis drastis saat calon pelanggan memilih untuk tidur siang singkat di trotoar daripada mengantre.
+
+"Ini bencana!" keluh Koko Letargi suatu sore kepada siapa saja yang masih cukup sadar untuk mendengarkan, yang saat itu hanyalah seekor kucing belang tiga yang tampak sangat mengantuk. "Bisnisku anjlok! Orang lebih memilih tidur di selokan daripada minum espreso ganda andalanku! Dan yang lebih parah, kucing ini bahkan tidak membayar sewa tempat duduknya!" Kucing itu hanya menguap sebagai jawaban. Koko, seorang pria kurus dengan mata berkedut karena kombinasi kurang tidur (ironisnya) dan terlalu banyak mencicipi produknya sendiri, adalah salah satu dari sedikit saksi yang konsisten terhadap fenomena Gembul. Namun, kesaksiannya seringkali tidak dapat diandalkan, tercemar oleh deskripsi tentang "orang-orang yang meleleh menjadi genangan air" atau "burung merpati yang berdebat tentang filsafat Kant", yang kemungkinan besar adalah efek samping dari dosis kafein hariannya yang mengkhawatirkan.
+
+## Intervensi Birokrasi Kantuk
+
+Fenomena Gembul Flamboyan akhirnya menarik perhatian pihak berwenang. Bukan polisi, bukan departemen kebudayaan, tetapi sebuah entitas birokrasi yang baru dibentuk dan agak aneh: Dinas Ketertiban dan Kantuk Publik (DKKP). Kepala dinasnya adalah Ibu Ratmi Gundala, seorang wanita dengan tatapan setajam paku dan rambut disanggul begitu kencang hingga tampak menyakitkan. Ibu Ratmi memandang musik Gembul bukan sebagai seni, tetapi sebagai pelanggaran serius terhadap Peraturan Daerah No. 7 Ayat 3b tentang "Gangguan Tidur Siang yang Tidak Sah".
+
+"Tuan... Flamboyan," kata Ibu Ratmi datar, berdiri kaku di depan Gembul yang sedang beristirahat di antara 'sesi'-nya, menyesap teh kamomil dari termos bergambar domba. Gembul selalu membawa sekantong kecil biji kopi yang tampak aneh dan beraroma tajam, yang ia klaim sebagai "penyeimbang energi" untuk Oktarinnya. Biji kopi itu jarang ia gunakan, hanya mengendusnya sesekali.
+
+"Ah, Ibu Kepala Dinas!" sapa Gembul riang, sama sekali tidak terintimidasi. "Menikmati alunan relaksasi urban? Gratis, lho. Donasi diterima dalam bentuk mimpi indah atau selimut hangat."
+
+"Musik Anda," lanjut Ibu Ratmi, mengabaikan tawaran Gembul, "menyebabkan penurunan produktivitas sebesar 17,4% di distrik ini, berdasarkan analisis data terbaru kami yang sangat akurat dan sama sekali tidak dibuat-buat. Orang-orang tertidur di rapat penting, di jalur perakitan pabrik sarden, bahkan saat sedang diwawancarai untuk posisi di dinas saya sendiri! Ini tidak bisa ditolerir!"
+
+"Tapi, Ibu," balas Gembul dengan senyum lembut, "bukankah masyarakat kita terlalu lelah? Terlalu stres? Saya hanya memberikan apa yang mereka butuhkan: istirahat. Anggap saja saya sebagai layanan publik alternatif."
+
+"Layanan publik alternatif tidak membuat akuntan tertidur dengan wajah menempel di kalkulatornya," tukas Ibu Ratmi tajam. "Anda harus menghentikan aktivitas ini. Segera."
+
+"Menghentikan?" Gembul tampak terkejut. "Tapi Oktarin ini baru saja mulai 'hangat'! Frekuensi kantuknya bahkan belum mencapai puncak!"
+
+Perdebatan mereka disaksikan oleh Koko Letargi dari balik jendela kedainya. "Dia bilang frekuensinya belum puncak!" gumam Koko pada teko kopinya. "Kemarin aku melihat seorang wanita bermimpi dia adalah mesin fotokopi! Mesin fotokopi, bayangkan! Dan dia mencoba 'menyalin' roti bakar!" Koko menggelengkan kepalanya, lalu menuangkan dosis kafein keenamnya hari itu. Kesaksiannya nanti kepada Ibu Ratmi hanya akan menambah kebingungan, melibatkan cerita tentang flamingo yang bermain catur dan awan berbentuk donat yang berbicara bahasa Latin.
+
+## Mimpi Flamingo di Pabrik Selai
+
+Ibu Ratmi Gundala salah. Fokusnya pada orang-orang yang tertidur adalah sebuah pengalihan perhatian klasik, meskipun tidak disengaja. Masalah sebenarnya, yang mulai merayap ke permukaan kesadaran kolektif Distrik Bantal Empuk, bukanlah tidur itu sendiri, tetapi apa yang terjadi *selama* tidur.
+
+Orang-orang mulai melaporkan mimpi yang sangat spesifik dan, yang lebih aneh, sangat mirip. Mimpi itu selalu melibatkan berada di sebuah pabrik selai kacang yang luas dan lengket, tetapi sebagai seekor flamingo. Bukan flamingo biasa, tapi flamingo yang mengenakan topi bowler kecil dan merasa sangat cemas tentang tenggat waktu produksi selai.
+
+Awalnya, ini hanya dianggap sebagai kebetulan aneh. Tapi ketika mural flamingo bertopi bowler mulai muncul secara misterius di dinding-dinding gang, dan orang-orang tanpa sadar mulai berdiri dengan satu kaki saat mengantre, kecurigaan mulai tumbuh. Musik Gembul tidak hanya menidurkan; ia menyinkronkan alam bawah sadar distrik itu menjadi sebuah narasi surealis tunggal.
+
+Ironisnya, sebagian warga mulai menyukai efek samping ini. Seorang bankir yang stres mengaku bahwa bermimpi sebagai flamingo di pabrik selai kacang jauh lebih menenangkan daripada mimpi buruknya yang biasa tentang suku bunga yang melonjak. Pasar gelap untuk kaset rekaman ilegal Gembul mulai berkembang, dijual oleh sosok bayangan yang hanya dikenal sebagai 'Si Pengedar Mimpi'.
+
+Ibu Ratmi, yang tidak menyadari dimensi mimpi kolektif ini (laporannya hanya fokus pada statistik tidur siang ilegal), memutuskan untuk mengambil tindakan tegas. Dia merencanakan operasi penangkapan besar-besaran pada 'konser puncak' Gembul berikutnya.
+
+Malam itu, Gembul, dengan piyama sutra terbaiknya (warna emas berkilauan kali ini), memainkan melodi yang lebih kompleks dan lebih meresap dari biasanya. Oktarin Tidur Nyenyaknya tampak bersenandung dengan energi yang aneh. Kerumunan berkumpul, beberapa membawa bantal dan selimut, yang lain hanya siap untuk pingsan di tempat.
+
+Saat Ibu Ratmi dan pasukan DKKP-nya (yang tampak gugup dan kurang tidur) bergerak maju, melodi mencapai crescendo yang lembut namun kuat. Efeknya jauh lebih cepat dari yang diperkirakan Ibu Ratmi. Petugasnya mulai menguap, lalu satu per satu tumbang seperti domino yang mengantuk. Beberapa mulai bergumam tentang kuota selai kacang. Ibu Ratmi sendiri merasakan kelopak matanya memberat, dan sebuah keinginan aneh untuk menyeimbangkan diri dengan satu kaki mulai merayapinya.
+
+Kekacauan pun terjadi. Separuh distrik tertidur lelap, separuh lagi mulai bertingkah laku seperti flamingo cemas di lingkungan pabrik imajiner. Mereka berjalan mondar-mandir dengan gaya khas flamingo, mencoba 'mematuk' kacang khayalan dari trotoar, dan sesekali mengeluarkan suara pekikan aneh yang mereka yakini sebagai komunikasi flamingo yang penting tentang logistik selai.
+
+Satu-satunya orang yang tampaknya kebal adalah Koko Letargi. Didorong oleh dosis kafein yang mungkin bisa membangunkan mumi, matanya melotot lebar saat menyaksikan pemandangan absurd di depannya. "Flamingo! Flamingo di mana-mana!" serunya, meskipun tidak ada yang benar-benar mendengarkan. "Mereka... mereka mencoba mengatur lalu lintas dengan paruh mereka! Oh, kemanusiaan!" Kesaksiannya, meskipun kali ini secara teknis akurat, tetap terdengar seperti ocehan orang gila.
+
+## Kopi Pahit Kebangkitan
+
+Di tengah kekacauan flamingo-selai-kacang, Gembul Flamboyan tiba-tiba berhenti bermain. Dia melihat sekeliling pada hasil karyanya – sebuah distrik yang tenggelam dalam tidur atau mimpi kolektif yang aneh. Ada sedikit kepuasan di wajahnya, tetapi juga sedikit kekhawatiran. Mungkin frekuensinya memang sedikit terlalu kuat kali ini.
+
+Lalu, dia teringat sesuatu. Kantong biji kopi aneh yang selalu dibawanya. Itu bukan sekadar 'penyeimbang energi'. Itu adalah penawarnya. Biji Kopi Kebangkitan Pahit, yang menurut legenda (atau setidaknya menurut Gembul), hanya bisa dipanen saat gerhana matahari total oleh monyet kidal.
+
+Dengan gerakan cepat, Gembul mengeluarkan penggiling kopi portabel (yang entah kenapa selalu ada di dalam wadah Oktarinnya) dan mulai menggiling biji kopi langka itu. Aromanya yang sangat kuat dan sedikit berbau seperti kaus kaki basah dan harapan yang hilang mulai menyebar, bersaing dengan melodi Oktarin yang memudar. Dia menemukan ketel air panas milik Koko Letargi yang ditinggalkan (Koko sedang sibuk mencoba mengajari seekor patung taman cara mengepakkan sayap) dan mulai menyeduh kopi dalam skala besar.
+
+Dia membagikan cangkir-cangkir kecil kopi hitam pekat itu kepada flamingo-flamingo manusia yang kebingungan dan menuangkannya sedikit ke mulut orang-orang yang tertidur. Perlahan, efeknya mulai terasa. Para 'flamingo' berhenti mondar-mandir, melihat topi bowler khayalan mereka dengan bingung, lalu kembali menjadi manusia biasa, meskipun sedikit lengket karena sisa-sisa selai kacang imajiner. Orang-orang yang tertidur mulai menggeliat bangun, mengeluh tentang mimpi aneh tentang unggas dan selai.
+
+Ibu Ratmi Gundala adalah salah satu yang terakhir sadar. Dia duduk tegak, merapikan sanggulnya yang sedikit miring, dan menatap Gembul dengan ekspresi baru – campuran antara kekesalan birokratis dan sisa-sisa kebingungan flamingo. "Tuan Flamboyan," katanya, suaranya serak. "Saya... saya rasa kita perlu membahas ulang peraturan tentang zona kebisingan... dan mungkin... unggas air."
+
+Distrik Bantal Empuk tidak pernah sepenuhnya kembali normal. Orang-orang berhenti bermimpi serempak tentang flamingo, tetapi ada keanehan baru yang menetap. Kadang-kadang, tanpa alasan jelas, seseorang akan berdiri dengan satu kaki sejenak atau merasakan keinginan tiba-tiba untuk makan selai kacang langsung dari toples. Gembul Flamboyan tidak ditangkap. Sebaliknya, Ibu Ratmi, dalam sebuah keputusan birokrasi yang membingungkan, menetapkan "Zona Tidur Siang Musikal Terpandu" di alun-alun, di mana Gembul diizinkan bermain dua kali seminggu di bawah pengawasan ketat (dan dengan alat pengukur 'tingkat keanehan mimpi'). Koko Letargi, memanfaatkan situasi, membuka cabang baru bernama "Kopi Pasca-Mimpi", yang khusus menyajikan minuman untuk membantu orang mengatasi sisa-sisa mimpi surealis. Gembul menjadi selebriti lokal, dicintai oleh beberapa orang, ditakuti oleh yang lain, dan umumnya dianggap sebagai bagian tak terpisahkan dari keanehan Distrik Bantal Empuk. Biji Kopi Kebangkitan Pahit menjadi komoditas langka yang dijaga ketat oleh Gembul, senjata rahasia melawan potensi overdosis kantuk massal di masa depan.
+
+---
+**Illustration:** "A bizarre street scene at dusk in a slightly grimy urban district. In the center, a chubby man wearing shimmering lavender silk pajamas (Gembul Flamboyan) plays a strange musical instrument resembling a mix of a small harp, Andean flute, and old espresso machine (Oktarin Tidur Nyenyak). Around him, people in ordinary clothes are either fast asleep in awkward positions on the pavement or behaving erratically like flamingos: standing on one leg, attempting to 'peck' imaginary nuts from the ground, wearing imaginary bowler hats with anxious expressions. In the background, a thin, caffeine-wired man with wide, panicked eyes (Koko Letargi) peers out from a coffee shop window ('Koko Letargi Coffee'). A stern-looking woman in a tight bun (Ratmi Gundala) is just waking up from a flamingo-trance, looking confused. The overall atmosphere is absurdly chaotic yet strangely calm. Style: whimsical, slightly surreal cartoon reminiscent of Terry Gilliam animations."

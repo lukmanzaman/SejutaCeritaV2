@@ -1,0 +1,56 @@
+# Balada Kolang Kaling Berpendar
+
+## Tentang Ambisi Asam dan Mimpi Manis
+
+Profesor Agastya Purnomo menatap guci keramik di hadapannya dengan intensitas yang biasanya hanya diperuntukkan bagi lubang hitam atau formulir pajak yang rumit. Di dalam guci itu, sebuah eksperimen ambisius sedang bergolak: perpaduan antara durian monthong kualitas ekspor, ekstrak lobak ungu yang dibudidayakan di bawah sinar bulan purnama, dan sejumput ragi yang, menurut catatan laboratoriumnya yang sulit dibaca, berasal dari "insiden yogurt yang tidak disengaja melibatkan kaus kaki kiri". Tujuannya? Mencapai "Fermentasi Nirwana", sebuah kondisi legendaris keseimbangan asam-basa-funk yang konon dapat membuat pemakannya memahami lelucon paling subtil di alam semesta.
+
+Di seberang kota, di dapur mungil yang beraroma gula dan keputusasaan ringan, Rumi Pelangi sedang memoles sebiji kolang-kaling dengan kain sutra. Bukan sembarang kolang-kaling, tapi varietas "Zamrud Khatulistiwa" yang hanya tumbuh di satu lembah terpencil dan harus dipetik oleh monyet kidal terlatih. Rumi adalah maestro manisan, seorang alkemis gula yang karyanya bisa membuat dewa-dewi diabetes tersenyum penuh penghargaan. Namun, senyumnya sendiri hari ini lebih masam dari kimchi gagal Profesor Agastya. "Kontes Manisan Harmoni Nasional Ke-47" sudah di depan mata, dan peraturan tahun ini lebih absurd dari biasanya. "Indeks Kilau Minimal: 8.7 Skala Lumer," gumamnya membaca brosur. "Tingkat Kerenyahan Sinkronisasi: Gamma Plus. Dan apa pula maksudnya 'Aroma yang Mengundang Nostalgia Masa Depan'?!"
+
+Kehidupan di kota ini, yang entah kenapa dinamai Bandar Ubi Jalar Optimis, memang berputar di sekitar dua kutub kuliner aneh ini: fermentasi yang berani dan manisan yang presisi. Dan mengawasi kedua kutub ini adalah entitas yang ditakuti sekaligus dicemooh dalam hati: Badan Pengawas Fermentasi dan Pemanisan Mutakhir, atau BPFPM.
+
+## Inspeksi Aroma Kumbang dan Kepanikan Parsial
+
+Kabar datang seperti sambaran petir di siang bolong, atau lebih tepatnya, seperti pengiriman tahu busuk yang salah alamat. Sebuah memo resmi berwarna beige membosankan, berlogo BPFPM (seekor tapir memegang penggaris dan acar mentimun), mendarat di meja laboratorium Profesor Agastya dan di konter dapur Rumi Pelangi secara bersamaan. Isinya: Inspeksi Mendadak Gabungan, dijadwalkan besok pagi, dipimpin oleh inspektur kepala yang legendaris karena ketelitiannya yang mendekati paranoia, Pak Brodjo.
+
+Profesor Agastya langsung pucat. Eksperimen durian-lobak-kaus kakinya sedang dalam fase kritis. Guci itu berdenyut pelan, mengeluarkan aroma kompleks yang menggabungkan bau kaus kaki olahraga setelah maraton, keanggunan durian matang, dan sedikit nada misterius tanah basah. "Si Starter Berbisik!" seru Agastya pada toples kaca berisi adonan sourdough yang menggelegak lembut di sudut. "Apa katamu? Tambahkan air kelapa? Atau sembunyikan guci di bawah tumpukan jurnal mikrobiologi basi?" Starter itu hanya mengeluarkan gelembung lambat, yang ditafsirkan Agastya sebagai saran yang ambigu namun mendalam.
+
+Kepanikan Agastya sedikit terdistorsi. Sejak memulai proyek durian ini, ia sering mengalami kilasan persepsi aneh – warna tampak lebih cerah, suara terdengar seperti musik gamelan terbalik, dan ia yakin kucing tetangga memberinya nasihat keuangan yang buruk. Mungkin ini efek samping menghirup uap fermentasi tingkat tinggi, atau mungkin hanya kurang tidur.
+
+Sementara itu, Rumi menatap nanar kolang-kaling Zamrud Khatulistiwanya. Rahasia kelezatan dan kilau legendaris manisan buatannya bukanlah sekadar monyet kidal atau kain sutra. Itu adalah sirup gula rahasia yang disuling dari nektar anggrek "Senyum Malam", spesies langka yang tumbuh di tebing curam dan memiliki efek samping ringan: membuat pemakannya melihat pola geometris samar pada permukaan datar dan merasa sangat yakin bahwa flamingo bisa bermain saksofon. Anggrek ini, tentu saja, masuk dalam daftar "Flora Pemanis Ilegal Kategori Berat" BPFPM. "Standar baru," desis Rumi, "Mereka ingin manisan yang aman, hambar, dan membosankan seperti pidato pejabat tentang efisiensi birokrasi."
+
+Pagi berikutnya, Pak Brodjo tiba tepat pukul 09:00, diikuti oleh dua asisten yang tampak sama tegangnya seperti senar biola yang ditarik terlalu kencang. Pak Brodjo sendiri adalah perwujudan otoritas yang kaku: kemeja disetrika sempurna, rambut klimis berkilau, dan tatapan mata yang bisa mengukur pH air liur dari jarak lima meter. Ia membawa papan klip besar dan memancarkan aroma yang aneh, perpaduan antara kapur barus, bunga melati yang terlalu antusias, dan sesuatu yang samar-samar mengingatkan pada serangga tumbuk dicampur ambisi birokrasi. Aroma ini, meskipun tidak menyenangkan, adalah detail yang akan segera menjadi sangat penting.
+
+"Profesor Agastya," suara Pak Brodjo datar tanpa emosi, "Kami akan memulai inspeksi dengan mengukur 'Koefisien Getaran Fermentatif Spontan' Anda. Mohon siapkan peralatan kalibrasi resonansi..."
+
+Di dapur Rumi, asisten Pak Brodjo yang lain sedang mengukur "Indeks Panchromatic Sweetness Glare" pada manisan salak Rumi dengan alat yang tampak seperti pistol laser mainan yang dimodifikasi. Rumi hanya bisa berdoa agar mereka tidak menemukan simpanan nektar Anggrek Senyum Malam di balik kaleng kerupuk udang.
+
+## Ledakan Euforia Beraroma Durian
+
+Inspeksi di laboratorium Agastya berlangsung dengan tingkat kekacauan yang terukur. Pak Brodjo mengajukan pertanyaan-pertanyaan seperti, "Apakah kultur bakteri Anda menunjukkan preferensi estetika terhadap musik klasik atau lebih ke arah dangdut koplo?" dan "Jelaskan simpangan standar dalam tingkat keasaman simpatik kimchi lobak Anda selama fase bulan baru!"
+
+Agastya, yang pikirannya masih sedikit berkabut oleh uap durian dan nasihat ambigu dari Starter Berbisik (yang kini menggelegak lebih cepat, mungkin karena gugup), menjawab dengan penjelasan ilmiah yang semakin lama semakin melantur, mencampuradukkan teori string dengan resep rendang neneknya.
+
+Saat itulah terjadi. Mungkin getaran dari mesin pengukur resonansi Pak Brodjo, mungkin fluktuasi tekanan udara akibat asistennya bersin, atau mungkin hanya takdir kuliner yang aneh. Tapi kemungkinan besar, itu adalah reaksi tak terduga antara uap durian-lobak-kaus kaki, ragi unik dari insiden yogurt (yang diam-diam diberi makan sisa *tape ketan* oleh Agastya tempo hari, memberikan sifat khamir yang tak terduga), dan komponen kimia aneh dalam parfum serangga tumbuk Pak Brodjo.
+
+Guci keramik itu tidak meledak dalam artian konvensional. Tidak ada api atau pecahan beterbangan. Sebaliknya, ia mengeluarkan kepulan gas berwarna hijau pucat yang berputar-putar anggun seperti penari balet. Gas itu beraroma manis, asam, sedikit funky, dan anehnya... menyenangkan. Sangat menyenangkan.
+
+Efeknya instan dan seragam. Profesor Agastya merasa seolah-olah seluruh misteri alam semesta terungkap di hadapannya, terutama yang berkaitan dengan mengapa sendok selalu hilang di dapur. Ia menatap Starter Berbisik, yang sekarang bergejolak hebat seperti jacuzzi mini, dan berseru, "Eureka! Fermentasi Euforia! Starter mengkonfirmasinya!" (Starter itu kemungkinan besar hanya bereaksi terhadap perubahan komposisi udara).
+
+Asisten Pak Brodjo mulai cekikikan tanpa alasan yang jelas, mencoba mengukur kilau sepatunya sendiri dengan alat pengukur manisan. Dan Pak Brodjo... Pak Brodjo menegakkan tubuh, papan klipnya terlepas dari tangan, dan mulai menyanyikan peraturan BPFPM pasal 17 ayat 3b tentang "Standarisasi Bentuk Acar Timun" dengan suara bariton opera yang mengejutkan.
+
+Di dapurnya, Rumi, yang mendengar suara nyanyian aneh dari arah laboratorium Agastya, memutuskan ini adalah saat yang tepat untuk bertindak nekat. Dengan gerakan cepat, ia mencelupkan beberapa kolang-kaling Zamrud Khatulistiwanya ke dalam sirup nektar Anggrek Senyum Malam yang terlarang. Anehnya, alih-alih hanya berkilau lebih terang, kolang-kaling itu mulai memancarkan cahaya hijau lembut yang berdenyut pelan, seperti kunang-kunang tropis yang sedang meditasi.
+
+## Standar Baru Kemanisan Berkilau
+
+Gas Euforia perlahan menghilang, meninggalkan suasana tenang yang membingungkan di laboratorium. Pak Brodjo mengakhiri a cappella-nya tentang acar timun dengan nada tinggi yang menggetarkan tabung reaksi. Ia tampak sedikit linglung, tetapi matanya kini tidak lagi setajam silet, melainkan lebih mirip mata anak anjing yang baru menemukan mainan baru.
+
+Perhatiannya tertuju pada Rumi, yang muncul di ambang pintu membawa nampan berisi kolang-kaling berpendar. Inspeksi, peraturan, koefisien getaran – semua terlupakan. "Luar biasa!" seru Pak Brodjo, mendekati manisan itu dengan kekaguman murni. "Ini... ini adalah manifestasi fisik dari 'Kemanisan Berpendar Kategori Alfa'! Ini melampaui semua standar kita! Ini akan menjadi standar baru!"
+
+Rumi hanya bisa menganga. Manisan ilegalnya yang sedikit psikoaktif kini ditetapkan sebagai tolok ukur nasional. Birokrasi, tampaknya, bergerak dengan cara yang misterius dan seringkali mabuk ringan.
+
+Profesor Agastya mencoba dengan panik untuk mereplikasi Fermentasi Euforia, tetapi gagal total. Guci berikutnya hanya menghasilkan bau yang mengingatkan pada tempat sampah yang terlupakan di hari yang panas. Baru setelah analisis kimia yang rumit (dan sedikit pencurian sampel parfum Pak Brodjo), ia menyadari kombinasi ajaib itu: durian, lobak ungu, ragi tape ketan dari Starter Berbisik, *dan* senyawa penstabil langka yang berasal dari sekresi kumbang tertentu yang menjadi bahan dasar parfum Pak Brodjo. Sebuah kebetulan kosmik dalam botol.
+
+Kehidupan di Bandar Ubi Jalar Optimis kembali normal, meskipun definisi "normal" kini mencakup manisan kolang-kaling yang bersinar dalam gelap dan peraturan BPFPM yang menyarankan inspektur untuk berlatih vokal sebelum bertugas. Rumi menjadi selebriti kuliner yang enggan, dibanjiri pesanan "Manisan Pendar Malam" dan pertanyaan tentang apakah efek samping melihat flamingo bermain saksofon itu permanen. Profesor Agastya menghabiskan hari-harinya mencoba membudidayakan kumbang penghasil parfum sambil terus berkonsultasi dengan Starter Berbisik, yang terus menggelegak dengan ketidakpedulian kosmiknya. Pak Brodjo, sementara itu, sedang menyusun draf peraturan baru tentang "Harmonisasi Akustik dalam Proses Fermentasi Skala Industri". Absurditas, seperti ragi yang baik, terus berkembang biak.
+
+---
+**Illustration:** "An absurdly funny scene inside a chaotic science lab. A middle-aged scientist (Professor Agastya) with wild hair looks enlightened, staring at a bubbling sourdough starter in a jar. A stern-looking bureaucrat in a suit (Pak Brodjo) is singing opera loudly amidst swirling, pale green, slightly sparkly gas fumes. A cynical-looking woman (Rumi Pelangi) stands at the doorway holding a tray of candied fruits (kolang-kaling) that are glowing with a soft green light. The lab is cluttered with strange glassware and bubbling concoctions, one large ceramic jar looks like the source of the gas. Style: Whimsical, slightly cartoonish, reminiscent of quirky British humor illustrations."

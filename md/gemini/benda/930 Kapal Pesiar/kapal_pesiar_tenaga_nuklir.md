@@ -1,0 +1,80 @@
+# Pelayaran Cahaya Atom di Atas Air Kelapa Muda
+
+MS Plutonia Indah bukan sekadar kapal pesiar mewah biasa; ia adalah mahakarya rekayasa maritim yang ditenagai oleh reaktor nuklir mini, sebuah keajaiban teknologi yang memungkinkan penumpangnya menikmati fasilitas seperti kolam renang air hangat abadi (yang kadang-kadang sedikit mendidih di sudut terjauh) dan mesin pembuat es serut yang mampu menghasilkan salju rasa leci dalam skala industrial. Kapal ini sedang dalam pelayaran perdananya melintasi perairan tenang Kepulauan Sabut Kelapa Sintetis, sebuah destinasi eksotis yang terkenal karena pantainya yang terbuat dari polimer daur ulang dan pohon kelapanya yang menghasilkan air kelapa dengan rasa vanila atau, pada hari Selasa, rasa acar bawang. Tujuan utamanya adalah menyediakan liburan yang tak terlupakan, meskipun definisi 'tak terlupakan' di atas kapal bertenaga atom sering kali melibatkan fluktuasi gravitasi minor dan roti panggang yang terlalu sempurna hingga terasa mencurigakan.
+
+## Kapten dan Awak Kapal yang Sedikit Tidak Sinkron
+
+Kapten kapal, seorang pria bernama Gurameh Santosa, memiliki keyakinan teguh bahwa separuh jiwanya adalah ikan mas koki. Ini bukan metafora. Pada jam-jam tertentu, terutama saat matahari terbenam, ia akan ditemukan di anjungan, mulutnya membuka dan menutup tanpa suara, matanya menatap kosong ke cakrawala seolah mencari pelet ikan berkualitas tinggi. Awak kapal sudah terbiasa; mereka hanya memastikan tidak ada mangkuk ikan kosong di dekatnya untuk menghindari kebingungan identitas lebih lanjut. Komunikasi dengannya seringkali memerlukan kesabaran ekstra dan sesekali umpan roti. "Arahkan haluan ke gugus karang ketiga setelah awan berbentuk tapir itu, Kapten?" tanya perwira pertama. Kapten Gurameh mungkin akan menjawab dengan gelembung udara atau anggukan lambat yang bisa berarti setuju, atau bisa juga berarti ia sedang memikirkan alga.
+
+Di ruang kontrol reaktor, jantung kapal yang berdenyut atomik, duduklah Insinyur Kepala Belerang Pijar. Belerang adalah pria kurus dengan kacamata setebal dasar botol soda dan kecenderungan untuk berbicara pada inti reaktor, yang ia panggil dengan penuh kasih sayang, "Inti". Menurut Belerang, Inti memiliki kepribadian yang agak pemilih dan hanya berfungsi optimal jika diperdengarkan lagu-lagu keroncong tahun 70-an dan diberi sesajen berupa wafer cokelat merek tertentu setiap pergantian shift. "Inti sedang sedikit murung hari ini," Belerang akan bergumam pada asistennya, sambil menepuk lembut konsol baja tahan karat. "Mungkin karena kualitas wafer kemarin agak di bawah standar." Anehnya, metode ini tampaknya berhasil menjaga reaktor tetap stabil, atau setidaknya, cukup stabil untuk tidak mengubah kapal menjadi kembang api raksasa yang sangat mahal.
+
+Awak lainnya tidak kalah unik. Kepala Koki, Nona Jahe Wangi, bersikeras bahwa semua hidangan harus mengandung setidaknya sejumput bubuk mesiu (non-aktif, tentu saja) untuk "tendangan ekstra". Petugas hiburan, Tuan Seruling Bambu, hanya memainkan lagu tema serial TV detektif tahun 80-an menggunakan seruling hidung. Dan ada seekor kucing kapal bernama Neutron, yang entah bagaimana memiliki akses ke seluruh sistem ventilasi dan sering muncul di tempat-tempat paling tak terduga, seperti di dalam laci kaus kaki Kapten atau mengintip dari balik panel kontrol reaktor (Belerang menganggap Neutron sebagai "konsultan termodinamika independen").
+
+## Kehidupan di Atas Gelombang Nuklir
+
+Para penumpang, tentu saja, adalah campuran yang sama anehnya. Ada Nyonya Kembang Sepatu, seorang pensiunan guru tata rias yang kini mendedikasikan hidupnya untuk kompetisi mengamati awan tingkat internasional. Ia bisa menghabiskan berjam-jam di dek, memegang bingkai foto kosong ke langit, mendebat bentuk awan kumulonimbus dengan sesama penggemar ("Itu jelas bukan kelinci yang mengendarai sepeda motor, Bambang! Itu adalah kapibara yang sedang merenungkan pilihan hidupnya!"). Ada pula Profesor Kacamata Prisma, seorang ahli filologi komparatif bahasa serangga, yang mencoba berkomunikasi dengan lalat buah di bar menggunakan serangkaian klik dan siulan bernada tinggi, seringkali hanya menghasilkan kebingungan di antara para bartender.
+
+Fasilitas kapal mencerminkan perpaduan antara kemewahan dan keanehan bertenaga nuklir. Selain kolam renang yang kadang mendidih, ada juga lapangan golf mini di mana lubangnya secara acak mengubah lokasi setiap 13 menit berkat sistem magnetik yang ditenagai oleh surplus energi reaktor. Ruang karaoke "Gema Fisi" memiliki mikrofon yang dapat menerjemahkan nyanyian sumbang menjadi harmoni Gregorian yang merdu, sebuah fitur yang sangat populer setelah jam makan malam. Dan tentu saja, prasmanan tengah malam yang legendaris, di mana udang koktail disajikan dalam gelas kimia berpendingin nitrogen cair dan fondue keju dijaga tetap cair oleh laser presisi rendah.
+
+Namun, salah satu fitur yang paling dibicarakan (meskipun secara bisik-bisik) adalah Mesin Penjual Otomatis Kebutuhan Darurat Reaktor (MPOKDR) yang terletak di luar ruang kontrol Inti. Mesin ini tidak hanya menyediakan baterai cadangan, obeng sonik, dan manual perbaikan reaktor dalam 37 bahasa (termasuk bahasa isyarat lumba-lumba), tetapi juga satu pilihan makanan: mi instan merek "NukliMie Rasa Kaldu Isotop". Mi ini dikabarkan memiliki rasa yang sangat unik dan adiktif, tetapi hanya tersedia untuk personel reaktor karena alasan keamanan yang tidak jelas (beberapa rumor mengatakan bungkusnya sedikit hangat saat disentuh). Insinyur Belerang adalah penggemar beratnya.
+
+## Desas-desus Durian Abadi
+
+Di tengah kemewahan absurd dan rutinitas eksentrik ini, sebuah desas-desus mulai menyebar di antara penumpang dan awak kapal seperti spora jamur di roti basi. Desas-desus tentang Durian Abadi. Legenda mengatakan bahwa di suatu tempat di Kepulauan Sabut Kelapa Sintetis yang liar dan belum terjamah, tersembunyi sebutir durian mistis yang tidak hanya memiliki rasa paling nikmat di alam semesta, tetapi juga memberikan siapa pun yang memakannya kemampuan untuk merasakan gangguan pencernaan ringan secara permanen. Bukan keabadian sejati, bukan kekayaan, hanya sendawa konstan dan rasa sedikit kembung yang tak kunjung hilang. Untuk alasan yang hanya bisa dipahami oleh logika absurd, ini dianggap sebagai hadiah yang sangat didambakan.
+
+Nyonya Kembang Sepatu, yang bosan mendebat bentuk awan, menjadi salah satu penganut pertama legenda ini. "Bayangkan!" serunya pada Profesor Kacamata Prisma saat sarapan. "Sendawa abadi! Itu akan menjadi subjek pengamatan yang luar biasa! Mungkin pola sendawanya berkorelasi dengan fase bulan!" Profesor Prisma, yang sedang mencoba mengajari seekor semut cara mengeja namanya dengan remah roti, hanya menggumam tidak jelas.
+
+Desas-desus itu akhirnya sampai ke telinga Kapten Gurameh saat ia sedang dalam fase "merenungkan arus laut" di anjungan. Entah bagaimana, kata "durian" menembus kabut kesadaran ikannya. "Durian..." gumamnya, matanya yang biasanya kosong tiba-tiba menunjukkan secercah minat yang tidak biasa. "Abadi..." Ia mengernyit, seolah mencoba mengingat sesuatu yang penting dari kehidupan daratnya. Kemudian, dengan tekad yang mengejutkan, ia meraih interkom. "Perhatian seluruh kapal!" suaranya, yang biasanya lembut dan berdeguk, kini terdengar tegas. "Kita ubah haluan! Kita akan mencari... buah berduri legendaris itu! Ini perintah kapten... atau mungkin perintah naluri ikan saya. Sulit dibedakan akhir-akhir ini."
+
+Awak anjungan saling pandang dengan bingung, tetapi perintah adalah perintah, bahkan jika datang dari seseorang yang mungkin akan mencoba bertelur di tumpukan peta navigasi. Plot baru segera dimasukkan ke dalam komputer navigasi, mengarahkan MS Plutonia Indah menjauh dari rute wisata yang aman menuju bagian kepulauan yang lebih liar, yang di peta hanya ditandai dengan gambar tentakel kartun dan catatan "Mungkin Ada Naga Kecil di Sini?".
+
+## Gangguan di Inti dan Mie Instan Penyelamat
+
+Perubahan rute yang tiba-tiba ini tampaknya tidak disukai oleh Inti. Insinyur Belerang melaporkan fluktuasi energi yang tidak menentu. "Inti agak rewel," jelasnya melalui komunikator internal, suaranya tegang. "Lagu keroncong favoritnya tidak berhasil menenangkannya. Wafernya juga ditolak mentah-mentah. Saya curiga dia tidak suka arah baru kita. Mungkin dia lebih suka rute yang melewati Pulau Karang Berbentuk Hati?"
+
+Saat kapal berlayar lebih jauh ke perairan yang belum dipetakan, masalah mulai muncul. Sistem pendingin kolam renang mengalami malfungsi, mengubahnya menjadi jacuzzi raksasa yang menggelegak. Lapangan golf mini menjadi liar, dengan lubang-lubang berpindah begitu cepat sehingga bola golf tampak berteleportasi. Bahkan mesin karaoke mulai menghasilkan paduan suara Viking alih-alih harmoni Gregorian.
+
+Puncaknya terjadi saat alarm darurat berbunyi di ruang kontrol reaktor. Lampu merah berkedip, sirene meraung (dengan nada yang anehnya mirip lagu pembuka acara kuis jadul), dan panel kontrol menunjukkan pembacaan yang tidak masuk akal. "Tekanan inti naik!" teriak asisten Belerang, panik. "Sistem pendingin sekunder gagal merespons!"
+
+Belerang tetap tenang, meskipun kacamatanya sedikit melorot di hidungnya. Ia mencoba semua prosedur standar, memutar kenop, menekan tombol, bahkan membacakan puisi tentang ketenangan pada Inti. Tidak ada yang berhasil. Reaktor semakin tidak stabil. Kapal mulai bergetar hebat. Di dek atas, Nyonya Kembang Sepatu mengira itu adalah awan gempa dan mulai mencatat pengamatannya dengan antusias.
+
+Dalam keputusasaan, mata Belerang tertuju pada MPOKDR. Sebuah ide gila, absurd, dan sama sekali tidak berdasarkan prinsip ilmiah apa pun muncul di benaknya. "NukliMie!" serunya. Ia berlari ke mesin, memasukkan koin (meskipun dia punya akses gratis), dan mengambil sebungkus mi instan Rasa Kaldu Isotop. Kembali ke konsol, ia merobek bungkusnya, mengabaikan mi keringnya, dan dengan hati-hati menuangkan bubuk bumbu berwarna kehijauan yang aneh langsung ke slot diagnostik manual reaktor.
+
+Asistennya menatap ngeri. "Pak Belerang, apa yang Anda lakukan?! Itu slot untuk kartu diagnostik, bukan..."
+
+"Ssst!" potong Belerang. "Inti menyukai rasa ini. Mungkin... mungkin ini bisa menyeimbangkan... uh... fluktuasi neutroniknya?"
+
+Ajaibnya, atau mungkin karena kebetulan yang sangat aneh, pembacaan di panel kontrol mulai stabil. Lampu merah berhenti berkedip, digantikan oleh cahaya kuning yang menenangkan. Getaran kapal mereda. Alarm berhenti meraung, kembali memainkan nada kuisnya dengan volume rendah. Inti, tampaknya, telah ditenangkan oleh persembahan bumbu mi instan. Belerang menyeka keringat di dahinya. "Sudah kubilang," katanya dengan bangga, "Inti punya selera yang unik."
+
+Tidak ada yang pernah tahu pasti bagaimana atau mengapa bumbu mi instan itu bekerja. Manual perbaikan reaktor jelas tidak menyebutkan prosedur "Tambahkan MSG Monosodium Glutamat ke dalam Loop Pendingin Tersier". Tapi di atas MS Plutonia Indah, logika seringkali hanya menjadi saran opsional.
+
+## Pulau Durian (Yang Ternyata Sedikit Mengecewakan)
+
+Setelah insiden "Bumbu Penyelamat", pelayaran kembali relatif normal (menurut standar Plutonia Indah). Kapten Gurameh, setelah tidur siang yang nyenyak di kursi anjungan (sambil sesekali menggerakkan sirip imajinernya), kembali bersemangat mencari Durian Abadi. Berdasarkan peta yang ditemukan di dalam botol bekas minuman energi (yang mengapung melewati kapal beberapa hari sebelumnya), mereka mendekati sebuah pulau kecil berbentuk aneh, seperti kaus kaki yang terlupakan.
+
+Pulau itu tampak persis seperti yang digambarkan dalam legenda: sunyi, diselimuti kabut tipis beraroma pandan, dan di tengahnya berdiri satu pohon durian yang tampak sangat tua dan bijaksana. Tim pendarat kecil dibentuk, terdiri dari Insinyur Belerang (untuk memindai tanda-tanda radiasi aneh pada buah), Nyonya Kembang Sepatu (untuk memberikan komentar ahli tentang bentuk dan tekstur durian), Profesor Kacamata Prisma (berharap menemukan spesies baru kumbang durian), dan beberapa awak keamanan yang membawa jaring penangkap kupu-kupu berukuran besar (untuk berjaga-jaga jika durian itu bisa terbang). Kapten Gurameh memutuskan untuk tetap di kapal, merasa "lebih terhubung dengan elemen air" dari anjungan.
+
+Mereka mendekati pohon itu dengan hati-hati. Di dahannya yang paling kokoh, tergantung sebutir durian. Durian itu memang besar, dengan duri-duri yang tajam dan warna emas kusam yang tampak kuno. Ada aura... sesuatu di sekitarnya. Mungkin hanya kelembaban tinggi.
+
+Belerang mengeluarkan pemindai tricorder buatannya (yang sebagian besar terbuat dari kalkulator bekas dan pengering rambut). "Pembacaan... normal," gumamnya kecewa. "Tidak ada emisi tachyonic, tidak ada tanda tangan energi kuantum. Hanya... durian."
+
+Nyonya Kembang Sepatu mendekat, mengamatinya dengan kritis. "Warnanya agak tidak merata," komentarnya. "Dan durinya sedikit asimetris di sisi kiri bawah. Bukan kualitas kontes, terus terang."
+
+Profesor Kacamata Prisma menemukan seekor kumbang kecil di dekat akar pohon, tetapi setelah beberapa klik dan siulan, ia menyimpulkan bahwa kumbang itu hanya "mengeluhkan cuaca" dan tidak memiliki pengetahuan mistis apa pun.
+
+Dengan sedikit antiklimaks, salah satu awak keamanan dengan hati-hati memetik durian itu menggunakan penjepit salad raksasa. Mereka membawanya kembali ke kapal. Di laboratorium darurat yang didirikan di ruang dansa, durian itu dibuka dengan upacara megah (yang melibatkan Tuan Seruling Bambu memainkan nada tegang dengan seruling hidungnya).
+
+Daging buahnya berwarna kuning pucat. Baunya... seperti durian biasa. Sedikit terlalu matang, mungkin. Dengan enggan, Nyonya Kembang Sepatu mencicipi sepotong kecil. Ia mengunyah perlahan, matanya terpejam. Lalu ia membuka matanya. "Rasanya... enak," katanya. "Tapi tidak luar biasa. Dan... tidak ada sendawa abadi." Ia tampak sangat kecewa.
+
+Durian Abadi ternyata hanyalah durian biasa yang kebetulan tumbuh di tempat yang sangat terpencil. Legenda itu mungkin hanya hasil dari imajinasi pelaut yang terlalu banyak mengonsumsi air kelapa rasa acar bawang dari Kepulauan Sabut Kelapa Sintetis.
+
+## Kembali ke Absurditas Rutin
+
+Meskipun misi Durian Abadi berakhir dengan kegagalan ringan (atau mungkin hanya ekspektasi yang terlalu tinggi), para penumpang dan awak kapal tidak terlalu sedih. Perjalanan itu sendiri sudah cukup aneh dan menghibur. Kapal kembali ke rute semula, menuju pelabuhan terakhirnya.
+
+Kapten Gurameh tampaknya sudah melupakan seluruh episode durian itu. Ia kembali ke rutinitasnya menatap cakrawala dan sesekali mencoba berkomunikasi dengan lumba-lumba mainan di mejanya. Insinyur Belerang memastikan pasokan NukliMie Rasa Kaldu Isotop tetap terjaga, hanya untuk "keperluan darurat", sambil terus memutarkan keroncong untuk Inti. Nyonya Kembang Sepatu kembali mengamati awan, mengklaim telah melihat awan berbentuk durian yang sedang menertawainya. Profesor Kacamata Prisma berhasil menerbitkan makalah singkat tentang dialek regional lalat buah di bar kapal.
+
+MS Plutonia Indah melanjutkan pelayarannya, sebuah gelembung kemewahan dan keanehan bertenaga nuklir di lautan luas. Roti panggang tetap sempurna secara mencurigakan, kolam renang sesekali menggelegak misterius, dan di suatu tempat di ruang kontrol reaktor, sebungkus bumbu mi instan disimpan sebagai artefak paling penting di kapal, bukti bahwa terkadang solusi paling absurd adalah satu-satunya solusi yang berhasil. Pelayaran mungkin tidak menghasilkan sendawa abadi, tetapi jelas menghasilkan cerita yang cukup aneh untuk diceritakan kembali – jika ada yang percaya.
+
+---
+**Illustration:** "A slightly chaotic scene in the nuclear reactor control room of a luxury cruise ship. Engineer Belerang, a skinny man with thick glasses, is carefully pouring green instant noodle seasoning powder into a diagnostic slot on a large, glowing console labeled 'INTI'. His assistant looks on in horror. Various alarms are flashing yellow instead of red. A ship's cat named Neutron peeks out from behind a panel, looking curious. Through a porthole window, you can see a tropical island shaped vaguely like a sock."

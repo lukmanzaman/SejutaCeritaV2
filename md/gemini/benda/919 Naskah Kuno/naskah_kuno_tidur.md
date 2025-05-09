@@ -1,0 +1,65 @@
+# Saga Bantal Yang Tercerahkan Secara Horizontal
+
+Profesor Zelig Krunk adalah seorang pria yang hidupnya didominasi oleh dua hal: kecintaannya pada bahasa-bahasa yang sudah punah dan ketidakmampuannya yang kronis untuk memasuki alam mimpi dengan cara yang dianggap normal oleh sebagian besar spesies mamalia berotak besar. Insomnianya legendaris di kalangan akademisi Universitas Somnibulum, bukan karena simpatik, tetapi karena sering kali membuatnya menerbitkan makalah tentang tata bahasa Het Kuno pada pukul tiga pagi dengan catatan kaki yang mengoceh tentang konspirasi produsen kasur pegas. Ditambah lagi, ia memiliki alergi yang sangat spesifik dan merepotkan terhadap segala jenis bulu angsa sintetis generasi keempat, sebuah kondisi langka yang membuatnya bersin tak terkendali jika berada dalam radius lima meter dari bantal hotel murah atau boneka bebek diskon.
+
+## Penemuan di Lorong Kegemrungsungan
+
+Suatu Selasa pagi yang kelabu, saat mencoba mencari salinan langka dari "Fonetik Gerutuan Proto-Gondwana," Zelig tersesat di bagian arsip paling terlupakan di Perpustakaan Pusat Somnibulum – sebuah area yang oleh para pustakawan disebut sebagai "Lorong Kegemrungsungan," tempat buku-buku yang salah katalog, donasi yang tidak diinginkan, dan kemungkinan besar, beberapa peradaban kecil yang hilang, bersemayam dalam debu dan keheningan. Di sanalah, terjepit di antara volume berjudul *Merajut Sweter Hangat untuk Reptil Peliharaan Anda* dan *Panduan Praktis Berkomunikasi dengan Jamur Pintu*, ia menemukan sebuah gulungan perkamen yang aneh.
+
+Gulungan itu terbuat dari bahan yang terasa seperti kulit kadal yang sangat lelah, diikat dengan seutas tali yang tampak mencurigakan seperti spageti kering. Tulisannya dalam aksara yang belum pernah dilihat Zelig sebelumnya – kombinasi aneh antara hieroglif Mesir, karakter Kanji yang mabuk, dan coretan acak seorang balita yang diberi krayon untuk pertama kalinya. Namun, ada sesuatu dalam pola rekurennya yang menarik perhatian Zelig. Setelah berjam-jam memelototinya di kantornya yang suram (diterangi hanya oleh cahaya monitor dan aura keputusasaan yang samar), dia mulai melihat pola. Itu adalah bahasa, sebuah bahasa yang sangat, sangat kuno, dan tampaknya, sangat, sangat mengantuk.
+
+Dia menamainya "Codex Dormiens," atau seperti yang kadang-kadang dia gumamkan pada dirinya sendiri setelah cangkir kopi ketujuh belas, "Gulungan Ngorok Agung." Terjemahan awal berjalan lambat dan menyiksa. Kata-katanya sulit dipahami, tata bahasanya seolah dirancang oleh komite yang sedang bertengkar. Namun, perlahan tapi pasti, sebuah tema muncul: tidur. Bukan sekadar tidur biasa, tapi sebuah proses yang ditinggikan menjadi bentuk seni, ritual sakral, bahkan mungkin – Zelig bergidik sedikit – sebuah jalan menuju pencerahan. Teks itu menjanjikan sesuatu yang disebut "Ketenangan Horizontal Absolut."
+
+## Ritual Aneh dan Efek Samping yang Lebih Aneh
+
+Codex Dormiens tidak berisi tips tidur standar seperti minum susu hangat atau menghitung domba. Oh, tidak. Itu jauh lebih spesifik dan, terus terang, lebih aneh. Ritual pertama yang berhasil diterjemahkan Zelig mengharuskannya tidur dalam posisi "Bangau Merenung di Atas Kubangan Lumpur" – berdiri dengan satu kaki, kaki lainnya ditekuk membentuk sudut 47 derajat, kepala dimiringkan tepat 12 derajat ke barat daya, sambil menggumamkan daftar semua jenis keju biru secara alfabetis.
+
+Zelig, yang putus asa mencari istirahat, mencobanya. Hasilnya adalah dia jatuh tersungkur setelah tiga menit, menabrak rak buku berisi koleksi lengkap puisi epik bangsa Sumeria tentang pembuatan bir, dan hanya berhasil menambah memar di egonya serta benjolan di dahinya. Tidur tidak datang.
+
+Ritual berikutnya lebih melibatkan diet. Naskah itu menginstruksikan konsumsi "Sup Kaus Kaki Rebus Beraroma Pepermin" tiga jam sebelum tidur. Zelig, dengan keraguan yang cukup besar dan sumbat hidung, berhasil merebus sepasang kaus kaki wol lamanya (yang paling bersih yang bisa dia temukan) dengan beberapa daun mint. Rasanya, katanya kemudian kepada kucing tetangga (satu-satunya makhluk yang mau mendengarkan tanpa menyela dengan saran yang tidak diminta tentang merek makanan kucing), seperti "keputusasaan cair dengan sedikit kesegaran pasta gigi." Sekali lagi, tidur tetap menjadi fatamorgana yang kejam, meskipun malam itu perutnya mengeluarkan bunyi-bunyian yang sangat mirip dengan simfoni avant-garde untuk pipa ledeng dan katak yang terkejut.
+
+Namun, sesuatu yang aneh mulai terjadi. Meskipun Zelig tidak mendapatkan tidur berkualitas yang didambakannya, efek samping dari interaksinya dengan Codex Dormiens mulai muncul. Dia mulai berbicara dalam tidurnya – bukan sekadar gumaman, tapi rentetan kalimat kompleks dalam bahasa Gulungan Ngorok Agung yang baru sebagian dia pahami. Rekan kerjanya di departemen filologi, Profesor Glumbira Pfft, seorang wanita dengan kecenderungan skeptis yang tajam dan koleksi bros mode berbentuk serangga yang mengganggu, mendengarnya suatu sore ketika Zelig tertidur di meja kerjanya. "Kedengarannya seperti Anda mencoba memesan pizza dengan seekor paus beluga," komentarnya datar, sebelum kembali memoles bros kalajengking kesayangannya.
+
+Lebih aneh lagi, perabotan di apartemen Zelig mulai menunjukkan tanda-tanda otonomi halus. Dia akan bangun dan menemukan kursi bacanya telah bertukar tempat dengan tempat sampah, atau lampu mejanya miring seolah sedang menguping percakapan imajiner. Puncaknya adalah ketika dia terbangun suatu pagi dan menemukan bayangannya di dinding tampaknya mendengkur secara independen, lengkap dengan gelembung "Zzz" kartun samar yang hanya bisa dilihat dari sudut mata.
+
+## Ambisi Piramida Bantal
+
+Profesor Pfft, tentu saja, menganggap semua ini omong kosong belaka. "Krunk," katanya suatu hari di kantin fakultas, sambil menusuk-nusuk saladnya seolah mencari bukti konspirasi sayuran, "Anda hanya terlalu banyak bekerja dan kurang tidur. Efek samping yang Anda alami adalah produk dari pikiran yang kelelahan mencoba memahami teks omong kosong. Mungkin Anda harus mencoba… tidur?"
+
+Tapi Zelig sudah terlalu jauh terjerumus. Dia yakin Codex Dormiens menyimpan kunci, bukan hanya untuk tidurnya, tapi untuk sesuatu yang lebih besar. Terjemahannya semakin maju, mengungkap bagian-bagian tentang "Ordo Selimut Berkepala Tiga," para penulis naskah kuno itu, dan ritual puncak mereka: "Meditasi Piramida Guling Suci."
+
+Instruksinya sangat presisi. Zelig harus membangun sebuah piramida menggunakan tepat tujuh jenis bantal berbeda (tidak ada spesifikasi bahan, syukurlah, mengingat alerginya), menempatkannya dalam formasi geometris yang rumit di tengah ruangan tidurnya. Kemudian, dia harus memanjat ke puncak piramida ini, berbaring telentang, menyeimbangkan sendok teh perak di ujung hidungnya, dan melantunkan "Ode Agung untuk Debu di Bawah Ranjang" sampai tertidur. Konon, ini akan membuka gerbang menuju "Pencerahan Horizontal."
+
+Mengumpulkan bantal-bantal itu saja sudah merupakan petualangan tersendiri. Zelig harus mengunjungi toko barang antik, pasar loak, dan bahkan bertukar koleksi perangko langka miliknya dengan seorang kolektor eksentrik untuk mendapatkan "Bantal Kapuk Era Victoria yang Pernah Digunakan oleh Bangsawan Minor yang Tidak Puas." Dia menumpuknya dengan hati-hati: bantal busa memori di dasar, diikuti oleh bantal soba, bantal bulu (non-sintetis, untungnya), bantal air yang bocor sedikit, bantal travel berbentuk U yang canggung, bantal dekoratif dengan rumbai emas, dan akhirnya, Bantal Kapuk Era Victoria di puncaknya. Struktur itu goyah dan terlihat sangat tidak stabil, seperti metafora untuk kondisi mental Zelig sendiri.
+
+Malam itu, dengan tekad bulat dan sedikit pusing karena kurang tidur dan antisipasi, Zelig memulai ritualnya. Dia memanjat piramida bantal dengan hati-hati, yang bergoyang berbahaya di bawah berat badannya. Mencapai puncak, dia berbaring, menempatkan sendok teh perak di hidungnya (sendok itu terasa dingin dan agak menghakimi), dan mulai melantunkan Ode Agung. Suaranya serak dan tidak selaras, kata-katanya terdengar seperti instruksi perakitan yang salah diterjemahkan: "Wahai gumpalan serat kosmik, kumpulan tungau yang mulia, engkau yang bersembunyi dari sapu..."
+
+## Kebenaran yang Mengecewakan (dan Sedikit Lengket)
+
+Sesuatu terjadi. Bukan ledakan cahaya surgawi atau bisikan kebijaksanaan universal. Sebaliknya, saat Zelig mencapai bait ketiga tentang "kemegahan sel kulit mati yang terlupakan," dia bersin. Bukan bersin biasa, tapi bersin dahsyat yang dipicu oleh partikel debu mikroskopis dari Bantal Kapuk Era Victoria, mungkin partikel yang sama yang pernah dihirup oleh bangsawan minor yang tidak puas itu berabad-abad lalu.
+
+Bersin itu mengirimkan getaran ke seluruh struktur piramida bantal. Sendok teh terbang dari hidungnya, memantul dari langit-langit, dan mendarat dengan bunyi 'plink' yang menyedihkan ke dalam cangkir teh dingin di meja samping tempat tidurnya. Piramida itu sendiri bergoyang liar sejenak sebelum runtuh dengan suara desahan kolektif yang lembut, menelan Zelig dalam longsoran kain dan isian.
+
+Dia mendarat dengan empuk, terkubur di bawah tumpukan bantal. Dan untuk pertama kalinya dalam bertahun-tahun, dikelilingi oleh keheningan yang teredam dan aroma samar kapuk tua, Zelig Krunk tertidur. Tidur nyenyak, tanpa mimpi, selama dua belas jam penuh.
+
+Ketika dia akhirnya bangun, merasa segar bugar tetapi sedikit bingung dan tertutup bulu (yang untungnya asli), dia menemukan sesuatu yang aneh. Gulungan Codex Dormiens, yang terlempar dari mejanya saat piramida runtuh, kini terbuka di halaman terakhir. Dan di sana, dalam aksara yang sama rumitnya, di bawah diagram yang sekarang dia sadari bukanlah peta kosmik tetapi instruksi perakitan yang sangat membingungkan, ada beberapa baris teks yang entah bagaimana terlewatkan olehnya sebelumnya.
+
+Dengan pengetahuannya yang baru tentang bahasa tersebut (tidur nyenyak tampaknya telah mengkonsolidasikan pelajarannya), dia menerjemahkannya dengan mudah. Bunyinya:
+
+*"P.S. Jika semua ritual tidur gagal, kemungkinan besar Anda hanya membutuhkan bantal yang lebih baik. Atau mungkin camilan. Coba resep Puding Tapioka Surgawi kami di halaman berikutnya. Dijamin membuat Anda merasa nyaman dan sedikit mengantuk. Ordo Selimut Berkepala Tiga sebenarnya adalah klub penggemar merakit furnitur flat-pack dan pencinta puding. 'Pencerahan Horizontal' adalah istilah kode kami untuk berhasil merakit lemari buku model 'Bjørkflärgen' tanpa ada sekrup yang tersisa atau menangis."*
+
+Di halaman berikutnya, memang ada resep puding tapioka yang sangat detail, melibatkan penggunaan tujuh jenis susu yang berbeda dan proses pengadukan selama 90 menit searah jarum jam.
+
+## Epilog di Alam Bantal
+
+Profesor Zelig Krunk tidak pernah benar-benar mencapai Ketenangan Horizontal Absolut seperti yang dibayangkannya. Namun, hidupnya berubah. Dia tidur lebih baik, sebagian besar karena dia berhenti mencoba tidur seperti bangau mabuk dan mulai berinvestasi pada kasur ortopedi yang layak. Dia masih sesekali berbicara dalam bahasa Codex Dormiens saat tidur, tetapi sekarang lebih terdengar seperti sedang mendiktekan daftar belanjaan intergalaksi.
+
+Dia tidak pernah berhasil merakit lemari buku Bjørkflärgen (dia menyerah setelah langkah kedua dan menggunakan bagian-bagiannya untuk membuat patung abstrak yang dia sebut "Keputusasaan Kayu Lapis"), tetapi dia menjadi pembuat puding tapioka yang luar biasa. Resep kuno itu, ternyata, benar-benar enak.
+
+Profesor Glumbira Pfft tetap skeptis, meskipun dia harus mengakui bahwa puding tapioka Zelig "cukup lumayan." Dia masih memakai bros serangganya, tetapi kadang-kadang, Zelig bersumpah, dia melihat bros laba-laba itu sedikit mengangguk setuju ketika dia membawakan semangkuk puding hangat.
+
+Dan alergi Zelig terhadap bulu angsa sintetis? Itu tetap ada. Namun, suatu sore yang aneh, ketika dia secara tidak sengaja bersandar pada boneka bebek diskon di sebuah toko mainan, bersinnya yang keras tampaknya menyebabkan semua boneka di rak itu tiba-tiba mulai menyanyikan lagu tema opera sabun tahun 80-an dalam harmoni tiga bagian. Zelig memutuskan untuk tidak menyelidiki lebih lanjut. Beberapa misteri, seperti mengapa Ordo Selimut Berkepala Tiga begitu terobsesi dengan puding dan furnitur Swedia, mungkin lebih baik dibiarkan terkubur di bawah tumpukan bantal metaforis. Dia hanya mengangkat bahu, membeli sebungkus tapioka mutiara, dan pulang ke rumah, ke apartemennya di mana perabotannya masih sesekali bermain kartu ketika dia tidak melihat.
+
+---
+
+**Illustration:** "A disheveled academic, Professor Zelig Krunk, wearing pajamas, stands dazedly in his study next to a collapsed pyramid of mismatched pillows. He holds an ancient-looking scroll in one hand and a bowl of translucent tapioca pudding in the other. His shadow on the wall behind him is giving a thumbs-up. Nearby, a wooden wardrobe and a floor lamp are anthropomorphically dealing cards onto a small table, seemingly unfazed. The room is cluttered but has a strangely peaceful, post-ritual-failure vibe."

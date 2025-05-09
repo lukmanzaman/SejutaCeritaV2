@@ -1,0 +1,92 @@
+# Balada Unggas Sinkopasi dan Musim Kering Abadi
+
+## Episode Satu: Debu dan Keputusasaan Berbutir
+
+Tanah di Desa Sukagalih sudah menyerah. Retakannya bukan lagi sekadar pola di permukaan bumi, melainkan semacam pernyataan pasrah yang ditulis dalam huruf kapital berukuran sangat besar, mungkin font jenis 'Kiamat Sans Serif'. Kemarau tahun ini bukan sekadar kemarau biasa; ia adalah sebuah performa artistik kekeringan yang ambisius, seolah alam memutuskan untuk mencoba genre baru: gurun eksotis di tengah sawah tropis. Dan di pusat drama dehidrasi ini, berdirilah Pak Sugondo, seorang pria yang nasibnya terikat erat dengan tingkat kelembaban tanah dan mood kolektif seribu ekor ayam petelur miliknya.
+
+Pak Sugondo, harus diakui, bukanlah potret ketenangan di tengah badai (atau ketiadaan badai, dalam kasus ini). Rambutnya yang mulai menipis tampak berdiri seolah ikut merasakan stres statis udara kering. Matanya, yang biasanya berbinar saat menghitung telur pagi hari, kini lebih sering menyipit, memandang langit biru tanpa awan dengan ekspresi campuran antara doa yang putus asa dan ancaman terselubung. Ayam-ayamnya, makhluk-makhluk berbulu yang biasanya riuh rendah dengan simfoni kokokan dan kotekan, kini terdengar lebih seperti paduan suara parau yang membawakan lagu elegi tentang cacing tanah yang sulit ditemukan. Produksi telur anjlok drastis, sebuah tragedi ekonomi skala mikro yang membuat dompet Pak Sugondo terasa seringan bulu ayam yang rontok.
+
+"Ini sudah tidak bisa ditolerir lagi," gumam Pak Sugondo pada suatu pagi yang cerah menyakitkan, sambil menatap termometer dinding yang menunjukkan suhu yang lebih cocok untuk memanggang keramik daripada menetaskan telur. "Kalau begini terus, ayam-ayamku bisa berubah jadi keripik sebelum sempat bertelur lagi."
+
+Kegelisahannya diperparah oleh fakta bahwa solusi konvensional sudah habis dicoba. Mulai dari menyiram kandang lebih sering (yang hanya menghasilkan lumpur sementara sebelum kembali menjadi debu), mengganti jenis minuman ayam (air kelapa muda, saran dari dukun online yang meragukan), hingga mencoba bernegosiasi dengan sumur tetangga (yang berakhir dengan perdebatan sengit tentang definisi 'sedikit air saja'). Semuanya gagal. Langit tetap biru congkak, dan ayam-ayamnya semakin lesu.
+
+Di tengah keputusasaannya, matanya tertumbuk pada tumpukan karung pakan ternak di sudut gudang. Bukan sembarang pakan, melainkan sebuah merek eksperimental yang baru ia coba beberapa minggu terakhir, bernama "Gema Gembira". Nama yang ironis, mengingat suasana di peternakannya jauh dari gembira. Pakan ini datang dengan brosur promosi yang lebih mirip sampul album musik psikedelik tahun 70-an daripada panduan nutrisi unggas. Dan yang lebih aneh lagi, di halaman belakang brosur tersebut, terjepit di antara tabel kandungan protein dan iklan obat kutu ayam, terdapat sebuah bagian kecil berjudul: "Ritual Pemanggil Hujan Sinkopasi: Bonus Kearifan Lokal Terlupakan (Hasil Riset Tim Pemasaran Kami yang Antusias)".
+
+Pak Sugondo awalnya mengabaikan bagian itu, menganggapnya sebagai lelucon pemasaran yang buruk atau hasil kerja karyawan magang yang terlalu banyak minum kopi luwak oplosan. Tapi sekarang, dalam kondisi terdesak, ide segila apapun mulai terdengar... masuk akal. Atau setidaknya, lebih masuk akal daripada menunggu awan muncul dengan sendirinya.
+
+Dia mengambil brosur itu, debu halus menempel di ujung jarinya. "Ritual Pemanggil Hujan Sinkopasi," bacanya pelan. Instruksinya aneh, melibatkan langkah-langkah tarian yang rumit, properti dari bahan-bahan tak lazim (seperti topi dari karung pakan bekas dan simbal dari tutup panci penyok), dan yang paling membingungkan, partisipasi aktif dari unggas itu sendiri. "Ayam-ayam harus membentuk formasi 'Omega Terbalik' dan mengeluarkan kotekan dalam birama 7/8?" Pak Sugondo mengernyit. "Tim pemasaran mana yang meriset ini? Sirkus keliling?"
+
+Namun, ada satu detail yang menarik perhatiannya. Ritual ini konon paling efektif jika dilakukan setelah subjek (dalam hal ini, ayam) mengonsumsi pakan "Gema Gembira" secara rutin selama minimal dua minggu. Kebetulan sekali, ayam-ayamnya sudah memasuki minggu ketiga mengonsumsi pakan aneh tersebut. Apakah ini takdir? Atau sekadar kebetulan yang sangat, sangat spesifik dan agak mencurigakan? Pak Sugondo, dalam kabut keputusasaannya, memilih untuk percaya pada yang pertama. Lagi pula, apa ruginya mencoba? Paling buruk, dia hanya akan terlihat konyol di depan ayam-ayamnya sendiri. Dan sejujurnya, martabatnya sudah agak terkikis oleh kemarau ini.
+
+"Baiklah, Gema Gembira," gumam Pak Sugondo sambil menepuk karung pakan. "Mari kita lihat apakah kau benar-benar bisa membawa gema... atau hanya sekadar gema kosong." Dia tidak tahu bahwa keputusannya barusan akan memicu serangkaian peristiwa yang jauh lebih aneh dan lebih basah (meskipun tidak selalu dengan air) daripada yang pernah ia bayangkan.
+
+## Episode Dua: Simfoni Kandang dan Tetangga Skeptis
+
+Beberapa hari setelah Pak Sugondo memutuskan untuk menggantungkan nasibnya pada kearifan lokal dari brosur pakan ternak, perubahan mulai terasa di kandang ayam. Bukan, langit belum berbaik hati menurunkan hujan. Perubahan itu terjadi pada para penghuni kandang itu sendiri.
+
+Ayam-ayam yang diberi makan "Gema Gembira" mulai menunjukkan perilaku yang... tidak biasa. Bukan sekadar lebih aktif, tapi terstruktur secara aneh. Kokokan pagi mereka tidak lagi terdengar seperti alarm alam yang serampangan, melainkan lebih mirip aransemen musik avant-garde yang melibatkan banyak nada disonan dan jeda yang dramatis. Cara mereka berjalan pun berubah. Tidak lagi mematuk-matuk tanah tanpa arah, beberapa ayam mulai melangkah dengan ritme tertentu, seolah mengikuti ketukan drum yang hanya bisa mereka dengar. Ada kelompok ayam yang sering terlihat berkumpul membentuk formasi geometris yang ganjil, mirip latihan baris-berbaris yang dipimpin oleh instruktur tak terlihat.
+
+Pak Sugondo, yang awalnya khawatir ayam-ayamnya keracunan atau terkena penyakit saraf langka, perlahan mulai meyakinkan dirinya sendiri bahwa ini adalah pertanda baik. "Lihat! Mereka mulai merasakan 'Gema Gembira'!" serunya pada suatu sore kepada Bu Parmi, tetangganya yang sedang menyapu halaman rumahnya yang sama keringnya. "Mereka sedang menyelaraskan diri dengan alam semesta, bersiap untuk ritual!"
+
+Bu Parmi, seorang wanita paruh baya dengan tatapan setajam silet dan lidah yang dilapisi sarkasme tingkat tinggi, menurunkan sapu lidinya. "Menyelaraskan diri, Gondo? Ayammu itu jalannya miring-miring kayak habis minum tuak oplosan. Yang satu tadi malah muter-muter di tempat sambil matuk ekornya sendiri. Itu bukan sinkopasi, itu gejala rabies unggas."
+
+"Ah, Bu Parmi tidak mengerti seni!" balas Pak Sugondo, sedikit tersinggung. "Ini adalah ekspresi primal! Lihat yang itu," tunjuknya pada seekor ayam jago yang sedang mematuk-matuk kaleng bekas dengan irama yang cukup konsisten. "Dia sedang latihan perkusi!"
+
+"Dia sedang berusaha membuka kaleng sarden bekas, Gondo," sahut Bu Parmi datar. "Mungkin dia lapar. Atau mungkin dia bosan dengan menu Gema Gembira-mu yang katanya terbuat dari 'plankton gurun' dan 'ekstrak optimisme' itu."
+
+Pak Sugondo memang tidak pernah benar-benar yakin apa saja bahan Gema Gembira. Brosurnya mencantumkan daftar bahan yang terdengar seperti diambil dari buku puisi surealis: "Serat Kebahagiaan Nabati", "Mineral Kejutan Mikro", "Debu Bintang Jatuh Imitasi (Sumber Kalsium Alternatif)", dan tentu saja, "Ekstrak Lamunan Politisi Purnatugas (Untuk Meningkatkan Fokus)". Dia mencoba bertanya pada penjual di toko pakan langganannya, Pak Bejo, tapi Pak Bejo hanya mengangkat bahu sambil berkata, "Katanya bagus buat 'vitalitas ritmis', Pak Gondo. Saya juga tidak paham. Tapi laris manis, banyak yang penasaran."
+
+Rasa penasaran inilah yang membuat Pak Sugondo bertahan. Dia mulai mempersiapkan ritual dengan semangat baru, didorong oleh 'bukti' perilaku aneh ayam-ayamnya. Dia mengikuti instruksi di brosur dengan cermat. Membuat topi dari karung Gema Gembira bekas ternyata lebih sulit dari kelihatannya; karungnya licin dan berbau aneh, campuran antara dedak dan ozon setelah badai petir (meskipun tidak ada badai petir). Dia juga berhasil menemukan dua tutup panci penyok di gudang, yang setelah dipoles sedikit, dianggap cukup layak sebagai simbal ritual.
+
+Bagian tersulit adalah memahami koreografi tarian. Instruksinya penuh dengan istilah-istilah membingungkan seperti "Langkah Kepiting Diagonal", "Putaran Angin Puyuh Miniatur", dan "Hentakan Kaki Sinkopasi Terbalik". Pak Sugondo menghabiskan waktu berjam-jam berlatih di belakang kandang, berusaha menirukan diagram-diagram aneh di brosur, seringkali hampir tersandung kakinya sendiri atau menabrak tiang jemuran. Ayam-ayamnya kadang menghentikan 'latihan' mereka sendiri untuk menatapnya dengan ekspresi yang sulit diartikan – antara kebingungan dan mungkin, sedikit rasa kasihan.
+
+"Kau yakin mau melakukan ini, Gondo?" tanya Bu Parmi lagi suatu sore, melihat Pak Sugondo sedang mencoba melakukan "Lompatan Katak Optimis" sambil memegang tutup panci. "Nanti kalau Dinas Peternakan lihat, kau bisa dianggap sedang menyiksa hewan dengan tarian anehmu itu."
+
+"Ini bukan tarian aneh, Bu Parmi! Ini adalah seni sakral!" bantah Pak Sugondo, sedikit terengah-engah. "Dan ayam-ayamku ini bukan sekadar hewan ternak. Mereka adalah... rekan penari spiritual!"
+
+Bu Parmi hanya menggelengkan kepala, bergumam sesuatu tentang perlunya pemeriksaan kesehatan mental massal di desa itu jika kemarau tidak segera berakhir.
+
+Sementara itu, Pak Sugondo, dalam dunianya sendiri yang dipenuhi harapan dan pakan Gema Gembira, merasa semakin dekat dengan solusi. Dia merasa ada semacam energi baru di udara, semacam getaran halus yang mungkin hanya bisa dirasakan oleh mereka yang cukup sensitif (atau cukup banyak mengonsumsi debu pakan secara tidak sengaja saat menuangkannya). Dia bahkan mulai merasa dirinya sendiri bergerak lebih ritmis. Kadang saat berjalan ke warung, dia tanpa sadar mengetukkan jari di pahanya mengikuti irama tertentu, atau bersenandung lagu-lagu yang tidak pernah ia dengar sebelumnya. Mungkin Gema Gembira tidak hanya bekerja pada ayam. Mungkin... mungkin ini benar-benar akan berhasil. Keyakinan ini, entah didasari delusi atau efek samping pakan, memberinya kekuatan untuk melanjutkan persiapan menuju hari-H ritual. Hari di mana langit diharapkan akan menangis, atau setidaknya, mengeluarkan suara gemericik.
+
+## Episode Tiga: Klimaks Koreografi Kekacauan
+
+Hari yang ditentukan untuk Ritual Pemanggil Hujan Sinkopasi akhirnya tiba. Langit masih biru tanpa cela, seolah mengejek usaha Pak Sugondo. Udara terasa berat dan panas, sarat dengan debu dan antisipasi (setidaknya di pihak Pak Sugondo). Kandang ayam telah 'didekorasi' seadanya dengan sisa-sisa karung Gema Gembira dan beberapa daun pisang layu yang berhasil diselamatkan dari kekeringan.
+
+Pak Sugondo berdiri di tengah area terbuka di depan kandang, mengenakan 'kostum' ritualnya: celana komprang batik lawas, kaus singlet putih yang sudah agak kusam, dan mahakaryanya, topi kerucut dari karung pakan Gema Gembira yang miring dengan gaya yang tidak disengaja. Di kedua tangannya tergenggam tutup panci penyok, siap berfungsi sebagai simbal kosmik.
+
+Ayam-ayamnya, seribu ekor jumlahnya, berkumpul di sekelilingnya. Mereka tampak gelisah, bergerak-gerak dengan energi aneh. Beberapa ayam terlihat berputar-putar kecil, yang lain menghentak-hentakkan kaki mereka ke tanah kering dengan irama tak beraturan. Efek Gema Gembira tampaknya mencapai puncaknya. Pak Sugondo menafsirkan ini sebagai kesiapan spiritual mereka.
+
+"Baiklah, para seniman unggas!" seru Pak Sugondo dengan suara bergetar, lebih karena gugup daripada otoritas. "Saatnya kita tunjukkan pada langit siapa yang berkuasa di sini! Ikuti instruksiku... atau setidaknya, cobalah terlihat sibuk secara ritmis!"
+
+Dia mengambil napas dalam-dalam, menghirup aroma debu dan pakan ayam yang khas, lalu memulai gerakan pertama: "Langkah Pembuka Harapan". Ini melibatkan gerakan maju mundur yang kikuk sambil membunyikan tutup panci dengan pola yang seharusnya sinkopasi, tapi lebih terdengar seperti seseorang menjatuhkan nampan logam berulang kali.
+
+Awalnya, ayam-ayam hanya menatapnya. Tapi kemudian, sesuatu terjadi. Mungkin dipicu oleh bunyi tutup panci yang memekakkan telinga, atau mungkin karena akumulasi "Mineral Kejutan Mikro" dalam sistem saraf mereka, ayam-ayam itu mulai bereaksi. Seekor ayam jago besar di barisan depan tiba-tiba melompat tinggi, mengepakkan sayapnya dengan liar, dan mendarat tepat di atas topi karung Pak Sugondo, membuatnya terhuyung.
+
+"Hei! Turun kau, Jamaludin!" teriak Pak Sugondo, berusaha menjaga keseimbangan sambil tetap mencoba melakukan "Gerakan Menggapai Awan". Jamaludin, sang ayam jago, tampaknya salah mengartikan teriakan itu sebagai aba-aba. Dia mulai berkokok dengan nada tinggi melengking sambil mematuk-matuk puncak topi karung Pak Sugondo, seolah sedang mencoba menetaskan ide brilian dari sana.
+
+Kekacauan dengan cepat menyebar. Ayam-ayam lain, terinspirasi oleh aksi Jamaludin atau sekadar panik, mulai bergerak tak terkendali. Formasi "Omega Terbalik" yang rapuh itu langsung bubar menjadi pusaran bulu dan kotekan panik. Beberapa ayam mulai menari—atau setidaknya, bergerak dengan cara yang bisa ditafsirkan sebagai tarian jika Anda sangat murah hati (atau sedikit terpengaruh Gema Gembira). Ada yang melakukan gerakan memutar cepat seperti gasing mabuk, ada yang melompat-lompat tak menentu, ada yang hanya berlari dalam lingkaran sambil mengejar ekor ayam di depannya.
+
+"Bukan begitu! Ikuti iramanya! Sinkopasi! Tujuh per delapan!" teriak Pak Sugondo putus asa, tutup pancinya kini lebih sering beradu dengan udara kosong atau sesekali mengenai ayam yang lewat terlalu dekat. Dia mencoba beralih ke "Putaran Angin Puyuh Miniatur", tapi malah berakhir tersandung seekor ayam betina gemuk yang sedang asyik mematuk-matuk tanah seolah mencari kunci mobil yang hilang.
+
+Di tengah hiruk-pikuk itu, Bu Parmi muncul di pagar pembatas, membawa segelas es teh. Dia menyaksikan pemandangan itu dengan ekspresi campuran antara geli dan ngeri. "Gondo! Apa yang kau lakukan pada ayam-ayam malang itu? Ini lebih mirip pesta rave unggas yang gagal daripada ritual!"
+
+"Ini bagian dari proses, Bu Parmi!" balas Pak Sugondo, sambil mengelak dari seekor ayam yang terbang rendah. "Energinya sedang membangun! Sebentar lagi..."
+
+Tepat saat dia mengatakan itu, Jamaludin, yang masih bertengger di topinya, mengeluarkan kokokan terakhir yang luar biasa keras dan panjang. Dan kemudian, sesuatu yang aneh terjadi. Bukan hujan air yang turun.
+
+Dari langit yang masih biru cerah, mulai berjatuhan... butiran-butiran jagung. Bukan beberapa butir, tapi hujan jagung yang cukup deras, menimpa atap kandang, tanah kering, Pak Sugondo, dan ayam-ayam yang kini berhenti bergerak liar, tertegun oleh fenomena aneh ini. Jagung itu tampak kering dan berkualitas bagus, jenis yang biasanya menjadi bahan utama pakan ayam.
+
+Pak Sugondo berdiri terpaku, topi karungnya kini dihiasi beberapa butir jagung. Jamaludin melompat turun dari kepalanya dan langsung sibuk mematuk jagung gratis yang bertebaran di tanah. Ayam-ayam lain segera mengikuti, melupakan tarian sinkopasi mereka demi pesta jagung dadakan. Suara kotekan panik berganti menjadi suara patukan serakah.
+
+"Ja... jagung?" gumam Pak Sugondo, menatap butiran emas yang jatuh di telapak tangannya. "Bukan air?"
+
+Bu Parmi di pagar menatap ke langit, lalu ke arah Pak Sugondo, lalu kembali ke langit. Dia menyesap es tehnya perlahan. "Yah, Gondo," katanya setelah hening sejenak, nadanya datar seperti biasa. "Setidaknya ayam-ayammu tidak akan kelaparan lagi. Mungkin 'Gema Gembira'-mu itu salah alamat dalam mengirim permintaan."
+
+Hujan jagung berlangsung sekitar lima menit, cukup untuk melapisi tanah dengan lapisan tipis berwarna kuning keemasan. Lalu, sama tiba-tibanya saat dimulai, hujan itu berhenti. Langit kembali biru tanpa noda, seolah tidak terjadi apa-apa. Hanya Pak Sugondo, ayam-ayam yang berpesta, dan lapisan jagung di tanah yang menjadi saksi bisu ritual yang berhasil... atau gagal, tergantung bagaimana Anda melihatnya.
+
+Pak Sugondo menatap brosur Gema Gembira yang tergeletak di tanah, kini sedikit basah oleh... entah apa, mungkin embun jagung? Di bagian bawah halaman ritual, ada catatan kaki kecil yang sebelumnya tidak ia perhatikan, ditulis dengan huruf sangat kecil: *"Disclaimer: Hasil ritual dapat bervariasi tergantung pada interpretasi koreografi oleh partisipan unggas dan kondisi atmosferik lokal. Tim Pemasaran tidak bertanggung jawab atas turunnya benda-benda selain air, termasuk namun tidak terbatas pada: jagung, dedak halus, atau brosur promosi pesaing."*
+
+Dia menghela napas panjang, campuran antara lega, bingung, dan sedikit kecewa. Setidaknya, dia tidak perlu khawatir tentang pakan ayam untuk beberapa waktu. Tapi masalah kemarau belum terpecahkan. Dan dia punya perasaan aneh bahwa ayam-ayamnya kini mengharapkan pertunjukan tari setiap kali mereka diberi makan. Mungkin sudah waktunya mencari merek pakan baru. Yang brosurnya tidak dilengkapi dengan instruksi tarian antarspesies. Atau mungkin... dia hanya perlu menyempurnakan "Langkah Kepiting Diagonal"-nya? Pikiran itu, entah kenapa, terasa cukup menggoda. Langit mungkin belum menangis air, tapi setidaknya ia telah memberikan camilan. Dan di Desa Sukagalih yang kering kerontang, itu sudah bisa dianggap sebagai keajaiban kecil yang absurd.
+
+---
+**Illustration:** "An absurdly funny scene: A middle-aged Indonesian farmer (Pak Sugondo) wearing a makeshift conical hat made from a colorful chicken feed sack, old batik pants, and a stained singlet, awkwardly attempts a bizarre dance move ('Optimistic Frog Leap') while holding two dented pot lids as cymbals. He is surrounded by a chaotic whirlwind of about a dozen chickens performing equally strange, jerky 'dance' moves (spinning, hopping, pecking rhythmically). Some chickens look confused, others hyperactive. From a clear blue sky above, a bizarre 'rain' of dry corn kernels is falling down onto the scene. A skeptical neighbor woman (Bu Parmi) watches from behind a rustic fence, sipping iced tea with a deadpan expression. The ground is dry and cracked, emphasizing the drought. The overall style should be whimsical, slightly surreal, and humorous, capturing the chaotic energy and the absurdity of the corn rain."

@@ -1,0 +1,58 @@
+# Bau Aneh di Balik Lemari Besi
+
+## Figuran yang Amat Berdedikasi (dan Sedikit Bau)
+
+Supardi Montokarjo adalah seorang profesional sejati. Bukan dalam arti konvensional seperti dokter bedah otak atau penjinak bom kuantum, melainkan seorang profesional figuran. Ia menguasai seni berbaur dengan latar belakang seolah-olah ia hanyalah bagian dari perabotan yang sedikit lebih bernyawa dan sesekali perlu ke toilet. Spesialisasinya adalah adegan keramaian kantor, di mana ia bisa terlihat sibuk mengetik dokumen tak berarti atau sekadar menatap layar komputer yang mati dengan ekspresi konsentrasi palsu yang meyakinkan. Dedikasinya pada profesi ini hanya disaingi oleh satu hal lain: kecintaannya pada Keju Bau Kaki Naga.
+
+Keju Bau Kaki Naga, bagi yang belum tahu (dan kemungkinan besar memang belum, karena keju ini diproduksi oleh satu peternak kambing tunarungu di lereng gunung yang namanya hanya bisa diucapkan setelah menelan tiga sendok sambal terasi), adalah sebuah mahakarya olfaktori. Aromanya, yang sering dideskripsikan sebagai campuran kaus kaki atlet maraton yang terfermentasi dalam tong acar bawang putih selama musim hujan tropis, dianggap Supardi sebagai puncak kenikmatan gastronomi. Ia memperlakukan balok Keju Bau Kaki Naga miliknya—yang ia beri nama kesayangan "Nagini"—dengan penghormatan setara relikui suci.
+
+Pagi itu, Supardi membawa Nagini ke tempat kerjanya, Kantor Dinas Sertifikasi Aroma Makanan Lokal (Disertamokal), bukan untuk tugas figuran regulernya, melainkan untuk sebuah misi pribadi. Hari ini adalah penjurian internal pra-Festival Keju Nusantara, dan Supardi berniat 'membocorkan' sedikit aroma Nagini di ruang penjurian, berharap para juri—yang biasanya lebih sibuk memperdebatkan tingkat kekilapan piring saji daripada aroma keju sebenarnya—akan tergoda untuk mencari sumber kelezatan misterius itu. Nagini ia simpan dengan hati-hati di kulkas bersama staf, terbungkus tujuh lapis plastik kedap udara dan satu lapis kain beludru ungu bekas gorden neneknya.
+
+## Misteri Hilangnya Aroma Menyengat
+
+Sekitar pukul sepuluh pagi, setelah sukses menjadi figuran nomor tiga dari kiri yang mengangguk setuju dalam rapat evaluasi efisiensi penggunaan staples, Supardi menyelinap ke pantry. Ia membuka kulkas, jantungnya berdebar membayangkan momen berbagi aroma Nagini. Namun, yang ia temukan hanyalah kehampaan tragis di rak tempat Nagini seharusnya berada. Yang tersisa hanyalah selembar daun selada layu dan noda bekas saus tomat yang membentuk pola mirip peta Pulau Kalimantan jika dilihat sambil menyipitkan mata kiri.
+
+"Nagini!" pekik Supardi tertahan, suaranya lebih mirip decitan tikus terjepit daripada seruan putus asa. Ia memeriksa sekeliling. Tidak ada tanda-tanda pencurian paksa. Kulkas masih dingin, yogurt rasa leci milik Bu Retno masih di tempatnya, begitu pula dengan bekal makan siang Pak Gembus yang misterius (tidak ada yang pernah tahu isinya, tapi baunya selalu netral).
+
+Pikirannya berpacu. Siapa yang berani mencuri Nagini? Bu Retno Penggaris, Kepala Sub-Bagian Formulir dan Formalitas? Mungkin saja. Wanita itu membenci segala bentuk ketidakteraturan, termasuk aroma yang menyimpang dari standar bau penghapus pensil dan kertas HVS baru. Atau mungkin Pak Gembus Wibisono, Kepala Seksi Analisis Olfaktori? Ironisnya, Pak Gembus telah kehilangan indra penciumannya total sejak insiden malang melibatkan durian montong dan kipas angin berkecepatan tinggi lima tahun lalu, tapi ia tetap mempertahankan jabatannya dengan kemampuan luar biasa meniru ekspresi orang yang sedang mencium sesuatu. Mungkin ia mencurinya karena penasaran, atau sekadar ingin merasakan sensasi memiliki sesuatu yang berbau tajam lagi.
+
+Supardi memutuskan untuk bertindak. Ini bukan lagi waktunya menjadi figuran. Ini adalah waktunya menjadi... detektif figuran.
+
+## Investigasi Gaya Birokrasi
+
+Investigasi Supardi dimulai dengan langkah paling logis di lingkungan birokrasi: mengisi formulir. Tepatnya, Formulir Kehilangan Barang di Lingkungan Kantor (Kode: KLH-BRG/PANTRY/27B/Rev.3). Formulir ini membutuhkan detail seperti warna barang yang hilang (Supardi menulis: "Kuning pucat bernuansa kehijauan jamur mulia, dengan bercak coklat artistik"), perkiraan berat ("Sekitar 478 gram sebelum kehilangan cairan akibat evaporasi alami"), dan deskripsi aroma ("Sebuah simfoni kompleks antara amonia murni, kaus kaki basah, dan harapan yang pupus"). Petugas administrasi, seorang pemuda bernama Dodo yang lebih tertarik pada game mobile daripada laporan kehilangan keju, hanya mengangguk tanpa membaca dan menyuruh Supardi menunggu panggilan dari Inspektur Klilip.
+
+Sambil menunggu, Supardi mewawancarai saksi potensial. Bu Retno, saat ditanya, sedang sibuk mengukur kelurusan tumpukan kertas di mejanya dengan penggaris laser. "Keju? Aroma? Supardi, tolong jangan mengganggu proses penataan ulang prioritas alur kerja dokumen. Semua harus lurus dan teratur. Keju Anda itu, baunya saja sudah melanggar Peraturan Daerah Nomor 5 tentang Ambang Batas Kebisingan Aroma," katanya tanpa menoleh, matanya fokus pada deviasi 0.01 milimeter di sudut tumpukan.
+
+Pak Gembus lebih kooperatif, dalam batas kemampuannya. "Oh, Nagini ya? Keju spesialmu itu?" katanya sambil mengendus udara kosong dengan ekspresi pura-pura serius. "Tadi pagi saya buka kulkas ambil air mineral. Tidak ada bau apa-apa yang aneh, kok. Semua normal. Netral. Seperti biasa." Supardi mendesah. Kesaksian dari seseorang yang indra penciumannya setara dengan batu bata tentu saja tidak banyak membantu. Atau jangan-jangan... ini adalah kesaksian yang sangat jujur? Tidak mungkin. Bau Nagini bisa membangunkan mumi dari tidur abadinya.
+
+Supardi memperhatikan detail kecil di sekitar pantry. Ada sedikit residu aneh di dekat gagang pintu kulkas. Hampir tidak terlihat, tapi Supardi, dengan mata terlatih seorang figuran yang biasa memperhatikan detail latar belakang, menangkapnya. Residu itu tidak berbau. Aneh.
+
+Di sinilah Supardi teringat sesuatu. Karena ia sangat sensitif terhadap bau-bauan yang bisa 'mengganggu' apresiasinya terhadap Nagini, ia selalu membawa sebotol kecil pengharum ruangan saku merek "Udara Segar Laut Mati". Bukan karena baunya enak—baunya justru aneh, seperti tidak ada bau sama sekali, hampa—tapi karena kemampuannya menetralisir bau lain dengan efisiensi mengerikan. Ia ingat tadi pagi sempat menyemprotkannya sedikit di dekat tangannya setelah tidak sengaja menyentuh gagang pintu toilet yang terasa lengket secara misterius, tepat sebelum menyimpan Nagini di kulkas. Mungkinkah...
+
+## Penemuan di Balik Tumpukan Kertas Usang
+
+Inspektur Klilip akhirnya tiba, seorang pria paruh baya dengan kumis melintang yang tampak selalu sedikit bingung, seolah baru saja terbangun dari tidur siang yang sangat nyenyak. "Jadi, ada kehilangan... keju?" tanyanya, melihat formulir Supardi dengan ekspresi tidak percaya. "Ini prioritas... rendah sekali, Pak. Kemarin ada laporan kehilangan stapler emas edisi terbatas milik Pak Kepala Dinas, itu saja belum ketemu."
+
+Supardi mencoba menjelaskan urgensi situasi, tentang keunikan Nagini, tentang Festival Keju Nusantara, tentang kehormatan Disertamokal yang dipertaruhkan (meskipun tidak ada yang tahu Nagini akan 'dibocorkan'). Inspektur Klilip hanya menggaruk-garuk kepalanya yang tidak gatal.
+
+Saat itulah Supardi, mengikuti intuisinya tentang residu tak berbau dan pengharum Udara Segar Laut Mati, mulai memeriksa area di sekitar kulkas dengan lebih teliti. Ia berlutut, mengabaikan tatapan aneh Inspektur Klilip dan Dodo yang baru kembali dari istirahat makan siangnya (yang terdiri dari mi instan beraroma sama persis dengan Nagini, ironisnya). Matanya menyapu lantai di bawah kulkas, lalu ke samping. Di sana, terjepit di antara dinding dan sebuah lemari arsip besi tua yang berisi dokumen-dokumen regulasi tentang standar kelengkungan mentimun tahun 1987, ia melihatnya. Secercah warna kuning kehijauan yang familier.
+
+"Nagini!" serunya lagi, kali ini dengan kelegaan murni.
+
+Ia menarik lemari arsip reyot itu dengan susah payah. Debu beterbangan, membuat Inspektur Klilip bersin hebat. Dan di sanalah Nagini tergeletak, sedikit penyok di satu sisi, tapi utuh. Di sekelilingnya, ada jejak samar, bukan lendir, tapi semacam... jalur di mana debu tampak sedikit lebih 'tenang', seolah-olah ada sesuatu yang meluncur sambil menetralisir partikel di sekitarnya.
+
+Teori Supardi terbentuk seketika: Sisa-sisa Udara Segar Laut Mati di tangannya pasti menempel di pembungkus Nagini atau rak kulkas. Keju Bau Kaki Naga, dengan komposisi mikrobakteri yang hiperaktif dan tidak stabil, bereaksi aneh dengan formula penetral bau tersebut. Reaksi kimia mikro ini menghasilkan getaran frekuensi rendah yang konstan, cukup untuk membuat balok keju itu perlahan-lahan bergeser melintasi rak plastik licin setiap kali pintu kulkas dibuka-tutup dan menyebabkan sedikit guncangan. Akhirnya, Nagini meluncur jatuh ke celah sempit di belakang lemari arsip. Kesaksian Pak Gembus benar—tidak ada bau *aneh* karena pengharum itu menetralisir aroma Nagini di area jatuhnya. Itu bukan pencurian; itu fisika absurd yang dipicu oleh kebersihan yang berlebihan dan keju yang terlalu bersemangat.
+
+## Kembali Menjadi Latar Belakang
+
+Bu Retno, setelah mendengar keributan, datang dan langsung mengeluarkan buku tilang kantor. "Supardi Montokarjo! Menyimpan bahan makanan dengan potensi aroma disruptif tanpa pengamanan vibrasi sekunder! Melanggar Ayat 3 Pasal 11 Peraturan Internal Kebersihan dan Ketertiban Pantry! Ditambah menyebabkan kepanikan minor dan pemindahan lemari arsip tanpa izin!" semprotnya sambil menulis denda administrasi.
+
+Inspektur Klilip tampak lega kasusnya selesai begitu saja (meskipun ia tidak benar-benar mengerti apa yang terjadi) dan segera pamit untuk melanjutkan investigasi stapler emas yang jauh lebih prestisius. Pak Gembus hanya tersenyum simpul, mungkin membayangkan aroma netral yang menyenangkan.
+
+Supardi memeluk Nagini yang sedikit penyok itu. Ia gagal dalam misinya membocorkan aroma keju di ruang penjurian. Ia malah harus membayar denda. Tapi Nagini kembali. Ia membersihkan Nagini dengan hati-hati, membungkusnya kembali (kali ini tanpa beludru ungu), dan menyimpannya di tasnya.
+
+Sore itu, Supardi kembali ke posnya sebagai figuran dalam simulasi evakuasi kebakaran gedung. Ia berdiri di antara kerumunan panik palsu, wajahnya menunjukkan ekspresi khawatir yang terkontrol, persis seperti yang diminta sutradara simulasi. Tidak ada yang memperhatikan Supardi. Ia kembali menjadi bagian dari latar belakang. Namun, kali ini, ada yang sedikit berbeda. Tercium aroma samar yang aneh di sekitarnya—campuran unik antara bau kaus kaki naga yang terfermentasi dan kehampaan Laut Mati. Ia mungkin hanya figuran, tapi setidaknya, ia figuran yang paling menarik secara olfaktori di ruangan itu. Dan entah kenapa, itu terasa seperti sebuah pencapaian kecil yang absurd.
+
+---
+**Illustration:** "An overhead shot capturing the chaos in a drab, bureaucratic office pantry. In the foreground, a man (Supardi) wearing slightly-too-tight office clothes is on his hands and knees, peering triumphantly behind a dusty, dented metal filing cabinet labeled 'Regulasi Kelengkungan Timun 1987'. He's reaching for a block of extremely moldy, greenish-yellow cheese (Nagini) lying on the floor. Nearby, a stern woman (Bu Retno) with sharp glasses holds a ridiculously large ruler and writes on a clipboard labeled 'TILANG KANTOR'. Another man (Pak Gembus) with a blank expression sniffs the air dramatically but unconvincingly. A third, confused-looking man in a cheap suit (Inspektur Klilip) scratches his head, looking down at the scene. The office fridge door is open, revealing mundane items like yogurt and bottled water. The overall style is slightly cartoonish and absurd."

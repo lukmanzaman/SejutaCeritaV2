@@ -1,0 +1,96 @@
+# Festival Lorong Senggol Sikut
+
+Gang Senggol Bacok bukanlah tempat yang dirancang dengan mempertimbangkan konsep ruang pribadi, martabat manusia, atau kemungkinan suatu hari nanti akan menjadi tuan rumah Pameran Budaya Nusantara Terpadu Skala Mikro. Lebarnya, pada titik paling lapang, mungkin cukup untuk dilewati oleh dua orang dewasa yang sangat kurus dan saling bersimpati, asalkan mereka berjalan menyamping dan menahan napas. Di titik tersempitnya, ia lebih mirip retakan geologis daripada jalur publik, tempat hukum fisika dasar tampak sedikit malu-malu untuk berlaku sepenuhnya. Nama "Senggol Bacok" sendiri adalah contoh ironi lokal yang kering; belum pernah ada insiden bacok-membacok yang tercatat secara resmi, meskipun insiden senggol-menyenggol, sikut-menyikut, dan kadang-kadang tersangkut-jemuran-tetangga adalah kejadian sehari-hari yang diterima dengan tingkat kepasrahan filosofis tertentu.
+
+Justru di koridor arsitektural yang menantang inilah Jajang Pelor, Ketua Rukun Tetangga periode ini dan seorang pria dengan antusiasme yang jauh melampaui anggaran atau akal sehatnya, memutuskan untuk menggelar acara ambisiusnya. Jajang Pelor adalah tipe orang yang percaya bahwa keterbatasan adalah ibu dari inovasi, atau setidaknya alasan yang bagus untuk menggunakan banyak selotip dan tali rafia. Visinya untuk pameran budaya ini, yang ia umumkan dengan pengeras suara bertenaga baterai yang suaranya lebih mirip kaleng kerupuk diguncang, adalah membawa "esensi kebhinekaan dalam skala yang intim dan imersif." Bagi sebagian besar warga Gang Senggol Bacok, "intim dan imersif" terdengar sangat mirip dengan "sumpek dan bikin keringetan."
+
+"Saudara-saudari sebangsa dan setanah air, atau setidaknya segang dan separit!" Jajang memulai pidato pengumumannya dari atas tumpukan krat minuman kosong yang goyah. Ia mengenakan batik lengan panjang yang agak kebesaran dan sebuah liontin berkilauan di lehernya – sebuah tutup botol limun sarsaparilla antik bermerek "Tjap Badak Ngaso" yang sudah pudar, yang ia klaim sebagai jimat penangkal masuk angin dan kesialan birokrasi. "Kita akan tunjukkan pada dunia, atau setidaknya pada gang sebelah, bahwa Gang Senggol Bacok adalah mikrokosmos kekayaan budaya bangsa!"
+
+Di ujung gang, bersandar di kusen pintu warungnya yang juga berfungsi sebagai jendela, ruang tamu, dan kadang-kadang tempat menjemur ikan asin, Mpok Rohaya mendengus. "Mikrokosmos," gumamnya sambil mengelap gelas dengan lap yang kebersihannya bisa diperdebatkan. "Lebih mirip mikroskop kalau dilihat dari sempitnya. Budaya apaan yang mau dipamerin? Budaya antre kamar mandi?"
+
+## Persiapan Mega Proyek Mikro
+
+Persiapan Pameran Budaya Nusantara Terpadu Skala Mikro (disingkat PBNTSM, sebuah akronim yang butuh tiga tarikan napas untuk diucapkan) berlangsung dengan tingkat kekacauan yang terorganisir, atau lebih tepatnya, kekacauan yang diberi jadwal. Jajang Pelor, dengan semangat seorang konduktor orkestra yang kehilangan tongkat dan partiturnya tapi tetap yakin musiknya indah, mengarahkan warga.
+
+Stand pameran, atau lebih tepatnya "zona interaktif berbasis pengalaman," didirikan di setiap ceruk dan tonjolan dinding gang. Zona "Kearifan Lokal Tekstil" menampilkan koleksi sarung dan daster warga yang kebetulan sedang dijemur, diberi label tulisan tangan seperti "Sarung Poleng Metafisik" (sebenarnya sarung Pak RT lama yang luntur) dan "Daster Kontemplatif Subuh" (milik Bu RT yang motif bunganya sudah abstrak karena terlalu sering dicuci).
+
+Zona "Kuliner Otentik Nusantara," yang secara strategis ditempatkan di depan warung Mpok Rohaya (sebuah keputusan yang melibatkan negosiasi alot mengenai persentase keuntungan dan hak eksklusif suplai es batu), menampilkan kreasi Mpok Rohaya sendiri. Bakwan jagung dinamai ulang menjadi "Perkedel Emas Firaun Lembah Bengawan," tempe goreng menjadi "Lempeng Kedelai Filosofis Pesisir Utara," dan pisang goreng menjadi "Nugget Tropis Khatulistiwa Manis." Harganya, tentu saja, disesuaikan dengan nama-nama barunya yang agung.
+
+Di tengah hiruk pikuk ini, muncullah sosok yang menambah lapisan keanehan pada acara yang sudah cukup absurd. Profesor Alibrutus Van Der Skuy, seorang pria jangkung kurus dengan kacamata tebal yang membuatnya tampak seperti burung hantu yang baru belajar terbang, memperkenalkan diri sebagai antropolog budaya dari Universitas Antah Berantah (atau begitulah yang tertulis di kartu namanya yang dicetak miring). Ia membawa tas kulit usang yang menggembung penuh buku catatan, alat ukur laser yang tampak mencurigakan, dan sebuah higrometer saku yang ia gunakan untuk mengukur "tingkat kelembaban naratif" gang.
+
+"Ah, *magnifique*! Sungguh sebuah *locus* antropologis yang kaya!" seru Profesor Alibrutus, hampir tersandung ember bekas cat saat mencoba mencatat "pola arsitektur vernakular spontan" dari talang air yang bocor. Ia mendekati Jajang Pelor dengan antusiasme seorang entomolog menemukan spesies kumbang baru.
+
+"Tuan Pelor, saya dengar gang ini menyimpan artefak... sebuah pusaka legendaris?" tanya Profesor, matanya bersinar di balik kacamata tebalnya. Ia berbicara Bahasa Indonesia dengan aksen yang sulit ditempatkan, campuran antara Belanda, Prancis, dan mungkin sedikit suara robot mainan kehabisan baterai.
+
+Jajang, yang egonya mudah membengkak seperti balon udara panas, langsung merasa penting. "Oh, tentu saja, Profesor! Gang kami ini penuh sejarah!" katanya, tanpa tahu pasti artefak apa yang dimaksud. Ia menunjuk ke arah stand "Pusaka Leluhur" yang berisi keris mainan plastik, beberapa batu akik yang kemungkinan besar berasal dari dasar akuarium, dan sebuah guci retak yang dulunya tempat acar bawang. "Ini, lihatlah sendiri!"
+
+Profesor Alibrutus mengamati koleksi itu dengan ekspresi kecewa yang coba ia sembunyikan. "Hmm, menarik... tapi bukan ini yang saya cari. Saya mencari sesuatu yang lebih... *subtle*. Sesuatu yang mungkin tampak biasa bagi mata awam, tapi menyimpan kunci..." Ia berhenti, matanya tiba-tiba terpaku pada liontin tutup botol sarsaparilla di leher Jajang. Sebuah kilatan aneh melintas di matanya, sebelum ia buru-buru mengalihkan pandangan dan mulai mengukur lebar gang dengan alat laser-nya, menggumamkan angka-angka dan kata-kata seperti "koefisien gesekan budaya" dan "resonansi frekuensi rendah sejarah terpendam." Jajang, terlalu sibuk merasa bangga dengan perhatian sang Profesor, tidak memperhatikan tatapan aneh itu.
+
+## Dentuman Avant-Garde dan Aroma Filosofis
+
+Pembukaan PBNTSM ditandai dengan pidato Jajang Pelor yang berlangsung selama dua puluh tujuh menit – sebuah pencapaian mengingat pasokan oksigen di gang itu terbatas. Ia berbicara tentang "menjahit kembali benang merah kebudayaan yang terkoyak arus globalisasi," "membumikan kearifan lokal di tengah gempuran modernitas," dan "menciptakan dialog antar-entitas budaya dalam wadah mikro yang makro signifikansinya." Para hadirin, yang sebagian besar adalah warga gang yang tidak punya pilihan lain selain hadir dan beberapa orang dari gang sebelah yang datang karena penasaran atau salah alamat, mengangguk sopan sambil berusaha tidak saling menginjak kaki.
+
+Puncak acara artistik adalah penampilan Mas Gendon, seniman "instalasi suara konseptual" lokal. Mas Gendon, seorang pria muda dengan rambut gondrong yang diikat karet gelang dan kaus bergambar rumus fisika yang salah, berdiri di depan sebuah speaker besar yang terhubung ke laptop tuanya. "Karya ini," ia mengumumkan dengan nada datar, "berjudul 'Simfoni Disonansi Urbanitas Terjepit'. Ini adalah eksplorasi sonik tentang ketegangan antara alam dan beton, antara insting purba dan deru mesin."
+
+Kemudian ia menekan tombol 'play'. Yang keluar dari speaker adalah campuran memekakkan telinga dari rekaman suara kucing berantem yang sangat marah, suara klakson bajaj yang direkam terlalu dekat mikrofon, bunyi panci jatuh, dan sesekali, suara Mas Gendon sendiri yang berbisik, "Dimensi... realitas... meong..."
+
+Efeknya instan. Kucing-kucing asli Gang Senggol Bacok, yang biasanya hanya bermalas-malasan di atap atau di bawah gerobak, menjadi sangat terganggu. Mereka mulai mengeong, mendesis, dan berlarian panik di sepanjang tembok dan atap seng, menciptakan lapisan kekacauan audio baru di atas karya Mas Gendon. Beberapa pengunjung, terutama yang berdiri dekat speaker, tampak mengalami disorientasi ringan. Profesor Alibrutus mencatat dengan panik di buku catatannya, menggumamkan, "Fenomena resonansi psiko-akustik lintas-spesies! Luar biasa!"
+
+Sementara itu, di zona kuliner, Mpok Rohaya sibuk melayani pembeli yang terjepit. "Ini Lempeng Kedelai Filosofis! Jangan dimakan sambil mikir berat, nanti keselek filsafatnya!" serunya. Aroma gorengan bercampur dengan bau kapur barus dari stand "Tekstil Metafisik" dan sedikit aroma stres kolektif menciptakan parfum unik PBNTSM.
+
+Suasana gang semakin sesak. Orang-orang bergerak seperti partikel dalam akselerator yang rusak, saling memantul dari dinding, stand pameran, dan satu sama lain. Sebuah insiden kecil terjadi ketika seorang bapak dari gang sebelah, dalam upaya meraih Perkedel Emas Firaun, tidak sengaja menyikut stand "Pameran Filateli Amplop Bekas," menyebabkan koleksi amplop berharga (bertuliskan alamat-alamat yang sudah tidak ada lagi) berhamburan seperti konfeti sedih. Profesor Alibrutus, yang sedang mencoba mengukur "aura energetik" sebuah batu akik palsu dengan higrometer sakunya, hampir terjepit di antara drum minyak bekas yang dijadikan meja dan dinding lembab gang. Ruang yang terbatas mengubah setiap gerakan kecil menjadi potensi bencana domino.
+
+## Kesaksian dari Balik Uap Gorengan
+
+Di tengah kepadatan yang hampir cair itu, tiba-tiba terdengar teriakan melengking Mpok Rohaya. "Woi! Maling! Profesor mau nyolong pusaka!"
+
+Semua aktivitas terhenti seketika, sejauh mungkin dalam kondisi terjepit seperti itu. Semua mata (yang bisa melihat melewati kepala atau bahu orang di depannya) tertuju pada Mpok Rohaya, yang berdiri berkacak pinggang di depan warungnya, wajahnya merah padam – entah karena marah atau karena uap minyak panas. Ia menunjuk dengan spatula ke arah Profesor Alibrutus, yang baru saja berhasil melepaskan diri dari jepitan drum dan dinding, bajunya sedikit ternoda sesuatu yang tampak seperti lumut.
+
+"Saya lihat sendiri!" lanjut Mpok Rohaya, suaranya bergema di lorong sempit itu. "Pas semua lagi pada pusing dengerin suara kucing kawin itu, dia ngendap-ngendap ke stand pusaka! Tangannya udah mau megang keris sakti!"
+
+Profesor Alibrutus tampak terkejut, lalu panik. "Tidak, tidak! *Absolument pas*! Itu salah paham! Saya hanya... mengagumi keindahan patina pada bilah plastiknya!" bantahnya, aksennya semakin kacau. "Saya sedang melakukan observasi partisipatif terhadap... ee... interaksi manusia-objek dalam konteks ritualitas komunal!"
+
+Jajang Pelor, merasa kredibilitas acaranya terancam, segera maju (atau lebih tepatnya, menyelinap melewati celah antara dua perut buncit) untuk menengahi. "Tenang, tenang! Mpok Rohaya, Profesor, mari kita selesaikan ini dengan musyawarah mufakat berbasis kearifan lokal!"
+
+Namun, Mpok Rohaya tidak mudah ditenangkan. "Musyawarah gundulmu! Jelas-jelas dia mau ngambil! Matanya itu lho, kayak mata elang liat anak ayam! Curiga saya dari awal juga, bawa alat aneh-aneh gitu, ngukur-ngukur gang kayak mau bikin jalan tol!" Tuduhan Mpok Rohaya ini, meskipun disampaikan dengan keyakinan penuh, sedikit diragukan kebenarannya. Beberapa warga yang berdiri di dekatnya saling berbisik, mengatakan bahwa saat kejadian yang dituduhkan, Mpok Rohaya sebenarnya sedang sibuk menghitung lembaran uang hasil penjualan "kuliner filosofis"-nya, dan pandangannya ke arah stand pusaka mungkin terhalang oleh jemuran daster "kontemplatif" yang baru digantung. Tapi di tengah kekacauan, tuduhan sensasional lebih menarik daripada kebenaran yang membosankan.
+
+## Rahasia Tutup Botol dan Kejatuhan Seorang Akademisi
+
+Terpojok oleh tuduhan Mpok Rohaya dan tatapan curiga warga gang (yang sebagian mungkin hanya ingin tahu apakah akan ada adegan baku hantam untuk memecah kebosanan), Profesor Alibrutus menjadi semakin gugup. Keringat membasahi dahinya, membuat kacamatanya melorot.
+
+"Dengar, Tuan Pelor, Nyonya Rohaya, hadirin sekalian!" ia memulai, suaranya bergetar. "Memang benar saya mencari sesuatu. Tapi bukan keris plastik itu! Bukan batu akuarium itu! Saya mencari... ini!" Dengan jari gemetar, ia menunjuk liontin tutup botol sarsaparilla di leher Jajang Pelor.
+
+Jajang Pelor menyentuh liontinnya, bingung. "Tutup botol Tjap Badak Ngaso ini? Jimat saya?"
+
+"Itu bukan sekadar jimat, Tuan Pelor!" seru Profesor Alibrutus, matanya kini berkilat fanatik. "Menurut catatan harian buyut saya yang ke tujuh belas, Eyang Eustachius Van Der Skuy – seorang ahli botani dan peramu bumbu yang eksentrik – tutup botol sarsaparilla antik dengan gambar badak dalam posisi spesifik ini adalah kunci! Kunci menuju lokasi 'Gudang Resep Rahasia Bumbu Soto Legendaris Keluarga Van Der Skuy' yang hilang! Resep yang konon bisa membuat orang menangis bahagia dan melupakan semua utangnya!"
+
+Keheningan melanda gang, hanya dipecahkan oleh suara mendesis seekor kucing di atap dan bunyi minyak panas di wajan Mpok Rohaya.
+
+"Lokasinya," lanjut Profesor, menurunkan suaranya menjadi bisikan konspiratif, "menurut interpretasi saya terhadap puisi samar Eyang Eustachius tentang 'lorong sempit tempat matahari malu bersinar dan badak beristirahat', adalah... di bawah Gang Senggol Bacok ini!"
+
+Jajang Pelor ternganga. Liontin yang ia temukan di tumpukan sampah belakang pasar loak bertahun-tahun lalu ternyata adalah kunci resep soto legendaris? Ini lebih hebat dari perkiraannya. Ia hampir saja melepas kalungnya untuk diserahkan kepada Profesor demi kemajuan ilmu pengetahuan kuliner (dan mungkin sedikit royalti), ketika takdir, dalam bentuk Mas Gendon, memutuskan untuk ikut campur.
+
+Mas Gendon, yang sejak tadi sibuk merekam "audio vérité kekacauan sosial" dengan mikrofon panjangnya, bergerak terlalu antusias untuk menangkap ekspresi wajah Profesor Alibrutus. Ia tidak sengaja menyenggol kabel mikrofonnya sendiri yang melintang rendah di lantai gang. Profesor Alibrutus, yang keseimbangannya sudah goyah karena emosi dan posisi berdiri yang canggung, tersandung kabel itu dengan cara yang spektakuler.
+
+Dalam gerakan lambat yang menyakitkan, Profesor Alibrutus Van Der Skuy kehilangan keseimbangan. Ia menggapai-gapai udara, berusaha meraih sesuatu untuk pegangan, namun yang berhasil ia raih hanyalah ujung taplak meja stand "Kuliner Otentik Nusantara." Tarikannya membuat seluruh hidangan – Perkedel Emas Firaun, Lempeng Kedelai Filosofis, Nugget Tropis Khatulistiwa Manis – terbang ke udara dalam hujan gorengan berminyak sebelum ia sendiri jatuh menimpa meja yang ambruk dengan bunyi kayu patah yang memilukan.
+
+Dalam kekacauan itu, liontin tutup botol sarsaparilla Tjap Badak Ngaso terlepas dari leher Jajang Pelor. Ia memantul sekali di paving block yang licin karena minyak gorengan, berputar sejenak seperti gasing mabuk, lalu dengan akurasi yang menyedihkan, menggelinding lurus menuju satu-satunya lubang di gang itu: lubang selokan yang gelap dan berbau misterius. Tutup botol itu lenyap ditelan kegelapan dengan bunyi 'pluk' kecil yang hampir tidak terdengar di tengah hiruk-pikuk.
+
+"Tidaaaak! Kunci resep sotoooo!" raung Profesor Alibrutus dari bawah tumpukan gorengan dan puing meja. Ratapannya sungguh menyayat hati, atau setidaknya sangat berminyak.
+
+## Epilog Berminyak dan Kesimpulan yang Licin
+
+Pameran Budaya Nusantara Terpadu Skala Mikro berakhir lebih cepat dari jadwal, bukan dengan dentuman, tapi dengan bunyi desisan minyak panas dan keluhan orang-orang yang bajunya terkena noda gorengan. Profesor Alibrutus dievakuasi dari tumpukan puing, tampak lebih mirip korban ledakan di pabrik makanan ringan daripada seorang akademisi terhormat. Ia terus menggumamkan tentang "badak yang beristirahat selamanya di saluran air" dan "tragedi kuliner terbesar abad ini."
+
+Mpok Rohaya, melihat peluang emas di tengah bencana, segera menyodorkan nota ganti rugi kepada Profesor Alibrutus – bukan hanya untuk gorengan yang tumpah, tapi juga untuk "kerusakan moral stand," "trauma psikologis spatula," dan "biaya pembersihan aura negatif." Ajaibnya, Profesor yang sedang linglung itu langsung membayarnya tanpa banyak tanya, mungkin berharap karma baik bisa memancing tutup botol itu kembali dari selokan.
+
+Mas Gendon menyatakan bahwa rekaman suara kejatuhan Profesor di tengah hujan gorengan adalah puncak pencapaian artistiknya, sebuah "momen sonik transenden di mana tragedi personal bertemu komedi slapstick dalam simfoni minyak panas."
+
+Dan Jajang Pelor? Alih-alih kecewa, ia malah berseri-seri. Berdiri di atas krat minuman yang kini sedikit miring, ia mengumumkan penutupan pameran. "Saudara-saudari! Hari ini kita telah menyaksikan sebuah fenomena budaya yang luar biasa! Sebuah interaksi dinamis, tak terduga, yang melampaui batas-batas pameran konvensional! Ini bukan kegagalan, ini adalah... *happening*! Sebuah studi kasus tentang ketahanan budaya dalam menghadapi entropi dan minyak goreng!" Ia tampak sangat puas dengan dirinya sendiri, meskipun liontin jimatnya kini hilang di kedalaman sistem drainase Gang Senggol Bacok.
+
+Gang Senggol Bacok perlahan kembali normal, atau senormal mungkin bagi sebuah gang yang baru saja menjadi lokasi pameran budaya, pencarian kunci resep soto legendaris, dan insiden hujan gorengan. Baunya kini menjadi campuran unik antara masakan Mpok Rohaya, kapur barus, kucing basah, dan minyak gorengan bekas. Tuduhan Mpok Rohaya terhadap Profesor Alibrutus tidak pernah benar-benar terbukti atau terbantahkan, menjadi bagian dari legenda lokal gang yang akan diceritakan dengan berbagai versi (tergantung siapa yang bercerita dan seberapa banyak gorengan yang mereka makan hari itu).
+
+Tutup botol sarsaparilla Tjap Badak Ngaso tetap hilang, mungkin memulai perjalanannya sendiri di dunia bawah tanah Jakarta yang misterius, atau mungkin hanya tersangkut di antara sampah lainnya. Apakah itu benar-benar kunci resep soto legendaris? Mungkin hanya Eyang Eustachius Van Der Skuy dan badak di tutup botol itu yang tahu pasti. Dan keduanya, tampaknya, memilih untuk diam. Gang itu tetap sempit, tetap pengap, sebuah panggung permanen untuk absurditas kehidupan sehari-hari yang terus berlangsung.
+
+---
+**Illustration:** "An incredibly narrow, claustrophobic alleyway ('Gang Senggol Bacok') crammed with chaotic makeshift cultural exhibition stalls made of cardboard boxes and laundry lines. In the center, a tall, thin professor type (Profesor Alibrutus) wearing thick glasses is mid-fall, crashing onto a food stall laden with Indonesian fried snacks (gorengan), sending food flying everywhere. A stout woman (Mpok Rohaya) with a spatula looks on angrily. The neighborhood head (Jajang Pelor), wearing an oversized batik shirt and a now-empty necklace chain, looks bewildered. A young man with wild hair (Mas Gendon) gleefully records the chaos with a large microphone. Cats are panicking on the rooftops above. The overall style is absurd, chaotic, slightly grimy, humorous, reminiscent of a Quentin Blake illustration meets Indonesian urban grit."

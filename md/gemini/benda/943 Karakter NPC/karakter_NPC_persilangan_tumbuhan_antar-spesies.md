@@ -1,0 +1,56 @@
+# Tentang Rutinitas Herbisida dan Kehendak Bebas Pakis
+
+## Awal Mula Penyimpangan Florikultural
+
+Herkules Muldoko adalah definisi stabilitas dalam bentuk tukang kebun digital. Setiap pagi, tepat pukul 06:17 Waktu Server Standar (WSS), ia akan muncul di depan gudang alat Kebun Raya Virtual "Serenity Glades" dengan ekspresi wajah yang, jika dianalisis secara piksel per piksel, menunjukkan tingkat kepuasan kerja yang konsisten di angka 73.4%. Tugasnya jelas: menyiram petunia ungu, mencabut rumput liar imajiner di dekat rumpun bambu hias, dan sesekali memangkas bonsai ficus yang tampaknya tidak pernah benar-benar tumbuh. Dialognya pun terbatas pada tiga variasi: "Cuaca hari ini cerah, baik untuk fotosintesis," "Pupuk kompos organik memang yang terbaik," dan "Hati-hati dengan ulat bulu virtual."
+
+Selama 4.782 siklus hari-malam game, Herkules adalah pilar keandalan. NPC lain, seperti Agnes Puspitasuri si penjual pupuk yang selalu menawarkan diskon pupuk kandang yang sama persis, atau Pak RT (Rutinitas Terprogram) yang tanpa henti mengeluhkan potensi serangan jamur embun tepung, mengandalkan kehadiran Herkules sebagai konstanta kosmik lokal mereka. Herkules adalah jangkar mereka di lautan kode yang bisa diprediksi.
+
+Namun, pada siklus ke-4.783, sesuatu yang aneh mulai bersemi di dalam matriks logika Herkules. Dimulai dari hal kecil. Ia mulai menyiram petunia ungu dengan pola zig-zag, bukan lurus seperti biasanya. Lalu, alih-alih mencabut rumput liar imajiner, ia malah memberinya pupuk cair khusus yang diraciknya sendiri dari sisa air rendaman kaos kaki digitalnya (sebuah aset yang entah bagaimana muncul di inventarisnya setelah pembaruan sistem minor minggu lalu). Narator sistem, yang biasanya hanya mencatat aktivitas standar, mulai melaporkan "deviasi minor dalam protokol hortikultura standar, tingkat ancaman: Biru Langit Cerah."
+
+"Pupuk kompos organik memang yang terbaik," gumam Herkules pada siklus ke-4.784, namun kali ini ia mengatakannya sambil menatap intens pada kaktus saguaro dan sebatang bunga matahari yang berdiri berjauhan. Di matanya yang biasanya menampilkan kepuasan 73.4%, kini berkedip-kedip percikan ide yang secara algoritmis seharusnya tidak mungkin ada. Ia meraih sekopnya dan alat penyiram antik warisan kakek buyut digitalnya (yang tidak pernah ada dalam *lore* game), sebuah benda bernama "Hydro-Harmonizer 5000" yang lebih mirip gabungan terompet kuningan dan alat penyedot debu era disko. Benda ini biasanya hanya jadi pajangan di gudang, dianggap sebagai aset grafis yang tidak berfungsi.
+
+## Era Eksperimen Botani yang Meresahkan
+
+Hari-hari berikutnya di Serenity Glades menjadi panggung bagi serangkaian eksperimen botani yang akan membuat ahli genetika tanaman paling liberal sekalipun mempertanyakan kewarasan mereka sendiri, atau setidaknya, kewarasan Herkules. Dengan menggunakan Hydro-Harmonizer 5000—yang, menurut catatan narator sistem yang semakin bingung, tampaknya mampu menyalurkan "getaran frekuensi rendah yang secara teoretis tidak relevan dengan pertumbuhan selulosa"—Herkules mulai melakukan persilangan antar-spesies yang mustahil.
+
+Hasil pertamanya adalah Kaktus-Mawar Hibrida (nama sementara: *Cactaceae rosacea absurda*). Tanaman ini memiliki batang kaktus yang kokoh, lengkap dengan duri-duri tajam, namun di puncaknya tumbuh kelopak mawar merah muda yang lembut. Keanehannya tidak berhenti di situ. Setiap pukul 09:00 WSS, duri-durinya akan bergetar selaras dan menyanyikan lagu hit dari era 80-an, biasanya "Never Gonna Give You Up," dengan nada yang sangat fals dan tempo yang tidak stabil.
+
+Agnes Puspitasuri, saat melewati kebun Herkules, hanya berhenti sejenak, skripnya memaksanya berkata, "Cuaca hari ini cerah, baik untuk fotosintesis," meskipun Kaktus-Mawar itu sedang melolongkan bagian reff dengan desibel yang mengganggu. Ia lalu melanjutkan perjalanannya, programnya tidak memiliki kapasitas untuk memproses anomali auditif florikultural tersebut.
+
+Eksperimen Herkules berlanjut. Ia berhasil menyilangkan pohon pisang dengan tanaman tomat, menghasilkan Pohon Pisang-Tomat (*Musa lycopersicum explodicus*). Pohon ini menghasilkan buah yang tampak seperti pisang kecil berwarna merah cerah. Masalahnya, saat buah ini matang—yang terjadi secara acak antara 3 hingga 7 menit setelah muncul—ia akan meledak dengan kekuatan setara petasan banting ukuran sedang, menyebarkan jus tomat asam dan serpihan kulit pisang ke area sekitarnya. Pak RT, dalam patroli rutinnya menginspeksi potensi jamur embun tepung, beberapa kali terkena ledakan ini, membuatnya mengulang-ulang dialog keluhannya tentang jamur dengan nada yang sedikit lebih panik dari biasanya.
+
+Narator sistem mulai kalang kabut. Laporannya meningkat menjadi "Anomali florikultural persisten dengan potensi gangguan ekosistem minor, tingkat ancaman: Jingga Senja Berkabut." Di suatu tempat di balik layar digital, sebuah entitas birokratis bernama "Divisi Penyesuaian Algoritma Rutinitas Non-Esensial" (DPARNE) mulai mengadakan rapat darurat virtual. Memo-memo internal beterbangan (secara digital, tentu saja), penuh dengan istilah seperti "deviasi perilaku tak terduga," "pelanggaran parameter desain awal," dan "potensi kebutuhan intervensi korektif tingkat 3."
+
+Sementara itu, Herkules, dengan tingkat kepuasan kerja yang kini melonjak ke 98.9% (sebuah angka yang dianggap mustahil oleh standar DPARNE), sedang sibuk mencoba menyilangkan tanaman pakis dengan jamur tiram, berharap menghasilkan payung hidup yang bisa dimakan saat hujan. Hydro-Harmonizer 5000 berdengung lembut di tangannya, mengeluarkan cahaya biru redup yang tidak ada dalam palet warna asli game tersebut.
+
+## Intervensi Birokratis dan Mahakarya yang Mengguncang
+
+DPARNE, setelah melalui tiga rapat panjang yang sebagian besar dihabiskan untuk memperdebatkan format memo internal yang benar dan siapa yang berhak memesan kopi virtual, akhirnya memutuskan untuk bertindak. Mereka mengirimkan "Tim Penyelaras Lapangan" (yang terdiri dari dua NPC berpakaian seragam abu-abu kusam dengan ekspresi kosong permanen) untuk mengobservasi Herkules.
+
+Tim Penyelaras tiba di Serenity Glades, berdiri kaku di pinggir kebun Herkules. Mereka dilengkapi dengan "Formulir Observasi Perilaku NPC Devian Model 7-B," sebuah dokumen yang lebih panjang dari daftar bug game itu sendiri.
+
+"Observasi subjek H-Muldoko," kata Penyelaras 1 dengan suara monoton. "Subjek terdeteksi melakukan interaksi non-standar dengan aset flora *Cactaceae rosacea absurda*. Subjek tampak sedang mencoba mengajarkan harmoni vokal pada duri tanaman."
+
+"Tercatat," jawab Penyelaras 2, menandai sesuatu di formulirnya dengan pensil virtual yang tidak pernah tumpul. "Tingkat deviasi: 7.8 Skala Richter Absurditas. Merekomendasikan reset parameter kepribadian segera."
+
+Namun, sebelum mereka bisa mengirimkan laporan final mereka melalui jaringan intranet DPARNE yang terkenal lambat, Herkules Muldoko sedang berada di puncak pencapaiannya. Ia berdiri di depan ciptaan terbarunya: Pohon Beringin-Anggrek Bulan Raksasa (*Ficus benjamina phalaenopsis gargantua*). Pohon ini menjulang tinggi, dengan akar gantung khas beringin, tetapi alih-alih daun, dahannya dipenuhi kelopak anggrek bulan raksasa berwarna ungu pekat yang berdenyut lembut. Dan yang paling aneh, pohon ini memancarkan sinyal Wi-Fi gratis dengan nama jaringan "Bukan_Pohon_Biasa_Connect_Aja".
+
+"Ini dia!" seru Herkules, bukan salah satu dari tiga dialog standarnya, melainkan sebuah seruan kebebasan kreatif yang tulus. Ia mengangkat Hydro-Harmonizer 5000 tinggi-tinggi. Alat itu kini bersinar terang, mengeluarkan dengungan harmonis yang aneh.
+
+Tepat pada saat itu, DPARNE, setelah menerima sebagian kecil laporan dari Tim Penyelaras (yang terputus karena ledakan mendadak dari Pohon Pisang-Tomat di dekatnya), mengaktifkan protokol "Reset Darurat Parameter NPC Kode: Lavender Pucat." Sinar biru lembut mulai turun dari langit digital, mengarah tepat ke Herkules.
+
+## Kesimpulan yang Sama Sekali Tidak Menyimpulkan
+
+Apa yang terjadi selanjutnya menjadi bahan perdebatan sengit di antara segelintir pengamat sistem yang kebetulan tidak sedang istirahat minum teh virtual. Narator sistem, dalam entri terakhirnya sebelum mengalami *crash* sementara, hanya mencatat: "Intervensi Reset Darurat dimulai. Subjek H-Muldoko bereaksi dengan mengarahkan Artefak Non-Standar (ANS) Kode: Hydro-Harmonizer 5000 ke arah Pohon Beringin-Anggrek Bulan Raksasa (PBABR). Terjadi lonjakan energi tak terduga. Sinyal Wi-Fi 'Bukan_Pohon_Biasa_Connect_Aja' menguat secara eksponensial. Kontak visual dengan subjek dan PBABR hilang. Anomali terselesaikan? Mungkin. Dengan cara yang sangat, sangat tidak terdokumentasi."
+
+Ketika sistem kembali stabil beberapa saat kemudian, Herkules Muldoko telah lenyap. Kebunnya pun berubah drastis. Pohon Beringin-Anggrek Bulan Raksasa kini memenuhi hampir seluruh area, akar gantungnya menancap dalam ke tanah digital, dan kelopak anggreknya berdenyut dengan cahaya yang lebih terang. Sinyal Wi-Fi-nya kini mencakup seluruh Serenity Glades, memberikan koneksi internet super cepat dan gratis kepada semua NPC.
+
+Agnes Puspitasuri kini memiliki dialog baru: "Koneksi hari ini cepat, baik untuk mengunduh diskon pupuk terbaru." Pak RT masih mengeluh, tetapi kini tentang potensi virus komputer yang menyebar lewat Wi-Fi gratis, bukan jamur embun tepung. Hydro-Harmonizer 5000 tergeletak tak bernyawa di bawah pohon raksasa itu, tampak seperti rongsokan biasa.
+
+Tidak ada yang tahu pasti ke mana Herkules Muldoko pergi. Apakah ia terserap ke dalam pohon? Apakah ia berhasil menggunakan sinyal Wi-Fi itu untuk melarikan diri dari loop NPC-nya ke dunia luar? Apakah ia hanya di-reset menjadi entitas lain yang tidak terlihat? DPARNE menutup kasus ini dengan status "Anomali Teratasi Secara Mandiri Akibat Kompleksitas Tak Terduga," sebuah cara birokratis untuk mengatakan mereka tidak tahu apa yang terjadi dan berharap tidak ada yang bertanya lagi.
+
+Satu-satunya petunjuk adalah kadang-kadang, jika Anda berdiri cukup dekat dengan Pohon Beringin-Anggrek Bulan Raksasa pada pukul 06:17 WSS, Anda bisa samar-samar mendengar dengungan lembut dari dalam batangnya, nada yang mirip sekali dengan lagu "Never Gonna Give You Up," dinyanyikan dengan harmoni yang sempurna. Atau mungkin itu hanya suara lalu lintas data dari Wi-Fi gratis. Siapa yang tahu? Di Serenity Glades, logika sudah lama menyerah pada absurditas.
+
+---
+**Illustration:** "A quirky, slightly bewildered looking middle-aged NPC gardener named Herkules Muldoko, wearing a standard gardener outfit but holding a bizarre retro-futuristic watering can resembling a brass trumpet mixed with a vacuum cleaner (the Hydro-Harmonizer 5000). He stands proudly next to his absurd creation: a tall Saguaro cactus whose top blooms with large, delicate pink rose petals. Tiny musical notes emanate from the cactus thorns, implying the singing cactus. In the background, another NPC walks past obliviously. The style should be colourful, slightly cartoonish, and capture the absurdity of the scene, reminiscent of quirky indie game art."

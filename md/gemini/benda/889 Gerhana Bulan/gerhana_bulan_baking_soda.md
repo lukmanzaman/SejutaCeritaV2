@@ -1,0 +1,114 @@
+# Insiden Serbuk Putih di Malam Merah Lembayung
+
+## Fase Pra-Gerhana dan Kegelisahan Alkalin
+
+Di sudut kota yang dilupakan oleh pembuat peta yang kompeten dan hanya diingat oleh petugas pajak yang terlalu bersemangat, hiduplah seorang pria bernama Profesor Algedi Puspawarna. Gelar "Profesor" itu disematkannya sendiri setelah berhasil berlangganan tiga majalah astronomi amatir berbeda selama setahun penuh, sebuah pencapaian yang menurutnya setara dengan, paling tidak, separuh gelar doktor kehormatan dari universitas antah berantah. Algedi menghabiskan sebagian besar waktunya di observatorium lotengnya, sebuah ruangan sempit yang berbau debu buku tua dan ambisi yang tak tercapai, menatap langit melalui teleskop "Pengintip Langit Berkarat Mark II" miliknya. Teleskop itu, yang dibelinya dari katalog diskon dengan janji "membawa kosmos ke ruang tamu Anda," lebih sering membawa serpihan karat ke matanya daripada penampakan benda langit yang spektakuler.
+
+Obsesi terbaru Profesor Algedi adalah gerhana bulan total yang akan datang. Bukan gerhana biasa, menurut Algedi. Oh, tidak. Para ilmuwan arus utama yang membosankan itu mungkin berbicara tentang bayangan Bumi dan refraksi cahaya atmosfer, tetapi Algedi tahu—atau lebih tepatnya, *sangat yakin*—kebenaran yang jauh lebih... berpori. Teorinya, yang ia kembangkan selama berjam-jam menatap poster keju Swiss tua yang menguning di dindingnya sambil sesekali melirik bulan purnama, adalah bahwa Bulan tidak terbuat dari batu silikat biasa. Tidak, Bulan, menurut Profesor Algedi Puspawarna, terbuat dari sesuatu yang lebih mirip *gorgonzola kosmik raksasa* yang matang. Sebuah benda angkasa berstruktur keju, penuh lubang, dan yang paling krusial, sangat rentan terhadap zat alkalin. Dan gerhana bulan? Itu adalah momen ketika "keju bulan" paling terpapar, paling rentan terhadap... yah, terhadap apa pun yang bersifat basa.
+
+"Mereka tidak mengerti," gumam Algedi pada dirinya sendiri suatu sore, sambil membersihkan lensa Pengintip Langit Berkarat Mark II dengan ujung dasi kupu-kupunya yang sudah pudar (sebuah praktik yang akan membuat optikus profesional manapun menangis tersedu-sedu). "Mereka pikir ini hanya permainan bayangan. Padahal, ini adalah momen kritis bagi integritas struktural satelit alami kita! Satu sendok teh baking soda yang salah arah di atmosfer atas bisa..." ia bergidik membayangkan konsekuensinya, yang dalam benaknya melibatkan Bulan mengempis seperti souffle yang gagal.
+
+Oh, dan ada topi itu. Topi berbentuk bulan sabit berwarna perak pudar yang selalu dikenakannya saat melakukan observasi penting. Terbuat dari bahan yang tampak seperti aluminium foil murah yang dijahit ke karton, Algedi bersumpah topi itu membantunya 'menyelaraskan frekuensi otaknya dengan resonansi lunar'. Kebanyakan orang hanya menganggapnya sebagai aksesori eksentrik lainnya dari pria yang berbicara dengan teleskopnya. Narator cerita ini, yang kebetulan tinggal beberapa rumah dari Algedi dan memiliki pandangan yang sangat baik ke loteng observatoriumnya (lebih karena kebetulan arsitektur yang buruk daripada niat menguntit, tentu saja), sering bertanya-tanya apakah topi itu menangkap sinyal radio gigi atau hanya membuat kepala Algedi berkeringat.
+
+Di seberang jalan dari kediaman Profesor Algedi, hiduplah Bibi Ruminah, seorang wanita sepuh dengan keyakinan teguh pada kekuatan penyembuhan universal dari dua hal: teh jahe hangat dan natrium bikarbonat, atau yang lebih dikenal sebagai baking soda. Bagi Bibi Ruminah, baking soda bukanlah sekadar bahan pengembang kue atau pembersih noda membandel. Itu adalah zat ajaib, solusi alkalin untuk hampir semua masalah kehidupan, mulai dari asam lambung hingga aura negatif di sudut ruangan. Rumahnya berbau samar seperti kombinasi lavender kering dan laboratorium kimia rumahan.
+
+Bibi Ruminah memandang gerhana bulan yang akan datang bukan sebagai ancaman keju kosmik, tetapi sebagai momen "pemurnian energi besar-besaran". "Saat Bulan bersembunyi dalam bayangan Ibu Pertiwi, Nak," jelasnya kepada tukang pos yang malang, yang hanya ingin menyerahkan surat tagihan listrik, "semua energi negatif di dunia menjadi labil. Mereka seperti debu di karpet kosmik. Dan apa pembersih terbaik untuk debu? Tentu saja, baking soda!"
+
+Interaksi antara Algedi dan Ruminah biasanya terbatas pada anggukan sopan di pagi hari atau perdebatan sengit tentang metode terbaik membasmi siput di taman (Algedi menyarankan perangkap laser mini buatannya, Ruminah bersikeras pada taburan baking soda). Namun, menjelang gerhana, ketegangan antara sains-pseudo Algedi dan mistisisme-dapur Ruminah mulai terasa.
+
+"Bibi Ruminah," kata Algedi suatu hari, mencoba terdengar santai sambil membetulkan topi bulan sabitnya, "Saya harap Anda tidak berencana melakukan... *eksperimen alkalin* skala besar selama gerhana nanti. Keseimbangan kosmik sangat rapuh."
+
+Bibi Ruminah, yang sedang menaburkan baking soda di sekitar pot bunga marigoldnya untuk 'meningkatkan keceriaan warnanya', hanya tersenyum penuh teka-teki. "Oh, Algedi, jangan khawatirkan kosmos. Khawatirkan saja noda karat di teleskopmu itu. Coba gosok pakai pasta baking soda dan air lemon, pasti kinclong lagi."
+
+Algedi mendengus. Saran praktis yang membosankan. Mana mungkin wanita itu mengerti taruhan kosmik yang sedang dimainkan? Dia tidak menyadari betapa dekatnya saran Ruminah dengan kebenaran... meskipun bukan kebenaran yang dibayangkan Algedi.
+
+Narator ini, dari pos pengamatannya yang nyaman di balik tirai jendela ruang tamu, hanya bisa menggelengkan kepala. Kota ini sepertinya memang menarik yang aneh-aneh. Atau mungkin, gerhana bulan yang akan datang memang memiliki efek aneh pada penduduknya, seperti bagaimana ia konon bisa membuat pasang naik atau orang bertingkah lebih gila dari biasanya. Mungkin keduanya benar.
+
+## Kedatangan Birokrasi dan Eskalasi Bikarbonat
+
+Beberapa hari sebelum malam besar itu, sebuah mobil sedan berwarna kelabu kusam yang tampak seolah didesain oleh komite yang tidak pernah akur berhenti tepat di depan rumah Profesor Algedi. Mobil itu memiliki antena yang terlalu banyak untuk ukurannya dan logo kecil di pintunya yang bergambar awan bertanya-tanya pada tabung reaksi. Keluarlah seorang pria berjas kusut yang warnanya tidak bisa ditentukan—antara cokelat sedih dan hijau lumut putus asa. Dia membawa koper logam yang tampak berat dan ekspresi wajah seseorang yang baru saja menyadari bahwa dia meninggalkan setrika menyala di rumah tiga provinsi jauhnya.
+
+Pria itu memperkenalkan dirinya sebagai Guntur Halilintar, Agen Lapangan Senior (Kelas Tujuh) dari Departemen Urusan Langit Ganjil (DULG). Sebuah lembaga pemerintah yang keberadaannya begitu rahasia sehingga sebagian besar pegawainya sendiri tidak yakin apa sebenarnya tugas mereka.
+
+"Profesor Puspawarna?" tanya Guntur, suaranya datar seperti jalan tol yang baru diaspal. "Kami menerima laporan... anomali potensial terkait fenomena selestial yang akan datang di area ini. Khususnya, fluktuasi tingkat alkalin atmosfer yang tidak terjadwal."
+
+Algedi langsung bersemangat. "Aha! Jadi pemerintah akhirnya mengakui teori saya! Ini tentang komposisi Bulan, bukan? Kerentanan kasein kosmiknya terhadap..."
+
+"Tidak," potong Guntur, membuka kopernya untuk mengungkapkan serangkaian alat yang tampak seperti gabungan peralatan dapur yang gagal dan mainan sains anak-anak. Ada benda yang menyerupai pengocok telur dengan lampu berkedip, termometer daging raksasa yang terhubung ke meteran listrik tua, dan sesuatu yang tampak mencurigakan seperti saringan teh yang ditempeli kabel. "Kami di DULG tidak berurusan dengan teori komposisi selestial mayor. Fokus kami adalah pada... uhm... gangguan atmosfer minor yang berpotensi disebabkan oleh aktivitas terestrial non-standar." Dia melirik ke arah rumah Bibi Ruminah di seberang jalan, di mana kepulan tipis debu putih terlihat naik dari cerobong asap (Ruminah sedang melakukan "pembersihan cerobong energi" dengan menaburkan baking soda ke perapian).
+
+Alat andalan Guntur adalah "Detektor Bikarbonat Portabel Model 3B", sebuah kotak beige dengan jarum penunjuk yang tampaknya lebih sering menunjuk ke arah toko roti terdekat daripada sumber alkalin sebenarnya. "Menurut pembacaan awal kami," lanjut Guntur, menepuk-nepuk detektornya yang mengeluarkan bunyi *bip* lemah dan sedih, "ada... *sesuatu* di udara sini. Sesuatu yang... bersoda."
+
+Narator ini harus menahan tawa. Seorang ilmuwan gila yang percaya Bulan terbuat dari keju, seorang nenek sihir dapur yang memuja baking soda, dan sekarang seorang birokrat linglung dengan detektor soda kue. Gerhana bulan ini menjanjikan hiburan yang lebih baik daripada opera sabun sore hari.
+
+Sementara itu, Bibi Ruminah sedang dalam puncak persiapannya. Dapurnya tampak seperti laboratorium alkimia yang dikelola oleh koki pastry yang terlalu antusias. Ada mangkuk-mangkuk berisi pasta baking soda dengan berbagai konsistensi, botol-botol semprot berisi larutan baking soda dan minyak esensial (untuk "membubarkan entitas negatif pengganggu"), dan bahkan tumpukan kecil baking soda murni di setiap sudut ruangan "untuk menyerap kesialan". Dia bahkan sedang memanggang apa yang disebutnya "Kue Bulan Pembalik Energi", resep keluarga kuno yang bahan utamanya, tentu saja, adalah baking soda merek "Bulan Biru" dalam jumlah yang mencengangkan. Aroma manis dan sedikit aneh dari kue itu mulai merayap keluar jendela, bercampur dengan aroma lavender dan debu jalanan.
+
+Profesor Algedi, di sisi lain, semakin paranoid. Dia sekarang yakin bahwa "agen pemerintah" itu ada di sana untuk membungkamnya atau, lebih buruk lagi, mencuri penemuannya tentang Bulan keju. Dia mulai memasang "perisai anti-alkalin" di sekitar observatoriumnya, yang sebagian besar terdiri dari lembaran aluminium foil bekas dan beberapa payung tua yang diikat dengan selotip. Topi bulan sabitnya hampir tidak pernah lepas dari kepalanya.
+
+Guntur Halilintar, sementara itu, mencoba melakukan pengukuran ilmiahnya. Dia berjalan mondar-mandir di jalan dengan Detektor Bikarbonatnya, yang jarumnya terus bergerak tak menentu. Sekali waktu, jarum itu melonjak liar ketika seekor kucing oranye gemuk berjalan melintas sambil membawa bungkus roti sisa. Di lain waktu, jarum itu mati total tepat di depan tumpukan baking soda yang sengaja ditinggalkan Bibi Ruminah di trotoar sebagai "penjaga gerbang energi".
+
+"Aneh," gumam Guntur pada buku catatannya yang penuh coretan tak terbaca. "Pembacaan sangat tidak konsisten. Hampir seolah-olah... sumbernya bergerak. Atau mungkin alat ini perlu dikalibrasi ulang dengan standar bikarbonat edisi terbaru." Dia menghela napas. Formulir kalibrasi saja ada dua belas lembar, dan dia tidak yakin punya cukup karbon kopi untuk semuanya.
+
+Narator, yang kini mengamati dari balik pot geranium di teras depan (untuk perspektif yang lebih baik, katanya), mencatat bahwa tingkat absurditas di lingkungan itu telah mencapai tingkat yang biasanya hanya ditemukan dalam rapat dewan kota tentang peraturan tempat sampah.
+
+## Malam Merah Lembayung dan Desisan Kosmik
+
+Malam gerhana tiba dengan cara yang sama seperti kebanyakan malam lainnya: perlahan-lahan, tanpa banyak keriuhan, seolah-olah langit sedikit malas untuk berganti shift. Namun, ada ketegangan yang berbeda di udara, semacam antisipasi berdengung rendah yang mungkin hanya dirasakan oleh para astronom amatir yang terlalu bersemangat, penyihir dapur, agen pemerintah yang kebingungan, dan narator yang terlalu ingin tahu.
+
+Di loteng observatoriumnya, Profesor Algedi Puspawarna menempelkan matanya ke lensa Pengintip Langit Berkarat Mark II. Keringat dingin membasahi dahinya, sebagian karena panas ruangan, sebagian karena kegugupan kosmik, dan sebagian besar mungkin karena topi bulan sabit aluminium foilnya yang tidak memungkinkan sirkulasi udara sama sekali.
+
+"Mulai..." bisiknya, saat tepi bayangan gelap Bumi mulai merayap melintasi permukaan Bulan yang pucat. Awalnya, semua tampak normal, persis seperti yang digambarkan dalam buku teks astronomi membosankan yang dibencinya. Tapi Algedi menunggu. Dia tahu—*merasa*—sesuatu akan terjadi.
+
+Di seberang jalan, Bibi Ruminah menyalakan lilin terakhir dalam lingkaran baking soda yang telah dibuatnya di ruang tamunya. Dia mulai menggumamkan mantra kuno yang diajarkan neneknya, sesuatu tentang "menenangkan perut kembung langit" dan "menyeimbangkan pH aura". Dia mengangkat sepotong Kue Bulan Pembalik Energi yang baru matang, aromanya kini memenuhi seluruh rumah dengan bau manis-aneh yang samar-samar mengingatkan pada pembersih oven rasa vanila.
+
+Di jalanan, Guntur Halilintar berdiri di samping mobil dinasnya yang kelabu, memegang Detektor Bikarbonatnya seperti seorang pemburu hantu yang gugup. Alat itu mulai berbunyi *bip-bip-bip* dengan ritme yang semakin cepat, meskipun jarumnya masih menari-nari tak menentu antara "Sedikit Bersoda" dan "Bahaya Roti Mengembang".
+
+"Ada aktivitas!" seru Guntur ke walkie-talkie yang terhubung ke markas DULG (yang mungkin hanya tersambung ke mesin penjawab otomatis). "Level bikarbonat meningkat secara eksponensial! Saya ulangi, eksponensial!"
+
+Saat bayangan Bumi menutupi lebih banyak permukaan Bulan, warna merah darah yang khas mulai muncul. Tapi kemudian... sesuatu yang lain terjadi. Sesuatu yang tidak ada dalam buku teks mana pun.
+
+"Astaga!" pekik Profesor Algedi, menjauh dari teleskopnya sejenak, matanya melebar. "Warnanya... berubah! Bukan merah! Ini... hijau! Hijau neon!"
+
+Dia buru-buru melihat lagi. Memang benar. Bulan, yang seharusnya berwarna merah tembaga, kini bersinar dengan cahaya hijau hantu yang mengerikan, seperti bola lampu pesta Halloween raksasa yang rusak. Dan bukan hanya itu. Melalui lensa teleskopnya yang sedikit berkarat, Algedi bisa bersumpah dia melihat... gelembung?
+
+"Mendesis!" teriaknya panik, mencengkeram topi bulan sabitnya. "Bulannya mendesis! Seperti tablet Alka-Seltzer raksasa! Teori saya benar! Alkalin di atmosfer bereaksi dengan keju bulan! Kita semua akan hancur dalam hujan whey kosmik!"
+
+Di rumah Bibi Ruminah, sesuatu yang aneh juga terjadi. Saat cahaya hijau Bulan menyinari melalui jendela, lingkaran baking soda di lantai mulai bersinar lembut. Kue Bulan Pembalik Energi di tangannya terasa hangat dan bergetar samar. "Oh, roh leluhur soda kue," gumam Ruminah, tidak yakin apakah ini pertanda baik atau buruk. "Apakah ini berhasil atau aku salah takaran?"
+
+Di jalan, Detektor Bikarbonat Guntur menjadi gila. Jarumnya melesat melewati batas "Bahaya Roti Mengembang" dan masuk ke zona merah bertuliskan "PERINGATAN: POTENSI REAKSI PEMBUATAN SABUN SPONTAN". Alat itu mengeluarkan suara melengking bernada tinggi yang menyakitkan.
+
+"Ini dia! Interferensi alkalin masif!" Guntur berteriak panik. Dia teringat protokol darurat DULG untuk situasi seperti ini (yang ditulis di bagian belakang menu restoran pizza). "Netralisasi! Kita perlu menetralisir sumber alkalin!"
+
+Dengan gerakan panik yang membuatnya tampak seperti gurita yang mencoba merakit furnitur IKEA, Guntur membuka bagasi mobilnya dan mengeluarkan... alat pemadam kebakaran tua yang telah dimodifikasi. Tabungnya tidak berisi busa atau CO2, melainkan larutan cuka pekat. "Prosedur 7-Delta: Aplikasi Asam Darurat!" pekiknya, mengarahkan nosel ke langit hijau yang menakutkan.
+
+Narator, yang kini bersembunyi di balik tong sampah daur ulang (demi keselamatan, katanya), menyaksikan dengan ngeri sekaligus terpesona saat Guntur menyemprotkan semburan cuka ke arah Bulan. Tentu saja, cuka itu hanya mencapai ketinggian sekitar lima belas meter sebelum jatuh kembali ke bumi, menciptakan hujan asam skala mikro yang membuat beberapa ulat bulu di pohon terdekat bersin.
+
+Kekacauan berkuasa. Algedi berlarian di lotengnya, mencoba menutupi teleskopnya dengan taplak meja, yakin Bulan akan meledak. Bibi Ruminah mulai menaburkan lebih banyak baking soda ke luar jendela, berharap bisa "menenangkan" Bulan yang tampak marah. Guntur terus menyemprotkan cuka ke langit, sekarang sambil berteriak slogan-slogan DULG yang tidak jelas seperti "Jaga pH Tetap Netral!"
+
+Dan Bulan? Bulan terus bersinar hijau neon dan tampak mendesis pelan, seolah sedang menikmati lelucon kosmik pribadinya. Apakah ini benar-benar reaksi kimia raksasa? Efek atmosfer aneh? Halusinasi massal yang dipicu oleh kue baking soda? Atau mungkin, hanya mungkin, Bulan sedang mencoba berkomunikasi dengan cara yang hanya bisa dipahami oleh topi aluminium foil dan detektor soda kue yang rusak?
+
+Narator tidak tahu jawabannya. Dan sejujurnya, pada titik ini, narator mulai curiga bahwa topi bulan sabit Profesor Algedi mungkin memang menangkap sesuatu. Bukan resonansi lunar, mungkin, tapi semacam sinyal radio dari stasiun TV kabel Spanyol yang menyiarkan acara memasak larut malam. Itu akan menjelaskan banyak hal. Atau mungkin tidak sama sekali. Dengan tetangga seperti ini, penjelasan logis seringkali merupakan pilihan yang paling tidak mungkin.
+
+## Busa Mereda dan Laporan yang Hilang
+
+Sama mendadaknya seperti dimulai, keanehan itu berakhir. Perlahan, saat bayangan Bumi bergeser, warna hijau neon Bulan memudar, digantikan kembali oleh cahaya merah tembaga yang lebih familiar, lalu akhirnya kembali ke warna perak pucat normalnya saat gerhana berakhir. Desisan kosmik (jika memang pernah ada) berhenti. Langit kembali tenang, seolah baru saja terbangun dari mimpi demam yang aneh.
+
+Di lotengnya, Profesor Algedi terengah-engah di lantai, dikelilingi oleh aluminium foil dan taplak meja. Topi bulan sabitnya miring di kepalanya. Dia menatap langit yang kini normal dengan campuran kelegaan dan kekecewaan. Bulan tidak meledak. Teorinya belum terbukti secara spektakuler (atau fatal).
+
+Di seberang jalan, Bibi Ruminah menghela napas lega. Lingkaran baking sodanya tidak lagi bersinar. Kue Bulan Pembalik Energi di tangannya terasa dingin kembali. "Syukurlah," gumamnya. "Sepertinya takarannya pas." Dia memutuskan untuk menyimpan sisa kue itu untuk acara khusus, mungkin sebagai penangkal kutukan atau pemoles perabot antik.
+
+Di jalan, Guntur Halilintar berdiri kaku, alat pemadam cuka di tangannya kosong. Detektor Bikarbonatnya kembali ke pembacaan normal yang membosankan ("Udara: Sebagian Besar Nitrogen"). Dia tampak bingung, seperti seseorang yang baru saja berdebat sengit dengan tiang lampu dan kalah.
+
+Dalam beberapa hari berikutnya, kehidupan di sudut kota yang terlupakan itu perlahan kembali ke tingkat keanehan biasanya.
+
+Profesor Algedi, setelah pulih dari keterkejutannya, menulis makalah setebal 70 halaman berjudul "Investigasi Awal Mengenai Fenomena Alkalinasi Selestial Temporer pada Satelit Berbasis Kasein Selama Peristiwa Umbral Mayor". Makalah itu penuh dengan diagram Bulan yang tampak seperti keju Emmental dan persamaan rumit yang melibatkan pH dan gaya gravitasi. Setelah ditolak oleh setiap jurnal astronomi terkemuka (dan beberapa majalah memasak), makalah itu akhirnya diterbitkan di buletin lokal "Kabar Konspirasi Pinggiran Kota", diapit oleh artikel tentang pendaratan UFO di tempat parkir supermarket dan resep pai apel rahasia Elvis Presley.
+
+Bibi Ruminah menjadi selebriti lokal sesaat. Dia mengklaim bahwa ritual baking sodanya telah "menyeimbangkan kembali energi Bulan" dan menyelamatkan kota (atau mungkin dunia) dari bencana kosmik yang tak terkatakan. Dia mulai menjual botol-botol kecil berisi air keran yang diberi label "Air Gerhana Bulan Berenergi Soda Kue" dengan harga mahal. Anehnya, beberapa orang membelinya, mengklaim air itu menyembuhkan kutil dan meningkatkan sinyal Wi-Fi mereka.
+
+Guntur Halilintar menghabiskan seminggu penuh menulis laporannya untuk DULG. Laporan setebal 532 halaman (termasuk lampiran grafik pai yang tidak relevan dan analisis spektral dari sampel cuka yang tumpah di sepatunya) menyimpulkan bahwa "insiden hijau neon" kemungkinan besar disebabkan oleh kombinasi langka antara "gas rawa terionisasi secara sporadis, pantulan cahaya dari rumah kaca ilegal terdekat, dan kemungkinan adanya luak radioaktif". Laporan tersebut merekomendasikan studi kelayakan selama lima tahun untuk pemasangan kipas angin industri raksasa setiap sepuluh kilometer untuk "meningkatkan sirkulasi atmosfer dan mengurangi potensi penumpukan alkalin tak terduga". Laporan itu kemudian diajukan dalam rangkap tiga, diklasifikasikan sebagai "Rahasia Tapi Tidak Terlalu Penting", dan segera hilang di suatu tempat antara bagian arsip dan mesin penghancur kertas DULG. Guntur sendiri dipindahtugaskan ke Divisi Pengawasan Pertumbuhan Jamur Tak Wajar di Sudut Kantor, sebuah posisi yang dianggap sebagai langkah maju dalam karirnya.
+
+Dan topi bulan sabit Profesor Algedi? Ah, ya, topi itu. Beberapa minggu setelah gerhana, saat Profesor Algedi sedang mencoba memperbaiki salah satu antena di mobil Guntur yang secara misterius jatuh di halamannya, dia menemukan sesuatu yang menarik di dalam lapisan aluminium foil topi kesayangannya. Sebuah chip kecil berkarat dengan tulisan samar "Propiedad de Radio Fiesta Caliente, Malaga". Ternyata, topi itu bukan hanya konduktor resonansi lunar imajiner, tapi juga penerima sinyal radio jarak jauh yang sangat efisien namun rusak. Kemungkinan besar, selama gerhana, kombinasi atmosfer yang aneh dan posisi Bulan telah memungkinkan topi itu menangkap sinyal liar dari stasiun radio Spanyol, yang entah bagaimana berinterferensi dengan Detektor Bikarbonat Guntur yang sudah sangat sensitif dan mungkin menyebabkan beberapa halusinasi visual ringan pada Algedi yang terlalu banyak minum kopi. Atau mungkin tidak.
+
+Narator ini? Yah, narator hanya bisa berspekulasi. Mungkin itu semua hanya kebetulan yang sangat, sangat aneh. Mungkin memang ada sesuatu yang gaib tentang baking soda dan gerhana bulan. Mungkin Bulan memang terbuat dari keju, dan kita semua beruntung ia tidak mulai meleleh malam itu. Yang jelas, hidup di lingkungan ini tidak pernah membosankan. Dan narator memastikan untuk menyimpan sekotak baking soda ekstra di dapur. Hanya untuk berjaga-jaga. Siapa tahu kapan energi negatif (atau Bulan yang ngambek) perlu dinetralkan.
+
+---
+**Illustration:** "An absurd night scene: A giant, neon green, slightly fizzing moon hangs in the sky during a lunar eclipse. Below, on a suburban street, a middle-aged man in a tinfoil crescent moon hat (Professor Algedi) stares wide-eyed through a rusty telescope. Across the street, an elderly woman (Bibi Ruminah) cheerfully throws baking soda out of her window towards the moon. In the middle of the street, a flustered man in a rumpled suit (Guntur Halilintar) frantically sprays vinegar towards the sky from a modified fire extinguisher, his 'Bicarbonate Detector' (a beige box with a wildly spinning needle) screeching beside him. The style should be whimsical, slightly chaotic, and reminiscent of vintage sci-fi comedy book covers."

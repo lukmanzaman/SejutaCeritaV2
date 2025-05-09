@@ -1,0 +1,98 @@
+# Konstelasi Uap Air Malam Hari
+
+## Balada Proyektor Bekas dan Ambisi Langit
+
+Purnomo Jatmiko, seorang pria yang kesehariannya dihantui oleh kombinasi unik antara ketidakpuasan kerja paruh waktu sebagai pencatat meteran air dan ambisi astronomis yang membumbung setinggi stratosfer (atau setidaknya setinggi atap kos-kosan tiga lantai tempat ia menyewa kamar paling pojok yang lembap), sedang berada di puncak dunianya. Puncak dunianya, secara harfiah, adalah atap datar berkerikil tajam di atas Kos Griya Melati Asri (nama yang ironis mengingat kondisi bangunannya yang lebih mirip gudang arsip yang menyerah pada nasib), tempat ia biasa menggelar ritual malamnya.
+
+Malam ini adalah malam besar. Setelah berminggu-minggu mengutak-atik, menyolder dengan timah berkualitas meragukan yang dibelinya kiloan, dan sesekali tersengat listrik tegangan rendah yang hanya cukup untuk membuatnya mengumpat tanpa benar-benar merusak sistem sarafnya, Proyektor Langit Malam Magnifico Mark IV-nya (nama yang ia berikan pada rongsokan laser diskotik era 80-an yang ia selamatkan dari tumpukan barang bekas elektronik) akhirnya siap untuk melukis mahakaryanya di kanvas malam Jakarta yang sering kali tertutup polusi itu. Mahakaryanya malam ini: Rasi Bintang Teko Miring Mengeluarkan Teh Melati. Sebuah konstelasi yang, menurut catatan Purnomo yang ditulis di belakang tagihan listrik bulan lalu, "merepresentasikan keramahan urban yang tersembunyi di balik fasad ketidakpedulian metropolitan, sekaligus sebagai pengingat subtil untuk selalu menawarkan minum kepada tamu, bahkan jika tamu itu hanya kucing liar yang lewat." Filosofis, bukan?
+
+Proyektor itu sendiri adalah sebuah keajaiban rekayasa terbalik yang serampangan. Bodinya terbuat dari kaleng biskuit Kong Guan ukuran jumbo yang sudah penyok di sana-sini, lensanya diambil dari kaca pembesar warisan kakeknya yang dulu digunakan untuk membaca tulisan kecil di botol obat batuk, dan sumber lasernya… yah, Purnomo tidak terlalu yakin asalnya, tapi ia menemukannya tergeletak di dekat tempat sampah sebuah klinik perawatan kulit dan memutuskan itu adalah takdir. Semuanya ditenagai oleh adaptor universal yang berdengung seperti sekumpulan lebah marah yang terjebak dalam stoples selai, dihubungkan ke stopkontak di kamarnya melalui kabel ekstensi berwarna oranye neon sepanjang dua puluh meter yang kondisinya, bisa dibilang, mengkhawatirkan. Kabel itu memiliki reputasi tersendiri di kalangan penghuni kos lantai tiga karena sering memicu percikan api biru kecil jika tersenggol dengan sudut yang salah, sebuah fenomena yang oleh Purnomo dianggap sebagai "karakter" dan oleh penghuni lain dianggap sebagai "alasan utama mereka membayar premi asuransi kebakaran."
+
+Purnomo menyeka keringat di dahinya dengan punggung tangan. Anehnya, meskipun malam cukup sejuk berkat angin semilir pembawa aroma knalpot dan nasi goreng tek-tek dari jalanan di bawah, Purnomo selalu berkeringat deras saat momen-momen krusial seperti ini. Mungkin itu campuran antara antisipasi, kegugupan, dan efek samping dari kopi instan super pekat yang diminumnya tiga gelas tadi sore untuk menjaga fokus. Atau mungkin, seperti yang pernah disindir oleh narator cerita ini (yang kebetulan menghuni kamar persis di bawah Purnomo dan sering mendengar suara aneh dari atas), Purnomo memang memiliki kelenjar keringat yang terlalu bersemangat.
+
+"Baiklah, Magnifico," bisik Purnomo pada proyektornya, menepuk lembut kaleng biskuit itu. "Saatnya menunjukkan pada dunia… atau setidaknya pada beberapa burung malam dan mungkin Pak Satpam kompleks sebelah yang sering ketiduran… keindahan sejati dari Teko Miring."
+
+Ia menekan tombol 'ON' yang terbuat dari tutup botol limun lawas. Proyektor berdengung lebih keras, lampu indikator (LED merah cabutan dari mainan mobil-mobilan rusak) berkedip-kedip, dan seberkas cahaya hijau pucat mulai memancar dari lensa kaca pembesar. Purnomo mengarahkan proyektor ke sepetak langit yang tampak paling gelap dan bebas awan, tepat di antara antena TV tetangga yang bengkok dan cerobong asap dapur rumah makan Padang di ujung gang.
+
+Sempurna. Cahaya hijau itu mulai membentuk garis-garis samar. Gagang teko mulai terlihat… moncongnya… ah, ini akan menjadi karya terbaiknya sejauh ini! Jauh lebih artistik daripada Rasi Bintang Sandal Jepit Putus yang ia coba proyeksikan minggu lalu (yang berakhir dengan cahaya lasernya secara tidak sengaja menyorot jendela apartemen seorang pensiunan jenderal yang sangat tidak suka diganggu tidurnya).
+
+## Awan Misterius Bernama Bambang
+
+Namun, kebahagiaan Purnomo berumur pendek, seperti masa pakai baterai ponsel murah setelah setahun pemakaian. Tepat ketika bentuk Teko Miring itu mulai jelas, sesuatu yang aneh terjadi. Sepetak langit yang tadinya bersih itu mulai… berkabut? Bukan kabut biasa yang turun perlahan dari atas, melainkan gumpalan uap putih tebal yang membubung dari arah samping, tepatnya dari balkon kamar sebelah kamarnya. Gumpalan itu dengan cepat menyebar, mengaburkan proyeksi Teko Miring Purnomo menjadi noda hijau buram yang lebih mirip tumpahan cat daripada konstelasi surgawi.
+
+"Apa-apaan ini?!" seru Purnomo, lebih pada dirinya sendiri dan proyektornya daripada kepada entitas lain. Ia menoleh dengan kesal ke arah sumber uap tersebut.
+
+Di balkon sebelah, diterangi oleh lampu neon 40 watt yang berdengung tak kalah nyaring dari adaptor Purnomo, berdiri sesosok pria bertubuh kekar yang hanya mengenakan celana pendek olahraga super ketat berwarna kuning stabilo dan kaus singlet putih yang kini basah kuyup dan menempel di otot-ototnya yang tampak seperti koleksi roti sobek yang terlalu lama dipanggang. Pria itu adalah Bambang Keringatno, tetangga sebelah Purnomo, seorang fanatik kebugaran yang tingkat dedikasinya pada pembentukan otot dan produksi keringat berada di level yang mengkhawatirkan sekaligus mengagumkan.
+
+Bambang sedang melakukan sesuatu yang ia sebut "Latihan Kardio Pelebur Lemak Tingkat Dewa Naga": lompat tali menggunakan rantai besi bekas yang biasa dipakai untuk mengikat sepeda motor, sambil sesekali berhenti untuk melakukan *burpee* dengan tambahan beban berupa dua galon air mineral penuh di masing-masing tangan. Setiap lompatan, setiap gerakan, tampaknya memeras keluar cairan dari tubuhnya dalam jumlah yang menentang hukum fisika dan biologi. Uap mengepul dari kulitnya yang memerah, membentuk awan kumulonimbus mini pribadi di sekitar balkonnya, yang kini, sialnya, melayang tepat ke jalur proyeksi Purnomo.
+
+"Bambang!" teriak Purnomo, suaranya tegang karena frustrasi. "Bisakah kau berhenti sebentar?! Kau mengaburkan rasi bintangku!"
+
+Bambang, yang sedang berada di tengah repetisi *burpee* ke-73, berhenti sejenak, napasnya terengah-engah seperti lokomotif uap tua yang mendaki tanjakan curam. Ia menoleh ke arah Purnomo, alisnya berkerut, mencoba memproses kata-kata itu di antara kabut endorfin dan dehidrasi ringan.
+
+"Hah? Rasi apa, Pur?" tanya Bambang, suaranya serak. Ia menyeka keringat dari dahinya dengan lengannya yang sebesar paha Purnomo, yang justru tampak menambah volume uap di sekitarnya. "Oh, yang lampu ijo-ijo itu? Kirain ada pasar malem dadakan."
+
+"Itu bukan lampu ijo-ijo biasa, Bambang! Itu seni! Itu astronomi terapan! Itu Rasi Bintang Teko Miring Mengeluarkan Teh Melati!" jelas Purnomo dengan nada putus asa. "Dan awan keringatmu itu merusaknya!"
+
+Bambang tampak bingung sejenak, lalu mengangkat bahu. "Wah, sori, Pur. Lagi ngejar target nih. Rekor pribadi produksi uap per jam. Kemarin cuma 1,2 liter per jam, hari ini harus tembus 1,5 liter. Kata *coach online* gue, hidrasi dan evaporasi itu kunci metabolisme juara." Ia lalu kembali melanjutkan lompat talinya dengan rantai besi, menciptakan suara dentang-dentang ritmis yang beradu dengan dengungan proyektor Purnomo dan suara jangkrik di kejauhan. Awan uap semakin tebal.
+
+Purnomo menggeram tertahan. Berdebat dengan Bambang soal prioritas antara seni langit malam dan rekor produksi keringat pribadi sama gunanya dengan mencoba mengajari ikan mas cara memanjat pohon kelapa. Sia-sia.
+
+## Eskalasi Aroma Menthol dan Percikan Oranye
+
+Hari-hari berikutnya menjadi medan pertempuran pasif-agresif antara ambisi astronomis Purnomo dan fanatisme kebugaran Bambang. Purnomo mencoba berbagai taktik. Ia mencoba menyalakan proyektornya lebih awal, sebelum Bambang memulai sesi latihannya. Hasilnya: Bambang, terinspirasi oleh "semangat pagi" Purnomo, malah memulai latihannya lebih pagi juga, lengkap dengan teriakan motivasi pada pukul 5 subuh yang membangunkan seluruh penghuni kos (kecuali Ibu Kos, yang tampaknya memiliki kemampuan tidur melewati gempa bumi skala kecil).
+
+Ia mencoba memindahkan lokasi proyeksinya ke sisi lain atap. Hasilnya: cahaya lasernya malah menyorot langsung ke jendela kamar Ibu Sutinah, pemilik kos, yang sedang menonton sinetron favoritnya. Ibu Sutinah, yang biasanya lesu, mendadak memiliki energi seorang ninja saat ia muncul di atap lima menit kemudian dengan penggaruk punggung bambu teracung, mengancam akan menggunakan proyektor Purnomo sebagai ganjalan pintu kamar mandi jika itu terjadi lagi.
+
+Purnomo bahkan mencoba strategi diplomasi terakhir: bernegosiasi langsung dengan Bambang. Ia mengetuk pintu kamar Bambang (setelah memastikan tidak ada suara dentuman atau desisan uap dari dalam). Pintu terbuka, memperlihatkan Bambang yang sedang mengolesi tubuhnya dengan balsam otot beraroma menthol yang sangat kuat, membuat mata Purnomo berair.
+
+"Ada apa, Pur?" tanya Bambang sambil terus menggosok dadanya yang bidang. Aroma menthol menyeruak begitu pekat hingga Purnomo merasa hidungnya akan membeku dari dalam.
+
+"Bambang, soal proyeksi langit malamku…" Purnomo memulai, mencoba bernapas melalui mulut. "Bisakah kita mencari semacam kompromi? Mungkin kau bisa latihan di waktu yang berbeda? Atau mungkin… sedikit mengurangi intensitasnya?"
+
+Bambang berhenti menggosok. "Mengurangi intensitas? Pur, Pur… *no pain, no gain! No sweat, no glory!* Ini bukan sekadar latihan, ini gaya hidup! Ini dedikasi! Ini tentang mendorong batas kemampuan manusia!" Ia menepuk bisepnya yang berkilauan karena balsam. "Tapi," lanjutnya dengan nada sedikit lebih ramah, "gue ada ide. Gimana kalo lo ikutan latihan bareng gue? Gue jamin, setelah seminggu angkat galon sama lompat tali rantai, lo nggak bakal peduli lagi sama teko-teko di langit. Lo bakal lebih peduli sama definisi otot trisep lo!"
+
+Purnomo menelan ludah. Membayangkan dirinya melakukan *burpee* dengan galon air sudah cukup membuatnya berkeringat dingin, tanpa perlu bantuan kopi instan. "Eh, terima kasih tawarannya, Bambang. Tapi sepertinya… minat kita berbeda," tolak Purnomo halus. Negosiasi gagal total.
+
+Frustrasi Purnomo memuncak. Ia mulai mencurigai adanya sabotase. Mungkinkah Ibu Kos diam-diam menyemprotkan air ke arah balkon Bambang untuk menciptakan uap palsu? Atau tikus-tikus di plafon berkonspirasi menggigit kabel proyektornya? Narator cerita ini, dari kamarnya di bawah, bisa mendengar Purnomo mondar-mandir di atap sambil bergumam tentang "konspirasi uap" dan "aliansi tikus-kebugaran." Tentu saja, narator tahu persis apa yang terjadi (atau setidaknya, *mengira* tahu), tapi mengamati Purnomo yang perlahan tergelincir ke dalam paranoia ringan jauh lebih menghibur.
+
+Di tengah keputusasaannya, Purnomo mulai memperhatikan kabel ekstensi oranye neonnya. Kabel itu tampak semakin kusam, dan beberapa kali ia melihat percikan biru kecil muncul di dekat sambungan plester hitam yang ia gunakan untuk menambal bagian yang terkelupas. Sebuah ide gila – atau mungkin putus asa – mulai terbentuk di benaknya. Bagaimana jika ia bisa *memaksa* proyektornya bekerja lebih keras? Memberinya daya lebih besar untuk menembus kabut keringat Bambang? Tentu, ada risiko sekring kos akan kembali jeglek (seperti yang sudah terjadi tiga kali minggu ini, membuat penghuni lantai dua yang sedang menonton final kompetisi menyanyi dangdut berteriak marah), tapi demi Rasi Bintang Teko Miring… semua risiko layak diambil.
+
+## Klimaks Beruap dan Proyeksi Tak Terduga
+
+Malam penentuan tiba. Purnomo membawa proyektornya ke atap dengan tekad membara. Ia telah melakukan beberapa "penyesuaian" pada adaptor universalnya menggunakan beberapa jepit buaya dan kawat tembaga yang ia temukan di laci meja rias bekas yang ia gunakan sebagai meja kerja. Ia juga memastikan kabel ekstensi oranye neonnya terpasang dengan kokoh (atau setidaknya, tidak goyang terlalu parah).
+
+Di balkon sebelah, Bambang sedang bersiap untuk puncak latihannya: upaya memecahkan rekor pribadi "Lompat Tali Rantai Jangkar Non-Stop Selama Satu Jam Penuh Sambil Mendengarkan Musik Disko Eurobeat Remix." Ia sudah melakukan pemanasan intensif, dan uap sudah mulai mengepul dari tubuhnya seperti dari mesin setrika yang terlalu panas.
+
+"Inilah saatnya, Magnifico!" seru Purnomo, lebih untuk meyakinkan dirinya sendiri. Ia mengarahkan proyektor ke langit, tepat ke arah awan uap Bambang yang mulai terbentuk. Dengan tangan sedikit gemetar (karena gugup atau karena sisa sengatan listrik dari percobaan sebelumnya, sulit dibedakan), ia menekan tombol tutup botol limun 'ON'.
+
+Proyektor berdengung lebih keras dari biasanya, lampu LED merah berkedip panik. Kabel ekstensi oranye neon bergetar sedikit dan mengeluarkan bau ozon yang samar. Seberkas cahaya hijau yang jauh lebih terang dari sebelumnya melesat ke langit, menabrak awan uap Bambang yang semakin tebal.
+
+Di saat yang bersamaan, di bawah, sekring utama kos-kosan mengeluarkan suara *zzzzttt… KLAK!* yang keras, diikuti oleh kegelapan total di seluruh gedung dan seruan protes dari berbagai kamar.
+
+Namun, di atap, sesuatu yang ajaib – atau setidaknya sangat aneh – terjadi. Sesaat sebelum listrik padam total, proyektor Purnomo, dalam lonjakan daya terakhirnya yang tidak stabil, tidak memproyeksikan Rasi Bintang Teko Miring. Sebaliknya, interaksi antara laser hijau yang kelebihan daya, partikel uap air super jenuh dari keringat Bambang yang mengandung jejak samar balsam menthol, dan mungkin sedikit debu kosmik (atau lebih mungkin, serpihan genteng tetangga), menciptakan pola visual yang sama sekali berbeda.
+
+Di atas awan uap yang kini berpendar hijau terang, muncul gambar… sesosok kucing antropomorfik yang mengenakan topi fedora, sedang mengangkat jempol, dengan tulisan melengkung di bawahnya yang tampak seperti… "Coblos Nomor 5"? Atau mungkin "Cuci Gudang Elektronik"? Sulit dibaca dengan jelas. Pola itu berkedip beberapa kali, berubah bentuk menjadi sesuatu yang mirip logo merek sabun colek terkenal, lalu lenyap seketika saat listrik benar-benar mati, meninggalkan Purnomo dan Bambang dalam kegelapan total, hanya diterangi cahaya bulan sabit dan lampu jalanan yang jauh.
+
+Keheningan menyelimuti atap selama beberapa detik, hanya dipecah oleh suara napas terengah-engah Bambang dan dengungan samar dari proyektor Purnomo yang kini padam.
+
+"Pur," suara Bambang memecah keheningan, terdengar bingung. "Itu tadi… bagian dari rasi bintang teko lo?"
+
+Purnomo tidak menjawab. Ia terlalu sibuk mencoba memahami apa yang baru saja terjadi. Rasi Bintang Teko Miringnya gagal total. Listrik seluruh kos padam karenanya. Proyektornya mungkin sudah rusak permanen. Tapi… gambar apa tadi itu? Kucing berfedora? Sabun colek? Rasanya jauh lebih… aneh dari yang ia bayangkan. Ia mulai berkeringat lagi, kali ini bukan karena antisipasi, tapi karena campuran antara kebingungan, kegagalan, dan sedikit rasa takut akan kemarahan Ibu Kos soal sekring.
+
+Narator cerita ini, yang kini duduk dalam kegelapan di kamarnya sambil menyalakan lilin aroma terapi lavender (persiapan standar untuk insiden sekring jeglek Purnomo), tersenyum simpul. Mungkin Purnomo tidak tahu, tapi narator lah yang beberapa hari lalu, saat Purnomo sedang keluar membeli mi instan, iseng mengganti *slide* pola laser di dalam proyektor Magnifico Mark IV dengan *slide* acak yang ia temukan di tumpukan barang bekas miliknya sendiri. Ia hanya ingin melihat apa yang akan terjadi. Ternyata hasilnya jauh lebih spektakuler dari yang diharapkan. Tentu saja, Purnomo tidak akan pernah tahu kebenarannya. Biarlah ia terus bertanya-tanya tentang kucing berfedora misterius di langit.
+
+## Ketenaran yang Lembap dan Pertanyaan Baru
+
+Keesokan harinya, Kos Griya Melati Asri menjadi pusat perhatian lokal yang tak terduga. Bukan karena padamnya listrik semalam (itu sudah biasa), tapi karena "Fenomena Cahaya Aneh di Langit Kemayoran" yang dilaporkan oleh beberapa saksi mata (kebanyakan orang yang kebetulan sedang melihat ke arah yang benar pada saat yang tepat, atau blogger gosip tetangga yang selalu mencari konten). Deskripsi saksi mata bervariasi liar, mulai dari "penampakan UFO berbentuk kucing" hingga "iklan surgawi untuk produk pembersih."
+
+Purnomo dan Bambang, sebagai penghuni yang paling dekat dengan "lokasi kejadian" (secara harfiah, sumbernya), mendadak diwawancarai oleh wartawan dari sebuah tabloid lokal yang lebih sering meliput berita perselingkuhan artis daripada fenomena atmosfer. Purnomo, masih bingung dan sedikit trauma oleh bau ozon dari kabelnya yang hangus, hanya bisa bergumam tentang "proyeksi artistik" dan "interferensi uap air." Bambang, di sisi lain, dengan bangga menjelaskan tentang program latihannya dan pentingnya hidrasi, sambil menunjukkan otot bisepnya kepada kamera, yakin bahwa ketenaran ini adalah pengakuan atas dedikasi kebugarannya.
+
+Ibu Sutinah, melihat peluang, segera menaikkan uang sewa dengan alasan "peningkatan nilai properti akibat fenomena alam langka." Proyektor Magnifico Mark IV Purnomo resmi pensiun, bagian dalamnya meleleh menjadi gumpalan plastik dan logam yang menyedihkan. Rasi Bintang Teko Miring tidak pernah terwujud.
+
+Namun, ironisnya, Purnomo Jatmiko, sang astronom amatir gagal, kini dikenal sebagai "Pria Cahaya Kucing" oleh beberapa orang di lingkungannya. Sebuah ketenaran yang tidak ia inginkan dan tidak ia pahami sepenuhnya. Ia mendapati dirinya lebih sering berkeringat sekarang, bukan karena gugup memproyeksikan rasi bintang, tapi karena memikirkan tatapan aneh orang-orang dan pertanyaan wartawan tabloid tentang apakah kucing berfedora itu akan kembali.
+
+Kadang-kadang, di malam hari, Purnomo naik ke atap lagi, bukan dengan proyektor, tapi hanya dengan secangkir kopi instan dingin. Ia menatap langit malam yang kini tampak begitu… biasa. Tidak ada Teko Miring, tidak ada Kucing Berfedora. Hanya bintang-bintang asli yang jauh dan polusi cahaya Jakarta. Ia melirik ke balkon sebelah, di mana Bambang Keringatno masih setia melakukan latihannya, menghasilkan awan uap yang kini tampak seperti hantu dari ambisinya yang gagal. Sebuah pertanyaan baru mulai menghantuinya: apakah lebih baik menjadi seniman langit malam yang tidak dikenal, atau menjadi terkenal karena sesuatu yang bahkan tidak ia mengerti, berkat keringat tetangganya dan (tanpa ia ketahui) keisengan narator ceritanya? Pertanyaan itu membuatnya berkeringat lagi. Mungkin ia memang punya kelenjar keringat yang terlalu bersemangat.
+
+---
+**Illustration:** "An absurd night scene on a dingy rooftop. On one side, a skinny, nervous man (Purnomo) looks horrified at his sparking, smoking DIY projector made from a biscuit tin and magnifying glass. Next to him, on an adjacent balcony, a ridiculously muscular man (Bambang) wearing bright yellow shorts is vigorously jump-roping with a heavy iron chain, surrounded by a massive, thick cloud of steam rising from his sweaty body. Projected onto this steam cloud is a bizarre, glowing green image of a cartoon cat wearing a fedora hat and giving a thumbs-up, looking like a strange, low-budget advertisement. The overall mood is chaotic, humorous, and slightly surreal, set against a polluted city night sky. Style: Cartoonish, slightly exaggerated."

@@ -1,0 +1,90 @@
+# Operasi Senyap di Pasar Kembang Goyang
+
+## Pagi yang Menjanjikan (atau Tidak)
+
+Pasar Kembang Goyang terbangun bukan dengan kokok ayam jantan yang gagah berani, melainkan dengan suara kolektif dengkuran para pedagang sayur yang baru saja membongkar muatan truk mereka, diselingi oleh batuk kering Pak Tua penjual jamu gendong yang ramuannya konon bisa menyembuhkan patah hati tapi tidak untuk sakit perut biasa. Udara pagi itu kental dengan aroma kompleks yang hanya bisa ditemukan di pasar tradisional otentik: perpaduan antara cabai segar yang baru digiling, amis ikan pindang yang bersaing dengan parfum murahan ibu-ibu sosialita pasar, dan jejak samar terasi bakar dari warung nasi uduk di ujung gang.
+
+Di tengah simfoni aroma dan suara yang agak sumbang itu, Parto Gendut, seorang pria berperut tambun dengan kecintaan yang nyaris fanatik pada terong ungu, sedang melakukan ritual paginya. Lapaknya, yang secara resmi terdaftar sebagai "Los Terong Ungu Barokah Jaya", adalah altar pribadinya. Setiap buah terong diperlakukan dengan kelembutan seorang ibu pada bayinya yang baru lahir. Pagi ini, ia sedang menggosok sebuah terong ungu montok dengan lap khusus berwarna kuning keemasan. Lap itu, menurut legenda pasar yang beredar dari mulut ke mulut (dan seringkali dibumbui cerita bohong), terbuat dari serat nanas emas langka yang hanya tumbuh di lereng gunung berapi aktif saat bulan purnama biru. Kebenarannya? Parto membelinya di toko kain kiloan diskon minggu lalu, tapi ia merasa cerita serat nanas emas itu menambah nilai jual terongnya.
+
+"Mengkilap sempurna," gumam Parto pada dirinya sendiri, atau mungkin pada terong itu. Sulit dibedakan. "Kau akan menjadi bintang di tumisan seseorang hari ini, Cantik."
+
+Tak jauh dari sana, di antara tumpukan bawang merah dan bawang putih yang tingginya menyaingi piramida mini, terlihat sosok Bu Susi Klepto. Nama "Klepto" sebenarnya bukan nama lahirnya, melainkan julukan yang melekat lebih erat daripada lem super karena kebiasaannya yang, katakanlah, *ekspansif* terhadap kepemilikan barang orang lain. Hari ini, Bu Susi mengenakan daster batik motif parang rusak yang warnanya sudah pudar menjadi cokelat ambigu, dan membawa tas jinjing berukuran gigantik yang tampak mampu menelan seekor kambing kecil utuh. Matanya yang kecil dan tajam bergerak lincah, memindai setiap sudut pasar seolah mencari harta karun terpendam, atau setidaknya, sebuah sendok sayur mengkilap yang bisa "dipinjam" tanpa batas waktu pengembalian.
+
+Sementara itu, di pos jaga reyot dekat pintu masuk utama, Pak Jatmiko Sang Pengawas sedang melakukan pemanasan vokal, bukan untuk menyanyi, tapi untuk meniup peluitnya. Pak Jatmiko adalah personifikasi birokrasi kecil-kecilan yang berlebihan. Seragam safarinya, yang mungkin terakhir pas di badannya lima belas tahun dan dua puluh kilogram yang lalu, tampak berjuang keras menahan kebebasan perutnya. Di kepalanya bertengger sebuah topi pith helmet berwarna khaki, seolah ia bersiap untuk ekspedisi ke pedalaman Amazon, bukan sekadar mengawasi transaksi tawar-menawar harga kangkung. Peluit perak mengkilap tergantung di lehernya, siap ditiup kapan saja untuk menegakkan ketertiban—atau setidaknya, untuk membuat keributan tambahan.
+
+"Priiit... Pruuut... Priiiit-priit-prut!" Pak Jatmiko mencoba variasi nada. "Nada Peringatan Dini Skala Richter 3," gumamnya puas, mencatat kombinasi tiupan itu di buku catatannya yang berjudul "Manual Prosedur Operasional Standar Pasar Kembang Goyang dalam Menghadapi Segala Kemungkinan, Termasuk Invasi Belalang Raksasa dan Diskon Dadakan". Buku itu tebalnya menyaingi kamus, dan isinya, menurut satu-satunya orang yang pernah mencoba membacanya (seorang mahasiswa antropologi yang kemudian memutuskan pindah jurusan ke studi tentang pola tidur bekicot), sebagian besar terdiri dari diagram alur yang membingungkan dan aturan tentang ukuran maksimal jengkol yang boleh dijual per ikat.
+
+Hari tampak berjalan normal, dalam artian kekacauan yang terstruktur khas Pasar Kembang Goyang. Hingga, tentu saja, ia tidak normal lagi.
+
+## Kedatangan Tamu Tak Diundang (Dengan Taring)
+
+Kejadiannya berlangsung begitu cepat namun terasa lambat secara surealis, seperti adegan dalam film bisu yang musik latarnya diganti dengan rekaman orang mengunyah kerupuk. Sesosok makhluk berbulu hitam kasar, dengan moncong panjang dan sepasang taring yang tampak kurang terawat namun tetap mengintimidasi, berjalan santai memasuki gerbang utama pasar. Bukan anjing liar. Bukan pula kucing obesitas. Itu adalah seekor babi hutan dewasa.
+
+Namun, ini bukan sembarang babi hutan liar yang tersesat. Babi hutan ini, yang kelak akan dikenal dalam bisik-bisik pedagang sebagai Bambang (meskipun tidak ada yang tahu siapa yang pertama kali memberinya nama itu, mungkin narator ini saja yang iseng), berjalan dengan ketenangan seorang filsuf yang sedang merenungkan makna hidup, atau setidaknya, mencari diskon terbaik untuk akar talas. Ia tidak mengendus-endus sampah atau mencoba menyeruduk gerobak sayur. Langkahnya mantap, matanya yang kecil dan cerdas (menurut standar babi hutan, tentu saja) menatap lurus ke depan, seolah punya tujuan yang jelas.
+
+Yang lebih aneh lagi, di antara taringnya yang kekuningan, terjepit sebuah benda silindris berwarna merah muda pucat dengan aroma samar... vanila? Ya, tidak salah lagi. Seekor babi hutan berjalan santai di pasar tradisional membawa sesuatu yang tampak seperti sosis rasa vanila. Alam semesta, tampaknya, sedang dalam mood humor yang sangat kering hari ini.
+
+Keheningan singkat yang canggung menyelimuti pasar, seolah semua orang serempak menahan napas. Lalu, seperti bendungan yang jebol, kekacauan pun meledak. Tapi bukan kekacauan panik yang biasa Anda harapkan. Ini Pasar Kembang Goyang, tempat logika seringkali mengambil cuti panjang.
+
+"Wah, babi hutan! Selfie dulu, yuk!" teriak seorang remaja tanggung yang seketika mengeluarkan ponsel pintarnya, mengabaikan fakta bahwa hewan itu bisa saja mengubahnya menjadi abon dalam sekejap.
+
+"Pak, Pak Babi! Mau diskon kangkung? Beli dua ikat gratis satu!" seru seorang penjual sayur, mencoba strategi pemasaran agresif yang mungkin tidak ada dalam buku teks mana pun.
+
+"Astaga! Lindungi terongku!" pekik Parto Gendut, seketika membentuk barikade darurat menggunakan terong-terong ungunya yang paling berharga. Ia bahkan sempat menempatkan terong dengan lap serat nanas emas palsu di posisi paling strategis, berharap kilauannya bisa mengusir si babi. Logika yang brilian, dalam pikirannya.
+
+Bu Susi Klepto, alih-alih panik, matanya justru berbinar. Bukan karena melihat potensi daging babi gratis, tapi karena sesuatu yang lain. Sesuatu yang berkilauan tergantung di leher Bambang si babi hutan. Sebuah kalung? Terbuat dari apa? Emas? Berlian? Atau mungkin hanya tutup botol limun? Apapun itu, insting "peminjam"-nya langsung aktif. Ia mulai bergerak perlahan, menyelinap di antara kerumunan yang anehnya lebih tertarik mengabadikan momen daripada menyelamatkan diri, mendekati target barunya.
+
+Sementara itu, Pak Jatmiko akhirnya tersadar dari keterkejutannya. Inilah momen yang telah ia persiapkan sepanjang karirnya sebagai pengawas pasar! Ia meraih buku manualnya yang tebal, membolak-baliknya dengan panik. "Bab 17... Pasal 4... Ayat B... Prosedur Penanganan Hewan Liar Non-Unggas Berukuran Sedang Hingga Besar..." gumamnya, jarinya gemetar menelusuri halaman. "Ah, ini dia! Langkah pertama: Tiup peluit dengan nada 'Peringatan Bahaya Tingkat Magenta'!"
+
+Pak Jatmiko mengambil napas dalam-dalam, membusungkan dadanya (yang membuat kancing seragamnya menjerit protes), dan meniup peluitnya sekuat tenaga. Bunyi yang keluar bukanlah nada peringatan yang tegas dan jelas, melainkan serangkaian bunyi melengking, sumbang, dan menyayat hati yang terdengar seperti kucing terjepit pintu dikombinasikan dengan klarinet rusak. Efeknya sungguh di luar dugaan. Bukannya membuat orang waspada, suara itu justru membuat beberapa ibu-ibu pedagang kue basah menangis tersedu-sedu, teringat pada mantan pacar mereka yang dulu sering memainkan lagu sedih dengan suling bambu. Kekacauan semakin menjadi-jadi, namun dalam nuansa melankolis yang absurd.
+
+Narator ini, yang seharusnya melaporkan kejadian secara objektif, harus mengakui bahwa ia sedikit terganggu oleh aroma vanila dari sosis yang dibawa Bambang. Mengingatkannya pada eksperimen kuliner masa kecil yang gagal total: membuat es krim rasa rendang. Mungkin Bambang punya selera kuliner yang lebih petualang daripada yang kita duga? Atau mungkin sosis itu... ah, sudahlah. Mari kembali ke cerita utama. Mungkin.
+
+## Misi Rahasia di Los Rempah
+
+Di tengah hiruk-pikuk yang semakin tidak karuan—orang-orang berebut sudut terbaik untuk foto, pedagang menawarkan diskon putus asa pada babi hutan, Parto membangun benteng terong yang semakin tinggi, Bu Susi mengendap-endap seperti ninja berdaster, dan Pak Jatmiko terus meniup simfoni kesedihan dari peluitnya—Bambang si babi hutan tetap tenang. Ia mengabaikan semua gangguan itu dengan sikap stoik yang mengagumkan. Jelas, ia punya misi.
+
+Ia terus berjalan, melewati los daging sapi yang ramai (mengabaikan tatapan heran para jagal), melintasi los ikan asin (sedikit mengernyitkan hidungnya pada aroma yang menusuk), dan akhirnya berbelok ke sebuah sudut pasar yang agak remang dan jarang dikunjungi: area rempah-rempah dan obat-obatan tradisional.
+
+Tujuannya jelas: lapak paling ujung, sebuah gubuk kecil yang terbuat dari bambu dan anyaman daun kelapa, milik Mbah Darmi. Mbah Darmi adalah sosok legendaris di Pasar Kembang Goyang. Usianya tidak ada yang tahu pasti, ada yang bilang 70, ada yang bersikeras 170. Ia jarang bicara, lebih sering berkomunikasi lewat tatapan mata atau gerakan tangan yang penuh teka-teki. Lapaknya dipenuhi toples-toples kaca berisi akar-akaran kering, daun-daun aneh, bubuk berwarna-warni, dan benda-benda lain yang tampak seperti properti film horor kelas B. Konon, Mbah Darmi bisa meracik ramuan untuk segala macam penyakit, mulai dari masuk angin hingga kesialan kronis dalam percintaan.
+
+Bambang berhenti tepat di depan lapak Mbah Darmi. Kerumunan penasaran ikut berhenti di belakangnya, menjaga jarak aman (atau setidaknya, jarak yang mereka anggap aman). Pak Jatmiko, kehabisan napas setelah konser peluitnya, tergopoh-gopoh menyusul, masih memegang manualnya. Bu Susi sudah berada dalam posisi strategis, bersembunyi di balik karung berisi kapulaga, siap beraksi. Parto Gendut hanya bisa mengintip dari balik benteng terongnya, berdoa agar babi itu tidak tiba-tiba ngidam lalapan terong ungu.
+
+Dengan gerakan yang hampir seremonial, Bambang membuka mulutnya dan dengan hati-hati meletakkan sosis rasa vanila di atas meja bambu di depan Mbah Darmi. Aroma vanila yang manis dan agak aneh itu kini bercampur dengan bau khas rempah-rempah Mbah Darmi, menciptakan kombinasi olfaktori yang membingungkan indra penciuman.
+
+Mbah Darmi, yang sejak tadi hanya duduk diam mengamati kedatangan Bambang dengan tatapan mata yang tak terbaca, akhirnya bergerak. Tangannya yang keriput terulur, mengambil sosis vanila itu. Ia tidak terlihat jijik atau heran. Ia mengendus sosis itu dengan saksama, seolah sedang menilai kualitas sebatang kayu gaharu langka. Setelah beberapa saat, ia mengangguk pelan.
+
+Tanpa mengucapkan sepatah kata pun, Mbah Darmi berbalik, meraih sesuatu dari dalam salah satu toples gelap di belakangnya. Ia kembali menghadap Bambang dan menyerahkan seikat daun berwarna hijau kusam yang mengeluarkan bau aneh, seperti campuran antara ban mobil terbakar dan kaus kaki basah yang terlupakan di dasar lemari.
+
+Bambang menerima daun itu dengan mulutnya, tampak puas. Ia mengangguk kecil pada Mbah Darmi, sebuah gestur yang entah bagaimana terasa penuh hormat.
+
+Saat itulah Bu Susi melihat kesempatannya. Ketika perhatian semua orang tertuju pada transaksi aneh antara babi hutan dan nenek misterius, ia bergerak cepat. Tangannya melesat keluar dari balik karung kapulaga, mencoba meraih kalung berkilauan di leher Bambang.
+
+"Awas copet!" Tiba-tiba Parto Gendut berteriak. Bukan karena melihat aksi Bu Susi, tapi karena salah satu terong ungu kesayangannya terguling dari barikadenya akibat getaran langkah Pak Jatmiko yang baru saja tiba di lokasi.
+
+Teriakan Parto memecah konsentrasi semua orang. Bu Susi kaget dan tangannya hanya berhasil menyenggol kalung itu. Bambang, sedikit terganggu, menoleh ke arah sumber suara. Pak Jatmiko, merasa momen heroiknya tiba, langsung meniup peluitnya lagi, kali ini dengan nada yang ia maksudkan sebagai "Situasi Terkendali", tapi terdengar lebih seperti bebek sekarat.
+
+Bambang si babi hutan, tampaknya telah menyelesaikan urusannya. Mengabaikan kekacauan terakhir itu, ia berbalik badan. Dengan daun berbau ban terbakar terjepit di mulutnya, ia berjalan kembali ke arah ia datang, melewati kerumunan yang kini terdiam bingung, melintasi benteng terong Parto (untungnya tidak menginjak satu pun), dan menghilang keluar dari gerbang pasar seolah tidak pernah terjadi apa-apa.
+
+## Aftermath dan Spekulasi Liar
+
+Keheningan kembali menyelimuti sudut rempah-rempah, hanya dipecahkan oleh isak tangis Bu Susi yang gagal total dalam misinya. Di tangannya tergenggam hasil "curiannya": sebuah benda logam kecil, kusam, dan sama sekali tidak berkilauan. Itu adalah pembuka botol selai murahan bergambar kartun monyet tersenyum, jenis yang sering dijadikan bonus pembelian selai nanas merek "Cap Jempol Kaki". Rupanya, kalung yang ia incar hanyalah tali rafia bekas yang mengikat pembuka botol itu di leher Bambang, mungkin sisa piknik seseorang di hutan yang sampahnya tidak sengaja terkait pada si babi. Sungguh antiklimaks yang menyedihkan bagi seorang pencuri oportunis.
+
+Pak Jatmiko, merasa telah berhasil "mengusir" ancaman babi hutan dengan tiupan peluitnya yang memilukan, segera mengeluarkan buku catatannya lagi. "Insiden Babi Hutan (Kode: BBH-001). Penyebab: Masuk tanpa izin. Tindakan: Implementasi Prosedur Peringatan Nada Magenta dan Nada Situasi Terkendali. Hasil: Ancaman berhasil dinetralisir tanpa korban jiwa (kecuali mungkin harga diri beberapa pedagang). Status: Ditutup." Ia menulis dengan bangga, menambahkan catatan kaki tentang perlunya pengadaan peluit baru dengan jangkauan nada yang lebih luas.
+
+Parto Gendut dengan cemas menghitung ulang terong-terongnya. Semuanya utuh, kecuali satu yang terguling tadi, kini sedikit lecet di ujungnya. "Hampir saja," gumamnya lega, mengelap keringat di dahinya dengan lap serat nanas emas palsu.
+
+Mbah Darmi hanya tersenyum tipis, sebuah senyuman yang penuh teka-teki dan mungkin sedikit geli. Ia mengambil sosis rasa vanila yang ditinggalkan Bambang, menyimpannya di bawah meja, di samping toples berisi mata ikan kering dan akar ginseng berbentuk aneh.
+
+Apa yang sebenarnya terjadi? Narator ini, sejujurnya, juga tidak sepenuhnya yakin. Interpretasi resmi Pak Jatmiko jelas terlalu menyederhanakan. Tapi, rumor segera menyebar di Pasar Kembang Goyang, lebih cepat dari diskon obral tahu busuk.
+
+Ada yang bilang, babi hutan itu adalah jelmaan roh leluhur penjaga pasar yang datang untuk memeriksa kualitas dagangan. Ada yang berspekulasi bahwa sosis vanila adalah jimat penangkal sial, dan daun bau ban adalah obat kuat super langka. Teori yang paling populer, yang entah bagaimana dimulai oleh penjual es dawet di dekat pintu belakang, adalah bahwa Bambang dan Mbah Darmi terlibat dalam jaringan perdagangan gelap jamur ajaib antar spesies. Sosis vanila adalah kata sandi, dan daun bau ban adalah peta menuju lokasi panen rahasia di hutan sebelah, yang hanya bisa ditemukan saat bulan purnama berwarna jingga dan hanya jika Anda berjalan mundur sambil menyanyikan lagu anak-anak tentang kodok.
+
+Apakah sosis vanila itu benar-benar hanya produk gagal dari pabrik sosis lokal "Sumber Berkah Abadi" yang sering membuang limbah produksinya ke sungai dekat hutan? Pabrik itu memang terkenal dengan eksperimen rasa yang aneh-aneh; minggu lalu mereka mencoba meluncurkan sosis rasa durian montong, yang hasilnya membuat seluruh departemen quality control mereka mengundurkan diri massal. Mungkin Bambang hanya menemukan sosis itu dan, karena penasaran, membawanya ke Mbah Darmi, satu-satunya makhluk di sekitar situ yang mungkin tahu benda aneh apa itu. Dan daun bau ban? Mungkin hanya obat sakit perut biasa untuk babi.
+
+Atau... mungkinkah sosis itu memang kode? Dan kalung pembuka botol selai itu sebenarnya kunci untuk membuka peti harta karun tersembunyi di bawah lapak Mbah Darmi, yang hanya bisa dilihat oleh mereka yang percaya pada kekuatan serat nanas emas? Siapa yang tahu? Narator ini mulai merasa pusing. Mungkin efek samping menghirup terlalu banyak aroma vanila dan ban terbakar secara bersamaan.
+
+Satu hal yang pasti: hari itu di Pasar Kembang Goyang menjadi sedikit lebih absurd dari biasanya. Dan Parto Gendut memutuskan untuk menambahkan varian baru pada dagangannya: Terong Ungu Anti-Babi Hutan, yang harganya sedikit lebih mahal karena sudah "diberkati" dengan ketakutan tingkat tinggi. Laku keras, tentu saja. Karena di Pasar Kembang Goyang, logika adalah komoditas yang paling langka.
+
+---
+**Illustration:** "A chaotic scene in a bustling Indonesian traditional market. In the center, a large wild boar (Bambang) calmly stands before an old, mysterious woman (Mbah Darmi) at her spice stall filled with strange jars. The boar has just placed a single, pale pink vanilla-flavored sausage on her table. The woman hands the boar a bundle of strange, dull green leaves that seem to emit a faint smoky smell. Around them, market vendors and shoppers react absurdly: one man (Parto Gendut) frantically builds a barricade of purple eggplants, another official-looking man in a tight safari suit (Pak Jatmiko) blows a whistle causing nearby vendors to cry melodramatically, a woman in a faded batik dress (Bu Susi Klepto) tries to snatch a cheap bottle opener hanging by a string from the boar's neck, and teenagers nearby try to take selfies with the boar amidst the chaos. The overall mood is surreal, humorous, and slightly confusing. Style: whimsical, detailed, slightly cartoonish."

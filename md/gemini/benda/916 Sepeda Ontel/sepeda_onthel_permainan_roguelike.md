@@ -1,0 +1,76 @@
+# Kayuhan Tak Terduga di Kelurahan Kembang Kertas
+
+Pak Slamet Raharjo, seorang pensiunan tukang pos yang reputasinya hanya kalah oleh kesabarannya dalam menunggu cat tembok kering, kini menikmati masa purnabaktinya dengan rutinitas yang menenangkan. Pagi hari diisi dengan menyeruput kopi tubruk sambil membaca koran lokal (yang seringkali berisi berita tentang kucing tetangga yang hilang atau resep sambal terong level multiverse), siang hari untuk tidur singkat yang strategis, dan sore hari untuk menyiram tanaman bonsai kesayangannya yang diberi nama Bambang. Namun, ketenangan ini akan segera mengalami turbulensi selevel mesin cuci yang diisi batu bata, semua gara-gara sebuah penemuan di gudang belakang rumahnya di Kelurahan Kembang Kertas yang terkenal agak miring fondasi realitasnya.
+
+Di sanalah ia berdiri, diselimuti debu dan nostalgia: Si Kliwon, sepeda onthel warisan kakek buyutnya. Sepeda itu hitam legam, dengan sadel kulit yang sudah retak-retak seperti peta gurun Sahara dan sebuah bel perak yang anehnya masih berkilau meski puluhan tahun terabaikan. Ada sesuatu yang ganjil pada kilauannya hari itu, seolah-olah logamnya menyimpan rahasia alam semesta atau setidaknya, kode cheat untuk permainan video yang belum diciptakan. Didorong oleh niat mulia (dan sedikit kebosanan), Pak Slamet memutuskan untuk menggunakan Si Kliwon hari itu. Cucunya di ujung kelurahan, si kecil Lintang, memesan kue lapis legendaris buatan Bu Sumi di pasar, dan ini adalah kesempatan sempurna untuk membangkitkan kembali kejayaan Si Kliwon. Sekotak kue lapis menjadi artefak suci dalam misi sederhana ini.
+
+Dengan sedikit minyak pelumas dan banyak doa, Si Kliwon siap beraksi. Pak Slamet mengayuh pedal pertama. Seketika itu juga, dunia di sekelilingnya berkedip sejenak, seperti layar televisi tua yang kehilangan sinyal. Di sudut pandangannya, muncul sebuah tampilan transparan yang aneh, mirip antarmuka permainan video arkade murahan dari tahun 80-an. Tertulis di sana: "Sistem Onthelis Roguelikus Kuno (SORK) Aktif!" Di bawahnya ada dua bar: "HP (Harga Pokok Perjuangan): 100/100" dan "Stamina (Semangat Tak Kunjung Padam): 50/50". Pak Slamet mengerjap. Mungkin kopi paginya terlalu kuat, atau mungkin efek samping membaca kolom astrologi di koran lokal. Ia mengangkat bahu, menganggapnya halusinasi ringan, dan terus mengayuh. Kesalahan besar.
+
+## Rintangan Tingkat Rukun Tetangga
+
+Baru beberapa meter meninggalkan pagar rumahnya, SORK langsung menunjukkan taringnya (atau mungkin jari-jarinya yang usil). Sekawanan ayam kampung, yang biasanya berkeliaran tanpa arah seperti filsuf kebingungan, tiba-tiba bergerak dalam formasi sinkron yang presisi, membentuk barikade hidup di tengah jalan gang sempit. Mereka tidak berkokok, hanya menatap Pak Slamet dengan intensitas yang biasanya hanya ditemukan pada petugas pajak atau elang yang mengincar dompet. HUD di mata Pak Slamet berkedip: "Rintangan Acak: Formasi Ayam Taktis! Gunakan Skill atau Cari Jalan Lain (Tidak Tersedia di Gang Ini)!"
+
+Pak Slamet, yang pengalaman tempurnya terbatas pada negosiasi harga cabai di pasar, sedikit panik. Ia melihat ikon kecil bergambar bel sepeda di HUD-nya, bertuliskan "Skill: Bunyi Bel Pemecah Konsentrasi (Biaya Stamina: 5)". Dengan gemetar, ia menekan tuas bel Si Kliwon. *Kring! Kring!* Suara nyaring yang biasanya hanya mengganggu tidur siang itu ternyata memiliki efek sonik tak terduga. Formasi ayam buyar seketika, berlarian ke segala arah sambil mengeluarkan suara "pok-pok-pok" yang terdengar seperti makian dalam bahasa unggas. Bar Stamina Pak Slamet berkurang menjadi 45/50. "Efektif juga," gumamnya, sedikit terkesan sekaligus ngeri.
+
+Saat ia melanjutkan perjalanan, sesuatu jatuh dari pohon mangga di tepi jalan dan mendarat dengan bunyi 'buk' lembut di keranjang Si Kliwon. Itu adalah sebuah mangga, sedikit memar tapi tampak menggiurkan. HUD berkedip lagi: "Loot Drop Acak: Mangga Harum Manis Penyembuh Luka Batin Ringan (+5 HP)". Pak Slamet mengambil mangga itu, dan bar HP-nya kembali menjadi 100/100. "Hmm, sistem ini ada untungnya juga," pikirnya, mulai menerima absurditas situasi ini.
+
+Namun, SORK belum selesai. Di depan, menganga sebuah lubang jalan yang bentuknya aneh. Bukan sekadar lubang biasa, tapi lekukannya membentuk profil samping yang sangat mirip dengan filsuf Yunani kuno, mungkin Plato atau Socrates, sedang berpikir keras. HUD memberikan peringatan: "Bahaya Filosofis: Lubang Jalan Perenungan! Risiko Terjebak dalam Kontemplasi Makna Kehidupan yang Berkepanjangan (-10 Stamina per detik jika Terperosok)." Pak Slamet menelan ludah. Ia tidak punya waktu untuk krisis seperempat baya kedua kalinya hari ini. Dengan hati-hati, ia memanuver Si Kliwon melewati tepi lubang, merasakan aura pemikiran mendalam yang samar-samar menguar darinya.
+
+## Warung Bu Wati dan Es Teh Keberanian
+
+Setelah melewati beberapa rintangan minor lainnya (termasuk menghindari layangan putus yang terbang agresif dan menjawab teka-teki dari seekor kucing belang tiga yang bisa berbicara—tapi hanya soal merk ikan asin favoritnya), Pak Slamet akhirnya mencapai Warung Bu Wati. Warung sederhana berdinding bambu itu, menurut HUD SORK, adalah "Zona Aman Sementara: Istirahat Diperbolehkan, Gossip Diperbanyak."
+
+Bu Wati, pemilik warung yang legendaris karena kemampuannya mengetahui gosip terbaru kelurahan lima menit sebelum kejadiannya terjadi, sedang dengan santai mengelap gelas dengan lap yang motif batiknya bisa membuat sejarawan seni menangis kebingungan. Ia menyapa Pak Slamet tanpa sedikit pun terkejut melihat tampilan HUD aneh yang hanya terlihat oleh Pak Slamet (atau mungkin Bu Wati sudah melihat hal yang lebih aneh lagi di Kelurahan Kembang Kertas, seperti rapat RT yang dipimpin oleh pot bunga).
+
+"Wah, Pak Slamet, tumben naik Si Kliwon lagi? Kena SORK ya?" tanya Bu Wati datar, sambil menuangkan teh.
+Pak Slamet terperangah. "Bu Wati tahu soal... SORK?"
+"Oh, itu? Sistem Onthelis Roguelikus Kuno? Biasa itu, Mas. Kadang aktif kalau bulan purnama atau kalau ada diskon sabun colek di minimarket seberang. Mau isi Stamina? Ada Es Teh Manis Penambah Keberanian Sementara, spesial hari ini. Atau mau coba item langka, Permen Jahe Cap Nogo Mlintir? Katanya bagus buat negosiasi sama yang... 'tak kasat mata'," ujar Bu Wati, mengedipkan sebelah mata.
+
+Pak Slamet merasa seperti memasuki toko item dalam permainan. Ia memesan Es Teh Manis (+15 Stamina, Efek Samping: Keinginan mendadak untuk ikut lomba panjat pinang) dan membeli sebungkus Permen Jahe Cap Nogo Mlintir, yang bungkusnya bergambar naga Jawa sedang melakukan gerakan yoga yang mustahil. "Buat jaga-jaga," gumamnya, teringat rute berikutnya melewati perempatan angker dekat kuburan lama. Bu Wati hanya tersenyum penuh arti. "Hati-hati di perempatan, Pak. Jurik Tukang Parkir lagi galak katanya. Kemarin dia minta bayaran pakai nostalgia masa kecil, susah nyarinya."
+
+## Perempatan Hantu Tukang Parkir dan Logika Kancing
+
+Dengan Stamina terisi sebagian dan kantong berisi permen jahe misterius, Pak Slamet melanjutkan perjalanannya. Aura Kelurahan Kembang Kertas terasa semakin aneh saat ia mendekati Perempatan Kematian (nama tidak resmi, tapi cukup akurat). Udara menjadi dingin, dan bau kapur barus samar-samar tercium. HUD berkedip merah: "PERINGATAN: Memasuki Zona Pengaruh Entitas Kelas Rendah tapi Menyebalkan!"
+
+Dan di sanalah dia, sosok transparan berdiri di tengah perempatan, mengenakan rompi oranye pudar yang tampak sama lelahnya dengan arwahnya. Itu adalah Jurik Tukang Parkir Abadi, legenda lokal yang konon dulunya adalah tukang parkir paling gigih se-antero kecamatan, yang bahkan setelah meninggal pun masih setia menjalankan tugasnya.
+"Teruuuus! Kiri dikit! Op! Stop!" suara seraknya menggema, meskipun tidak ada kendaraan lain selain Si Kliwon. Hantu itu melayang mendekati Pak Slamet, tangannya menengadah. "Bayar parkir, Pak."
+"Parkir apa? Saya kan lewat," protes Pak Slamet, jantungnya berdegup kencang.
+"Lewat sini wajib bayar retribusi spektral. Tarif standar," kata hantu itu datar. Matanya yang kosong menatap Pak Slamet. "Bayarnya bukan pakai uang. Saya maunya Kancing Baju yang Pernah Dijahit Ibu."
+
+Pak Slamet panik. Kancing macam apa itu? Ibunya sudah lama tiada, dan ia tidak mungkin menyimpan koleksi kancing jahitan beliau. Ia merogoh sakunya, mencari koin receh karena refleks, tapi kemudian teringat. Permen Jahe Cap Nogo Mlintir! Dengan tangan gemetar, ia mengeluarkan sebungkus permen itu.
+"Ini... ini bukan kancing, tapi ini hangat dan pedas. Mungkin bisa buat menghangatkan tenggorokan Bapak setelah berabad-abad teriak 'terus-mundur'?" tawar Pak Slamet dengan suara bergetar.
+
+Hantu itu terdiam sejenak, mengendus aroma jahe yang kuat. Anehnya, ekspresi wajahnya yang biasanya datar sedikit melunak. "Hmm, jahe ya? Boleh juga. Tenggorokan astral saya memang sering serak." Ia mengambil sebungkus permen itu dengan jari-jari tembus pandangnya. "Baiklah, Bapak boleh lewat. Tapi lain kali siapkan Kancing Nostalgia ya, lagi promo soalnya." Hantu itu melayang kembali ke posnya, mulai mengunyah permen jahe dengan khidmat. HUD Pak Slamet menunjukkan: "Rintangan Terlewati! Item Digunakan: Permen Jahe Cap Nogo Mlintir. Reputasi dengan Entitas Perempatan Naik +2."
+
+## Level Gang Senggol dan Debuff Gosip
+
+Merasa sedikit lega namun semakin bingung dengan logika dunia ini, Pak Slamet memasuki Gang Senggol, sebuah lorong sempit yang hanya muat satu sepeda dan itupun harus sambil menahan napas. Di sinilah SORK memutuskan untuk meluncurkan serangan psikologis. HUD menampilkan: "Debuff Aktif: Gosip Massal Kelurahan! (-1 Stamina per detik, Akurasi Menurun Akibat Overthinking)."
+
+Seketika, udara di gang itu dipenuhi bisikan-bisikan tak terlihat. Bukan suara hantu, melainkan gema gosip-gosip khas Kelurahan Kembang Kertas. *"Eh, lihat pecinya Pak Slamet, miring sedikit ya?" "Katanya kemarin beli kerupuk kebanyakan micin." "Apa benar Bambang si bonsai itu sebenarnya agen rahasia tanaman?"* Bisikan itu menusuk langsung ke dalam pikiran Pak Slamet, membuatnya merasa tidak nyaman dan ragu-ragu pada setiap kayuhan pedal. Bar Staminanya mulai terkuras.
+
+Ia teringat Es Teh Manis Penambah Keberanian Sementara yang dibelinya dari Bu Wati. Dengan cepat ia meminumnya. Efeknya instan. Rasa manis dingin menjalar, diikuti gelombang ketidakpedulian yang membahagiakan. HUD berubah: "Buff Aktif: Ketidakpedulian Heroik Tingkat RT! (Imun terhadap Gosip Level Rendah, Bonus Kecepatan Kayuhan +5%)". Bisikan-bisikan itu masih ada, tapi sekarang terdengar seperti dengungan nyamuk yang tidak relevan. Pak Slamet mengayuh lebih cepat, melewati gang sempit itu dengan senyum tipis di wajahnya, sama sekali tidak peduli jika pecinya memang miring atau jika bonsainya punya agenda tersembunyi.
+
+## Bos Rukun Warga dan Perdebatan Jadwal Sampah
+
+Akhirnya, Pak Slamet melihat rumah cucunya di ujung jalan. Hanya tinggal beberapa meter lagi. Namun, SORK menyimpan satu kejutan terakhir. Berdiri tegak di depan gerbang rumah cucunya adalah Pak Bronto Saurusman, Ketua Rukun Warga (RW) yang terkenal dengan perawakannya yang menjulang dan kecintaannya pada peraturan yang rumit. Sosoknya tampak begitu mengintimidasi di bawah sinar matahari sore, seperti bos terakhir dalam sebuah permainan yang level desainnya dibuat oleh birokrat yang terlalu banyak minum kopi.
+
+HUD berkedip dengan font yang lebih besar dan dramatis: "PERTEMPURAN BOS MINI: Negosiasi Jadwal Pembuangan Sampah Absurd!"
+Pak Bronto memasang tampang serius. "Pak Slamet! Berhenti!" suaranya menggelegar. "Sepeda Anda diparkir di zona larangan kayuh temporal!"
+"Tapi saya sedang mengayuhnya, Pak RW," jawab Pak Slamet sabar.
+"Justru itu! Mengayuh adalah bentuk parkir dinamis! Dan lagi pula," Pak Bronto mengeluarkan sebuah diagram alir yang rumit entah dari mana, "Anda belum mengikuti Prosedur Pemilahan Sampah Ontologis terbaru! Ada tujuh warna kantong sampah sekarang: Merah untuk Sampah Kemarahan Terpendam, Biru untuk Sampah Kesedihan Eksistensial Ringan, Hijau untuk Sampah Kecemburuan Tetangga..."
+
+Pak Slamet mulai merasa pusing. Kue lapis di keranjangnya seolah berbisik memintanya untuk segera diselamatkan dari ceramah birokrasi kosmik ini. Ia teringat strategi pamungkas semua pensiunan: kesabaran dan sogokan halus berbasis makanan. Ia mengaktifkan 'skill' terakhirnya: "Senyum Pensiunan Sabar Tingkat Dewa". Wajahnya memancarkan aura kedamaian dan pengertian yang bisa meluluhkan hati petugas pajak paling keras sekalipun.
+Lalu, ia mengambil kotak kue lapis itu. "Pak RW, ini kebetulan saya bawa kue lapis Bu Sumi. Mau coba? Katanya resep rahasianya pakai air mata kebahagiaan embun pagi."
+Mata Pak Bronto terpaku pada lapisan warna-warni kue yang menggiurkan itu. Peraturan sampah ontologis seketika terlupakan. "Oh, kue lapis Bu Sumi? Yang legendaris itu?" Ia menerima sepotong kue yang ditawarkan Pak Slamet. Sambil mengunyah dengan nikmat, ia bergumam, "Hmm, soal parkir dinamis... mungkin bisa kita diskusikan lain kali setelah rapat evaluasi warna kantong sampah ungu untuk Melankolia Senja." Ia melambaikan tangan, memberi isyarat Pak Slamet boleh lewat.
+
+## Kue Lapis Tercapai, Siklus Berulang
+
+Dengan napas lega, Pak Slamet akhirnya sampai di depan pintu rumah cucunya. Lintang menyambutnya dengan gembira, matanya berbinar melihat kotak kue lapis yang sedikit penyok tapi isinya masih utuh. Misi tercapai. Layar SORK di mata Pak Slamet berkedip: "MISI SELESAI! Skor: 78/100 (Terlalu banyak mengeluh soal lubang jalan filosofis, tapi penggunaan Permen Jahe sangat strategis). Hadiah: Respek +1 dari Ayam Kampung."
+
+Pak Slamet merasa lelah tapi juga... anehnya puas? Pengalaman ini jauh lebih mendebarkan daripada sekadar mengantar kue. Ia berpamitan pada Lintang dan bersiap untuk perjalanan pulang. Saat kakinya kembali menginjak pedal Si Kliwon, layar SORK muncul lagi.
+"Perjalanan Pulang Dimulai. Tingkat Kesulitan: Sedikit Lebih Menyebalkan (Entitas Perempatan mungkin akan meminta Kancing Celana Dalam sekarang)."
+
+Pak Slamet menghela napas panjang. Jadi begini rasanya terjebak dalam siklus roguelike versi kelurahan. Setiap perjalanan adalah petualangan baru, penuh rintangan absurd dan hadiah tak terduga. Ia membetulkan letak pecinya yang mungkin memang sedikit miring, tersenyum tipis, dan mulai mengayuh Si Kliwon kembali ke rumah. Setidaknya, masa pensiunnya tidak akan pernah membosankan lagi. Kelurahan Kembang Kertas, dengan segala keanehannya, baru saja memberinya hobi baru yang paling tidak masuk akal.
+
+---
+**Illustration:** "A slightly panicked elderly Indonesian man (Pak Slamet) wearing a traditional peci cap and batik shirt, riding a vintage black 'onthel' bicycle (Si Kliwon) with a glowing, slightly glitchy game HUD visible only to him floating nearby showing 'HP: 78/100'. He is cautiously navigating past a large pothole shaped distinctly like the profile of Socrates contemplating. In the background, Bu Wati's small 'warung' stall is visible, with Bu Wati nonchalantly offering a glowing bottle labeled 'Es Teh Keberanian'. The scene has a whimsical, slightly absurd, detailed Indonesian village atmosphere."

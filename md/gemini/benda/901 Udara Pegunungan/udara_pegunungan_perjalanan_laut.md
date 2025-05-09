@@ -1,0 +1,62 @@
+# Peristiwa Kapal Angin Gunung
+
+## Di Mana Burung Camar Bertemu Edelweiss
+
+RMS Halimun Tropis bukanlah kapal pesiar biasa. Sebagian besar kapal pesiar membanggakan diri karena mengapung di atas air, sebuah konsep yang, harus diakui, cukup mendasar bagi sebuah kapal. Namun, Halimun Tropis, di bawah komando Kapten Barnabas Blundercruise yang teguh namun sering bingung, telah mencapai tingkat eksistensi maritim yang sama sekali berbeda. Ia saat ini sedang melakukan manuver yang sangat rumit untuk "menghindari kawanan paus gunung"—yang bagi mata orang awam yang tidak terlatih secara nautika, terlihat sangat mirip dengan sekumpulan kambing gunung berbulu lebat yang sedang mengunyah lumut dengan acuh tak acuh.
+
+Kapal megah itu, dengan cerobong asapnya yang menjulang gagah di antara puncak-puncak pinus dan dek kolam renangnya yang berkilauan di bawah tatapan dingin gletser terdekat, terjepit dengan anggun namun tidak nyaman di sebuah lembah pegunungan yang tingginya kira-kira tiga ribu meter di atas permukaan laut—permukaan laut yang sebenarnya, yang sayangnya, berada beberapa ratus kilometer jauhnya dan terhalang oleh sejumlah besar daratan yang menjengkelkan.
+
+"Kanan kemudi dua derajat! Pertahankan kecepatan seperempat knot!" perintah Kapten Blundercruise dari anjungan. Suaranya, yang biasanya bergema dengan otoritas kelautan, terdengar sedikit tegang. Mungkin karena fakta bahwa "arus" yang mereka lawan adalah angin gunung yang membekukan dan "ombak" yang memecah haluan adalah semak belukar rhododendron yang bandel. Di sampingnya, Perwira Pertama Reginald Splinterbat dengan gugup memutar-mutar kemudi mahoni raksasa yang sama sekali tidak terhubung dengan apa pun yang menyerupai sistem kemudi fungsional dalam konteks ini.
+
+"Dua derajat ke kanan, Kapten! Kecepatan stabil seperempat... eh... langkah?" jawab Splinterbat, matanya melirik ke indikator kecepatan angin yang berputar tak menentu.
+
+Di dek lido, Profesor Quentin Quibble sedang memberikan kuliah dadakan kepada satu-satunya penumpang lain yang tampak tidak terganggu oleh situasi tersebut, Nyonya Agnes Periwinkle. Profesor Quibble, seorang pria dengan janggut yang tampaknya memiliki kehidupan sendiri dan kacamata yang selalu melorot ke ujung hidungnya, adalah satu-satunya ahli "geologi maritim pegunungan" di dunia, sebuah bidang yang ia ciptakan sendiri minggu lalu setelah menemukan fosil kerang di dalam roti sosisnya.
+
+"Anda lihat, Nyonya Periwinkle," jelas Profesor Quibble, menunjuk dengan antusias ke arah tebing granit di seberang lembah dengan kompas geologinya (yang jarumnya, seperti biasa, menunjuk samar-samar ke arah kedai kopi terdekat di desa pegunungan di bawah), "fenomena ini adalah contoh klasik dari 'Dislokasi Tektonik Hidro-Alpin Spontan'. Pada dasarnya, lapisan kerak bumi mengalami cegukan sesaat, menciptakan vakum spasial sementara yang, dikombinasikan dengan anomali arus udara asin ketinggian tinggi yang langka, secara efektif 'menyedot' objek maritim besar seperti... yah, seperti ini."
+
+Nyonya Periwinkle, seorang wanita tua yang ramah dengan kecenderungan merajut menggunakan bahan-bahan yang tidak lazim (saat ini dia sedang mengerjakan syal dari kombinasi lumut gunung dan benang jaring laba-laba yang dikumpulkan dengan cermat), mengangguk penuh pengertian. "Oh, begitu," katanya cerah. "Itu menjelaskan mengapa teh pagi saya terasa sedikit lebih... berbatu hari ini. Saya hanya berharap bisa melihat beberapa lumba-lumba. Brosurnya menjanjikan penampakan lumba-lumba."
+
+Brosur yang dimaksud adalah dokumen yang agak meragukan yang dia temukan terselip di antara halaman-halaman buku resep acar lobak edisi tahun 1978 miliknya. Brosur itu menjanjikan "Perjalanan Laut dengan Kesejukan Udara Pegunungan Terbaik – Pengalaman Akuatik Alpin yang Tak Tertandingi!" dengan gambar kapal pesiar yang diedit secara kasar berlayar di danau glasial dengan latar belakang puncak bersalju. Rupanya, bagian "Akuatik" dari janji itu sedikit dilebih-lebihkan.
+
+## Sebuah Kecelakaan Birokratis atau Hanya Selasa yang Aneh?
+
+Bagaimana tepatnya RMS Halimun Tropis berakhir di sini adalah subjek perdebatan sengit di antara kru (yang sedikit) dan penumpang (yang lebih sedikit lagi). Kapten Blundercruise bersikeras itu adalah kesalahan navigasi minor yang disebabkan oleh medan magnet aneh yang dipancarkan oleh deposit kuarsa lokal yang sangat besar. Perwira Pertama Splinterbat diam-diam menyalahkan pembaruan perangkat lunak sistem navigasi terbaru, yang tampaknya mulai menafsirkan peta topografi sebagai grafik laut dalam setelah pembaruan yang agak ceroboh yang dilakukan oleh keponakan insinyur kepala yang magang.
+
+Profesor Quibble, tentu saja, berpegang teguh pada teori Dislokasi Tektonik Hidro-Alpin Spontan-nya. Nyonya Periwinkle, sementara itu, hanya berasumsi bahwa ini adalah bagian dari paket wisata eksklusif yang dia pesan, meskipun dia sedikit kecewa karena "snorkeling di terumbu karang alpin" yang dijadwalkan dibatalkan karena "kondisi medan yang tidak terduga" (yaitu, tidak adanya air dalam jumlah yang signifikan).
+
+Kebenaran, seperti yang sering terjadi dalam urusan yang melibatkan birokrasi tingkat tinggi dan teknologi yang terlalu canggih untuk kebaikannya sendiri, mungkin jauh lebih membosankan dan jauh lebih absurd. Beberapa berbisik tentang formulir permintaan rute pelayaran yang salah ketik (Formulir 7B-Alpine, bukan 7B-Atlantic), yang lain menggumamkan tentang kesepakatan rahasia antara perusahaan pelayaran dan sindikat real estate pegunungan yang ambisius. Ada juga teori liar yang melibatkan portal antar-dimensi yang tidak stabil yang secara keliru dibuka oleh mesin espresso baru di ruang mesin. Apa pun penyebabnya, efeknya tidak dapat disangkal: sebuah kapal pesiar mewah terdampar di pegunungan, seperti ikan paus yang memutuskan untuk mencoba panjat tebing.
+
+Kehidupan di atas kapal berjalan dengan tingkat kenormalan yang dipaksakan. Koki kepala, seorang Prancis pemarah bernama Jean-Pierre Grumblesole, terus-menerus mengeluh tentang kurangnya bahan makanan laut segar, terpaksa berimprovisasi dengan hidangan seperti "Trout à la Bouillabaisse" dan "Fondue Keju Edelweiss dengan Crouton Rumput Laut Kering". Petugas bar dengan putus asa mencoba mencampur koktail bertema tropis menggunakan jus beri gunung dan air lelehan gletser. Band kapal memainkan versi reggae dari lagu-lagu rakyat Tyrolean di dek matahari terbenam setiap malam, yang hanya berhasil menarik perhatian beberapa marmut yang ingin tahu.
+
+Masalah mulai muncul ketika persediaan garam meja kapal—yang dianggap Kapten Blundercruise sangat penting untuk menjaga "integritas maritim" kapal—mulai menipis. Sebuah ekspedisi darurat dikirim ke desa terdekat, dipimpin oleh Perwira Pertama Splinterbat, dengan instruksi ketat untuk mendapatkan "garam laut murni, bukan garam batu pegunungan rendahan itu!" Misi itu berakhir dengan kegagalan ketika Splinterbat secara tidak sengaja menukar peta ekspedisi dengan menu restoran lokal dan malah kembali dengan sekarung besar kancing lederhosen antik.
+
+## Peluit Nasib dan Kambing yang Kebingungan
+
+Situasi mencapai puncaknya pada suatu sore yang cerah namun dingin. Saat melakukan "patroli keamanan perimeter" rutin di sekitar dek promenade (yang melibatkan pemeriksaan waspada terhadap potensi serangan bajak laut... atau mungkin beruang), Kapten Blundercruise melihat pemandangan yang mengerikan. Kapal, yang selama ini bersandar dengan relatif stabil di lereng yang landai, mulai mengeluarkan suara berderit yang tidak menyenangkan. Tanah di bawahnya, yang jenuh oleh lelehan salju musim semi, mulai bergeser.
+
+"Tahan semuanya! Siaga tinggi! Kita... kita bergerak!" seru Kapten, wajahnya memucat di bawah topi kaptennya yang sedikit miring.
+
+Memang, RMS Halimun Tropis mulai meluncur perlahan menuruni lembah, menghancurkan semak-semak dan menakuti beberapa marmut yang sedang tidur siang. Kecepatannya meningkat dengan cepat. Di dalam, Profesor Quibble dengan bersemangat mencatat data pada "fenomena longsor kinetik kapal pesiar", sementara Nyonya Periwinkle hanya berkomentar bahwa pemandangannya berubah jauh lebih cepat sekarang, yang merupakan perbaikan.
+
+Dalam kepanikan, Kapten Blundercruise melakukan satu-satunya hal yang bisa dia pikirkan. Dia meraih peluit kapten peraknya yang tergantung di lehernya—bukan peluit biasa, tetapi pusaka keluarga yang aneh yang, karena alasan yang hilang dalam sejarah keluarga Blundercruise, menghasilkan suara yodel Swiss yang nyaring dan jelas alih-alih pekikan maritim standar. Dia menarik napas dalam-dalam dan meniup sekuat tenaga.
+
+Alih-alih suara siulan yang diharapkan, lembah itu dipenuhi dengan serangkaian "Yodel-ay-hee-hoo!" yang bergema keras.
+
+Efeknya seketika dan sama sekali tidak terduga. Kawanan kambing gunung yang sebelumnya acuh tak acuh, yang sedang merumput di lereng di bawah, tiba-tiba mengangkat kepala mereka serempak. Mata mereka melebar karena sesuatu yang tampak seperti pengakuan—atau mungkin hanya kebingungan ekstrem. Kemudian, seolah-olah menanggapi panggilan kuno yang hanya mereka yang mengerti, mereka mulai berlari. Bukan menjauh dari kapal yang meluncur, tetapi *menuju* kapal itu.
+
+Dalam beberapa saat, Halimun Tropis dikelilingi oleh lautan kambing gunung yang mengembik dan melompat-lompat. Mereka menabrak lambung kapal, entah bagaimana memperlambat lajunya. Beberapa yang lebih gesit bahkan berhasil melompat ke dek bawah, mulai mengunyah kursi berjemur dengan penuh semangat.
+
+Kapal akhirnya berhenti dengan sentakan lembut di dasar lembah, bersandar pada tumpukan jerami besar yang tampaknya ditinggalkan oleh seorang petani lokal (yang mungkin sekarang sangat bingung tentang di mana tumpukan jeraminya berada). Kapten Blundercruise menatap peluit yodelnya dengan takjub. Benda kecil itu, detail yang tampaknya tidak penting, baru saja menyelamatkan kapalnya melalui cara yang paling tidak masuk akal.
+
+## Resor Baru atau Hanya Persinggahan Berikutnya?
+
+Hari-hari berikutnya dihabiskan untuk menilai kerusakan (minimal, kecuali beberapa kursi berjemur yang digerogoti) dan mencoba memahami intervensi kambing yang aneh. Profesor Quibble dengan cepat merumuskan teori baru tentang "komunikasi sonik antarspesies berbasis yodel", sementara Nyonya Periwinkle berhasil berteman dengan salah satu kambing yang lebih ramah dan menamainya Horatio.
+
+Kapten Blundercruise, setelah beberapa pertimbangan, membuat pengumuman di sistem interkom kapal. "Perhatian, para penumpang dan kru," suaranya bergema, sedikit teredam oleh suara embikan dari dek bawah. "Karena keadaan yang tidak terduga namun, harus saya katakan, agak menyegarkan, RMS Halimun Tropis dengan bangga mengumumkan pembukaan... Resor Kapal Pesiar Gunung & Spa pertama di dunia! Nikmati kemewahan maritim di tengah kemegahan alpin! Paket termasuk pelajaran yodel gratis dan sesi mengelus kambing."
+
+Tidak ada yang tahu pasti apa yang menyebabkan kapal itu berakhir di pegunungan. Apakah itu kesalahan birokrasi? Sebuah anomali ilmiah? Atau, seperti yang dicurigai oleh beberapa kru yang lebih sinis, manuver pemasaran yang sangat rumit oleh perusahaan induk yang putus asa mencari ceruk pasar baru? Mungkin 'tangan tak terlihat' dari departemen pemasaran pariwisata yang terlalu bersemangatlah yang mengatur semuanya.
+
+Yang jelas, RMS Halimun Tropis telah menemukan rumah barunya, setidaknya untuk saat ini. Para tamu (yaitu, Nyonya Periwinkle dan sesekali pendaki gunung yang tersesat) tampaknya cukup puas, Profesor Quibble memiliki subjek penelitian seumur hidup, dan Kapten Blundercruise akhirnya bisa menggunakan peluit yodelnya tanpa merasa terlalu aneh. Udara pegunungan memang segar, dan meskipun tidak ada laut yang terlihat, entah bagaimana, bau samar garam masih tercium dari ventilasi, pengingat abadi akan perjalanan mereka yang paling tidak masuk akal.
+
+---
+**Illustration:** "A massive, luxurious cruise ship, the RMS Halimun Tropis, incongruously nestled in a high alpine valley surrounded by snow-capped peaks and pine forests. On the ship's bridge, a flustered captain in full uniform (Barnabas Blundercruise) is blowing a silver whistle that emits musical notes forming 'Yodel-ay-hee-hoo!'. Below the ship, a large herd of mountain goats with confused expressions are charging towards the ship, some even leaping onto the lower decks. In the background, an elderly woman (Agnes Periwinkle) knits calmly on a deck chair, seemingly unfazed. The overall style is whimsical, absurd, and slightly surreal, reminiscent of a humorous book cover."

@@ -1,0 +1,94 @@
+# Ode Maritim Mengangkut Tamu Antargalaksi
+
+Kapal Pesiar MS Angin Lembah, sebuah mahakarya rekayasa maritim yang lebih banyak didorong oleh optimisme daripada bahan bakar sungguhan, membelah perairan biru kehijauan Lautan Pasifik Tiruan di planet Glarbon-7. Perjalanan kali ini istimewa, bukan karena destinasinya yang eksotis (sebuah atol yang terkenal karena pasirnya yang secara konsisten mengecewakan), melainkan karena sebagian besar penumpangnya berasal dari tempat yang sangat, sangat jauh: Blorgon Prime. Mereka datang untuk merasakan pengalaman "liburan terestrial otentik," sebuah konsep yang mereka pahami melalui brosur pariwisata antargalaksi yang terkenal karena terjemahannya yang terlalu literal dan ilustrasinya yang surealistik. Di tengah hiruk pikuk penumpang berkulit kehijauan samar dan bertentakel halus yang mencoba berbaur dengan mengenakan kemeja Hawaii dan topi fedora, Kapten Klemens mencoba mempertahankan senyum profesionalnya, meskipun sistem navigasi kapal baru saja salah mengira sekawanan lumba-lumba holografik sebagai anomali ruang-waktu.
+
+## Babak Satu: Koktail Kosmik dan Kesalahpahaman Moneter
+
+Semuanya dimulai di Bar Lumba-Lumba Melankolis, dinamai demikian bukan karena dekorasinya, melainkan karena bartender robotnya memiliki kecenderungan filosofis yang mengkhawatirkan. Zorp, seorang turis Blorgonian yang bentuk aslinya menyerupai ubur-ubur bermartabat yang terbungkus medan gaya pribadi berpola batik, sedang berusaha membayar segelas "Air Kelapa Fermentasi Glarbonian Spesial" (yang rasanya mencurigakan seperti pembersih lantai beraroma nanas). Masalahnya, Zorp menawarkan sebongkah batu berkilauan berwarna ungu sebagai pembayaran.
+
+"Maaf, Tuan... Zorp," kata bartender robot itu, suaranya datar namun mengandung nada kebingungan eksistensial yang samar. "Sistem kami hanya menerima Kredi Glarbon atau mata uang terestrial standar yang telah dikonversi melalui Mesin Penukar Valuta Asing Antarplanet Edisi 3.B, yang sayangnya sedang diperbaiki setelah insiden kecil melibatkan mata uang berbasis aroma dari Xylos."
+
+Zorp, melalui alat penerjemah universal yang tersangkut di kerah kemeja hawaiinya yang terlalu besar, menjawab dengan serangkaian dengungan merdu yang diterjemahkan sebagai: "Objek ini memancarkan nilai intrinsik setara dengan tiga musim panen jamur psionik di kampung halaman saya. Sangat berharga. Tukarkan dengan cairan fermentasi Anda."
+
+Di sebelahnya, Zorpina, pasangan Zorp yang sama-sama berbentuk ubur-ubur dalam gaun musim panas manusia, mengipasi dirinya dengan brosur wisata yang menampilkan gambar manusia tersenyum canggung sambil bermain voli pantai. Alat penerjemahnya menambahkan, dengan nada sedikit kesal, "Di Blorgon Prime, barter berbasis energi adalah norma. Konsep kredit digital Anda... primitif, namun menawan."
+
+Kapten Klemens, yang kebetulan lewat dalam perjalanan untuk memeriksa apakah mesin es krim benar-benar mengeluarkan es krim atau hanya busa pemadam kebakaran beraroma vanila (lagi), segera turun tangan. "Ah, Tuan dan Nyonya Zorp! Selamat datang di MS Angin Lembah! Ada sedikit kebingungan? Jangan khawatir, di sini kita semua keluarga!" Kapten Klemens menepuk punggung Zorp, yang beriak seperti jeli kosmik. "Bartender, catat saja minuman ini ke tagihan kabin mereka. Kabin 7G, bukan? Yang pintunya kadang-kadang membuka ke dimensi lain kalau terlalu dibanting?"
+
+Zorp dan Zorpina berdengung serempak, yang diterjemahkan sebagai: "Afirmatif. Pemandangan dari dimensi alternatif tersebut cukup... mendidik. Kami melihat versi Anda dengan kumis yang jauh lebih mengesankan." Kapten Klemens hanya tersenyum kecut, memutuskan untuk tidak menanyakan lebih lanjut.
+
+Sementara itu, di sudut lain bar, Blorbo, seorang Blorgonian lajang yang tampak lebih termenung, duduk sendirian. Ia tidak memesan minuman, melainkan dengan lembut membelai sebuah bola bercahaya redup seukuran buah jeruk bali yang diletakkannya di atas meja. Bola itu berdenyut dengan cahaya lembut berwarna lavender. Ini adalah "bola dukungan emosional"-nya, sebuah artefak Blorgonian yang konon membantu menstabilkan fluktuasi psiko-emosional penggunanya. Fungsinya di kapal pesiar manusia masih belum jelas, tetapi Blorbo membawanya ke mana-mana, sesekali berbisik padanya dalam bahasa Blorgonian yang terdengar seperti kerikil yang digerakkan di dasar sungai.
+
+## Babak Dua: Aktivitas Kapal dan Adaptasi Antarspesies
+
+Hari-hari di MS Angin Lembah berlalu dalam kabut absurditas yang menyenangkan. Para turis Blorgonian, dengan antusiasme yang tulus namun seringkali salah arah, mencoba untuk berpartisipasi dalam kegiatan kapal yang dirancang untuk manusia paruh baya yang mudah terhibur.
+
+Sesi aerobik pagi di dek kolam renang menjadi tontonan tersendiri. Instruktur aerobik yang ceria, Mbak Tita, mencoba mengajarkan gerakan "grapevine," sementara para Blorgonian menginterpretasikannya sebagai ritual pengumpulan energi kinetik, meluncur dan berputar dengan kecepatan yang mengkhawatirkan di dek yang licin. Beberapa bahkan mencoba menyerap energi matahari secara langsung melalui membran epidermis mereka, berdiri kaku dengan tentakel terentang ke arah matahari Glarbon-7, mengabaikan kursi berjemur yang disediakan. Zorpina mencoba menggunakan tabir surya, tetapi karena tidak memiliki kulit dalam pengertian manusia, ia akhirnya hanya mengoleskan losion beraroma kelapa itu ke medan gaya pribadinya, membuatnya berkilauan ekstra dan meninggalkan jejak licin beraroma tropis di mana-mana.
+
+Buffet makan siang adalah medan pertempuran kuliner lainnya. Chef Antoine LeFlou, seorang koki Prancis dengan aksen yang lebih kental dari saus béarnaise-nya dan ego yang lebih besar dari topi kokinya, berusaha keras menciptakan "masakan fusion intergalaksi." Hasilnya seringkali membingungkan. Hari ini, ia dengan bangga mempersembahkan "Soufflé Udang Galah Glarbonian dengan Saus Reduksi Nebula." Para turis Blorgonian, yang sistem pencernaannya mampu memproses spektrum materi yang jauh lebih luas daripada manusia, tampaknya menikmatinya, meskipun mereka memakannya dengan cara menyerapnya langsung melalui permukaan tubuh mereka, meninggalkan noda-noda aneh di taplak meja. Para penumpang manusia, bagaimanapun, lebih berhati-hati, terutama setelah insiden "Salad Buah Ambigu" minggu lalu yang menyebabkan tiga penumpang mengalami persepsi waktu yang terdistorsi selama beberapa jam.
+
+"Magnifique!" seru Chef LeFlou, mengamati seorang Blorgonian menyerap soufflé-nya dengan suara mendesis pelan. "Mereka menghargai seni kulinerku! Tidak seperti *les barbares* terestrial yang hanya menginginkan kentang goreng!" Ia tidak menyadari bahwa Blorgonian tersebut sebenarnya sedang menganalisis komposisi molekuler soufflé untuk menentukan apakah itu bisa digunakan sebagai pelumas sendi tentakel.
+
+Di tengah semua kekacauan ini, Bu Retno, kepala bagian kebersihan yang tabah dan berasal dari sebuah desa kecil di Jawa Tengah, bergerak dengan efisiensi tanpa basa-basi. Ia telah melihat semuanya selama bertahun-tahun bekerja di kapal pesiar antargalaksi yang menyamar sebagai kapal pesiar biasa ini. Noda anggur, muntahan mabuk laut, bahkan sesekali portal mini ke alam lain yang ditinggalkan terbuka oleh penumpang ceroboh. Lendir Blorgonian atau residu soufflé yang diserap hanyalah hari kerja biasa baginya. "Permisi, Tuan Blorbo," katanya dengan sopan namun tegas, sambil menyeka jejak keperakan yang ditinggalkan bola dukungan emosional Blorbo di pegangan tangga. "Tolong jaga agar artefak pribadi Anda tidak meninggalkan residu psikoaktif di fasilitas umum." Blorbo hanya berdengung pelan, yang mungkin berarti permintaan maaf, atau mungkin juga komentar tentang kualitas pembersih lantai yang digunakan Bu Retno.
+
+Kapten Klemens, sementara itu, berusaha menyelenggarakan turnamen shuffleboard. Ini terbukti menjadi tantangan. Para Blorgonian tidak memahami konsep kompetisi berbasis giliran atau skor numerik. Beberapa mencoba berkomunikasi secara telepatis dengan cakram shuffleboard, sementara yang lain mengatur tongkat pendorong dalam formasi geometris yang rumit, tampaknya percaya itu adalah bagian dari ritual kesuburan Glarbonian. Turnamen itu berakhir prematur ketika Zorp secara tidak sengaja meluncurkan cakramnya dengan kekuatan sedemikian rupa sehingga menembus pagar pembatas dek dan jatuh ke laut, di mana ia segera dimakan oleh seekor Kraken Miniatur Glarbonian yang kebetulan lewat. Kapten Klemens hanya bisa tersenyum kaku dan mengumumkan waktu minum teh.
+
+## Babak Tiga: Misteri di Dapur dan Karaoke yang Mengganggu
+
+Beberapa hari kemudian, serangkaian keanehan mulai melanda MS Angin Lembah, lebih aneh dari biasanya. Lampu-lampu mulai berkedip dengan pola yang tidak menentu, terkadang menyinkronkan diri dengan dengungan kolektif para Blorgonian saat mereka bermeditasi (aktivitas yang melibatkan berdiri diam sambil memancarkan aura berwarna nila). Gravitasi buatan kapal berfluktuasi secara halus, menyebabkan para penumpang sesekali merasa sedikit lebih ringan atau lebih berat, seolah-olah kapal sedang menarik napas dalam-dalam.
+
+Kecurigaan mulai tertuju pada Chef Antoine LeFlou. Desas-desus menyebar di antara penumpang manusia (yang cenderung lebih mudah panik daripada rekan-rekan Blorgonian mereka, yang menganggap fluktuasi gravitasi sebagai "variasi lingkungan yang menyegarkan"). Apakah bahan-bahan eksotis Chef LeFlou – jamur berpendar dari Komet Halley yang Disalahpahami, plankton psionik, garam kristal dari bulan yang menangis – entah bagaimana mengganggu sistem kapal? Apakah "saus reduksi nebula"-nya benar-benar terbuat dari nebula sungguhan, dan jika ya, bagaimana ia mendapatkannya?
+
+"Saya katakan, ada yang tidak beres dengan koki itu," bisik seorang pensiunan akuntan dari Bumi bernama Herbert kepada istrinya, Mildred, sambil menatap curiga ke arah dapur. "Kemarin, sup bawangnya membuat saya melihat warna suara selama satu jam penuh."
+
+Mildred mengangguk setuju. "Dan roti bawang putihnya... rasanya seperti nostalgia dan sedikit penyesalan."
+
+Chef LeFlou, tidak menyadari dirinya menjadi subjek teori konspirasi, terus bereksperimen. Ia sekarang mencoba membuat "Es Krim Lubang Cacing Rasa Mangga," sebuah proyek ambisius yang melibatkan penggunaan blender industri dan sesuatu yang tampak mencurigakan seperti generator medan singularitas mini. Asisten dapurnya, seorang pemuda Glarbonian bernama Fleep, tampak semakin gugup setiap hari.
+
+Namun, gangguan yang paling mencolok terjadi pada sistem hiburan andalan kapal: Mesin Karaoke Supernova 5000. Mesin ini, yang biasanya menjadi sumber kegembiraan (atau penderitaan, tergantung pada kemampuan vokal penumpang), mulai bertingkah aneh. Selama sesi karaoke malam, alih-alih memainkan lagu-lagu pop terestrial atau balada Glarbonian yang menyayat hati, mesin itu mulai mengeluarkan suara-suara aneh – dengungan bernada rendah, klik ritmis, dan sesekali semburan statis yang terdengar seperti bisikan dalam bahasa yang tidak dikenal.
+
+Para Blorgonian, anehnya, tampak tertarik pada suara-suara ini. Mereka akan berkumpul di sekitar mesin karaoke, bergoyang lembut seirama dengan dengungan aneh itu, seolah-olah itu adalah musik paling indah yang pernah mereka dengar. Blorbo bahkan meletakkan bola dukungan emosionalnya di atas mesin, di mana bola itu mulai berdenyut lebih cepat, cahayanya berubah dari lavender menjadi hijau zamrud yang intens.
+
+Kapten Klemens mulai khawatir. Bukan hanya karena potensi kerusakan pada properti kapal yang mahal, tetapi juga karena malam puncak pelayaran semakin dekat: "Malam Pertukaran Budaya Antargalaksi," sebuah acara yang ia harapkan akan mendongkrak skor kepuasan penumpangnya (dan mengamankan bonus akhir tahunnya). Karaoke adalah bagian penting dari acara tersebut.
+
+## Babak Empat: Klimaks Karaoke Kosmik
+
+Malam Pertukaran Budaya Antargalaksi tiba. Ruang serbaguna utama kapal, "Aula Nebula Tertawa," didekorasi dengan perpaduan aneh antara lampion kertas Tiongkok, bendera doa Tibet palsu, dan proyeksi holografik rasi bintang Blorgonian yang tampak seperti konstelasi peralatan dapur. Chef LeFlou telah melampaui dirinya sendiri dengan hidangan pembuka berupa "Sushi Antimateri Miniatur" (yang diinstruksikan untuk tidak disentuh langsung) dan "Koktail Paradoks Waktu" (yang disajikan dalam gelas Möbius).
+
+Suasana cukup meriah, meskipun ada ketegangan yang mendasarinya. Para Blorgonian, mengenakan pakaian terbaik mereka (yang sebagian besar masih berupa kemeja Hawaii, tetapi kali ini dengan dasi kupu-kupu berkilauan), mencoba menari poco-poco dengan penumpang manusia, menghasilkan kekacauan anggota badan dan tentakel yang anggun namun membingungkan.
+
+Kemudian, tibalah waktunya untuk acara utama: karaoke pertukaran budaya. Kapten Klemens, dengan senyum terpaksanya yang khas, naik ke panggung. "Dan sekarang, hadirin sekalian, Blorgonian, dan entitas terhormat lainnya! Mari kita nikmati harmoni vokal lintas galaksi dengan Mesin Karaoke Supernova 5000 kita yang tercinta!"
+
+Seorang Blorgonian pemberani bernama Grok maju ke depan. Ia memilih lagu klasik Blorgonian berjudul "Ode untuk Satelit yang Hilang," sebuah melodi melankolis yang biasanya dibawakan dengan harmonika hidung dan perkusi berbasis gelembung. Namun, begitu Grok mulai berdengung ke mikrofon, Mesin Karaoke Supernova 5000 menjadi liar.
+
+Layar menampilkan pola geometris yang berputar-putar dan berubah warna dengan cepat. Speaker mengeluarkan ledakan suara statis yang memekakkan telinga, diselingi dengan klip audio acak – resep pai apel dari siaran memasak Bumi tahun 1950-an, suara paus bungkuk, pidato motivasi dalam bahasa Glarbonian Tinggi, dan dengungan frekuensi rendah yang membuat gigi semua orang bergemeletuk. Lampu di aula berkedip-kedip hebat, dan beberapa penumpang melaporkan melihat sekilas visi masa depan alternatif di mana semua orang memakai topi berbentuk lobster.
+
+"Matikan! Matikan benda itu!" teriak Kapten Klemens panik, visinya tentang skor kepuasan sempurna hancur berkeping-keping. Staf teknis mencoba mematikan mesin, tetapi tidak merespons. Suara-suara aneh semakin keras, getarannya mulai mengguncang seluruh kapal. Cangkir-cangkir bergetar di atas meja. Sushi antimateri mulai berdenyut tidak menyenangkan.
+
+Chef LeFlou berlari keluar dari dapur, tampak pucat. "Kapten! Ini bukan aku! Aku bersumpah! Es krim lubang cacingku stabil!"
+
+Di tengah kekacauan itu, Blorbo, yang sejak tadi duduk tenang di sudut dengan bola dukungan emosionalnya, tiba-tiba berdiri. Bola di tangannya kini bersinar hijau terang, berdenyut seirama dengan frekuensi paling mengganggu yang keluar dari mesin karaoke. Ia berjalan dengan tenang menuju panggung, mengabaikan kekacauan di sekitarnya.
+
+Dengan gerakan lembut, Blorbo meletakkan bola dukungan emosionalnya tepat di atas unit pusat Mesin Karaoke Supernova 5000. Seketika, keajaiban (atau setidaknya, fisika Blorgonian yang belum dipahami) terjadi. Bola itu mulai menyerap energi kacau yang dipancarkan mesin. Suara statis mereda, digantikan oleh dengungan lembut yang menenangkan. Cahaya bola berubah menjadi biru damai, dan mesin karaoke itu perlahan-lahan terdiam, layarnya kembali menampilkan daftar lagu standar.
+
+Keheningan yang canggung menyelimuti Aula Nebula Tertawa, hanya dipecahkan oleh suara Bu Retno yang bergumam tentang potensi noda energi psionik di karpet baru.
+
+Blorbo mengambil kembali bolanya, yang kini berdenyut lembut dengan kepuasan. Ia menoleh ke arah Kapten Klemens dan, melalui penerjemahnya, berkata: "Mesin Anda sensitif terhadap frekuensi resonansi nostalgia kolektif Blorgonian. Bola ini menyeimbangkannya. Anda berutang budi padanya."
+
+Kapten Klemens hanya bisa menatap, mulutnya ternganga. Misteri itu terpecahkan. Bukan Chef LeFlou atau bahan-bahan anehnya. Itu adalah mesin karaoke yang secara tidak sengaja beresonansi dengan emosi bawah sadar para penumpang Blorgoniannya, diperkuat oleh bola dukungan emosional Blorbo yang secara tidak sengaja ditinggalkan di dekatnya sebelumnya. Bola itu, artefak yang tampaknya tidak penting, telah menyelamatkan malam (dan mungkin juga integritas struktural kapal).
+
+## Babak Lima: Kenormalan Absurd yang Dipulihkan
+
+Setelah insiden karaoke, kehidupan di MS Angin Lembah kembali ke tingkat absurditasnya yang biasa. Malam Pertukaran Budaya dilanjutkan dengan tarian Glarbonian yang melibatkan banyak putaran lambat dan tatapan kosong ke kejauhan, yang secara mengejutkan cukup menenangkan.
+
+Chef LeFlou dibebaskan dari semua kecurigaan, meskipun masakannya tidak membaik secara signifikan. Es krim lubang cacingnya ternyata rasanya seperti mangga dan sedikit paradoks temporal, membuat beberapa penumpang merasa mereka sudah pernah memakannya kemarin.
+
+Zorp dan Zorpina berhasil mengumpulkan koleksi "suvenir terestrial otentik" yang mengesankan, termasuk tiga tutup botol soda, sehelai kaus kaki yang hilang milik Herbert, bulu burung dara Glarbonian (yang mereka yakini sebagai elang Bumi), dan serbet kertas bekas dengan noda saus misterius dari Chef LeFlou, yang mereka anggap sebagai "artefak kuliner bersejarah."
+
+Blorbo dan bola dukungan emosionalnya menjadi pahlawan tanpa tanda jasa malam itu. Bola itu sekarang kadang-kadang memancarkan melodi karaoke yang samar, tetapi tidak ada yang berani mengeluh.
+
+Kapten Klemens, meskipun sedikit terguncang, berhasil mempertahankan senyumnya. Skor kepuasan penumpang memang tidak setinggi yang diharapkannya (ada beberapa keluhan tentang "gangguan sonik eksistensial"), tetapi setidaknya kapal itu masih utuh, dan tidak ada dimensi alternatif yang terbuka secara permanen di koridor kabin. Ia sudah mulai merencanakan turnamen bingo antargalaksi berikutnya, bertanya-tanya apakah Blorgonian mengerti konsep angka atau hanya akan mencoba menyerap kartu bingo secara telepatis.
+
+Saat MS Angin Lembah melanjutkan pelayarannya menuju atol yang mengecewakan itu, di bawah tatapan tiga bulan Glarbon-7 yang berwarna lavender, Bu Retno menghela napas panjang. Ia baru saja menemukan jejak lendir berkilauan baru yang mengarah dari Aula Nebula Tertawa ke dek observasi. "Dasar alien," gumamnya sambil menyiapkan pel dan larutan pembersih netral-pH antarplanetnya. "Setidaknya mereka tidak meninggalkan remah-remah." Di kejauhan, seekor lumba-lumba holografik berkedip sebelum menghilang, mungkin kembali ke subrutinnya yang membingungkan sistem navigasi. Semuanya normal, dalam arti yang sangat, sangat aneh.
+
+---
+**Illustration:** "A brightly lit cruise ship deck at night. Several jellyfish-like aliens wearing loud Hawaiian shirts and fedoras are awkwardly attempting aerobics, bumping into each other. One alien is trying to apply sunscreen onto its shimmering personal force field. In the background, a robot bartender with a slightly sad expression polishes a glass, while Captain Klemens forces a wide, strained smile."

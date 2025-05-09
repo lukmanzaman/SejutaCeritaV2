@@ -1,0 +1,94 @@
+# Kegagalan Termasyhur Pahat Perdana
+
+Akademi Kejahatan Estetis "Karya Tangan Kematian", atau yang lebih dikenal di kalangan birokrat dunia bawah tanah yang terlalu banyak waktu luang sebagai AKETAKAT, bukanlah tempat yang akan Anda temukan di brosur pariwisata standar. Kecuali jika brosur tersebut secara spesifik menargetkan individu dengan kecenderungan merusak properti publik menggunakan instalasi seni kayu yang meresahkan, atau mereka yang bercita-cita menguasai dunia melalui monopoli pasar figurin taman ukir tangan yang tampak jahat secara halus. Gedungnya sendiri merupakan perpaduan arsitektur Gotik yang muram dan renovasi interior era disko yang salah kaprah, menghasilkan koridor gelap berkarpet oranye tebal dan jendela melengkung tinggi yang dihiasi tirai manik-manik berkilauan. Udara di dalamnya selalu terasa sedikit pengap, beraroma campuran pernis kayu, keputusasaan ringan, dan sesuatu yang samar-samar seperti kaus kaki basah yang dilupakan di loker terlalu lama.
+
+Di tengah kemegahan yang meragukan inilah Guntur Pratama, atau Gun seperti yang dipanggil teman-temannya (jika dia punya teman, yang mana tidak terlalu banyak di sini), mendapati dirinya terjebak. Kesalahannya, secara retrospektif, adalah salah membaca formulir pendaftaran online. Ia mengira mendaftar di "Akademi Kesenian Tangan Terampil", sebuah lembaga terhormat yang berfokus pada restorasi mebel antik. Huruf 'J', 'S', dan 'M' yang hilang secara misterius dari nama domain situs web itu seharusnya menjadi petunjuk pertama. Petunjuk kedua adalah sesi orientasi yang melibatkan sumpah setia pada kegelapan abadi dan demonstrasi cara mengukir senyum sinis pada sebongkah kayu mahoni menggunakan pahat yang dialiri listrik statis tingkat rendah. Gun, yang bakat terbesarnya adalah mengukir tupai kayu yang sangat realistis dan tampak ramah, merasa sedikit tidak pada tempatnya.
+
+## Profesor, Pahat, dan Potensi Petaka
+
+Kelas favorit (atau lebih tepatnya, kelas yang paling tidak membuatnya ingin memahat jalan keluar darurat melalui dinding) Gun adalah "Prinsip Ukiran Destruktif 101", yang diajar oleh Profesor Maligna Corvus. Profesor Corvus adalah seorang wanita dengan rambut hitam legam yang ditata menyerupai sarang burung gagak yang sedang marah, dan tatapan mata yang bisa membuat cat mengelupas dari dinding. Konon, dia pernah menjadi supervillain kelas menengah yang cukup menjanjikan di era keemasannya, dengan spesialisasi pencurian permata menggunakan burung gagak mekanik hasil ukirannya sendiri. Kariernya berakhir prematur setelah insiden memalukan yang melibatkan seekor merpati yang sangat gigih, sekantong kacang polong beku, dan sistem keamanan museum yang dirancang oleh seseorang yang jelas-jelas memiliki dendam pribadi terhadap unggas. Sekarang, dia menuangkan frustrasinya ke dalam seni mengajar calon-calon penjahat cara memegang pahat dengan benar.
+
+"Pratama!" suara Profesor Corvus memecah keheningan kelas, setajam ujung pahat ukir terbaiknya. "Kuda poni Anda lagi? Kapan Anda akan menyadari bahwa dominasi dunia tidak akan tercapai melalui pasukan kaveleri kayu yang menggemaskan?"
+
+Gun tersentak, hampir menjatuhkan pahat kesayangannya yang diberi nama 'Si Lancip'. "Tapi, Profesor," ia membela diri, memegang ukiran kuda poni berukuran setengah kepalan tangan yang sedang dikerjakannya, "Lihat detail surainya. Saya menggunakan teknik cross-hatching yang sangat halus."
+
+"Halus tidak akan mengintimidasi Liga Keadilan Lokal, Pratama!" bentak Profesor Corvus, menyambar kuda poni itu. "Ini kurang... ancaman. Kurang... aura kehancuran yang tak terhindarkan. Mungkin tambahkan beberapa paku berkarat? Atau mata yang menyala merah?"
+
+Di seberang ruangan, Seraphina Killjoy mendengus mengejek. Seraphina adalah siswa teladan AKETAKAT. Ambisius, sinis, dan sangat berbakat dalam mengukir ekspresi wajah yang bisa membuat malaikat pun mempertanyakan pilihan kariernya. Dia sedang sibuk mengerjakan proyek pribadinya: serangkaian boneka kayu kecil berjas rapi dengan senyum lebar yang tampak salah secara fundamental. Rumor mengatakan dia berencana menggunakan pasukan boneka ini untuk menyusup ke rapat dewan direksi perusahaan multinasional dan mengambil alih ekonomi global dari dalam.
+
+"Setidaknya ukiran Pratama tidak terlihat seperti akan mencuri dana pensiun Anda," gumam Gun pelan, cukup keras untuk didengar Seraphina.
+
+Seraphina menoleh, matanya menyipit. "Lebih baik mencuri dana pensiun daripada membuat dunia mati karena kelucuan yang memuakkan, Pratama. Setidaknya kejahatan saya memiliki skala ekonomi."
+
+Perdebatan sengit tentang kelebihan relatif antara kuda poni kayu dan boneka korporat kayu mungkin akan terus berlanjut jika tidak diinterupsi oleh kedatangan Kepala Sekolah Voldemar Plum. Kepala Sekolah Plum adalah pria gempal dengan setelan wol yang selalu tampak sedikit kusut dan obsesi yang tidak sehat pada filateli. Dia lebih sering terlihat membungkuk di atas katalog prangko dengan kaca pembesar antik kesayangannya daripada mengurus operasional sekolah supervillain.
+
+"Ah, Profesor Corvus, para siswa," sapanya dengan nada agak terengah-engah, seolah berjalan dari kantornya ke ruang kelas adalah sebuah ekspedisi lintas benua. Dia mengamati ukiran Gun dengan kaca pembesarnya. "Hmm, serat kayu yang menarik pada kuda poni ini, Pratama. Polanya mengingatkan saya pada cacat cetak langka pada edisi terbatas prangko 'Burung Hantu Bertanduk Guyana' tahun 1888. Sangat menarik." Dia tampak lebih tertarik pada tekstur kayu daripada potensi jahat (atau ketiadaannya) dari ukiran itu. Kaca pembesar itu sendiri adalah benda yang aneh, berbingkai perak kusam dengan ukiran rumit yang tampak seperti cumi-cumi sedang bermain catur. Benda itu hampir tidak pernah lepas dari genggamannya.
+
+## Misteri Kayu Bisikan dan Ukiran Utama
+
+Semester berjalan dengan kecepatan glasial yang hanya bisa ditandingi oleh pertumbuhan lumut di dinding utara AKETAKAT. Kelas-kelas aneh terus berlanjut. "Kamuflase Urban untuk Patung Taman" mengajarkan siswa cara menyembunyikan ukiran setinggi dua meter di semak-semak tanpa menimbulkan kecurigaan berlebih. "Psikologi Ketakutan melalui Tekstur Kayu" membahas bagaimana serat kayu yang tepat dapat membangkitkan rasa tidak nyaman yang mendalam pada target. Kantin sekolah terus menyajikan hidangan seperti "Sup Misteri Senin" (yang bahan utamanya memang benar-benar misteri, bahkan bagi juru masaknya sendiri) dan "Roti Bakar Arang" (yang bukan metafora).
+
+Di tengah kebosanan dan ancaman keracunan makanan ringan, sebuah desas-desus mulai beredar di antara para siswa. Legenda tentang "Ukiran Utama", sebuah artefak mistis yang konon tersembunyi di suatu tempat di dalam AKETAKAT. Tidak ada yang tahu persis seperti apa bentuknya atau apa kekuatannya. Beberapa mengatakan itu adalah pahat yang dapat mengukir apa saja dari udara tipis. Yang lain berbisik itu adalah sebongkah kayu purba yang berisi semua pengetahuan jahat di alam semesta. Ada juga teori minoritas yang kurang populer bahwa itu hanyalah resep kue keju yang sangat enak yang hilang.
+
+Desas-desus ini memicu perburuan harta karun skala kecil di antara siswa yang lebih ambisius. Lorong-lorong rahasia diperiksa, panel dinding diketuk-ketuk, dan bahkan Bloop, petugas kebersihan sekolah yang merupakan gumpalan lendir semi-transparan berwarna kehijauan, diinterogasi (meskipun komunikasinya terbatas pada serangkaian suara 'bloop' basah yang sulit diinterpretasikan). Bloop, seperti biasa, hanya terus membersihkan serpihan kayu yang tampaknya muncul entah dari mana di sudut-sudut paling aneh sekolah, mengabaikan para pemburu harta karun dengan ketidakpedulian amorfnya.
+
+Sementara itu, proyek akhir semester diumumkan: menciptakan "Artefak Ukiran Penguasa". Tidak ada batasan tema atau ukuran, hanya kriteria penilaian yang ambigu: "Potensi Dominasi Global yang Meyakinkan". Hadiahnya? Lulus dari AKETAKAT dengan predikat "Cukup Mengancam" dan diskon 15% untuk pembelian balok kayu berikutnya di toko perlengkapan sekolah (yang harganya sudah dinaikkan 20% minggu sebelumnya).
+
+Ini adalah kesempatan bagi Seraphina untuk mewujudkan visinya tentang Golem Kayu Raksasa (atau setidaknya prototipe mini yang meyakinkan). Dia membutuhkan kayu khusus, Kayu Besi Hitam yang langka, yang konon hanya tumbuh di Rawa Berkabut di belakang sekolah – area yang dijaga oleh angsa-angsa yang sangat teritorial dan memiliki pemahaman yang mengejutkan tentang hukum properti.
+
+Bagi Gun, proyek ini adalah mimpi buruk. Bagaimana mungkin seekor kuda poni kayu, sebagus apa pun ukirannya, dianggap memiliki "Potensi Dominasi Global"? Kecuali jika kuda poni itu diam-diam bisa menembakkan laser dari matanya, yang mana tidak termasuk dalam spesifikasi desain awal Gun. Dia memutuskan, dalam tindakan pemberontakan pasif, untuk membuat kuda poni terindah dan paling tidak mengancam yang pernah ada, menggunakan Kayu Mahoni Merona yang sangat langka dan mahal, yang ironisnya hanya tersedia melalui katalog pesanan khusus Kepala Sekolah Plum, di antara halaman-halaman prangko langka.
+
+Pencarian bahan baku menjadi epik tersendiri. Seraphina kembali dari Rawa Berkabut dengan pakaian robek, beberapa bulu angsa menempel di rambutnya, tapi membawa sebongkah kayu hitam legam yang tampak berdenyut samar. Gun harus melalui negosiasi yang melelahkan dengan Kepala Sekolah Plum, yang melibatkan pertukaran informasi tentang lokasi potensial prangko "Capung Kertas Madagaskar" yang salah cetak sebagai ganti sepotong kecil Kayu Mahoni Merona. Kepala Sekolah Plum, tentu saja, memeriksa kayu itu secara menyeluruh dengan kaca pembesar kesayangannya sebelum menyetujui pertukaran. "Seratnya halus sekali, Pratama," gumamnya. "Hampir seperti kertas velum berkualitas tinggi yang digunakan untuk prangko peringatan penobatan Raja Zog dari Albania..."
+
+## Malam Penghakiman dan Kekacauan Biskuit
+
+Malam penilaian proyek akhir tiba dengan atmosfer yang begitu tegang sehingga Anda bisa mengukirnya dengan pisau mentega tumpul. Ruang Aula Besar AKETAKAT, yang biasanya digunakan untuk rapat dewan supervillain regional atau pesta dansa tahunan bertema "Kehancuran Cerah", dipenuhi para siswa yang gugup dan karya-karya ukiran mereka yang bervariasi tingkat kejahatannya. Ada jam kukuk yang burungnya berteriak ancaman setiap jam, satu set pion catur yang semuanya terlihat seperti pion jahat dari dimensi lain, dan bahkan sebuah replika Menara Eiffel yang terbuat dari tusuk gigi bekas, yang niat jahatnya agak sulit dipahami.
+
+Profesor Corvus mondar-mandir di depan barisan karya, jubah hitamnya berdesir seperti sayap gagak yang gelisah. Tatapannya lebih tajam dari biasanya. Ada sesuatu yang aneh pada sikapnya malam ini, semacam antisipasi yang berlebihan.
+
+Seraphina berdiri dengan bangga di samping Golem Kayu Hitam mininya. Tingginya hanya sekitar satu meter, tapi detailnya luar biasa. Wajahnya adalah topeng kemarahan beku, dan persendiannya tampak siap bergerak kapan saja. Itu memancarkan aura "jangan-sentuh-saya-atau-saya-akan-memprogram-ulang-termostat-Anda-ke-suhu-yang-tidak-nyaman".
+
+Gun, di sisi lain, dengan gugup memoles kuda poni mahoni merahnya. Itu indah, harus diakui. Setiap lekuk ototnya sempurna, surainya tampak berkilau di bawah cahaya redup aula. Itu adalah mahakarya kerajinan tangan, tapi sama sekali tidak mengancam. Itu lebih mirip sesuatu yang akan Anda berikan kepada keponakan tersayang untuk ulang tahunnya, bukan alat untuk menaklukkan negara-negara kecil.
+
+Kepala Sekolah Plum, seperti biasa, hadir lebih sebagai pengamat filateli daripada administrator pendidikan. Dia berkeliling, sesekali berhenti untuk memeriksa detail ukiran dengan kaca pembesarnya. Ketika sampai di kuda poni Gun, dia membungkuk sangat dekat. "Luar biasa, Pratama, luar biasa," bisiknya. "Lihat pola lingkaran konsentris di dekat pangkal ekor ini... sangat mirip dengan tanda air pada prangko 'Kesalahan Pos Bavaria' yang legendaris! Mungkin sedikit lebih lonjong, tapi kemiripannya..." Perhatiannya jelas bukan pada potensi dominasi global kuda poni itu.
+
+Tepat ketika Profesor Corvus hendak mengumumkan penilaian awalnya, sesuatu terjadi. Pertama, lampu-lampu berkedip liar. Kemudian, alarm penyusup sekolah meraung – suara lengkingan yang terdengar mencurigakan seperti rekaman jeritan seseorang yang terjepit pintu putar.
+
+"Apa yang terjadi?" seru seorang siswa, memeluk erat ukiran landak lautnya yang berduri tajam.
+
+"Tenang!" perintah Profesor Corvus, tapi matanya bersinar aneh. "Ini pasti bagian dari... ujian akhir! Uji ketahanan di bawah tekanan!" Dia dengan cepat bergerak ke tengah ruangan, ke arah sebuah tumpuan kosong yang sebelumnya tidak diperhatikan siapa pun. Dengan gerakan dramatis, dia mengeluarkan ukiran gagak hitam besar dari balik jubahnya – sebuah karya yang tampak jauh lebih detail dan mengancam daripada apa pun yang pernah dia tunjukkan di kelas. "Saatnya mengaktifkan... Proyek Pribadi saya!"
+
+Saat dia mengangkat ukiran gagak itu, Golem kayu Seraphina tiba-tiba bergetar hebat. Matanya yang terukir menyala merah redup. Dengan suara kertak kayu yang mengerikan, ia mulai bergerak, melepaskan diri dari tumpuannya.
+
+"Hei! Itu belum diprogram untuk bergerak!" seru Seraphina, tampak terkejut sekaligus sedikit bangga. Golem itu, mengabaikan penciptanya, mulai berjalan sempoyongan ke arah kerumunan, lengannya yang kaku terayun-ayun.
+
+Kekacauan meletus. Para siswa berteriak dan berlarian, mencoba melindungi karya ukiran mereka dari Golem yang mengamuk dan alarm yang memekakkan telinga. Di tengah keributan, Gun tersandung. Kuda poni mahoninya terbang dari tangannya, melayang di udara dalam gerakan lambat yang ironis, sebelum mendarat tepat di atas... kaca pembesar Kepala Sekolah Plum, yang terjatuh saat sang kepala sekolah mencoba menghindari ayunan lengan Golem.
+
+Terdengar suara retakan yang memuakkan saat lensa antik itu pecah berkeping-keping di lantai batu. Kepala Sekolah Plum menjerit ngeri, lebih keras dari alarm penyusup. "Tidak! Pusaka keluarga!"
+
+Namun, saat pecahan kaca berserakan, sesuatu yang kecil dan berkilauan terlihat di antara reruntuhan bingkai perak. Itu adalah sebuah mikrofilm.
+
+Semua orang terdiam, bahkan Golem Seraphina berhenti bergerak, seolah merasakan perubahan dramatis dalam narasi. Kepala Sekolah Plum, dengan tangan gemetar, memungut mikrofilm itu. Dia memicingkan mata padanya, lalu wajahnya berubah dari kengerian menjadi kebingungan total.
+
+"Ini..." gumamnya, "Ini bukan peta harta karun Ukiran Utama... Ini... ini resep biskuit jahe Nenek Mildred!"
+
+Keheningan total menyelimuti aula. Alarm tiba-tiba berhenti. Ukiran gagak Profesor Corvus tampak sedikit layu di tangannya. Golem Seraphina mengeluarkan suara kertak pelan, seolah sedang memproses informasi yang tidak terduga ini.
+
+Profesor Corvus menatap mikrofilm itu, lalu ke ukiran gagaknya, lalu ke wajah-wajah bingung di sekelilingnya. Rencananya, apa pun itu – mungkin menggunakan energi aneh dari malam penilaian untuk menghidupkan gagak ukirnya dan memulai kembali karier supervillainnya – jelas telah digagalkan oleh kombinasi kuda poni kayu yang kikuk dan rahasia kuliner keluarga Plum. Dengan erangan pelan, dia menjatuhkan ukiran gagaknya (yang mendarat dengan bunyi 'buk' yang tidak mengesankan) dan menghilang ke dalam bayang-bayang koridor terdekat. Tidak ada yang melihatnya pergi, terlalu sibuk mencoba memahami implikasi biskuit jahe dalam konteks pendidikan supervillain.
+
+## Epilog yang Rapuh dan Beraroma Jahe
+
+Tidak ada pemenang yang diumumkan malam itu. Kompetisi "Artefak Ukiran Penguasa" secara diam-diam dibatalkan, atau mungkin hanya ditunda tanpa batas waktu. Golem Seraphina dinonaktifkan (dengan sedikit kesulitan dan penggunaan obeng yang strategis). Dia terlihat duduk termenung di sudut, membelai kepala kayu Golemnya, mungkin merenungkan sifat fana dari ambisi jahat di hadapan resep penganan yang bagus.
+
+Gun Pratama dengan hati-hati mengambil kembali kuda poni mahoninya. Ada sedikit goresan di bagian bawahnya akibat benturan dengan kaca pembesar, tapi selain itu, ia tetap utuh dan sama sekali tidak mengancam. Dia mengangkat bahu. Mungkin dunia memang belum siap untuk dominasi melalui kelucuan.
+
+Kepala Sekolah Voldemar Plum, setelah pulih dari keterkejutannya, tampak agak ceria. Kehilangan kaca pembesar antik memang menyedihkan, tapi penemuan kembali resep legendaris Nenek Mildred adalah kompensasi yang tak terduga. Ada rumor bahwa dia mulai bereksperimen di dapur staf keesokan harinya, meninggalkan aroma jahe dan kayu manis yang aneh di lorong-lorong AKETAKAT.
+
+Nasib Profesor Corvus tetap menjadi misteri. Beberapa mengatakan dia melarikan diri ke pengasingan sukarela di sebuah pulau terpencil tempat dia sekarang mengukir kelapa untuk turis. Yang lain berteori dia diculik oleh serikat pembuat biskuit internasional yang ingin membungkam resep Nenek Mildred.
+
+Desas-desus tentang "Ukiran Utama" memudar. Mungkin itu memang hanya legenda, pengalih perhatian dari kebosanan kurikulum supervillain. Atau mungkin, hanya mungkin, Bloop tahu sesuatu. Petugas kebersihan amorf itu terlihat sibuk membersihkan pecahan kaca dan serpihan kayu di Aula Besar, mengeluarkan serangkaian suara 'bloop' lembut yang, jika didengarkan dengan sangat saksama dan dengan imajinasi yang cukup liar, hampir terdengar seperti tawa kecil yang teredam dan berlendir.
+
+Kehidupan di Akademi Kejahatan Estetis "Karya Tangan Kematian" kembali ke keadaan normal yang absurd. Gun terus mengukir binatang-binatang kayu yang ramah, Seraphina mulai merancang cetak biru untuk pasukan boneka yang lebih kecil dan lebih licik, dan aroma biskuit jahe sesekali tercium dari kantor kepala sekolah. Apakah ada di antara mereka yang benar-benar akan menjadi supervillain yang sukses? Masih harus dilihat. Tapi setidaknya, mereka semua menjadi sangat ahli dalam seni ukir tangan. Dan mungkin, hanya mungkin, itulah poin utamanya selama ini. Atau mungkin juga tidak. Sulit untuk mengatakannya dengan pasti di tempat seperti AKETAKAT.
+
+---
+**Illustration:** "An absurdly chaotic scene inside a dimly lit, Gothic-disco fusion school hall. In the center, a small wooden golem with glowing red eyes swings its stiff arms menacingly near a panicked, plump man in a tweed suit (Headmaster Plum) staring aghast at the shattered remains of an ornate magnifying glass on the floor, revealing a tiny microfilm canister. Nearby, a student (Gun) looks bewildered, clutching a beautifully carved but harmless wooden pony. Another student (Seraphina) facepalms beside the golem. In the background, a stern woman in a crow-like hairstyle (Professor Corvus) drops a large wooden raven statue and slips into the shadows. Weird carvings and nervous students litter the background. The overall mood is frantic, bizarre, and darkly humorous, with an undercurrent of ginger biscuits."

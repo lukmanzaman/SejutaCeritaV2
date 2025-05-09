@@ -1,0 +1,66 @@
+# Ode untuk Jarum yang Goyah
+
+## Prolog Basah Kuyup dan Sedikit Lengket
+
+Karamnya *S.S. Euphoria*, sebuah kapal pesiar yang namanya terdengar seperti merek obat batuk sirup dengan efek samping halusinogenik ringan, bukanlah peristiwa yang disebabkan oleh fenomena alam yang megah seperti amukan Poseidon atau pertemuan intim dengan gurita raksasa yang sedang kesal karena jadwal tidurnya terganggu. Tidak, penyebabnya jauh lebih… domestik. Dan lengket.
+
+Semua bermula dari perdebatan sengit antara Profesor Alistair Bumbleforth, seorang pria yang dedikasinya pada gramafon hanya bisa disaingi oleh kecintaannya pada rompi wol berpola argyle yang meragukan, dengan Barnaby Grumblesnatch, seorang kolektor perangko langka yang kebetulan juga menjabat sebagai Kapten kapal tersebut karena alasan birokrasi yang terlalu rumit dan membosankan untuk dijelaskan di sini (melibatkan taruhan yang hilang, seekor flamingo bernama Nigel, dan kesalahpahaman tentang definisi 'kompetensi maritim'). Perdebatan mereka, yang terjadi di Ruang Dansa Berlapis Beludru Merah Marun, adalah tentang apakah getaran dari langkah dansa para penumpang dapat secara signifikan mempengaruhi kualitas reproduksi suara dari sebuah piringan hitam langka berisi rekaman suara dengkuran badak Sumatera.
+
+Profesor Bumbleforth bersikeras bahwa getaran tersebut menciptakan distorsi harmonik yang tidak dapat ditoleransi oleh telinga yang beradab. Kapten Grumblesnatch, di sisi lain, berpendapat bahwa satu-satunya hal yang tidak dapat ditoleransi adalah Profesor yang terus-menerus memindahkan gramafon kesayangannya ke tengah lantai dansa setiap kali lagu favoritnya – sebuah polka Bavaria yang dimainkan dengan banjo dan theremin – diputar.
+
+Di tengah argumen yang semakin memanas, melibatkan gestur tangan yang berlebihan dan penggunaan metafora yang melibatkan sayuran akar, sebuah nampan berisi *crème brûlée* dalam jumlah yang tidak bertanggung jawab, yang dibawa oleh seorang pelayan yang gugup bernama Kevin (yang kariernya di industri perhotelan tampaknya ditakdirkan untuk selalu berakhir dengan insiden lengket), tersandung kabel gramafon. *Crème brûlée* tersebut, dengan lintasan balistik yang mengesankan, mendarat tepat di panel kontrol navigasi utama kapal. Panel tersebut, yang dirancang oleh perusahaan yang sama yang membuat pemanggang roti yang cenderung membakar roti hanya di satu sisi, bereaksi terhadap invasi custard manis tersebut dengan cara yang sama seperti seorang bangsawan Victoria yang tiba-tiba disajikan sepiring jangkrik goreng: panik total dan mati seketika.
+
+*S.S. Euphoria*, kehilangan arah dan kendali, menabrak satu-satunya gundukan batu karang di hamparan laut biru yang luas sejauh mata memandang – sebuah gundukan yang, menurut peta kelautan terbaru (yang tersimpan di laci meja Kapten, di bawah tumpukan katalog perangko), secara resmi diberi nama "Karang Ketidakberuntungan yang Ironis".
+
+## Pulau Ketidaknyamanan Kronis
+
+Di antara serpihan kayu mahoni yang mahal dan pelampung berbentuk bebek karet raksasa yang kempis secara menyedihkan, tiga sosok berhasil mencapai daratan sebuah pulau kecil yang tampak seperti hasil persilangan antara surga tropis dan tempat pembuangan akhir untuk topi-topi yang ketinggalan zaman.
+
+Yang pertama adalah Profesor Alistair Bumbleforth, basah kuyup tetapi memeluk gramafon kesayangannya seolah-olah itu adalah satu-satunya sumber kehangatan di alam semesta (yang, mengingat kualitas rompi wolnya saat basah, mungkin tidak sepenuhnya salah). Gramafon itu, sebuah model "His Master's Voice" antik dengan corong kuningan besar yang sedikit penyok, secara ajaib selamat hampir tanpa goresan, kecuali aroma samar karamel terbakar. Bersamanya terdampar sekotak piringan hitam yang terbungkus lapisan lilin kedap air – sebuah tindakan pencegahan yang dianggap berlebihan oleh banyak orang, tetapi kini terbukti sebagai visi kenabian tingkat tinggi.
+
+Yang kedua adalah Seraphina Piffle-Smythe, seorang wanita yang definisi 'bencana' adalah ketika manikurnya terkelupas atau sampanye yang disajikan kurang dingin. Dia duduk di atas sebuah koper Louis Vuitton yang mengapung, memandang pantai berpasir putih dengan ekspresi jijik seolah-olah pasir itu secara pribadi telah menghina pilihan sepatunya. "Oh, celaka," gumamnya, lebih ditujukan pada kondisi rambutnya daripada situasi genting mereka. "Apakah di sini ada layanan kamar? Aku butuh *blow-dry*, segera."
+
+Yang ketiga, dan mungkin yang paling tenang di antara mereka, adalah seekor kapibara. Tidak ada yang tahu pasti bagaimana kapibara ini bisa berada di *S.S. Euphoria*. Beberapa teori beredar di kalangan penumpang sebelum bencana: ia memenangkan tiket dalam undian amal, ia adalah penumpang gelap yang sangat pandai menyamar sebagai sandaran kaki berbulu, atau ia adalah penjelmaan dewa air tawar yang sedang berlibur. Apapun alasannya, kapibara itu, yang kemudian oleh Profesor Bumbleforth (dalam momen inspirasi yang meragukan) diberi nama Reginald, kini duduk dengan tenang di pasir, mengunyah sehelai rumput laut dengan ekspresi filosofis.
+
+Pulau itu sendiri adalah sebuah mahakarya absurditas geografis. Pantainya memang berpasir putih, tetapi diselingi oleh tumpukan kancing warna-warni yang berkilauan di bawah sinar matahari. Pohon-pohon palemnya menghasilkan buah kelapa yang berbentuk seperti teko teh. Dan satu-satunya sumber air tawar adalah mata air kecil yang mengeluarkan air soda rasa jeruk nipis – sebuah fakta yang disambut dengan keluhan oleh Seraphina ("Terlalu banyak gelembung, membuatku kembung") dan antusiasme berlebihan oleh Profesor Bumbleforth ("Luar biasa! Ini akan sempurna untuk membersihkan jarum gramafon!").
+
+Narator, yang saat ini sedang bersembunyi di balik pohon kelapa berbentuk teko dan sedikit menyesali pilihan kariernya, merasa perlu untuk menambahkan bahwa pulau ini tidak terdaftar di peta manapun, kemungkinan besar karena para kartografer sebelumnya menganggap keberadaannya terlalu konyol untuk dianggap serius. Atau mungkin mereka hanya tidak suka air soda rasa jeruk nipis.
+
+## Simfoni Keselamatan yang Meragukan
+
+Hari-hari berlalu dalam kabut keluhan Seraphina, obsesi Profesor Bumbleforth pada gramafonnya, dan ketenangan Reginald yang membingungkan. Profesor menghabiskan waktunya mencoba memperbaiki penyok kecil di corong kuningan menggunakan kerang dan sepotong kayu apung, sambil sesekali menguliahi Reginald tentang nuansa interpretasi opera Italia era pra-Verdi. Seraphina mencoba membangun tempat berlindung menggunakan gaun malam sutranya dan beberapa daun palem besar, sebuah usaha yang lebih menyerupai instalasi seni modern yang gagal daripada tempat tinggal yang layak. Reginald, sementara itu, menemukan cara membuka kelapa berbentuk teko menggunakan giginya yang mengesankan dan tampak cukup puas dengan air soda tersebut.
+
+Salah satu piringan hitam dalam koleksi Profesor Bumbleforth menarik perhatian narator (yang mulai merasa sedikit bosan). Piringan hitam itu terbungkus dalam sampul polos berwarna krem, dengan judul yang ditulis tangan menggunakan tinta cumi-cumi (jangan tanya dari mana Profesor mendapatkannya): *"Sonata untuk Camar Patah Hati dalam C Minor, Plus Instruksi Darurat Rakit (Opsional)"*. Profesor sendiri tampaknya menganggap piringan hitam ini sebagai lelucon atau mungkin kesalahan label. Dia belum pernah memainkannya. "Terlalu eksperimental," gumamnya suatu kali kepada Reginald, yang hanya mengedipkan mata perlahan. Detail ini, tentu saja, tampak tidak penting saat itu, tenggelam dalam drama sehari-hari tentang siapa yang menggunakan cangkang kelapa terakhir untuk minum air soda.
+
+Upaya mereka untuk menarik perhatian dunia luar sama absurdnya. Profesor mencoba menggunakan corong gramafon untuk memantulkan sinar matahari, tetapi hanya berhasil menyilaukan seekor kepiting yang lewat. Seraphina menulis "TOLONG" besar-besaran di pasir menggunakan lipstik mahalnya, tetapi air pasang mengubahnya menjadi "TOL OL" yang membingungkan. Reginald, di sisi lain, hanya terus mengunyah.
+
+Situasi memuncak ketika badai tropis tiba-tiba mendekat. Angin menderu, mengancam akan menerbangkan tempat berlindung reyot Seraphina dan, yang lebih penting bagi Profesor, gramafon kesayangannya. "Kita harus melakukan sesuatu!" seru Profesor, matanya liar memandang ombak yang semakin ganas. "Kita butuh... musik! Untuk menenangkan badai!"
+
+"Oh, jangan konyol, Alistair," bentak Seraphina, mencoba menahan topinya (yang terbuat dari daun lontar dan bros berlian). "Yang kita butuhkan adalah perahu! Atau helikopter! Atau setidaknya payung yang lebih besar!"
+
+Dalam keputusasaan, mata Profesor tertuju pada piringan hitam bersampul krem itu. *"Sonata untuk Camar Patah Hati..."* Dengan tangan gemetar, dia meletakkannya di piringan putar gramafon, memutar engkolnya dengan energi panik, dan menjatuhkan jarumnya.
+
+Alih-alih musik yang menenangkan atau instruksi pembuatan rakit yang jelas, gramafon itu mengeluarkan serangkaian suara melengking, berderit, dan bunyi 'plonk' yang aneh, diselingi oleh apa yang terdengar seperti rekaman seseorang yang mencoba menirukan suara lumba-lumba sambil berkumur air soda jeruk nipis. Itu adalah musik terburuk yang pernah didengar siapa pun. Bahkan Reginald berhenti mengunyah sejenak, menatap gramafon dengan ekspresi yang bisa diartikan sebagai kebingungan eksistensial atau gangguan pencernaan ringan.
+
+"Sudah kubilang itu eksperimental!" raung Profesor di atas deru angin.
+
+Namun, sesuatu yang aneh terjadi. Di kejauhan, di tengah ombak yang menggila, muncul sirip-sirip. Bukan hiu. Lumba-lumba. Banyak sekali lumba-lumba. Mereka berenang lurus ke arah pulau, mengabaikan badai, seolah terpanggil oleh simfoni mengerikan yang keluar dari gramafon.
+
+Ternyata, "Sonata untuk Camar Patah Hati" bukanlah musik sama sekali. Itu adalah hasil dari proyek penelitian kelautan rahasia yang gagal total dari tahun 1970-an, yang bertujuan untuk berkomunikasi dengan lumba-lumba menggunakan frekuensi audio yang tidak konvensional. Rekaman itu secara tidak sengaja tercampur dengan efek suara untuk film dokumenter tentang kehidupan burung camar dan beberapa instruksi darurat yang direkam oleh teknisi suara yang bosan. Entah bagaimana, piringan hitam ini berakhir di tangan seorang kolektor eksentrik yang menjualnya kepada Profesor Bumbleforth di sebuah pasar loak di Penzance, mengklaimnya sebagai "karya avant-garde yang sangat langka". Frekuensi aneh itu, yang terdengar mengerikan bagi telinga manusia (dan mungkin kapibara), adalah sinyal "panggilan makan malam darurat" bagi subspesies lumba-lumba hidung botol lokal yang secara genetik dimodifikasi untuk meresponsnya (eksperimen itu benar-benar *sangat* gagal).
+
+Lumba-lumba itu mengerumuni pantai, menciptakan keributan yang cukup untuk menarik perhatian sebuah kapal patroli penjaga pantai yang kebetulan sedang mencari penyelundup keju ilegal di area tersebut (ini adalah wilayah perairan yang aneh).
+
+## Epilog yang Sedikit Mengecewakan
+
+Mereka diselamatkan. Profesor Bumbleforth dipuji sebagai pahlawan karena "musik penyelamatnya", meskipun dia sendiri tidak begitu mengerti bagaimana caranya. Dia sekarang sedang mempertimbangkan untuk menulis sebuah makalah akademis tentang "Aplikasi Akustik Non-Tradisional dalam Situasi Maritim Genting".
+
+Seraphina Piffle-Smythe segera mengeluh tentang kurangnya pilihan canapé di kapal penyelamat dan menuntut sambungan Wi-Fi untuk memperbarui status media sosialnya tentang "pengalaman *survival chic*-nya yang mengerikan".
+
+Reginald si kapibara ditawari kontrak sebagai model untuk merek air soda jeruk nipis terbaru, sebuah tawaran yang diterimanya dengan ketenangan yang sama seperti saat dia menghadapi kapal karam.
+
+Narator? Ah, narator memutuskan sudah waktunya mencari pekerjaan yang tidak terlalu melibatkan kemungkinan terdampar di pulau dengan pecinta gramafon, sosialita pengeluh, dan hewan pengerat semi-akuatik yang penuh teka-teki. Mungkin menjadi akuntan. Kedengarannya aman. Meskipun, siapa tahu, mungkin dunia akuntansi juga punya absurditasnya sendiri. Setidaknya, kecil kemungkinan melibatkan *crème brûlée* dan panel navigasi. Kecil kemungkinannya.
+
+Dan gramafon itu? Ia kini dipajang di museum maritim lokal, di bawah plakat bertuliskan: "Gramafon yang Menenangkan Badai dan Memanggil Lumba-lumba". Tidak ada yang menyebutkan tentang *crème brûlée*. Sejarah, seperti biasa, ditulis oleh para penyintas yang memiliki cerita paling aneh (atau paling lengket).
+
+---
+**Illustration:** "A slightly dented vintage gramophone with a large brass horn sits precariously on a tropical beach littered with colorful buttons. Professor Alistair Bumbleforth, a man in a dubious argyle wool vest, frantically cranks the gramophone. Nearby, Seraphina Piffle-Smythe, a socialite in a tattered silk evening gown, uses a large seashell as a makeshift vanity mirror, looking annoyed. A calm capybara (Reginald) wearing a tiny, imaginary bowler hat sits beside the gramophone, munching on seaweed shaped like a teacup. In the background, coconut trees shaped like teapots stand silhouetted against a stormy sky, and a half-sunken cruise ship lists in the turquoise water. The style is whimsical, slightly chaotic, and absurdly detailed."

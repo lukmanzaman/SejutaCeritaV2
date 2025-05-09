@@ -1,0 +1,92 @@
+# Balada Pipa Bocor dan Badger Cerdas
+
+## Prolog: Kedatangan Sang Ahli (Yang Sebenarnya Lebih Suka Jamur)
+
+Baskoro Pusponegoro, pemegang sertifikat Ahli Irigasi Kelas III (dengan catatan kaki kecil yang menyatakan kelulusannya lebih karena panitia ujian kelelahan daripada keahliannya), memandang Desa Saluran Mampet dengan antusiasme setara memandang formulir pajak yang sudah jatuh tempo. Desa itu, sejujurnya, tidak terkenal karena saluran airnya yang lancar. Namanya saja sudah merupakan peringatan. Namun, kali ini situasinya lebih genting dari biasanya. Ladang Pak Sobirin, pemasok tunggal lobak ungu dengan reputasi membentang hingga ke pasar kecamatan sebelah (meski reputasinya lebih banyak dibumbui cerita daripada fakta), kini keringnya minta ampun. Tanah merekah seperti senyum politisi setelah pemilu, dan lobak-lobaknya layu dengan ekspresi putus asa yang biasanya hanya terlihat pada orang yang baru menyadari dompetnya ketinggalan di angkot.
+
+Tugas Baskoro jelas: cari tahu kenapa air berhenti mengalir, perbaiki, lalu secepatnya kembali ke hobinya yang lebih membahagiakan – mengklasifikasikan spora jamur langka berdasarkan tingkat kebosanannya. Ia menggenggam erat senjatanya, bukan pistol atau pedang laser, melainkan sebuah kunci Inggris multifungsi warisan kakek buyutnya yang konon pernah bekerja sebagai tukang reparasi jam kukuk di istana Sultan Yogyakarta. Kunci Inggris ini memiliki reputasi tersendiri: lebih sering menimbulkan masalah baru daripada menyelesaikan yang lama, tapi Baskoro menyukainya karena gagangnya pas untuk menggaruk punggung. Ia menjulukinya "Palu Pembujuk Pipa", sebuah nama yang optimis namun jarang terbukti akurat.
+
+Belum sempat Baskoro menurunkan tas ranselnya yang berbau tanah lembap dan sedikit aroma biskuit basi (ia punya kebiasaan menyimpan biskuit mari Regal kedaluwarsa sebagai "bekal darurat eksistensial"), sebuah sosok muncul dari balik kantor kepala desa. Sosok itu adalah Ibu Retno Wulandari, perwakilan resmi dari Dinas Pengairan dan Pengelolaan Lumut Mengambang (sebuah nama departemen yang terdengar sibuk tapi tak seorang pun yakin apa sebenarnya yang mereka kelola selain rapat mingguan). Ibu Retno memeluk erat sebuah buku tebal berjilid kulit sintetis warna beige kusam: Manual Prosedur Standar Irigasi 7B, Sub-bagian 14, Paragraf Zeta (Revisi Musim Kemarau 1987). Tatapannya setajam silet, senyumnya sekaku papan pengumuman.
+
+"Ah, Tuan Pusponegoro," sapanya, nadanya seperti pengumuman kereta api yang tertunda tanpa batas waktu. "Tepat waktu. Sesuai jadwal kedatangan di lampiran formulir K-12/bis. Penyumbatan ini sangat tidak prosedural."
+
+Baskoro hanya mengangguk pelan, merasakan semangat petualangannya menyusut seukuran kacang polong. Bekerja dengan Ibu Retno berarti setiap langkah akan diukur, dicatat rangkap tiga, dan dibandingkan dengan manual yang kemungkinan terakhir kali relevan saat dinosaurus masih mempertimbangkan karir di bidang properti. Saat ia membungkuk untuk memeriksa katup utama dekat gerbang desa, sesuatu menarik perhatiannya. Di antara kerikil dan debu, tergeletak sebuah batu kerikil kecil yang aneh. Batu itu bulat sempurna, permukaannya halus licin seperti baru keluar dari mesin poles kosmik, berkilauan samar di bawah sinar matahari pagi. Entah kenapa, Baskoro memungutnya dan memasukkannya ke saku kemejanya, di sebelah bungkus biskuit Regal yang sudah remuk. Mungkin bisa jadi pemberat kertas yang menarik, pikirnya.
+
+## Misteri Puding Tapioka Beraroma Lavender
+
+Penyelidikan dimulai di saluran irigasi primer yang seharusnya mengairi ladang Pak Sobirin. Kata "seharusnya" di sini memegang peranan penting, karena alih-alih air jernih atau bahkan lumpur kecoklatan yang wajar, saluran itu dipenuhi substansi aneh. Warnanya putih susu, konsistensinya seperti puding tapioka yang terlalu lama didiamkan di suhu ruangan, dan yang paling membingungkan, mengeluarkan aroma samar lavender yang mengingatkan Baskoro pada pengharum toilet di kantor dinas lama.
+
+"Ini," kata Baskoro, menusuk substansi itu dengan ujung Palu Pembujuk Pipa-nya, "jelas bukan air."
+
+Ibu Retno segera membuka Manual 7B-nya, jari telunjuknya menelusuri halaman dengan kecepatan mengkhawatirkan. "Manual Bab 3, Pasal 11, ayat 4a: Jenis-jenis penyumbatan umum meliputi sedimen lumpur, sampah organik, bangkai hewan pengerat kecil, dan occasionally, mainan anak-anak yang terbawa arus. Tidak ada entri untuk... 'puding beraroma bunga'."
+
+"Mungkin revisi tahun 1987 belum mengantisipasi perkembangan kuliner di saluran irigasi?" Baskoro bergumam, lebih pada dirinya sendiri. Ia memutuskan mencoba pendekatan yang lebih langsung. Mengambil ancang-ancang, ia mengayunkan Palu Pembujuk Pipa dan menghantam sisi beton saluran dengan bunyi 'KLANG!' yang memekakkan telinga. Puding lavender itu bergetar sedikit, tapi tidak terjadi apa-apa pada alirannya. Namun, sesuatu yang lain terjadi. Di ladang jagung terdekat, sebuah orang-orangan sawah yang tadinya berdiri kaku, tiba-tiba melakukan gerakan tarian Charleston singkat selama tiga detik sebelum ambruk kembali menjadi tumpukan jerami dan baju bekas.
+
+Baskoro dan Ibu Retno saling pandang. "Itu... tidak ada di manual," bisik Ibu Retno, wajahnya sedikit pucat.
+
+Narator cerita ini merasa perlu menambahkan sedikit konteks (meskipun sumbernya agak kabur dan mungkin tidak sepenuhnya akurat): Ada teori yang kurang populer di kalangan fisikawan partikel dan penggemar cerita rakyat bahwa getaran frekuensi tertentu yang dihasilkan oleh hantaman logam pada beton di dekat medan magnet lemah (seperti yang mungkin dihasilkan oleh Pembangkit Listrik Tenaga Mikrohidro desa) dapat menyebabkan animasi spontan singkat pada objek yang mengandung residu bio-organik statis, seperti jerami. Tentu saja, teori ini umumnya dianggap omong kosong, tapi kejadian barusan membuatnya sedikit lebih... menarik.
+
+Mereka memutuskan untuk menyusuri saluran ke arah hulu, berharap menemukan sumber puding misterius dan penyebab sebenarnya air berhenti mengalir. Perjalanan mereka dipenuhi keanehan-keanehan kecil yang membuat Ibu Retno semakin sering membolak-balik manualnya dengan panik. Di satu titik, mereka menemukan lingkaran-lingkaran sempurna di rerumputan tepi saluran, bukan seperti *crop circle* biasa, tapi terbuat dari bunga aster layu yang ditata rapi. Di titik lain, dari sebuah pipa pembuangan kecil yang menyembul dari tanah, terdengar suara samar seperti seseorang menyanyikan lagu opera dengan nada sumbang.
+
+"Anomali administratif tak terjadwal," gumam Ibu Retno setiap kali menemukan keanehan baru, seolah-olah memberi label birokrasi pada ketidakmasukakalan bisa membuatnya lebih bisa diterima.
+
+Baskoro, di sisi lain, lebih fokus pada fakta teknis: tekanan air di pipa-pipa cabang yang mereka periksa nyaris nol. Dan kemudian, mereka menemukan penemuan yang lebih membingungkan lagi. Sepanjang kurang lebih dua puluh meter, pipa besi galvanis standar yang seharusnya terpasang, telah diganti dengan pipa yang terbuat dari... biskuit mari Regal yang dipadatkan. Warnanya kecoklatan, sedikit berminyak, dan mengeluarkan aroma vanila samar yang bercampur dengan bau tanah basah.
+
+Baskoro berjongkok, menatap pipa biskuit itu dengan tatapan campur aduk antara ngeri dan familiar. Ia teringat pada simpanan biskuit basi di ranselnya. Mungkinkah ada hubungannya? Atau apakah ini hanya sebuah kebetulan kosmik yang melibatkan selera buruk dalam material konstruksi? Fokus mereka, bagaimanapun, masih pada mencari *penyumbatan* yang diasumsikan. Pipa biskuit ini, meskipun aneh, tampak kokoh (dalam artian biskuit yang dipadatkan bisa dianggap kokoh) dan tidak terlihat sebagai penyebab utama matinya aliran air ke ladang Pak Sobirin. Mereka salah besar.
+
+## Sarang Teknokrat Berkaki Empat
+
+Perjalanan menyusuri jejak pipa membawa mereka ke tepi Hutan Jati Gelisah, sebuah hutan yang dinamai demikian bukan karena pohon jatinya bisa gelisah (meskipun beberapa penduduk desa bersumpah pernah melihat pohon jati menari salsa saat bulan purnama), tetapi lebih karena suasananya yang entah kenapa selalu membuat orang merasa sedikit... cemas. Di sanalah letak reservoir utama desa, sebuah kolam buatan yang menampung air dari mata air pegunungan.
+
+Dan di sinilah teka-teki mulai terkuak, dengan cara yang paling tidak terduga. Reservoir itu hampir kosong. Bukan karena kekeringan, bukan karena kebocoran besar yang terlihat. Melainkan karena sesuatu yang jauh lebih terorganisir. Penutup saluran pembuangan utama reservoir, sebuah keran raksasa berbentuk roda kapal yang terbuat dari kuningan solid dan mungkin sudah ada sejak zaman kolonial, tampak sedikit longgar. Di sekitarnya, tanah menunjukkan jejak-jejak kaki kecil yang tak terhitung jumlahnya, serta serpihan-serpihan logam halus.
+
+Saat Baskoro mendekat untuk memeriksa, terdengar suara berderit ritmis dari bawah tanah di dekat pondasi keran. Ia memberi isyarat pada Ibu Retno untuk diam. Mereka menunggu. Perlahan, dari sebuah lubang yang tersembunyi di balik semak belukar, muncul sesosok makhluk. Bukan tikus, bukan kelinci. Itu adalah seekor badger (biul, *Melogale orientalis*), tapi bukan badger biasa. Ia mengenakan helm konstruksi mini yang terbuat dari batok kelapa, dan membawa semacam kunci pas miniatur yang tampak dibuat khusus. Di belakangnya, muncul beberapa badger lagi, beberapa membawa gulungan kabel serat optik ukuran mini, yang lain mendorong gerobak kecil berisi... jamur-jamur aneh yang berpendar redup.
+
+Ibu Retno ternganga. Manual 7B terlepas dari genggamannya dan jatuh ke tanah dengan bunyi 'gedebuk' yang tidak elegan. "Badger... dengan alat?" bisiknya tak percaya.
+
+Baskoro, sebaliknya, matanya berbinar. Bukan karena potensi bahaya atau absurditas situasi, tapi karena jamur-jamur berpendar itu. "Spesies baru! Mungkin *Mycena luminosa subterranea*!" gumamnya penuh semangat.
+
+Ternyata, Desa Saluran Mampet tanpa sadar telah menjadi rumah bagi koloni badger yang sangat cerdas dan memiliki bakat luar biasa di bidang teknik sipil bawah tanah. Mereka, sebut saja *Melogale Technokratis*, telah membangun jaringan terowongan dan sistem irigasi bawah tanah yang rumit untuk mengairi perkebunan jamur mereka sendiri – jamur yang membutuhkan kondisi kelembapan sangat spesifik. Air dari reservoir desa adalah sumber daya yang sempurna. Mereka telah secara sistematis melonggarkan keran raksasa sedikit demi sedikit setiap malam, mengalihkan sebagian besar aliran air ke jaringan bawah tanah mereka.
+
+Dan puding tapioka beraroma lavender? Itu adalah produk sampingan dari eksperimen mereka dalam menciptakan pupuk jamur super menggunakan pengharum ruangan lavender curian dari toko kelontong desa (mereka mengira itu adalah ekstrak nutrisi terkonsentrasi). Pipa biskuit? Itu adalah solusi sementara yang cerdik saat salah satu pipa utama mereka retak – mereka menggunakan biskuit mari Regal (dicuri dari dapur Pak Sobirin) yang dicampur dengan getah pinus sebagai bahan penambal darurat.
+
+Penyumbatan yang dicari Baskoro dan Ibu Retno tidak pernah ada. Yang ada adalah pencurian air skala besar yang dilakukan oleh sekelompok mamalia penggali yang terobsesi dengan hortikultura jamur.
+
+## Negosiasi Lintas Spesies dan Catatan Kaki Manual
+
+Konfrontasi tak terhindarkan. Seekor badger yang tampak lebih tua, dengan bekas luka di moncongnya dan mengenakan rompi keselamatan oranye ukuran boneka, maju sebagai perwakilan. Ia tidak berbicara bahasa manusia, tentu saja. Komunikasinya dilakukan melalui serangkaian ketukan kaki yang rumit dan cepat di atas sebidang tanah datar – semacam kode Morse versi tap-dance. Untungnya, seekor tupai yang tampak sangat stres bertengger di dahan pohon terdekat, bertindak sebagai penerjemah dadakan.
+
+"Kepala... Insinyur... Badger... bilang," cicit tupai itu, gemetar, "Anda... melanggar... zona... konstruksi... mereka... Minta... pergi... atau... hadapi... konsekuensi... bau... musang..."
+
+Ibu Retno, setelah berhasil memungut Manual 7B dan mengembalikan ketenangannya (atau setidaknya fasad ketenangannya), segera mengambil sikap birokratis. "Atas nama Dinas Pengairan dan Pengelolaan Lumut Mengambang," ia berkata dengan tegas, mengacungkan formulir P-38/Delta (Pemberitahuan Pelanggaran Penggunaan Sumber Daya Air Tanpa Izin), "saya nyatakan aktivitas pengalihan air ini ilegal sesuai Manual 7B, Bab 15, Pasal 3, ayat 1a sampai 1z!"
+
+Kepala Insinyur Badger mengetuk-ngetukkan kakinya dengan marah. Tupai penerjemah tampak semakin panik. "Dia... bilang... manual... Anda... tidak... berlaku... di... bawah... tiga... meter... dari... permukaan... tanah... Juga... bilang... manual... Anda... tidak... mempertimbangkan... hak... asasi... badger... untuk... bertani... jamur..."
+
+Negosiasi berlangsung alot. Ibu Retno bersikeras pada peraturan. Para badger bersikeras pada jamur mereka. Tupai penerjemah hampir pingsan karena stres menerjemahkan argumen tentang yurisdiksi air dan klasifikasi jamur.
+
+Di tengah kebuntuan itulah Baskoro melihat peluang. Bukan untuk menegakkan hukum, tapi untuk ilmu pengetahuan (dan mungkin sedikit keuntungan pribadi). "Bagaimana jika," ia menyela, berbicara perlahan kepada tupai, "kita mencapai kesepakatan? Kami butuh air untuk lobak ungu Pak Sobirin. Anda butuh... yah, air untuk jamur Anda. Mungkin ada jalan tengah?"
+
+Kepala Insinyur Badger berhenti mengetuk. Ia memiringkan kepalanya. Setelah serangkaian ketukan cepat lainnya, tupai itu menerjemahkan, "Dia... tanya... apa... tawaran... Anda... Manusia... Pengamat... Jamur?" (Rupanya para badger telah mengamati Baskoro dan hobinya).
+
+"Begini," kata Baskoro, idenya terbentuk. "Bagaimana jika Pak Sobirin setuju menyisihkan sebagian kecil lahannya, katakanlah... sepuluh persen, untuk menanam jenis jamur berpendar spesifik yang Anda butuhkan? Sebagai gantinya, Anda mengembalikan sebagian aliran air ke saluran irigasi desa, cukup untuk menjaga lobak ungunya tetap hidup."
+
+Terjadi keheningan sejenak, hanya diselingi suara ketukan kaki badger yang kali ini terdengar lebih seperti sedang berpikir keras. Akhirnya, Kepala Insinyur mengangguk kecil. Tupai itu menghela napas lega. "Dia... setuju... dengan... syarat... Anda... Manusia... Pengamat... Jamur... secara... pribadi... mengawasi... kualitas... miselium... dan... Anda... Manusia... Kertas... mengurus... dokumen... agar... tidak... ada... masalah... di... kemudian... hari."
+
+Ibu Retno tampak ragu. Perjanjian antar-spesies tentang kuota jamur jelas tidak tercakup dalam Manual 7B standar. Namun, setelah membolak-balik halaman dengan putus asa, ia menemukan sesuatu di bagian apendiks paling belakang. Apendiks Gamma, catatan kaki nomor 42, ditulis dengan huruf sangat kecil: *"Dalam kasus sengketa sumber daya dengan fauna non-primata yang menunjukkan tingkat kecerdasan organisasi dan/atau kemampuan teknik dasar, Perjanjian Pembagian Sumber Daya Lintas Spesies (PPSLS) dapat dipertimbangkan setelah pengajuan formulir Z-99 rangkap tujuh dan persetujuan dari Sub-Komite Hubungan Inter-Biologis Tak Terduga."* Wajahnya sedikit cerah. Ada preseden birokratis!
+
+Saat itulah Baskoro teringat sesuatu. Ia merogoh sakunya dan mengeluarkan batu kerikil bulat sempurna yang ditemukannya di dekat katup utama. Ia menunjukkannya pada Kepala Insinyur Badger. Badger itu melihat batu itu, lalu mengetuk-ngetuk kakinya dengan cepat ke arah salah satu badger teknisi yang membawa alat. Badger teknisi itu mengeluarkan sebuah benda dari kantongnya – sebuah *ball bearing* baja yang identik. Rupanya, batu kerikil itu adalah *ball bearing* yang terlepas dari mekanisme rumit yang mereka gunakan untuk memutar roda keran raksasa secara perlahan. Itu adalah petunjuk terakhir, kepingan puzzle yang mengkonfirmasi teori Baskoro (meskipun sejujurnya, aroma biskuit pada pipa sudah cukup meyakinkannya).
+
+## Epilog: Lobak Berpendar dan Apendiks Baru
+
+Kesepakatan tercapai. Para badger, dengan efisiensi yang mengagumkan, menyetel kembali mekanisme keran mereka untuk memungkinkan sebagian aliran air kembali ke saluran irigasi desa. Mereka juga berjanji akan menghentikan pembuangan puding lavender ke saluran utama, dan sebagai gantinya akan menyalurkannya melalui pipa tersembunyi ke air mancur dekoratif di alun-alun desa sebelah (yang hubungannya kurang harmonis dengan Desa Saluran Mampet).
+
+Beberapa minggu kemudian, kehidupan di Desa Saluran Mampet kembali ke kondisi normal yang sedikit ganjil. Ladang Pak Sobirin kembali hijau, meskipun lobak ungunya tahun ini sedikit lebih kecil dari biasanya. Namun, ada tambahan baru: di sudut ladangnya, kini tumbuh sepetak jamur aneh yang berpendar lembut di malam hari, memberikan cahaya redup yang romantis sekaligus sedikit menyeramkan. Pak Sobirin tidak terlalu senang, tapi setidaknya lobaknya selamat.
+
+Baskoro Pusponegoro sedang sibuk menulis monograf awal berjudul "Teknik Hortikultura Subterranean pada *Melogale Technokratis*: Studi Kasus Irigasi Inovatif dan Preferensi Nutrisi Berbasis Biskuit". Ia bahkan berhasil mengidentifikasi tiga subspesies baru jamur berpendar.
+
+Ibu Retno Wulandari sedang menyusun draf proposal untuk Apendiks baru di Manual 7B, yang berjudul "Protokol Standar Negosiasi Irigasi Lintas Spesies dengan Fauna Gali Berkesadaran Tingkat Menengah Hingga Tinggi, Termasuk Lampiran Formulir Z-99 (Revisi)".
+
+Dan narator cerita ini? Ia hanya bisa merenung tentang betapa tipisnya batas antara masalah teknik sipil biasa dan petualangan antar-spesies yang absurd. Dan betapa pentingnya selalu membawa bekal biskuit kedaluwarsa, karena kau tidak pernah tahu kapan itu bisa menjadi petunjuk penting dalam misteri irigasi yang melibatkan badger cerdas. Atau mungkin Baskoro yang sebenarnya menyelesaikan semuanya hanya karena dia kebetulan suka jamur? Detailnya mulai sedikit kabur, seperti ingatan tentang rasa puding tapioka beraroma lavender.
+
+---
+**Illustration:** "An absurd scene: A hyper-realistic badger wearing a tiny yellow construction helmet and an orange safety vest is arguing (via intricate tap-dancing) with a stern-looking human woman in a drab beige suit clutching a thick manual. Beside them, another human man with a slightly bewildered expression is excitedly examining glowing mushrooms sprouting from the ground. In the background, a giant, antique brass tap handle on a reservoir is clearly loose, and a section of pipe made visibly out of compressed biscuits runs into the ground. A stressed squirrel sits on a branch above, looking like it's trying to translate the badger's taps."

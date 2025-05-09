@@ -1,0 +1,116 @@
+# Elegi Kantong Kemeja dan Keangkuhan Unggas
+
+Profesor Adiwijaya Kusumanegara III – nama yang begitu megah hingga seringkali membutuhkan jeda napas di tengah pengucapannya – bukanlah orang biasa. Beliau adalah satu-satunya, sejauh yang diketahui peradaban (atau setidaknya sejauh yang diketahui oleh petugas sensus Kecamatan Sukamaju Mundur), praktisi terkemuka di bidang ‘ornitho-vestimentologi’. Bidang studi ini, yang ditemukan oleh Profesor sendiri pada suatu Selasa pagi yang membosankan setelah kehabisan teka-teki silang, berfokus pada hubungan simbiosis yang rumit dan seringkali diabaikan antara unggas dan berbagai jenis pakaian manusia. Lebih spesifik lagi, obsesi terkininya adalah kantong baju. Bukan sembarang kantong, tentu saja. Profesor Adiwijaya meyakini, dengan keyakinan yang biasanya hanya dimiliki oleh orang yang baru saja menemukan kaus kaki pasangannya setelah tiga minggu pencarian, bahwa desain kantong baju yang tepat dapat merevolusi interaksi manusia-unggas.
+
+"Sigit!" suara Profesor menggelegar dari laboratoriumnya, sebuah ruangan yang lebih mirip persilangan antara toko kain kiloan yang baru saja dirampok dan sarang burung unta yang sedang depresi. "Di mana laporan analisis aerodinamika kantong kemeja flanel kotak-kotak edisi terbatas musim gugur tahun 1987 itu?"
+
+Sigit Purnomo, ajudan Profesor yang setia sekaligus korban utama eksperimen-eksperimen anehnya, muncul dari balik tumpukan jurnal ilmiah usang tentang pola migrasi bebek mandarin yang tersesat di Antartika. Wajahnya memancarkan ekspresi lelah yang permanen, seolah jiwanya sudah lama menyerah dan hanya tubuhnya yang masih beroperasi berdasarkan instruksi samar. "Di bawah prototipe topi fedora anti-gravitasi yang gagal itu, Prof," jawab Sigit datar, sambil menunjuk ke arah sebuah benda kusut yang mengeluarkan dengungan rendah dan sesekali melayang beberapa senti sebelum jatuh lagi dengan bunyi ‘gedebuk’ menyedihkan. Tugas utama Sigit sebenarnya adalah memastikan persediaan teh melati Profesor – jenis spesifik yang hanya tumbuh di lereng gunung berkabut yang dijaga oleh suku kanibal vegetarian – tidak pernah kurang dari tiga teko penuh. Namun, deskripsi pekerjaannya seringkali meluas hingga mencakup hal-hal seperti ‘model uji coba pakaian berisiko tinggi’ dan ‘penenang sementara subjek penelitian unggas yang terlalu bersemangat’.
+
+Saat ini, Profesor Adiwijaya sedang berada di puncak karirnya, atau setidaknya di puncak tumpukan surat tagihan listrik yang belum dibayar. Beliau baru saja menerima hibah penelitian yang cukup besar – jumlah yang cukup untuk membeli pulau kecil di Pasifik, atau setidaknya persediaan teh melati untuk satu dekade – dari sebuah lembaga terhormat bernama ‘Yayasan Pelestarian Kegunaan Saku Samping Celana Jeans Ketat’. Tujuan hibah ini: membuktikan hipotesis paling berani (dan mungkin paling tidak waras) Profesor hingga saat ini. Hipotesis tersebut menyatakan bahwa kantong baju, jika dirancang dengan presisi geometris dan komposisi material yang tepat, dapat berfungsi sebagai ‘penarik perhatian visual dan feromonal’ yang jauh lebih efektif bagi burung merak jantan daripada ekor merak betina itu sendiri. Sebuah klaim yang berani, revolusioner, dan berpotensi membuat semua merak betina di dunia mengajukan gugatan diskriminasi massal.
+
+## Eksperimen Perdana di Taman Kota Kembang Kertas
+
+Taman Kota Kembang Kertas adalah sebuah ironi berjalan. Dinamai demikian karena harapan awal pendirinya agar taman itu dipenuhi bunga-bunga kertas warna-warni yang tahan lama dan minim perawatan, kenyataannya taman itu justru menjadi habitat favorit bagi sekawanan burung merak liar yang populasinya entah bagaimana terus bertambah meskipun tidak ada yang pernah melihat mereka kawin. Merak-merak ini terkenal angkuh, pemilih makanan, dan memiliki kecenderungan aneh untuk mencuri tutup pentil ban sepeda pengunjung.
+
+Di sinilah Profesor Adiwijaya memutuskan untuk melakukan uji coba lapangan pertamanya. Prototipe pertama, yang dijuluki ‘Kantong Pesona Primadona V1.0’, adalah sebuah mahakarya (atau bencana, tergantung sudut pandang) desain ornitho-vestimentologis. Terbuat dari bahan parasut bekas berwarna ungu neon yang menyilaukan, kantong itu dihiasi rumbai-rumbai panjang berwarna hijau stabilo yang bergoyang-goyang setiap kali pemakainya bergerak. Dan pemakai yang ‘beruntung’ itu, tentu saja, adalah Sigit.
+
+"Saya tidak yakin soal ini, Prof," ujar Sigit ragu, memandangi pantulan dirinya di jendela mobil van laboratorium Profesor yang kotor. Kemeja yang dipakainya adalah kemeja putih standar pegawai negeri, namun penambahan kantong ungu neon dengan rumbai hijau itu membuatnya terlihat seperti persilangan antara badut sirkus yang dipecat dan lampu disko berjalan. "Warna hijaunya… agak terlalu mirip dengan warna lumut di kamar mandi saya."
+
+"Nonsense, Sigit!" balas Profesor bersemangat, menyesuaikan posisi rumbai dengan pinset perak. "Menurut perhitungan spektral saya, kombinasi ungu neon dan hijau stabilo ini menghasilkan frekuensi visual yang secara teoritis tak tertahankan bagi retina merak jantan. Ini akan memicu respons 'penasaran-mendekat' naluriah mereka. Sains, Sigit, sains!"
+
+Dengan berat hati, Sigit melangkah keluar dari van dan berjalan menuju pusat taman, tempat sekawanan merak sedang sibuk mematuki remah-remah roti tawar yang sengaja ditinggalkan pengunjung sebelumnya (yang sekarang mungkin sedang bertanya-tanya mengapa sepedanya terasa kempes sebelah). Awalnya, tidak terjadi apa-apa. Merak-merak itu hanya melirik Sigit sekilas dengan tatapan meremehkan yang biasa mereka berikan pada siapapun yang tidak membawa kacang almond organik.
+
+Namun, ketika Sigit mulai berjalan lebih cepat, rumbai-rumbai hijau itu mulai bergoyang lebih energik. Dan saat itulah kekacauan dimulai. Bukan merak jantan yang tertarik. Sebaliknya, seekor merak betina tua yang terkenal galak tiba-tiba mengepakkan sayapnya dan berlari ke arah Sigit, mematuk-matuk rumbai hijau itu dengan agresif. Rupanya, warna hijau stabilo itu mengingatkannya pada jenis ulat bulu langka yang pernah ia cicipi di masa mudanya dan belum pernah ia temukan lagi.
+
+Kejadian ini memicu reaksi berantai. Merak-merak lain, mengira ada perebutan makanan lezat, ikut menyerbu Sigit. Situasi semakin memburuk ketika Pak Kardi, tukang es krim keliling yang sedang mangkal di dekat situ, melihat keributan tersebut. Pak Kardi, yang sedikit rabun jauh dan baru saja mengganti merek kacamata, mengira rumbai hijau stabilo Sigit adalah varian baru es loli rasa rumput laut eksotis yang sedang tren di kalangan anak muda. Dengan teriakan "Es Rumput Laut Spesial!", Pak Kardi mendorong gerobaknya ke arah Sigit, membunyikan belnya dengan antusias.
+
+Merak-merak, yang ternyata juga menyukai bunyi bel es krim (mungkin karena mengingatkan mereka pada bunyi lonceng makan malam di surga merak), kini terpecah perhatiannya. Sebagian masih mengejar Sigit, sebagian lain mengejar gerobak es krim Pak Kardi. Sigit, panik, mencoba berlari kembali ke van, namun tersandung akar pohon mahoni purba yang entah mengapa tumbuh tepat di tengah jalur pejalan kaki. Ia jatuh tersungkur, kantong ungunya robek sedikit, dan rumbai hijaunya tersangkut di gerobak es krim yang melaju kencang dikejar sekawanan unggas besar berwarna-warni.
+
+Profesor Adiwijaya mengamati semua itu dari dalam van dengan ekspresi campuran antara kecewa dan tertarik secara ilmiah. "Hmm," gumamnya sambil mencatat di buku hariannya. "Hipotesis awal perlu direvisi. Tampaknya ada korelasi tak terduga antara frekuensi visual hijau stabilo, memori kuliner merak betina, dan persepsi auditori tukang es krim rabun jauh. Menarik…"
+
+Sigit, sementara itu, berhasil bangkit dengan susah payah, hanya untuk menemukan bahwa salah satu merak telah berhasil mencuri dompetnya dari saku belakang celananya. Eksperimen pertama jelas merupakan kegagalan spektakuler.
+
+## Munculnya Sang Rival dan Feromon Sintetis
+
+Berita tentang kekacauan di Taman Kota Kembang Kertas menyebar lebih cepat daripada gosip di grup arisan ibu-ibu kompleks. Dan berita itu sampai ke telinga Dr. Esmeralda Sutjipto, seorang figur yang disegani (dan sedikit ditakuti) di kalangan akademisi yang mempelajari unggas. Dr. Esmeralda adalah pakar terkemuka di bidang ‘psikologi aviary komparatif’, sebuah disiplin ilmu yang mencoba memahami mengapa burung camar suka mencuri kentang goreng dan mengapa burung hantu terlihat begitu bijaksana padahal mungkin hanya mengantuk.
+
+Dr. Esmeralda menganggap teori dan metode Profesor Adiwijaya bukan hanya tidak ilmiah, tapi juga merupakan penghinaan terhadap martabat spesies merak. "Menggunakan kantong baju norak untuk menarik perhatian mereka?" cemoohnya dalam sebuah wawancara eksklusif dengan majalah ‘Dunia Unggas & Tetangganya’. "Itu sama saja dengan mencoba merayu seorang ratu dengan sebungkus keripik singkong rasa keju! Profesor Kusumanegara itu tidak mengerti jiwa merak. Mereka adalah makhluk agung, penuh kebanggaan, dan memiliki selera estetika yang jauh melampaui pemahaman manusia biasa!"
+
+Sebagai bukti, Dr. Esmeralda sering membawa serta merak peliharaannya yang bernama "Caesar Augustus Merakus". Caesar bukan merak biasa. Bulunya lebih berkilau, kiprahnya lebih anggun, dan tatapannya lebih menghakimi daripada gabungan seluruh juri kontes kecantikan tingkat provinsi. Caesar hanya mau makan biji bunga matahari organik yang diimpor langsung dari lereng Alpen Swiss, minum air mineral dari mata air Fiji, dan mendengarkan musik klasik karya Mozart (tapi hanya komposisi piano solo, ia menganggap orkestra terlalu berisik). Dr. Esmeralda mengklaim Caesar adalah bukti hidup kecerdasan dan kehalusan budi pekerti kaum merak.
+
+Persaingan ini justru memicu semangat Profesor Adiwijaya. "Ah, Esmeralda! Dia tidak pernah mengerti keindahan sains terapan yang berantakan!" serunya sambil mondar-mandir di laboratoriumnya. "Dia terlalu sibuk memanjakan merak sombongnya itu! Kita harus buktikan dia salah, Sigit! Kita butuh pendekatan yang lebih… *primal*!"
+
+Maka, lahirlah prototipe kedua: ‘Kantong Baju Resonansi Feromon Merak Sintetis Mark II’. Kali ini, Profesor meninggalkan pendekatan visual murni dan beralih ke ranah olfaktori. Kantong baju baru ini (kali ini berwarna cokelat tanah yang membosankan, agar tidak menarik perhatian tukang es krim lagi) dilengkapi dengan sebuah chip mikro revolusioner. Chip ini, hasil kolaborasi rahasia dengan seorang ahli kimia parfum eksentrik yang tinggal di gua terpencil, dirancang untuk mengeluarkan aroma sintetis yang menurut perhitungan kompleks Profesor adalah afrodisiak merak paling poten yang pernah ada.
+
+"Apa… apa baunya ini, Prof?" tanya Sigit hati-hati, mengendus kantong Mark II dengan curiga. Ada aroma aneh yang menguar darinya.
+
+"Ah, itu!" Profesor berseri-seri. "Itu adalah simfoni aroma yang sempurna! Perpaduan subtil antara ekstrak durian matang pohon kualitas super, sedikit *hint* tanah basah setelah hujan pertama di musim kemarau, dan – ini bagian jeniusnya – jejak molekuler dari kaus kaki katun yang sedikit lembab dan terlupakan di bawah sofa selama kurang lebih tiga minggu dua hari!"
+
+Sigit mundur selangkah. "Kaus kaki… basah?"
+
+"Tepat! Riset awal saya menunjukkan bahwa merak jantan memiliki reseptor olfaktori yang sangat sensitif terhadap senyawa organik kompleks yang terbentuk dalam kondisi lembab dan sedikit terabaikan. Ini membangkitkan naluri teritorial dan… yah, ketertarikan romantis mereka. Jangan tanya kenapa, Sigit. Itu sains!" Profesor tampak sangat bangga dengan penemuannya. Namun, saat memasang chip mikro itu ke dalam lapisan kantong, tangannya sedikit gemetar karena terlalu banyak minum teh melati. Sebuah sekrup kecil berwarna perak, salah satu dari tiga sekrup yang menahan penutup chip, terlihat sedikit longgar, bergoyang-goyang nyaris tak kentara. Tapi Profesor, dalam euforia ilmiahnya, tidak menyadarinya.
+
+## Uji Coba Kedua: Lebih Banyak Masalah Daripada Merak
+
+Dengan perasaan was-was yang jauh lebih besar daripada sebelumnya, Sigit kembali ke Taman Kota Kembang Kertas, kali ini mengenakan kemeja cokelat tanah dengan Kantong Baju Mark II terpasang rapi. Aroma aneh – campuran durian, tanah basah, dan kaus kaki terlupakan – mulai menguar samar di udara.
+
+Kali ini, efeknya instan dan jauh lebih luas dari yang diperkirakan.
+
+Pertama, seekor merak jantan muda, yang tadinya sedang asyik mencoba membuka bungkus permen karet bekas, tiba-tiba berhenti. Hidungnya (atau apa pun yang dipakai merak untuk mencium) berkedut-kedut. Matanya melebar. Ia mengeluarkan suara serak aneh dan mulai berjalan mendekati Sigit dengan langkah ragu-ragu, seolah ditarik oleh kekuatan tak terlihat.
+
+"Berhasil!" bisik Profesor dari dalam van melalui alat komunikasi mini yang diselipkan di telinga Sigit.
+
+Namun, keberhasilan itu berumur pendek. Detik berikutnya, seekor merpati pos yang sedang terbang tinggi tiba-tiba menukik tajam dan mendarat di bahu Sigit, mencoba menyelipkan surat ke dalam kantong Mark II. Rupanya, aroma itu entah bagaimana mirip dengan bau penanda feromon yang digunakan di kantor pos pusat regional. Sigit terkejut dan hampir terjatuh.
+
+Kemudian, dari balik semak-semak, muncul sekelompok kucing liar dengan mata berbinar-binar. Mereka mengeong-ngeong lapar, jelas mengira aroma aneh itu adalah jenis baru makanan kucing gourmet rasa durian-kaus kaki yang revolusioner. Mereka mulai menggesek-gesekkan badan ke kaki celana Sigit.
+
+Situasi semakin absurd ketika seorang pria berkemeja batik rapi, membawa map tebal, mendekati Sigit dengan ekspresi sangat ingin tahu. "Permisi, Pak," sapanya sopan. "Saya petugas dari Badan Pusat Statistik. Sedang melakukan sensus penduduk. Tapi saya harus bertanya, parfum Bapak merek apa ya? Aromanya sangat… unik. Saya perlu mencatat komposisi kimianya untuk data demografi preferensi aroma nasional."
+
+Sigit hanya bisa melongo, dikelilingi oleh seekor merak yang bingung, seekor merpati pos yang ngotot, sekawanan kucing lapar, dan seorang petugas sensus yang terlalu berdedikasi.
+
+Dan puncaknya, dari arah lain taman, muncul Dr. Esmeralda Sutjipto, berjalan anggun dengan Caesar Augustus Merakus di sampingnya. Caesar, sang merak bangsawan, terlihat jelas tertarik oleh aroma aneh itu. Ia memiringkan kepalanya, bulu ekornya sedikit mengembang, namun ekspresinya menunjukkan kebingungan yang mendalam. Seolah ia mencium sesuatu yang sangat menarik tapi sekaligus sangat tidak pantas menurut standar kelas atasnya.
+
+"Adiwijaya!" seru Dr. Esmeralda, matanya menyala marah saat melihat Sigit dan kekacauan di sekelilingnya. "Apa yang kau lakukan pada makhluk-makhluk malang ini?! Ini adalah pelecehan olfaktori antarspesies! Kau mengganggu keseimbangan ekosistem taman dengan aroma kaus kaki busukmu itu!"
+
+## Klimaks Ultrasonik dan Kebijaksanaan Perajut Syal
+
+Perdebatan sengit pun tak terhindarkan. Profesor Adiwijaya keluar dari van, siap mempertahankan mahakarya feromonalnya. Dr. Esmeralda menuduhnya tidak beretika dan merendahkan kecerdasan merak. Profesor membalas dengan mengatakan Dr. Esmeralda terlalu sentimental dan tidak menghargai kemajuan sains radikal. Argumen mereka menarik perhatian kerumunan kecil: pengunjung taman yang penasaran, Pak Kardi si tukang es krim (yang masih sedikit trauma tapi tetap berharap ada yang beli es loli), dan bahkan beberapa tupai yang berhenti sejenak dari aktivitas mengubur kacang.
+
+Di tengah hiruk-pikuk adu mulut akademis itu, Sigit, yang masih menjadi pusat perhatian berbagai makhluk, merasa sedikit pusing karena campuran aroma dan stres. Ia tanpa sadar menggaruk-garuk dadanya di dekat kantong Mark II. Gerakan kecil itu, ditambah dengan getaran suara perdebatan yang semakin keras, akhirnya membuat sekrup kecil berwarna perak yang longgar itu terlepas dari chip mikro.
+
+Sekrup itu jatuh tanpa suara ke rerumputan, tak terlihat oleh siapapun. Namun, lepasnya sekrup itu menyebabkan ketidakseimbangan kecil pada sirkuit chip. Alih-alih hanya mengeluarkan aroma, chip itu kini mulai memancarkan gelombang ultrasonik frekuensi tinggi yang aneh.
+
+Manusia tidak bisa mendengarnya. Merak, merpati, dan kucing tampaknya juga tidak terpengaruh. Namun, sesuatu yang sangat aneh mulai terjadi.
+
+Patung Jenderal Sudirman yang berdiri gagah di tengah taman tiba-tiba mulai bergetar pelan. Lalu, patung Pangeran Diponegoro di sebelahnya ikut bergetar. Disusul patung Cut Nyak Dien dan R.A. Kartini. Dalam beberapa detik, semua patung pahlawan revolusi yang terbuat dari gips di taman itu bergetar hebat. Dan kemudian, hal yang paling tidak masuk akal terjadi: dari mulut patung-patung gips itu, terdengar suara serak dan sumbang menyanyikan lagu dangdut koplo populer "Oplosan" secara bersamaan.
+
+Kerumunan terdiam. Profesor dan Dr. Esmeralda berhenti berdebat, mulut mereka ternganga. Sigit lupa cara bernapas. Bahkan Caesar Augustus Merakus tampak terpana. Merak agung itu menatap patung Jenderal Sudirman yang bergoyang paling heboh, lalu mencoba mengeluarkan suara ‘kwek-kwek’ aneh, seolah mencoba berkomunikasi atau mungkin ikut bernyanyi.
+
+Kekacauan total hampir meledak ketika sesosok figur tenang muncul dari balik rumpun bambu kuning. Itu adalah Pak Bejo, petugas kebersihan taman yang merangkap sebagai penjaga tidak resmi. Pak Bejo dikenal pendiam, lebih sering terlihat merajut syal dari benang wol warna-warni (yang menurut gosip terbuat dari sisa-sisa karpet bekas kantor walikota) daripada berbicara.
+
+Dengan langkah tenang, Pak Bejo mendekati pusat keributan. Ia mengamati patung-patung yang masih bergetar dan bernyanyi, lalu melirik ke arah Sigit dan kantong bajunya. Tanpa berkata apa-apa, ia mengeluarkan sebuah peluit kuno berwarna kusam dari saku celananya yang longgar. Peluit itu terlihat sangat tua, mungkin peninggalan zaman kolonial.
+
+Pak Bejo meniup peluit itu. Suaranya tidak keras, tapi melengking dengan nada aneh yang menusuk namun menenangkan. Seketika, getaran patung-patung berhenti. Lagu dangdut koplo terputus di tengah lirik. Merak-merak terdiam. Kucing-kucing berhenti mengeong. Merpati pos terbang kembali ke angkasa. Bahkan petugas sensus tampak kehilangan minat pada komposisi kimia parfum.
+
+Suasana kembali tenang, hanya menyisakan kebingungan massal. Semua mata tertuju pada Pak Bejo.
+
+"Nyuwun sewu," Pak Bejo memulai dengan logat Jawa medok yang kental, sambil memasukkan kembali peluitnya ke saku. "Niku wau frekuensi saking alat alit teng sakune Mas e niki," (Permisi, tadi itu frekuensi dari alat kecil di sakunya Mas ini,) ia menunjuk kantong baju Sigit. "Niku secara mboten sengojo ngaktifke 'resonansi simpatik' teng struktur molekul gips patung-patung niki. Ternyata gips jaman revolusi niku sensitif sanget kalih frekuensi ultrasonik ingkang mirip irama koplo." (Itu secara tidak sengaja mengaktifkan 'resonansi simpatik' pada struktur molekul gips patung-patung ini. Ternyata gips zaman revolusi itu sangat sensitif dengan frekuensi ultrasonik yang mirip irama koplo).
+
+Ia berhenti sejenak, menatap Profesor dan Dr. Esmeralda. "Fenomena niki namung saged dingertosi kalih perajut syal veteran kados kulo, ingkang sampun biasa ngadepi getaran benang wol pas lagi dirajut kenceng." (Fenomena ini hanya bisa dimengerti oleh perajut syal veteran seperti saya, yang sudah biasa menghadapi getaran benang wol pas lagi dirajut kencang). Penjelasan itu begitu absurd namun disampaikan dengan begitu tenang sehingga tidak ada yang berani membantah. Logika Pak Bejo, seperti rajutannya, tampak rumit dan terbuat dari bahan-bahan tak terduga.
+
+## Resolusi Rajutan dan Kedai Teh Melati
+
+Buntut dari insiden 'Patung Bernyanyi Koplo' cukup signifikan. Yayasan Pelestarian Kegunaan Saku Samping Celana Jeans Ketat, setelah mendengar laporan lengkap (yang entah bagaimana menyertakan kesaksian dari seekor tupai yang mengaku trauma), segera mencabut hibah penelitian Profesor Adiwijaya. Mereka memutuskan untuk mengalihkan dana ke proyek yang lebih 'membumi': riset pengembangan ritsleting celana yang tidak mudah macet saat paling tidak diharapkan.
+
+Profesor Adiwijaya, alih-alih kecewa, justru menemukan inspirasi baru. Ia dan Dr. Esmeralda, setelah melalui sesi minum teh hangat dengan biskuit jahe yang difasilitasi oleh Pak Bejo (yang ternyata juga ahli menyeduh teh), memutuskan untuk mengesampingkan perbedaan mereka. Mereka kini berencana mengajukan proposal penelitian bersama ke Institut Studi Kebudayaan Lokal dengan judul: "Analisis Dampak Psikologis dan Struktural Lagu Dangdut Koplo terhadap Artefak Bersejarah Berbahan Dasar Gips: Sebuah Studi Kasus Taman Kota Kembang Kertas".
+
+Sigit Purnomo, setelah pengalaman traumatis dikejar merak, merpati, kucing, dan petugas sensus, serta menyaksikan patung bernyanyi, memutuskan bahwa dunia sains eksperimental terlalu melelahkan baginya. Ia mengajukan pensiun dini dan menggunakan pesangonnya untuk membuka kedai teh kecil di pinggir kota, yang khusus menyajikan teh melati dari lereng gunung berkabut. Kedainya langsung populer di kalangan pensiunan dan orang-orang yang mencari ketenangan dari absurditas kehidupan modern.
+
+Caesar Augustus Merakus, setelah insiden itu, mulai menunjukkan ketertarikan yang aneh pada patung-patung taman. Ia sering terlihat berdiri berjam-jam di depan patung Jenderal Sudirman, memiringkan kepalanya seolah sedang mendengarkan sesuatu yang hanya bisa ia dengar, atau mungkin menunggu patung itu mulai bergoyang lagi.
+
+Kantong Baju Resonansi Feromon Merak Sintetis Mark II disita oleh Pak Bejo sebagai barang bukti, atau mungkin hanya karena ia tertarik. Belakangan terdengar kabar burung bahwa ia sedang mencoba memodifikasi chip ultrasonik di dalamnya menjadi penghangat teh portabel bertenaga tinggi yang bisa menjaga suhu teh melati tetap optimal selama ia merajut di taman.
+
+Dan sekrup kecil berwarna perak yang hilang itu? Tidak ada yang pernah menemukannya. Mungkin tertelan oleh salah satu merak, mungkin terbawa angin, atau mungkin, hanya mungkin, sekrup itu adalah kunci sebenarnya dari seluruh fenomena aneh hari itu, sebuah detail kecil yang diabaikan, tersembunyi di depan mata, yang memicu serangkaian peristiwa absurd melibatkan kantong baju, keangkuhan unggas, dan apresiasi tak terduga patung gips terhadap irama dangdut koplo. Tapi siapa yang peduli pada sekrup kecil ketika ada syal untuk dirajut dan teh melati untuk dinikmati? Kehidupan, seperti kantong baju Profesor, seringkali penuh dengan hal-hal tak terduga.
+
+---
+**Illustration:** "An absurdly chaotic scene in a city park. In the center, a man (Sigit) wearing a plain brown shirt with a strange, bulky pocket looks panicked. He is surrounded by: an angry-looking peacock pecking at his pocket, a postal pigeon trying to stuff a letter into the pocket, several stray cats rubbing against his legs, and a census taker eagerly trying to sniff the pocket. Nearby, a distinguished professor (Profesor Adiwijaya) argues heatedly with an elegant woman (Dr. Esmeralda) holding a regal-looking peacock (Caesar Augustus). In the background, several plaster statues of historical figures are visibly vibrating and inexplicably singing with distorted mouths, while a calm, elderly park keeper (Pak Bejo) stands nearby, knitting a colorful scarf and holding an ancient-looking whistle, seemingly unfazed by the pandemonium. One tiny silver screw lies unnoticed in the grass near Sigit's feet. The style should be whimsical, slightly surreal, and comical."

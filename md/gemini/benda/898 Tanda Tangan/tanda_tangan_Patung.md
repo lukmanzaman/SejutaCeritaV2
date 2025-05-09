@@ -1,0 +1,113 @@
+# Kegemparan Granit Bertoreh
+
+## Fajar yang Lebih Aneh dari Biasanya
+
+Bagi Bejo Sudarmo, petugas kebersihan veteran Alun-Alun Kota Gligir Kidul, fajar biasanya datang dengan rutinitas yang menenangkan. Gemerisik sapu lidi di atas paving block yang dingin, aroma samar embun pagi bercampur bau knalpot sisa semalam, dan kadang-kadang, seekor kucing liar yang menatapnya dengan tatapan menghakimi seolah kebersihan adalah konsep borjuis yang menggelikan. Namun, pagi ini berbeda. Sangat berbeda. Di tengah alun-alun, tepat di tempat yang kemarin sore hanyalah hamparan rumput yang sedikit botak dan beberapa bekas puntung rokok, kini berdiri sesuatu yang monumental dan membingungkan.
+
+Sebuah patung. Bukan patung pahlawan berkuda yang gagah, atau alegori abstrak tentang kemajuan industri tekstil lokal yang selalu gagal dipahami semua orang. Patung ini... lain. Tingginya sekitar tiga meter, terbuat dari granit kelabu kehijauan yang tampak mahal namun agak muram. Sosok yang digambarkan adalah hibrida yang membingungkan: bagian bawahnya jelas kaki berjari empat milik seekor alpaka, lengkap dengan bulu tebal yang dipahat detail. Bagian tengahnya adalah torso manusia yang mengenakan setelan pejabat berdasi kupu-kupu yang agak kusut. Dan kepalanya... kepala itu juga alpaka, tetapi dengan ekspresi berpikir keras, seolah sedang mencoba mengingat di mana ia memarkir untanya. Di punggungnya tersampir jubah panjang yang berkibar dramatis, meskipun tidak ada angin sama sekali.
+
+Namun, bukan sosok alpaka-pejabat berjubah inilah yang membuat sapu lidi Pak Bejo terlepas dari genggamannya dan jatuh dengan bunyi 'klutuk' yang menyedihkan di atas paving block. Bukan pula fakta bahwa patung ini muncul begitu saja, seolah tumbuh dari tanah semalam seperti jamur raksasa yang salah alamat. Yang paling mencengangkan adalah apa yang terukir di bagian dasar granitnya yang kokoh.
+
+Sebuah tanda tangan. Besar, flamboyan, penuh lengkungan artistik yang nyaris histeris, seolah-olah ditorehkan oleh seseorang yang baru saja memenangkan lotre sambil menyeimbangkan piring di atas kepalanya. Tanda tangan itu tidak membentuk nama yang jelas, lebih mirip coretan cakar ayam kosmik yang sedang berlatih kaligrafi.
+
+Pak Bejo memungut sapunya, menggaruk kepalanya yang tidak gatal, lalu mendekat. Ia menyipitkan mata. Tanda tangan itu jelas bukan grafiti. Goresannya dalam dan presisi, menyatu dengan permukaan granit seolah memang bagian dari desain awalnya. Ia mengeluarkan ponsel bututnya, berpikir untuk menelepon mandornya, Pak Slamet Gundul, tapi kemudian ragu. Apa yang akan dikatakannya? "Pak, ada patung alpaka pakai jas muncul di alun-alun, dan ada tanda tangannya?" Pak Slamet mungkin akan mengira Pak Bejo mulai mencicipi cairan pembersih lantai lagi.
+
+Setelah bergulat dengan dilema internal selama lima menit yang terasa seperti seminar filsafat tentang absurditas eksistensi petugas kebersihan, Pak Bejo akhirnya memutuskan tindakan paling logis dalam situasi yang sangat tidak logis ini: ia melanjutkan menyapu di sekitar patung itu, memberinya ruang penghormatan yang canggung, seolah patung itu adalah tamu penting yang datang tanpa diundang ke pesta yang salah. Sambil menyapu, matanya tanpa sengaja menangkap kilatan logam di dekat pangkal patung. Ia membungkuk dan memungutnya. Sebilah sendok sup antik, terbuat dari perak yang agak kusam, dengan ukiran pola bunga kecil di gagangnya. Aneh. Mungkin milik pengunjung piknik yang ceroboh kemarin sore. Pak Bejo mengangkat bahu, memasukkan sendok itu ke dalam saku celana kerjanya yang penuh noda misterius, dan kembali fokus pada dedaunan kering yang sepertinya lebih mudah dipahami daripada seni instalasi dadakan.
+
+## Kepanikan Birokrasi dan Formularisasi Masalah
+
+Berita tentang patung alpaka-pejabat itu menyebar lebih cepat daripada gosip tentang perselingkuhan kepala pasar dengan mesin kasirnya. Dalam waktu satu jam, alun-alun sudah dipenuhi kerumunan warga yang ingin tahu, beberapa membawa kamera, beberapa membawa bekal sarapan, seolah ini adalah atraksi wisata baru. Telepon di kantor Dinas Pertamanan dan Tata Ruang Absurditas Kota (Dipartaruak) berdering tanpa henti, sebagian besar dari wartawan lokal yang mencium potensi berita utama dengan judul seperti "Invasi Alpaka Birokratik?" atau "Misteri Granit Gligir Kidul: Seni atau Santet?".
+
+Di jantung kekacauan ini, duduklah Ibu Ratna Kepruk, Kepala Dipartaruak. Rambutnya yang biasanya tersanggul rapi kini sedikit miring, dan matanya berkedut-kedut mengikuti irama dering telepon yang tak kunjung reda. Di mejanya, alih-alih dokumen perencanaan kota, kini terhampar setumpuk formulir kosong yang baru saja ia perintahkan untuk dicetak: Formulir Laporan Penemuan Benda Asing Tak Teridentifikasi di Ruang Publik (FLPBATTRP), Formulir Analisis Potensi Gangguan Estetika Visual Lanskap Kota (FAPGEVLK), dan favorit pribadinya, Formulir Investigasi Kemungkinan Pelanggaran Perda Nomor 7 Tahun Entah Kapan Tentang Penempatan Patung Tanpa Izin Dengan atau Tanpa Tanda Tangan Mencurigakan (FIKP P7TE TPP TD TTM).
+
+"Sudah dicek di semua arsip?" tanya Ibu Ratna dengan suara tegang kepada bawahannya, Mas Guntur Pambudi, seorang pemuda kurus berkacamata tebal yang tampak selalu di ambang serangan panik eksistensial ringan.
+"Sudah, Bu," jawab Mas Guntur, suaranya bergetar. "Tidak ada catatan pengajuan izin pembangunan patung alpaka. Tidak ada sama sekali. Kita punya izin untuk patung jagung raksasa di bundaran utara, patung ikan lele tersenyum di dekat sungai, bahkan izin sementara untuk instalasi seni 'Tumpukan Ban Bekas Merenung' tahun lalu. Tapi alpaka pejabat? Nihil, Bu. Kosong melompong."
+"Kosong melompong?" ulang Ibu Ratna, nadanya meninggi. "Bagaimana bisa sebuah patung granit tiga meter muncul begitu saja tanpa ada yang tahu? Apa dia teleportasi? Apa dia dikirim pakai drone raksasa? Apa ini ulah kabupaten sebelah yang iri dengan program 'Gligir Kidul Bersih dan Agak Normal' kita?"
+"Saya... saya tidak tahu, Bu," gagap Mas Guntur. "Tapi... ada tanda tangannya, Bu."
+"Ya, ya, tanda tangan itu!" seru Ibu Ratna, memijat pelipisnya. "Itu yang paling membuatku pusing! Kalau saja tidak ada tanda tangan, kita bisa bilang itu mungkin fenomena alam aneh, atau proyek seni mahasiswa yang kebablasan. Tapi tanda tangan? Itu menyiratkan niat! Itu menyiratkan ada pelaku! Ada seseorang di luar sana yang dengan sengaja menaruh patung alpaka berjubah di tengah alun-alun kita dan MENANDATANGANINYA!"
+
+Ibu Ratna menarik napas dalam-dalam, mencoba menenangkan diri. "Baiklah. Kita butuh tindakan. Kita butuh prosedur. Guntur, segera bentuk Satuan Tugas Investigasi Patung Liar dan Tanda Tangan Mencurigakan! Singkatannya... SIPLTAM! Kedengarannya resmi, kan?"
+"Sangat resmi, Bu," sahut Guntur, buru-buru mencatat di buku notesnya.
+"Anggotanya siapa saja?"
+"Ehm... kita, Bu? Mungkin Pak Bejo si petugas kebersihan sebagai saksi kunci? Dan..."
+"Dan kita perlu ahli!" potong Ibu Ratna. "Kita butuh seseorang yang mengerti tentang patung, tentang tanda tangan, tentang... keanehan semacam ini. Ada rekomendasi?"
+Mas Guntur berpikir sejenak, jarinya mengetuk-ngetuk dagu. "Ada satu nama, Bu. Agak... eksentrik, tapi katanya dia jenius dalam hal-hal beginian. Profesor Armadillo Kwaci. Ahli semiotika patung dan grafologi tanda tangan obyek tak bernyawa dari Universitas Lokal Cabang Mimpi."
+Ibu Ratna mengerutkan kening. "Grafologi tanda tangan obyek tak bernyawa? Memangnya benda mati bisa punya tulisan tangan?"
+"Menurut Profesor Kwaci, setiap goresan, setiap torehan, bahkan setiap retakan halus pada sebuah obyek adalah bentuk komunikasi non-verbal yang bisa dianalisis, Bu. Dia pernah menulis disertasi setebal kamus tentang makna tersembunyi dari pola lumut di tembok benteng tua."
+Ibu Ratna tampak ragu sejenak, lalu menghela napas pasrah. "Baiklah. Hubungi Profesor Kwaci. Kita butuh semua bantuan yang bisa kita dapatkan. Dan siapkan ruang rapat. Kita akan adakan rapat darurat SIPLTAM sore ini. Bawa semua formulir tadi. Kita harus memformalisasi masalah ini sebelum ia lepas kendali dan mulai menuntut hak pilih."
+
+## Kesaksian yang Licin dan Teori yang Lebih Licin Lagi
+
+Rapat darurat SIPLTAM diadakan di ruang rapat Dipartaruak yang pengap dan beraroma campuran kertas tua, kopi basi, dan keputusasaan birokratis. Hadir Ibu Ratna, Mas Guntur, Pak Bejo (yang merasa sangat tidak nyaman duduk di kursi empuk setelah bertahun-tahun berdiri menyapu), dan bintang tamu istimewa: Profesor Armadillo Kwaci.
+
+Profesor Kwaci adalah perwujudan kata 'eksentrik'. Ia berperawakan kecil gempal, mengenakan setelan tweed tiga potong meskipun cuaca di luar panas menyengat, lengkap dengan dasi kupu-kupu berwarna ungu polkadot hijau limau. Rambut putihnya berdiri acak-acakan seperti baru saja tersengat listrik saat mencoba membaca pikiran sebuah teko. Kacamata berlensa tebal bertengger di ujung hidungnya, dan ia membawa tas kulit usang yang menggembung penuh buku dan alat-alat aneh.
+
+"Jadi," kata Ibu Ratna memulai rapat, berusaha terdengar profesional. "Kita semua tahu mengapa kita di sini. Patung misterius. Tanda tangan aneh. Profesor Kwaci, kami sangat menghargai kesediaan Anda membantu kami mengungkap misteri ini."
+Profesor Kwaci tersenyum lebar, memperlihatkan gigi yang sedikit terlalu banyak untuk ukuran mulutnya. "Ah, tentu saja, Ibu Kepala Dinas! Misteri adalah santapan jiwa bagi seorang semiotikus! Saya sudah melihat fotonya. Sungguh spesimen yang menarik! Perpaduan antara mamalia Andes, aparatur sipil negara, dan elemen jubah yang... aduhai, sungguh sebuah pernyataan pascamodern yang berani!"
+
+"Ya, ya, pascamodern," potong Ibu Ratna tidak sabar. "Tapi yang lebih penting, Profesor, apa pendapat Anda tentang tanda tangan itu?"
+Profesor Kwaci mengeluarkan kaca pembesar seukuran piring kecil dari tasnya dan mencondongkan tubuh ke arah foto tanda tangan yang diproyeksikan ke dinding. "Hmm... menarik! Sangat menarik! Perhatikan lengkungan awal ini, menunjukkan ambisi yang meluap-luap, namun sedikit neurotik. Lalu tarikan ke bawah yang tajam ini... indikasi adanya trauma masa kecil yang melibatkan alat tulis kantor. Dan titik di akhir... bukan titik biasa, Ibu! Itu lebih mirip representasi lubang hitam mini, menyiratkan ketidakpedulian kosmik terhadap norma-norma penamaan!"
+Pak Bejo mengerjap. Ia hanya melihat coretan.
+"Jadi... siapa yang membuatnya, Profesor?" tanya Mas Guntur penuh harap.
+"Ah, identitas!" seru Profesor Kwaci, matanya berbinar. "Berdasarkan analisis grafologis awal dan semiotika kontekstual patung alpaka-pejabat ini, saya punya beberapa hipotesis. Pertama, ini bisa jadi karya sindikat pemalsu nostalgia internasional yang mencoba menciptakan artefak masa depan yang membingungkan sejarawan. Kedua, mungkin ini adalah pesan dari peradaban bawah tanah kuno pemuja tapir yang mencoba memperingatkan kita tentang kenaikan harga alpukat. Ketiga, dan ini yang paling mungkin menurut intuisi saya, ini adalah manifestasi fisik dari mimpi kolektif warga Gligir Kidul tentang birokrasi yang lebih berbulu dan efisien."
+Ruangan hening sejenak. Ibu Ratna bertukar pandang dengan Mas Guntur. Pak Bejo diam-diam berharap ia sedang menyapu daun kering saja.
+"Profesor," kata Ibu Ratna hati-hati. "Dengan segala hormat, teori Anda... agak... luas."
+"Justru itu intinya, Ibu!" balas Profesor Kwaci antusias. "Semiotika tidak mengenal batas! Tapi jika Anda menginginkan sesuatu yang lebih... *down-to-earth*, kita perlu saksi mata. Adakah yang melihat sesuatu yang tidak biasa di sekitar alun-alun semalam?"
+
+Di sinilah Gembul "Si Mata Elang" Pangaribuan masuk ke dalam cerita. Gembul adalah penjual balon keliling yang sering mangkal di alun-alun sampai larut malam. Ia dipanggil ke kantor Dipartaruak keesokan harinya, membawa serta aroma gula kapas dan teori konspirasi. Gembul bertubuh subur, mengenakan rompi warna-warni penuh lencana aneh, dan memiliki kebiasaan berbicara dengan volume suara seolah sedang mengumumkan kedatangan sirkus.
+
+"Oh, tentu saja saya lihat sesuatu!" seru Gembul ketika ditanya Ibu Ratna. "Semalam itu aneh sekali! Sekitar jam... uh... mungkin jam sebelas, atau jam satu dini hari? Atau jangan-jangan sudah subuh? Pokoknya gelap!"
+"Apa yang Anda lihat, Pak Gembul?" tanya Mas Guntur sabar, siap dengan buku catatannya.
+"Saya lihat cahaya terang! Seperti UFO, tapi bentuknya lebih mirip... mesin pembuat kerupuk raksasa! Turun pelan-pelan ke tengah alun-alun. Lalu keluar makhluk-makhluk kecil warna hijau neon, bawa alat-alat aneh. Mereka bekerja cepat sekali, tahu-tahu sudah ada patung itu! Terus mereka terbang lagi, meninggalkan bau belerang dan sedikit remah kerupuk udang!"
+Ibu Ratna memejamkan mata. Profesor Kwaci justru tampak tertarik. "Makhluk hijau neon? Apakah mereka berkomunikasi? Apakah Anda melihat simbol-simbol tertentu?"
+"Oh, ya! Mereka ngomong pakai bahasa klik-klik gitu, kayak suara modem rusak. Terus di badan pesawat kerupuknya ada tulisan gede... 'PROPERTI GRONK DARI SEKTOR 7G'!"
+
+Kesaksian Gembul berlanjut selama hampir satu jam, setiap kali ditanya ulang detailnya berubah. UFO berubah jadi kapal selam terbang, makhluk hijau jadi penguin berjubah, bau belerang jadi bau kaos kaki basah. Satu-satunya hal yang konsisten adalah keyakinan Gembul bahwa ini adalah bagian dari konspirasi antarplanet untuk menguasai pasokan tepung tapioka dunia. Ibu Ratna memutuskan untuk mengakhiri interogasi ketika Gembul mulai menjelaskan bagaimana balon-balonnya adalah agen tidur yang menyamar. Gembul Pangaribuan dengan cepat diklasifikasikan sebagai 'Saksi Dengan Tingkat Keandalan Mendekati Nol Absolut'.
+
+## Sudut Pandang yang Berbeda dan Sendok yang Terlupakan
+
+Malam kejadian itu, dari sudut pandang Pak Bejo, sebenarnya cukup membosankan. Ia menyelesaikan giliran kerjanya seperti biasa, mengunci gudang peralatan kebersihan, dan pulang ke rumah kontrakannya yang sederhana. Ia tidak melihat cahaya aneh, tidak mendengar suara modem rusak, dan jelas tidak mencium bau belerang atau kerupuk udang. Satu-satunya yang sedikit tidak biasa adalah ia merasa seperti ada yang mengawasinya saat ia berjalan pulang melewati gang sempit di belakang alun-alun, tapi ia mengabaikannya sebagai paranoia akibat terlalu banyak minum kopi instan.
+
+Sementara itu, Ibu Ratna Kepruk menghabiskan malamnya dengan gelisah. Ia bermimpi dikejar oleh formulir-formulir raksasa yang menuntut untuk diisi rangkap tujuh, distempel dengan cap basah bergambar alpaka, dan dilegalisir oleh notaris hantu. Ia terbangun dengan keringat dingin tepat saat formulir FAPGEVLK berhasil menyudutkannya di lorong tak berujung yang terbuat dari kertas HVS.
+
+Gembul Pangaribuan? Kemungkinan besar ia tertidur di bawah pohon beringin alun-alun setelah menghirup terlalu banyak helium dari balon dagangannya yang bocor, dan mimpinya tentang invasi alien pembuat kerupuk terasa begitu nyata sehingga ia meyakininya sebagai kesaksian otentik.
+
+Investigasi SIPLTAM menemui jalan buntu. Teori Profesor Kwaci semakin liar (melibatkan kemungkinan patung itu adalah telur naga yang menyamar), kesaksian Gembul semakin tidak berguna, dan tidak ada petunjuk baru. Ibu Ratna mulai mempertimbangkan opsi drastis: membongkar patung itu diam-diam di tengah malam dan membuangnya ke dasar sungai, lalu menyalahkan semuanya pada fluktuasi musiman medan magnet bumi.
+
+Di tengah keputusasaan inilah Pak Bejo, saat sedang membersihkan gudang peralatannya beberapa hari kemudian, menemukan kembali sendok sup perak antik yang ia temukan di dekat patung. Ia hampir membuangnya ke tempat sampah ketika sebuah pikiran iseng melintas di benaknya. Ia teringat betapa antusiasnya Profesor Kwaci menganalisis setiap goresan. Mungkinkah sendok ini...?
+
+Dengan sedikit ragu, Pak Bejo membawa sendok itu ke kantor Dipartaruak pada rapat SIPLTAM berikutnya, yang suasananya sudah seperti pesta pemakaman harapan.
+"Permisi, Bu Ratna, Profesor," kata Pak Bejo pelan, mengeluarkan sendok itu dari sakunya. "Saya nemu ini di dekat patung waktu pertama kali lihat. Mungkin... nggak penting, sih..."
+Ibu Ratna melirik sendok itu sekilas. "Sendok? Apa hubungannya sendok dengan patung alpaka?"
+Tapi Profesor Kwaci tiba-tiba tegak di kursinya. Matanya yang tersembunyi di balik kacamata tebal menyala. "Sendok? Sendok sup perak antik? Dengan ukiran pola bunga di gagangnya? Boleh saya lihat?"
+Pak Bejo menyerahkan sendok itu. Profesor Kwaci mengeluarkannya lagi kaca pembesar raksasanya, ditambah sebuah mikroskop saku dan alat pencungkil gigi yang dimodifikasi. Ia memeriksa sendok itu dengan intensitas seorang ahli bedah saraf yang sedang mengoperasi otak semut.
+"Luar biasa! Presisi yang mengagumkan!" gumam Profesor Kwaci setelah beberapa menit hening yang menegangkan. "Lihat ini! Di ujung gagang sendok, di bagian yang paling tumpul... ada goresan mikroskopis! Polanya tidak beraturan, tapi sangat khas!"
+Ia mengambil foto tanda tangan di patung yang masih terproyeksi di dinding. "Sekarang bandingkan dengan detail terkecil pada lengkungan ketiga dari kiri di tanda tangan itu... cocok! Pola goresan mikroskopisnya identik!"
+Ibu Ratna, Mas Guntur, dan Pak Bejo mencondongkan tubuh, menyipitkan mata. Mereka tidak melihat apa-apa selain coretan dan goresan.
+"Artinya apa, Profesor?" tanya Ibu Ratna tak sabar.
+Profesor Kwaci meletakkan sendok itu di atas meja dengan hati-hati, seolah itu adalah artefak suci. "Artinya, Ibu Kepala Dinas... sendok ini bukan sekadar sendok. Sendok ini adalah... *alatnya*! Alat yang digunakan untuk menandatangani patung itu!"
+
+## Resolusi Sup Krim Asparagus
+
+Penemuan bahwa tanda tangan misterius itu dibuat menggunakan sendok sup perak antik adalah terobosan yang ditunggu-tunggu, meskipun terobosan itu sendiri sama absurdnya dengan masalah awalnya. Pertanyaannya sekarang adalah: siapa yang punya sendok sup perak antik dan motivasi untuk menggunakannya sebagai alat ukir pada patung alpaka-pejabat?
+
+Kecurigaan sempat mengarah pada Maestro Serundeng, seniman lokal yang terkenal eksentrik dan pernah membuat instalasi berjudul "Kemarahan Sendok Garpu pada Ketidakadilan Sosial". Namun, setelah penggerebekan yang agak canggung di studionya (yang lebih mirip gudang barang rongsokan daripada tempat kerja seniman), tidak ditemukan bukti keterlibatan Maestro Serundeng, meskipun ditemukan banyak sekali sendok dan garpu dalam berbagai pose dramatis.
+
+Jawaban akhirnya datang dari sumber yang paling tidak terduga: sebuah surat kaleng yang ditulis dengan tinta emas di atas kertas perkamen tebal, ditinggalkan di meja resepsionis Dipartaruak. Surat itu, tanpa nama pengirim, mengaku sebagai perwakilan dari "Perkumpulan Pecinta Sup Krim Asparagus Malam Hari" (PPSKAMH).
+
+Isi surat itu, yang ditulis dengan gaya bahasa formal yang berlebihan namun penuh salah ketik, menjelaskan semuanya. PPSKAMH ternyata adalah klub sosial rahasia yang terdiri dari para pensiunan super kaya di Gligir Kidul yang merasa bosan dengan kegiatan rutin mereka (main golf, menghitung dividen, mengeluh tentang generasi muda). Untuk mencari 'sensasi artistik yang membingungkan', mereka memutuskan untuk memberikan 'hadiah kejutan' kepada kota berupa sebuah patung yang 'merangkum dualitas eksistensi modern antara aspirasi birokratis dan kenyamanan wol alpaka'.
+
+Mereka menyewa seorang pematung bawah tanah eksentrik (yang hanya mau dibayar dengan koleksi sendok perak antik milik salah satu anggota) untuk membuat patung tersebut sesuai spesifikasi absurd mereka. Tanda tangan flamboyan itu? Itu adalah logo rahasia PPSKAMH, yang mereka ukir bersama-sama menggunakan salah satu sendok bayaran si pematung – sendok sup perak antik dengan ukiran bunga – sebagai lelucon internal dan simbol 'cita rasa tinggi' mereka. Mereka menempatkan patung itu di alun-alun pada malam hari menggunakan derek yang disamarkan sebagai truk pengangkut pupuk organik.
+
+Surat itu diakhiri dengan permintaan maaf yang tidak terlalu tulus atas kebingungan yang ditimbulkan dan harapan agar kota dapat 'menikmati kehadiran karya seni monumental yang penuh teka-teki ini'. Tidak ada tawaran untuk memindahkan patung itu atau mengganti biaya investigasi SIPLTAM.
+
+Ibu Ratna Kepruk membaca surat itu tiga kali. Wajahnya memerah, lalu pucat, lalu kembali normal dengan ekspresi pasrah yang mendalam. Ia menatap tumpukan formulir SIPLTAM yang kini tampak lebih menyedihkan dari sebelumnya.
+"Jadi," katanya pelan kepada Mas Guntur dan Profesor Kwaci (Pak Bejo sudah kembali menyapu di luar). "Semua ini... karena sekelompok pensiunan bosan yang suka sup asparagus?"
+Mas Guntur mengangguk pelan. Profesor Kwaci tersenyum. "Luar biasa, bukan? Absurditas kehidupan seringkali mengalahkan imajinasi terliar sekalipun! Ini akan menjadi studi kasus yang fantastis untuk jurnal semiotika saya!"
+
+Akhirnya, Ibu Ratna membuat keputusan paling birokratis dari semuanya. Ia memerintahkan Mas Guntur untuk menyusun laporan akhir setebal bantal, yang menyimpulkan bahwa patung tersebut adalah 'anomali administratif temporer dengan signifikansi kultural ambigu' dan merekomendasikan agar patung tersebut dibiarkan di tempatnya karena 'biaya pemindahan dan kerumitan formulir terkait diperkirakan akan melebihi anggaran departemen untuk tiga tahun fiskal ke depan'. Dengan kata lain: biarkan saja.
+
+Alun-alun Kota Gligir Kidul kini memiliki monumen permanen yang aneh. Patung alpaka-pejabat berjubah itu tetap berdiri tegak, tanda tangannya yang flamboyan berkilauan samar di bawah sinar matahari. Pak Bejo Sudarmo terus menyapu di sekitarnya, sesekali melirik patung itu dengan ekspresi datar, sambil tanpa sadar meraba sendok sup perak di sakunya yang kini ia anggap sebagai trofi paling aneh dalam karirnya. Gembul Pangaribuan, dengan cepat melupakan teori alien kerupuknya, mulai menjual balon baru berbentuk patung alpaka-pejabat, yang ternyata laris manis. Kehidupan di Gligir Kidul kembali normal, atau setidaknya, senormal mungkin di kota yang kini memiliki monumen resmi untuk absurditas itu sendiri.
+
+---
+**Illustration:** "A bizarre three-meter tall granite statue in a town square, depicting a creature with the legs of an alpaca, the torso of a bureaucrat in a suit and bow tie, and the head of an alpaca with a thoughtful expression, wearing a dramatic flowing cape. At the base, a large, flamboyant, almost hysterical signature is carved into the granite. A bewildered street cleaner in a dirty uniform stands nearby, holding a broom and staring at the statue. In the foreground, lying near the statue's base, is a single antique silver soup spoon with floral engravings. The mood is absurdly mundane despite the surreal statue."

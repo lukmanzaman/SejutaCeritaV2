@@ -1,0 +1,62 @@
+# Algernon dan Intrik Aerasi Tanah
+
+## Ketika Jadwal Alam Malas Mengecek Kalender
+
+Barnaby Bumble, seorang pria yang masa lalunya sebagai akuntan junior di firma Slogging, Grinding & Tedium LLP kini tampak seperti mimpi demam yang samar dibandingkan obsesinya saat ini, menatap hamparan daun berwarna kuning kecoklatan di kebunnya dengan ekspresi ngeri. Bukan ngeri estetis seperti orang normal yang melihat tumpukan pekerjaan rumah tangga musiman, melainkan ngeri eksistensial yang biasanya hanya dialami oleh filsuf yang baru saja membaca tagihan listrik atau kucing yang menyadari ekornya sendiri.
+
+"Terlalu awal," gumamnya pada pot geranium yang tampak tak peduli. "Jelas terlalu awal. Mereka mempercepatnya lagi."
+
+'Mereka' yang dimaksud Barnaby bukanlah entitas kosmik yang mengatur rotasi bumi atau komite ilahi penentu musim. 'Mereka' adalah koloni cacing tanah yang mendiami petak subur di bawah kakinya, yang dipimpin, menurut keyakinan Barnaby yang tak tergoyahkan, oleh seekor spesimen licik dan penuh perhitungan yang ia beri nama Algernon.
+
+Musim gugur tahun ini memang terasa ganjil. Daun-daun mulai berguguran tiga minggu lebih cepat dari jadwal yang tertera di *Almanak Petani Presisi*, sebuah publikasi yang Barnaby anggap sebagai kitab suci sekuler. Pohon maple di sudut kebun, yang biasanya mempertahankan kehijauan daunnya hingga pertengahan November sebagai bentuk protes keras kepala terhadap keniscayaan perubahan, kini sudah meranggas seperti baru saja mendengar lelucon yang sangat tidak lucu. Bagi Barnaby, ini bukan kebetulan alam. Ini adalah sabotase. Sabotase vermikular.
+
+"Algernon," desis Barnaby, berjongkok hingga hidungnya hampir menyentuh lapisan humus yang lembap. "Aku tahu ini ulahmu. Kau pikir aku tidak memperhatikan manuver aerasi tanahmu yang agresif? Kau pikir aku buta terhadap peningkatan signifikan aktivitas peristaltikmu?"
+
+Tentu saja, tidak ada jawaban. Algernon, jika memang berada di sekitar situ, kemungkinan besar sedang sibuk melakukan apa yang biasa dilakukan cacing tanah: mencerna tanah, mengeluarkan tanah yang lebih baik, dan secara umum menjalani kehidupan yang jauh lebih produktif daripada kebanyakan anggota parlemen. Namun, dalam pikiran Barnaby, keheningan itu adalah pengakuan bersalah yang paling fasih.
+
+## Sudut Pandang yang Berbeda Mengenai Pupuk Kandang
+
+Dari balik pagar tanaman *privet* yang dipangkas rapi hingga menyerupai barisan penjaga istana yang bosan, Nyonya Esmeralda Periwinkle mengamati tetangganya dengan campuran antara rasa kasihan dan keinginan kuat untuk menelepon pihak berwenang – entah pihak berwenang yang mana, ia belum yakin. Mungkin departemen kesehatan jiwa, atau mungkin asosiasi hortikultura setempat untuk melaporkan pelecehan terhadap invertebrata.
+
+"Dia bicara dengan tanah lagi, Percy," katanya pada kucing jahe gemuk yang sedang asyik menjilati bagian tubuh yang secara anatomis seharusnya tidak terjangkau. Percy, yang kebijaksanaannya setara dengan berat badannya, hanya mengeong singkat, yang bisa diartikan sebagai "Biarkan saja, mungkin dia akan memberi kita ikan tuna nanti," atau "Konsep kepemilikan properti adalah ilusi borjuis." Sulit untuk memastikannya.
+
+Nyonya Periwinkle melihat Barnaby mengeluarkan salah satu perangkat anehnya. Kali ini tampak seperti pengering rambut yang dimodifikasi dengan antena radio mobil dan beberapa sendok teh yang ditempel dengan selotip. Barnaby menyebutnya "Psiko-Vermikulo-Analiser Mark IV", sebuah alat yang diklaimnya mampu mendeteksi "getaran niat buruk" dari cacing tanah dalam radius lima meter. Sejauh yang Nyonya Periwinkle tahu, alat itu lebih sering mendeteksi sinyal dari stasiun radio lokal yang memutar lagu-lagu lawas atau suara dengkuran Percy.
+
+"Dasar orang aneh," gumam Nyonya Periwinkle, sambil menyesuaikan letak teleskop pengintainya yang disamarkan sebagai patung flamingo taman. Baginya, Barnaby adalah misteri yang lebih membingungkan daripada mengapa kaus kaki selalu hilang satu pasang di mesin cuci. Musim gugur datang lebih awal? Ya ampun, memangnya kenapa? Itu berarti lebih cepat bisa menikmati pai labu dan memakai syal wol favoritnya. Hanya Barnaby yang bisa melihat konspirasi global dalam jatuhnya selembar daun *sycamore*.
+
+Sementara itu, di bawah permukaan tanah, Algernon (atau setidaknya, seekor cacing tanah yang secara statistik kemungkinan besar adalah Algernon, mengingat Barnaby hanya menunjuk secara acak pada spesimen terbesar yang ia lihat minggu lalu) sedang mengalami apa yang mungkin bisa dideskripsikan sebagai hari yang cukup memuaskan. Tanah lembap, kaya akan materi organik yang lezat (terutama sisa-sisa salad kentang dari piknik Barnaby bulan lalu yang tampaknya sengaja dikubur), dan terowongan baru yang berhasil ia tembus menuju zona kompos premium Nyonya Periwinkle terasa sangat menjanjikan. Kehidupan, bagi seekor cacing tanah, jarang sekali serumit yang dibayangkan Barnaby. Ia hanya ingin makan, membuat terowongan, dan sesekali bertukar informasi genetik dengan cacing lain jika suasana hatinya sedang tepat. Konsep mempercepat musim gugur sama asingnya baginya seperti konsep membayar pajak penghasilan.
+
+## Alat Ukur Ambisi dan Sendok yang Hilang
+
+Barnaby mengarahkan Psiko-Vermikulo-Analiser Mark IV ke gundukan tanah kecil yang baru saja bergerak sedikit. Jarum di alat itu bergetar hebat sebelum akhirnya menunjuk ke sektor berlabel "Ambisi Teritorial yang Mencurigakan".
+
+"Aha!" seru Barnaby, nyaris menjatuhkan perangkatnya. "Tertangkap basah kau, Algernon! Merencanakan perluasan wilayah, ya? Ingin menguasai seluruh lapisan humus sebelum Desember? Tidak akan kubiarkan!"
+
+Ia mulai mondar-mandir dengan gelisah, sesekali menendang kerikil dengan ujung sepatunya. Masalahnya lebih dalam dari sekadar daun gugur. Ini tentang keseimbangan ekosistem kebun belakangnya yang rapuh. Jika Algernon dan pasukannya terlalu efisien dalam mengolah tanah dan mempercepat pembusukan, kompos akan habis sebelum waktunya, nutrisi akan terganggu, dan siapa tahu? Mungkin tahun depan bunga anyelirnya akan tumbuh dengan pola kotak-kotak atau mengeluarkan aroma seperti kaus kaki basah. Konsekuensinya tak terbayangkan.
+
+Di tengah kegelisahannya, pandangan Barnaby tertuju pada sebuah lubang kecil di dekat akar pohon maple, sedikit lebih besar dari lubang cacing biasa. Sesuatu berkilauan samar di dalamnya. Ia berlutut, menyipitkan mata. Ingatannya melayang kembali beberapa minggu lalu, ketika ia sedang menikmati teh sore di taman dan menyadari salah satu sendok perak antik warisan Nenek Mildrednya hilang. Sendok dengan ukiran monogram 'MB' yang rumit. Ia sudah mencari ke mana-mana, menuduh tupai lokal melakukan pencurian terorganisir, bahkan sempat mencurigai Percy si kucing memiliki selera mahal terhadap peralatan makan perak.
+
+Ia mengabaikan lubang itu untuk sementara waktu. Itu pasti hanya pantulan cahaya pada kerikil basah. Fokus utamanya adalah Algernon dan agendanya yang mempercepat pelapukan dedaunan. Jelas sekali, para cacing itu entah bagaimana caranya telah memanipulasi kadar keasaman tanah atau mungkin menyanyikan lagu-lagu pemacu pembusukan dengan frekuensi rendah yang hanya bisa didengar oleh selulosa. Logika Barnaby, seperti karet gelang yang ditarik terlalu kencang, siap putus kapan saja tapi secara ajaib masih bertahan.
+
+## Kebenaran di Ujung Terowongan (dan Sendok)
+
+Hari-hari berlalu menjadi minggu. Daun-daun terus berguguran dengan antusiasme yang menurut Barnaby sangat tidak pantas. Psiko-Vermikulo-Analiser Mark IV terus memberikan pembacaan yang mengkhawatirkan ("Konspirasi Tingkat Lanjut", "Euforia Pupuk yang Berlebihan", "Kemungkinan Membangun Peradaban Bawah Tanah"). Barnaby mulai menyusun rencana serangan balasan, melibatkan selang taman, musik mars yang dimainkan dengan volume tinggi, dan sejumlah besar bubuk cabai (yang kemudian ia urungkan karena khawatir melanggar Konvensi Jenewa tentang Peperangan Invertebrata, yang mungkin ada atau mungkin juga tidak).
+
+Nyonya Periwinkle, sementara itu, mulai memperhatikan sesuatu yang aneh di kebunnya sendiri. Tanaman tomatnya tumbuh subur secara tidak wajar, bunga mawarnya mekar dengan warna yang lebih cerah dari biasanya, dan kompos di sudut kebunnya tampak berkurang dengan kecepatan yang mencurigakan. Awalnya ia mengira itu berkat pupuk organiknya yang baru, tetapi kemudian ia melihatnya: lubang-lubang kecil yang mengarah dari bawah pagar pembatas kebunnya, langsung menuju tumpukan komposnya yang berharga.
+
+Suatu sore, didorong oleh rasa ingin tahu (dan sedikit kecurigaan bahwa Barnaby mungkin diam-diam menyelinap di malam hari untuk mencuri komposnya), Nyonya Periwinkle memutuskan untuk menyelidiki. Ia mengambil sekop kecil dan mulai menggali dengan hati-hati di dekat salah satu lubang terbesar. Beberapa senti di bawah permukaan, sekopnya membentur sesuatu yang keras. Bukan batu. Bukan akar. Sesuatu yang... logam?
+
+Dengan napas tertahan, ia menggali lebih lanjut dan menarik keluar benda itu. Sebuah sendok perak antik, sedikit bengkok dan berlumpur, dengan ukiran monogram 'MB'.
+
+Pada saat yang hampir bersamaan, di sisi lain pagar, Barnaby sedang melakukan penggaliannya sendiri di dekat lubang mencurigakan di bawah pohon maple. Ia tidak mencari sendok perak; ia sedang mencoba memasang "Penghalau Getaran Cacing Ultrasonik" (pada dasarnya sebuah bel pintu tua yang rusak). Sekopnya juga membentur sesuatu. Bukan Algernon (untungnya). Itu adalah ujung sebuah terowongan yang baru dibuat, mengarah lurus... ke bawah pagar menuju kebun Nyonya Periwinkle. Dan di pintu masuk terowongan itu, tertanam di lumpur, adalah jejak samar berbentuk sendok.
+
+Cahaya pemahaman (atau sesuatu yang mendekati itu) mulai menyingsing di benak Barnaby yang biasanya berkabut. Algernon dan koloninya tidak sedang mempercepat musim gugur. Mereka hanya... menggali. Menggali dengan efisiensi luar biasa menuju sumber makanan terbaik di lingkungan itu: kompos premium Nyonya Periwinkle. Sendok perak yang hilang itu, entah bagaimana caranya (mungkin terjatuh ke lubang, mungkin secara aktif digunakan oleh cacing yang paling ambisius sebagai alat bantu – Barnaby lebih suka opsi kedua), telah membantu mereka membuat jalur utama. Aktivitas penggalian besar-besaran inilah yang secara tidak sengaja meningkatkan aerasi tanah di kebunnya, membuat akar pohon lebih mudah menyerap air dan nutrisi, yang pada gilirannya *mungkin* secara marginal mempengaruhi waktu gugurnya daun. Atau mungkin tidak. Mungkin musim gugur memang datang lebih awal karena petugas kalender kosmik sedang cuti sakit. Siapa yang tahu?
+
+Barnaby menatap lubang itu, lalu ke arah rumah Nyonya Periwinkle. Sebuah senyum tipis tersungging di bibirnya. Jadi, bukan konspirasi mempercepat musim gugur. Hanya perampokan kompos antar-properti berskala besar yang didalangi oleh cacing tanah. Entah kenapa, itu terasa jauh lebih bisa diterima. Bahkan, mungkin sedikit mengagumkan.
+
+"Algernon," gumamnya lagi, kali ini dengan nada yang sedikit berbeda. Bukan lagi tuduhan, melainkan semacam... rasa hormat yang enggan. "Kau bajingan kecil yang cerdik."
+
+Di bawah tanah, Algernon (atau cacing lain yang mirip) terus mengunyah kompos lezat Nyonya Periwinkle, sama sekali tidak menyadari drama manusia yang baru saja terungkap di atas kepalanya, atau fakta bahwa ia baru saja menjadi subjek dari apa yang mungkin merupakan satu-satunya kasus pencurian peralatan makan perak oleh invertebrata dalam sejarah hortikultura pinggiran kota. Musim gugur terus berlanjut, tak peduli pada teori konspirasi Barnaby maupun sendok perak yang hilang. Daun-daun tetap berguguran, sebagaimana mestinya, mungkin sedikit lebih awal, mungkin juga tidak. Itu semua tergantung pada sudut pandang Anda, dan mungkin, pada seberapa banyak kompos berkualitas yang baru saja Anda santap.
+
+---
+**Illustration:** "An eccentric, elderly man (Barnaby) in a tweed jacket and gardening gloves kneels beside a newly dug earthworm tunnel entrance under a maple tree shedding autumn leaves. He holds a ludicrously modified hairdryer with antennas (Psycho-Vermiculo-Analyser Mark IV) and looks down the tunnel with grudging respect. Nearby, stuck in the mud at the tunnel entrance, is a slightly bent antique silver spoon with the monogram 'MB'. In the background, over a neat privet hedge, a suspicious old lady (Mrs. Periwinkle) triumphantly holds up the *same* muddy silver spoon she just dug up from her side of the garden. Absurdist humor, slightly surreal, detailed illustration style."

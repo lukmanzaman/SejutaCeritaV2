@@ -1,0 +1,54 @@
+# Insiden Neon di Persimpangan Lumbung Padi
+
+## Awal Mula Kejanggalan Kuning Stabilo
+
+Pak Pargono adalah pria yang hidupnya diatur oleh garis lurus dan sudut siku-siku. Kemejanya selalu disetrika dengan lipatan yang presisi geometris, rambutnya disisir belah pinggir dengan ketelitian seorang kartografer, dan jadwal hariannya terpampang di papan tulis kecil di dapurnya, dilaminating. Bahkan roti tawarnya harus dipotong diagonal sempurna, menyisakan dua segitiga sama kaki yang identik. Hari itu, seperti 1.742 hari kerja sebelumnya, ia berjalan pulang tepat pukul 17:03, menyusuri trotoar yang sama, menghindari retakan yang sama (retakan ketiga setelah pohon beringin mini palsu), menuju rumahnya yang dicat warna beige netral (kode cat: #F5F5DC, ia hafal).
+
+Langit sore itu berwarna abu-abu yang membosankan, warna yang disetujui oleh Pak Pargono sebagai latar belakang yang tidak mengganggu keteraturan dunia. Namun, sekitar pukul 17:08, sesuatu yang sangat tidak teratur terjadi. Bukan gerimis biasa, bukan pula hujan deras yang familiar. Yang turun dari langit adalah benda-benda kecil, keras, dingin, dan... berbentuk seperti *highlighter*. Ya, alat tulis kantor yang biasa ia gunakan untuk menandai poin-poin penting dalam memo internal (hanya warna kuning, tentu saja, karena warna lain terlalu emosional).
+
+Awalnya ia mengira itu hanya ilusi optik akibat kelelahan menatap layar komputer seharian. Tapi kemudian salah satu benda itu mendarat tepat di ujung hidungnya. Dingin, keras, dan meninggalkan bercak kuning neon terang benderang. Lalu satu lagi di pipi kirinya (pink fuchsia!), dan satu lagi di dahinya (biru langit cerah!).
+
+Pak Pargono membeku. Keteraturan dunianya baru saja dihujani alat tulis berwarna mencolok. Ini bencana. Ini lebih buruk dari saat Bu Kantin salah memberi saus sambal padahal ia minta saus tomat. Ia menatap tangannya yang kini juga berbintik-bintik hijau limau. "Tidak... tidak mungkin," gumamnya, suaranya bergetar seperti jeli yang mencoba menari tango. Orang-orang di sekitarnya mulai berteriak panik, berlarian mencari tempat berteduh sambil menutupi kepala mereka, beberapa sudah terlihat seperti kanvas lukisan abstrak yang gagal. Hujan es berbentuk highlighter warna-warni telah dimulai.
+
+## Teori Konspirasi dan Formulir Berlapis
+
+Berita menyebar lebih cepat daripada noda kopi di kemeja putih. Dalam hitungan jam, kota itu dilanda kepanikan fluoresen. Stasiun TV lokal menampilkan reporter lapangan yang wajahnya setengah oranye terang, melaporkan dari bawah payung yang dengan cepat berubah warna menjadi pelangi acak-acakan. Departemen Penanganan Fenomena Atmosfer Minor Tak Terduga (DPFAMTT), sebuah badan birokrasi yang keberadaannya hampir dilupakan semua orang (termasuk sebagian besar pegawainya sendiri), tiba-tiba menjadi pusat perhatian.
+
+Kepala DPFAMTT, Ibu Briskila Wulandari, seorang wanita dengan tatanan rambut yang menentang gravitasi dan kecintaan pada formulir rangkap tujuh, segera mengadakan konferensi pers darurat. "Kami sedang menyelidiki fenomena anomali ini," katanya dengan nada datar, seolah sedang membacakan daftar belanjaan. "Tim ahli kami sedang mengumpulkan data. Kami meminta masyarakat untuk tetap tenang dan mengisi Formulir Laporan Paparan Fenomena Atmosfer Non-Standar (FLPANS) seri B/7-Gamma, yang tersedia di kantor kelurahan terdekat atau dapat diunduh dari situs web kami, setelah Anda berhasil melewati tiga lapis captcha bertema capung."
+
+Sementara Ibu Briskila sibuk dengan prosedur, Dr. Lembayung Senja, seorang ahli meteorologi independen dengan reputasi membangun teori dari potongan benang dan bungkus permen, muncul di acara bincang-bincang pagi dengan penjelasan yang jauh lebih... berwarna.
+
+"Ini bukan fenomena alam!" serunya, matanya berbinar liar di balik kacamata tebalnya. "Ini jelas sabotase! Saya punya bukti! Lihat grafik ini!" Ia menunjuk sebuah diagram rumit yang tampak seperti coretan spageti di atas peta angin muson. "Pola jatuhnya highlighter ini konsisten dengan lintasan terbang burung dara pos yang membawa pesan rahasia dari sindikat produsen stabilo global yang ingin menguasai pasar dengan menandai semua orang!"
+
+Pembawa acara hanya bisa mengangguk sopan sambil perlahan menjauhkan kursinya. Di rumah, Pak Pargono mencoba menggosok noda kuning neon di hidungnya dengan sabun cuci piring, amplas halus, dan bahkan parutan keju. Hasilnya nihil. Warna itu menempel seperti janji politisi. Ia menatap pantulan dirinya di cermin. Wajahnya kini seperti papan pengumuman kantor yang terlalu antusias. Rapat penting dengan Divisi Pengarsipan Data Duplikat besok pagi akan menjadi mimpi buruk.
+
+Di tengah kekacauan, sebuah detail kecil nyaris tak diperhatikan. Bekal makan siang Pak Pargono untuk hari itu, yang selalu ia siapkan malam sebelumnya sesuai jadwal, adalah sandwich selai kacang. Bukan selai kacang biasa, tapi selai kacang merek "Cap Jempol Nenek Buyut", resep keluarga turun-temurun yang mengandung bahan rahasia yang bahkan Pak Pargono sendiri tidak tahu persis apa itu, selain rasanya yang agak aneh tapi bikin nagih. Sandwich itu tergeletak menyedihkan di tas kerjanya, terlupakan dalam kepanikan neon.
+
+## Keputusasaan dan Selai Kacang Ajaib
+
+Hari berikutnya, kota terbangun dalam kondisi yang lebih berwarna, secara harfiah. Orang-orang berjalan dengan bercak-bercak neon di sekujur tubuh, mencoba menjalani rutinitas mereka dengan canggung. Ada yang mencoba menutupinya dengan makeup tebal (gagal total), ada yang pasrah dan menganggapnya tren mode baru (gagal lebih total), ada pula yang mencoba menjual "Tur Wisata Hujan Highlighter".
+
+DPFAMTT membentuk tiga sub-komite baru: Sub-Komite Analisis Warna, Sub-Komite Studi Bentuk Es Highlighter, dan Sub-Komite Dampak Psikologis Paparan Warna Cerah Jangka Pendek. Rapat maraton diadakan, menghasilkan tumpukan notulen setinggi anak balita, namun solusi konkret masih sejauh bintang di galaksi tetangga. Dr. Lembayung Senja, sementara itu, sudah mengembangkan teorinya. Kini ia yakin ada hubungannya dengan alien dari planet Krayon yang mencoba berkomunikasi melalui kode warna.
+
+Pak Pargono berada di titik terendahnya. Ia mencoba menelepon kantor untuk izin sakit, tetapi teleponnya dijawab oleh mesin penjawab otomatis yang memintanya mengisi formulir permintaan izin sakit secara daring (dengan captcha bertema capung, tentu saja). Ia tidak bisa menghadapi rapat dengan wajah seperti rambu lalu lintas yang sedang disko. Ia menatap cermin, lalu menatap tas kerjanya. Sandwich selai kacang itu.
+
+Sebuah ingatan samar muncul. Nenek buyutnya pernah berkata, "Kalau ada noda bandel, Pargono, coba saja olesi selai kacang Cap Jempol. Entah kenapa, tapi kadang berhasil." Itu nasihat yang absurd, tentu saja. Nenek buyutnya juga percaya bahwa bersiul di malam hari bisa memanggil kunang-kunang pembawa rezeki. Tapi keputusasaan adalah ibu dari segala tindakan irasional.
+
+Dengan tangan gemetar, Pak Pargono membuka bekalnya. Ia mengambil sejumput selai kacang berwarna coklat kusam itu dan, dengan ragu, mengoleskannya pada bercak kuning neon di hidungnya. Ia menggosok pelan. Awalnya tidak terjadi apa-apa. Lalu, perlahan tapi pasti, warna kuning neon itu mulai... memudar. Larut dalam selai kacang. Dalam beberapa detik, noda itu hilang sama sekali, hanya menyisakan sedikit aroma kacang panggang yang aneh.
+
+Pak Pargono ternganga. Ia mencoba pada bercak pink fuchsia di pipinya. Hilang. Biru langit di dahinya. Hilang juga! Ini keajaiban! Ini lebih menakjubkan daripada menemukan dua kaos kaki yang serasi setelah dicuci!
+
+## Pahlawan Tak Terduga dan Penjelasan Prosaik
+
+Berita tentang "selai kacang ajaib" menyebar seperti api di padang ilalang kering yang baru saja disiram bensin. Orang-orang berbondong-bondong mencari selai kacang Cap Jempol Nenek Buyut, menyebabkan kelangkaan mendadak dan harga meroket di pasar gelap (yang sebelumnya hanya memperdagangkan kaus kaki curian dan resep rahasia nasi goreng). Pak Pargono mendadak menjadi selebriti lokal, Pahlawan Selai Kacang.
+
+Tentu saja, Ibu Briskila dari DPFAMTT segera mengklaim penemuan ini. "Sesuai dengan Protokol Penemuan Solusi Spontan Tak Terencana (PPSTST) pasal 1 ayat 3b," katanya dalam konferensi pers berikutnya, "keberhasilan warga sipil dalam menemukan solusi fenomena atmosfer adalah bukti efektivitas sistem pelaporan dan analisis data kami." Ia sama sekali tidak menyebut nama Pak Pargono atau selai kacang.
+
+Dr. Lembayung Senja pun tak mau kalah. "Aha!" serunya di TV. "Selai kacang! Ini membuktikan teori saya! Jelas sindikat stabilo global bekerja sama dengan kartel kacang internasional! Mereka menciptakan masalah sekaligus menjual solusinya! Ini konspirasi tingkat tinggi!"
+
+Dan penyebab sebenarnya dari hujan highlighter warna-warni itu? Beberapa hari kemudian, sebuah berita kecil muncul di halaman belakang koran lokal, terjepit di antara iklan obat kuat dan lowongan kerja penjaga makam. Sebuah pesawat kargo milik perusahaan alat tulis "Coret Ceria Corp." melaporkan kehilangan sebagian muatannya—ribuan boks prototipe *highlighter ice cubes* yang dirancang untuk mendinginkan minuman di pesta kantor tanpa membuatnya encer—saat terbang melintasi kota pada sore hari kejadian. Tekanan udara rendah di ketinggian menyebabkan wadah pecah dan muatan tumpah, menciptakan fenomena atmosfer minor tak terduga yang sempat membuat heboh.
+
+Kepanikan mereda. Kota kembali normal, meskipun kini semua orang menyimpan sebotol selai kacang Cap Jempol Nenek Buyut di kotak P3K mereka, untuk berjaga-jaga. Pak Pargono kembali ke kehidupannya yang teratur, meskipun kini ia selalu membawa sepotong kecil roti tawar beroles selai kacang di sakunya. Ia tidak pernah benar-benar mengerti mengapa selai kacang itu bekerja, tapi ia juga tidak terlalu peduli. Yang penting, garis-garis di kemejanya kembali lurus, dan jadwalnya kembali terlaminating. Setidaknya, sampai fenomena aneh berikutnya terjadi. Mungkin hujan penghapus pensil? Atau angin puting beliung yang membawa formulir pajak? Siapa tahu. Di kota ini, apa pun bisa terjadi, terutama jika melibatkan birokrasi dan alat tulis kantor.
+
+---
+**Illustration:** "A panicked, nerdy man (Pak Pargono) with precise combed hair and geometric patterned shirt, standing on a city street during a bizarre hailstorm. Instead of ice, fluorescent neon-colored highlighters (yellow, pink, blue, green) are raining down. His face and hands are splattered with bright neon spots. In sheer desperation, he's smearing a strange, lumpy peanut butter from a sandwich onto a yellow neon spot on his nose, looking hopeful yet utterly bewildered. The background shows other confused citizens running for cover under umbrellas that are also being marked by the highlighter hail. Style: Whimsical, absurd, slightly cartoonish, reminiscent of quirky science fiction illustrations."

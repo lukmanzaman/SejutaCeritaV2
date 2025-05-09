@@ -1,0 +1,92 @@
+# Misteri Wig di Bawah Sinar Lembayung Bulan
+
+Kota Rembanggaun, sebuah entitas geografis yang lebih mirip hasil coretan iseng di peta daripada pusat peradaban yang terencana, sedang dilanda demam ganda. Bukan demam berdarah atau demam panggung, melainkan kombinasi unik antara antusiasme astronomi amatir dan obsesi fanatik terhadap rambut palsu. Penyebabnya adalah peristiwa langit yang akan datang: gerhana bulan total, yang pertama dalam sekian dekade yang berani menampakkan diri di atas langit Rembanggaun yang seringkali lebih tertarik pada gosip terbaru daripada konjungsi benda langit. Namun, di Rembanggaun, bahkan fenomena kosmik pun harus berbagi panggung dengan urusan kepala—atau lebih tepatnya, apa yang diletakkan di atas kepala.
+
+## Rembanggaun dan Obsesi Ganda
+
+Rembanggaun adalah tempat di mana percakapan di warung kopi bisa dengan mudah melompat dari membahas sudut deklinasi bulan ke perdebatan sengit tentang merek *hairspray* terbaik untuk menjaga kilau wig sintetis di cuaca lembap. Penduduknya terbagi, meskipun seringkali tumpang tindih, menjadi dua kubu utama: para pengamat bintang yang dipimpin oleh Profesor Bambang Suryopradoto, dan para pemuja helai palsu yang tergabung dalam Klub Pecinta Wig Purnama (KPWP) di bawah komando Bu Parmi, pemilik salon "Rambut Cetar Membahana".
+
+Profesor Bambang Suryopradoto adalah seorang pria yang keyakinan dirinya hanya bisa disaingi oleh ketidakakuratan prediksinya. Dengan gelar yang didapat dari korespondensi dengan universitas yang kemudian diketahui hanyalah layanan penjawab otomatis canggih, Profesor Bambang adalah otoritas tertinggi (dan satu-satunya) di Rembanggaun untuk segala hal yang berbau luar angkasa. Teori terbarunya, yang ia gembar-gemborkan dengan antusiasme seorang penjual obat kuat, adalah tentang "Radiasi Keratinolunar Sintetis"—sebuah fenomena hipotetis di mana gerhana bulan akan melepaskan gelombang energi misterius yang secara spesifik berinteraksi buruk dengan polimer yang digunakan dalam pembuatan rambut palsu. "Wig-wig itu akan mengeriting secara spontan! Berubah warna! Bahkan mungkin, dalam kasus ekstrem, mencoba melepaskan diri dari kepala pemakainya dan bermigrasi ke kutub magnet terdekat!" serunya dalam sebuah ceramah publik yang dihadiri tujuh orang dan seekor ayam yang tersesat.
+
+Di sisi lain spektrum obsesi Rembanggaun berdiri Bu Parmi, seorang wanita dengan tatanan rambut yang selalu tampak menentang gravitasi dan hukum fisika dasar. Salonnya, "Rambut Cetar Membahana", bukan sekadar tempat potong rambut, tapi juga markas besar KPWP. Klub ini berdedikasi pada apresiasi, perawatan, dan pemujaan rambut palsu dalam segala bentuk dan ukuran. Bagi Bu Parmi dan pengikutnya, wig bukan sekadar aksesori, tapi perpanjangan jiwa, kanvas ekspresi diri, dan, dalam beberapa kasus, solusi praktis untuk pagi hari yang buruk. Mereka memandang teori Profesor Bambang bukan hanya sebagai omong kosong ilmiah, tapi sebagai serangan pribadi terhadap gaya hidup mereka.
+
+## Nubuat Gerhana dan Ritual Wig
+
+Menjelang gerhana, ketegangan antara kedua kubu ini mencapai puncaknya. Profesor Bambang, merasa mendapat pembenaran kosmik, mengadakan presentasi darurat di balai kota (kali ini dihadiri dua belas orang, karena ada janji kopi gratis). Menggunakan proyektor *overhead* model kuno yang memancarkan lebih banyak panas daripada cahaya, ia memaparkan grafik-grafik rumit yang konon menunjukkan korelasi antara fase bulan dan insiden "wig statis" yang dilaporkan secara anekdotal selama tiga puluh tahun terakhir. "Bersiaplah!" ia memperingatkan, menunjuk gambar wig afro ungu yang tampak meledak. "Radiasi Keratinolunar akan mencapai puncaknya saat totalitas! Saya sarankan semua warga yang menggunakan prostesis kapiler sintetis untuk tetap di dalam ruangan dan mungkin memakai topi berbahan timah!"
+
+Tentu saja, KPWP punya rencana lain. Bu Parmi, dengan otoritas seorang ratu mode distopia, mengumumkan pelaksanaan "Ritual Penyelarasan Folikel Sintetis". Ini adalah upacara tahunan (yang kebetulan selalu bertepatan dengan diskon besar-besaran di toko bahan kimia salon langganannya) yang kali ini ditingkatkan skalanya untuk menangkal energi negatif gerhana yang diramalkan Profesor Bambang. "Kita tidak akan bersembunyi!" pekik Bu Parmi dalam pertemuan darurat KPWP, sambil mengacungkan sisir bergigi jarang seperti tongkat komando. "Kita akan menyambut energi bulan dengan kepala tegak dan wig tersemir sempurna! Kita akan menyelaraskan serat-serat kita dengan kosmos!"
+
+Pusat dari ritual tahun ini—dan memang, pusat dari seluruh alam semesta Bu Parmi—adalah sebuah wig legendaris yang dikenal sebagai "Mahkota Selendang Sutra". Ini bukan wig biasa. Konon, wig berwarna hitam legam dengan kilau kebiruan misterius ini adalah warisan turun-temurun, pernah dipakai oleh nenek buyut Bu Parmi yang, menurut legenda keluarga yang tidak pernah diverifikasi, adalah penata rambut pribadi seorang tokoh mistis pantai selatan saat ia sedang ingin tampil incognito di pasar malam. Wig ini disimpan dalam kotak beludru berlapis satin, dilengkapi dengan pelembap udara mini dan alarm anti-kutu yang bunyinya mirip pekikan elang terjepit. Kehilangan wig ini sama tak terbayangkannya bagi Bu Parmi seperti kehilangan kemampuan untuk mengkritik pilihan busana orang lain.
+
+## Mahkota yang Lenyap
+
+Pagi hari sebelum gerhana yang ditunggu-tunggu (dan ditakuti), bencana melanda. Bukan dalam bentuk radiasi kosmik, tapi dalam bentuk kekosongan yang mengerikan. Bu Parmi, saat melakukan inspeksi pra-ritual pada "Mahkota Selendang Sutra", mendapati kotak beludrunya terbuka. Dan kosong. Alarm anti-kutu terdiam bisu, seolah-olah si kutu pun terlalu terkejut untuk bereaksi.
+
+Pekikan Bu Parmi konon memecahkan tiga cermin di salonnya dan membuat burung-burung di radius dua kilometer mempertimbangkan ulang rute migrasi mereka. Berita hilangnya Mahkota menyebar lebih cepat daripada gosip tentang perselingkuhan kepala desa dengan manekin pajangan toko tekstil. Kepanikan melanda anggota KPWP. Ritual terancam batal. Citra Rembanggaun sebagai pusat keunggulan wig dunia (setidaknya di mata mereka sendiri) tercoreng.
+
+Dalam suasana panik dan saling tuduh, satu nama segera menjadi tersangka utama: Profesor Bambang Suryopradoto. Siapa lagi yang punya motif untuk menyabotase acara terpenting KPWP selain pria yang terang-terangan menyatakan perang terhadap rambut palsu? Argumennya tentang "Radiasi Keratinolunar" tiba-tiba terdengar seperti alibi yang terlalu dibuat-buat.
+
+## Investigasi Amatir Agus Cepot
+
+Konfrontasi tak terhindarkan. Bu Parmi, didampingi oleh delegasi KPWP yang paling vokal (dan ber-wig paling mengembang), menyerbu observatorium darurat Profesor Bambang di lantai atas rumahnya. Observatorium itu lebih mirip gudang barang bekas yang kebetulan memiliki satu teleskop reyot yang diarahkan ke jendela tetangga.
+
+"Kembalikan Mahkota kami, Profesor Gila!" raung Bu Parmi, suaranya memantul di antara tumpukan jurnal astronomi palsu dan model tata surya yang terbuat dari buah-buahan busuk.
+
+"Saya tidak tahu apa yang Anda bicarakan, Nyonya Penuh Serat!" balas Profesor Bambang, mencoba tampak berwibawa sambil secara refleks menyembunyikan diagram aneh berjudul "Pola Kebotakan dan Aktivitas Bintik Matahari". "Saya sibuk mempersiapkan umat manusia menghadapi krisis wig kosmik! Saya tidak punya waktu untuk pencurian aksesori kepala trivial!"
+
+Perdebatan sengit pun terjadi, penuh dengan istilah pseudo-ilmiah yang saling bertabrakan dengan jargon salon. Kata-kata seperti "singularitas keratin", "kutikula kuantum", "kondisioner ion negatif", dan "lubang hitam folikel" terlontar tanpa pandang bulu.
+
+Di tengah kekacauan ini, berdiri Agus Cepot, asisten Profesor Bambang yang setia namun seringkali bingung. Agus adalah pria baik hati yang terjebak di antara dua kekuatan alam Rembanggaun. Diam-diam, Agus sendiri adalah penggemar rambut palsu, meskipun koleksinya lebih condong ke arah wig pahlawan super komik yang ia pakai saat tidak ada orang melihat. Merasa bertanggung jawab (karena ialah yang secara tidak sengaja meninggalkan pintu belakang observatorium tidak terkunci semalam), Agus memutuskan untuk melakukan investigasi amatir.
+
+Menyelinap kembali ke salon Bu Parmi yang kini menjadi pusat komando krisis, Agus mulai mencari petunjuk. Di dekat kotak beludru yang kosong, ia menemukan dua hal aneh: sehelai benang emas berkilauan yang jelas bukan berasal dari wig mana pun di salon itu, dan aroma samar yang sangat familiar tapi sulit ditempatkan... seperti... ya, petis udang?
+
+Ini aneh. Petis udang, meskipun merupakan bumbu penting dalam kuliner Rembanggaun (ada teori lokal yang belum terbukti bahwa kualitas petis berhubungan langsung dengan siklus pasang surut dan, entah bagaimana, popularitas lagu dangdut tertentu), sama sekali tidak ada hubungannya dengan rambut palsu. Atau seharusnya tidak. Kecuali jika ada konspirasi petis-wig yang lebih dalam dan lebih gelap yang belum terungkap. Agus mencatat temuannya di buku catatan kecilnya, di samping sketsa kasar Bat-Wig yang sedang ia rancang.
+
+## Persiapan di Bawah Langit yang Berubah
+
+Sementara Agus berjibaku dengan misteri petis, Rembanggaun terus bersiap menyambut gerhana. Jalanan utama kota kini menampilkan pemandangan yang sureal: di satu sisi, kelompok pengamat bintang amatir sedang membersihkan lensa teleskop dan berdebat tentang magnitudo semu bulan. Di sisi lain, anggota KPWP terlihat panik menyemprotkan lapisan *hairspray* ekstra kuat pada wig mereka, seolah-olah mencoba menciptakan medan gaya pelindung. Beberapa bahkan terlihat membungkus kepala mereka (yang sudah ber-wig) dengan aluminium foil, mencomot ide topi timah Profesor Bambang meskipun mereka membencinya.
+
+Agus, kembali ke observatorium, tiba-tiba teringat sesuatu. Lem khusus yang ia gunakan untuk memperbaiki salah satu jambang wig Wolverine-nya—lem super kuat yang ia pesan secara online dari situs web yang meragukan—memiliki bau yang agak amis saat pertama kali dibuka. Mungkinkah? Ia mengeluarkan botol lem dari tempat persembunyian rahasianya di bawah tumpukan peta bintang palsu. Ia mengendusnya. Tidak terlalu mirip petis. Tapi kemudian ia ingat pernah secara tidak sengaja menyinari botol itu dengan lampu UV kecil yang ia gunakan untuk mencari noda karpet. Ia menyalakan lampu UV itu sekarang, mengarahkannya ke botol lem. Seketika, aroma samar tapi khas petis udang menguar. Sebuah detail kecil, mungkin tidak penting, tapi Agus mencatatnya lagi. Sesuatu yang awalnya tampak sepele kini terasa sedikit lebih signifikan, seperti koma yang salah tempat dalam sebuah kalimat ancaman kosmik.
+
+Di sudut lain ruangan, Profesor Bambang sedang melakukan kalibrasi akhir pada penemuan terbarunya: "Detektor Gelombang Wig Omega". Perangkat ini tampak seperti persilangan antara mesin kasir tua, antena TV rusak, dan beberapa peralatan dapur yang tidak jelas fungsinya. Menurut Profesor, alat ini bisa mendeteksi fluktuasi energi keratin sintetis dari jarak jauh.
+
+Sementara itu, di alun-alun kota, Bu Parmi dan KPWP telah mendirikan altar ritual mereka. Sebuah manekin berkepala plontos diletakkan di tengah, dikelilingi oleh sesajen berupa sisir-sisir antik, botol-botol tonik rambut kosong, dan tumpukan majalah mode dari dekade yang lalu. Mereka menunggu saat yang tepat untuk memulai nyanyian penyelarasan mereka.
+
+## Puncak Gerhana dan Pengungkapan Absurd
+
+Gerhana dimulai. Perlahan, bayangan bumi mulai merayapi permukaan bulan. Langit menggelap, udara terasa dingin. Suasana di Rembanggaun menjadi tegang, campuran antara kekaguman kosmik dan kecemasan kapiler.
+
+Di observatorium, Detektor Gelombang Wig Omega milik Profesor Bambang tiba-tiba menjerit nyaring. Jarum-jarumnya bergetar hebat. "Ini dia!" seru Profesor Bambang, matanya bersinar liar. "Radiasi Keratinolunar datang! Aku benar!" Tapi kemudian ia melihat lebih dekat pada pembacaan arah. Detektor itu tidak menunjuk ke langit. Ia menunjuk ke... lemari arsip di sudut ruangan. Lemari tempat ia menyimpan dokumen-dokumen 'penting' dan, rupanya, sesuatu yang lain.
+
+Di alun-alun, saat Bu Parmi baru saja akan memulai bait pertama "Himne Serat Sintetis Abadi", ritual mereka terganggu oleh suara cekikikan aneh. Suara itu bukan berasal dari langit, bukan pula dari anggota KPWP yang gugup. Suara itu datang dari balik tumpukan majalah "Gaya Rambut Masa Kini" edisi 1987.
+
+Agus, yang kebetulan berada di dekat alun-alun setelah mengendus-endus jejak petis yang samar, mengenali suara itu. Dan bau petis itu semakin kuat. Mengikuti insting detektif dadakannya (dan hidungnya), ia mengendap-endap menuju sumber suara. Di sana, di balik tumpukan majalah, duduklah pelaku sebenarnya.
+
+Bukan mata-mata industri wig. Bukan alien iseng. Bukan pula manifestasi energi gerhana. Pelakunya adalah Meongky, seekor Kucing Blirik Raksasa Pensiunan Sirkus. Meongky, seekor makhluk berbulu oranye dengan ukuran tubuh yang membuat anjing kampung terlihat seperti hamster, sedang duduk dengan angkuh. Di kepalanya, terpasang dengan sedikit miring namun penuh gaya, adalah "Mahkota Selendang Sutra" milik Bu Parmi. Kucing itu sedang asyik menjilati botol lem rambut palsu milik Agus yang kini tampak bocor dan hampir kosong. Di bulu lehernya tersangkut sehelai benang emas—sisa dari kostum gemerlapnya saat masih aktif di dunia sirkus keliling.
+
+## Penjelasan yang Lebih Aneh dari Gerhana Itu Sendiri
+
+Kebenaran, seperti sering terjadi di Rembanggaun, ternyata jauh lebih absurd daripada fiksi ilmiah paranoid atau ritual mistis. Meongky, si kucing sirkus pensiunan, ternyata adalah 'peliharaan' rahasia Profesor Bambang. Sang Profesor, ironisnya, sangat menyukai kucing tapi alergi parah terhadap bulunya, jadi ia memelihara Meongky secara 'jarak jauh'—membiarkannya berkeliaran di sekitar rumah dan memberinya makan secara diam-diam.
+
+Semalam, Meongky rupanya menyelinap masuk melalui pintu belakang yang tidak terkunci (terima kasih, Agus), tertarik oleh kilauan Mahkota Selendang Sutra yang mungkin terlihat seperti mainan tikus yang sangat mewah. Dan bau lem petis Agus? Itu adalah camilan tak terduga yang sangat menarik bagi indra penciuman seekor kucing yang terbiasa dengan bau ikan asin dan serbuk gergaji arena sirkus.
+
+Profesor Bambang merasa malu bukan kepalang. Teorinya tentang Radiasi Keratinolunar Sintetis runtuh berkeping-keping di depan mata warga yang kini lebih tertarik pada kucing ber-wig daripada gerhana bulan. Detektor Gelombang Wig Omega-nya ternyata hanya mendeteksi konsentrasi tinggi lem berbasis petis di dalam lemari arsip tempat Meongky sempat bersembunyi sebelum pindah ke alun-alun.
+
+Bu Parmi, setelah syok awalnya, merasa lega luar biasa. Mahkotanya kembali, meskipun kini sedikit beraroma petis udang dan memerlukan pembersihan profesional untuk menghilangkan liur kucing. Ritual dibatalkan, digantikan oleh sesi foto dadakan bersama Meongky yang tampak menikmati perhatian itu.
+
+Dan gerhana bulan? Oh, itu. Ya, terjadi. Bulan memang tertutup bayangan bumi sepenuhnya selama beberapa menit. Langit menjadi gelap, bintang-bintang tampak lebih jelas. Beberapa orang mengambil foto. Tapi tidak ada wig yang meledak, berubah warna, atau mencoba terbang ke Kutub Utara. Efek kosmik terbesar malam itu adalah memberikan latar belakang dramatis untuk seekor kucing besar yang memakai rambut palsu curian. Misi Profesor Bambang gagal total, sementara misi Bu Parmi secara teknis juga gagal, tapi setidaknya wig-nya selamat.
+
+## Pagi Setelah Kegemparan Wig Kosmik
+
+Keesokan paginya, kehidupan di Rembanggaun kembali ke tingkat normalitasnya yang unik. Gerhana telah berlalu, meninggalkan kenangan akan langit yang murung dan kucing yang modis.
+
+Profesor Bambang Suryopradoto, setelah membuang Detektor Gelombang Wig Omega-nya ke tempat sampah (yang segera dipungut oleh anak-anak untuk dijadikan bagian dari robot kardus), memutuskan untuk mengalihkan fokus penelitiannya. Target barunya: mempelajari kemungkinan korelasi antara fase bulan dan pola tidur nokturnal kucing sirkus pensiunan yang alergi terhadap pemiliknya sendiri.
+
+Bu Parmi, setelah mengirim Mahkota Selendang Sutra ke spa wig eksklusif di kota sebelah (dengan instruksi khusus untuk menghilangkan aroma laut), menambahkan lapisan keamanan baru pada kotak penyimpanannya: sensor pendeteksi bau petis udang yang terhubung ke klakson kapal feri.
+
+Agus Cepot, merasa sedikit bersalah atas kontribusinya pada kekacauan (lem bocor, pintu tak terkunci), memutuskan untuk menebusnya. Ia mulai merancang sebuah wig mini yang gagah untuk Meongky, mungkin model Puss in Boots, sebagai hadiah permintaan maaf.
+
+Namun, sebuah misteri kecil tetap ada. Saat Bu Parmi menerima kembali Mahkota Selendang Sutra dari spa wig, bersih dan berkilau seperti baru, ia menemukan sesuatu yang aneh saat menyisirnya dengan penuh kasih sayang. Terselip di antara serat-serat sutra sintetis hitam kebiruan itu adalah sehelai rambut tunggal. Rambut ini berbeda—terasa asli, bukan sintetis, dan berwarna perak cemerlang yang aneh, berkilauan dengan cahaya redup bahkan di bawah sinar matahari pagi yang cerah. Jelas bukan bulu Meongky yang oranye. Bukan juga rambut nenek buyutnya (setidaknya, sejauh yang ia tahu). Dari mana datangnya rambut misterius ini? Apakah itu sisa-sisa energi gerhana yang salah alamat? Atau bukti bahwa legenda tentang nenek buyutnya dan tokoh mistis pantai selatan itu mungkin... sedikit lebih dari sekadar legenda? Bu Parmi mengangkat bahu, menyimpan rambut perak itu di laci kecil, dan memutuskan bahwa beberapa misteri lebih baik dibiarkan begitu saja. Setidaknya sampai gerhana berikutnya.
+
+---
+**Illustration:** "A whimsical night scene in a quirky Indonesian town square during a lunar eclipse. In the foreground, a large, fluffy, striped ginger cat (Meongky) proudly wears a ridiculously ornate, slightly askew, dark silk wig ('Mahkota Selendang Sutra') while licking a leaking glue bottle labelled 'Agus' Secret Stash - Extra Fishy'. Nearby, an embarrassed professor in a lab coat (Profesor Bambang) facepalms next to a bizarre scientific contraption made of kitchen utensils and old radio parts, its needle pointing firmly at his filing cabinet. In the background, a group of women in elaborate, colourful outfits and even more elaborate wigs (KPWP) perform a strange ritual around a bald mannequin head adorned with combs, looking utterly bewildered at the cat. The eclipsed moon hangs large and reddish in the dark sky. The overall atmosphere is comical, chaotic, and absurdly charming."

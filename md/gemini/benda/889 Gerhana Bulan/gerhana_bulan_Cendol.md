@@ -1,0 +1,90 @@
+# Misteri Minuman Hijau di Malam Merah Manggis
+
+Di Kampung Kembang Goyang, sebuah pemukiman yang terselip di antara perkebunan singkong yang ambisius dan sungai yang aliran airnya selalu tampak ragu-ragu, sebuah peristiwa langit yang langka akan segera terjadi. Bukan sekadar peristiwa langit biasa, melainkan Gerhana Bulan Total berwarna merah manggis, sebuah fenomena yang menurut kalender dinding bergambar artis dangdut lokal hanya terjadi sekali dalam 73,4 tahun siklus peredaran gosip antarwarga. Namun, yang lebih penting dari pergerakan benda langit itu sendiri adalah tradisi yang menyertainya: pembuatan Cendol Gerhana oleh Pak Sobirin, sang maestro es cendol kampung yang resepnya lebih dirahasiakan daripada lokasi harta karun kapten bajak laut bermata juling.
+
+## Bab Satu: Penantian Hijau di Bawah Langit Kelabu
+
+Kampung Kembang Goyang bukanlah tempat yang terkenal karena kemajuan teknologinya atau arsitektur bangunannya yang memukau. Tidak. Kampung ini lebih dikenal karena tiga hal: populasi ayam kate yang melebihi jumlah penduduk manusia dengan rasio 3:1, kompetisi tahunan layang-layang adu paling sengit se-kecamatan (hadiah utamanya adalah seekor kambing dengan kemampuan menyeimbangkan bola di hidungnya), dan tentu saja, es cendol Pak Sobirin.
+
+Pak Sobirin, pria paruh baya dengan kumis yang bentuknya selalu berubah tergantung musim angin, adalah institusi berjalan di Kembang Goyang. Gerobak cendolnya, yang dicat hijau daun dengan aksen kuning kunyit yang agak pudar, adalah titik kumpul tidak resmi bagi siapa saja yang ingin bertukar kabar terbaru atau sekadar merenungkan mengapa cicak selalu memilih jatuh di tempat yang paling tidak diharapkan. Cendolnya legendaris. Butiran hijaunya kenyal sempurna, tidak terlalu lembek, tidak terlalu keras, melainkan berada pada spektrum tekstur yang oleh para filsuf kampung disebut sebagai "Kenyal Nirvana". Santannya gurih, gula merahnya legit dengan aroma nangka yang samar-samar mengingatkan pada kenangan masa kecil yang mungkin tidak pernah terjadi.
+
+Namun, pada malam gerhana bulan merah manggis, cendol Pak Sobirin bukan lagi sekadar minuman pelepas dahaga. Ia berubah menjadi Cendol Gerhana, sebuah ramuan mistis yang, menurut legenda turun-temurun (yang kemungkinan besar dimulai oleh Pak Sobirin sendiri untuk menaikkan harga), memiliki khasiat-khasiat ajaib nan spesifik. Khasiatnya tidak pernah sama setiap kali gerhana terjadi, menambah elemen ketidakpastian yang membuat warga semakin antusias, atau setidaknya, penasaran.
+
+Penantian akan Cendol Gerhana kali ini terasa berbeda. Profesor Bambling Adiwijaya, seorang mantan akademisi bidang Astrofisika Terapan dan Penggorengan Kerupuk (bidang studi yang ia ciptakan sendiri setelah dipecat secara halus dari universitas karena mencoba membuktikan teori bahwa lubang hitam sebenarnya adalah portal menuju dimensi lain yang penuh dengan tahu bulat), telah memasang peralatan aneh di halaman rumah kontrakannya. Peralatannya terdiri dari tiga buah wajan bekas, sebuah antena televisi model lama yang dimodifikasi dengan sendok sayur, beberapa kaleng susu kental manis kosong yang dihubungkan dengan kabel jemuran, dan sebuah teropong bintang mainan yang lensanya ia ganti dengan bagian bawah botol sirop rasa cocopandan.
+
+"Ini bukan sekadar gerhana biasa!" seru Profesor Bambling kepada siapa saja yang mau mendengarkan (biasanya hanya seekor kucing belang tiga yang tidur di atas tumpukan koran bekasnya). "Menurut perhitungan kompleks saya, yang melibatkan konstanta Planck dan harga cabai rawit di pasar induk, frekuensi kosmik yang dipancarkan selama puncak gerhana akan berinteraksi secara kuantum dengan molekul tepung hunkwe dalam cendol Pak Sobirin! Hasilnya? Tak terduga! Mungkin bisa membuat kita memahami bahasa semut, atau setidaknya, bisa melipat sprei berkaret dengan sempurna!"
+
+Warga lain punya harapan yang lebih pragmatis. Bu Ningsih, ketua arisan RT 03 sekaligus pemilik akun gosip daring anonim paling berpengaruh di kampung, berharap Cendol Gerhana bisa memberinya kemampuan telepati terbatas, khusus untuk mengetahui resep rahasia rendang Bu Ratih di RT sebelah yang selalu menang lomba masak tujuhbelasan. Sementara itu, Agus "Laser" Purnomo, pemuda pengangguran dengan cita-cita menciptakan robot dari onderdil sepeda bekas, yakin seyakin-yakinnya bahwa cendol kali ini akan memberinya inspirasi brilian untuk penemuan terbarunya: sisir elektrik yang bisa memprediksi cuaca.
+
+Pak Sobirin sendiri tetap tenang, atau setidaknya, berusaha tampak tenang. Ia menghabiskan hari-hari menjelang gerhana dengan melakukan ritual persiapan yang rumit. Ini termasuk berbicara lembut kepada daun suji di halaman belakang rumahnya (yang konon hanya tumbuh subur jika disiram dengan air bekas cucian beras ketan hitam pada malam Jumat Kliwon), mengasah pisau pemotong gula merahnya dengan batu asah yang ia rendam dalam embun pagi selama tujuh hari, dan bermeditasi di depan panci besar tempat ia akan merebus adonan cendol, sambil mendengarkan siaran radio lawas yang hanya memutar lagu-lagu keroncong instrumental. Ada satu bahan rahasia yang ia siapkan dengan ekstra hati-hati: seikat kecil daun pandan wangi yang tumbuh di dekat batu besar aneh di pinggir kali, batu yang menurut legenda setempat kadang mengeluarkan suara dengkuran halus jika malam sangat sunyi. Batu inilah, atau lebih tepatnya daun pandan di dekatnya, yang dianggap Pak Sobirin sebagai kunci Kekuatan Cendol Gerhana.
+
+## Bab Dua: Merah Manggis Menggantung, Hijau Kenyal Berdendang
+
+Malam gerhana tiba. Langit yang semula biru keabu-abuan perlahan menggelap. Bulan purnama yang tadinya bersinar pongah mulai tergigit bayangan bumi. Suasana di Kampung Kembang Goyang menjadi aneh. Bukan aneh yang menyeramkan, tapi lebih ke arah ganjil yang menggelitik. Suara jangkrik terdengar lebih melodius dari biasanya, seolah mereka sedang berlatih untuk kompetisi paduan suara serangga. Beberapa ayam kate terlihat mencoba berjalan mundur. Lampu neon di warung kopi Pak Ujang berkedip-kedip mengikuti irama detak jantung pemiliknya yang sedang gugup menunggu pelanggan.
+
+Di sudut kampung yang diterangi cahaya remang dari lampu petromaks, gerobak Pak Sobirin berdiri tegak seperti monumen kenikmatan sederhana. Asap tipis mengepul dari panci besar di atas kompor minyak tanahnya. Aroma pandan, santan, dan gula merah cair berbaur di udara, menciptakan wangi yang begitu khas hingga mampu membuat perut keroncongan seketika, bahkan bagi mereka yang baru saja makan malam dua porsi nasi uduk.
+
+Pak Sobirin bergerak dengan presisi seorang ahli bedah saraf yang sedang menangani kasus aneurisma otak pada seekor capung. Tangannya cekatan menuangkan adonan hijau kental ke dalam saringan khusus berpola lubang-lubang kecil. Di bawahnya, wadah berisi air es sudah menunggu. *Crot... crot... crot...* butiran-butiran hijau kenyal itu meluncur turun, membentuk formasi acak yang indah di dalam air dingin. Ini bukan sekadar membuat cendol; ini adalah seni performa.
+
+Sementara itu, bulan di langit semakin memerah. Warna merahnya bukan merah darah yang menakutkan, melainkan merah pekat seperti kulit buah manggis matang, dengan sedikit semburat ungu di tepinya. Cahaya aneh ini menyelimuti Kampung Kembang Goyang, membuat bayangan benda-benda menjadi lebih panjang dan sedikit bergoyang meskipun tidak ada angin.
+
+Profesor Bambling Adiwijaya sudah siap di pos pengamatannya. Wajan-wajannya diarahkan ke bulan, antena sendok sayurnya berputar pelan, dan ia mencatat sesuatu di buku catatan kumalnya dengan pensil yang ujungnya sudah dikunyah. "Menarik... fluktuasi energi Tachyon menunjukkan peningkatan 0,003%! Ini bisa berarti... kemungkinan besar... harga kerupuk kulit besok akan stabil!" gumamnya pada kucing belang tiga yang kini menatap bulan dengan tatapan filosofis.
+
+Antrean di depan gerobak Pak Sobirin mulai terbentuk, meski sang maestro belum memberi isyarat bahwa Cendol Gerhana siap disajikan. Ada Bu Ningsih, berdiri paling depan, memegang dompetnya erat-erat sambil sesekali melirik penuh curiga ke arah Bu Ratih yang kebetulan juga mengantre (mungkin juga mengincar kekuatan telepati rendang). Ada Agus "Laser", membawa prototipe sisir cuacanya yang terbuat dari sikat toilet dan baterai bekas. Ada anak-anak kecil yang matanya berbinar-binar, bukan karena gerhana, tapi karena janji manisnya gula merah. Ada pula beberapa warga yang datang hanya karena tidak ada tontonan lain yang lebih menarik malam itu.
+
+Tepat ketika bulan mencapai puncak kemerahannya, bulat sempurna dalam bayangan bumi, Pak Sobirin mengangkat sendok ciduk panjangnya. "Cendol Gerhana... siap," ucapnya dengan nada datar yang menyimpan misteri. Suasana hening sejenak, hanya terdengar suara *gleg* kolektif dari kerongkongan para pengantre.
+
+## Bab Tiga: Seteguk Keajaiban (yang Agak Ganjil)
+
+Gelas pertama Cendol Gerhana disajikan. Bu Ningsih, dengan kecepatan yang tidak disangka-sangka untuk usianya, langsung menyambarnya. Ia meminumnya dalam tiga tegukan besar, matanya terpejam, berkonsentrasi penuh. Hening sesaat. Lalu, matanya terbuka lebar.
+
+"Saya... saya tahu!" serunya. "Saya tahu kenapa cucian Pak RT selalu lebih cepat kering!"
+Orang-orang menatapnya, menunggu wahyu besar.
+Bu Ningsih membungkuk, berbisik dengan nada konspiratif, "Dia pakai *dua* jepitan jemuran untuk setiap kaus kaki!"
+Kekecewaan terasa menggantung di udara, lebih pekat dari asap obat nyamuk bakar. Ternyata kekuatan telepati rendang Bu Ratih masih menjadi misteri. Namun, Bu Ningsih tampak puas dengan pengetahuan barunya tentang efisiensi penjemuran kaus kaki.
+
+Berikutnya giliran Agus "Laser". Ia meminum cendolnya perlahan, sambil memegang erat sisir cuacanya. Setelah tegukan terakhir, ia terdiam, matanya menatap kosong ke arah gerobak. Lalu, perlahan, ia mengangkat sisirnya ke telinga.
+"Halo? Ya... Suhu 28 derajat Celcius, kelembaban 72%, kemungkinan hujan lokal di area dapur lima menit lagi..." gumamnya. Ia tampak bingung. "Aneh, sisirnya cuma bisa memprediksi cuaca mikro di sekitarnya. Radiusnya cuma satu meter."
+Meskipun tidak sesuai harapan, Agus tampak cukup senang. "Lumayan, bisa tahu kapan harus angkat kerupuk dari wajan sebelum terciprat minyak panas!" ujarnya, mencoba melihat sisi positif.
+
+Satu per satu warga mencicipi Cendol Gerhana. Efeknya bervariasi dan sama sekali tidak spektakuler, namun tetap saja aneh. Seorang bapak tua tiba-tiba fasih berbicara dalam bahasa isyarat khusus untuk tupai. Seorang ibu muda mendadak bisa menebak dengan akurasi 100% berapa jumlah semut yang sedang berbaris di dinding dapur tetangganya. Seorang remaja laki-laki menemukan bahwa ia bisa bersiul menirukan suara modem dial-up era 90-an dengan sempurna.
+
+Profesor Bambling berhasil mendapatkan sampel cendol menggunakan pipet darurat yang terbuat dari sedotan limun. Ia meneteskannya ke salah satu wajannya yang terhubung ke alat perekam suara dari tape recorder bekas. Terdengar suara statis, lalu suara *kriuk* pelan, diikuti desisan halus.
+"Eureka!" pekik Profesor Bambling. "Molekul hunkwe tidak hanya berinteraksi dengan frekuensi kosmik, tapi juga... menghasilkan resonansi harmonik orde ketujuh yang setara dengan suara kepuasan seekor hamster setelah menemukan biji kuaci!" Ia mencatat temuannya dengan antusiasme seorang ilmuwan yang baru saja membuktikan bahwa gravitasi sebenarnya disebabkan oleh kesedihan kolektif umat manusia.
+
+Pak Sobirin sendiri, setelah semua pelanggan terlayani, menuang segelas Cendol Gerhana untuk dirinya. Ia meminumnya dengan tenang, matanya menatap bulan merah manggis yang mulai bergeser dari puncak gerhana. Ia tidak merasakan perubahan drastis. Hanya saja, ia tiba-tiba tahu persis kapan lalat berikutnya akan mencoba mendarat di ujung hidungnya. Kemampuan yang, harus diakui, cukup berguna bagi seorang penjual makanan di ruang terbuka. Ia juga merasa daun pandan wangi dari dekat batu aneh itu memberikan sensasi dingin yang aneh di tenggorokannya, seperti baru menelan es batu rasa mint yang sangat halus.
+
+## Bab Empat: Intervensi Tak Terduga dan Aroma Bawang Merah Goreng
+
+Saat puncak gerhana mulai berlalu dan bulan perlahan menampakkan kembali sisi terangnya, sebuah kejadian tak terduga terjadi. Peralatan Profesor Bambling, yang terdiri dari wajan, antena sendok sayur, dan kaleng susu, tiba-tiba mulai bergetar hebat. Lampu-lampu kecil yang ia pasang (lampu hias pohon Natal bekas) berkedip-kedip acak, lalu menyala serempak dengan cahaya hijau terang yang menyilaukan.
+
+Dari speaker tape recorder bekas yang terhubung ke wajan penangkap resonansi harmonik hunkwe, bukan lagi suara hamster atau statis yang terdengar, melainkan suara musik dangdut koplo dengan beat yang sangat cepat, diselingi suara mirip orang sedang menumis bawang merah. Musik itu begitu keras hingga mengalahkan suara jangkrik dan dengkuran halus batu di pinggir kali.
+
+"Apa ini?" seru Profesor Bambling, panik mencoba mengatur tombol-tombol di tape recordernya. "Ini bukan bagian dari perhitungan saya! Seharusnya hanya ada resonansi sub-atomik, bukan... bukan orkes melayu kosmik!"
+
+Musik aneh itu menggema ke seluruh kampung. Anehnya, alih-alih merasa terganggu, warga justru merasakan dorongan aneh. Bu Ningsih, dengan kekuatan pengetahuan jepitan kaus kakinya, mulai menata ulang batu-batu kerikil di jalanan sesuai pola simetris yang efisien. Agus "Laser", menggunakan prediksi cuaca mikro sisirnya, berhasil memandu seekor anak kucing yang tersesat menjauh dari genangan air kecil sebelum hujan lokal skala dapur benar-benar turun. Bapak tua yang bisa bahasa isyarat tupai terlihat sedang bernegosiasi alot dengan seekor tupai di pohon mangga (kemungkinan membahas pembagian hasil panen).
+
+Musik terus bermain, semakin keras. Tiba-tiba, dari arah langit, bukan dari speaker Profesor Bambling, terdengar suara *kriuk* yang sangat keras, seperti suara kerupuk raksasa yang diremukkan. Semua orang mendongak. Bulan yang sebagian sudah kembali terang tampak... berkedip? Ya, seperti mata raksasa yang mengedip pelan. Lalu, seberkas cahaya tipis, mirip laser pointer tapi berwarna hijau pandan, melesat dari arah bulan menuju tepat ke panci sisa adonan cendol Pak Sobirin.
+
+*PLOP!*
+
+Cahaya itu padam. Musik dangdut kosmik berhenti mendadak. Keheningan kembali menyelimuti, hanya menyisakan aroma samar bawang merah goreng di udara.
+
+Pak Sobirin mendekati pancinya dengan hati-hati. Sisa adonan cendol di dalamnya kini berwarna hijau yang lebih menyala, dan mengeluarkan gelembung-gelembung kecil yang meletup pelan, melepaskan aroma seperti... seperti campuran pandan dan bawang merah goreng. Daun pandan wangi dari dekat batu aneh yang ia gunakan kini layu seketika.
+
+"Sepertinya... ada sedikit modifikasi resep dari atas," gumam Pak Sobirin, sambil mengernyitkan dahi, mencoba memahami implikasi rasa cendol bawang merah goreng.
+
+Profesor Bambling memeriksa peralatannya yang kini kembali diam. "Fenomena anomali tingkat tinggi! Mungkin... intervensi dari entitas berbasis silikon dari Sabuk Kuiper yang kebetulan penggemar dangdut dan tumis bawang?" catatnya di buku, sambil sesekali mengendus udara.
+
+## Bab Lima: Pagi Setelah Merah Manggis
+
+Gerhana telah usai. Bulan kembali bersinar normal, meskipun tampak sedikit lelah. Warga Kampung Kembang Goyang kembali ke rumah masing-masing dengan cerita aneh dan kemampuan super minor yang perlahan memudar seiring datangnya fajar.
+
+Keesokan paginya, kehidupan kembali normal, atau senormal mungkin di Kampung Kembang Goyang. Ayam kate kembali berjalan maju. Lampu warung Pak Ujang sudah tidak berkedip-kedip lagi. Bu Ningsih lupa soal efisiensi jepitan kaus kaki dan kembali fokus pada misteri rendang Bu Ratih. Agus "Laser" mendapati sisir cuacanya kini hanya berfungsi sebagai sisir biasa, meskipun masih ada sedikit bau ozon jika didekatkan ke hidung. Profesor Bambling sedang sibuk menulis makalah ilmiah berjudul "Studi Komparatif Resonansi Hunkwe dan Preferensi Musik Entitas Trans-Neptunian Selama Peristiwa Gerhana Bulan Total".
+
+Pak Sobirin, setelah berpikir semalaman (dan mencoba sedikit sampel adonan hijau beraroma bawang goreng yang ternyata rasanya... menarik, dengan cara yang membingungkan), memutuskan untuk tidak menjual Cendol Gerhana modifikasi tersebut. Ia mengubur sisa adonan itu di dekat pohon suji di halaman belakangnya, sebagai persembahan kepada entitas kosmik mana pun yang menyukai dangdut dan bawang goreng.
+
+Gerobak cendolnya kembali beroperasi seperti biasa, menyajikan Cendol Nirvana standar yang dicintai semua orang. Namun, ada yang berbeda. Sesekali, ketika angin bertiup dari arah tertentu, tercium aroma samar bawang merah goreng dari gerobaknya. Dan Pak Sobirin, entah mengapa, kini bisa memprediksi dengan akurasi luar biasa bukan hanya kedatangan lalat, tapi juga kapan pelanggan akan minta tambah es batu. Sebuah peningkatan kemampuan yang halus, namun cukup membantunya dalam efisiensi pelayanan. Mungkin daun pandan dari dekat batu aneh itu, meskipun layu, meninggalkan sedikit residu kekuatan kosmik bawang goreng. Siapa tahu? Di Kampung Kembang Goyang, hal-hal seperti itu tidak terlalu dipertanyakan. Yang penting, cendolnya tetap enak.
+
+---
+**Illustration:** "A slightly bewildered middle-aged Indonesian man (Pak Sobirin) with a distinct mustache standing next to his green cendol cart under a night sky featuring a large, reddish-purple moon (lunar eclipse). From the moon, a thin, green laser beam is hitting his large cendol pot, causing the green cendol mixture inside to glow faintly and emit tiny musical notes and faint wisps of steam smelling suspiciously like fried onions. Around him, eccentric villagers react mildly: a woman stares intently at a pair of socks, a young man holds a ridiculous contraption made of a toilet brush and batteries to his ear, and a professor-type figure with makeshift equipment (colanders, bicycle parts) frantically takes notes. The overall mood is calm absurdity."

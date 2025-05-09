@@ -1,0 +1,100 @@
+# Getaran Garam dan Simfoni Sengau Bebek Metalurgi
+
+## Di Mana Bebek Berdendang Sumpek
+
+Gurgulius Prawoto, seorang pria yang bentuk kepalanya sedikit menyerupai ubi jalar yang baru dicabut dari tanah berlumpur, memiliki dua masalah utama dalam hidupnya. Masalah pertama adalah kebisingan. Bukan sembarang kebisingan, seperti suara klakson metromini yang saling bersahutan memperebutkan penumpang khayalan atau dengung monoton pendingin ruangan kantor yang sudah uzur. Kebisingan yang menghantui Kelurahan Karet Gelang Tercerabut, tempat Gurgulius malang melintang menghabiskan sebagian besar waktunya untuk merenungkan arti penting pola retakan di langit-langit kamarnya, adalah suara yang sangat spesifik: simfoni sengau antara bebek kwak-kwak yang terdengar seperti direkam melalui mikrofon kaleng dan suara bor listrik yang sedang berusaha menembus beton bertulang menggunakan mata bor dari agar-agar. Suara ini muncul tanpa pola, kadang di subuh buta, kadang tepat saat Gurgulius hendak menyuap nasi terakhir makan siangnya, kadang menggema di tengah malam, merusak mimpi indahnya tentang menari tango dengan alpukat raksasa.
+
+Masalah kedua, yang entah bagaimana terasa berkaitan meski secara logika seharusnya tidak, adalah telur asin. Gurgulius, sejujurnya, tidak terlalu peduli pada telur asin. Ia menganggapnya sebagai makanan pendamping yang fungsinya mirip seperti politisi saat kampanye: hadir, asin, dan terkadang meninggalkan rasa tidak nyaman di lidah jika dikonsumsi berlebihan. Namun, belakangan ini, telur asin mulai menunjukkan perilaku yang tidak lazim di sekitar Gurgulius. Dimulai dari penemuan sebiji telur asin utuh di dalam sepatu bot kirinya (yang sudah lima tahun tidak ia pakai), lalu tiga butir terselip rapi di antara bantal sofa ruang tamunya, dan puncaknya adalah ketika ia membuka kotak sereal jagung kesukaannya hanya untuk menemukan tumpukan telur asin yang sudah dikupas, masing-masing dengan guratan aneh berwarna ungu di permukaannya.
+
+Semua orang di Kelurahan Karet Gelang Tercerabut juga mendengar suara bising itu, tentu saja. Sulit untuk mengabaikan suara bebek metalurgi yang meratap pilu seolah terjepit mesin fotokopi. Namun, reaksi mereka beragam. Pak Rombeng, Ketua RT yang merangkap sebagai kolektor tutup botol limun langka, hanya menganggapnya sebagai "gangguan minor" dan menyarankan warga mengisi formulir Keluhan Gangguan Suara seri KGS-7B rangkap lima, yang ironisnya hanya tersedia di kantor kelurahan pusat yang berjarak tiga kali naik angkot dan sekali menyeberang sungai menggunakan rakit bambu darurat. Bu Susi Susahsinyal, tetangga sebelah Gurgulius yang memiliki koleksi antena parabola ilegal terbesar se-kecamatan, justru mengklaim suara itu adalah transmisi rahasia dari peradaban kuno di bawah kerak bumi yang mencoba memperingatkan manusia tentang bahaya keju kedaluwarsa. Sementara Dr. Tirto Terawang, seorang pria yang memperkenalkan dirinya sebagai "Ilmuwan Lepas Spesialis Fenomena Ganjil dan Resep Sambal Terasi Kuantum", memiliki teori yang melibatkan medan magnetik bumi, burung camar yang bermigrasi salah jalur, dan konspirasi produsen emping melinjo skala global.
+
+"Ini bukan sekadar suara, Gurgulius!" seru Dr. Tirto pada suatu sore yang gerah, sambil menunjuk-nunjuk grafik rumit yang digambarnya di belakang struk belanja supermarket. Grafik itu penuh panah melingkar, simbol-simbol aneh, dan gambar bebek yang tampak sangat stres. "Ini adalah resonansi frekuensi rendah yang secara tidak sengaja mengaktifkan... sesuatu! Sesuatu yang berkaitan dengan struktur atomik garam dalam telur asin!"
+
+Gurgulius hanya bisa mengangguk pelan, otaknya berusaha mencerna informasi sambil melawan gelombang suara bebek-bor yang baru saja mulai menggerogoti kewarasannya lagi. Ia lebih khawatir tentang telur asin yang tadi pagi ia temukan menempel di langit-langit kamar mandinya, tepat di atas pancuran. Bagaimana caranya telur itu bisa sampai di sana adalah misteri yang lebih mendesak daripada fisika kuantum sambal terasi.
+
+## Investigasi Dengan Formulir dan Antena Parabola
+
+Bertekad untuk mengakhiri penderitaan akustiknya (dan mungkin juga invasi telur asin di propertinya), Gurgulius memutuskan untuk melakukan investigasi mandiri. Langkah pertamanya adalah menemui Pak Rombeng. Kantor RT Pak Rombeng adalah sebuah ruangan sempit di samping pos ronda, dijejali tumpukan formulir usang, kalender bergambar caleg gagal dari lima pemilu berbeda, dan tentu saja, koleksi tutup botol limunnya yang tertata rapi dalam etalase kaca bekas akuarium.
+
+"Ah, Gurgulius! Ada perlu apa? Mau lapor kehilangan tutup botol lagi?" sapa Pak Rombeng, matanya bersinar penuh harap. Terakhir kali Gurgulius ke sana adalah karena tutup botol limun soda gembira edisi terbatas tahun 1978 miliknya hilang secara misterius, yang ternyata hanya terselip di saku celananya sendiri.
+
+"Bukan, Pak RT," kata Gurgulius, berusaha menjaga suaranya tetap tenang di tengah dengungan samar suara bebek-bor dari kejauhan. "Saya mau bertanya soal suara bising aneh itu. Apakah sudah ada tindakan dari pihak RT atau kelurahan?"
+
+Pak Rombeng menghela napas panjang, sebuah proses yang melibatkan penyesuaian posisi duduk yang rumit dan suara gemeretak dari kursi plastiknya. "Begini, Gurgulius. Masalah birokrasi ini kompleks. Pertama, kita harus memastikan apakah suara itu benar-benar 'bising' menurut standar SNI Kebisingan Lingkungan No. 777/IV/KLH/2005 pasal 3 ayat 2b, atau hanya persepsi subjektif warga. Kedua, kita perlu sumber suara yang jelas. Tanpa sumber, bagaimana kita bisa melayangkan surat teguran? Apa kita mau menegur angin? Atau bebek khayalan?"
+
+Gurgulius menahan keinginan untuk membenturkan kepalanya ke tumpukan formulir. "Tapi Pak, suaranya sangat jelas! Seperti bebek terjepit mesin bor!"
+
+"Nah, itu dia masalahnya!" seru Pak Rombeng, menunjuk Gurgulius dengan jari telunjuk yang ujungnya sedikit bernoda tinta stempel. "Deskripsi Anda tidak standar! Di formulir KGS-7B, tidak ada kolom untuk 'bebek terjepit mesin bor'. Adanya 'Dengung Frekuensi Rendah', 'Ketukan Berirama', 'Suara Gesekan Logam', atau 'Lain-lain (jelaskan maks. 10 kata)'. Bagaimana saya bisa memproses keluhan Anda jika deskripsinya saja sudah tidak sesuai prosedur?"
+
+Merasa usahanya menemui jalan buntu birokratis, Gurgulius memutuskan mencoba pendekatan yang lebih... tidak konvensional. Ia mendatangi Bu Susi Susahsinyal. Rumah Bu Susi tampak seperti landasan peluncuran roket mini, dengan hutan antena parabola berbagai ukuran mencuat dari atap, balkon, bahkan pot bunga di terasnya.
+
+"Suara itu, Gurgulius," bisik Bu Susi, menarik Gurgulius masuk ke ruang tamunya yang remang-remang, dipenuhi monitor-monitor tua yang menampilkan statis dan sesekali garis-garis hijau berkedip. "Bukan dari atas. Tapi dari bawah! Mereka mencoba berkomunikasi!"
+
+"Mereka siapa, Bu?" tanya Gurgulius, matanya terpaku pada sebiji telur asin yang tergeletak di atas salah satu monitor, tampak memancarkan cahaya redup. Atau mungkin itu hanya efek pantulan layar. Sulit memastikan di tengah keremangan dan bau samar ozon dari peralatan elektronik tua.
+
+"Peradaban Agartha! Manusia Kadal! Atau mungkin... Troll Jembatan Tol yang bosan!" Bu Susi mencondongkan tubuhnya lebih dekat, napasnya berbau seperti perpaduan antara kapur barus dan permen karet rasa mint. "Mereka mengirim pesan melalui gelombang subsonik yang termodulasi oleh getaran lempeng tektonik lokal. Antena-antena ini menangkap residunya. Dan telur asin itu... ah, telur asin itu adalah konduktor alami! Seperti kristal, tapi lebih... bergizi!"
+
+Gurgulius mulai curiga bahwa tingkat kewarasan di Kelurahan Karet Gelang Tercerabut berbanding terbalik dengan intensitas suara bising. Ia memutuskan untuk meninggalkan Bu Susi dengan teori konspirasi telur asinnya dan mencoba mencari petunjuk lain. Saat berjalan pulang, melewati taman kelurahan yang baru saja direnovasi seadanya, pandangannya tertumbuk pada sesuatu yang baru: sebuah patung logam aneh di tengah kolam air mancur yang kering kerontang. Bentuknya... seperti bebek. Bebek raksasa setinggi dua meter, terbuat dari lempengan logam bekas yang dilas asal-asalan, dengan ekspresi wajah yang tampak permanen terkejut atau mungkin konstipasi. Patung itu tampak konyol dan sama sekali tidak artistik. Gurgulius hanya mendengus, menganggapnya sebagai salah satu proyek pemborosan anggaran kelurahan yang biasa, lalu melanjutkan langkahnya. Ia tidak menyadari getaran halus yang menjalari tanah di sekitar patung itu setiap kali mesin pompa air taman (yang rusak dan hanya mengeluarkan suara mendesis) secara sporadis mencoba menyala.
+
+## Resep Kuno dan Frekuensi Garam
+
+Kembali ke rumahnya yang kini terasa seperti episentrum konser bebek-bor, Gurgulius merasa putus asa. Ia merebahkan diri di sofa, tatapannya kosong menatap langit-langit. Tiba-tiba, matanya menangkap sesuatu di rak buku tuanya: sebuah buku resep usang bersampul kulit imitasi murahan, warisan dari Eyang Buyutnya, Eyang Putri Nirmala Garamsemesta. Eyang Buyut Nirmala adalah sosok legendaris di keluarga Gurgulius, terkenal karena kemampuannya membuat telur asin terenak sedunia (menurut klaim keluarga) dan kepercayaannya pada hal-hal mistis yang melibatkan garam, fase bulan, dan pola terbang capung.
+
+Gurgulius jarang membuka buku itu. Resep-resepnya terlalu rumit dan seringkali menggunakan bahan-bahan aneh seperti "air mata duyung yang sedang patah hati" atau "debu bintang jatuh yang dikumpulkan saat gerhana bulan parsial". Namun, didorong oleh kebosanan dan keputusasaan, ia mengambil buku itu. Debu beterbangan saat ia membukanya. Halaman-halamannya rapuh dan menguning. Ia membolak-balik, melewati resep "Rendang Jengkol Dimensi Kelima" dan "Setup Pisang Pencegah Keriput Temporal", hingga akhirnya menemukan bagian khusus tentang telur asin.
+
+Di sana, di antara instruksi standar tentang merendam telur bebek dalam larutan garam, terdapat catatan kaki yang ditulis tangan dengan tinta yang nyaris pudar. Gurgulius harus menyipitkan mata untuk membacanya.
+
+*"Penting!"* begitu bunyi catatan itu. *"Untuk mencapai kekenyalan kuning telur yang sempurna dan rasa asin yang meresap hingga ke inti jiwa, rendaman harus diekspos pada getaran sonik dengan frekuensi spesifik selama minimal 72 jam. Frekuensi ideal adalah kombinasi antara suara kwak bebek jenis Peking yang sedang birahi dan dengungan mesin bor gigi berkecepatan rendah. Ini akan menyusun ulang kristal garam pada level sub-molekuler, menciptakan 'Garam Resonan' yang..."* Sisa kalimatnya hilang, tintanya benar-benar pudar.
+
+Gurgulius tertegun. Bebek Peking birahi? Mesin bor gigi? Ini terdengar... familiar secara mengerikan. Mungkinkah suara bising yang menghantuinya adalah... proses pembuatan telur asin super? Tapi siapa yang melakukannya? Dan mengapa telur asinnya berakhir di sepatunya?
+
+Tiba-tiba, sebuah ide gila melintas di benaknya. Ia ingat beberapa minggu lalu, saat mencoba membersihkan gudang, ia menemukan toples besar berisi telur bebek mentah sisa usaha katering singkatnya yang gagal total. Merasa sayang dibuang, dan setengah teringat resep Eyang Buyutnya (bagian standarnya, tentu saja), ia iseng membuat larutan garam pekat di toples itu, memasukkan telur-telurnya, lalu meletakkannya di sudut gudang yang paling lembap dan terlupakan, dekat dengan dinding yang berbatasan langsung dengan taman kelurahan. Ia sama sekali lupa tentang toples itu sampai sekarang.
+
+Dengan jantung berdebar, Gurgulius bergegas ke gudang. Benar saja, toples itu masih di sana. Tapi ada yang aneh. Toples itu bergetar. Sangat halus, tapi jelas terasa saat disentuh. Dan dari dalam toples, terdengar suara mendesis samar dan... ya Tuhan... suara kwak-kwak lirih yang teredam.
+
+Gurgulius membuka tutup toples dengan hati-hati. Aroma garam yang tajam menyeruak, bercampur dengan bau anyir telur dan... sesuatu yang lain. Sesuatu yang metalik. Telur-telur di dalamnya tampak normal, tapi saat ia mengangkat satu, ia merasakan getaran aneh di tangannya. Dan di cangkangnya, ada guratan-guratan ungu halus, persis seperti telur asin yang ia temukan di kotak serealnya.
+
+Narator cerita ini, yang sejak tadi sibuk mengagumi betapa absurdnya situasi ini, perlu sedikit menginterupsi untuk menunjukkan ironi yang mungkin terlewatkan oleh Gurgulius yang sedang panik. Sumber masalahnya, atau setidaknya bagian telur asin dari masalahnya, kemungkinan besar adalah hasil dari eksperimen setengah sadarnya sendiri, yang secara tidak sengaja terpicu oleh kondisi lingkungan yang unik. Tapi Gurgulius, yang otaknya sudah penuh oleh bebek-bor dan teori konspirasi Bu Susi, belum sampai pada kesimpulan itu. Ia masih yakin ada kekuatan luar yang bermain.
+
+## Patung Bebek dan Pompa Air Sengau
+
+Terilhami oleh penemuan di gudang dan catatan resep Eyang Buyutnya, Gurgulius kini memiliki tersangka baru untuk sumber suara bising: sesuatu yang mampu menghasilkan getaran bebek-bor secara konsisten. Ia kembali ke taman kelurahan, kali ini dengan pandangan yang lebih fokus. Patung bebek logam itu masih berdiri di sana, tampak semakin konyol di bawah sinar matahari sore.
+
+Gurgulius mendekat. Ia mengamati patung itu dengan seksama. Las-lasannya kasar, beberapa lempengan tampak sedikit longgar. Ia menyentuh permukaan logamnya. Dingin. Tapi kemudian... ia merasakannya lagi. Getaran halus.
+
+Tepat pada saat itu, mesin pompa air di bawah patung itu berderak hidup, atau setidaknya mencoba hidup. Pompa tua itu mengeluarkan suara mendesis keras, diikuti serangkaian bunyi 'klak-klok-klak' yang tidak meyakinkan, sebelum akhirnya kembali diam dengan desahan pasrah. Namun, selama beberapa detik pompa itu berjuang, Gurgulius merasakan getaran pada patung bebek itu meningkat secara signifikan. Dan bersamaan dengan getaran itu, terdengar suara... kwak sengau bernada rendah, yang dipantulkan dan diperkuat oleh rongga logam patung itu, bercampur dengan suara gesekan internal pompa yang mirip... ya, mirip suara bor listrik.
+
+Itu dia! Sumber kebisingan itu adalah kombinasi absurd antara patung bebek logam raksasa yang dirancang buruk dan mesin pompa air rusak yang mengeluarkan suara aneh setiap kali mencoba bekerja! Patung itu berfungsi sebagai amplifier dan resonator raksasa, mengubah suara pompa yang sudah aneh menjadi simfoni bebek metalurgi yang menghantui seluruh kelurahan. Itu tersembunyi di depan mata semua orang, sebuah karya seni publik yang gagal total, dianggap remeh, namun ternyata menjadi biang kerok penderitaan akustik mereka.
+
+"Jadi... bukan Agartha?" gumam Gurgulius pada dirinya sendiri, merasa sedikit kecewa sekaligus lega.
+
+Tapi bagaimana dengan telur asin? Bagaimana patung bebek dan pompa rusak bisa menyebabkan telur asin muncul di sepatunya atau menempel di langit-langit kamar mandinya? Jawabannya datang ketika ia melihat kembali ke arah gudangnya, yang dindingnya persis menghadap ke taman, hanya beberapa meter dari patung bebek terkutuk itu.
+
+Getaran dari patung bebek itu, yang diperkuat oleh pompa air, merambat melalui tanah dan dinding gudangnya. Getaran ini, secara kebetulan yang sangat spesifik, memiliki frekuensi yang mirip dengan deskripsi absurd dalam resep Eyang Buyut Nirmala. Getaran inilah yang mengaktifkan proses "Garam Resonan" pada telur asin eksperimental Gurgulius di dalam toples.
+
+Lalu, bagaimana telur-telur itu bisa berpindah tempat? Gurgulius belum punya jawaban pasti. Mungkin getaran itu cukup kuat untuk membuat telur-telur itu... melompat? Atau mungkin ada efek samping lain dari "Garam Resonan" yang belum ia pahami. Mungkin telur-telur itu mengembangkan semacam kemampuan teleportasi jarak dekat yang dipicu oleh garam bergetar. Narator sendiri lebih suka teori terakhir ini karena kedengarannya lebih menarik, meskipun Gurgulius mungkin akan lebih condong pada penjelasan yang sedikit lebih masuk akal (jika ada yang masuk akal dalam situasi ini). Mungkin getarannya membuat telur yang paling dekat dinding gudang 'merembes' melalui retakan mikroskopis? Siapa tahu.
+
+## Resolusi Parsial dan Proyeksi Masa Depan
+
+Gurgulius kini dihadapkan pada dilema. Ia telah menemukan sumber suara (patung bebek dan pompa) dan kemungkinan besar penyebab fenomena telur asin (eksperimennya sendiri yang dipicu oleh sumber suara). Apa yang harus ia lakukan?
+
+Melaporkan ke Pak Rombeng? Ia bisa membayangkan percakapannya:
+"Pak RT, sumber suaranya patung bebek di taman!"
+"Patung bebek? Gurgulius, formulir KGS-7B tidak ada kolom untuk 'patung bebek'. Apa Anda yakin itu bukan 'Gesekan Logam Akibat Angin Muson Barat Daya'?"
+
+Menghancurkan patung bebek itu? Mungkin terlalu drastis dan bisa menimbulkan masalah baru dengan kelurahan. Memperbaiki pompa air? Ide bagus, tapi siapa yang akan melakukannya? Dan apakah memperbaikinya akan menghilangkan suara *kwak* sengau itu, atau malah membuatnya lebih keras?
+
+Pada akhirnya, Gurgulius memilih solusi yang paling absurd, yang entah bagaimana terasa paling tepat untuk Kelurahan Karet Gelang Tercerabut. Ia tidak melakukan apa-apa terhadap patung bebek atau pompa air itu. Sebaliknya, ia memutuskan untuk... memanfaatkan situasi.
+
+Ia mengambil semua telur asin "resonan" dari gudangnya. Rasanya memang luar biasa, asinnya pas dengan tekstur kuning telur yang kenyal sempurna, persis seperti yang dideskripsikan Eyang Buyut Nirmala (minus bagian tentang meresap ke inti jiwa, yang sulit diverifikasi). Ia mulai menjualnya secara diam-diam kepada tetangga-tetangga yang menghargai kualitas telur asin premium, dengan label "Telur Asin Getar Jiwa Karet Gelang". Bisnisnya laris manis.
+
+Suara bising bebek-bor itu masih ada, tentu saja. Tapi sekarang, bagi Gurgulius, suara itu bukan lagi gangguan murni. Itu adalah suara... produksi. Suara mesin pembuat telur asin terbaik di kelurahan. Ia bahkan mulai bisa tidur nyenyak diiringi simfoni sengau itu, menganggapnya sebagai lagu pengantar tidur industrial-agraris yang unik.
+
+Tentu saja, masih ada masalah kecil telur asin yang muncul di tempat-tempat aneh. Tadi pagi ia menemukan satu di dalam teko kopinya. Tapi ia belajar untuk menerimanya sebagai bagian dari pesona tinggal di Kelurahan Karet Gelang Tercerabut. Mungkin itu adalah cara telur asin "resonan" untuk mengingatkannya agar tidak lupa sarapan.
+
+Dr. Tirto Terawang masih mengembangkan teorinya, kini mencoba menghubungkan frekuensi bebek-bor dengan pola migrasi plankton di Selat Sunda. Bu Susi Susahsinyal kadang-kadang mengklaim menerima pesan telepati dari telur asin Gurgulius, yang katanya berisi ramalan cuaca dan tips memilih semangka yang manis. Pak Rombeng masih sibuk dengan formulir dan tutup botolnya, sama sekali tidak menyadari drama sonik dan kuliner yang terjadi di sekitarnya.
+
+Kehidupan di Kelurahan Karet Gelang Tercerabut berjalan terus, diiringi oleh getaran garam dan simfoni sengau bebek metalurgi, sebuah bukti nyata bahwa kadang-kadang, solusi untuk masalah paling bising dalam hidup bukanlah menghilangkannya, tapi belajar menari (atau membuat telur asin) mengikuti iramanya. Dan resep Eyang Buyut Nirmala? Gurgulius menyimpannya baik-baik, bertanya-tanya apakah bagian tentang "air mata duyung" benar-benar hanya metafora, atau mungkin ada hubungannya dengan kolam air mancur yang selalu kering di taman itu. Tapi itu adalah investigasi untuk hari lain. Untuk saat ini, ada telur asin untuk dijual dan simfoni untuk dinikmati.
+
+---
+**Illustration:** "An absurdly large, crudely welded metal duck statue, looking perpetually constipated, standing in a dry fountain in a rundown urban park. Subtle vibration lines emanate from it. Next to it, a broken water pump emits faint 'quack' and 'drill' sound effects visualized as comical sound waves. In the foreground, a man with a head slightly resembling a sweet potato (Gurgulius Prawoto) is examining a salted egg with strange purple markings he just found balanced precariously on top of a rusty park bench, looking puzzled but resigned. In the background, faint outlines of bizarre satellite dishes poke over a nearby house roof. Style: quirky, detailed cartoon, reminiscent of absurdist humor illustrations."
