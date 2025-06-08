@@ -1,0 +1,33 @@
+{
+  "name": "Tema Random",
+  "path": "Cerita Baru/Tema Random",
+  "files": [],
+  "folders": [
+    {
+      "name": "000",
+      "path": "Cerita Baru/Tema Random/000",
+      "metadataPath": "Cerita Baru/Tema Random/000/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 897
+    },
+    {
+      "name": "001",
+      "path": "Cerita Baru/Tema Random/001",
+      "metadataPath": "Cerita Baru/Tema Random/001/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 878
+    },
+    {
+      "name": "002",
+      "path": "Cerita Baru/Tema Random/002",
+      "metadataPath": "Cerita Baru/Tema Random/002/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 886
+    }
+  ],
+  "fileCount": 0,
+  "readingTimeMinutes": 0,
+  "totalFileCount": 600,
+  "totalReadingTimeMinutes": 2661,
+  "lastUpdated": "2025-06-08T10:19:05.595946+00:00"
+}

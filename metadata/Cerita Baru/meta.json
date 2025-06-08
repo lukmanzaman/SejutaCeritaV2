@@ -1,0 +1,19 @@
+{
+  "name": "Cerita Baru",
+  "path": "Cerita Baru",
+  "files": [],
+  "folders": [
+    {
+      "name": "Tema Random",
+      "path": "Cerita Baru/Tema Random",
+      "metadataPath": "Cerita Baru/Tema Random/meta.json",
+      "totalFileCount": 600,
+      "totalReadingTimeMinutes": 2661
+    }
+  ],
+  "fileCount": 0,
+  "readingTimeMinutes": 0,
+  "totalFileCount": 600,
+  "totalReadingTimeMinutes": 2661,
+  "lastUpdated": "2025-06-08T10:19:05.596951+00:00"
+}
