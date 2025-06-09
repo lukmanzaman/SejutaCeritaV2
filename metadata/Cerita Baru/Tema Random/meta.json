@@ -58,11 +58,46 @@
       "metadataPath": "Cerita Baru/Tema Random/007/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 879
+    },
+    {
+      "name": "008",
+      "path": "Cerita Baru/Tema Random/008",
+      "metadataPath": "Cerita Baru/Tema Random/008/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 900
+    },
+    {
+      "name": "009",
+      "path": "Cerita Baru/Tema Random/009",
+      "metadataPath": "Cerita Baru/Tema Random/009/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 894
+    },
+    {
+      "name": "010",
+      "path": "Cerita Baru/Tema Random/010",
+      "metadataPath": "Cerita Baru/Tema Random/010/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 878
+    },
+    {
+      "name": "011",
+      "path": "Cerita Baru/Tema Random/011",
+      "metadataPath": "Cerita Baru/Tema Random/011/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 878
+    },
+    {
+      "name": "012",
+      "path": "Cerita Baru/Tema Random/012",
+      "metadataPath": "Cerita Baru/Tema Random/012/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 878
     }
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 1600,
-  "totalReadingTimeMinutes": 7084,
-  "lastUpdated": "2025-06-08T19:01:20.868183+00:00"
+  "totalFileCount": 2600,
+  "totalReadingTimeMinutes": 11512,
+  "lastUpdated": "2025-06-09T14:30:46.703094+00:00"
 }

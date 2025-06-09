@@ -1,0 +1,1412 @@
+{
+  "name": "012",
+  "path": "Cerita Baru/Tema Random/012",
+  "files": [
+    {
+      "name": "17_agustusan_dan_berlian_dan_kepunahan_dinosaurus.md",
+      "title": "Perkara Getaran di Puncak Pohon Pinang",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_berlian_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T22:36:43+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "17_agustusan_dan_bunga_mawar_dan_coklat_batangan.md",
+      "title": "Sebuah Ode untuk Blender dan Keteguhan Hati",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_bunga_mawar_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T20:45:10+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "17_agustusan_dan_coklat_batangan_dan_cumi-cumi.md",
+      "title": "Sebuah Polemik Pelumas dan Cita Rasa Bahari",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_coklat_batangan_dan_cumi-cumi.md",
+      "lastModifiedDate": "2025-06-08T23:33:49+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "17_agustusan_dan_kapibara_dan_cabai.md",
+      "title": "Saat Sang Maestro Mengadili Kepedasan",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_kapibara_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T23:01:16+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "17_agustusan_dan_kapur_dan_cumi-cumi.md",
+      "title": "Seni Tinta Ungu di Aspal Kemerdekaan",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_kapur_dan_cumi-cumi.md",
+      "lastModifiedDate": "2025-06-08T21:29:10+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "17_agustusan_dan_kapur_dan_zat_besi.md",
+      "title": "Sebuah Polemik Tiang dan Partikel Dasar",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_kapur_dan_zat_besi.md",
+      "lastModifiedDate": "2025-06-09T03:17:22.876425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "17_agustusan_dan_mesin_jet_dan_klarinet.md",
+      "title": "Tiang Itu Sebenarnya Tidak Berminyak",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_mesin_jet_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T22:03:02+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "17_agustusan_dan_papan_tulis_dan_berlian.md",
+      "title": "Obsesi Kinclong Sang Ketua Panitia",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_papan_tulis_dan_berlian.md",
+      "lastModifiedDate": "2025-06-09T03:18:46.278532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "17_agustusan_dan_sapi_dan_buku_tulis.md",
+      "title": "Manifesto Merah Putih Seekor Sapi Pemikir",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_sapi_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T20:36:59+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "17_agustusan_dan_sapi_dan_dasar_palung_mariana.md",
+      "title": "Seekor Sapi dan Polemik Tekanan Tinggi",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_sapi_dan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-06-08T21:02:39+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "17_agustusan_dan_sapi_dan_kepunahan_dinosaurus.md",
+      "title": "Hikayat Hadiah Utama dan Sedikit Masalah Kosmik",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_sapi_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T23:20:29+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "17_agustusan_dan_sapi_dan_klarinet.md",
+      "title": "Simfoni Merah Putih di Kandang Belakang",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_sapi_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T23:31:01+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "17_agustusan_dan_sapi_dan_komputer_kuantum.md",
+      "title": "Manifesto Kuantum Padang Rumput",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_sapi_dan_komputer_kuantum.md",
+      "lastModifiedDate": "2025-06-08T22:20:48+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "17_agustusan_dan_zat_besi_dan_ikan_mas.md",
+      "title": "Magnet Kesejahteraan di Dasar Ember Merah Putih",
+      "path": "Cerita Baru/Tema Random/012/17_agustusan_dan_zat_besi_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T19:55:57+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan_dan_dasar_palung_mariana_dan_klarinet.md",
+      "title": "Melodi dari Perut Bumi dan Kebun Singkong",
+      "path": "Cerita Baru/Tema Random/012/babi_hutan_dan_dasar_palung_mariana_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T21:46:21+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan_dan_ikan_mas_dan_kepunahan_dinosaurus.md",
+      "title": "Seekor Borjuis Berkaki Empat dan Urusan Kosmik di Dalam Akuarium",
+      "path": "Cerita Baru/Tema Random/012/babi_hutan_dan_ikan_mas_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T19:47:36+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan_dan_ikan_mas_dan_penggorengan.md",
+      "title": "Kisah Tentang Resonansi Rasa dan Babi Hutan yang Posesif",
+      "path": "Cerita Baru/Tema Random/012/babi_hutan_dan_ikan_mas_dan_penggorengan.md",
+      "lastModifiedDate": "2025-06-08T19:18:51+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan_dan_jagung_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Teori Konspirasi Tingkat Akar Rumput",
+      "path": "Cerita Baru/Tema Random/012/babi_hutan_dan_jagung_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T22:17:58+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan_dan_mesin_jet_dan_ikan_mas.md",
+      "title": "Seekor Babi, Secangkir Kerosene, dan Sebuah Takdir Berkilau",
+      "path": "Cerita Baru/Tema Random/012/babi_hutan_dan_mesin_jet_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T23:39:30+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan_dan_mesin_jet_dan_popcorn.md",
+      "title": "Manifesto Jagung dan Deru Mesin",
+      "path": "Cerita Baru/Tema Random/012/babi_hutan_dan_mesin_jet_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T22:38:08+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan_dan_penggorengan_dan_popcorn.md",
+      "title": "Sebuah Ode untuk Kerenyahan Sempurna",
+      "path": "Cerita Baru/Tema Random/012/babi_hutan_dan_penggorengan_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T19:46:14+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_dan_babi_hutan_dan_klarinet.md",
+      "title": "Sebuah Simfoni untuk Masalah Gigi Taring",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_babi_hutan_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T20:34:14+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_berlian_dan_buku_tulis.md",
+      "title": "Sebuah Risalah Mengenai Fonetik Perabotan",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_berlian_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T22:00:18+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_dan_bunga_mawar_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Tragedi Kesalahpahaman Fonetik",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_bunga_mawar_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T23:08:32+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_dan_bunga_mawar_dan_popcorn.md",
+      "title": "Sebuah Ode untuk Jagung yang Merenung",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_bunga_mawar_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T20:52:09+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_dan_coklat_batangan_dan_meja_kantor.md",
+      "title": "Kamus Manis di Atas Meja Formika",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_coklat_batangan_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T21:10:21+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_dasar_palung_mariana_dan_jagung.md",
+      "title": "Kisah Tentang Obsesi dan Sebutir Biji-bijian Ganjil",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_dasar_palung_mariana_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T23:27:31+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_ikan_mas_dan_cumi-cumi.md",
+      "title": "Sebuah Tragedi Tata Bahasa di Atas Piring Makan",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_ikan_mas_dan_cumi-cumi.md",
+      "lastModifiedDate": "2025-06-08T22:16:31+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_dan_kapibara_dan_bunga_mawar.md",
+      "title": "Aroma Sebuah Dialog Senja",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_kapibara_dan_bunga_mawar.md",
+      "lastModifiedDate": "2025-06-08T22:46:39+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_kapibara_dan_walnut.md",
+      "title": "Upaya Memecahkan Kode Keheningan",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_kapibara_dan_walnut.md",
+      "lastModifiedDate": "2025-06-08T20:56:16+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_dan_kapur_dan_popcorn.md",
+      "title": "Sebuah Risalah tentang Kapur Langka dan Ambisi Ganjil",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_kapur_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T22:25:02+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_mesin_jet_dan_buku_tulis.md",
+      "title": "Manifesto Unggas Berkecepatan Suara",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_mesin_jet_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T22:04:25+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_mesin_jet_dan_klarinet.md",
+      "title": "Sebuah Rapsodi Untuk Mesin dan Keheningan",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_mesin_jet_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T21:30:34+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_mesin_jet_dan_meja_kantor.md",
+      "title": "Kisah Fonetik Bertenaga Kerosin",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_mesin_jet_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T21:23:36+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_papan_tulis_dan_buku_tulis.md",
+      "title": "Ketika Ambisi Melampaui Tata Bahasa",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_papan_tulis_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T22:39:33+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_sapi_dan_klarinet.md",
+      "title": "Melodi dari Padang Rumput yang Terlupakan",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_sapi_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T22:15:04+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_sop_ayam_dan_mesin_jet.md",
+      "title": "Kisah Mesin yang Berbisik dalam Bahasa Kaldu",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_sop_ayam_dan_mesin_jet.md",
+      "lastModifiedDate": "2025-06-08T22:13:26+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_tabung_reaksi_dan_babi_hutan.md",
+      "title": "Sebuah Risalah Linguistik Antarspesies yang Sedikit Keluar Jalur",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_tabung_reaksi_dan_babi_hutan.md",
+      "lastModifiedDate": "2025-06-08T22:22:11+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_dan_vitamin_C_dan_berlian.md",
+      "title": "Gegap Gempita Vokal di Gang Jeruk",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_vitamin_C_dan_berlian.md",
+      "lastModifiedDate": "2025-06-08T21:15:54+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bahasa_buatan_dan_vitamin_C_dan_dasar_palung_mariana.md",
+      "title": "Ketika Gelembung Butuh Suplemen",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_vitamin_C_dan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-06-08T23:14:06+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bahasa_buatan_dan_walnut_dan_buku_tulis.md",
+      "title": "Sebuah Risalah Tentang Kepingan yang Bermakna",
+      "path": "Cerita Baru/Tema Random/012/bahasa_buatan_dan_walnut_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T23:05:42+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlian_dan_buku_tulis_dan_kepunahan_dinosaurus.md",
+      "title": "Catatan Kaki dari Zaman Kapur",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_buku_tulis_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T20:07:08+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlian_dan_buku_tulis_dan_meja_kantor.md",
+      "title": "Sebuah Insiden Geometris di Divisi Akuntansi",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_buku_tulis_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T23:12:46+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlian_dan_cabai_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Teori Mengenai Sakit Perut Skala Geologis",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_cabai_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T20:47:52+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlian_dan_coklat_batangan_dan_cabai.md",
+      "title": "Sebuah Teori Tentang Rasa dan Penyesalan",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_coklat_batangan_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:41:53+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "berlian_dan_coklat_batangan_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Kesalahan Cokelat yang Sangat Mahal",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_coklat_batangan_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T22:48:49+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "berlian_dan_ensiklopedia_dan_klarinet.md",
+      "title": "Kisah Nada G-Kres dan Konsekuensi Karbonnya",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_ensiklopedia_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T22:28:18+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlian_dan_ikan_mas_dan_cabai.md",
+      "title": "Kasus Menggelegak di Akuarium Porselen",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_ikan_mas_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T20:35:40+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "berlian_dan_klarinet_dan_cabai.md",
+      "title": "Manifesto Nada dan Pedas di Ujung Senja",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_klarinet_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T19:23:44+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "berlian_dan_klarinet_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Klarinet, Sebuah Batu, dan Kesalahan Kosmis yang Hampir Terulang",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_klarinet_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T19:41:27+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "berlian_dan_meja_kantor_dan_cabai.md",
+      "title": "Proyek Alkimia di Meja Nomor Tujuh",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_meja_kantor_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T23:32:21+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlian_dan_penggorengan_dan_buku_tulis.md",
+      "title": "Seni Telur Mata Sapi Sempurna dan Konsekuensi Termodinamikanya",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_penggorengan_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T19:35:04+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "berlian_dan_walnut_dan_cumi-cumi.md",
+      "title": "Kisah Kenari Terakhir dan Masalah Pencernaan Laut Dalam",
+      "path": "Cerita Baru/Tema Random/012/berlian_dan_walnut_dan_cumi-cumi.md",
+      "lastModifiedDate": "2025-06-08T20:01:26+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_mawar_dan_babi_hutan_dan_cabai.md",
+      "title": "Seni Perang Hortikultura Tingkat Lanjut",
+      "path": "Cerita Baru/Tema Random/012/bunga_mawar_dan_babi_hutan_dan_cabai.md",
+      "lastModifiedDate": "2025-06-09T03:34:00.051977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_mawar_dan_buku_tulis_dan_meja_kantor.md",
+      "title": "Sebuah Tragedi di Departemen Benda Diam",
+      "path": "Cerita Baru/Tema Random/012/bunga_mawar_dan_buku_tulis_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T22:59:10+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_mawar_dan_coklat_batangan_dan_klarinet.md",
+      "title": "Ode untuk Sebuah Batang Kakao",
+      "path": "Cerita Baru/Tema Random/012/bunga_mawar_dan_coklat_batangan_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T20:24:11+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_mawar_dan_dasar_palung_mariana_dan_klarinet.md",
+      "title": "Kisah Klarinet yang Merindukan Tekanan Hidup",
+      "path": "Cerita Baru/Tema Random/012/bunga_mawar_dan_dasar_palung_mariana_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T21:49:18+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_mawar_dan_ikan_mas_dan_popcorn.md",
+      "title": "Aroma Mentega di Tepian Akuarium",
+      "path": "Cerita Baru/Tema Random/012/bunga_mawar_dan_ikan_mas_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T22:01:35+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_mawar_dan_jagung_dan_meja_kantor.md",
+      "title": "Sebuah Terobosan di Divisi Produk Sampingan",
+      "path": "Cerita Baru/Tema Random/012/bunga_mawar_dan_jagung_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T23:35:10+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_mawar_dan_komputer_kuantum_dan_popcorn.md",
+      "title": "Sebuah Dilema Tentang Simetri Bunga dan Jagung Kering",
+      "path": "Cerita Baru/Tema Random/012/bunga_mawar_dan_komputer_kuantum_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T21:43:15+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_mawar_dan_komputer_kuantum_dan_walnut.md",
+      "title": "Algoritma Kelopak Bunga di Hari Selasa",
+      "path": "Cerita Baru/Tema Random/012/bunga_mawar_dan_komputer_kuantum_dan_walnut.md",
+      "lastModifiedDate": "2025-06-08T21:54:52+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "coklat_batangan_dan_buku_tulis_dan_klarinet.md",
+      "title": "Revolusi Nada di Ujung Jari yang Lengket",
+      "path": "Cerita Baru/Tema Random/012/coklat_batangan_dan_buku_tulis_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T22:26:20+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi_dan_buku_tulis_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Kisah Tentang Kerapian Kosmis",
+      "path": "Cerita Baru/Tema Random/012/cumi-cumi_dan_buku_tulis_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-09T03:28:11.262089+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dasar_palung_mariana_dan_cumi-cumi_dan_cabai.md",
+      "title": "Sebuah Ode untuk Rasa dan Tekanan Hidrostatik",
+      "path": "Cerita Baru/Tema Random/012/dasar_palung_mariana_dan_cumi-cumi_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:14:27+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dasar_palung_mariana_dan_ensiklopedia_dan_buku_tulis.md",
+      "title": "Debat Paling Mendasar di Titik Terendah",
+      "path": "Cerita Baru/Tema Random/012/dasar_palung_mariana_dan_ensiklopedia_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T20:32:48+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dasar_palung_mariana_dan_jagung_dan_meja_kantor.md",
+      "title": "Sebuah Kisah Tentang Tekanan dan Biji-bijian Pilihan",
+      "path": "Cerita Baru/Tema Random/012/dasar_palung_mariana_dan_jagung_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T19:53:08+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dasar_palung_mariana_dan_klarinet_dan_popcorn.md",
+      "title": "Gema dari Titik Terendah Peradaban",
+      "path": "Cerita Baru/Tema Random/012/dasar_palung_mariana_dan_klarinet_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T20:59:40+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_mas_dan_klarinet_dan_popcorn.md",
+      "title": "Sebuah Ode untuk Mentega dan Sirip",
+      "path": "Cerita Baru/Tema Random/012/ikan_mas_dan_klarinet_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-09T04:56:44.993902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jagung_dan_walnut_dan_cabai.md",
+      "title": "Sebuah Terobosan Balistik Berbasis Pangan",
+      "path": "Cerita Baru/Tema Random/012/jagung_dan_walnut_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:08:07+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_babi_hutan_dan_coklat_batangan.md",
+      "title": "Kisah Tentang Ambisi dan Permukaan yang Rata Sempurna",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_babi_hutan_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T20:58:16+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_coklat_batangan_dan_meja_kantor.md",
+      "title": "Sebuah Analisis Mendalam Mengenai Ketenangan Batin",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_coklat_batangan_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T19:26:33+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapibara_dan_ensiklopedia_dan_coklat_batangan.md",
+      "title": "Kisah Tentang Pengejaran Ketenangan Tertinggi",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_ensiklopedia_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T21:13:05+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_ikan_mas_dan_coklat_batangan.md",
+      "title": "Sebuah Risalah Mengenai Ketenangan Batin dan Konsekuensinya",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_ikan_mas_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T22:10:40+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_komputer_kuantum_dan_ensiklopedia.md",
+      "title": "Manifesto Oranye Sang Pengerat Agung",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_komputer_kuantum_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T22:52:54+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_mesin_jet_dan_meja_kantor.md",
+      "title": "Sebuah Insiden Mengenai Aerodinamika dan Ketenangan Batin",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_mesin_jet_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T20:39:36+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_papan_tulis_dan_cumi-cumi.md",
+      "title": "Seekor Mamalia, Sebotol Tinta, dan Jawaban Atas Segalanya",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_papan_tulis_dan_cumi-cumi.md",
+      "lastModifiedDate": "2025-06-08T20:31:24+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_penggorengan_dan_cabai.md",
+      "title": "Kisah Sambal Paling Zen di Muka Bumi",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_penggorengan_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T22:43:45+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_sapi_dan_berlian.md",
+      "title": "Kisah Harmoni Karbon di Padang Rumput",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_sapi_dan_berlian.md",
+      "lastModifiedDate": "2025-06-08T22:57:50+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapibara_dan_sapi_dan_ikan_mas.md",
+      "title": "Manifesto Tiga Elemen Ketenangan",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_sapi_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T22:05:53+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapibara_dan_sapi_dan_jagung.md",
+      "title": "Sebuah Studi Kasus Mengenai Kepuasan Pelanggan",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_sapi_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T22:19:25+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapibara_dan_sapi_dan_walnut.md",
+      "title": "Sebuah Teori Tentang Kekenyalan Jiwa",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_sapi_dan_walnut.md",
+      "lastModifiedDate": "2025-06-08T23:21:55+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapibara_dan_tabung_reaksi_dan_meja_kantor.md",
+      "title": "Kisah Tentang Ketenangan yang Sedikit Tumpah",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_tabung_reaksi_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T20:00:00+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapibara_dan_tabung_reaksi_dan_penggorengan.md",
+      "title": "Sebuah Ode untuk Minyak yang Tenang",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_tabung_reaksi_dan_penggorengan.md",
+      "lastModifiedDate": "2025-06-08T20:19:52+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapibara_dan_vitamin_C_dan_kapur.md",
+      "title": "Manifesto Ketenangan dari Seekor Pengerat Raksasa",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_vitamin_C_dan_kapur.md",
+      "lastModifiedDate": "2025-06-08T21:06:42+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapibara_dan_vitamin_C_dan_klarinet.md",
+      "title": "Ode untuk Seekor Rekan Filosofis",
+      "path": "Cerita Baru/Tema Random/012/kapibara_dan_vitamin_C_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-09T03:23:38.281433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_babi_hutan_dan_cabai.md",
+      "title": "Upacara Teh Tubruk di Simpang Dimensi",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_babi_hutan_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:22:11+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_berlian_dan_buku_tulis.md",
+      "title": "Manifesto Setengah Matang Seorang Filsuf Debu",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_berlian_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T21:01:10+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapur_dan_bunga_mawar_dan_jagung.md",
+      "title": "Manifesto Tiga Unsur di Pekarangan Belakang",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_bunga_mawar_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T19:30:49+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_cabai_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Teori Tentang Cegukan Kosmik",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_cabai_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T19:50:21+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_coklat_batangan_dan_buku_tulis.md",
+      "title": "Satu Persamaan, Dua Dimensi, dan Aroma Vanila yang Mencurigakan",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_coklat_batangan_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T19:28:01+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapur_dan_dasar_palung_mariana_dan_klarinet.md",
+      "title": "Simfoni di Bawah Tekanan Tertentu",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_dasar_palung_mariana_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T20:42:19+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_ensiklopedia_dan_coklat_batangan.md",
+      "title": "Manifesto Manis Tuan Kismantoro",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_ensiklopedia_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-09T03:22:17.953710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapur_dan_jagung_dan_ensiklopedia.md",
+      "title": "Debat Partikel Dasar di Lantai Marmer",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_jagung_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T21:31:56+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_meja_kantor_dan_cabai.md",
+      "title": "Sebuah Risalah tentang Produktivitas Pedas",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_meja_kantor_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T19:29:24+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_mesin_jet_dan_cabai.md",
+      "title": "Kisah Pria yang Ingin Membuat Dunia Bersin",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_mesin_jet_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T19:38:31+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_mesin_jet_dan_sapi.md",
+      "title": "Ambisi Aerodinamis Seorang Peternak",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_mesin_jet_dan_sapi.md",
+      "lastModifiedDate": "2025-06-08T19:39:58+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_mesin_jet_dan_walnut.md",
+      "title": "Sebuah Ode untuk Kekerasan Kepala dan Partikel Berkecepatan Tinggi",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_mesin_jet_dan_walnut.md",
+      "lastModifiedDate": "2025-06-08T20:30:02+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapur_dan_popcorn_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Teori Mengenai Aroma Mentega dan Kiamat",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_popcorn_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T23:26:09+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_sapi_dan_jagung.md",
+      "title": "Ketika Seekor Sapi Mengapresiasi Seni Rupa",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_sapi_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T23:11:21+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_walnut_dan_meja_kantor.md",
+      "title": "Manifesto Sebuah Prosesor Kenari",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_walnut_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T22:32:29+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapur_dan_zat_besi_dan_dasar_palung_mariana.md",
+      "title": "Seni Papan Tulis di Bawah Tekanan Ekstrem",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_zat_besi_dan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-06-08T20:18:29+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapur_dan_zat_besi_dan_klarinet.md",
+      "title": "Melodi Pucat di Ujung Klarinet",
+      "path": "Cerita Baru/Tema Random/012/kapur_dan_zat_besi_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T23:07:09+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komputer_kuantum_dan_jagung_dan_buku_tulis.md",
+      "title": "Manifesto Sebuah Tongkol Manis",
+      "path": "Cerita Baru/Tema Random/012/komputer_kuantum_dan_jagung_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T21:39:00+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komputer_kuantum_dan_meja_kantor_dan_kepunahan_dinosaurus.md",
+      "title": "Insiden Tatakan Gelas Kuno dan Memo yang Terlambat 66 Juta Tahun",
+      "path": "Cerita Baru/Tema Random/012/komputer_kuantum_dan_meja_kantor_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T21:36:18+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komputer_kuantum_dan_penggorengan_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Masalah Aerodinamika dan Nasi Goreng",
+      "path": "Cerita Baru/Tema Random/012/komputer_kuantum_dan_penggorengan_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T21:53:25+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet_dan_berlian_dan_popcorn.md",
+      "title": "Sebuah Kisah Tentang Ambisi Termodinamika dan Jagung",
+      "path": "Cerita Baru/Tema Random/012/mesin_jet_dan_berlian_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-09T03:31:03.562662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet_dan_coklat_batangan_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Teori Manis Tentang Tragedi Raksasa",
+      "path": "Cerita Baru/Tema Random/012/mesin_jet_dan_coklat_batangan_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T20:12:46+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet_dan_ensiklopedia_dan_popcorn.md",
+      "title": "Sebuah Pagi yang Agak Terlalu Berondong",
+      "path": "Cerita Baru/Tema Random/012/mesin_jet_dan_ensiklopedia_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T23:36:35+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet_dan_jagung_dan_cumi-cumi.md",
+      "title": "Kecepatan Cahaya Rasa Umami",
+      "path": "Cerita Baru/Tema Random/012/mesin_jet_dan_jagung_dan_cumi-cumi.md",
+      "lastModifiedDate": "2025-06-08T20:08:29+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet_dan_jagung_dan_ensiklopedia.md",
+      "title": "Sebuah Risalah Tentang Letupan dan Ambisi Termodinamika",
+      "path": "Cerita Baru/Tema Random/012/mesin_jet_dan_jagung_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T22:56:24+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet_dan_jagung_dan_klarinet.md",
+      "title": "Simfoni Renyah di Ambang Ledakan",
+      "path": "Cerita Baru/Tema Random/012/mesin_jet_dan_jagung_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T19:25:09+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet_dan_sapi_dan_berlian.md",
+      "title": "Ketika Sapi Bertemu Gaya Dorong",
+      "path": "Cerita Baru/Tema Random/012/mesin_jet_dan_sapi_dan_berlian.md",
+      "lastModifiedDate": "2025-06-09T03:29:36.854571+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet_dan_sapi_dan_penggorengan.md",
+      "title": "Sebuah Terobosan Kuliner Berdaya Dorong Tinggi",
+      "path": "Cerita Baru/Tema Random/012/mesin_jet_dan_sapi_dan_penggorengan.md",
+      "lastModifiedDate": "2025-06-08T21:26:19+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_berlian_dan_cabai.md",
+      "title": "Saga Gelombang Pedas di Atas Lempengan Karbon",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_berlian_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:47:45+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_bunga_mawar_dan_jagung.md",
+      "title": "Sebuah Risalah Pedagogi untuk Serealia",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_bunga_mawar_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T21:34:53+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_tulis_dan_bunga_mawar_dan_meja_kantor.md",
+      "title": "Sebuah Teori Tentang Fotosintesis Korporat",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_bunga_mawar_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T19:54:31+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_kapur_dan_cabai.md",
+      "title": "Sebuah Revolusi Pedagogis Beraroma Terasi",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_kapur_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:56:14+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_komputer_kuantum_dan_berlian.md",
+      "title": "Kisah Tentang Kebersihan dan Ujung Realitas",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_komputer_kuantum_dan_berlian.md",
+      "lastModifiedDate": "2025-06-08T21:58:54+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_komputer_kuantum_dan_penggorengan.md",
+      "title": "Sebuah Traktat Tentang Fritata Kuantum",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_komputer_kuantum_dan_penggorengan.md",
+      "lastModifiedDate": "2025-06-08T20:50:44+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_tulis_dan_mesin_jet_dan_ensiklopedia.md",
+      "title": "Kisah Akselerasi Konseptual di Garasi Nomor Tujuh",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_mesin_jet_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T23:45:01+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_tulis_dan_mesin_jet_dan_jagung.md",
+      "title": "Sebuah Inovasi Pedagogis yang Agak Terlalu Berisik",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_mesin_jet_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T22:09:17+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_tulis_dan_mesin_jet_dan_klarinet.md",
+      "title": "Sebuah Simfoni Kapur dan Kerosin",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_mesin_jet_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T22:35:15+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_sapi_dan_dasar_palung_mariana.md",
+      "title": "Sebuah Diskusi Falsafah di Dasar Kegelapan",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_sapi_dan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-06-08T20:15:39+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_sapi_dan_ensiklopedia.md",
+      "title": "Ketika Seekor Sapi Mempertanyakan Kualitas Rumput",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_sapi_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T19:37:08+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_zat_besi_dan_berlian.md",
+      "title": "Kisah Pak Tejo dan Persamaan Paling Berat di Alam Semesta",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_zat_besi_dan_berlian.md",
+      "lastModifiedDate": "2025-06-08T21:27:40+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_tulis_dan_zat_besi_dan_komputer_kuantum.md",
+      "title": "Papan Tulis yang Lelah Menunggu Pencerahan",
+      "path": "Cerita Baru/Tema Random/012/papan_tulis_dan_zat_besi_dan_komputer_kuantum.md",
+      "lastModifiedDate": "2025-06-08T19:58:34+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penggorengan_dan_ensiklopedia_dan_cabai.md",
+      "title": "Wajan yang Tahu Segalanya Kecuali Jadwal Kereta Api Lokal",
+      "path": "Cerita Baru/Tema Random/012/penggorengan_dan_ensiklopedia_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T20:05:40+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sapi_dan_coklat_batangan_dan_klarinet.md",
+      "title": "Simfoni untuk Pencernaan Sempurna",
+      "path": "Cerita Baru/Tema Random/012/sapi_dan_coklat_batangan_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T20:46:32+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sapi_dan_dasar_palung_mariana_dan_penggorengan.md",
+      "title": "Sebuah Kisah Tentang Gravitasi dan Kolesterol",
+      "path": "Cerita Baru/Tema Random/012/sapi_dan_dasar_palung_mariana_dan_penggorengan.md",
+      "lastModifiedDate": "2025-06-08T22:12:03+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sapi_dan_jagung_dan_coklat_batangan.md",
+      "title": "Risalah Agung Tentang Sapi yang Merenung",
+      "path": "Cerita Baru/Tema Random/012/sapi_dan_jagung_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T20:54:57+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sapi_dan_jagung_dan_kepunahan_dinosaurus.md",
+      "title": "Ketika Waktu Bersendawa di Lembah Gemilang",
+      "path": "Cerita Baru/Tema Random/012/sapi_dan_jagung_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T22:40:58+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sapi_dan_komputer_kuantum_dan_cabai.md",
+      "title": "Manifesto Mesin Hitung dan Sapi yang Ogah Pedas",
+      "path": "Cerita Baru/Tema Random/012/sapi_dan_komputer_kuantum_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:11:44+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_17_agustusan_dan_cabai.md",
+      "title": "Manifesto Sendok dan Kuah Kaldu",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_17_agustusan_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:19:25+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_babi_hutan_dan_coklat_batangan.md",
+      "title": "Negosiasi Sengit di Atas Uap Kaldu",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_babi_hutan_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T23:17:35+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_berlian_dan_jagung.md",
+      "title": "Filosofi Kuah dan Kekerasan Karbon",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_berlian_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T21:04:05+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_bunga_mawar_dan_meja_kantor.md",
+      "title": "Aroma yang Menggugah Sanubari Divisi Akuntansi",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_bunga_mawar_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T23:37:59+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_bunga_mawar_dan_mesin_jet.md",
+      "title": "Seni Memasak Dalam Deru Ribuan Kuda Besi",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_bunga_mawar_dan_mesin_jet.md",
+      "lastModifiedDate": "2025-06-08T21:33:22+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_bunga_mawar_dan_sapi.md",
+      "title": "Kisah Kaldu Sapi Beraroma Romansa",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_bunga_mawar_dan_sapi.md",
+      "lastModifiedDate": "2025-06-08T21:05:19+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_ensiklopedia_dan_kepunahan_dinosaurus.md",
+      "title": "Krisis Kaldronik di Penghujung Zaman Kapur",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_ensiklopedia_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-09T03:26:42.691160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_ikan_mas_dan_meja_kantor.md",
+      "title": "Upaya Validasi Semangkuk Kaldu Emas",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_ikan_mas_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T20:38:16+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_kapibara_dan_mesin_jet.md",
+      "title": "Ketenangan Sempurna Semangkuk Kaldron",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_kapibara_dan_mesin_jet.md",
+      "lastModifiedDate": "2025-06-08T23:43:39+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_kapibara_dan_zat_besi.md",
+      "title": "Kisah Magnetisme Fauna dan Sendok Antik",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_kapibara_dan_zat_besi.md",
+      "lastModifiedDate": "2025-06-08T19:17:27+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_kapur_dan_berlian.md",
+      "title": "Manifesto Dapur Seorang Perfeksionis",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_kapur_dan_berlian.md",
+      "lastModifiedDate": "2025-06-08T19:57:13+00:00",
+      "readingTimeMinutes": 3
+    },
+    {
+      "name": "sop_ayam_dan_kapur_dan_coklat_batangan.md",
+      "title": "Manifesto Kuliner di Atas Meja Lipat",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_kapur_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T22:42:22+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_kapur_dan_jagung.md",
+      "title": "Aroma Pencerahan di Dalam Panci",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_kapur_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T19:51:48+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_kapur_dan_kepunahan_dinosaurus.md",
+      "title": "Kisah Kaldu yang Mengubah Sejarah",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_kapur_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T19:44:15+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_mesin_jet_dan_ikan_mas.md",
+      "title": "Saga Aerodinamis Sebuah Mangkuk Kaldu",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_mesin_jet_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T21:44:44+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_papan_tulis_dan_buku_tulis.md",
+      "title": "Risalah Agung Tentang Kuah dan Kapur Tulis",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_papan_tulis_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T20:49:18+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_papan_tulis_dan_popcorn.md",
+      "title": "Manifesto Kaldu dan Paradoks Jagung Kering",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_papan_tulis_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T19:20:53+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_penggorengan_dan_ensiklopedia.md",
+      "title": "Kearifan Lokal dalam Semangkuk Kaldu",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_penggorengan_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T20:09:51+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_penggorengan_dan_walnut.md",
+      "title": "Sebuah Ritual Malam Jumat Kliwon yang Sedikit Berbeda",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_penggorengan_dan_walnut.md",
+      "lastModifiedDate": "2025-06-09T03:20:50.437318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_popcorn_dan_kepunahan_dinosaurus.md",
+      "title": "Riwayat Semangkuk Sup dan Ledakan Jagung Kosmik",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_popcorn_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T23:02:56+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_sapi_dan_popcorn.md",
+      "title": "Kisah Tentang Resonansi Rasa dan Seekor Sapi Pilihan",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_sapi_dan_popcorn.md",
+      "lastModifiedDate": "2025-06-08T22:51:30+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_tabung_reaksi_dan_kapur.md",
+      "title": "Seni Memasak Sup dengan Akurasi Geologis",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_tabung_reaksi_dan_kapur.md",
+      "lastModifiedDate": "2025-06-08T22:07:13+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_vitamin_C_dan_ikan_mas.md",
+      "title": "Sebuah Mangkuk Penuh Optimisasi Kuantum",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_vitamin_C_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T23:09:57+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_vitamin_C_dan_kepunahan_dinosaurus.md",
+      "title": "Aroma yang Mengubah Sejarah",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_vitamin_C_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T20:25:38+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_zat_besi_dan_babi_hutan.md",
+      "title": "Aroma yang Menarik Logam Berat",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_zat_besi_dan_babi_hutan.md",
+      "lastModifiedDate": "2025-06-08T23:15:34+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam_dan_zat_besi_dan_cumi-cumi.md",
+      "title": "Sebuah Polemik Mangkuk Berkuah Kaldu Logika",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_zat_besi_dan_cumi-cumi.md",
+      "lastModifiedDate": "2025-06-08T22:23:37+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_zat_besi_dan_klarinet.md",
+      "title": "Gema Nada dalam Semangkuk Kaldu",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_zat_besi_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T21:50:39+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam_dan_zat_besi_dan_meja_kantor.md",
+      "title": "Krisis Mineral di Meja Nomor Tujuh",
+      "path": "Cerita Baru/Tema Random/012/sop_ayam_dan_zat_besi_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T23:46:23+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tabung_reaksi_dan_babi_hutan_dan_dasar_palung_mariana.md",
+      "title": "Sebuah Tragedi Kuliner di Titik Terdalam Bumi",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_babi_hutan_dan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-06-08T20:14:13+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tabung_reaksi_dan_babi_hutan_dan_komputer_kuantum.md",
+      "title": "Kalkulasi Superposisi Ubi Rebus",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_babi_hutan_dan_komputer_kuantum.md",
+      "lastModifiedDate": "2025-06-08T20:22:46+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tabung_reaksi_dan_berlian_dan_buku_tulis.md",
+      "title": "Ambisi Termodinamika di Garasi Belakang",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_berlian_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T23:19:00+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tabung_reaksi_dan_berlian_dan_dasar_palung_mariana.md",
+      "title": "Sebuah Perkara Tekanan dan Terasi",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_berlian_dan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-06-08T19:22:18+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tabung_reaksi_dan_berlian_dan_ensiklopedia.md",
+      "title": "Kelereng Paling Keras di Alam Semesta",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_berlian_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T20:11:20+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tabung_reaksi_dan_bunga_mawar_dan_berlian.md",
+      "title": "Ketika Romantisme Menjadi Terlalu Padat",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_bunga_mawar_dan_berlian.md",
+      "lastModifiedDate": "2025-06-08T22:31:08+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tabung_reaksi_dan_dasar_palung_mariana_dan_ikan_mas.md",
+      "title": "Seekor Ikan Mas Tidak Pernah Terlambat, Ia Tiba Tepat Saat Tekanan Menghendakinya",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_dasar_palung_mariana_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T20:43:45+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tabung_reaksi_dan_ensiklopedia_dan_meja_kantor.md",
+      "title": "Satu-satunya Karyawan yang Tidak Pernah Minta Cuti",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_ensiklopedia_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T21:40:25+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tabung_reaksi_dan_jagung_dan_coklat_batangan.md",
+      "title": "Upaya Menciptakan Kebahagiaan Manis di Batangnya",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_jagung_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-09T03:25:13.643184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tabung_reaksi_dan_papan_tulis_dan_coklat_batangan.md",
+      "title": "Sebuah Dilema Termodinamika yang Manis",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_papan_tulis_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T19:32:16+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tabung_reaksi_dan_papan_tulis_dan_sapi.md",
+      "title": "Kisah Tentang Seekor Sapi yang Memilih Jalur Seni",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_papan_tulis_dan_sapi.md",
+      "lastModifiedDate": "2025-06-08T19:33:40+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tabung_reaksi_dan_penggorengan_dan_meja_kantor.md",
+      "title": "Sinfoni Telur Dadar di Atas Meja Formika",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_penggorengan_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T21:57:35+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tabung_reaksi_dan_vitamin_C_dan_berlian.md",
+      "title": "Sebuah Gebrakan Alkimia di Gang Seroja",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_vitamin_C_dan_berlian.md",
+      "lastModifiedDate": "2025-06-08T20:02:53+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tabung_reaksi_dan_zat_besi_dan_ensiklopedia.md",
+      "title": "Kisah Satu Tetes Eliksir dan Teh Manis yang Kelewat Bersemangat",
+      "path": "Cerita Baru/Tema Random/012/tabung_reaksi_dan_zat_besi_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T20:21:21+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C_dan_bunga_mawar_dan_dasar_palung_mariana.md",
+      "title": "Usaha Menumbuhkan Sesuatu di Tempat yang Salah",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_bunga_mawar_dan_dasar_palung_mariana.md",
+      "lastModifiedDate": "2025-06-08T21:17:21+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C_dan_bunga_mawar_dan_mesin_jet.md",
+      "title": "Kisah Kembang Merah dan Deru Ambisi",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_bunga_mawar_dan_mesin_jet.md",
+      "lastModifiedDate": "2025-06-08T20:53:35+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C_dan_dasar_palung_mariana_dan_buku_tulis.md",
+      "title": "Sebuah Obsesi Oranye di Kedalaman Sebelas Kilometer",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_dasar_palung_mariana_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T19:16:02+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C_dan_dasar_palung_mariana_dan_coklat_batangan.md",
+      "title": "Filosofi Sebuah Gigitan di Titik Terdalam",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_dasar_palung_mariana_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T20:17:06+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C_dan_dasar_palung_mariana_dan_ikan_mas.md",
+      "title": "Sebuah Misi dengan Tingkat Kedaruratan Setara Jeruk Keprok",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_dasar_palung_mariana_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T23:23:17+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C_dan_kapur_dan_cabai.md",
+      "title": "Manifesto Oranye di Atas Garis Putih",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_kapur_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T20:27:16+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C_dan_kapur_dan_ikan_mas.md",
+      "title": "Kisah Kecepatan Sesaat Rasa Jeruk",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_kapur_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T21:24:56+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C_dan_klarinet_dan_meja_kantor.md",
+      "title": "Kisah Tentang Frekuensi yang Tepat dan Jeruk Sintetis",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_klarinet_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T21:51:59+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C_dan_meja_kantor_dan_cabai.md",
+      "title": "Sebuah Prosedur Operasional Standar yang Agak Laen",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_meja_kantor_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T23:24:45+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C_dan_mesin_jet_dan_klarinet.md",
+      "title": "Harmoni Bertekanan Tinggi",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_mesin_jet_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T20:28:36+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C_dan_papan_tulis_dan_bunga_mawar.md",
+      "title": "Kisah Papan Tulis yang Sering Masuk Angin",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_papan_tulis_dan_bunga_mawar.md",
+      "lastModifiedDate": "2025-06-09T04:58:08.626872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C_dan_zat_besi_dan_klarinet.md",
+      "title": "Sebuah Sonata untuk Anemia",
+      "path": "Cerita Baru/Tema Random/012/vitamin_C_dan_zat_besi_dan_klarinet.md",
+      "lastModifiedDate": "2025-06-08T22:45:11+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "walnut_dan_klarinet_dan_meja_kantor.md",
+      "title": "Balada Sebuah Kacang dan Ambisi Artistiknya yang Merepotkan",
+      "path": "Cerita Baru/Tema Random/012/walnut_dan_klarinet_dan_meja_kantor.md",
+      "lastModifiedDate": "2025-06-08T20:04:18+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "walnut_dan_meja_kantor_dan_kepunahan_dinosaurus.md",
+      "title": "Kacang Paling Berdosa dalam Sejarah Tata Surya",
+      "path": "Cerita Baru/Tema Random/012/walnut_dan_meja_kantor_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T19:48:58+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi_dan_babi_hutan_dan_jagung.md",
+      "title": "Kisah Pak Tukiran dan Kompas yang Mendengus",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_babi_hutan_dan_jagung.md",
+      "lastModifiedDate": "2025-06-08T22:50:10+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi_dan_babi_hutan_dan_kepunahan_dinosaurus.md",
+      "title": "Sebuah Teori Ilmiah Mengenai Pagar Besi dan Pencernaan Babi",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_babi_hutan_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-09T03:32:33.912800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi_dan_berlian_dan_ikan_mas.md",
+      "title": "Sebuah Risalah Geologi dalam Akuarium 15 Liter",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_berlian_dan_ikan_mas.md",
+      "lastModifiedDate": "2025-06-08T22:33:52+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi_dan_coklat_batangan_dan_kepunahan_dinosaurus.md",
+      "title": "Kiamat Rasa Pahit dan Logam",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_coklat_batangan_dan_kepunahan_dinosaurus.md",
+      "lastModifiedDate": "2025-06-08T22:29:42+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi_dan_dasar_palung_mariana_dan_buku_tulis.md",
+      "title": "Sebuah Catatan Mengenai Tekanan dan Kekurangan Mineral",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_dasar_palung_mariana_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T23:29:34+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi_dan_dasar_palung_mariana_dan_cabai.md",
+      "title": "Kisah Satu Butir Cabai dan Ambisi Geologis",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_dasar_palung_mariana_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T19:42:50+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi_dan_jagung_dan_coklat_batangan.md",
+      "title": "Sebuah Simfoni dari Ladang Jagung",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_jagung_dan_coklat_batangan.md",
+      "lastModifiedDate": "2025-06-08T20:40:54+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi_dan_komputer_kuantum_dan_ensiklopedia.md",
+      "title": "Kisah Partikel Besi yang Gelisah",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_komputer_kuantum_dan_ensiklopedia.md",
+      "lastModifiedDate": "2025-06-08T23:04:19+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi_dan_komputer_kuantum_dan_walnut.md",
+      "title": "Sebuah Perhitungan Rumit di Tepi Wajan",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_komputer_kuantum_dan_walnut.md",
+      "lastModifiedDate": "2025-06-08T23:40:54+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi_dan_mesin_jet_dan_penggorengan.md",
+      "title": "Satu Telur Setara Seribu Matahari",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_mesin_jet_dan_penggorengan.md",
+      "lastModifiedDate": "2025-06-08T22:54:17+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi_dan_sapi_dan_cabai.md",
+      "title": "Kisah Magnetisme Rural dan Ambisi Pedas",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_sapi_dan_cabai.md",
+      "lastModifiedDate": "2025-06-08T21:20:47+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi_dan_walnut_dan_buku_tulis.md",
+      "title": "Kiamat Kecil di Pekarangan Belakang",
+      "path": "Cerita Baru/Tema Random/012/zat_besi_dan_walnut_dan_buku_tulis.md",
+      "lastModifiedDate": "2025-06-08T21:37:36+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 878,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 878,
+  "lastUpdated": "2025-06-09T14:30:46.687385+00:00"
+}
