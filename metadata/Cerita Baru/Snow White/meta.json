@@ -10,10 +10,542 @@
       "readingTimeMinutes": 5
     },
     {
+      "name": "Bawang_Putih.md",
+      "title": "Kisah Paling Salah Paham di Kerajaan Bumbu-Bumbu",
+      "path": "Cerita Baru/Snow White/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-10T14:07:55.089794+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Ketika Cermin Mengidam Nasi",
+      "path": "Cerita Baru/Snow White/Beras.md",
+      "lastModifiedDate": "2025-06-10T17:40:04.270168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Ambisi Gula Aren Seorang Ratu",
+      "path": "Cerita Baru/Snow White/Cendol.md",
+      "lastModifiedDate": "2025-06-10T14:46:37.094650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Kisah Tentang Gigi Impian dan Pendingin Ruangan",
+      "path": "Cerita Baru/Snow White/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-10T18:01:27.482971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Epope Tuna Kerajaan dan Konsekuensi Alergi Laut Dalam",
+      "path": "Cerita Baru/Snow White/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-10T13:55:19.094823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Ketika Angka Lebih Kejam dari Ibu Tiri",
+      "path": "Cerita Baru/Snow White/Kalkulator.md",
+      "lastModifiedDate": "2025-06-10T18:17:30.246858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Dongeng Tentang Ketepatan Waktu",
+      "path": "Cerita Baru/Snow White/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-10T16:15:28.078224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Kisah Tentang Gerah yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Snow White/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-10T18:32:45.438309+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Kisah Tentang Apel yang Salah Alamat",
+      "path": "Cerita Baru/Snow White/Korek_Api.md",
+      "lastModifiedDate": "2025-06-10T16:33:23.009700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Insiden Perekat di Hutan Terlarang",
+      "path": "Cerita Baru/Snow White/Lem_Super.md",
+      "lastModifiedDate": "2025-06-10T18:28:55.323155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Tragedi Omelet di Pagi Hari",
+      "path": "Cerita Baru/Snow White/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-10T20:40:48.173781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Insiden Apel Anti-Gatal di Hutan Terlarang",
+      "path": "Cerita Baru/Snow White/Nyamuk.md",
+      "lastModifiedDate": "2025-06-10T15:51:11.521934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Dan Mereka Hidup Bahagia Selamanya, Tergantung Hasil Penawaran",
+      "path": "Cerita Baru/Snow White/Pelelangan.md",
+      "lastModifiedDate": "2025-06-10T13:57:00.156372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Ketika Apel Hanyalah Kamuflase",
+      "path": "Cerita Baru/Snow White/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-10T15:40:47.382331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Kisah Sepasang Alas Kaki Pembawa Petaka",
+      "path": "Cerita Baru/Snow White/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-10T17:58:19.746622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Legenda Senyum yang Hampir Sirna",
+      "path": "Cerita Baru/Snow White/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-10T20:59:08.101708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Apel yang Salah Fermentasi dan Akibatnya",
+      "path": "Cerita Baru/Snow White/TempeTahu.md",
+      "lastModifiedDate": "2025-06-10T17:21:31.735482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Sebuah Apel dan Prahara Rating Televisi",
+      "path": "Cerita Baru/Snow White/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-10T18:25:50.885391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Keputusan Hidrasi yang Dipertanyakan",
+      "path": "Cerita Baru/Snow White/air_putih.md",
+      "lastModifiedDate": "2025-06-10T15:17:37.357351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Kisah Tragis Sebuah Stapler dan Ambisi Korporat",
+      "path": "Cerita Baru/Snow White/alat_kantor.md",
+      "lastModifiedDate": "2025-06-10T17:16:58.716223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Konflik Popularitas di Bawah Pohon Beringin",
+      "path": "Cerita Baru/Snow White/alun-alun.md",
+      "lastModifiedDate": "2025-06-10T20:32:58.624655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Laporan Kinerja yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Snow White/anak_magang.md",
+      "lastModifiedDate": "2025-06-10T16:27:01.715815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Kisah Cermin dan Ambisi yang Tak Kunjung Padam",
+      "path": "Cerita Baru/Snow White/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-10T15:43:05.896090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Masalah Fundamental Aritmetika Kerajaan",
+      "path": "Cerita Baru/Snow White/angka_sial.md",
+      "lastModifiedDate": "2025-06-10T17:56:51.399225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Kisah Apel Terakhir dan Kesabaran yang Diuji",
+      "path": "Cerita Baru/Snow White/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-10T15:16:03.869668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "apokalips_zombie.md",
       "title": "Proyek Pemurnian Agung yang Gagal Total",
       "path": "Cerita Baru/Snow White/apokalips_zombie.md",
       "lastModifiedDate": "2025-06-10T00:58:06.794046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Obsesi dalam Toples Kaca",
+      "path": "Cerita Baru/Snow White/asinanacar.md",
+      "lastModifiedDate": "2025-06-10T16:59:51.373326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Satu Tablet untuk Mengakhiri Segalanya",
+      "path": "Cerita Baru/Snow White/aspirin.md",
+      "lastModifiedDate": "2025-06-10T14:02:33.357092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Ketika Cermin Berkata Jujur dan Membuat Semua Orang Repot",
+      "path": "Cerita Baru/Snow White/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-10T15:39:17.440438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Ketika Cermin Menginginkan Sate Bumbu Kacang",
+      "path": "Cerita Baru/Snow White/babi_hutan.md",
+      "lastModifiedDate": "2025-06-10T20:47:12.375056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Tujuh Pelaut dan Apel yang Aromanya Meragukan",
+      "path": "Cerita Baru/Snow White/bajak_laut.md",
+      "lastModifiedDate": "2025-06-10T15:31:37.866733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Kisah Epik Sebuah Baju Anti-Kontaminasi",
+      "path": "Cerita Baru/Snow White/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-10T15:57:39.066165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Kisah Tentang Kesalahpahaman Fesyen di Dasar Laut",
+      "path": "Cerita Baru/Snow White/baju_selam.md",
+      "lastModifiedDate": "2025-06-10T16:53:43.214426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Kisah Ratu dan Resep Rahasia Kerajaan",
+      "path": "Cerita Baru/Snow White/baking_soda.md",
+      "lastModifiedDate": "2025-06-10T16:38:40.855500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Kisah Tentang Leher yang Akhirnya Rileks",
+      "path": "Cerita Baru/Snow White/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-10T17:07:46.044402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Kisah tentang Efisiensi Energi dan Apel yang Mencurigakan",
+      "path": "Cerita Baru/Snow White/baterai.md",
+      "lastModifiedDate": "2025-06-10T17:59:54.083229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Tentang Fondasi yang Rapuh dan Hati yang Keras",
+      "path": "Cerita Baru/Snow White/beton.md",
+      "lastModifiedDate": "2025-06-10T15:14:27.359385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Kisah Tentang Obsesi Kelautan dan Kesalahpahaman Fesyen",
+      "path": "Cerita Baru/Snow White/bintang_laut.md",
+      "lastModifiedDate": "2025-06-10T17:12:15.928032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Kisah Tentang Jadwal yang Paling Tepat di Seluruh Negeri",
+      "path": "Cerita Baru/Snow White/bis_kota.md",
+      "lastModifiedDate": "2025-06-10T17:50:46.832815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Kisah Cemara Kerdil dan Ambisi yang Terlalu Rimbun",
+      "path": "Cerita Baru/Snow White/bonsai.md",
+      "lastModifiedDate": "2025-06-10T14:21:36.158367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Dongeng Kapitalis Tentang Apel dan Metrik Keterlibatan",
+      "path": "Cerita Baru/Snow White/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-10T20:28:20.471520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Ketika Buah Apel Menjadi Urusan Antar Dinasti",
+      "path": "Cerita Baru/Snow White/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-10T15:26:54.769380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Kisah Senggolan Takdir di Arena Kerajaan",
+      "path": "Cerita Baru/Snow White/bumper_cars.md",
+      "lastModifiedDate": "2025-06-10T17:24:36.537682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Satu Bunga, Tujuh Ahli Botani, dan Seorang Putri yang Agak Mampet",
+      "path": "Cerita Baru/Snow White/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-10T14:18:16.078487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Tentang Ambisi Botani dan Kesalahpahaman Fruktosa",
+      "path": "Cerita Baru/Snow White/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-10T17:49:14.549944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Ketika Apel Menjadi Parfum Paling Memikat di Hutan",
+      "path": "Cerita Baru/Snow White/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-10T14:04:08.664989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Ambisi Sang Ratu Penikmat Rasa Membara",
+      "path": "Cerita Baru/Snow White/cabai.md",
+      "lastModifiedDate": "2025-06-10T18:27:24.910130+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Kisah Tentang Ketenangan yang Kompetitif",
+      "path": "Cerita Baru/Snow White/capybara.md",
+      "lastModifiedDate": "2025-06-10T15:59:17.158071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Kisah Apel yang Terlalu Awet",
+      "path": "Cerita Baru/Snow White/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-10T20:36:09.553442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Kisah Tentang Butiran Hitam dan Pipi Merona",
+      "path": "Cerita Baru/Snow White/caviar.md",
+      "lastModifiedDate": "2025-06-10T15:36:09.059719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma yang Membawa Petaka",
+      "path": "Cerita Baru/Snow White/cengkeh.md",
+      "lastModifiedDate": "2025-06-10T18:23:35.270133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Kronik Kegagalan Menjadi Kaku",
+      "path": "Cerita Baru/Snow White/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-10T18:08:10.139940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Kisah Apel Lomba yang Salah Alamat",
+      "path": "Cerita Baru/Snow White/cosplay.md",
+      "lastModifiedDate": "2025-06-10T16:21:37.305187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Ketika Cermin Berkata Jujur Tentang Kenikmatan",
+      "path": "Cerita Baru/Snow White/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-10T16:23:13.252657+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Ketika Cermin Ajaib Meminta Cuti Sakit",
+      "path": "Cerita Baru/Snow White/dadu.md",
+      "lastModifiedDate": "2025-06-10T14:33:06.295239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Kisah Hangat Tentang Kaki yang Dingin",
+      "path": "Cerita Baru/Snow White/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-10T16:43:06.927564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Kisah Tentang Obsesi Kering dan Renyah",
+      "path": "Cerita Baru/Snow White/daun_kering.md",
+      "lastModifiedDate": "2025-06-10T17:23:02.581453+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Perihal Apel Abadi dan Sertifikat Kerajaan Rendah Emisi",
+      "path": "Cerita Baru/Snow White/daur_ulang.md",
+      "lastModifiedDate": "2025-06-10T16:37:06.422111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Ketika Apel Bukan Sekadar Buah",
+      "path": "Cerita Baru/Snow White/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-10T16:56:47.455468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Drama Apel Emas di Musim Pertama",
+      "path": "Cerita Baru/Snow White/drama_berseri.md",
+      "lastModifiedDate": "2025-06-10T18:22:05.947860+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "durian.md",
+      "title": "Kisah Legendaris Tentang Aroma dan Kesalahpahaman Fatal",
+      "path": "Cerita Baru/Snow White/durian.md",
+      "lastModifiedDate": "2025-06-10T15:46:29.028711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sebuah Apel dan Kekuatan Sugesti",
+      "path": "Cerita Baru/Snow White/efek_placebo.md",
+      "lastModifiedDate": "2025-06-10T14:06:18.887129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Obsesi Sirup Merah Kerajaan",
+      "path": "Cerita Baru/Snow White/es_campur.md",
+      "lastModifiedDate": "2025-06-10T18:20:38.943444+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Kisah Tentang Resep yang Hampir Membuat Kerajaan Meleleh",
+      "path": "Cerita Baru/Snow White/es_krim.md",
+      "lastModifiedDate": "2025-06-10T20:39:16.298850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Tentang Drama Apel dan Skor Keterlibatan Pengguna",
+      "path": "Cerita Baru/Snow White/fans_club.md",
+      "lastModifiedDate": "2025-06-10T17:26:09.640347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Sengketa Apel Karamel di Lantai Mezanin",
+      "path": "Cerita Baru/Snow White/food_court.md",
+      "lastModifiedDate": "2025-06-10T15:33:50.800648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Kisah Tentang Rahang Bawah yang Sangat Penting",
+      "path": "Cerita Baru/Snow White/fosil.md",
+      "lastModifiedDate": "2025-06-10T15:30:01.895862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Sebuah Masalah Dermatologis di Tingkat Kerajaan",
+      "path": "Cerita Baru/Snow White/ganggang.md",
+      "lastModifiedDate": "2025-06-10T16:13:54.465695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Kisah Tentang Apel yang Salah Alamat",
+      "path": "Cerita Baru/Snow White/geografi.md",
+      "lastModifiedDate": "2025-06-10T17:04:35.397394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Nasib Seorang Pesohor di Era Digital yang Serba Salah",
+      "path": "Cerita Baru/Snow White/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-10T16:35:32.021411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Manisnya Sebuah Konspirasi Korporat",
+      "path": "Cerita Baru/Snow White/gula_pasir.md",
+      "lastModifiedDate": "2025-06-10T17:01:27.795654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Ketika Bumbu Lebih Berharga dari Mahkota",
+      "path": "Cerita Baru/Snow White/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-10T17:55:21.111836+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Kisah Apel Asam dan Ambisi Estetika",
+      "path": "Cerita Baru/Snow White/halloween.md",
+      "lastModifiedDate": "2025-06-10T15:28:28.043612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Kisah Apel Terkutuk dan Tagihan Listrik Spektral",
+      "path": "Cerita Baru/Snow White/hantu.md",
+      "lastModifiedDate": "2025-06-10T17:33:48.169768+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Ketika Ambisi Akademis Menemukan Wujud Teranehnya",
+      "path": "Cerita Baru/Snow White/hewan_purba.md",
+      "lastModifiedDate": "2025-06-10T17:19:59.067424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Formula Rahasia Tujuh Teknisi Cebol",
+      "path": "Cerita Baru/Snow White/hidroponik.md",
+      "lastModifiedDate": "2025-06-10T18:34:18.270709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Riwayat Dermatologis Sebuah Kerajaan",
+      "path": "Cerita Baru/Snow White/higienitas.md",
+      "lastModifiedDate": "2025-06-10T14:23:15.567743+00:00",
       "readingTimeMinutes": 5
     },
     {
@@ -24,10 +556,430 @@
       "readingTimeMinutes": 5
     },
     {
+      "name": "hukum_fisika.md",
+      "title": "Kisah Tentang Apel yang Jatuh Terlalu Cepat",
+      "path": "Cerita Baru/Snow White/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-10T14:42:57.451153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Ambisi Dingin di Atas Fondasi yang Rapuh",
+      "path": "Cerita Baru/Snow White/igloo.md",
+      "lastModifiedDate": "2025-06-10T14:59:45.421055+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Kisah Aroma yang Menggulingkan Takhta",
+      "path": "Cerita Baru/Snow White/ikan_asin.md",
+      "lastModifiedDate": "2025-06-10T14:31:29.368876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Kisah Kejatuhan Seorang Ratu Akibat Tulang Ikan",
+      "path": "Cerita Baru/Snow White/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-10T20:48:42.648863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Sebuah Masalah Iktiologi yang Sangat Pribadi",
+      "path": "Cerita Baru/Snow White/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-10T15:44:44.590623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Sebuah Apel dan Masalah Hak Cipta Genetik",
+      "path": "Cerita Baru/Snow White/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-10T14:11:11.792465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Gerakan yang Membangkitkan Jiwa",
+      "path": "Cerita Baru/Snow White/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-10T17:41:35.110741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Sebuah Apel, Tujuh Operator Bendungan, dan Satu Kesalahpahaman Hidrolik",
+      "path": "Cerita Baru/Snow White/irigasi.md",
+      "lastModifiedDate": "2025-06-10T17:06:10.781621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Sebuah Tragedi Manis di Atas Tampah",
+      "path": "Cerita Baru/Snow White/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-10T18:35:47.065793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Kisah Tentang Algoritma Paling Menawan di Kerajaan",
+      "path": "Cerita Baru/Snow White/jaringan_server.md",
+      "lastModifiedDate": "2025-06-10T16:40:09.527674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Kisah Apel Lapis Gula dan Tujuh Ahli Krispi",
+      "path": "Cerita Baru/Snow White/junk_food.md",
+      "lastModifiedDate": "2025-06-10T15:20:38.179932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Kisah Tentang Kantuk yang Tertunda",
+      "path": "Cerita Baru/Snow White/kafein.md",
+      "lastModifiedDate": "2025-06-10T18:02:59.013668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Obsesi Lensa di Kerajaan Apel Garing",
+      "path": "Cerita Baru/Snow White/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-10T15:52:48.429364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Perihal Kalimat yang Membangunkan Seorang Putri",
+      "path": "Cerita Baru/Snow White/kamus.md",
+      "lastModifiedDate": "2025-06-10T20:29:55.504872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Dongeng Sebelum Tidur Tentang Silinder Logam Raksasa",
+      "path": "Cerita Baru/Snow White/kapal_selam.md",
+      "lastModifiedDate": "2025-06-10T18:15:57.528257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Sebuah Kisah Tentang Apel dan Oksidasi yang Tidak Direncanakan",
+      "path": "Cerita Baru/Snow White/karat_logam.md",
+      "lastModifiedDate": "2025-06-10T15:19:12.348185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Obsesi Sang Ratu dan Tragedi Sebuah Elastisitas",
+      "path": "Cerita Baru/Snow White/karet_gelang.md",
+      "lastModifiedDate": "2025-06-10T15:08:08.283138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Sebuah Kisah Tentang Apel yang Salah Alamat",
+      "path": "Cerita Baru/Snow White/karnaval.md",
+      "lastModifiedDate": "2025-06-10T17:13:47.639981+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Kisah Apel Terlarang dan Limit Tak Terhingga",
+      "path": "Cerita Baru/Snow White/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-10T20:37:45.166157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Polemik Termodinamika di Tengah Hutan",
+      "path": "Cerita Baru/Snow White/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-10T17:32:16.038403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Cermin Itu Sebenarnya Hanya Ingin Cuti",
+      "path": "Cerita Baru/Snow White/kebosanan.md",
+      "lastModifiedDate": "2025-06-10T14:00:59.127929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Selendang Terhangat di Seluruh Kerajaan",
+      "path": "Cerita Baru/Snow White/kedinginan.md",
+      "lastModifiedDate": "2025-06-10T14:26:32.195267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Kisah Apel yang Salah Alamat dan Tujuh Pakar Gadungan",
+      "path": "Cerita Baru/Snow White/kegalauan.md",
+      "lastModifiedDate": "2025-06-10T17:52:19.836752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Kisah Tentang Apel Kering dan Tenggorokan yang Rapuh",
+      "path": "Cerita Baru/Snow White/kehausan.md",
+      "lastModifiedDate": "2025-06-10T15:11:25.223884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Kisah Seorang Putri dan Kenyang yang Tak Tertahankan",
+      "path": "Cerita Baru/Snow White/kekenyangan.md",
+      "lastModifiedDate": "2025-06-10T17:15:23.834196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Kisah Rumit Sebuah Frekuensi Tinggi",
+      "path": "Cerita Baru/Snow White/kelelawar.md",
+      "lastModifiedDate": "2025-06-10T14:39:39.166932+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Kisah Para Kurcaci yang Terlalu Banyak",
+      "path": "Cerita Baru/Snow White/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-10T14:53:01.047558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Gulai yang Hampir Merenggut Segalanya",
+      "path": "Cerita Baru/Snow White/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-10T15:03:30.122191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Kisah Tentang Cangkang yang Paling Sempurna",
+      "path": "Cerita Baru/Snow White/kepiting.md",
+      "lastModifiedDate": "2025-06-10T16:49:02.688343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Ketika Renyah Saja Tidak Cukup",
+      "path": "Cerita Baru/Snow White/keripik.md",
+      "lastModifiedDate": "2025-06-10T17:43:09.707020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Obsesi Cermin dan Kolektif Jamur Lumut",
+      "path": "Cerita Baru/Snow White/kesepian.md",
+      "lastModifiedDate": "2025-06-10T15:12:56.327816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Insiden Apel Merah di Laboratorium Tersembunyi",
+      "path": "Cerita Baru/Snow White/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-10T14:29:54.813899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "klub_debat.md",
       "title": "Logika Apel Merah dan Tujuh Proposisi",
       "path": "Cerita Baru/Snow White/klub_debat.md",
       "lastModifiedDate": "2025-06-10T01:08:11.903445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Kisah Tentang Ambisi Klorin dan Apel Terkutuk",
+      "path": "Cerita Baru/Snow White/kolam_renang.md",
+      "lastModifiedDate": "2025-06-10T18:09:32.683610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Kisah Tentang Perebutan Selembar Kertas Bergigi",
+      "path": "Cerita Baru/Snow White/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-10T17:27:38.249539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Tragedi Geometris di Bawah Ranjang",
+      "path": "Cerita Baru/Snow White/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-10T18:11:05.742827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Kisah Apel Terlarang dan Tinta yang Hampir Kering",
+      "path": "Cerita Baru/Snow White/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-10T14:24:52.421417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Ketika Cermin Menginginkan Kopi",
+      "path": "Cerita Baru/Snow White/kopi_instan.md",
+      "lastModifiedDate": "2025-06-10T17:38:26.865299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Kotak dan Tujuh Ahli Kaligrafi",
+      "path": "Cerita Baru/Snow White/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-10T17:10:43.705667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Ratu yang Terobsesi dengan Algoritma Sempurna",
+      "path": "Cerita Baru/Snow White/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-10T16:20:06.389350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Risalah Agung Tentang Cita Rasa Mematikan",
+      "path": "Cerita Baru/Snow White/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-10T14:58:06.361423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Kisah Apel Merah dan Kesunyian Fals",
+      "path": "Cerita Baru/Snow White/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-10T16:11:45.172661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Perihal Cahaya yang Paling Terang",
+      "path": "Cerita Baru/Snow White/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-10T15:49:37.994709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Sebuah Kisah Tentang Aset yang Paling Berharga",
+      "path": "Cerita Baru/Snow White/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-10T17:03:05.239775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Polemik Getir di Kerajaan Paling Manis",
+      "path": "Cerita Baru/Snow White/lebah.md",
+      "lastModifiedDate": "2025-06-10T20:34:32.712979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Ketika Kemurnian Menjadi Masalah Pribadi",
+      "path": "Cerita Baru/Snow White/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-10T16:58:24.379052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Konversasi Laut Dalam yang Rumit",
+      "path": "Cerita Baru/Snow White/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-10T14:13:25.106197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Sebuah Polemik Apel dan Estetika Minimalis",
+      "path": "Cerita Baru/Snow White/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-10T14:16:42.668936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Jangan Pernah Mengabaikan Manual Penggunaan Kulkas",
+      "path": "Cerita Baru/Snow White/makanan_beku.md",
+      "lastModifiedDate": "2025-06-10T14:19:56.789619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Misteri Apel Hitam dan Tujuh Ahli Pencicip",
+      "path": "Cerita Baru/Snow White/makanan_impor.md",
+      "lastModifiedDate": "2025-06-10T16:08:45.847598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Resep yang Mengguncang Kerajaan",
+      "path": "Cerita Baru/Snow White/manisan.md",
+      "lastModifiedDate": "2025-06-10T18:37:16.131579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Ketika Cermin Mulai Beropini",
+      "path": "Cerita Baru/Snow White/manusia_purba.md",
+      "lastModifiedDate": "2025-06-10T18:12:41.656591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Kisah Tentang Apel dan Pangsa Pasar",
+      "path": "Cerita Baru/Snow White/marketing.md",
+      "lastModifiedDate": "2025-06-10T16:47:33.351963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Kisah Rambut Ular dan Tujuh Kolektor Batu Akik",
+      "path": "Cerita Baru/Snow White/medusa.md",
+      "lastModifiedDate": "2025-06-10T18:30:33.106519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Ratu yang Alergi Konten Receh",
+      "path": "Cerita Baru/Snow White/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-10T16:31:52.681063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Kisah Tentang Guncangan Sonik dan Sebuah Apel yang Terlalu Nyaman",
+      "path": "Cerita Baru/Snow White/mengantuk.md",
+      "lastModifiedDate": "2025-06-10T14:54:39.798321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Apel Merah dan Ketenangan Batin yang Tak Tergoyahkan",
+      "path": "Cerita Baru/Snow White/mental_baja.md",
+      "lastModifiedDate": "2025-06-10T14:36:22.313176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Kisah Tentang Ambisi yang Licin dan Roti Panggang",
+      "path": "Cerita Baru/Snow White/mentega.md",
+      "lastModifiedDate": "2025-06-10T14:48:12.056028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Sebuah Dongeng Aerodinamis yang Hampir Fatal",
+      "path": "Cerita Baru/Snow White/mesin_jet.md",
+      "lastModifiedDate": "2025-06-10T13:58:44.039009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Kisah Tentang Torsi dan Tragedi",
+      "path": "Cerita Baru/Snow White/mesin_uap.md",
+      "lastModifiedDate": "2025-06-10T18:14:19.977877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Ketika Apel Bukan Lagi Masalah Utama",
+      "path": "Cerita Baru/Snow White/minotaur.md",
+      "lastModifiedDate": "2025-06-10T18:04:30.374316+00:00",
       "readingTimeMinutes": 5
     },
     {
@@ -38,10 +990,66 @@
       "readingTimeMinutes": 5
     },
     {
+      "name": "minuman_soda.md",
+      "title": "Kisah Gelembung Paling Dicari di Kerajaan",
+      "path": "Cerita Baru/Snow White/minuman_soda.md",
+      "lastModifiedDate": "2025-06-10T17:47:45.521212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Kisah Tentang Apel yang Salah Alamat",
+      "path": "Cerita Baru/Snow White/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-10T17:09:13.441803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "msg_(monosodium_glutamat).md",
       "title": "Sebuah Apel, Sejumput Bumbu, dan Kesalahpahaman Gastronomi Terbesar di Kerajaan",
       "path": "Cerita Baru/Snow White/msg_(monosodium_glutamat).md",
       "lastModifiedDate": "2025-06-10T01:04:36.178718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Kisah Tentang Krim Malam yang Salah Sasaran",
+      "path": "Cerita Baru/Snow White/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-10T14:15:01.959416+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Kisah Apel Termahal di Kerajaan",
+      "path": "Cerita Baru/Snow White/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-10T14:28:11.112638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Kisah Apel Terakhir dan Kening yang Terlalu Menonjol",
+      "path": "Cerita Baru/Snow White/neanderthal.md",
+      "lastModifiedDate": "2025-06-10T17:35:23.571279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Ketika Sang Putri Menjadi Es Batu",
+      "path": "Cerita Baru/Snow White/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-10T15:54:20.852279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Kisah Sabun Paling Licin di Tujuh Bukit",
+      "path": "Cerita Baru/Snow White/pabrik.md",
+      "lastModifiedDate": "2025-06-10T15:23:44.318449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Kepanikan Event Organizer Tingkat Kerajaan",
+      "path": "Cerita Baru/Snow White/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-10T17:44:45.007138+00:00",
       "readingTimeMinutes": 5
     },
     {
@@ -52,10 +1060,248 @@
       "readingTimeMinutes": 5
     },
     {
+      "name": "paracetamol.md",
+      "title": "Kisah Demam yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Snow White/paracetamol.md",
+      "lastModifiedDate": "2025-06-10T15:55:58.727192+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Sebuah Apel dan Problema Kepastian yang Tak Perlu",
+      "path": "Cerita Baru/Snow White/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-10T16:03:54.562625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Sebuah Laporan Investigasi Mengenai Apel Organik",
+      "path": "Cerita Baru/Snow White/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-10T15:06:35.995173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Cerita Tentang Apel yang Jauh Lebih Penting dari Sebuah Kerajaan",
+      "path": "Cerita Baru/Snow White/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-10T16:41:41.411479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sebuah Kisah Tentang Kesalahan yang Sempurna",
+      "path": "Cerita Baru/Snow White/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-10T16:30:14.290773+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Ketika Apel Bukan Lagi Buah Pilihan",
+      "path": "Cerita Baru/Snow White/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-10T16:07:08.772042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Insiden Tinta Merah di Hutan Fon",
+      "path": "Cerita Baru/Snow White/percetakan.md",
+      "lastModifiedDate": "2025-06-10T14:41:21.043917+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Kisah Indeks Sentimen Pasar yang Tertidur Lelap",
+      "path": "Cerita Baru/Snow White/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-10T17:29:10.972799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Keputusan Ganjil di Sektor 7G",
+      "path": "Cerita Baru/Snow White/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-10T20:42:27.858276+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Kisah Tentang Properti Paling Cantik di Seluruh Negeri",
+      "path": "Cerita Baru/Snow White/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-10T16:02:23.586695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Ketika Apel Bukan Lagi Sekadar Buah",
+      "path": "Cerita Baru/Snow White/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-10T15:25:23.911287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Ketika Apel Bukan Sekadar Buah Penutup",
+      "path": "Cerita Baru/Snow White/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-10T16:05:31.939116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Apel, Tujuh Sudut Pandang, dan Satu Kesalahpahaman Geometris",
+      "path": "Cerita Baru/Snow White/piramid.md",
+      "lastModifiedDate": "2025-06-10T16:50:33.639329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Sebuah Insiden Botani di Hutan Terlarang",
+      "path": "Cerita Baru/Snow White/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-10T16:18:34.800452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Proposal yang Jatuh dari Langit dan Tujuh CEO yang Kurang Tidur",
+      "path": "Cerita Baru/Snow White/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-10T20:44:05.551054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Agenda Rapat yang Lebih Merah dari Apel",
+      "path": "Cerita Baru/Snow White/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-10T14:34:46.218438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "restoran.md",
       "title": "Kisah Apel yang Salah Alamat",
       "path": "Cerita Baru/Snow White/restoran.md",
       "lastModifiedDate": "2025-06-10T02:02:22.277549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Lintasan Ambisius dan Apel Terlarang",
+      "path": "Cerita Baru/Snow White/roller_coaster.md",
+      "lastModifiedDate": "2025-06-10T16:28:37.794664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Perkara Halaman Belakang Istana",
+      "path": "Cerita Baru/Snow White/rumput.md",
+      "lastModifiedDate": "2025-06-10T18:19:01.777474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Kisah Apel Beraroma Lavender dan Kesalahpahaman Antiseptik",
+      "path": "Cerita Baru/Snow White/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-10T17:46:13.135321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Siapa yang Paling Lancar di Muka Bumi Ini",
+      "path": "Cerita Baru/Snow White/saluran_got.md",
+      "lastModifiedDate": "2025-06-10T15:48:06.042222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Ketika Apel Merah Bukan Lagi Soal Tidur Panjang",
+      "path": "Cerita Baru/Snow White/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-10T14:44:23.959286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Kisah Tentang Tiram dan Keputusan yang Buruk",
+      "path": "Cerita Baru/Snow White/seafood.md",
+      "lastModifiedDate": "2025-06-10T17:36:56.502811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Kerajaan yang Repot Gara-Gara Jari Jempol",
+      "path": "Cerita Baru/Snow White/selfie.md",
+      "lastModifiedDate": "2025-06-10T16:10:15.650556+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Ketika Kebersihan Menjadi Masalah Serius",
+      "path": "Cerita Baru/Snow White/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-10T15:09:46.990769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Obsesi Kain Persegi di Kerajaan Antah Berantah",
+      "path": "Cerita Baru/Snow White/serbet_meja.md",
+      "lastModifiedDate": "2025-06-10T17:18:27.123119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Masalah Dermatologis di Kerajaan Antah Berantah",
+      "path": "Cerita Baru/Snow White/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-10T20:45:38.093166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Pertunjukan yang Sedikit Melenceng dari Naskah",
+      "path": "Cerita Baru/Snow White/sirkus.md",
+      "lastModifiedDate": "2025-06-10T17:53:51.996801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Dongeng Knalpot yang Berbisik dan Busi yang Terkutuk",
+      "path": "Cerita Baru/Snow White/skuter.md",
+      "lastModifiedDate": "2025-06-10T16:52:07.795267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Kisah Tentang Sup, Cermin Sombong, dan Tujuh Ahli Bumbu",
+      "path": "Cerita Baru/Snow White/sop_ayam.md",
+      "lastModifiedDate": "2025-06-10T14:51:28.118143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Resep Kerajaan yang Menimbulkan Pertikaian",
+      "path": "Cerita Baru/Snow White/sop_buntut.md",
+      "lastModifiedDate": "2025-06-10T15:01:13.315806+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Ketika Apel Bukan Lagi Buah",
+      "path": "Cerita Baru/Snow White/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-10T18:06:37.649909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Kepiawaian Memotong Ikan yang Berujung Kesalahpahaman Fatal",
+      "path": "Cerita Baru/Snow White/sushisashimi.md",
+      "lastModifiedDate": "2025-06-10T17:30:43.134342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Ratu dan Refleksi Rating di Kaca Spion",
+      "path": "Cerita Baru/Snow White/taksi.md",
+      "lastModifiedDate": "2025-06-10T14:38:00.128168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Ketika Apel Merah Ternyata Adalah Tuas Rem",
+      "path": "Cerita Baru/Snow White/taman_bermain.md",
+      "lastModifiedDate": "2025-06-10T16:25:25.435660+00:00",
       "readingTimeMinutes": 5
     },
     {
@@ -66,17 +1312,101 @@
       "readingTimeMinutes": 5
     },
     {
+      "name": "tenaga_nuklir.md",
+      "title": "Kisah Pendar Paling Terang di Kerajaan",
+      "path": "Cerita Baru/Snow White/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-10T16:46:05.157632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Masalah Termodinamika di Hutan Terlarang",
+      "path": "Cerita Baru/Snow White/termos.md",
+      "lastModifiedDate": "2025-06-10T14:49:50.951971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Obsesi Struktural di Kerajaan Geometria",
+      "path": "Cerita Baru/Snow White/terowongan.md",
+      "lastModifiedDate": "2025-06-10T16:44:32.303832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Kisah Ini Sebenarnya Bukan Tentang Apel Beracun",
+      "path": "Cerita Baru/Snow White/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-10T15:37:45.235527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Kisah Tentang Sinyal yang Terganggu",
+      "path": "Cerita Baru/Snow White/topi_timah.md",
+      "lastModifiedDate": "2025-06-10T15:05:05.691493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Mesin Itu Tidak Pernah Berdusta",
+      "path": "Cerita Baru/Snow White/traktor.md",
+      "lastModifiedDate": "2025-06-10T14:09:33.263468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Riwayat Tamu yang Tak Kunjung Pulang",
+      "path": "Cerita Baru/Snow White/travel_murah.md",
+      "lastModifiedDate": "2025-06-10T14:56:20.499195+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Kisah Jus Bit dan Kesalahpahaman Gastronomi",
+      "path": "Cerita Baru/Snow White/vampir.md",
+      "lastModifiedDate": "2025-06-10T15:22:12.378744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "vitamin_C.md",
       "title": "Kisah Apel yang Salah Alamat",
       "path": "Cerita Baru/Snow White/vitamin_C.md",
       "lastModifiedDate": "2025-06-10T01:09:41.984425+00:00",
       "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Sebuah Tragedi Keranjang Belanja",
+      "path": "Cerita Baru/Snow White/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-10T16:17:04.144307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Kisah Sambal dan Cermin Digital",
+      "path": "Cerita Baru/Snow White/warung_pojok.md",
+      "lastModifiedDate": "2025-06-10T16:00:46.345977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Kisah Pucat Pasi Sang Putri dan Tujuh Ahli Metalurgi",
+      "path": "Cerita Baru/Snow White/zat_besi.md",
+      "lastModifiedDate": "2025-06-10T20:31:26.701531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Sebuah Apel dan Konsekuensi Higienisnya",
+      "path": "Cerita Baru/Snow White/zombie.md",
+      "lastModifiedDate": "2025-06-10T16:55:10.546657+00:00",
+      "readingTimeMinutes": 5
     }
   ],
   "folders": [],
-  "fileCount": 10,
-  "readingTimeMinutes": 50,
-  "totalFileCount": 10,
-  "totalReadingTimeMinutes": 50,
-  "lastUpdated": "2025-06-10T13:09:25.465626+00:00"
+  "fileCount": 200,
+  "readingTimeMinutes": 992,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 992,
+  "lastUpdated": "2025-06-10T21:20:10.012359+00:00"
 }

@@ -10,10 +10,542 @@
       "readingTimeMinutes": 4
     },
     {
+      "name": "Bawang_Putih.md",
+      "title": "Sebuah Kisah Tentang Prioritas yang Salah Arah",
+      "path": "Cerita Baru/Hansel dan Gretel/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-10T14:11:28.406076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Konsekuensi dari Standar Karbohidrat yang Terlalu Tinggi",
+      "path": "Cerita Baru/Hansel dan Gretel/Beras.md",
+      "lastModifiedDate": "2025-06-10T17:39:56.789681+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Satu Mangkok Legenda di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/Cendol.md",
+      "lastModifiedDate": "2025-06-10T20:35:09.942731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Hikayat Dua Bocah dan Bungkusan Emas",
+      "path": "Cerita Baru/Hansel dan Gretel/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-10T18:01:39.834828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Resep Rahasia di Tengah Belantara Remah Roti",
+      "path": "Cerita Baru/Hansel dan Gretel/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-10T20:28:16.137640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Kisah Dua Digit dan Sebuah Kesalahan Pembagian",
+      "path": "Cerita Baru/Hansel dan Gretel/Kalkulator.md",
+      "lastModifiedDate": "2025-06-10T18:17:19.520574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Perjalanan yang Tidak Sesuai Jadwal",
+      "path": "Cerita Baru/Hansel dan Gretel/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-10T16:15:11.527682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Kisah Mesin Angin dan Rumah Roti Jahe yang Meleleh",
+      "path": "Cerita Baru/Hansel dan Gretel/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-10T18:34:25.220547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Nasib Sebuah Pemantik Api dan Konsekuensi Adonan Kue",
+      "path": "Cerita Baru/Hansel dan Gretel/Korek_Api.md",
+      "lastModifiedDate": "2025-06-10T16:33:58.014055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Kisah Rekat yang Teramat Erat",
+      "path": "Cerita Baru/Hansel dan Gretel/Lem_Super.md",
+      "lastModifiedDate": "2025-06-10T18:29:46.182098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Kisah Tentang Remah Roti dan Ambisi Gastronomi",
+      "path": "Cerita Baru/Hansel dan Gretel/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-10T16:24:35.089849+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Rumah di Ujung Hutan Ternyata Bukan Properti Biasa",
+      "path": "Cerita Baru/Hansel dan Gretel/Nyamuk.md",
+      "lastModifiedDate": "2025-06-10T15:52:18.291112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Rumah Ini Tidak Dijual, Tapi Dilelang",
+      "path": "Cerita Baru/Hansel dan Gretel/Pelelangan.md",
+      "lastModifiedDate": "2025-06-10T13:59:54.778735+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Sebuah Epik tentang Kekuatan Kunyahan dan Ambisi Arsitektural",
+      "path": "Cerita Baru/Hansel dan Gretel/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-10T15:42:11.741580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Satu Alas Kaki untuk Menguasai Semuanya",
+      "path": "Cerita Baru/Hansel dan Gretel/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-10T17:58:24.526667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Sebuah Sikat Gigi Bisa Menyelamatkan Segalanya",
+      "path": "Cerita Baru/Hansel dan Gretel/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-10T20:39:43.063410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Tragedi Kedelai di Hutan Terlarang",
+      "path": "Cerita Baru/Hansel dan Gretel/TempeTahu.md",
+      "lastModifiedDate": "2025-06-10T17:21:42.816960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Ketika Bumbu Dapur Lebih Rumit dari Fisika Partikel",
+      "path": "Cerita Baru/Hansel dan Gretel/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-10T18:26:30.215589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Hidrasi dan Konsekuensi Arsitekturalnya",
+      "path": "Cerita Baru/Hansel dan Gretel/air_putih.md",
+      "lastModifiedDate": "2025-06-10T15:19:09.845054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Kisah Dua Anak yang Salah Menginterpretasikan Resesi Ekonomi Keluarga",
+      "path": "Cerita Baru/Hansel dan Gretel/alat_kantor.md",
+      "lastModifiedDate": "2025-06-10T17:17:04.985432+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Agenda Tersembunyi di Pusat Kota",
+      "path": "Cerita Baru/Hansel dan Gretel/alun-alun.md",
+      "lastModifiedDate": "2025-06-10T14:48:06.819486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Program Pengembangan Diri di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/anak_magang.md",
+      "lastModifiedDate": "2025-06-10T16:27:40.740765+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Sebuah Analisis Kritis Terhadap Material Bangunan Non-Tradisional",
+      "path": "Cerita Baru/Hansel dan Gretel/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-10T20:41:13.148915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Ketika Logika Pergi Berlibur ke Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/angka_sial.md",
+      "lastModifiedDate": "2025-06-10T17:56:45.388011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Perihal Roti Kering dan Kesabaran Setipis Tisue",
+      "path": "Cerita Baru/Hansel dan Gretel/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-10T15:17:37.562964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "apokalips_zombie.md",
       "title": "Sebuah Kisah Tentang Roti Tawar dan Kesalahan Taktis",
       "path": "Cerita Baru/Hansel dan Gretel/apokalips_zombie.md",
       "lastModifiedDate": "2025-06-10T02:45:33.701970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Rumah yang Rasanya Agak Aneh",
+      "path": "Cerita Baru/Hansel dan Gretel/asinanacar.md",
+      "lastModifiedDate": "2025-06-10T17:00:10.826823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Kisah Tentang Sakit Kepala dan Konsekuensi Gula Berlebihan",
+      "path": "Cerita Baru/Hansel dan Gretel/aspirin.md",
+      "lastModifiedDate": "2025-06-10T20:29:45.073863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Sebuah Kisah Tentang Kremesan dan Kesalahpahaman Profesional",
+      "path": "Cerita Baru/Hansel dan Gretel/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-10T15:40:35.845971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Perihal Roti Jahe dan Ambisi Gastronomis",
+      "path": "Cerita Baru/Hansel dan Gretel/babi_hutan.md",
+      "lastModifiedDate": "2025-06-10T18:32:48.847722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Ketika Roti Jahe Terbuat dari Ambisi Maritim",
+      "path": "Cerita Baru/Hansel dan Gretel/bajak_laut.md",
+      "lastModifiedDate": "2025-06-10T15:32:21.882025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Kisah Tentang Remah Roti dan Radiasi Alfa",
+      "path": "Cerita Baru/Hansel dan Gretel/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-10T15:57:37.464064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Misteri Aroma Tajam di Tengah Hutan Kelamun",
+      "path": "Cerita Baru/Hansel dan Gretel/baju_selam.md",
+      "lastModifiedDate": "2025-06-10T16:55:07.339339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Perihal Ragi dan Nalar yang Sempit",
+      "path": "Cerita Baru/Hansel dan Gretel/baking_soda.md",
+      "lastModifiedDate": "2025-06-10T16:40:03.727439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Aroma yang Menyesatkan di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-10T17:07:47.105294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Sebuah Kisah Tentang Remah Roti dan Voltase yang Menurun",
+      "path": "Cerita Baru/Hansel dan Gretel/baterai.md",
+      "lastModifiedDate": "2025-06-10T18:00:09.684705+00:00",
+      "readingTimeMinutes": 7
+    },
+    {
+      "name": "beton.md",
+      "title": "Sebuah Polemik Struktural di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/beton.md",
+      "lastModifiedDate": "2025-06-10T15:15:57.503631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Sebuah Risalah Ilmiah Tentang Biskuit yang Salah",
+      "path": "Cerita Baru/Hansel dan Gretel/bintang_laut.md",
+      "lastModifiedDate": "2025-06-10T17:12:27.938020+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Episode Ganjil di Jalur Tiga Belas",
+      "path": "Cerita Baru/Hansel dan Gretel/bis_kota.md",
+      "lastModifiedDate": "2025-06-10T17:50:40.158902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Perihal Cabang dan Ranting yang Tak Diinginkan",
+      "path": "Cerita Baru/Hansel dan Gretel/bonsai.md",
+      "lastModifiedDate": "2025-06-10T14:25:08.691331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Strategi Keluar dari Istana Panekuk",
+      "path": "Cerita Baru/Hansel dan Gretel/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-10T14:03:07.256510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Sepotong Piramida di Tengah Hutan Jati",
+      "path": "Cerita Baru/Hansel dan Gretel/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-10T15:27:35.625597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Kisah Dua Pengemudi dan Satu Arena Tak Terduga",
+      "path": "Cerita Baru/Hansel dan Gretel/bumper_cars.md",
+      "lastModifiedDate": "2025-06-10T17:24:43.017064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Rumah Roti Jahe Itu Ternyata Salah Alamat",
+      "path": "Cerita Baru/Hansel dan Gretel/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-10T14:21:41.222830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Tentang Rencana yang Terlalu Matang",
+      "path": "Cerita Baru/Hansel dan Gretel/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-10T17:49:13.673772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Konferensi Kritikus Arsitektur di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-10T14:06:52.877712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Legenda Cabai Terakhir dan Dua Anak Kurang Piknik",
+      "path": "Cerita Baru/Hansel dan Gretel/cabai.md",
+      "lastModifiedDate": "2025-06-10T18:28:15.722728+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "capybara.md",
+      "title": "Kisah Dua Pakar dan Misteri Rumah Sayuran Kering",
+      "path": "Cerita Baru/Hansel dan Gretel/capybara.md",
+      "lastModifiedDate": "2025-06-10T15:59:13.917181+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Sebuah Risalah Mengenai Integritas Struktural Biskuit Jahe",
+      "path": "Cerita Baru/Hansel dan Gretel/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-10T15:33:48.214099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Kesalahpahaman Gastronomi di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/caviar.md",
+      "lastModifiedDate": "2025-06-10T15:37:31.502322+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma Kegagalan Arsitektural",
+      "path": "Cerita Baru/Hansel dan Gretel/cengkeh.md",
+      "lastModifiedDate": "2025-06-10T18:23:28.235933+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Ketika Roti Tak Lagi Menunjukkan Jalan Pulang",
+      "path": "Cerita Baru/Hansel dan Gretel/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-10T18:09:13.559727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Ketika Akurasi Kostum Menjadi Masalah",
+      "path": "Cerita Baru/Hansel dan Gretel/cosplay.md",
+      "lastModifiedDate": "2025-06-10T16:21:17.999822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Kisah Tentang Jejak yang Terlalu Wangi",
+      "path": "Cerita Baru/Hansel dan Gretel/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-10T16:22:54.962168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Kisah Dua Anak dan Probabilitas Penganan Manis",
+      "path": "Cerita Baru/Hansel dan Gretel/dadu.md",
+      "lastModifiedDate": "2025-06-10T14:35:30.343964+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Kisah Dua Bocah dan Kesalahpahaman Termodinamika",
+      "path": "Cerita Baru/Hansel dan Gretel/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-10T16:44:39.015525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Manifesto Musim Gugur di Tengah Hutan Jati",
+      "path": "Cerita Baru/Hansel dan Gretel/daun_kering.md",
+      "lastModifiedDate": "2025-06-10T17:23:13.496903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Sebuah Kisah Tentang Efisiensi Karbon dan Tutup Botol Langka",
+      "path": "Cerita Baru/Hansel dan Gretel/daur_ulang.md",
+      "lastModifiedDate": "2025-06-10T16:38:33.011711+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Rumah Roti Jahe dan Kesesatan Logika",
+      "path": "Cerita Baru/Hansel dan Gretel/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-10T16:58:01.913479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Drama Terakhir di Vila Kismis Manis",
+      "path": "Cerita Baru/Hansel dan Gretel/drama_berseri.md",
+      "lastModifiedDate": "2025-06-10T18:21:50.517179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Aroma Paling Memecah Belah di Hutan Terlarang",
+      "path": "Cerita Baru/Hansel dan Gretel/durian.md",
+      "lastModifiedDate": "2025-06-10T15:47:26.571201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sebuah Studi Mengenai Glukosa dan Keyakinan Buta",
+      "path": "Cerita Baru/Hansel dan Gretel/efek_placebo.md",
+      "lastModifiedDate": "2025-06-10T14:09:59.827193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Hikayat Dua Perut Keroncongan dan Satu Resep Terlarang",
+      "path": "Cerita Baru/Hansel dan Gretel/es_campur.md",
+      "lastModifiedDate": "2025-06-10T18:20:19.012466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Kisah Tentang Remah Roti dan Kesalahpahaman Laktosa",
+      "path": "Cerita Baru/Hansel dan Gretel/es_krim.md",
+      "lastModifiedDate": "2025-06-10T16:12:12.495755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Obsesi Manis di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/fans_club.md",
+      "lastModifiedDate": "2025-06-10T17:26:13.941737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Strategi Bisnis di Tengah Hutan Belantara",
+      "path": "Cerita Baru/Hansel dan Gretel/food_court.md",
+      "lastModifiedDate": "2025-06-10T15:35:24.491257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Sebuah Perkara Jejak Kaki dan Kesalahpahaman Geologis",
+      "path": "Cerita Baru/Hansel dan Gretel/fosil.md",
+      "lastModifiedDate": "2025-06-10T15:30:42.838553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Kisah Rumah Beraroma Kolam Ikan",
+      "path": "Cerita Baru/Hansel dan Gretel/ganggang.md",
+      "lastModifiedDate": "2025-06-10T16:13:41.484056+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Navigasi di Tengah Hutan Permen",
+      "path": "Cerita Baru/Hansel dan Gretel/geografi.md",
+      "lastModifiedDate": "2025-06-10T17:04:37.595124+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Kisah Dua Perut dan Satu Rahasia Dapur",
+      "path": "Cerita Baru/Hansel dan Gretel/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-10T16:37:01.261327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Ketika Remah Roti Kehilangan Arah",
+      "path": "Cerita Baru/Hansel dan Gretel/gula_pasir.md",
+      "lastModifiedDate": "2025-06-10T17:01:41.276839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Kisah Tentang Resep yang Lebih Dicari Daripada Harta Karun",
+      "path": "Cerita Baru/Hansel dan Gretel/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-10T17:55:12.841566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Krisis Gula di Jalan Konfeksi",
+      "path": "Cerita Baru/Hansel dan Gretel/halloween.md",
+      "lastModifiedDate": "2025-06-10T15:29:13.049076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Sebuah Perkara Remah Roti dan Kesalahpahaman Termal",
+      "path": "Cerita Baru/Hansel dan Gretel/hantu.md",
+      "lastModifiedDate": "2025-06-10T17:33:51.859111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Kisah Tentang Remah Roti dan Kesalahpahaman Skala Geologis",
+      "path": "Cerita Baru/Hansel dan Gretel/hewan_purba.md",
+      "lastModifiedDate": "2025-06-10T17:20:15.645938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Sebuah Tragedi Keseimbangan pH",
+      "path": "Cerita Baru/Hansel dan Gretel/hidroponik.md",
+      "lastModifiedDate": "2025-06-10T18:35:55.797904+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Kisah Dua Mikroba dan Sebuah Kesalahpahaman Saniter",
+      "path": "Cerita Baru/Hansel dan Gretel/higienitas.md",
+      "lastModifiedDate": "2025-06-10T14:26:40.461928+00:00",
       "readingTimeMinutes": 5
     },
     {
@@ -24,11 +556,431 @@
       "readingTimeMinutes": 5
     },
     {
+      "name": "hukum_fisika.md",
+      "title": "Balada Dua Anak dan Konstanta Gravitasi yang Meragukan",
+      "path": "Cerita Baru/Hansel dan Gretel/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-10T14:44:57.258383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Sebuah Anomali Termodinamika di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/igloo.md",
+      "lastModifiedDate": "2025-06-10T15:00:18.068890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Kisah Dua Bocah dan Aroma Penebusan Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/ikan_asin.md",
+      "lastModifiedDate": "2025-06-10T14:34:00.234131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Obsesi Duri Lunak di Tengah Hutan Gulita",
+      "path": "Cerita Baru/Hansel dan Gretel/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-10T18:39:41.195050+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Kisah Rumah Roti Jahe dan Kesalahpahaman Ilmiah Skala Besar",
+      "path": "Cerita Baru/Hansel dan Gretel/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-10T15:45:55.698771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Kisah Sepotong Biskuit dan Dua Sampel Berjalan",
+      "path": "Cerita Baru/Hansel dan Gretel/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-10T14:14:39.849753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Tarian Ini Bukan Soal Roti Jahe",
+      "path": "Cerita Baru/Hansel dan Gretel/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-10T17:41:27.475351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Ketika Roti Remah Kalah Pamor dari Pipa Paralon",
+      "path": "Cerita Baru/Hansel dan Gretel/irigasi.md",
+      "lastModifiedDate": "2025-06-10T17:06:12.585852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Perihal Resep Rahasia dan Anak-Anak yang Tersesat Secara Strategis",
+      "path": "Cerita Baru/Hansel dan Gretel/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-10T18:37:24.595060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Kisah Dua Teknisi dan Rumah Manis yang Terlalu Panas",
+      "path": "Cerita Baru/Hansel dan Gretel/jaringan_server.md",
+      "lastModifiedDate": "2025-06-10T16:41:35.727093+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebuah Ode untuk Monosodium Glutamat",
+      "path": "Cerita Baru/Hansel dan Gretel/junk_food.md",
+      "lastModifiedDate": "2025-06-10T15:22:20.531562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein.md",
+      "title": "Dongeng Sebelum Waktu Tidur yang Tertunda",
+      "path": "Cerita Baru/Hansel dan Gretel/kafein.md",
+      "lastModifiedDate": "2025-06-10T18:03:11.998532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Seni Instalasi yang Gagal di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-10T15:53:47.051153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamus.md",
+      "title": "Ketika Makna Menjadi Lebih Manis dari Gula",
+      "path": "Cerita Baru/Hansel dan Gretel/kamus.md",
+      "lastModifiedDate": "2025-06-10T14:08:32.723918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Sebuah Dongeng yang Tenggelam di Dasar Logika",
+      "path": "Cerita Baru/Hansel dan Gretel/kapal_selam.md",
+      "lastModifiedDate": "2025-06-10T18:15:54.214254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Estetika Melebihi Akal Sehat",
+      "path": "Cerita Baru/Hansel dan Gretel/karat_logam.md",
+      "lastModifiedDate": "2025-06-10T15:20:43.303612+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Kisah Tentang Elastisitas Takdir",
+      "path": "Cerita Baru/Hansel dan Gretel/karet_gelang.md",
+      "lastModifiedDate": "2025-06-10T15:09:37.061272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Seni Salah Paham di Wahana Kuliner",
+      "path": "Cerita Baru/Hansel dan Gretel/karnaval.md",
+      "lastModifiedDate": "2025-06-10T17:14:04.015665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Ketika Rumah Terbuat dari Fondant dan Bunga Majemuk",
+      "path": "Cerita Baru/Hansel dan Gretel/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-10T15:43:47.564980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Misi Suci Demi Asap yang Sempurna",
+      "path": "Cerita Baru/Hansel dan Gretel/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-10T17:32:20.395084+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Risalah Mengenai Krisis Hiburan di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/kebosanan.md",
+      "lastModifiedDate": "2025-06-10T14:04:44.937186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Kisah Sepotong Roti Jahe dan Ambisi Termal",
+      "path": "Cerita Baru/Hansel dan Gretel/kedinginan.md",
+      "lastModifiedDate": "2025-06-10T20:33:33.484585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Kepanikan Manis di Hutan Antah-Berantah",
+      "path": "Cerita Baru/Hansel dan Gretel/kegalauan.md",
+      "lastModifiedDate": "2025-06-10T17:52:14.149602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Kisah Dua Mulut Kering di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/kehausan.md",
+      "lastModifiedDate": "2025-06-10T15:12:52.605372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Strategi Pemasaran yang Terlalu Manis",
+      "path": "Cerita Baru/Hansel dan Gretel/kekenyangan.md",
+      "lastModifiedDate": "2025-06-10T17:15:32.419621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Sebuah Riset Mengenai Akustik dan Permen Jahe",
+      "path": "Cerita Baru/Hansel dan Gretel/kelelawar.md",
+      "lastModifiedDate": "2025-06-10T14:41:48.397044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Kisah Dua Calon Debitur KPR di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-10T14:54:58.845335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Kisah Dua Bersaudara dan Obsesi Kuliner yang Kebablasan",
+      "path": "Cerita Baru/Hansel dan Gretel/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-10T15:04:55.398901+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Polemik Krustasea di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/kepiting.md",
+      "lastModifiedDate": "2025-06-10T16:50:34.746007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Kisah Dua Bocah dan Konspirasi Umbi-umbian",
+      "path": "Cerita Baru/Hansel dan Gretel/keripik.md",
+      "lastModifiedDate": "2025-06-10T17:42:56.522045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Manual Bertahan Hidup di Hutan yang Terlalu Ramah",
+      "path": "Cerita Baru/Hansel dan Gretel/kesepian.md",
+      "lastModifiedDate": "2025-06-10T15:14:26.543762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Krisis Gula dan Kesalahan Duplikasi Genetik",
+      "path": "Cerita Baru/Hansel dan Gretel/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-10T14:32:26.146025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "klub_debat.md",
       "title": "Diskusi Seputar Navigasi Hutan dan Nutrisi Kanibal",
       "path": "Cerita Baru/Hansel dan Gretel/klub_debat.md",
       "lastModifiedDate": "2025-06-10T02:55:30.375199+00:00",
       "readingTimeMinutes": 6
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Kisah Tentang Keseimbangan pH yang Sempurna",
+      "path": "Cerita Baru/Hansel dan Gretel/kolam_renang.md",
+      "lastModifiedDate": "2025-06-10T18:10:42.851867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Sebuah Kisah Tentang Perekat dan Penyesalan",
+      "path": "Cerita Baru/Hansel dan Gretel/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-10T17:27:46.861239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Tragedi Remah Roti dan Real Estat Ganjil",
+      "path": "Cerita Baru/Hansel dan Gretel/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-10T18:12:16.030915+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Kisah Perburuan Edisi Perdana yang Salah Alamat",
+      "path": "Cerita Baru/Hansel dan Gretel/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-10T14:28:19.058378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Kisah Tentang Remah Roti dan Kesalahpahaman Kafein",
+      "path": "Cerita Baru/Hansel dan Gretel/kopi_instan.md",
+      "lastModifiedDate": "2025-06-10T17:38:20.943026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Krisis Kreativitas di Tengah Hutan Belantara",
+      "path": "Cerita Baru/Hansel dan Gretel/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-10T17:10:55.385986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Kisah Rumah yang Terlalu Rumit untuk Ditinggali",
+      "path": "Cerita Baru/Hansel dan Gretel/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-10T16:19:49.324776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Tragedi Salah Bumbu di Hutan Terlarang",
+      "path": "Cerita Baru/Hansel dan Gretel/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-10T20:36:42.042817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Sebuah Simfoni Rasa Manis yang Sumbang",
+      "path": "Cerita Baru/Hansel dan Gretel/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-10T16:10:39.828640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sebuah Ode untuk Nosel yang Tersumbat",
+      "path": "Cerita Baru/Hansel dan Gretel/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-10T15:50:43.847383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Spekulasi Lahan dan Kesalahpahaman Gula-Gula",
+      "path": "Cerita Baru/Hansel dan Gretel/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-10T17:03:10.665345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Sebuah Kisah Tentang Navigasi yang Buruk dan Alergi Serbuk Sari",
+      "path": "Cerita Baru/Hansel dan Gretel/lebah.md",
+      "lastModifiedDate": "2025-06-10T15:03:16.554168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Kisah Tentang Rumah yang Sebaiknya Tidak Dicicipi",
+      "path": "Cerita Baru/Hansel dan Gretel/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-10T20:45:14.808667+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Kisah Kismis yang Salah Alamat",
+      "path": "Cerita Baru/Hansel dan Gretel/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-10T14:16:58.071607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Kisah Dua Anak dan Editorial Musim Gugur",
+      "path": "Cerita Baru/Hansel dan Gretel/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-10T14:20:11.687224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Seni Dingin di Hutan Termal",
+      "path": "Cerita Baru/Hansel dan Gretel/makanan_beku.md",
+      "lastModifiedDate": "2025-06-10T14:23:32.891721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Insiden Mengenai Prioritas Gastronomi",
+      "path": "Cerita Baru/Hansel dan Gretel/makanan_impor.md",
+      "lastModifiedDate": "2025-06-10T16:07:39.253551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Insiden Sirupokalips di Hutan Jati Manis",
+      "path": "Cerita Baru/Hansel dan Gretel/manisan.md",
+      "lastModifiedDate": "2025-06-10T20:48:24.360055+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Sebuah Kesalahpahaman Antropologis Berbahan Dasar Tanah Liat",
+      "path": "Cerita Baru/Hansel dan Gretel/manusia_purba.md",
+      "lastModifiedDate": "2025-06-10T20:46:48.767862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Rumah di Ujung Jalur Konversi",
+      "path": "Cerita Baru/Hansel dan Gretel/marketing.md",
+      "lastModifiedDate": "2025-06-10T16:49:07.781171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Sebuah Masalah Estetika di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/medusa.md",
+      "lastModifiedDate": "2025-06-10T18:31:17.981667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Sebuah Kisah Tentang Jejak Digital dan Gula Berlebih",
+      "path": "Cerita Baru/Hansel dan Gretel/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-10T16:32:25.135196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Sebuah Dongeng Sebelum Tidur yang Terlalu Efektif",
+      "path": "Cerita Baru/Hansel dan Gretel/mengantuk.md",
+      "lastModifiedDate": "2025-06-10T14:56:36.124907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Ketika Tekad Lebih Keras dari Roti Jahe",
+      "path": "Cerita Baru/Hansel dan Gretel/mental_baja.md",
+      "lastModifiedDate": "2025-06-10T14:38:44.539530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Kisah Dua Anak dan Obsesi Laktat yang Mengkhawatirkan",
+      "path": "Cerita Baru/Hansel dan Gretel/mentega.md",
+      "lastModifiedDate": "2025-06-10T14:50:25.436278+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Kisah Sepasang Mur dan Kunci Pas di Hutan Belantara",
+      "path": "Cerita Baru/Hansel dan Gretel/mesin_jet.md",
+      "lastModifiedDate": "2025-06-10T14:01:28.253415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Dongeng yang Ditenagai Mesin Uap",
+      "path": "Cerita Baru/Hansel dan Gretel/mesin_uap.md",
+      "lastModifiedDate": "2025-06-10T18:14:24.718001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Kisah Dua Ahli Geologi Amatir dan Seorang Pengusaha Labirin",
+      "path": "Cerita Baru/Hansel dan Gretel/minotaur.md",
+      "lastModifiedDate": "2025-06-10T18:04:42.942656+00:00",
+      "readingTimeMinutes": 4
     },
     {
       "name": "minuman_kaleng.md",
@@ -38,10 +990,66 @@
       "readingTimeMinutes": 4
     },
     {
+      "name": "minuman_soda.md",
+      "title": "Satu Keputusan Karbonasi yang Buruk",
+      "path": "Cerita Baru/Hansel dan Gretel/minuman_soda.md",
+      "lastModifiedDate": "2025-06-10T17:47:39.579823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Sebuah Tragedi Krispi di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-10T17:09:21.459075+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "msg_(monosodium_glutamat).md",
       "title": "Bumbu Rahasia di Ujung Jalan Setapak",
       "path": "Cerita Baru/Hansel dan Gretel/msg_(monosodium_glutamat).md",
       "lastModifiedDate": "2025-06-10T02:51:45.874330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Kisah Remah Roti dan Perban Kuno",
+      "path": "Cerita Baru/Hansel dan Gretel/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-10T14:18:30.436064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Kisah Alergi Musiman dan Arsitektur Darurat",
+      "path": "Cerita Baru/Hansel dan Gretel/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-10T14:30:44.529453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Strategi Diet Protein Zaman Batu",
+      "path": "Cerita Baru/Hansel dan Gretel/neanderthal.md",
+      "lastModifiedDate": "2025-06-10T17:35:24.627579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Kisah Dua Agen Manisan dan Satu Termos Cokelat Panas",
+      "path": "Cerita Baru/Hansel dan Gretel/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-10T20:57:31.151828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Manisnya Sebuah Kesalahpahaman Korporat",
+      "path": "Cerita Baru/Hansel dan Gretel/pabrik.md",
+      "lastModifiedDate": "2025-06-10T15:25:25.853215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Sebuah Insiden Rempeyek dan Arsitektur Kuliner",
+      "path": "Cerita Baru/Hansel dan Gretel/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-10T17:44:31.257667+00:00",
       "readingTimeMinutes": 5
     },
     {
@@ -52,6 +1060,118 @@
       "readingTimeMinutes": 5
     },
     {
+      "name": "paracetamol.md",
+      "title": "Kisah Dua Anak yang Mengikuti Jejak Sakit Kepala",
+      "path": "Cerita Baru/Hansel dan Gretel/paracetamol.md",
+      "lastModifiedDate": "2025-06-10T15:56:02.938934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Sebuah Masalah Peluang di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-10T16:02:58.075949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Laporan Eksklusif dari Tengah Hutan Gulita",
+      "path": "Cerita Baru/Hansel dan Gretel/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-10T15:08:05.304965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Sebuah Kesalahpahaman Mengenai Nutrisi dan Benda Purbakala",
+      "path": "Cerita Baru/Hansel dan Gretel/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-10T16:43:06.489338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sebuah Kisah Tentang Jejak yang Terhapus",
+      "path": "Cerita Baru/Hansel dan Gretel/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-10T16:30:49.840803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Sebuah Misi Kuliner di Belantara Beton",
+      "path": "Cerita Baru/Hansel dan Gretel/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-10T16:06:07.673471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Kisah Tentang Jejak Kertas dan Kesalahpahaman Tonal",
+      "path": "Cerita Baru/Hansel dan Gretel/percetakan.md",
+      "lastModifiedDate": "2025-06-10T14:43:23.943650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Kisah Dua Investor Ritel di Pasar Paling Manis",
+      "path": "Cerita Baru/Hansel dan Gretel/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-10T17:29:16.093531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Spatula dan Kesalahpahaman Gastronomi Kosmik",
+      "path": "Cerita Baru/Hansel dan Gretel/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-10T16:35:33.285476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Rumah Jahe Itu Ternyata Aset Spekulatif",
+      "path": "Cerita Baru/Hansel dan Gretel/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-10T16:01:30.677526+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Kisah Dua Anak dan Sebuah Proyek Anggaran Siluman",
+      "path": "Cerita Baru/Hansel dan Gretel/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-10T20:38:10.555224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Kisah Tentang Garansi yang Hangus dan Seekor Tupai",
+      "path": "Cerita Baru/Hansel dan Gretel/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-10T16:04:34.939756+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "piramid.md",
+      "title": "Kisah Dua Bocah dan Obsesi Geometris",
+      "path": "Cerita Baru/Hansel dan Gretel/piramid.md",
+      "lastModifiedDate": "2025-06-10T16:52:03.178278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Kisah Tentang Ahli Botani yang Sial dan Dua Hama Cilik",
+      "path": "Cerita Baru/Hansel dan Gretel/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-10T16:18:15.768673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Argumen Manis Mengenai Properti",
+      "path": "Cerita Baru/Hansel dan Gretel/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-10T18:06:11.467695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Notulensi Rapat yang Hampir Membakar Segalanya",
+      "path": "Cerita Baru/Hansel dan Gretel/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-10T14:37:07.374111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "restoran.md",
       "title": "Perihal Saus Jerman dan Palet yang Disucikan",
       "path": "Cerita Baru/Hansel dan Gretel/restoran.md",
@@ -59,17 +1179,234 @@
       "readingTimeMinutes": 5
     },
     {
+      "name": "roller_coaster.md",
+      "title": "Kereta Luncur yang Seharusnya Tetap Jadi Kue Jahe",
+      "path": "Cerita Baru/Hansel dan Gretel/roller_coaster.md",
+      "lastModifiedDate": "2025-06-10T16:29:17.807262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Obsesi Hijau di Tepian Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/rumput.md",
+      "lastModifiedDate": "2025-06-10T18:18:52.132775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Obsesi Aroma Lavender di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-10T17:46:05.463912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Kisah Dua Bocah dan Masalah Struktural Perumahan",
+      "path": "Cerita Baru/Hansel dan Gretel/saluran_got.md",
+      "lastModifiedDate": "2025-06-10T15:49:03.436769+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Kisah Tentang Remah-Remah Kebijaksanaan dan Tingkat Kepedasan Skala Richter",
+      "path": "Cerita Baru/Hansel dan Gretel/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-10T14:46:29.629880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Aroma Petis di Persimpangan Takdir",
+      "path": "Cerita Baru/Hansel dan Gretel/seafood.md",
+      "lastModifiedDate": "2025-06-10T17:36:51.622635+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Ketika Like Lebih Penting dari Arah Pulang",
+      "path": "Cerita Baru/Hansel dan Gretel/selfie.md",
+      "lastModifiedDate": "2025-06-10T16:09:07.104594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Aroma Tak Terduga di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-10T15:11:20.635822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Kisah Dua Anak dan Obsesi Linen di Hutan Belantara",
+      "path": "Cerita Baru/Hansel dan Gretel/serbet_meja.md",
+      "lastModifiedDate": "2025-06-10T17:18:39.575889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Sebuah Masalah Optik di Hutan Gulita",
+      "path": "Cerita Baru/Hansel dan Gretel/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-10T18:25:03.404350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Sebuah Kesalahpahaman Gula-Gula dan Bakat Terpendam",
+      "path": "Cerita Baru/Hansel dan Gretel/sirkus.md",
+      "lastModifiedDate": "2025-06-10T17:53:41.663157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Kisah Dua Mur Baut dan Sebuah Ambisi Berkarat",
+      "path": "Cerita Baru/Hansel dan Gretel/skuter.md",
+      "lastModifiedDate": "2025-06-10T16:53:35.462380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Satu Mangkok Demi Kebebasan",
+      "path": "Cerita Baru/Hansel dan Gretel/sop_ayam.md",
+      "lastModifiedDate": "2025-06-10T14:53:29.271365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Ketika Kuah Lebih Penting dari Arah Pulang",
+      "path": "Cerita Baru/Hansel dan Gretel/sop_buntut.md",
+      "lastModifiedDate": "2025-06-10T15:01:46.533788+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Seni Tersesat di Jalur yang Salah",
+      "path": "Cerita Baru/Hansel dan Gretel/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-10T18:07:41.984591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Tragedi Kecap Asin di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/sushisashimi.md",
+      "lastModifiedDate": "2025-06-10T17:30:43.898963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Kisah Dua Penumpang dan Satu Argonaut Biru yang Bermasalah",
+      "path": "Cerita Baru/Hansel dan Gretel/taksi.md",
+      "lastModifiedDate": "2025-06-10T14:40:14.295867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Insiden Roti Buaya di Hutan Terlarang",
+      "path": "Cerita Baru/Hansel dan Gretel/taman_bermain.md",
+      "lastModifiedDate": "2025-06-10T16:26:08.265029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Tragedi Tipografi di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-10T13:57:40.344082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Manual Pengoperasian Oven dan Manisnya Efisiensi Termal",
+      "path": "Cerita Baru/Hansel dan Gretel/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-10T16:47:34.386437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Perdebatan Sengit di Tengah Hutan Mengenai Cairan Panas",
+      "path": "Cerita Baru/Hansel dan Gretel/termos.md",
+      "lastModifiedDate": "2025-06-10T14:51:55.686402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Kisah Tentang Roti dan Aspal",
+      "path": "Cerita Baru/Hansel dan Gretel/terowongan.md",
+      "lastModifiedDate": "2025-06-10T16:46:04.019772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Kisah Tentang Remah Roti dan Ambisi Ornitologis",
+      "path": "Cerita Baru/Hansel dan Gretel/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-10T15:38:58.680689+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Kepala yang Dilindungi Lebih Baik dari Perut yang Lapar",
+      "path": "Cerita Baru/Hansel dan Gretel/topi_timah.md",
+      "lastModifiedDate": "2025-06-10T15:06:30.077084+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Kisah Baut yang Hilang dan Mesin Diesel yang Menggerung",
+      "path": "Cerita Baru/Hansel dan Gretel/traktor.md",
+      "lastModifiedDate": "2025-06-10T14:13:00.519244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Sebuah Perkara Promo dan Roti Kering",
+      "path": "Cerita Baru/Hansel dan Gretel/travel_murah.md",
+      "lastModifiedDate": "2025-06-10T14:58:05.000510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Sebuah Masalah Gizi di Tengah Hutan",
+      "path": "Cerita Baru/Hansel dan Gretel/vampir.md",
+      "lastModifiedDate": "2025-06-10T15:23:48.890596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "vitamin_C.md",
       "title": "Obsesi Oranye di Tengah Hutan",
       "path": "Cerita Baru/Hansel dan Gretel/vitamin_C.md",
       "lastModifiedDate": "2025-06-10T02:57:04.033013+00:00",
       "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Perihal Kue Bulan dan Tupai Penggila Gawai",
+      "path": "Cerita Baru/Hansel dan Gretel/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-10T16:16:47.237162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Strategi Krupuk dan Kalkulator Semesta",
+      "path": "Cerita Baru/Hansel dan Gretel/warung_pojok.md",
+      "lastModifiedDate": "2025-06-10T20:43:32.557342+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Sebuah Kisah Tentang Keinginan yang Berkarat",
+      "path": "Cerita Baru/Hansel dan Gretel/zat_besi.md",
+      "lastModifiedDate": "2025-06-10T20:32:03.096814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Sebuah Kisah Tentang Roti Jahe dan Kekeliruan Fisiologis",
+      "path": "Cerita Baru/Hansel dan Gretel/zombie.md",
+      "lastModifiedDate": "2025-06-10T16:56:38.194974+00:00",
+      "readingTimeMinutes": 5
     }
   ],
   "folders": [],
-  "fileCount": 9,
-  "readingTimeMinutes": 44,
-  "totalFileCount": 9,
-  "totalReadingTimeMinutes": 44,
-  "lastUpdated": "2025-06-10T13:09:25.386602+00:00"
+  "fileCount": 200,
+  "readingTimeMinutes": 983,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 983,
+  "lastUpdated": "2025-06-10T21:20:09.038513+00:00"
 }
