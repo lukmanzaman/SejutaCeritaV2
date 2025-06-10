@@ -1,0 +1,82 @@
+{
+  "name": "Snow White",
+  "path": "Cerita Baru/Snow White",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Masalah Aerodinamika di Kerajaan Dongeng",
+      "path": "Cerita Baru/Snow White/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-10T00:59:45.752068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Proyek Pemurnian Agung yang Gagal Total",
+      "path": "Cerita Baru/Snow White/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-10T00:58:06.794046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Keputusan Final di Ujung Jari Manis",
+      "path": "Cerita Baru/Snow White/hompimpa.md",
+      "lastModifiedDate": "2025-06-10T01:03:00.198828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Logika Apel Merah dan Tujuh Proposisi",
+      "path": "Cerita Baru/Snow White/klub_debat.md",
+      "lastModifiedDate": "2025-06-10T01:08:11.903445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Resep Rahasia Minuman Pembangun Tidur",
+      "path": "Cerita Baru/Snow White/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-10T01:11:14.769910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Sebuah Apel, Sejumput Bumbu, dan Kesalahpahaman Gastronomi Terbesar di Kerajaan",
+      "path": "Cerita Baru/Snow White/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-10T01:04:36.178718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Saga Sebuah Wajah di Persimpangan Jalan Raya",
+      "path": "Cerita Baru/Snow White/papan_reklame.md",
+      "lastModifiedDate": "2025-06-10T01:01:22.968864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Kisah Apel yang Salah Alamat",
+      "path": "Cerita Baru/Snow White/restoran.md",
+      "lastModifiedDate": "2025-06-10T02:02:22.277549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Sebuah Masalah Cermin dan Geometri yang Meragukan",
+      "path": "Cerita Baru/Snow White/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-10T01:06:03.790809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Kisah Apel yang Salah Alamat",
+      "path": "Cerita Baru/Snow White/vitamin_C.md",
+      "lastModifiedDate": "2025-06-10T01:09:41.984425+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 10,
+  "readingTimeMinutes": 50,
+  "totalFileCount": 10,
+  "totalReadingTimeMinutes": 50,
+  "lastUpdated": "2025-06-10T13:09:25.465626+00:00"
+}

@@ -4,6 +4,104 @@
   "files": [],
   "folders": [
     {
+      "name": "Adegan Heri Poter yang Dihapus",
+      "path": "Cerita Baru/Adegan Heri Poter yang Dihapus",
+      "metadataPath": "Cerita Baru/Adegan Heri Poter yang Dihapus/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 45
+    },
+    {
+      "name": "Aturan Pemerintah",
+      "path": "Cerita Baru/Aturan Pemerintah",
+      "metadataPath": "Cerita Baru/Aturan Pemerintah/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 49
+    },
+    {
+      "name": "Bahan Bakar Mobil",
+      "path": "Cerita Baru/Bahan Bakar Mobil",
+      "metadataPath": "Cerita Baru/Bahan Bakar Mobil/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 48
+    },
+    {
+      "name": "Cinderella",
+      "path": "Cerita Baru/Cinderella",
+      "metadataPath": "Cerita Baru/Cinderella/meta.json",
+      "totalFileCount": 96,
+      "totalReadingTimeMinutes": 472
+    },
+    {
+      "name": "Disertasi S3",
+      "path": "Cerita Baru/Disertasi S3",
+      "metadataPath": "Cerita Baru/Disertasi S3/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 46
+    },
+    {
+      "name": "Entri Wikipedia",
+      "path": "Cerita Baru/Entri Wikipedia",
+      "metadataPath": "Cerita Baru/Entri Wikipedia/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 45
+    },
+    {
+      "name": "Filosofi Mendalam",
+      "path": "Cerita Baru/Filosofi Mendalam",
+      "metadataPath": "Cerita Baru/Filosofi Mendalam/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 44
+    },
+    {
+      "name": "Hansel dan Gretel",
+      "path": "Cerita Baru/Hansel dan Gretel",
+      "metadataPath": "Cerita Baru/Hansel dan Gretel/meta.json",
+      "totalFileCount": 9,
+      "totalReadingTimeMinutes": 44
+    },
+    {
+      "name": "Mie Instan Rasa Baru",
+      "path": "Cerita Baru/Mie Instan Rasa Baru",
+      "metadataPath": "Cerita Baru/Mie Instan Rasa Baru/meta.json",
+      "totalFileCount": 9,
+      "totalReadingTimeMinutes": 41
+    },
+    {
+      "name": "Parenting",
+      "path": "Cerita Baru/Parenting",
+      "metadataPath": "Cerita Baru/Parenting/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 43
+    },
+    {
+      "name": "Pembawa Cincin",
+      "path": "Cerita Baru/Pembawa Cincin",
+      "metadataPath": "Cerita Baru/Pembawa Cincin/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 45
+    },
+    {
+      "name": "Pinokio",
+      "path": "Cerita Baru/Pinokio",
+      "metadataPath": "Cerita Baru/Pinokio/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 43
+    },
+    {
+      "name": "Si Kancil",
+      "path": "Cerita Baru/Si Kancil",
+      "metadataPath": "Cerita Baru/Si Kancil/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 47
+    },
+    {
+      "name": "Snow White",
+      "path": "Cerita Baru/Snow White",
+      "metadataPath": "Cerita Baru/Snow White/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 50
+    },
+    {
       "name": "Tema Random",
       "path": "Cerita Baru/Tema Random",
       "metadataPath": "Cerita Baru/Tema Random/meta.json",
@@ -13,7 +111,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 2600,
-  "totalReadingTimeMinutes": 11512,
-  "lastUpdated": "2025-06-09T14:30:46.703094+00:00"
+  "totalFileCount": 2824,
+  "totalReadingTimeMinutes": 12574,
+  "lastUpdated": "2025-06-10T13:09:25.466732+00:00"
 }
