@@ -7,8 +7,15 @@
       "name": "Adegan Heri Poter yang Dihapus",
       "path": "Cerita Baru/Adegan Heri Poter yang Dihapus",
       "metadataPath": "Cerita Baru/Adegan Heri Poter yang Dihapus/meta.json",
-      "totalFileCount": 10,
-      "totalReadingTimeMinutes": 45
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 888
+    },
+    {
+      "name": "Adegan Heri Poter yang Dihapus (lagi)",
+      "path": "Cerita Baru/Adegan Heri Poter yang Dihapus (lagi)",
+      "metadataPath": "Cerita Baru/Adegan Heri Poter yang Dihapus (lagi)/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 901
     },
     {
       "name": "Aturan Pemerintah",
@@ -21,8 +28,8 @@
       "name": "Bahan Bakar Mobil",
       "path": "Cerita Baru/Bahan Bakar Mobil",
       "metadataPath": "Cerita Baru/Bahan Bakar Mobil/meta.json",
-      "totalFileCount": 10,
-      "totalReadingTimeMinutes": 48
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 913
     },
     {
       "name": "Cinderella",
@@ -42,15 +49,15 @@
       "name": "Entri Wikipedia",
       "path": "Cerita Baru/Entri Wikipedia",
       "metadataPath": "Cerita Baru/Entri Wikipedia/meta.json",
-      "totalFileCount": 10,
-      "totalReadingTimeMinutes": 45
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 918
     },
     {
       "name": "Filosofi Mendalam",
       "path": "Cerita Baru/Filosofi Mendalam",
       "metadataPath": "Cerita Baru/Filosofi Mendalam/meta.json",
-      "totalFileCount": 10,
-      "totalReadingTimeMinutes": 44
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 893
     },
     {
       "name": "Hansel dan Gretel",
@@ -63,15 +70,15 @@
       "name": "Mie Instan Rasa Baru",
       "path": "Cerita Baru/Mie Instan Rasa Baru",
       "metadataPath": "Cerita Baru/Mie Instan Rasa Baru/meta.json",
-      "totalFileCount": 9,
-      "totalReadingTimeMinutes": 41
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 874
     },
     {
       "name": "Parenting",
       "path": "Cerita Baru/Parenting",
       "metadataPath": "Cerita Baru/Parenting/meta.json",
-      "totalFileCount": 10,
-      "totalReadingTimeMinutes": 43
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 881
     },
     {
       "name": "Pembawa Cincin",
@@ -111,7 +118,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 3965,
-  "totalReadingTimeMinutes": 17965,
-  "lastUpdated": "2025-06-10T21:20:14.816079+00:00"
+  "totalFileCount": 5306,
+  "totalReadingTimeMinutes": 23967,
+  "lastUpdated": "2025-06-11T22:03:46.712339+00:00"
 }
