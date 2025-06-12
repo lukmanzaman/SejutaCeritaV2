@@ -1,0 +1,971 @@
+{
+  "name": "tematikX018",
+  "path": "Cerita Baru/tematikX018",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kisah Tentang Karet Bundar dan Takdir yang Berputar",
+      "path": "Cerita Baru/tematikX018/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-12T00:50:27+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Aroma yang Terlupakan dari Sebuah Tinta Kuno",
+      "path": "Cerita Baru/tematikX018/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-12T13:58:00+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Ketika Sultan Menginginkan Minuman Pendingin Jiwa",
+      "path": "Cerita Baru/tematikX018/Cendol.md",
+      "lastModifiedDate": "2025-06-12T15:31:58.056624+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Gulungan Papirus yang Mengubah Takdir Sebuah Restoran",
+      "path": "Cerita Baru/tematikX018/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-12T13:43:17+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Kisah Tentang Mur dan Baut di Malam Seribu Satu",
+      "path": "Cerita Baru/tematikX018/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-12T22:14:52.722034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Kisah Tentang Api yang Terlalu Sopan untuk Berkobar",
+      "path": "Cerita Baru/tematikX018/Korek_Api.md",
+      "lastModifiedDate": "2025-06-12T22:31:41.982849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Dongeng Sendok Teh dan Gulungan Papirus Terakhir",
+      "path": "Cerita Baru/tematikX018/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-12T22:22:56.668043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Ketika Seekor Serangga Mengubah Takdir Sastra Dunia",
+      "path": "Cerita Baru/tematikX018/Nyamuk.md",
+      "lastModifiedDate": "2025-06-12T21:50:36.849854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Sandal Kiri Sultan dan Problem Filologi Modern",
+      "path": "Cerita Baru/tematikX018/Pelelangan.md",
+      "lastModifiedDate": "2025-06-12T13:44:49+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Ketika Sebuah Kisah Menjadi Kenyal",
+      "path": "Cerita Baru/tematikX018/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-12T16:25:31.568749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Taruhan Terakhir Wazir Agung dan Sebatang Kayu Ajaib",
+      "path": "Cerita Baru/tematikX018/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-12T16:19:17.702586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Hikayat Tentang Dahaga yang Terlalu Rumit",
+      "path": "Cerita Baru/tematikX018/air_putih.md",
+      "lastModifiedDate": "2025-06-12T16:00:54.841417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Ketika Sultan Terpeleset di Atas Reputasi",
+      "path": "Cerita Baru/tematikX018/alun-alun.md",
+      "lastModifiedDate": "2025-06-12T21:40:10.578410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Ketika Sultan Menagih Tenggat Waktu",
+      "path": "Cerita Baru/tematikX018/anak_magang.md",
+      "lastModifiedDate": "2025-06-12T22:25:49.390629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Seekor Jin Yang Berjiwa Birokrat",
+      "path": "Cerita Baru/tematikX018/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-12T16:28:38.043573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Ketika Sabar Menjadi Komoditas Utama",
+      "path": "Cerita Baru/tematikX018/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-12T15:59:18.051685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Ketika Parfum Lebih Berguna dari Pedang",
+      "path": "Cerita Baru/tematikX018/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-12T00:48:49+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Sebuah Legenda yang Agak Asam",
+      "path": "Cerita Baru/tematikX018/asinanacar.md",
+      "lastModifiedDate": "2025-06-12T22:58:48.316487+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Kisah yang Seharusnya Tidak Pernah Dicatat",
+      "path": "Cerita Baru/tematikX018/aspirin.md",
+      "lastModifiedDate": "2025-06-12T13:51:20+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Ketika Sultan Bosan dengan Jin dan Karpet Terbang",
+      "path": "Cerita Baru/tematikX018/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-12T16:24:02.296316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Gulungan Papirus Penyangga Meja",
+      "path": "Cerita Baru/tematikX018/bajak_laut.md",
+      "lastModifiedDate": "2025-06-12T16:14:47.472980+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Kisah Tentang Benda yang Sebaiknya Tidak Diletupkan",
+      "path": "Cerita Baru/tematikX018/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-12T21:56:37.002742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Sebuah Argumen Mengenai Puding dan Dasar Sumur",
+      "path": "Cerita Baru/tematikX018/baju_selam.md",
+      "lastModifiedDate": "2025-06-12T22:52:50.865042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Kisah Tentang Roti yang Mencapai Langit",
+      "path": "Cerita Baru/tematikX018/baking_soda.md",
+      "lastModifiedDate": "2025-06-12T22:37:48.916279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Tentang Jin yang Terlalu Pragmatis",
+      "path": "Cerita Baru/tematikX018/beton.md",
+      "lastModifiedDate": "2025-06-12T15:57:48.354131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Kisah Tentang Satu Daun Kuning dan Seribu Masalah Kerajaan",
+      "path": "Cerita Baru/tematikX018/bonsai.md",
+      "lastModifiedDate": "2025-06-12T15:07:44.365292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Sebuah Dongeng Tentang Wafel dan Kesultanan",
+      "path": "Cerita Baru/tematikX018/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-12T13:48:08+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Gulungan Papirus yang Seharusnya Tetap Tergulung",
+      "path": "Cerita Baru/tematikX018/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-12T16:10:06.756263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Bau Tak Sedap di Istana Sejuta Bantal",
+      "path": "Cerita Baru/tematikX018/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-12T15:04:52.921583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Kisah Tentang Baklava dan Kesabaran Seekor Burung",
+      "path": "Cerita Baru/tematikX018/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-12T13:53:00+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Dekrit Tentang Ketenangan yang Berlebihan",
+      "path": "Cerita Baru/tematikX018/capybara.md",
+      "lastModifiedDate": "2025-06-12T21:58:12.547336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Ketika Puding Melawan Takdir",
+      "path": "Cerita Baru/tematikX018/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-12T16:16:18.149632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Kisah Tentang Ikan yang Salah Ambil Jalan",
+      "path": "Cerita Baru/tematikX018/caviar.md",
+      "lastModifiedDate": "2025-06-12T16:20:52.002158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Kisah Teh Mint dan Kostum Kapas di Kesultanan Qalbu-Qalbu",
+      "path": "Cerita Baru/tematikX018/cosplay.md",
+      "lastModifiedDate": "2025-06-12T22:19:56.223692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Ketika Tinta Lebih Penting dari Pedang",
+      "path": "Cerita Baru/tematikX018/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-12T22:21:28.331974+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Sebuah Riwayat Tentang Probabilitas dan Celana Kedodoran",
+      "path": "Cerita Baru/tematikX018/dadu.md",
+      "lastModifiedDate": "2025-06-12T15:18:47.133827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Kisah yang Seharusnya Tetap Beku",
+      "path": "Cerita Baru/tematikX018/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-12T22:42:16.784640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Ketika Sultan Menginginkan Cerita Sekali Pakai",
+      "path": "Cerita Baru/tematikX018/daur_ulang.md",
+      "lastModifiedDate": "2025-06-12T22:36:18.490402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Ketika Jin Bertanya 'Untuk Apa Semua Ini?'",
+      "path": "Cerita Baru/tematikX018/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-12T22:55:47.924753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Aroma yang Mengguncang Seribu Satu Tahta",
+      "path": "Cerita Baru/tematikX018/durian.md",
+      "lastModifiedDate": "2025-06-12T21:46:04.094363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sebuah Titah Tentang Kebab dan Kekuatan Imajinasi",
+      "path": "Cerita Baru/tematikX018/efek_placebo.md",
+      "lastModifiedDate": "2025-06-12T13:56:20+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Ketika Gurun Pasir Menginginkan Sendok",
+      "path": "Cerita Baru/tematikX018/es_krim.md",
+      "lastModifiedDate": "2025-06-12T22:11:53.983207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Ketika Gulai Bertemu Algoritma",
+      "path": "Cerita Baru/tematikX018/food_court.md",
+      "lastModifiedDate": "2025-06-12T16:17:48.096368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Ketika Sultan Menginginkan Burung yang Telah Menjadi Batu",
+      "path": "Cerita Baru/tematikX018/fosil.md",
+      "lastModifiedDate": "2025-06-12T16:13:14.518762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Sang Sultan dan Obsesinya Terhadap Sesuatu yang Bulat Sempurna",
+      "path": "Cerita Baru/tematikX018/ganggang.md",
+      "lastModifiedDate": "2025-06-12T22:13:23.094846+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Kisah Sajadah yang Lupa Arah Pulang",
+      "path": "Cerita Baru/tematikX018/geografi.md",
+      "lastModifiedDate": "2025-06-12T23:03:26.858292+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sebuah Skandal Rasa Jintan",
+      "path": "Cerita Baru/tematikX018/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-12T22:34:46.217176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Manuskrip Paling Manis di Sejarah Peradaban",
+      "path": "Cerita Baru/tematikX018/gula_pasir.md",
+      "lastModifiedDate": "2025-06-12T23:00:20.931316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Kisah Tentang Labu dan Kegelisahan Seorang Sultan",
+      "path": "Cerita Baru/tematikX018/halloween.md",
+      "lastModifiedDate": "2025-06-12T16:11:37.028562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Kisah Tentang Sabun dan Sedikit Keajaiban",
+      "path": "Cerita Baru/tematikX018/higienitas.md",
+      "lastModifiedDate": "2025-06-12T15:09:13.965791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Ketika Takdir Ditentukan oleh Telapak Tangan",
+      "path": "Cerita Baru/tematikX018/hompimpa.md",
+      "lastModifiedDate": "2025-06-12T00:53:28+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Kisah Tentang Permadani yang Terlalu Patuh Pada Aturan",
+      "path": "Cerita Baru/tematikX018/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-12T15:28:08.123798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo.md",
+      "title": "Kisah Teko Retak dan Istana yang Asin",
+      "path": "Cerita Baru/tematikX018/igloo.md",
+      "lastModifiedDate": "2025-06-12T15:43:34.667598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Aroma yang Menyelamatkan Sebuah Kerajaan",
+      "path": "Cerita Baru/tematikX018/ikan_asin.md",
+      "lastModifiedDate": "2025-06-12T15:17:10.886258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Kisah yang Terlalu Ambisius untuk Pasir Gurun",
+      "path": "Cerita Baru/tematikX018/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-12T21:44:35.715827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Sebuah Utas Takdir dan Resep Sup Kacang",
+      "path": "Cerita Baru/tematikX018/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-12T14:57:07.002438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Kisah Tentang Sultan yang Terobsesi Dengan Kelembapan",
+      "path": "Cerita Baru/tematikX018/irigasi.md",
+      "lastModifiedDate": "2025-06-12T23:04:54.594332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Kisah Tentang Ping yang Terlalu Tinggi",
+      "path": "Cerita Baru/tematikX018/jaringan_server.md",
+      "lastModifiedDate": "2025-06-12T22:39:18.473193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Kisah Tentang Nafsu Makan Seorang Raja yang Hampir Merusak Segalanya",
+      "path": "Cerita Baru/tematikX018/junk_food.md",
+      "lastModifiedDate": "2025-06-12T16:03:59.646704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Kisah Tentang Kumis Sultan dan Bukti yang Tak Terbantahkan",
+      "path": "Cerita Baru/tematikX018/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-12T21:52:09.700357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Ketika Sendok Menolak Menjadi Sendok",
+      "path": "Cerita Baru/tematikX018/kamus.md",
+      "lastModifiedDate": "2025-06-12T13:54:44+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Sang Sultan Alergi pada Waktu",
+      "path": "Cerita Baru/tematikX018/karat_logam.md",
+      "lastModifiedDate": "2025-06-12T16:02:27.060500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Teori Konspirasi Karet yang Terlupakan",
+      "path": "Cerita Baru/tematikX018/karet_gelang.md",
+      "lastModifiedDate": "2025-06-12T15:52:30.083602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Kisah Sang Sultan yang Menggesek Lampu Aladin",
+      "path": "Cerita Baru/tematikX018/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-12T16:27:03.889026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Kisah Malam yang Membuat Seorang Sultan Tertidur Pulas",
+      "path": "Cerita Baru/tematikX018/kebosanan.md",
+      "lastModifiedDate": "2025-06-12T13:49:47+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Riwayat Mesin Es Serut dan Kisah yang Hilang",
+      "path": "Cerita Baru/tematikX018/kedinginan.md",
+      "lastModifiedDate": "2025-06-12T15:12:19.845940+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Ketika Satu Cerita Membuat Seluruh Kerajaan Seret",
+      "path": "Cerita Baru/tematikX018/kehausan.md",
+      "lastModifiedDate": "2025-06-12T15:55:39.272179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Hikayat Gulungan Sonata yang Tak Pernah Tertulis",
+      "path": "Cerita Baru/tematikX018/kelelawar.md",
+      "lastModifiedDate": "2025-06-12T15:25:02.585594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Hikayat Bantal Terakhir dan Langit yang Terlalu Rendah",
+      "path": "Cerita Baru/tematikX018/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-12T15:37:19.754742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Sebuah Masalah Tulang dan Diplomasi Antar Kerajaan",
+      "path": "Cerita Baru/tematikX018/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-12T15:48:02.265164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Kisah Tentang Resep yang Seharusnya Tetap Terkubur",
+      "path": "Cerita Baru/tematikX018/kepiting.md",
+      "lastModifiedDate": "2025-06-12T22:48:31.300844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Ketika Sultan Merindukan Sebuah Jeda",
+      "path": "Cerita Baru/tematikX018/kesepian.md",
+      "lastModifiedDate": "2025-06-12T21:43:06.244865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Kisah Tentang Turban dan Kesabaran yang Tipis",
+      "path": "Cerita Baru/tematikX018/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-12T15:15:28.510125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Ketika Sultan Lupa Mematikan Kompor",
+      "path": "Cerita Baru/tematikX018/klub_debat.md",
+      "lastModifiedDate": "2025-06-12T00:59:35+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Gulungan Papirus yang Seharusnya Tetap Tergulung",
+      "path": "Cerita Baru/tematikX018/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-12T15:10:48.564545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Kisah Tentang Sultan yang Terlalu Banyak Waktu Luang",
+      "path": "Cerita Baru/tematikX018/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-12T22:18:27.789895+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Ketika Sultan Kehilangan Nafsu Makan",
+      "path": "Cerita Baru/tematikX018/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-12T15:42:06.572801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Sebuah Ode untuk Kue Lapis dan Keamanan Nasional",
+      "path": "Cerita Baru/tematikX018/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-12T22:10:26.507276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Ketika Sang Sultan Meminta Terang, Bukan Berisik",
+      "path": "Cerita Baru/tematikX018/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-12T21:49:08.710510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Sebuah Legenda yang Tidak Memakan Tempat",
+      "path": "Cerita Baru/tematikX018/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-12T23:01:54.466570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Kisah yang Tersimpan dalam Getaran Sayap",
+      "path": "Cerita Baru/tematikX018/lebah.md",
+      "lastModifiedDate": "2025-06-12T15:46:28.892506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Kisah Tentang Kumis Sultan dan Kibbeh Seorang Pedagang",
+      "path": "Cerita Baru/tematikX018/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-12T22:57:21.773643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Ketika Gurun Pasir Menginginkan Gema Lautan",
+      "path": "Cerita Baru/tematikX018/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-12T15:00:11.684537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Ketika Syahrazad Menjadi Editor Fesyen",
+      "path": "Cerita Baru/tematikX018/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-12T15:03:21.979921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Dongeng yang Tak Pernah Cair",
+      "path": "Cerita Baru/tematikX018/makanan_beku.md",
+      "lastModifiedDate": "2025-06-12T15:06:16.610406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sultan yang Bosan dan Kisah Piringan Ajaib",
+      "path": "Cerita Baru/tematikX018/makanan_impor.md",
+      "lastModifiedDate": "2025-06-12T22:07:28.338767+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Kisah Secangkir Teh yang Menyelamatkan Sebuah Kerajaan",
+      "path": "Cerita Baru/tematikX018/marketing.md",
+      "lastModifiedDate": "2025-06-12T22:47:03.710340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Ketika Nubuat Kuno Ternyata Lebih Aneh Dari Perkiraan",
+      "path": "Cerita Baru/tematikX018/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-12T22:30:12.745250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Ketika Bantal Lebih Kuat dari Dongeng",
+      "path": "Cerita Baru/tematikX018/mengantuk.md",
+      "lastModifiedDate": "2025-06-12T15:38:49.300947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Tentang Mur Baut Terakhir dan Kesabaran Seorang Sultan",
+      "path": "Cerita Baru/tematikX018/mental_baja.md",
+      "lastModifiedDate": "2025-06-12T15:21:59.395847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebuah Kisah Tentang Pertikaian Zat Padat Kuning Keemasan",
+      "path": "Cerita Baru/tematikX018/mentega.md",
+      "lastModifiedDate": "2025-06-12T15:33:32.039698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Kisah Ketel Sultan dan Angin Ribut Buatan",
+      "path": "Cerita Baru/tematikX018/mesin_jet.md",
+      "lastModifiedDate": "2025-06-12T13:46:25+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Dongeng yang Sebaiknya Tetap Hilang",
+      "path": "Cerita Baru/tematikX018/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-12T01:02:42+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Ketika Sultan Kehilangan Rasa",
+      "path": "Cerita Baru/tematikX018/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-12T00:55:06+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Kisah Tentang Keluhan yang Tergulung Rapi",
+      "path": "Cerita Baru/tematikX018/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-12T15:01:48.093951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Ketika Gulungan Papirus Terasa Agak Hangat",
+      "path": "Cerita Baru/tematikX018/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-12T15:13:49.717590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Kisah Pendingin Minuman Sultan yang Terlalu Bersemangat",
+      "path": "Cerita Baru/tematikX018/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-12T21:53:46.876380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Kisah Tentang Karpet yang Tak Pernah Benar-Benar Terbang",
+      "path": "Cerita Baru/tematikX018/pabrik.md",
+      "lastModifiedDate": "2025-06-12T16:07:06.158662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ketika Langit Memutuskan Beriklan",
+      "path": "Cerita Baru/tematikX018/papan_reklame.md",
+      "lastModifiedDate": "2025-06-12T00:51:55+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sebuah Legenda yang Hampir Gagal Tayang",
+      "path": "Cerita Baru/tematikX018/paracetamol.md",
+      "lastModifiedDate": "2025-06-12T21:55:10.951276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Kisah Tentang Kurma yang Terlalu Bulat",
+      "path": "Cerita Baru/tematikX018/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-12T22:02:54.601374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Laporan Cuaca Untuk Karpet Terbang",
+      "path": "Cerita Baru/tematikX018/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-12T15:51:06.292986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Ketika Tusuk Sate Mengguncang Dunia Arkeologi",
+      "path": "Cerita Baru/tematikX018/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-12T22:40:47.521832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sebuah Catatan Kaki yang Terlalu Penting",
+      "path": "Cerita Baru/tematikX018/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-12T22:28:46.887111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Ketika Kebab Menentukan Nasib Kesultanan",
+      "path": "Cerita Baru/tematikX018/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-12T22:05:56.539285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Mesin Cetak Tua dan Keluhan Pipa Air Istana",
+      "path": "Cerita Baru/tematikX018/percetakan.md",
+      "lastModifiedDate": "2025-06-12T15:26:40.772096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Ketika Sultan Memesan Teh di Sabuk Asteroid",
+      "path": "Cerita Baru/tematikX018/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-12T22:33:13.947839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Kisah Tentang Gulungan yang Sebaiknya Tetap Hilang",
+      "path": "Cerita Baru/tematikX018/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-12T22:01:23.298483+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Satu Malam yang Terlupakan dan Dua Menteri yang Terlalu Bersemangat",
+      "path": "Cerita Baru/tematikX018/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-12T16:08:38.286860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Ketika Sultan Menginginkan Teman yang Sedikit Berbeda",
+      "path": "Cerita Baru/tematikX018/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-12T22:04:30.645336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Monumen untuk Hal-hal yang Belum Selesai",
+      "path": "Cerita Baru/tematikX018/piramid.md",
+      "lastModifiedDate": "2025-06-12T22:49:55.401506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Ketika Teh Mint Lebih Penting Dari Tiga Permintaan",
+      "path": "Cerita Baru/tematikX018/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-12T15:20:25.592896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Hidangan yang Seharusnya Tidak Pernah Ada",
+      "path": "Cerita Baru/tematikX018/restoran.md",
+      "lastModifiedDate": "2025-06-12T00:58:08+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Dekrit Tentang Perut yang Berguncang",
+      "path": "Cerita Baru/tematikX018/roller_coaster.md",
+      "lastModifiedDate": "2025-06-12T22:27:18.887543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Kisah Tentang Aroma Pasir dan Sedikit Kesalahpahaman Hidrolik",
+      "path": "Cerita Baru/tematikX018/saluran_got.md",
+      "lastModifiedDate": "2025-06-12T21:47:30.182238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Ketika Satu Resep Mengguncang Seribu Malam",
+      "path": "Cerita Baru/tematikX018/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-12T15:29:41.710345+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Riwayat Cermin Pembawa Petaka Estetika",
+      "path": "Cerita Baru/tematikX018/selfie.md",
+      "lastModifiedDate": "2025-06-12T22:08:57.358303+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Kisah Tentang Sultan, Nyamuk, dan Kaleng Bertekanan",
+      "path": "Cerita Baru/tematikX018/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-12T15:54:06.021440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Seekor Kuda Besi dan Masalah Anggaran Kerajaan",
+      "path": "Cerita Baru/tematikX018/skuter.md",
+      "lastModifiedDate": "2025-06-12T22:51:25.154883+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Kisah Tentang Rempah yang Menentukan Nasib",
+      "path": "Cerita Baru/tematikX018/sop_ayam.md",
+      "lastModifiedDate": "2025-06-12T15:35:42.435715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Kisah Tentang Ekor yang Menenangkan Amarah Seorang Raja",
+      "path": "Cerita Baru/tematikX018/sop_buntut.md",
+      "lastModifiedDate": "2025-06-12T15:45:00.285452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Kisah Tentang Argo yang Tak Pernah Berhenti Berputar",
+      "path": "Cerita Baru/tematikX018/taksi.md",
+      "lastModifiedDate": "2025-06-12T15:23:31.537150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Gulungan Perkamen yang Aromanya Seperti Gagal Paham",
+      "path": "Cerita Baru/tematikX018/taman_bermain.md",
+      "lastModifiedDate": "2025-06-12T22:24:21.190322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Kisah Tentang Pungtuasi yang Hampir Meruntuhkan Kerajaan",
+      "path": "Cerita Baru/tematikX018/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-12T00:56:34+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Kisah Sendal Kiri dan Lampu yang Terlalu Terang",
+      "path": "Cerita Baru/tematikX018/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-12T22:45:35.007083+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "termos.md",
+      "title": "Konon Katanya, Inilah Dongeng yang Membuat Seorang Sultan Pensiun Jadi Tiran",
+      "path": "Cerita Baru/tematikX018/termos.md",
+      "lastModifiedDate": "2025-06-12T21:41:35.948564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Ketika Sultan Kehilangan Satu Episode",
+      "path": "Cerita Baru/tematikX018/terowongan.md",
+      "lastModifiedDate": "2025-06-12T22:43:49.841000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Sebuah Kisah yang Sebaiknya Tetap Hilang",
+      "path": "Cerita Baru/tematikX018/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-12T16:22:25.924016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Ketika Sultan Membutuhkan Pelindung Kepala",
+      "path": "Cerita Baru/tematikX018/topi_timah.md",
+      "lastModifiedDate": "2025-06-12T15:49:35.626385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Mesin Ajaib yang Membuat Sapi Cemberut",
+      "path": "Cerita Baru/tematikX018/traktor.md",
+      "lastModifiedDate": "2025-06-12T13:59:35+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Sebuah Perburuan Papirus Paling Irit Sedunia",
+      "path": "Cerita Baru/tematikX018/travel_murah.md",
+      "lastModifiedDate": "2025-06-12T15:40:26.878048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Ketika Sultan Kehilangan Tombol Snooze",
+      "path": "Cerita Baru/tematikX018/vampir.md",
+      "lastModifiedDate": "2025-06-12T16:05:36.233122+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Ketika Sultan Mengalami Sariawan Jiwa",
+      "path": "Cerita Baru/tematikX018/vitamin_C.md",
+      "lastModifiedDate": "2025-06-12T01:01:14+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Ketika Diskon Lebih Menggoda Daripada Takdir",
+      "path": "Cerita Baru/tematikX018/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-12T22:16:24.299945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Ketika Sang Ratu Gorengan Bertemu Kolektor Naskah Kuno",
+      "path": "Cerita Baru/tematikX018/warung_pojok.md",
+      "lastModifiedDate": "2025-06-12T21:59:44.007302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Sebuah Dongeng yang Sebaiknya Tetap Terkubur",
+      "path": "Cerita Baru/tematikX018/zat_besi.md",
+      "lastModifiedDate": "2025-06-12T14:58:43.395369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Kisah Tentang Sultan yang Terlalu Menghayati Cerita",
+      "path": "Cerita Baru/tematikX018/zombie.md",
+      "lastModifiedDate": "2025-06-12T22:54:14.639820+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 137,
+  "readingTimeMinutes": 655,
+  "totalFileCount": 137,
+  "totalReadingTimeMinutes": 655,
+  "lastUpdated": "2025-06-12T23:08:03.463533+00:00"
+}

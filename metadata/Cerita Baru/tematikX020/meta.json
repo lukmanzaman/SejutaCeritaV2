@@ -1,0 +1,467 @@
+{
+  "name": "tematikX020",
+  "path": "Cerita Baru/tematikX020",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Obsesi Bundar di Tepi Hutan",
+      "path": "Cerita Baru/tematikX020/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-12T05:47:27+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Ambisi Kulinari di Tepi Hutan Antah-Berantah",
+      "path": "Cerita Baru/tematikX020/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-12T21:54:04.702111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Perkara Santan dan Ambisi di Lembah Nyam-Nyam",
+      "path": "Cerita Baru/tematikX020/Cendol.md",
+      "lastModifiedDate": "2025-06-12T22:30:25.155542+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Obsesi di Ujung Lembah Dengkur",
+      "path": "Cerita Baru/tematikX020/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-12T21:41:35.159833+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Kisah Tiga Kontraktor dan Seorang Kolektor Penuh Gairah",
+      "path": "Cerita Baru/tematikX020/Pelelangan.md",
+      "lastModifiedDate": "2025-06-12T21:43:05.982843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Perkara Izin Mendirikan Bangunan di Sudut Lapangan Kota",
+      "path": "Cerita Baru/tematikX020/alun-alun.md",
+      "lastModifiedDate": "2025-06-12T22:28:58.289401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Kisah Ketika Kesabaran Diuji oleh Garis Lurus",
+      "path": "Cerita Baru/tematikX020/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-12T22:57:35.002983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Proyek Pembangunan di Tengah Wabah Napas Berat",
+      "path": "Cerita Baru/tematikX020/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-12T05:45:55+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Saga Sakit Kepala dan Tiga Kesalahpahaman Arsitektural",
+      "path": "Cerita Baru/tematikX020/aspirin.md",
+      "lastModifiedDate": "2025-06-12T21:48:06.259031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Sebuah Monumen Kelabu di Tepi Hutan",
+      "path": "Cerita Baru/tematikX020/beton.md",
+      "lastModifiedDate": "2025-06-12T22:55:58.090997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Sebuah Drama Ranting dan Akar",
+      "path": "Cerita Baru/tematikX020/bonsai.md",
+      "lastModifiedDate": "2025-06-12T22:07:01.205311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Ketika Fondasi Impian Diuji Hembusan Regulasi",
+      "path": "Cerita Baru/tematikX020/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-12T21:45:10.292690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Kisah Tiga Arsitek dan Seorang Ahli Aromaterapi",
+      "path": "Cerita Baru/tematikX020/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-12T22:03:57.581776+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Proyek Ambisius di Padang Ilalang",
+      "path": "Cerita Baru/tematikX020/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-12T21:49:40.144112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Kisah Tiga Guliran dan Satu Hembusan Penuh Perhitungan",
+      "path": "Cerita Baru/tematikX020/dadu.md",
+      "lastModifiedDate": "2025-06-12T22:17:49.334760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Tentang Angin yang Terlalu Percaya Diri",
+      "path": "Cerita Baru/tematikX020/efek_placebo.md",
+      "lastModifiedDate": "2025-06-12T21:52:36.066510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Ketika Standar Kebersihan Menjadi Masalah Struktural",
+      "path": "Cerita Baru/tematikX020/higienitas.md",
+      "lastModifiedDate": "2025-06-12T22:08:33.351973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Kisah Tiga Keberuntungan dan Satu Takdir yang Ganjil",
+      "path": "Cerita Baru/tematikX020/hompimpa.md",
+      "lastModifiedDate": "2025-06-12T05:50:37+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Disertasi Tentang Kegagalan Struktural",
+      "path": "Cerita Baru/tematikX020/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-12T22:25:56.350494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Kisah Tiga Babi dan Satu Kesalahan Termodinamika",
+      "path": "Cerita Baru/tematikX020/igloo.md",
+      "lastModifiedDate": "2025-06-12T22:42:09.089019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Polemik Asin di Tepi Hutan",
+      "path": "Cerita Baru/tematikX020/ikan_asin.md",
+      "lastModifiedDate": "2025-06-12T22:16:16.133444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Satu Hembusan Napas Demi Kemurnian Garis Keturunan",
+      "path": "Cerita Baru/tematikX020/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-12T21:57:11.852353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Kisah Tentang Niat Baik dan Kolesterol Tinggi",
+      "path": "Cerita Baru/tematikX020/junk_food.md",
+      "lastModifiedDate": "2025-06-12T23:01:07.392204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Sebuah Polemik Leksikografis di Lembah Dengkur",
+      "path": "Cerita Baru/tematikX020/kamus.md",
+      "lastModifiedDate": "2025-06-12T21:51:08.231659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Opera Sabun Berbahan Dasar Oksidasi Besi",
+      "path": "Cerita Baru/tematikX020/karat_logam.md",
+      "lastModifiedDate": "2025-06-12T22:59:38.738010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Diskusi Tentang Krisis Kreativitas di Hutan",
+      "path": "Cerita Baru/tematikX020/kebosanan.md",
+      "lastModifiedDate": "2025-06-12T21:46:36.321879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Kisah Tiga Termos dan Satu Penderita Hipotermia",
+      "path": "Cerita Baru/tematikX020/kedinginan.md",
+      "lastModifiedDate": "2025-06-12T22:11:34.251306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Kisah Tentang Krisis Likuiditas di Lembah Bambu",
+      "path": "Cerita Baru/tematikX020/kehausan.md",
+      "lastModifiedDate": "2025-06-12T22:53:02.248200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Ketika Tiga Saudara Kandung Berhadapan dengan Regulasi Tata Ruang",
+      "path": "Cerita Baru/tematikX020/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-12T22:36:16.022433+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Ambisi Kulinari di Ujung Hutan Belantara",
+      "path": "Cerita Baru/tematikX020/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-12T22:46:32.396715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Sebuah Studi Kasus Arsitektur Emosional",
+      "path": "Cerita Baru/tematikX020/kesepian.md",
+      "lastModifiedDate": "2025-06-12T22:54:27.795314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Masalah Duplikasi di Distrik Rumpun Bambu",
+      "path": "Cerita Baru/tematikX020/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-12T22:14:34.411435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Seni Argumentasi dan Konsekuensi Struktural",
+      "path": "Cerita Baru/tematikX020/klub_debat.md",
+      "lastModifiedDate": "2025-06-12T05:56:45+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Perihal Tiga Visi Arsitektur yang Sulit Dipahami",
+      "path": "Cerita Baru/tematikX020/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-12T22:10:05.518037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Sebuah Kisah Tentang Fondasi dan Cita Rasa",
+      "path": "Cerita Baru/tematikX020/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-12T22:40:38.564210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Sebuah Kisah Tentang Tiga Visi Arsitektur dan Seorang Kritikus Kuliner Berbulu",
+      "path": "Cerita Baru/tematikX020/lebah.md",
+      "lastModifiedDate": "2025-06-12T22:45:06.104759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Kisah Tiga Visi Arsitektural dan Satu Pengering Rambut",
+      "path": "Cerita Baru/tematikX020/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-12T22:02:28.221841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Revolusi Makanan Dingin di Lembah Renyah",
+      "path": "Cerita Baru/tematikX020/makanan_beku.md",
+      "lastModifiedDate": "2025-06-12T22:05:33.564209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Sebuah Polemik Arsitektural di Lembah Penuh Kuapan",
+      "path": "Cerita Baru/tematikX020/mengantuk.md",
+      "lastModifiedDate": "2025-06-12T22:37:45.733866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Ketika Afirmasi Positif Lebih Kuat dari Tiupan",
+      "path": "Cerita Baru/tematikX020/mental_baja.md",
+      "lastModifiedDate": "2025-06-12T22:20:48.719291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mentega.md",
+      "title": "Kisah Tentang Krisis Roti Panggang Pagi Hari",
+      "path": "Cerita Baru/tematikX020/mentega.md",
+      "lastModifiedDate": "2025-06-12T22:31:56.035362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Kisah Kemiringan Tiga Derajat yang Mengguncang Lembah",
+      "path": "Cerita Baru/tematikX020/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-12T05:59:56+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Kisah Tiga Koki dan Seorang Kritikus Kelaparan",
+      "path": "Cerita Baru/tematikX020/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-12T05:52:08+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Kisah Tiga Debu dan Satu Ambisi Arkeologis",
+      "path": "Cerita Baru/tematikX020/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-12T22:00:55.190030+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Kisah Pelik Sengketa Lahan di Lembah Antah Berantah",
+      "path": "Cerita Baru/tematikX020/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-12T22:13:04.423854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Kisah Tiga Klausul Garansi yang Dilanggar",
+      "path": "Cerita Baru/tematikX020/pabrik.md",
+      "lastModifiedDate": "2025-06-12T23:04:07.149230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ambisi di Persimpangan Jalan Hutan",
+      "path": "Cerita Baru/tematikX020/papan_reklame.md",
+      "lastModifiedDate": "2025-06-12T05:48:58+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Rating Mengalahkan Logika Bangunan",
+      "path": "Cerita Baru/tematikX020/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-12T22:49:29.400550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Kisah Tentang Pentingnya Kontrak yang Jelas",
+      "path": "Cerita Baru/tematikX020/percetakan.md",
+      "lastModifiedDate": "2025-06-12T22:24:24.969226+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Prosedur Operasional Standar Untuk Hembusan Destruktif",
+      "path": "Cerita Baru/tematikX020/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-12T23:05:34.833239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Ketika Notulen Rapat Lebih Penting Dari Dinding Rumah",
+      "path": "Cerita Baru/tematikX020/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-12T22:19:16.319312+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Seni Hembusan dan Aroma Asap di Lembah Dengkur",
+      "path": "Cerita Baru/tematikX020/restoran.md",
+      "lastModifiedDate": "2025-06-12T05:55:11+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Kisah Tentang Ambisi Gastronomi dan Konsekuensi Termodinamikanya",
+      "path": "Cerita Baru/tematikX020/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-12T22:27:26.132353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Kisah yang Sebenarnya Bukan Tentang Material Bangunan",
+      "path": "Cerita Baru/tematikX020/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-12T22:51:35.980495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Resep Rahasia di Ujung Hembusan Napas",
+      "path": "Cerita Baru/tematikX020/sop_ayam.md",
+      "lastModifiedDate": "2025-06-12T22:34:49.133343+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Obsesi Kuliner di Lembah Dengkur",
+      "path": "Cerita Baru/tematikX020/sop_buntut.md",
+      "lastModifiedDate": "2025-06-12T22:43:39.059901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Kisah Tiga Titik Penjemputan dan Satu Argo yang Berjalan",
+      "path": "Cerita Baru/tematikX020/taksi.md",
+      "lastModifiedDate": "2025-06-12T22:22:17.532887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Anomali di Lembah Bawang",
+      "path": "Cerita Baru/tematikX020/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-12T05:53:41+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Sebuah Polemik Termodinamika di Tepi Hutan",
+      "path": "Cerita Baru/tematikX020/termos.md",
+      "lastModifiedDate": "2025-06-12T22:33:24.527116+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Topi yang Lebih Kuat dari Tembok Bata",
+      "path": "Cerita Baru/tematikX020/topi_timah.md",
+      "lastModifiedDate": "2025-06-12T22:48:01.393725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sengketa Warisan di Lembah Dengkur",
+      "path": "Cerita Baru/tematikX020/traktor.md",
+      "lastModifiedDate": "2025-06-12T21:55:37.912148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Tiga Bersaudara dan Seni Akomodasi Minimalis",
+      "path": "Cerita Baru/tematikX020/travel_murah.md",
+      "lastModifiedDate": "2025-06-12T22:39:14.274258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Insiden Peraturan Tata Tertib di Jalan Dongeng Raya",
+      "path": "Cerita Baru/tematikX020/vampir.md",
+      "lastModifiedDate": "2025-06-12T23:02:36.462566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Revolusi Oranye di Lembah Rerumputan",
+      "path": "Cerita Baru/tematikX020/vitamin_C.md",
+      "lastModifiedDate": "2025-06-12T05:58:20+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Niat Baik yang Sedikit Terlalu Bersemangat",
+      "path": "Cerita Baru/tematikX020/zat_besi.md",
+      "lastModifiedDate": "2025-06-12T21:58:46.252301+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 65,
+  "readingTimeMinutes": 304,
+  "totalFileCount": 65,
+  "totalReadingTimeMinutes": 304,
+  "lastUpdated": "2025-06-12T23:08:03.620905+00:00"
+}

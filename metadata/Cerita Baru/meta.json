@@ -114,11 +114,60 @@
       "metadataPath": "Cerita Baru/Tema Random/meta.json",
       "totalFileCount": 2600,
       "totalReadingTimeMinutes": 11512
+    },
+    {
+      "name": "tematikX015",
+      "path": "Cerita Baru/tematikX015",
+      "metadataPath": "Cerita Baru/tematikX015/meta.json",
+      "totalFileCount": 141,
+      "totalReadingTimeMinutes": 624
+    },
+    {
+      "name": "tematikX016",
+      "path": "Cerita Baru/tematikX016",
+      "metadataPath": "Cerita Baru/tematikX016/meta.json",
+      "totalFileCount": 140,
+      "totalReadingTimeMinutes": 622
+    },
+    {
+      "name": "tematikX017",
+      "path": "Cerita Baru/tematikX017",
+      "metadataPath": "Cerita Baru/tematikX017/meta.json",
+      "totalFileCount": 141,
+      "totalReadingTimeMinutes": 631
+    },
+    {
+      "name": "tematikX018",
+      "path": "Cerita Baru/tematikX018",
+      "metadataPath": "Cerita Baru/tematikX018/meta.json",
+      "totalFileCount": 137,
+      "totalReadingTimeMinutes": 655
+    },
+    {
+      "name": "tematikX019",
+      "path": "Cerita Baru/tematikX019",
+      "metadataPath": "Cerita Baru/tematikX019/meta.json",
+      "totalFileCount": 79,
+      "totalReadingTimeMinutes": 350
+    },
+    {
+      "name": "tematikX020",
+      "path": "Cerita Baru/tematikX020",
+      "metadataPath": "Cerita Baru/tematikX020/meta.json",
+      "totalFileCount": 65,
+      "totalReadingTimeMinutes": 304
+    },
+    {
+      "name": "tematikX021",
+      "path": "Cerita Baru/tematikX021",
+      "metadataPath": "Cerita Baru/tematikX021/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 44
     }
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 5306,
-  "totalReadingTimeMinutes": 23967,
-  "lastUpdated": "2025-06-11T22:03:46.712339+00:00"
+  "totalFileCount": 6019,
+  "totalReadingTimeMinutes": 27197,
+  "lastUpdated": "2025-06-12T23:08:03.644722+00:00"
 }
