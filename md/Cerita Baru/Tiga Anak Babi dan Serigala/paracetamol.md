@@ -1,67 +1,78 @@
-# Ode untuk Sebuah Tablet Putih
+# Konsekuensi Termodinamika dari Nyeri Akut
 
-Di sudut kota yang ramai namun sering terlupakan, berdirilah Sanggar Lensa Kencana, sebuah institusi yang namanya jauh lebih megah daripada fisiknya yang berupa ruko dua lantai yang catnya mulai menyerah pada cuaca. Sanggar ini dipimpin oleh Maestro Bramantyo Wiguno, seorang pria paruh baya yang bersikeras bahwa fotografi bukan sekadar menekan tombol, melainkan sebuah dialog spiritual antara fotografer, kamera, dan jiwa dari subjek yang dipotret. Lastri, seorang calon wirausahawati kerajinan makrame, mendaftar di kelas fotografi dasar 101 dengan satu tujuan sederhana: agar foto produknya di toko online tidak lagi terlihat seperti diambil saat gempa bumi berkekuatan rendah. Ia mengharapkan pelajaran tentang segitiga exposure, komposisi, dan pencahayaan. Ia tidak siap untuk sebuah perjalanan batin.
+Di sudut sebuah hutan yang tampak normal, hiduplah tiga babi bersaudara yang kariernya di bidang konstruksi properti amat sangat berbeda. Namun, kisah mereka bukanlah tentang arsitektur, melainkan tentang kesalahpahaman farmasi berskala besar yang melibatkan seekor serigala yang sangat menderita dan satu strip obat generik yang paling umum di dunia. Ini adalah cerita tentang bagaimana sakit kepala yang parah dapat meruntuhkan peradaban kecil, satu rumah dalam satu waktu.
 
-## Harapan yang Terkalibrasi Ulang
+## Bab 1: Sefalgia dan Awal Mula Keputusasaan
 
-Ruangan kelas itu diisi oleh sekitar sepuluh orang dengan tingkat antusiasme yang beragam. Ada Joko, yang membawa kamera dengan lensa sepanjang lengan anak kecil dan tak henti-hentinya mengelapnya dengan kain mikrofiber. Ada Ibu Susi, yang hanya ingin bisa memotret cucunya tanpa hasilnya menjadi blur. Dan ada Lastri, yang sejak pagi sudah merasakan pening samar di kepalanya, berharap kopi paginya cukup untuk menahannya.
+Srigalih bukan serigala jahat. Sejujurnya, ia tidak punya waktu untuk menjadi jahat. Sebagian besar energi dan kapasitas otaknya dihabiskan untuk mengelola kondisi yang ia diagnosis sendiri sebagai "Sefalgia Migrainosa Kronis Tipe Ganas dengan Komplikasi Aura Visual Berkelip". Setiap pagi, ia bangun bukan dengan rasa lapar akan daging, melainkan dengan denyutan menyiksa di pelipis kanannya yang terasa seolah-olah seekor pelatuk sedang mencoba menggali sarang di dalam tengkoraknya.
 
-Maestro Bram, sapaan wajib untuk Bramantyo Wiguno, masuk ke ruangan dengan aura seorang filsuf yang baru saja menemukan makna hidup di dasar cangkir kopinya. Ia mengenakan kemeja linen, syal yang melilit lehernya meskipun suhu ruangan cukup hangat, dan kacamata berbingkai bulat yang membuatnya tampak bijaksana sekaligus sedikit berlebihan.
+Hari itu adalah hari yang buruk. Aura visualnya berbentuk kilatan-kilatan neon berwarna magenta yang menari-nari di tepi penglihatannya, dan setiap suara—dari desiran daun hingga kicauan burung—terasa seperti paku yang dipalu ke gendang telinganya. Dalam keputusasaannya, ia hanya menginginkan satu hal. Bukan anak babi. Bukan kelinci. Ia menginginkan kedamaian, keheningan, dan yang terpenting, tablet putih kecil berbentuk lonjong yang diberkahi oleh para dewa kimia: paracetamol.
 
-"Selamat pagi, para calon penangkap cahaya!" sapanya dengan suara bariton yang dalam. "Hari ini, kita akan melupakan semua yang kalian pikir kalian tahu tentang fotografi. Kita tidak akan memotret bunga, matahari terbenam, atau cangkir kopi estetik."
+Masalahnya, apotek terdekat berada di seberang lembah, sebuah perjalanan yang mustahil dilakukan dengan kepala yang terasa akan meledak. Namun, ia ingat pernah mendengar desas-desus tentang pendatang baru di tepi hutannya. Tiga bersaudara yang sedang membangun properti. Mungkin, pikir Srigalih dengan secercah harapan yang menyakitkan, salah satu dari mereka memiliki kotak P3K yang layak.
 
-Ia berhenti sejenak, membiarkan ketegangan merayap di dalam ruangan. Lastri mencengkeram buku catatannya lebih erat.
+## Bab 2: Tiga Visi Arsitektural yang Berbeda
 
-Maestro Bram kemudian berjalan ke tengah ruangan, dan dengan gerakan teatrikal, meletakkan sebuah objek kecil berwarna putih di atas selembar kain beludru hitam.
+Tiga Babi Bersaudara—Pigi, Pogo, dan Pumba—memiliki pandangan hidup yang sangat berbeda, yang tercermin dengan sempurna pada pilihan material bangunan mereka.
 
-"Hari ini," katanya, suaranya turun menjadi bisikan penuh makna, "kita akan belajar memotret... Paracetamol."
+Pigi, si anak sulung, adalah seorang penganut filosofi "cukup baik untuk saat ini". Rumahnya, yang lebih mirip tumpukan material organik daripada tempat tinggal, seluruhnya terbuat dari jerami dan ilalang kering. Keunggulannya, menurut Pigi, adalah biaya akuisisi yang nol dan waktu pembangunan yang lebih cepat daripada merebus mi instan. Kelemahannya adalah integritas strukturalnya setara dengan kue kering yang dicelupkan ke dalam teh panas.
 
-Hening. Joko berhenti mengelap lensanya. Ibu Susi tampak bingung, mungkin bertanya-tanya apakah cucunya bisa diobati dengan benda itu. Pening di kepala Lastri terasa semakin nyata. Ia datang untuk belajar fotografi, bukan farmakologi visual.
+Pogo, anak tengah, sedikit lebih pragmatis. Ia menginvestasikan sedikit uang untuk membeli papan GRC dan beberapa bilah kayu kaso. Rumahnya berbentuk kotak yang fungsional, dicat dengan warna hijau alpukat yang sedang tidak tren. Rumah itu tampak kokoh bagi mata yang tidak terlatih, tetapi pada dasarnya ia adalah kumpulan panel tipis yang disatukan oleh doa dan beberapa paku yang dipasang asal-asalan.
 
-## Filosofi Dibalik Dosis 500 Miligram
+Lalu ada Pumba, si bungsu. Pumba adalah seorang hipokondriak, prepper, dan apoteker otodidak yang hidup dalam ketakutan konstan terhadap kuman, keruntuhan ekonomi, dan demam ringan. Rumahnya bukanlah rumah; itu adalah benteng. Dibuat dari beton bertulang dengan fondasi sedalam tiga meter, dilengkapi jendela kaca anti-peluru, sistem penyaringan udara kelas HEPA, dan pintu baja seberat pintu brankas bank. Di dalamnya, ia memiliki laboratorium mini dan persediaan medis yang cukup untuk menangani wabah zombi skala kecil hingga menengah. Tentu saja, ia memiliki paracetamol. Bertoples-toples.
 
-"Ada yang bisa memberitahu saya, apa esensi dari paracetamol?" tanya Maestro Bram, menyapu pandangannya ke seluruh muridnya seolah sedang menanyakan rahasia alam semesta.
+## Bab 3: Upaya Komunikasi yang Berakhir Reruntuhan
 
-Joko, dengan semangat, mengangkat tangan. "Untuk meredakan sakit kepala dan demam, Maestro!"
+Srigalih, dengan langkah terseok-seok dan mata menyipit kesakitan, tiba di properti Pigi. Denyutan di kepalanya kini berirama dengan musik disko yang paling menyebalkan. Ia melihat Pigi sedang bersantai di teras jeraminya.
 
-"Terlalu harfiah!" sentak Maestro Bram. "Itu fungsinya, bukan esensinya! Kalian harus berpikir lebih dalam! Paracetamol adalah janji. Sebuah harapan dalam bentuk tablet. Ia adalah ketenangan yang tertunda, kelegaan yang dimampatkan dalam 500 miligram materi padat. Tugas kalian bukan memotret tablet putih. Tugas kalian adalah memotret kelegaan."
+"Permisi... Tuan Babi..." rintih Srigalih, suaranya serak dan berat. Ia mencoba mengatur napasnya yang pendek-pendek karena menahan sakit. Tarikan napasnya yang dalam dan putus asa terdengar seperti embusan angin yang mengancam. "Huff... pufff... apa kau punya... obat... sakit kepala... huffff..."
 
-Lastri merasakan denyutan di pelipisnya semakin kencang. Ironisnya, ia benar-benar membutuhkan kelegaan yang sedang dideskripsikan dengan begitu puitis oleh gurunya.
+Pigi, yang hanya mendengar suara "HUFF... PUFFF... BABI," langsung panik. Ia melompat masuk ke dalam gubuk jeraminya yang rapuh.
 
-"Saya ingin kalian menangkap kesunyiannya," lanjut Maestro Bram, kini mondar-mandir seperti seorang sutradara yang sedang memberi arahan pada aktor pemenang penghargaan. "Jangan gunakan properti. Tidak ada gelas air, tidak ada sendok. Itu semua distraksi. Itu iklan obat! Kita di sini menciptakan seni! Hanya tablet dan latar belakang hitam. Tangkap dialog antara cahaya dan permukaannya yang halus. Apakah cahayanya membelai, atau justru menelanjangi kepolosannya? Apakah bayangannya menyiratkan misteri atau kepastian?"
+Srigalih, merasa pusing, kehilangan keseimbangan dan menyandarkan badannya sejenak ke dinding jerami untuk menopang diri. Tentu saja, ini adalah kesalahan fatal. Seluruh struktur yang malang itu langsung ambruk menjadi tumpukan jerami yang berantakan, meninggalkan Pigi yang duduk tercengang di tengah puing-puing.
 
-Para siswa hanya bisa mengangguk pasrah, mencoba memproses instruksi yang lebih cocok untuk sesi meditasi daripada kelas fotografi. Lastri menatap tablet putih kecil di atas beludru itu. Benda itu seolah mengejeknya, menawarkan solusi untuk penderitaannya namun terlarang untuk disentuh, karena kini ia adalah sebuah subjek seni yang agung.
+"Bukan begitu maksudku!" erang Srigalih, memegangi kepalanya yang semakin berdenyut. Pigi, tak menunggu penjelasan, langsung berlari sekencang-kencangnya menuju rumah Pogo.
 
-## Pergulatan Kreatif dengan Analgesik
+## Bab 4: Eskalasi Akustik dan Kegagalan Struktural Lanjutan
 
-Sesi praktik dimulai. Suasana di dalam ruangan terasa seperti laboratorium filsafat yang aneh. Joko mencoba berbagai sudut ekstrem, memotret dari bawah seolah paracetamol itu adalah monumen raksasa. Hasilnya tetap seperti foto tablet putih di atas kain hitam. Ibu Susi, setelah mencoba beberapa kali, menyerah dan mulai mencari resep masakan di ponselnya.
+"Pogo! Ada serigala gila! Dia menghancurkan rumahku dengan napasnya!" jerit Pigi sambil menggedor pintu papan GRC Pogo.
 
-Lastri, di sisi lain, sedang berperang di dua front: perang kreatif melawan subjek yang membosankan, dan perang fisik melawan sakit kepalanya yang kini sudah mencapai level "mengetuk dari dalam". Dunia di sekitarnya mulai terasa sedikit kabur. Cahaya lampu neon di langit-langit terasa menusuk. Satu-satunya hal yang tampak jelas dan solid di dunianya saat ini adalah tablet paracetamol di hadapannya.
+Srigalih menyusul, kini benar-benar putus asa. "Tunggu! Aku hanya butuh... paracetamol! Kepalaku... huff... rasanya mau meledak... pufff..."
 
-Ia mencoba mengatur fokus kameranya. Karena peningnya, tangannya sedikit gemetar. Ia tidak sengaja memutar cincin fokus terlalu jauh, membuat latar belakang menjadi sangat kabur, menyisakan hanya sebagian kecil area tajam. Tiba-tiba, sebuah ide terlintas. Ini bukan kesalahan. Ini adalah representasi.
+Di dalam, Pogo dan Pigi gemetar ketakutan. Suara "huff" dan "puff" Srigalih, yang sebenarnya adalah gejala hiperventilasi akibat nyeri hebat, menciptakan getaran frekuensi rendah. Papan-papan GRC yang dipasang dengan buruk mulai bergetar. Satu paku longgar. Lalu satu lagi.
 
-Inilah yang ia rasakan. Dunia di sekelilingnya kabur dan tidak penting. Satu-satunya fokus, satu-satunya hal yang ia dambakan, adalah pusat dari kelegaan itu. Pil itu.
+Srigalih, dalam puncak penderitaannya, mengeluarkan erangan panjang yang melengking. Gelombang suara itu menjadi pemicu terakhir. Dengan bunyi ‘KRAK’ yang menyedihkan, seluruh dinding depan rumah Pogo roboh ke dalam, seperti satu set kartu domino yang gagal.
 
-Dengan kepala berdenyut sebagai metronom penderitaannya, Lastri mengatur ulang kameranya. Ia menggunakan bukaan lensa terlebar, menciptakan depth of field yang sangat tipis. Ia memfokuskan kameranya dengan presisi laser tepat di tepi tablet, membiarkan sisa tablet dan seluruh dunia di belakangnya larut dalam keburaman yang artistik. Ia menekan tombol shutter. Klik.
+Dua babi itu kini benar-benar yakin bahwa mereka sedang berhadapan dengan monster paru-paru super. Mereka berlari tunggang langgang, tidak menoleh ke belakang, menuju satu-satunya tempat yang tersisa: Benteng Pumba.
 
-## Momen Pencerahan yang Menyakitkan
+## Bab 5: Negosiasi Melalui Pintu Baja
 
-Maestro Bram berkeliling untuk meninjau hasil karya murid-muridnya. Ia melewati karya Joko dengan gumaman "kurang jiwa," dan melirik ponsel Ibu Susi dengan tatapan maklum. Lalu, ia berhenti di belakang Lastri.
+"Pumba, buka pintunya! Serigala dengan paru-paru pneumatik raksasa sedang mengejar kita!" teriak Pogo sambil memukul-mukul pintu baja.
 
-"Coba saya lihat," katanya lembut.
+Pintu terbuka sedikit, cukup untuk sebuah pemindai retina muncul dan memindai mereka sebelum derit berat pintu baja mengizinkan mereka masuk. Pintu itu kemudian tertutup dan dikunci dengan 12 baut titanium.
 
-Dengan pasrah, Lastri menunjukkan layar kameranya. Maestro Bram mencondongkan tubuhnya. Matanya terpaku pada gambar itu. Hening sejenak. Lalu, ia menarik napas tajam.
+Di luar, Srigalih akhirnya tiba. Ia terlalu lelah dan kesakitan untuk berteriak. Ia hanya bersandar di dinding beton yang dingin dan meratap. "Tolong... satu tablet saja... dosis 500 miligram sudah cukup... aku mohon..."
 
-"Luar biasa," bisiknya. Matanya mulai berkaca-kaca. "Ini... ini dia."
+Di dalam, Pumba sedang memonitor Srigalih melalui kamera CCTV definisi tinggi.  
+"Dia tidak terlihat agresif," kata Pumba, menganalisis data. "Pola pernapasannya tidak konsisten dengan niat predatoris, lebih mirip dengan seseorang yang mengalami tekanan intrakranial akut. Detak jantungnya tidak beraturan. Lihat, dia memegangi kepalanya."
 
-Ia mengangkat kamera itu agar semua bisa melihat. "Lihat ini! Lihat!" serunya penuh emosi. "Lastri tidak memotret objek. Ia memotret perasaan! Lihat bagaimana fokus yang tajam pada satu titik ini seolah berteriak, 'Di sinilah pusat semesta saya saat ini!' Dan keburaman di sekelilingnya? Itu adalah kebisingan dunia yang tidak lagi relevan ketika kita mendambakan ketenangan! Ini bukan foto paracetamol! Ini adalah foto kebutuhan akan paracetamol! Ini adalah potret kerinduan akan kelegaan!"
+"Dia menghancurkan rumah kami!" pekik Pigi.
 
-Joko menatap foto itu dengan kagum. Ibu Susi berhenti membaca resep gulai kambing. Seluruh kelas bertepuk tangan untuk kejeniusan Lastri yang tak disengaja.
+"Rumahmu terbuat dari rumput kering, Pigi. Sebuah bersin yang kuat pun bisa merobohkannya," jawab Pumba dengan tenang. "Dan rumahmu, Pogo, dirakit dengan standar yang lebih rendah dari mainan rakitan murah."
 
-Lastri hanya bisa tersenyum lemah. Pujian itu memang menyenangkan, tapi denyutan di kepalanya kini sudah menjadi genderang perang. Setelah Maestro Bram selesai dengan pidato kemenangannya dan mengembalikan kameranya, Lastri menatap gurunya dengan tatapan paling tulus yang bisa ia kerahkan.
+Pumba menyalakan interkom. "Halo, Tuan Serigala. Sebutkan keluhan Anda secara spesifik."
 
-"Terima kasih, Maestro," katanya pelan. "Sekarang... boleh saya minum tabletnya?"
+Suara Srigalih terdengar lemah. "Migrain... parah... butuh paracetamol... atau ibuprofen... apa saja..."
+
+Pumba terdiam sejenak, otaknya yang dipenuhi protokol berputar cepat. "Apakah Anda memiliki riwayat alergi terhadap asetaminofen? Apakah Anda sedang mengonsumsi obat pengencer darah? Bagaimana fungsi hati Anda?"
+
+"Aku tidak tahu! Aku hanya serigala dengan sakit kepala yang luar biasa!" raung Srigalih, putus asa.
+
+Setelah pertimbangan yang cermat dan memaksa Srigalih menyetujui secara lisan serangkaian syarat dan ketentuan yang panjang, Pumba akhirnya setuju. Sebuah laci kecil yang steril terbuka dari dinding baja, menyodorkan satu strip paracetamol dan segelas air mineral.
+
+Srigalih dengan gemetar mengambil dua tablet, menelannya, dan perlahan-lahan bersandar kembali ke dinding. Dalam keheningan, ketiga babi dan satu serigala itu menunggu. Lima belas menit kemudian, Srigalih menghela napas panjang—napas lega yang sesungguhnya. Denyutan di kepalanya mereda menjadi dengungan yang bisa ditoleransi.
+
+"Terima kasih," bisiknya, sebelum berbalik dan berjalan pelan kembali ke dalam hutan, meninggalkan dua babi tunawisma dan satu babi yang sedang menyusun laporan insiden medis secara lengkap.
 
 ---
 
-**Illustration:** "A photography studio. In the foreground, a single white paracetamol pill sits on a black velvet cloth, sharply in focus on its edge, with the rest of the pill and the background blurred into a dreamy bokeh. An eccentric, middle-aged Indonesian photography teacher with a flamboyant scarf and round glasses is looking at a camera's LCD screen with tears of pure artistic joy streaming down his face. A young woman, the student, stands beside him looking exhausted with one hand on her forehead, clearly suffering from a massive headache."
+**Illustration:** "A paranoid pig in a full white hazmat suit inside a concrete bunker, cautiously using a pair of long robotic tongs to pass a single paracetamol tablet through a tiny, sterile airlock hatch to a weary, pathetic-looking wolf who is clutching his head in pain on the other side."

@@ -1,75 +1,69 @@
-# Manifesto Lensa Atas Subjek yang Berdengus
+# Manual Konstruksi Keluarga yang Dipertanyakan
 
-Kelas fotografi dasar yang diampu oleh Tirtayasa Gandrung bukanlah tempat bagi mereka yang berjiwa lemah atau memiliki penciuman sensitif. Ketika para peserta mendaftar, mereka membayangkan akan belajar memotret matahari terbenam, secangkir kopi artistik, atau mungkin kucing tetangga yang fotogenik. Namun, Pak Tirtayasa memiliki kurikulum yang jauh lebih fundamental dan, menurutnya, lebih jujur secara filosofis: subjek pertama dan terakhir yang harus dikuasai setiap fotografer sejati.
+Tiga ekor babi bersaudara—Piko, Piku, dan Pika—baru saja menerima warisan sebidang tanah di Lembah Dengkur yang permai. Dengan semangat kemandirian yang membara, layaknya anak muda yang baru selesai menonton video motivasi berdurasi 30 detik, mereka memutuskan untuk membangun rumah masing-masing. Namun, ada satu rintangan tradisional yang harus mereka hadapi: intervensi dari kerabat yang lebih tua. Dalam kasus ini, rintangan tersebut berwujud seekor babi hutan bertaring tunggal bernama Mang Ujang Celeng, paman mereka dari pihak ibu yang memegang teguh prinsip "Kearifan Lokal di Atas Segalanya, Termasuk Logika."
 
-## Ekspektasi vs. Realitas di Sanggar Lensa Jiwa
+## Konsultasi Wajib dengan Kearifan Lokal
 
-Sanggar Lensa Jiwa tidak semegah namanya. Tempat itu adalah sebuah garasi yang dimodifikasi, terletak di Kelurahan Jati Rimbun, sebuah area semi-pedesaan yang terjepit di antara perumahan baru dan sisa-sisa kebun karet tua. Di dalamnya, tiga murid duduk dengan cemas di kursi lipat yang reyot: Mawar, seorang mahasiswi desain komunikasi visual yang antusias dengan kamera DSLR barunya; Pak Budi Purnomo-Aji, seorang pensiunan pegawai negeri yang mencari hobi baru selain memandangi burung di halaman; dan Rendra, seorang pemuda yang sedikit angkuh karena sudah pernah membaca tiga artikel "Tips Fotografi Profesional" di internet.
+Pertemuan keluarga diadakan di bawah pohon randu yang sudah miring 15 derajat sejak insiden badai tahun lalu. Mang Ujang, dengan rompi dari kulit singkong kering dan aroma tanah basah yang permanen, menatap cetak biru sederhana milik keponakan-keponakannya dengan tatapan meremehkan.
 
-"Selamat datang, para calon penangkap jiwa!" sapa Tirtayasa Gandrung. Ia adalah pria paro baya dengan rambut gondrong yang mulai menipis di bagian depan, mengenakan rompi fotografer dengan terlalu banyak saku dan kacamata berbingkai tebal. "Lupakan semua yang kalian pikir kalian tahu tentang fotografi. Lupakan golden hour. Lupakan rule of thirds. Itu semua hanyalah sangkar-sangkar yang memenjarakan kreativitas."
+"Jerami? Kayu? Batu bata?" Mang Ujang mendengus, taring tunggalnya bergetar. "Kalian ini babi modern yang sudah kehilangan jati diri. Terlalu banyak terpengaruh majalah Desain Interior Minimalis. Nenek moyang kita tidak membangun dengan material lemah seperti itu."
 
-Mawar mencatat dengan antusias di buku catatannya. Pak Budi mengangguk-angguk sopan, meski sorot matanya kosong. Rendra mendengus pelan, menganggap ini semua hanyalah bualan artistik yang berlebihan.
+"Tapi, Mang, batu bata itu kuat," protes Pika, yang paling rajin di antara ketiganya.
 
-"Hari ini," lanjut Pak Tirtayasa, suaranya bergetar penuh gairah, "kita akan membahas subjek paling murni. Subjek yang tidak berpura-pura, tidak sadar kamera, dan pergerakannya adalah puisi alamiah yang brutal. Subjek yang jika berhasil kalian abadikan, maka memotret pengantin atau gedung pencakar langit akan terasa seperti permainan anak-anak."
+"Kuat secara fisik, tapi lemah secara spiritual," balas Mang Ujang dengan yakin. "Kalian tahu apa yang benar-benar kuat? Yang menyatu dengan alam? Lumpur fosil purba dari dasar Sungai Cihideung! Teksturnya padat, aromanya menenangkan, dan yang terpenting, tidak ada kontraktor yang berani menipumu soal harga lumpur."
 
-Ia membalik papan tulis di belakangnya. Di sana, tertulis dengan spidol merah dalam huruf kapital yang dramatis: BABI HUTAN (Sus scrofa).
+Piko, si pemalas, mencoba membela idenya. "Rumah jerami kan cepat, Mang. Bisa selesai sebelum episode terbaru sinetron Asmara di Kandang Ayam mulai."
 
-Ruangan hening sejenak.
+"Cepat runtuh juga!" bentak Mang Ujang. "Dengar, lakukan sesuka kalian. Tapi kalau rumah kalian nanti jadi sarang rayap atau ditiup angin sepoi-sepoi langsung amblas, jangan cari Paman. Paman akan sibuk meditasi di atas gundukan lumpur fosil Paman."
 
-"Maaf, Pak," Mawar memberanikan diri bertanya, "Babi... hutan? Bukannya kita mulai dari memotret buah-buahan di keranjang dulu, Pak?"
+Meskipun begitu, Mang Ujang tetap memberikan "saran-saran penyempurnaan" yang tidak bisa ditolak, karena dalam tradisi keluarga mereka, menolak nasihat orang tua sama dengan mengundang nasib sial selama tujuh turunan, atau setidaknya tidak kebagian jatah rendang saat Lebaran.
 
-Pak Tirtayasa tersenyum maklum. "Buah-buahan itu subjek yang pasrah, Mbak Mawar. Ia tidak akan lari jika pencahayaanmu salah. Babi hutan? Ia akan menguji refleksmu, keberanianmu, dan kemampuanmu membaca situasi dalam sepersekian detik. Ia adalah ujian akhir yang kita lakukan di awal."
+## Rumah Jerami Aroma Terapi dan Rumah Kayu 'Artist-sanal'
 
-Rendra bergumam pada dirinya sendiri, "Ini sih bukan kelas fotografi, ini kelas uji nyali."
+Piko, yang tetap pada pendiriannya menggunakan jerami, terpaksa mengikuti saran Mang Ujang untuk "meningkatkan nilai fungsional." Alhasil, rumah jeraminya kini dicampur dengan serutan batang sereh dan daun mint kering dalam jumlah masif. "Ini bukan sekadar rumah," kata Mang Ujang bangga, "ini adalah dispenser aroma terapi alami terbesar di lembah ini. Nyamuk pun akan pusing tujuh keliling sebelum berani mendekat." Rumah itu memang sangat wangi, tetapi strukturnya menjadi begitu rapuh sehingga seekor kupu-kupu yang hinggap terlalu keras bisa merobohkan satu dinding.
 
-## Teori Fundamental Fotografi Babi Hutan
+Di bidang tanah sebelahnya, Piku membangun rumah kayunya. Namun, Mang Ujang mengkritik kayu baru yang dibelinya sebagai "terlalu kaku dan tidak berjiwa." Solusinya? Piku harus menggunakan "kayu lapuk artistik" yang dikumpulkan Mang Ujang dari hutan. "Lihat guratan-guratan ini," ujar Mang Ujang sambil menunjuk lubang-lubang yang dibuat oleh kumbang. "Ini bukan cacat. Ini adalah seni alam. Rumahmu akan punya karakter!" Karakter yang dimaksud tampaknya adalah "bangunan yang siap runtuh jika ada yang bersin di dekatnya."
 
-Pak Tirtayasa tidak membuang waktu. Ia mulai menjelaskan teorinya yang aneh. Menurutnya, tekstur bulu kasar babi hutan yang berlumuran lumpur kering adalah ujian terbaik untuk sensor kamera dalam menangkap detail. Kecepatan larinya yang tak terduga adalah latihan sempurna untuk shutter speed. Dan tatapan matanya yang waspada adalah tantangan terbesar dalam menangkap "momen penentu".
+Hanya Pika yang keras kepala. Ia tetap membangun rumahnya dari batu bata, dengan fondasi yang kokoh dan semen yang kuat. Tentu saja, ia melakukannya diam-diam di malam hari, sementara di siang hari ia berpura-pura sedang mempertimbangkan desain rumah dari lempung.
 
-"Kalian tidak memotret babi," katanya sambil menunjuk-nunjuk dengan spidol. "Kalian memotret insting purba. Energi liar yang tak terkekang. Untuk melakukan itu, kalian butuh lebih dari sekadar lensa yang bagus. Kalian butuh umpan."
+## Kedatangan Petugas Inspeksi Berparu-paru Lemah
 
-Ia berjalan ke sebuah kulkas mini di sudut ruangan dan mengeluarkan sebuah toples kaca kecil berisi pasta berwarna cokelat kusam yang mengeluarkan aroma... kompleks. Campuran antara buah yang terlalu matang, tanah basah, dan kaus kaki yang terlupakan.
+Di sinilah plot klasik seharusnya masuk. Seekor serigala jahat. Namun, di Lembah Dengkur, serigala jahat sudah lama pensiun dan kini membuka usaha kafe dengan ulasan yang lumayan di aplikasi Zomato-hewan. Ancaman yang datang kali ini lebih birokratis: Srigala Lupus, seorang inspektur dari Dinas Kesehatan Hutan dan Sanitasi Lingkungan. Lupus adalah serigala yang malang, ia menderita asma kronis dan alergi terhadap hampir semua jenis serbuk sari.
 
-"Ini," ujarnya dengan bangga, "adalah 'Duri-Nirwana'. Pasta durian yang difermentasi secara khusus dengan resep rahasia keluarga saya. Aromanya, bagi manusia, mungkin sedikit menantang. Tapi bagi babi hutan, ini adalah panggilan jiwa. Sebuah simfoni olfaktori yang tak bisa mereka tolak."
+Tugasnya hari itu adalah memeriksa bangunan-bangunan baru di Lembah Dengkur. Sambil terengah-engah, ia tiba di rumah jerami Piko. Aroma sereh dan mint yang luar biasa kuat langsung menyerang indra penciumannya.
 
-Pak Budi tampak sedikit mual. Rendra menutup hidungnya dengan terang-terangan. Mawar, dengan semangat belajarnya yang tak tergoyahkan, justru bertanya, "Pak, apakah sudut datang aroma juga mempengaruhi komposisi?"
+"Hoek... uhuk... uhuk..." Lupus mencoba berbicara sambil mengeluarkan buku catatannya. "Berdasarkan... uhuk... peraturan nomor... uhuk... 34B... bangunan ini... huff... puff... melanggar ambang batas... huff... puff... polusi aroma!"
 
-Pertanyaan itu membuat Pak Tirtayasa terharu. "Tepat sekali, Mbak Mawar! Anda sudah mulai berpikir seperti fotografer sejati! Tentu saja! Kita akan mengoleskannya searah dengan arah angin untuk menciptakan 'jalur penuntun' aromatik!"
+Upayanya untuk menarik napas dalam-dalam sambil membacakan pelanggaran menciptakan embusan udara yang cukup kuat. Rumah jerami-aroma-terapi itu bergetar, lalu ambruk menjadi tumpukan wangi yang menyedihkan. Piko lari tunggang langgang ke rumah Piku.
 
-## Sesi Praktik yang Tidak Direstui Asuransi
+Lupus, yang merasa bersalah sekaligus semakin sesak napas, mengikuti Piko. Di depan rumah kayu Piku, ia kembali mencoba menjalankan tugasnya. "Anda... huff... tidak memiliki... puff... Izin Mendirikan Bangunan Artistik!" Saat ia bersandar ke dinding untuk menstabilkan diri, kayu lapuk itu langsung patah, memicu reaksi berantai yang meruntuhkan seluruh struktur menjadi tumpukan serpihan berkarakter.
 
-Sesi praktik diadakan keesokan harinya di pinggiran Cagar Alam Jati Rimbun. Pak Tirtayasa, dengan rompi sakunya yang kini terisi penuh entah dengan apa saja, memimpin rombongan kecilnya menyusuri jalan setapak.
+## Monumen Lumpur dan Kesalahpahaman Fundamental
 
-"Oke, tim," katanya dengan nada seperti komandan pasukan khusus. "Mawar, kamu di sisi kiri, cari sudut rendah untuk mendapatkan siluet heroik. Pak Budi, Anda di kanan, fokus pada tekstur lumpur di tubuhnya. Rendra, kamu pakai lensa tele, kan? Ambil foto candid dari kejauhan, tangkap ekspresi keraguan di matanya sebelum ia menyerah pada pesona Duri-Nirwana."
+Piko dan Piku, dengan panik, berlari ke rumah batu bata Pika yang kokoh. Mereka mengunci pintu tepat saat Lupus tiba, yang kini tampak sangat frustrasi karena belum berhasil menyerahkan satu pun surat tilang.
 
-Pak Tirtayasa kemudian membuka toples Duri-Nirwana-nya. Aroma menusuk itu langsung menyebar, membuat beberapa serangga di sekitar mereka pingsan di udara dan jatuh ke tanah. Ia mengoleskan sedikit pasta itu ke sebatang pohon.
+"Buka pintu ini! Atas nama... huff... puff... ketertiban umum!" seru Lupus, sambil mempersiapkan napas terbesarnya untuk meneriakkan pasal-pasal yang relevan.
 
-Mereka menunggu. Lima menit. Sepuluh menit. Rendra sudah mulai mengeluh tentang nyamuk. Pak Budi sudah tiga kali memeriksa apakah ponselnya ada sinyal.
+Namun, sebelum ia bisa melakukannya, Mang Ujang muncul dari belakang rumah. Wajahnya berseri-seri dan tangannya penuh dengan lumpur. "Nah, Pika! Akhirnya kau mendengarkan Paman!" serunya.
 
-Tiba-tiba, terdengar suara gemerisik dari semak-semak. Bukan suara yang pelan dan hati-hati. Ini adalah suara buldoser mini yang menerobos dedaunan. Dari balik rerimbunan, muncul seekor babi hutan jantan yang ukurannya jauh lebih besar dari yang mereka bayangkan di kelas. Matanya berkilat-kilat, hidungnya mengendus-endus udara dengan panik, jelas sekali sedang dalam ekstasi penciuman.
+Ternyata, Mang Ujang telah mengambil inisiatif untuk "menyempurnakan" rumah batu bata itu. Seluruh dinding eksterior kini telah dilapisi dengan lapisan tebal Lumpur Fosil Purba miliknya yang berbau aneh dan masih basah.
 
-## Klimaks Beraroma Fermentasi
+Lupus, yang hendak mengeluarkan semprotan asmanya, tiba-tiba berhenti. Ia mengendus udara. Aroma tajam amonia dan mineral dari lumpur basah itu entah bagaimana langsung membuka saluran pernapasannya yang tersumbat. Untuk pertama kalinya dalam bertahun-tahun, ia bisa menarik napas dalam-dalam tanpa suara mengi.
 
-"SIAPKAN KAMERA!" bisik Pak Tirtayasa dengan penuh semangat.
+Ia menarik napas lagi. Dalam, panjang, dan lega. Huuuuuuuuuhhh. Lalu mengeluarkannya dengan penuh kebahagiaan. Puuuuuuuhhh.
 
-Namun, tidak ada yang siap. Pak Budi terlalu terpana untuk mengangkat kameranya. Rendra, yang tadi angkuh dengan lensa tele-nya, kini justru menggunakan lensanya untuk melihat apakah ada jalur lari yang aman.
+Dari dalam, ketiga babi kecil itu gemetar ketakutan. "Dia meniupnya! Dia benar-benar meniupnya!" jerit Piko.
 
-Babi hutan itu tidak memedulikan mereka. Targetnya jelas: pohon yang berlumur Duri-Nirwana. Ia menyeruduk pohon itu dengan penuh gairah, lalu mulai menjilatinya dengan suara decakan yang keras.
+Tetapi rumah itu tidak bergeming. Lupus tidak sedang mencoba merobohkannya. Ia sedang menikmati sensasi bisa bernapas dengan normal. Ia mendekati dinding, menempelkan hidungnya ke lumpur basah itu, dan menghirupnya dalam-dalam seolah itu adalah buket bunga termahal di dunia.
 
-"LIHAT! LIHAT ENERGI ITU!" seru Pak Tirtayasa. "Abadikan! Abadikan penderitaan manis dari hasrat yang tak tertahankan!"
+"Ini... ini keajaiban!" bisik Lupus dengan mata berkaca-kaca.
 
-Di tengah kepanikan, Mawar satu-satunya yang bereaksi. Ia mengangkat kameranya, gemetar, mencoba mengingat pelajaran tentang aperture dan ISO, tapi otaknya kosong. Jari-jarinya menekan tombol rana secara acak. Kameranya mengeluarkan bunyi klik-klik-klik yang panik.
+## Epilog yang Lengket
 
-Babi hutan itu, setelah puas dengan pohon, kini menoleh. Matanya bertemu pandang dengan Pak Tirtayasa, yang memegang toples sumber kenikmatan. Dengan dengusan puas, babi itu berjalan santai ke arah sang guru. Bukan untuk menyerang, tapi lebih seperti seorang pelanggan setia menghampiri barista favoritnya. Ia menyenggol pelan tas Pak Tirtayasa dengan moncongnya, meminta isi ulang.
+Srigala Lupus tidak jadi memberikan surat tilang. Sebaliknya, ia merobek buku catatannya dan menawarkan kemitraan bisnis kepada Mang Ujang. Seminggu kemudian, berdirilah sebuah plang besar di depan rumah Pika: **"Pusat Terapi Pernapasan Lumpur Fosil Ujang-Lupus: Solusi Alami untuk Paru-Paru Sensitif."**
 
-Malamnya, saat Mawar memeriksa hasil fotonya, sebagian besar isinya adalah gambar blur, daun, dan tanah. Namun, ada satu foto. Satu foto yang aneh. Foto itu sedikit miring, fokusnya tidak sempurna, tapi berhasil menangkap momen sepersekian detik: moncong babi hutan yang penuh lumpur, satu matanya yang liar menatap lurus ke lensa, dan di latar belakang, tampak ujung sepatu Pak Tirtayasa yang sedang mundur perlahan.
-
-Ketika ia menunjukkan foto itu di pertemuan berikutnya, Pak Tirtayasa meneteskan air mata.
-
-"Ini dia," katanya dengan suara bergetar. "Bukan gambar. Ini adalah jiwa. Kekacauan yang jujur. Inilah fotografi, anak-anak. Inilah fotografi."
-
-Rendra dan Pak Budi memutuskan untuk pindah ke kelas merajut minggu depannya. Mawar, entah kenapa, justru mendaftar untuk tingkat lanjutan: "Memahami Bahasa Tubuh Tapir Melalui Lensa Makro."
+Piko, Piku, dan Pika kini harus berbagi rumah batu bata mereka yang kokoh namun selamanya berbau seperti dasar sungai purba dan menjadi tujuan wisata medis bagi para hewan dengan masalah pernapasan. Moral dari cerita ini menjadi agak kabur, tetapi mereka belajar satu hal penting: dalam hidup, terkadang masalah terbesar bukanlah serigala di depan pintu, melainkan paman dengan ide-ide cemerlang yang tidak bisa ditolak.
 
 ---
 
-**Illustration:** "A middle-aged Indonesian photography teacher in a safari vest, with a look of pure artistic ecstasy on his face, stands amidst a chaotic scene. He is holding a small, open jar of pungent, glowing durian paste. A very large wild boar is gently nudging his leg with its snout, begging for more. In the background, his three students are in various states of panic: one is hiding behind a tree, another is fumbling with their camera, and the third is looking at his phone, presumably checking for an escape route."
+**Illustration:** "An anthropomorphic asthmatic wolf in a health inspector's uniform is ecstatically taking a deep breath in front of a sturdy brick house that is messily covered in dripping, dark brown ancient fossil mud. A gruff wild boar in a farmer's hat stands proudly next to it, patting the muddy wall. Three small, confused pigs peek out from a window, their faces splattered with mud."

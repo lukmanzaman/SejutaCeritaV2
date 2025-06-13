@@ -84,8 +84,8 @@
       "name": "Fotografi Dasar",
       "path": "Cerita Baru/Fotografi Dasar",
       "metadataPath": "Cerita Baru/Fotografi Dasar/meta.json",
-      "totalFileCount": 10,
-      "totalReadingTimeMinutes": 44
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 916
     },
     {
       "name": "Gratis Tapi Tak Ada yang Mau",
@@ -162,12 +162,12 @@
       "path": "Cerita Baru/Tiga Anak Babi dan Serigala",
       "metadataPath": "Cerita Baru/Tiga Anak Babi dan Serigala/meta.json",
       "totalFileCount": 200,
-      "totalReadingTimeMinutes": 916
+      "totalReadingTimeMinutes": 922
     }
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 6515,
-  "totalReadingTimeMinutes": 29427,
-  "lastUpdated": "2025-06-13T22:09:18.196760+00:00"
+  "totalFileCount": 6705,
+  "totalReadingTimeMinutes": 30305,
+  "lastUpdated": "2025-06-13T22:13:50.010350+00:00"
 }

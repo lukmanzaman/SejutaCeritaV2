@@ -1,85 +1,71 @@
-# Perihal Jiwa dan Tekanan Uap
+# Revolusi Industri di Ujung Dusun
 
-Kelas Fotografi Dasar Pagi Itu di Akademi Lensa Kencana dimulai dengan sebuah premis yang tidak biasa. Instruktur eksentrik mereka, Pak Tirtayasa, memutuskan bahwa pelajaran tentang komposisi dan pencahayaan paling baik diajarkan melalui subjek yang memiliki "bobot historis dan kemarahan industrial". Para muridnya, yang mengharapkan sesi memotret bunga di taman atau mangkuk buah, kini mendapati diri mereka berhadapan dengan sebuah entitas besi yang lebih tua dan lebih pemarah daripada gabungan semua kakek mereka.
+Kisah ini adalah tentang tiga saudara babi yang pandangannya terhadap arsitektur dan keamanan rumah sama sekali berbeda. Yang satu adalah seorang seniman, yang kedua seorang pragmatis, dan yang ketiga, yah, yang ketiga baru saja menemukan buku-buku tentang Revolusi Industri dan sedikit terlalu bersemangat. Mereka tidak tahu bahwa ambisi mereka akan berbenturan dengan agenda seekor serigala yang sebenarnya lebih cocok menjadi motivator daripada predator. Peristiwa yang terjadi selanjutnya melibatkan lebih sedikit tiupan dan lebih banyak fisika termodinamika daripada yang diceritakan dalam dongeng aslinya.
 
-## Filosofi Rana F/1.8
+## Tiga Visi, Tiga Material Bangunan
 
-Pak Tirtayasa bukanlah instruktur fotografi biasa. Beliau adalah seorang pria paruh baya dengan rambut gondrong yang diikat seadanya dan kacamata yang salah satu lensanya retak membentuk pola seperti galaksi Andromeda. Baginya, fotografi bukanlah soal menekan tombol, melainkan sebuah dialog spiritual antara fotografer, kamera, dan jiwa dari objek yang dipotret.
+Di sebuah lembah subur yang terjepit di antara dua bukit yang tidak terlalu mengesankan, hiduplah tiga ekor babi bersaudara: Piki, Poko, dan Pumba. Setelah menerima warisan secukupnya dari paman mereka yang sukses di bisnis petis, mereka memutuskan untuk mandiri dan membangun rumah masing-masing.
 
-"Lupakan soal shutter speed!" serunya di awal kelas, sambil melempar sebuah buku manual kamera ke tempat sampah dengan dramatis. "Itu semua ilusi kaum borjuis teknokrat! Hari ini, kita akan belajar menangkap esensi. Esensi dari... sebuah mesin uap!"
+Piki, yang sulung, adalah jiwa yang artistik. Baginya, sebuah rumah bukanlah sekadar tempat berlindung, melainkan sebuah "pernyataan estetika". Ia membangun rumahnya dari jerami pilihan yang diimpor dari sawah tetangga. "Ini bukan sekadar jerami," jelasnya kepada saudara-saudaranya yang skeptis. "Ini adalah instalasi seni organik yang bernapas, menyatu dengan alam, dan memiliki feng shui yang luar biasa untuk kreativitas." Rumahnya memang tampak seperti tumpukan sisa panen yang sangat rapi.
 
-Di barisan depan, Mawar, seorang mahasiswi yang selalu antusias, mencatat dengan cepat di buku catatannya yang bersampul unicorn. "Menangkap... esensi... uap," gumamnya, matanya berbinar. Ia sudah membayangkan sebuah foto artistik di mana kepulan asap membentuk wajah filsuf Yunani kuno.
+Poko, si anak tengah, adalah seorang pragmatis tulen. Ia mencibir konsep "pernyataan estetika" Piki. Baginya, yang penting adalah efisiensi dan kecepatan konstruksi. Ia membangun rumahnya dari ranting-ranting kayu. "Struktur modular, perakitan cepat, jejak karbon minimal," katanya sambil memalu sebuah ranting ke ranting lainnya dengan presisi yang meragukan. Rumahnya terlihat seperti sangkar burung raksasa yang dibangun oleh seseorang yang terburu-buru.
 
-Di belakangnya, Budi, seorang pegawai kantor yang mengambil kursus ini karena promo "bayar satu dapat dua" dari aplikasi belanja daring, menghela napas panjang. "Pak," tanyanya dengan nada datar. "Nanti diajarin cara biar fotonya nggak goyang, kan? Soalnya tangan saya tremor kalau belum minum kopi."
+Lalu ada Pumba, si bungsu. Pumba tidak tertarik pada estetika ataupun efisiensi. Pumba terobsesi pada satu hal: kekuatan uap. Selama berbulan-bulan, ia mengurung diri di perpustakaan desa, melahap buku-buku usang tentang James Watt dan mesin-mesin uap raksasa dari abad ke-19\. Ia membangun rumahnya dari batu bata, bukan karena batu bata itu kuat, melainkan karena hanya material itulah yang ia yakini mampu menampung mahakaryanya: sebuah mesin uap kolosal yang ia beri nama "Krakatoa". Mesin itu memenuhi 80% ruang interior rumahnya, dengan pipa-pipa tembaga yang menjulur seperti sulur logam ke seluruh penjuru dinding.
 
-Pak Tirtayasa menatap Budi dengan pandangan yang biasanya ditujukan untuk sebuah karya seni abstrak yang gagal. "Tremor itu adalah manifestasi dari keresahan zaman modern, anak muda. Justru itu yang harus kau abadikan! Goyang itu jujur! Goyang itu seni!"
+"Untuk apa mesin sebesar itu?" tanya Poko.
 
-Budi memutuskan untuk diam dan mulai mempertanyakan pilihan hidupnya.
+"Ini bukan sekadar mesin," jawab Pumba dengan mata berbinar. "Ini adalah masa depan! Mesin ini akan menggerakkan segalanya! Jendela otomatis, sistem pertahanan berbasis tekanan, bahkan pemanggang singkong terintegrasi!"
 
-## Perkenalan dengan Si Jenggot
+Piki dan Poko hanya bisa saling pandang dan menggelengkan kepala. Adik mereka sudah jelas terlalu banyak membaca.
 
-Lokasi pemotretan adalah sebuah depo kereta api tua di pinggiran kota yang sudah tidak terpakai, kecuali oleh satu lokomotif uap raksasa yang masih berfungsi. Lokomotif itu dirawat oleh seorang juru kunci bernama Pak Sobirin, pria kurus kering yang berkomunikasi dengan mesin itu seolah-olah mesin itu adalah mertuanya yang sensitif.
+## Kedatangan Srigalardo, Sang Ahli Persuasi Keras
 
-"Ini namanya Si Jenggot," kata Pak Sobirin sambil menepuk-nepuk boiler raksasa yang bergetar pelan. "Namanya begitu karena kalau marah, uapnya keluar dari mana-mana kayak jenggot naga."
+Masalah datang dalam wujud Srigalardo, seekor serigala yang berpenampilan necis dengan gaya bicara seorang konsultan manajemen. Ia tidak melihat babi-babi itu sebagai makan siang, melainkan sebagai "penghuni ilegal di atas lahan dengan potensi pengembangan tinggi." Misinya adalah melakukan "akuisisi paksa" atas properti mereka. Metode andalannya adalah apa yang ia sebut "negosiasi paru-paru".
 
-Pak Tirtayasa mengangguk-angguk khidmat. "Luar biasa. Saya bisa merasakan trauma Revolusi Industri darinya."
+Ia tiba di depan rumah jerami Piki. "Selamat siang," sapanya dengan nada profesional. "Berdasarkan audit teritorial saya, properti ini tidak memenuhi standar kelayakan struktural. Saya akan memberikan demonstrasi singkat mengenai kerentanannya." Ia menarik napas dalam-dalam, lalu mengembuskannya dengan sebuah "HUUUUFF" yang lebih terdengar seperti desahan kecewa daripada tiupan badai. Rumah jerami Piki langsung berhamburan seperti konfeti di pesta ulang tahun yang gagal. Piki lari tunggang langgang ke rumah kayu Poko.
 
-"Oh, bukan, Pak," sahut Pak Sobirin. "Kemarin dia ngambek karena saya kasih batu bara yang kurang premium. Si Jenggot ini seleranya tinggi. Batu baranya harus organik, hasil penambangan yang etis, dan желательно bersertifikat 'Bebas Gluten'."
+Di rumah Poko, Srigalardo mengulangi prosedurnya. "Struktur kayu ini menunjukkan ketidakstabilan fundamental," katanya sambil mengetuk salah satu dinding. "Izinkan saya mempercepat proses audit kegagalan." Dengan satu "PUUUFFF" yang lebih bertenaga, rumah kayu itu runtuh menjadi tumpukan mikado raksasa. Piki dan Poko kini berlari ketakutan menuju benteng bata Pumba.
 
-Budi hampir tersedak ludahnya sendiri. Mawar, di sisi lain, sudah mencoba berkomunikasi secara telepatis dengan Si Jenggot, menanyakan apa warna aura favoritnya.
+## Krakatoa, Bangkitlah!
 
-"Baik, anak-anak!" Pak Tirtayasa bertepuk tangan. "Tugas kalian sederhana. Jangan potret bentuknya. Potret perasaannya! Potret bebannya! Potret deru pistonnya sebagai metafora perjuangan kelas pekerja!"
+Srigalardo tiba di depan rumah bata Pumba dengan senyum puas. "Ah, konstruksi yang lebih solid," komentarnya. "Tapi model bisnis saya menuntut persistensi." Ia merapikan dasinya. "Dengan segala hormat, saya akan meniup properti ini hingga kembali ke zaman batu!"
 
-## Latihan Menangkap Esensi
+Di dalam, Piki dan Poko gemetaran di sudut, bersembunyi di belakang sebuah katup raksasa. Tapi Pumba tidak takut. Wajahnya berseri-seri. "Akhirnya! Uji coba skala penuh! Saudara-saudaraku, saksikanlah keagungan teknologi!"
 
-Pelajaran pun dimulai. Namun, alih-alih memberikan instruksi teknis, Pak Tirtayasa malah menyuruh murid-muridnya melakukan hal-hal aneh.
+Ia menarik sebuah tuas besar berkarat. Di jantung rumah, "Krakatoa" mulai bergetar. Terdengar bunyi desis yang pelan, lalu berubah menjadi gemuruh rendah. Asap hitam mulai mengepul dari cerobong asap, membawa aroma samar batu bara dan... singkong rebus. Pumba memang sedang merebus camilan sorenya menggunakan panas sampingan dari boiler.
 
-"Mawar, coba kau bidik dari bawah! Rasakan perspektif seekor semut yang melihat raksasa industrial ini! Apa yang ia rasakan? Opresi! Potret opresi itu!"
+Srigalardo di luar mengambil napas terdalamnya, bersiap untuk melepaskan tiupan legendarisnya.
 
-Mawar berbaring telentang di atas rel yang berminyak, gaun bunganya kini dihiasi bercak oli hitam. Kameranya diarahkan ke langit-langit depo, karena dari posisinya, hanya itu yang terlihat. "Saya merasakan opresi gravitasi, Pak!" serunya.
+## Kekacauan Termodinamika yang Tidak Direncanakan
 
-"Budi, kau!" perintah Pak Tirtayasa. "Dekati cerobong asapnya! Tatap lubang itu! Itu adalah portal menuju kehampaan pasca-modern! Abadikan kehampaan itu dengan aperture paling lebar!"
+Tepat saat Srigalardo hendak mengembuskan napas, Pumba menarik tuas kedua. "AKTIFKAN SISTEM PERTAHANAN PERIMETER!" serunya.
 
-Budi menatap cerobong yang sesekali mengeluarkan jelaga. "Pak, kalau saya pakai f/2.8, kehampaannya cukup terasa, atau harus f/1.4 biar lebih hampa lagi?" tanyanya, mencoba terdengar serius.
+Hasilnya tidak seperti yang diharapkan.
 
-"Eksperimen, Budi! Fotografi adalah eksperimen!"
+Bukannya perisai baja yang turun, jendela-jendela rumah itu malah mulai membuka dan menutup dengan kecepatan luar biasa, menghasilkan suara "KLAP-KLAP-KLAP" metalik yang memekakkan telinga, seolah-olah rumah itu sedang bertepuk tangan untuk kegilaan tuannya.
 
-Budi pun mendekat dengan ragu-ragu, mencoba mencari sudut terbaik untuk memotret "kehampaan", sambil memastikan ponselnya tidak jatuh dari saku. Di saat yang sama, ia mendengar Pak Sobirin bergumam kepada lokomotif, "Sabar ya, Jenggot. Mereka ini seniman. Agak aneh memang. Anggap saja sedang dipijat refleksi."
+Srigalardo menghentikan tiupannya, bingung. "Apa-apaan ini?"
 
-## Murka Seribu Atmosfer
+Di dalam, Pumba panik. "Tekanannya tidak stabil!" Ia memutar sebuah katup secara acak. Kesalahan fatal.
 
-Masalah dimulai ketika Mawar, dalam usahanya 'menyatu dengan objek', memutuskan untuk menempelkan kristal amethyst-nya ke salah satu roda piston Si Jenggot untuk 'menyelaraskan energinya'.
+Sebuah pipa di samping rumah meledak, menyemburkan uap panas bertekanan tinggi. Semburan itu meleset dari Srigalardo, namun mengenai sebuah pohon pisang di dekatnya. Dalam tiga detik, seluruh pisang di pohon itu matang sempurna, bahkan beberapa langsung menjadi pisang goreng tanpa minyak.
 
-Si Jenggot, atau lebih tepatnya Pak Sobirin yang menafsirkan suara mesinnya, tidak menyukainya. Tiba-tiba, lokomotif itu mengeluarkan suara mendesis yang panjang dan mengancam.
+Tanah mulai bergetar. Fondasi rumah, yang ternyata oleh Pumba dipasang di atas sistem roda gigi raksasa, mulai berputar. Perlahan tapi pasti, seluruh rumah bata itu mulai berotasi seperti wahana cangkir di pasar malam. Srigalardo hanya bisa menatap dengan mulut ternganga saat teras depan rumah itu perlahan bergeser melewatinya, diikuti oleh jendela samping, lalu dinding belakang.
 
-"Dia tidak suka kristalnya," bisik Pak Sobirin panik. "Katanya getarannya mengganggu cakra jantung besinya!"
+Puncak kekacauan terjadi ketika katup pelepas tekanan utama di cerobong asap akhirnya meletus. Bukan hanya asap, cerobong itu memuntahkan semburan jelaga, air panas, dan tiga buah singkong rebus yang terlontar dengan kecepatan tinggi. Salah satunya mendarat dengan bunyi "pluk" yang lembut di atas kepala Srigalardo.
 
-Pak Tirtayasa justru melihat ini sebagai sebuah kesempatan emas. "YA! INI DIA! PUNCAK DARI KEMARAHAN YANG TERPENDAM! FOTOGRAFER, SIAPKAN LENSA KALIAN! INI ADALAH MOMENNYA!"
+## Epilog yang Mengejutkan dan Bisnis Baru
 
-Terlalu bersemangat, Budi yang sedang mencoba memotret kehampaan cerobong asap secara tidak sengaja mengaktifkan lampu flash kameranya, yang menyala terang tepat ke arah katup pengaman utama.
+Srigalardo berdiri diam selama satu menit penuh, tidak bergerak. Rumah di depannya masih berputar pelan sambil sesekali menyemburkan uap. Seekor singkong panas bertengger di kepalanya. Ia tidak merasa takut. Ia tidak merasa marah. Ia merasakan kebingungan yang mendalam. Logika predator-mangsa yang telah ia anut seumur hidupnya telah hancur oleh absurditas termodinamika.
 
-Bagi sebuah mesin uap tua yang sensitif dan diberi makan batu bara organik, kilatan cahaya mendadak tepat di 'wajahnya' adalah sebuah penghinaan tertinggi.
+Ia perlahan mengambil singkong dari kepalanya, mengupasnya, dan menggigitnya. Rasanya cukup enak.
 
-Si Jenggot membalas.
+"Ini... ini di luar deskripsi pekerjaan saya," gumamnya pada diri sendiri. Ia berbalik, dan berjalan menjauh tanpa menoleh ke belakang. Konon, ia meninggalkan karirnya di bidang akuisisi lahan dan beralih ke bisnis katering, dengan menu andalan "Pisang Goreng Instan dan Singkong Rebus Bertekanan Tinggi".
 
-Dengan suara raungan yang bisa membangunkan semua arwah insinyur zaman kolonial, katup pelepas tekanan daruratnya terbuka. Semburan uap air panas, jelaga, dan air kondensasi yang dahsyat menyelimuti seluruh area di depannya. Mawar, Budi, dan Pak Tirtayasa terlempar ke belakang oleh kekuatan angin panas itu, mendarat di tumpukan karung goni.
+Pumba, di sisi lain, menganggap eksperimen itu sukses besar. "Lihat? Teknologi berhasil! Hanya butuh sedikit kalibrasi!"
 
-## Foto yang Sebenarnya
-
-Ketika kepulan uap mulai menipis, pemandangan yang tersisa sungguh sureal. Tiga sosok manusia berdiri dengan kaku, tubuh mereka dari ujung rambut sampai ujung sepatu tertutup lapisan jelaga hitam legam dan basah kuyup. Mawar tampak seperti patung arang dengan dua mata yang berkedip kaget. Budi terlihat seperti baru saja gagal merampok cerobong asap. Kamera mahal mereka meneteskan air hitam.
-
-Hanya Pak Tirtayasa yang tersenyum lebar, menunjukkan deretan giginya yang putih kontras dengan wajahnya yang hitam pekat.
-
-Si Jenggot mengeluarkan satu embusan uap terakhir yang terdengar seperti tawa kemenangan yang serak.
-
-Di tengah keheningan, Budi secara refleks mengangkat kameranya yang berat dan basah, lalu tanpa sengaja menekan tombol rana. KLIK.
-
-Pak Tirtayasa berjalan menghampirinya, melihat layar LCD kamera Budi. Di sana, terpampang sebuah foto: gambar Mawar dan Pak Tirtayasa yang sama-sama hitam legam, menatap kosong ke depan dengan ekspresi syok murni. Fotonya sedikit goyang.
-
-"Ini..." bisik Pak Tirtayasa penuh haru, air mata mengalir di pipinya, menciptakan jalur bersih di wajahnya yang penuh jelaga. "Ini dia. Bukan foto mesinnya. Tapi foto hasil dari amarah mesin itu. Sebuah potret manusia yang baru saja disentuh oleh jiwa baja dan tekanan uap. Kau berhasil, Budi. Kau berhasil memotret tremor zaman modern."
-
-Budi menatap fotonya, lalu ke wajah instrukturnya, lalu ke Si Jenggot yang tampak puas. Ia tidak tahu harus merasa gagal atau jenius. Akhirnya, ia hanya berkata, "Oke. Jadi... kelas minggu depan di kafe saja, kan?"
+Minggu berikutnya, mereka membuka atraksi wisata baru: "Wahana Rumah Berputar Pumba & Sauna Uap Alami". Piki menjual tiket, Poko mengelola parkir, dan Pumba terus "menyempurnakan" mesinnya, menjanjikan pengalaman yang lebih tidak terduga bagi para pengunjung. Dusun itu tidak pernah sama lagi.
 
 ---
 
-**Illustration:** "A group of photography students in a state of shock, covered from head to toe in black soot and dripping water. They are holding expensive-looking cameras that are also covered in grime. In the background, a massive, antique black steam engine, named 'Si Jenggot,' is triumphantly letting out a final, smaller puff of white steam, looking almost smug. The scene is chaotic but comical."
+**Illustration:** "A stylized, chaotic cartoon scene. In the center, a sturdy brick house is spinning on its foundation like a carousel. Steam jets erupt from random windows. A smartly dressed wolf (Srigalardo) stands in the foreground, looking utterly confused with a piece of boiled cassava on his head. Two small pigs peek nervously from a window, while a third pig, wearing engineering goggles, joyfully operates a complex, oversized steam engine visible through a cutaway in the house wall."

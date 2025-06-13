@@ -1,93 +1,57 @@
-# Seni Menangkap Frekuensi Janji Manis
+# Kisah Tiga Sertifikat dan Revisi Tata Ruang
 
-Selamat datang di Akademi Fotografi Metafisik "Lensa Batin", satu-satunya tempat di mana shutter speed diukur bukan dalam detik, melainkan dalam satuan getaran jiwa. Instruktur utamanya, seorang maestro eksentrik, menugaskan murid-muridnya sebuah proyek akhir yang mustahil: memotret seorang politisi ternama dan menangkap esensi sejati dari "Aura Kebijaksanaan"-nya, sebuah konsep yang bahkan sang politisi sendiri mungkin tidak sadar ia miliki. Ini adalah kisah tentang pencarian gambar sempurna di tengah absurditas yang terencana.
+Di sebuah lembah yang subur bernama Distrik Hutan Rindang VII, hiduplah tiga ekor babi bersaudara yang baru saja menerima warisan sepetak tanah. Dengan semangat wirausaha yang didapat dari seminar daring gratis, mereka memutuskan untuk membangun hunian masing-masing. Namun, mereka tidak menyadari bahwa tanah warisan mereka masuk dalam radar seorang pemain politik kelas kakap yang memiliki visi besar, perut buncit, dan setelan jas yang selalu tampak sedikit kekecilan.
 
-## Bab Satu: Apertur, ISO, dan Aura Kebijaksanaan
+## Bab I: Rumah Janji Manis
 
-Joko Purnomo mendaftar di kelas fotografi dasar dengan harapan sederhana: belajar cara mengambil foto yang tidak buram saat kucingnya, Si Belang, melompat dari atas lemari. Ia membayangkan akan belajar tentang segitiga emas—apertur, ISO, dan shutter speed. Namun, di hari pertama kelas di Akademi Fotografi Metafisik "Lensa Batin", ia malah disuguhi sebuah diagram segitiga yang berbeda: Aura, Vibrasi, dan Niat Murni.
+Piko, si bungsu, adalah babi yang optimistis dan mudah terbuai. Ia membangun rumahnya dengan sangat cepat menggunakan bahan-bahan yang paling mudah didapat: tumpukan jerami kering dari brosur-brosur kampanye dan baliho-baliho bekas. Dindingnya adalah janji-janji muluk, atapnya adalah harapan akan bantuan langsung tunai, dan pagarnya terbuat dari tenunan slogan-slogan kosong. "Praktis, ekonomis, dan visioner!" serunya bangga.
 
-Instrukturnya adalah Pak Tirtayasa Sinarpradipta, seorang pria paruh baya dengan kacamata berlensa ungu dan syal yang dikenakannya bahkan saat suhu ruangan mencapai 30 derajat Celsius.
+Suatu sore, sebuah mobil hitam mengilap dengan pelat nomor SRG-1 berhenti di depan rumah Piko. Keluarlah Bapak Wilmar Sangkara, S.I.Pol., M.A.P. (Magister Administrasi Perserigalaan), Calon Legislatif Tetap dari Partai Serigala Sejahtera. Dengan senyum lebar yang menampilkan terlalu banyak gigi, ia mendekati Piko.
 
-"Lupakan f-stop!" seru Pak Tirtayasa, sambil mondar-mandir di depan kelas yang berisi lima murid yang tampak sama bingungnya dengan Joko. "Angka itu hanya ilusi optik! Fotografi sejati adalah seni menangkap frekuensi! Frekuensi kebahagiaan, frekuensi kesedihan, dan yang paling sulit... frekuensi kebijaksanaan!"
+"Adik Babi yang saya hormati!" sapanya dengan suara bariton yang dilatih khusus oleh konsultan citra. "Saya lihat potensi luar biasa di sini. Tapi, rumah jerami ini, walau artistik, kurang merepresentasikan kemajuan zaman."
 
-Joko memberanikan diri mengangkat tangan. "Maaf, Pak. Jadi... untuk foto di malam hari, kita tidak perlu menaikkan ISO, tapi menaikkan... niat?"
+Pak Wilmar tidak perlu meniup. Ia cukup mengeluarkan mikrofon, berdiri di atas podium portabel yang dibawa oleh tim sukses tupainya, lalu berpidato selama satu jam penuh tentang "Proyek Strategis Pembangunan Resor Terpadu Serigala Emas". Ia menjanjikan Piko posisi sebagai manajer kebersihan kolam renang, pasokan pakan gratis seumur hidup, dan Wi-Fi super cepat.
 
-Pak Tirtayasa menatap Joko dengan tatapan seorang guru Zen yang baru saja mendengar muridnya bertanya apakah pencerahan bisa diunduh. "Tepat sekali, anak muda! Anda harus memancarkan niat 'terang' dari dalam diri Anda. Kamera akan merasakannya. Lensa adalah perpanjangan dari cakra ajna Anda."
+Terpesona oleh tsunami retorika dan visualisasi PowerPoint yang menampilkan babi-babi lain sedang bersantai di tepi kolam, Piko manggut-manggut setuju. Rumah jeraminya tidak roboh ditiup angin, melainkan dibongkar sendiri oleh Piko dengan sukarela demi "kemajuan bersama". Piko kini tinggal di tenda sementara sumbangan dari tim sukses, dengan sabar menunggu pembangunan resor yang tak pernah dimulai.
 
-Untuk tugas akhir, Pak Tirtayasa mengumumkan sebuah proyek yang menurutnya akan menjadi puncak pencapaian artistik mereka. "Kalian," katanya dengan dramatis, "akan memotret Yang Terhormat Bapak Drs. H. Argadana Wibisono, M.Si., anggota Komisi III Bidang Pertahanan Batin dan Keamanan Spiritual."
+## Bab II: Keruntuhan Program Kerja
 
-Seluruh kelas terdiam. Bapak Argadana adalah sosok politisi yang legendaris, bukan karena prestasinya, tapi karena wajahnya yang seolah dipahat dari batu granit paling keras di alam semesta. Selama lima tahun masa jabatannya, belum ada satu pun foto yang berhasil menangkapnya sedang tersenyum. Bahkan saat meresmikan taman bermain anak-anak, ekspresinya tampak seperti sedang menganalisis kerugian negara akibat ayunan yang berkarat.
+Pako, si anak tengah, lebih sinis. "Janji itu udara," cibirnya. "Yang nyata adalah program kerja." Ia membangun rumahnya dari kayu-kayu sisa proyek-proyek pemerintah desa yang mangkrak. Fondasinya adalah proposal kegiatan, dindingnya adalah papan-papan program kerja, dan jendelanya adalah bingkai-bingkai foto saat ia bersalaman dengan pejabat tingkat kecamatan. Rumahnya tampak lebih kokoh, setidaknya di atas kertas.
 
-"Tugas kalian," lanjut Pak Tirtayasa, "adalah menangkap 'Aura Kebijaksanaan Sejati' dalam sebingkai foto. Bukan senyum palsu. Bukan pose kaku. Tapi kilau subtil dari pemikiran mendalam yang tersembunyi di balik tatapan matanya."
+Pak Wilmar datang lagi, kali ini tidak dengan pidato, tapi dengan setumpuk map.
 
-Joko menelan ludah. Ini lebih sulit daripada memotret Si Belang yang sedang melakukan teleportasi singkat dari dapur ke ruang tamu.
+"Saudara Pako," katanya dengan nada serius. "Saya sangat mengapresiasi semangat proaktif Anda. Namun, setelah tim ahli kami melakukan kajian—yang terdiri dari sepupu saya seorang arsitek dan keponakan saya yang jago main SimCity—kami menemukan bahwa struktur bangunan ini tidak sesuai dengan Perda Tata Ruang No. 3 Tahun 2012."
 
-## Bab Dua: Subjek yang Tidak Bisa Berubah Ekspresi
+Pako melawan. "Saya punya izin, Pak! Ini stempelnya!" ia menunjuk stempel basah yang mulai luntur di salah satu tiang rumahnya.
 
-Sesi pemotretan diadakan di sebuah taman kota yang sengaja dikosongkan untuk acara tersebut. Bapak Argadana duduk di sebuah bangku taman, mengenakan setelan safari berwarna khaki yang seolah menyatu dengan palet warna keseriusan universal. Wajahnya datar, tatapannya lurus ke depan, seolah sedang memikirkan amandemen undang-undang tentang distribusi gravitasi yang adil.
+Pak Wilmar tersenyum tipis. "Oh, izin itu... Sayang sekali, Perda-nya baru saja kami revisi dalam rapat paripurna tadi malam. Percepatan pembangunan, Anda tahu. Rumah Anda kini berdiri di zona yang kami peruntukkan khusus untuk... lubang ke-17 lapangan golf kami."
 
-Murid-murid Pak Tirtayasa mencoba segala cara. Salah satu murid, seorang wanita bernama Rini, mencoba teknik "Vibrasi Humor". Ia menceritakan lelucon tentang dua ekor amoeba yang masuk ke bar. Bapak Argadana tidak bergeming, hanya kelopak matanya yang berkedut sedikit, mungkin karena sedang menghitung potensi pelanggaran kode etik dalam narasi lelucon tersebut.
+Pak Wilmar tidak perlu meniup. Ia hanya menjentikkan jarinya. Beberapa saat kemudian, datanglah Satuan Polisi Pamong Hutan (Satpol PH) yang dengan sopan tapi tegas membongkar rumah Pako papan demi papan, menyebutnya "penertiban aset daerah". Pako hanya bisa menatap nanar tumpukan kayu program kerjanya yang kini menjadi kayu bakar.
 
-Murid lainnya mencoba pendekatan "Niat Murni Kebahagiaan". Ia memutar video kompilasi anak anjing terpeleset di lantai dari ponselnya. Bapak Argadana menatap layar itu selama sepuluh detik penuh, lalu berkata dengan suara berat, "Struktur tulang anak anjing memang belum sempurna. Ini menimbulkan pertanyaan tentang standar keselamatan hewan domestik."
+## Bab III: Benteng Bata Berkas Legal
 
-Joko sendiri hanya bisa mengarahkan kameranya dengan pasrah. Setiap kali ia menekan tombol shutter, yang tertangkap hanyalah potret seorang pria yang sepertinya sedang merenungkan akhir dari peradaban sambil menunggu pesanan gado-gado. Tidak ada aura. Tidak ada kebijaksanaan. Yang ada hanya aura "sebentar lagi rapat".
+Piku, si sulung, adalah babi yang pendiam, berkacamata tebal, dan menghabiskan akhir pekannya membaca putusan-putusan Mahkamah Konstitusi sebagai hiburan. Ia tidak percaya pada janji maupun program di atas kertas. Ia percaya pada kekuatan hukum yang mengikat.
 
-Setelah satu jam yang terasa seperti satu dekade legislatif, Pak Tirtayasa mengumpulkan murid-muridnya. "Saya lihat kalian semua gagal," katanya tanpa basa-basi. "Kalian menggunakan pendekatan duniawi. Untuk subjek selevel Beliau, kita perlu senjata pamungkas."
+Rumahnya dibangun dari batu bata merah yang solid. Tapi bukan sembarang batu bata. Setiap bata telah dicap dengan nomor seri dan didaftarkan dalam akta notaris. Fondasinya dicor dengan campuran semen dan salinan data Badan Pertanahan Nasional. Dindingnya diperkuat dengan rangka baja argumen hukum yang kokoh, dan atapnya terbuat dari genteng keramik yang di setiap kepingnya terukir pasal-paspasal mengenai hak milik. Di depan rumahnya, terpancang sebuah plang marmer besar: "TANAH INI MILIK PIKU. SERTIFIKAT HAK MILIK NO. 1337/HL/2023\. DILINDUNGI UNDANG-UNDANG. SEGALA BENTUK INTIMIDASI AKAN DIPROSES SECARA HUKUM."
 
-## Bab Tiga: Senjata Pamungkas Bernama Filter Subliminal
+Ketika Pak Wilmar Sangkara tiba bersama rombongan lengkapnya, ia mendapati Piku sedang santai menyeruput teh di beranda.
 
-Pak Tirtayasa membuka sebuah koper alumunium kecil dengan sangat hati-hati, seolah di dalamnya tersimpan artefak kuno. Di dalamnya, terbaring di atas bantalan busa, adalah sebuah filter lensa yang tampak normal, hanya saja warnanya sedikit keemasan.
+"Bapak Piku yang terpelajar," Pak Wilmar memulai, mencoba taktik intelektual. "Visi besar membutuhkan pengorbanan kecil. Mari kita berdialog demi..."
 
-"Ini," bisiknya penuh hormat, "adalah Filter Subliminal Kebahagiaan v2.1\. Sebuah mahakarya teknologi kuantum dari sebuah laboratorium di lereng Gunung Salak. Filter ini tidak menyaring cahaya, ia menyaring... mood."
+"Tidak perlu," potong Piku dengan tenang, sambil meletakkan cangkirnya. "Dialog kita sudah diwakili oleh dokumen."
 
-Joko mengerutkan kening. "Menyaring mood?"
+Pak Wilmar mencoba meniup dengan kekuatan penuh. Ia mengerahkan segala daya retorikanya, mengancam dengan revisi undang-undang, bahkan mencoba taktik "serangan fajar" dengan mengirimkan satu truk penuh mie instan rasa rendang. Tapi rumah Piku tak bergeming.
 
-"Tepat! Filter ini memancarkan gelombang theta-gamma frekuensi rendah yang secara halus memengaruhi alam bawah sadar subjek, mendorong mereka untuk menampilkan emosi yang paling murni dan terpendam. Dalam kasus Bapak Argadana, kita akan setel ke mode 'Kegembiraan Intelektual'."
+Frustrasi, Pak Wilmar berteriak, "Saya akan datang dengan buldoser dan merobohkan rumah ilegalmu ini!"
 
-Pak Tirtayasa memasang filter itu ke lensa kamera Joko, karena menurutnya, "Aura kepasrahanmu adalah kanvas yang paling netral." Ia lalu memutar sebuah kenop kecil di sisi filter dengan tulisan "Level Euforia" dari 1 hingga 10\. Dengan penuh keyakinan, ia memutarnya ke angka 7.
+Piku menyesuaikan letak kacamatanya. "Silakan saja, Pak. Tim pengacara saya, Kura-Kura & Rekan, sudah mengantisipasinya. Selain itu, saya sudah memasang dua belas kamera CCTV yang live-streaming ke kanal YouTube 'Lawan Penggusuran Hutan Rindang'. Sudah ada tiga ribu penonton, omong-omong. Dan sepertinya Komisi Pengawas Kekayaan Penyelenggara Hutan (KPKPH) sangat tertarik dengan asal-usul dana proyek resor Bapak."
 
-"Jangan terlalu tinggi," bisiknya. "Kita tidak ingin Beliau tiba-tiba tertawa terbahak-bahak sambil membacakan data APBN. Cukup senyuman tipis seorang filsuf."
+Wajah Pak Wilmar yang tadinya merah padam berubah menjadi pucat pasi. Ia menatap kengerian pada ponsel salah satu stafnya yang menunjukkan siaran langsung Piku, lengkap dengan kolom komentar yang dipenuhi emoji babi marah dan tautan ke laporan kekayaan Pak Wilmar.
 
-Joko kembali ke posisinya, merasa seperti seorang prajurit yang diberi granat nanas untuk membuka tutup botol. Ia mengangkat kamera, mengarahkan ke Bapak Argadana yang masih setia pada pose batunya. "Permisi, Pak... bisa... uhm... memikirkan tentang neraca perdagangan yang surplus?"
+Pak Wilmar tidak lari. Seorang politisi sejati tidak pernah lari. Ia berbalik dengan anggun, merapikan dasinya, dan berkata pada timnya, "Perubahan rencana. Setelah kajian mendalam, kami menyimpulkan bahwa lokasi ini ternyata merupakan situs cagar budaya prasejarah yang sangat vital. Proyek resor kita pindahkan ke lembah sebelah."
 
-## Bab Empat: Bencana Fotogenik
-
-Joko menekan tombol shutter.
-
-Kilatan cahaya dari flash tampak normal. Suara "klik" juga terdengar biasa. Tapi efeknya sama sekali tidak biasa.
-
-Filter Subliminal Kebahagiaan v2.1 ternyata memiliki cacat produksi yang sangat spesifik. Alih-alih memproyeksikan kegembiraan ke dalam subjek, filter itu justru menyedot aura dominan dari subjek dan memproyeksikannya ke luar, ke lingkungan sekitar.
-
-Dalam sekejap, taman itu berubah.
-
-Bapak Argadana tetap duduk diam, wajahnya masih sama datarnya. Namun, asistennya yang sedang berdiri di sampingnya tiba-tiba berhenti mengipasi dan berkata dengan suara monoton, "Prioritas kita saat ini seharusnya adalah merevisi tata ruang kota untuk mengoptimalkan jalur drainase, bukan efisiensi kipas angin bambu."
-
-Dua orang petugas keamanan yang berjaga di gerbang taman mendadak menghentikan obrolan ringan mereka. Salah satunya menatap rekannya dengan tatapan tajam dan berkata, "Kawan, pernahkah kau merenungkan dampak geopolitik dari kebijakan moneter kita terhadap stabilitas kawasan?"
-
-Rini, murid yang tadi menceritakan lelucon, kini menatap sebatang pohon dengan dahi berkerut. "Struktur percabangan ini tidak efisien. Seharusnya ada rapat dengar pendapat dengan dewan pepohonan."
-
-Bahkan sekelompok burung merpati yang sedang mematuk remah roti di tanah tiba-tiba berhenti. Mereka berkumpul membentuk lingkaran kecil, seolah sedang mengadakan rapat komite, kepala mereka mengangguk-angguk dengan khidmat seolah membahas isu otonomi daerah bagi unggas.
-
-Seluruh taman dipenuhi oleh aura keseriusan yang mencekik. Semua orang, kecuali Bapak Argadana, kini memiliki ekspresi wajah yang sama persis dengannya.
-
-## Bab Lima: Karya Masterpiece yang Tak Terduga
-
-Di tengah keheningan yang penuh pemikiran berat itu, sesuatu yang ajaib terjadi. Bapak Argadana Wibisono, M.Si., melihat sekelilingnya. Ia melihat asistennya yang berdebat tentang drainase, petugas keamanan yang membahas geopolitik, dan merpati yang sedang bersidang.
-
-Untuk pertama kalinya dalam catatan sejarah publik, sudut bibirnya sedikit terangkat. Sebuah senyuman tipis, nyaris tak terlihat, namun tulus dan penuh keheranan, muncul di wajahnya. Ia mungkin berpikir, "Jadi begini rasanya berada di dalam kepalaku setiap hari."
-
-Joko, yang entah bagaimana kebal dari efek filter karena sedang melihat melalui lensa, bereaksi berdasarkan insting murni.
-
-KLIK!
-
-Ia berhasil menangkapnya. Momen itu. Senyuman mikro yang mengandung lebih banyak cerita daripada seribu pidato.
-
-Pak Tirtayasa, yang juga ikut menjadi serius dan sempat merenungkan fisika kuantum dari debu yang beterbangan, tersentak sadar saat melihat hasil foto di layar kamera Joko. Matanya berbinar.
-
-"Mahakarya!" serunya, aura keseriusannya langsung menguap. "Luar biasa! Lihat! Ini bukan senyum kebahagiaan biasa! Ini adalah senyuman ironis dari seseorang yang melihat cerminan realitasnya pada dunia! Ini adalah... paradoks kekuasaan yang tervisualisasikan! Kau berhasil, Joko! Kau tidak hanya menangkap aura kebijaksanaan, kau menangkap seluruh spektrumnya!"
-
-Joko hanya bisa menatap foto itu. Foto seorang politisi yang akhirnya tersenyum, bukan karena kebijakan yang sukses atau janji yang terpenuhi, tapi karena absurditas situasi yang diciptakan oleh sebuah filter kamera yang rusak. Mungkin, Pak Tirtayasa ada benarnya. Fotografi memang bukan cuma soal teknis, tapi juga soal berada di tempat yang tepat pada waktu yang paling aneh.
+Dengan itu, ia dan rombongannya pergi secepat mereka datang, meninggalkan Piku yang kembali menyeruput tehnya dengan damai di dalam benteng birokrasinya yang tak tertembus.
 
 ---
 
-**Illustration:** "A politician with a perpetually stern face, sitting on a park bench, has a tiny, almost imperceptible smile of amusement. Around him, a bizarre scene of misplaced gravitas unfolds: two security guards are in a deep, serious debate; a group of pigeons has arranged themselves in a circle on the ground as if holding a legislative meeting; and a photography instructor with a purple scarf is looking at his camera's display with an expression of pure artistic ecstasy. The overall atmosphere is hilariously serious."
+**Illustration:** "A calm, nerdy pig wearing thick glasses sits on the porch of a solid brick house, sipping tea. In front of the house, a furious wolf in a tight business suit is yelling, his face red, while holding a rolled-up blueprint for a golf course. In the background, a team of squirrel assistants looks panicked, one of them showing the wolf a smartphone screen with a live-stream video on it."

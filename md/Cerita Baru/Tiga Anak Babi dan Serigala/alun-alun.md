@@ -1,77 +1,83 @@
-# Sebuah Ode untuk Blok Paving yang Merana
+# Perkara Izin Mendirikan Bangunan di Sudut Lapangan Kota
 
-Budi mendaftar kelas fotografi dengan satu tujuan sederhana: agar foto kue lapis legit untuk toko daringnya tidak lagi tampak seperti artefak geologis yang baru diangkat dari situs purbakala. Ia membayangkan akan belajar tentang segitiga eksposur, rule of thirds, dan mungkin cara membuat makanan tampak lebih menggiurkan. Ia sama sekali tidak siap untuk bertemu Pak Komet dan cabang ilmunya yang ia sebut sebagai "Fotografi Getaran Sub-atomik".
+Kisah ini menyoroti ambisi wirausaha tiga saudara babi yang penuh semangat namun minim pemahaman tata kota. Rencana besar mereka untuk mendominasi lanskap kuliner di dekat alun-alun kota yang prestisius terpaksa berhadapan dengan birokrat paling berdedikasi—dan mungkin paling berangin—di seluruh penjuru negeri. Konflik mereka bukanlah tentang siapa yang akan dimakan untuk makan malam, melainkan tentang pelanggaran Garis Sempadan Bangunan dan estetika ruang publik.
 
-## Babak Satu: Instruksi yang Melampaui Lensa
+## Ambisi Wirausaha dan Pondasi Jerami
 
-"Lupakan megapiksel!" seru Pak Komet, jubah batiknya yang kebesaran berkibar-kibar ditiup angin sepoi-sepoi Alun-Alun Kota Angin-Angin. "Lupakan aperture, lupakan ISO! Itu semua adalah belenggu materialistis yang mengikat jiwa artistik kalian pada realitas superfisial!"
+Di Kota Angin-Angin, terdapat sebuah alun-alun kebanggaan warganya: Alun-Alun Harmoni Sejahtera. Tempat ini bukan sekadar lapangan rumput. Ia adalah mahakarya perencanaan kota, dengan petak-petak bunga yang simetris, jalur pejalan kaki dari batu andesit yang dipoles setiap pagi, dan sebuah peraturan tidak tertulis yang melarang siapa pun untuk berpikir mendirikan bangunan yang tidak selaras dengan "Konsep Estetika Terpadu" yang digagas bapak pendiri kota (seekor bekantan dengan gelar doktor honoris causa di bidang Feng Shui Arsitektural).
 
-Di hadapannya, enam murid menatap dengan ekspresi yang merupakan campuran antara kebingungan, kekaguman, dan penyesalan karena telah membayar lunas di muka. Budi, salah satunya, mencengkeram kamera DSLR pinjamannya begitu erat hingga buku-buku jarinya memutih. Di benaknya, gambar kue lapis legit buatannya yang tampak miring dan gelap berkelebat.
+Di tepi alun-alun inilah tiga saudara babi—Gembul, Piko, dan Broro—melihat peluang emas. Mereka adalah generasi baru babi yang menolak takdir agraris dan lebih tertarik pada startup.
 
-"Hari ini," lanjut Pak Komet, matanya menyapu keramaian alun-alun dengan tatapan seorang elang yang mencari mangsa filosofis, "kita tidak akan memotret objek. Kita akan memotret ketiadaan."
+"Kita akan bangun tiga kios di sini!" seru Gembul, yang paling optimistis dan paling tidak sabaran. "Lokasi premium, foot traffic tinggi. Aku akan bikin kios sate kelinci!"
 
-Seorang murid bernama Mawar, yang mengenakan baret dan syal meskipun cuaca cukup gerah, mengangkat tangan dengan gemetar. "M-maksud Bapak... memotret ruang kosong, begitu, Pak?"
+Piko, yang lebih artistik dan sering menghabiskan waktu di kedai kopi merenungkan makna di balik ampas, menimpali, "Bukan sekadar kios, Gembul. Kita akan menciptakan culinary experience. Aku akan membuat coffee shop dengan konsep ranting-ranting jati. Sangat otentik."
 
-Pak Komet tersenyum tipis, senyum seseorang yang baru saja mendengar pertanyaan fundamental alam semesta dari seekor plankton. "Bukan, Mawar. Bukan ruang kosong. Tapi resonansi kekosongan yang ditinggalkan oleh peristiwa yang tidak pernah terjadi. Kita akan menangkap gema dari harapan yang pupus. Subjek kita hari ini adalah... penyesalan."
+Broro, yang paling pragmatis dan sudah memiliki sertifikat keahlian beton dari kursus online, hanya mengangguk. "Yang penting pondasinya kuat," gumamnya sambil mengukur tanah dengan tatapan seorang insinyur.
 
-Keheningan yang canggung menyelimuti kelompok kecil itu, hanya dipecah oleh suara penjual es putar yang lewat dan pekikan riang anak-anak yang mengejar merpati. Joko, seorang penggila gawai di ujung barisan, berbisik pada Budi, "Penyesalan itu pakai lensa kit bisa nggak, ya? Atau harus lensa makro?"
+Tanpa membuang waktu—dan tanpa mengurus Izin Mendirikan Bangunan (IMB)—Gembul langsung bekerja. Dalam satu hari, berdirilah sebuah bangunan reyot yang ia sebut "Kios Sate Kelinci Barokah (Daging Dijamin Bukan Kelinci, Hanya Bentuknya Saja)". Bangunan itu sepenuhnya terbuat dari jerami yang diikat dengan tali rafia. Menurut Gembul, ini adalah pendekatan arsitektur sustainable dan agile. Menurut orang lain, ini adalah sarang tikus yang menunggu untuk terjadi.
 
-Budi hanya bisa menggeleng pelan. Ia mulai curiga bahwa untuk memotret kue lapisnya dengan baik, ia mungkin lebih butuh jasa seorang psikolog daripada seorang guru fotografi.
+## Serigala dari Dinas Tata Ruang
 
-## Babak Dua: Penemuan Subjek Utama
+Kabar tentang anomali arsitektur di tepi Alun-Alun Harmoni Sejahtera sampai ke telinga Pak Wawan Serigala, S.Sn., M.TataKota. Pak Wawan bukanlah serigala biasa. Ia adalah Kepala Divisi Pengawasan Estetika dan Ketertiban Umum. Ia tidak tertarik pada daging babi; ia terobsesi pada garis lurus, palet warna yang serasi, dan penegakan Peraturan Daerah Nomor 7 Tahun 1982 tentang Kerapian Pagar.
 
-Pak Komet mengabaikan kebingungan massal murid-muridnya. Ia berjalan dengan langkah-langkah teatrikal, berhenti sesekali untuk menyipitkan mata pada bangku taman, lalu menggeleng dramatis. "Terlalu banyak kebahagiaan di sini. Kontaminasi emosi positif." Ia lalu menunjuk pada sebuah pohon beringin. "Terlalu agung. Arogan."
+Dengan membawa clipboard dan meteran laser, Pak Wawan mendatangi lokasi. Matanya menyipit saat melihat kios jerami Gembul yang miring tiga derajat ke kiri dan mengeluarkan aroma bakaran arang yang jelas-jelas tidak sesuai dengan aroma terapi bunga lavender yang seharusnya mendominasi alun-alun.
 
-Mereka mengikutinya seperti sekawanan anak itik yang tersesat di dimensi lain. Akhirnya, Pak Komet berhenti di tengah-tengah area paving blok yang luas. Ia membungkuk, menatap tanah dengan intensitas seorang ahli bedah yang akan melakukan operasi paling rumit dalam karirnya.
+"Selamat siang," sapa Pak Wawan dengan nada datar yang mengerikan. "Saya dari dinas. Bisa saya lihat izin dan gambar teknis bangunan ini?"
 
-"Ah... ini dia," desisnya.
+Gembul, yang sedang mengipasi sate, menjawab dengan cengiran. "Ini konsepnya gerilya, Pak. Cepat, efisien. Nanti kalau sudah untung baru kita urus surat-suratnya."
 
-Semua murid ikut membungkuk, berusaha melihat apa yang dilihat guru mereka. Yang ada di sana hanyalah jajaran paving blok heksagonal yang monoton dan seragam.
+Wajah Pak Wawan mengeras. "Ini bukan hanya pelanggaran administratif. Ini adalah kejahatan terhadap harmoni visual! Jerami ini memiliki indeks bias cahaya yang tidak terstandarisasi!"
 
-"Lihat," kata Pak Komet, menunjuk satu blok paving spesifik yang tidak ada bedanya dengan ribuan saudaranya yang lain. "Blok ini. Rasakan auranya."
+Gembul tidak mengerti separuh dari kata-kata itu. "Jadi... boleh jualan, Pak?"
 
-Budi menatap paving blok itu. Warnanya abu-abu. Ada sedikit retakan di sudutnya, dan bekas permen karet yang sudah mengeras. Tidak ada aura apa pun kecuali aura kebosanan.
+Pak Wawan menarik napas dalam-dalam. Bukan karena marah, tapi karena ia sedang mempersiapkan prosedur standar operasional untuk pembongkaran non-mekanis. "Dengan kewenangan yang diberikan kepada saya," katanya dengan suara berat, "saya akan melakukan Uji Ketahanan Angin Skala Mikro."
 
-"Ini," Pak Komet mengumumkan dengan suara bergetar, "adalah Paving Blok Penyesalan Fana. Bertahun-tahun lalu, seorang pemuda berjanji akan bertemu kekasihnya di titik ini untuk melamarnya. Tapi ia terjebak macet karena ada parade diskon panci. Ia terlambat dua jam. Gadis itu telah pergi, hatinya hancur. Getaran penyesalan pemuda itu meresap ke dalam pori-pori semen blok ini."
+Ia lalu mengembuskan napas dengan kekuatan yang terukur—sebuah teknik yang ia pelajari di seminar "Teknik Hembusan Terkalibrasi untuk Penertiban Bangunan Liar". Wuuusssshhh! Kios jerami Gembul langsung terbang berhamburan, menyisakan Gembul yang memegang tusuk sate dengan tatapan kosong.
 
-Joko langsung mengeluarkan ponselnya dan membuka aplikasi kompas. "Berapa koordinat pastinya, Pak? Biar fokusnya presisi."
+## Eskalasi Ranting dan Mediasi yang Gagal
 
-Mawar sudah mulai terisak pelan. "Kasihan sekali pemuda itu... saya bisa merasakannya, Pak! Getarannya... seperti... seperti sinyal Wi-Fi yang lemah."
+Gembul berlari tunggang langgang ke lokasi proyek Piko, yang berada lima puluh meter di sebelahnya. Kios Piko, sebuah kafe bernama "Ruang Ranting", hampir selesai. Kios itu terbuat dari ranting-ranting kayu jati yang dipungut dan disusun secara—menurut Piko—artistik. Kelihatannya seperti sarang burung raksasa yang gagal ujian kelayakan.
 
-Budi menatap kameranya, lalu menatap paving blok itu. Ia mencoba membayangkan bagaimana cara menangkap "getaran penyesalan" dengan sensor APS-C. Apakah penyesalan itu punya white balance sendiri? Apakah lebih baik di-render dalam format JPEG atau RAW?
+"Piko! Ada serigala gila dari pemda!" teriak Gembul.
 
-"Tugas kalian," kata Pak Komet, menegakkan tubuhnya dengan bangga. "Abadikan esensi penderitaan paving blok ini. Satu foto. Hanya satu. Tunjukkan padaku jiwa yang meratap dari sebongkah beton."
+Tak lama, Pak Wawan tiba dengan langkahnya yang mantap. Ia memandangi "Ruang Ranting" dengan ekspresi seseorang yang baru saja melihat nanas ditaruh di atas piza.
 
-## Babak Tiga: Epifani Lapis Legit
+"Ini... apa ini?" desisnya. "Struktur penyangganya tidak memiliki integritas. Sambungan antar-rantingnya hanya diikat dengan tali ijuk. Ini bahkan lebih parah dari yang tadi. Ini adalah mimpi buruk seorang arsitek!"
 
-Selama dua puluh menit berikutnya, pemandangan sureal pun tercipta. Enam orang dewasa merayap di tanah, mengarahkan lensa kamera dari berbagai sudut ke satu paving blok yang tampak sangat biasa. Joko mencoba menggunakan flash eksternal, yang hanya membuat bekas permen karet tampak lebih menjijikkan. Mawar berbaring telungkup, memotret dengan mode monokrom sambil menangis.
+Piko maju dengan percaya diri. "Bapak tidak mengerti seni. Ini adalah dekonstruksi ruang, sebuah kritik terhadap arsitektur modern yang kaku."
 
-Budi merasa putus asa. Ia sudah mencoba berbagai setelan. Aperture f/1.8, f/8, f/22\. Shutter speed cepat, lambat. ISO 100, 3200\. Hasilnya tetap sama: foto sebuah paving blok abu-abu yang membosankan. Tidak ada penyesalan, tidak ada getaran, yang ada hanya frustrasi.
+"Saya sangat mengerti seni," balas Pak Wawan. "Dan seni yang baik tidak akan roboh jika seekor merpati hinggap di atapnya. Saya beri Anda waktu lima menit untuk membongkarnya sendiri."
 
-Pikirannya melayang kembali ke kue lapis legit di rumah. Kue itu punya lapisan yang jelas, warna cokelat dan kuning yang kontras. Kue itu nyata. Kue itu tidak punya masalah eksistensial. Kue itu hanya ingin difoto dengan baik agar laku terjual.
+Tentu saja, Piko menolak. Maka, Pak Wawan kembali melakukan Uji Ketahanan Angin, kali ini dengan skala yang sedikit lebih besar. WUUUUUUSSSSHHH! Kafe "Ruang Ranting" ambruk menjadi tumpukan kayu bakar yang sangat estetis. Gembul dan Piko kini sama-sama menjadi wirausahawan tunawisma.
 
-Tepat saat itu, pandangannya tertumbuk pada sebuah keluarga yang sedang piknik tak jauh dari sana. Mereka membuka sebuah kotak bekal, dan di dalamnya... ada seloyang kue lapis legit. Anak kecil di keluarga itu mengambil sepotong, matanya berbinar-binar penuh kebahagiaan murni.
+## Benteng Bata dan Debat Publik
 
-Sebuah ilham menyambar Budi. Bukan ilham fotografi transendental, tapi ilham yang jauh lebih praktis dan lezat.
+Dengan panik, keduanya berlari ke tempat Broro. Di sana, mereka melihat pemandangan yang berbeda. Broro telah membangun sebuah benteng. Bukan sekadar kios, tapi sebuah bunker beton bertulang dengan dinding bata ekspos setebal tiga puluh sentimeter, jendela kaca anti peluru (yang ia beli dari toko perlengkapan militer bekas), dan pintu baja. Di atasnya ada papan nama besar: "FOTOCOPY & JUAL MATERAI BRORO JAYA ABADI".
 
-Ia mengabaikan paving blok terkutuk itu. Ia mengarahkan lensanya ke arah keluarga tersebut, melakukan zoom, dan dengan hati-hati mengatur fokus pada potongan kue lapis di tangan si anak. Ia mengatur komposisinya, memastikan cahaya sore yang lembut jatuh dengan pas di atas lapisan-lapisan kue yang sempurna. Ia menekan tombol rana. Klik.
+Bangunan itu kokoh, solid, dan sama sekali tidak nyambung dengan alun-alun. Ia tampak seperti kesalahan render dalam sebuah video game.
 
-Ia memotret kebahagiaan yang terpenuhi. Antitesis dari penyesalan yang hampa.
+Pak Wawan tiba, napasnya sedikit terengah-engah. Ia menatap bangunan Broro. Untuk pertama kalinya hari itu, ia terdiam. Ia mengukur ketebalan dinding dengan matanya yang terlatih. Ia mengetuk-ngetuk bata itu. Solid.
 
-Saat waktu kelas berakhir, semua murid menunjukkan hasil karyanya kepada Pak Komet. Joko menunjukkan foto paving blok yang tajam secara klinis. Mawar memperlihatkan gambar buram yang ia beri judul "Ratapan Semen".
+"Ini," kata Pak Wawan akhirnya, dengan nada hormat yang enggan, "adalah bangunan yang sangat kokoh. Sekaligus yang paling jelek yang pernah saya lihat seumur hidup saya."
 
-Lalu giliran Budi. Dengan ragu, ia menunjukkan fotonya.
+Ia mencoba Uji Ketahanan Angin level maksimum. WUUUUUUUUUUUSSSSSHHHHHHH! Angin kencang menerpa bangunan Broro. Beberapa daun dari pohon di dekatnya rontok. Papan nama "BRORO JAYA ABADI" bergetar sedikit. Tapi bangunan itu tidak bergeming.
 
-Pak Komet menatap layar kamera Budi untuk waktu yang sangat lama. Wajahnya tidak terbaca. Budi sudah pasrah akan diceramahi habis-habisan.
+Pak Wawan tampak frustrasi. Ia tidak bisa menghancurkannya. Namun, keributan itu telah menarik perhatian warga kota. Alun-alun kini dipenuhi penonton.
 
-Tiba-tiba, Pak Komet tertawa terbahak-bahak. Tawa yang menggema, penuh pencerahan. "Brilian! Sungguh jenius!" serunya, menepuk punggung Budi dengan keras.
+Menyadari ia tidak bisa menang dengan cara lama, Pak Wawan beralih ke senjata pamungkas seorang birokrat terdidik: debat publik. Ia mengambil toa dari mobil dinasnya. "Baik! Saudara Broro! Karena metode fisik tidak berhasil, saya menantang Anda dalam sebuah Debat Terbuka tentang Relevansi Estetika Urban dalam Pembangunan Ekonomi Lokal!"
 
-Budi terperangah. "Hah? Tapi, Pak... itu kan cuma kue lapis..."
+## Kesimpulan yang Tidak Terduga di Tengah Alun-Alun
 
-"Justru itu!" potong Pak Komet. "Murid lain terjebak dalam perangkap harfiah! Mereka mencoba memotret penyesalan! Tapi kamu, Budi, kamu melampauinya! Kamu mengerti bahwa untuk benar-benar memahami ketiadaan, kita harus mengabadikan kehadiran! Untuk memahami penyesalan, kamu memotret lawannya yang paling hakiki: kebahagiaan dari keinginan yang terpenuhi dalam wujud kue lapis! Kamu tidak memotret gema dari peristiwa yang tidak terjadi, kamu memotret realitas dari kenikmatan yang sedang terjadi! Ini... ini adalah Fotografi Getaran Sub-atomik level master!"
+Debat pun digelar dadakan di tengah Alun-Alun Harmoni Sejahtera. Pak Wawan mengeluarkan proyektor mini dan menampilkan presentasi PowerPoint berjudul "Sinergitas Ruang Visual dan Kebahagiaan Komunal". Ia membahas tentang teori warna, golden ratio, dan dampak psikologis dari bangunan yang tidak simetris.
 
-Budi menatap foto kue lapisnya, lalu ke wajah Pak Komet yang berseri-seri. Ia tidak mengerti apa pun, tapi ia memutuskan untuk mengiyakan saja. Mungkin, jalan menuju foto produk yang bagus memang harus melalui paving blok penyesalan terlebih dahulu.
+Ketika giliran Broro, ia hanya maju ke depan mikrofon dan berkata, "Bangunan saya mungkin jelek, Pak. Tapi ia menciptakan lapangan kerja untuk dua saudara saya yang baru saja di-PHK secara sepihak. Kios ini juga akan membayar pajak, yang dananya bisa Bapak gunakan untuk membeli meteran laser yang lebih canggih."
+
+Penonton terbelah. Para seniman dan pensiunan mendukung Pak Wawan. Para pedagang pasar dan ibu-ibu rumah tangga bersorak untuk Broro.
+
+Di tengah kebingungan itu, Walikota Kota Angin-Angin, seekor kapibara yang terkenal bijaksana bernama Pak Masbro, memberikan solusi. "Begini saja," katanya dengan tenang. "Bangunan Broro boleh tetap berdiri karena alasan ekonomi. TETAPI, fasadnya harus didesain ulang oleh Pak Wawan agar sesuai dengan estetika alun-alun. Pak Wawan akan menjadi konsultan seninya, dan Broro tetap pemiliknya. Gembul dan Piko bisa mengelola kantin di dalamnya."
+
+Dan begitulah akhirnya. Kios fotokopi Broro yang kokoh itu kini dilapisi dengan panel-panel kayu artistik dan taman vertikal yang dirancang oleh Pak Wawan. Dari luar, ia tampak seperti galeri seni. Dari dalam, ia tetaplah sebuah kios fotokopi yang menjual materai dan sate (yang kini resmi bernama "Sate Harmoni Sejahtera"). Pak Wawan mendapatkan keindahan visualnya, dan tiga babi kecil itu mendapatkan bisnis mereka. Semua pihak puas, membuktikan bahwa kompromi yang paling aneh sekalipun bisa menyelesaikan masalah perkotaan yang paling rumit.
 
 ---
 
-**Illustration:** "A dramatic, low-angle shot of an eccentric photography teacher with a wild look in his eyes and wearing an oversized batik robe, pointing theatrically at a single, unremarkable paving stone in a town square. Around him, his students look utterly confused: one is checking his camera manual, another is squinting trying to see the 'art', and a third student, Budi, is secretly aiming his camera at a family in the distance enjoying a slice of layer cake."
+**Illustration:** "A hyper-detailed, slightly surreal scene in a pristine town square. In the center, a well-dressed wolf in a suit (Pak Wawan) is pointing at a PowerPoint slide with complex diagrams. Across from him, a stout pig in a construction helmet (Broro) stands proudly in front of a ridiculously overbuilt brick kiosk. A crowd of various anthropomorphic animals watches with great interest, some holding popcorn, others taking notes."

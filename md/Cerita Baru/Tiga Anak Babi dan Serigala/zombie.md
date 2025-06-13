@@ -1,65 +1,77 @@
-# Seni Mengabadikan Momen yang Agak Terlalu Hidup
+# Krisis Gula di Tengah Musibah Mayat Berjalan
 
-Dodo mendaftar di kelas fotografi dasar hanya dengan satu tujuan mulia: agar foto-foto kucing liar di gang rumahnya bisa lebih estetik dan layak diunggah ke media sosial. Ia membayangkan akan belajar tentang aperture, ISO, dan mungkin sedikit tentang cara mengedit foto agar langitnya lebih biru dari kenyataan. Ia sama sekali tidak menyangka bahwa instruktur kelasnya, seorang pria paruh baya eksentrik bernama Arjuna Sastrowardoyo, memiliki kurikulum yang jauh melampaui standar departemen pendidikan mana pun di planet ini.
+Tiga bersaudara Pigarro, keturunan terakhir dari klan babi terpandang, memutuskan bahwa inilah saatnya untuk mandiri. Bukan karena dorongan mulia untuk menempa takdir, melainkan karena ibu mereka sudah lelah mencucikan baju dan mengingatkan mereka untuk tidak meninggalkan remah-remah biskuit di sofa. Namun, kemandirian mereka bertepatan dengan sebuah fenomena sosial yang sedikit merepotkan: wabah mayat hidup yang membuat harga properti anjlok, tetapi biaya asuransi jiwa meroket. Di tengah kekacauan ini, seorang tetangga baru hanya menginginkan satu hal sederhana, yang sayangnya, memicu serangkaian kesalahpahaman katastropik.
 
-## Pelajaran Pertama: Filosofi di Balik Lensa
+## Filosofi Jerami dan Optimisme yang Rapuh
 
-Kelas Fotografi Dasar 101 diadakan di sebuah ruang serbaguna kelurahan yang aroma khasnya merupakan perpaduan antara kapur barus, sisa nasi kotak rapat PKK kemarin, dan ambisi yang terkubur. Instrukturnya, Pak Arjuna, adalah seorang pria dengan rambut gondrong yang diikat seadanya dan kacamata yang salah satu tangkainya disambung dengan selotip hitam.
+Gembul Pigarro, si sulung, adalah seorang pemikir bebas, penganut paham "cukupisme", dan secara umum, agak malas. Baginya, ancaman mayat berjalan adalah masalah pola pikir. "Mereka itu cuma pejalan kaki yang kurang motivasi," katanya pada adik-adiknya. "Yang kita butuhkan bukan benteng, tapi atmosfer yang positif."
 
-"Selamat datang, para calon penangkap jiwa!" sapanya di hari pertama, dengan nada dramatis yang membuat beberapa peserta salah tingkah. "Lupakan semua yang kalian tahu tentang fotografi. Memotret bunga? Basi! Memotret matahari terbenam? Klise! Itu semua adalah subjek yang pasrah! Mereka tidak punya pilihan selain diam dan terlihat cantik."
+Maka, ia membangun rumahnya dari jerami. Bukan sembarang jerami, melainkan jerami pilihan yang ia kumpulkan dari belakang lumbung petani yang sedang liburan. Strukturnya, jika boleh disebut demikian, lebih mirip sebuah instalasi seni daripada tempat tinggal. Di depannya ia pasang papan bertuliskan "SELAMAT DATANG, MOHON JANGAN BAWA OTAK DARI LUAR" dan sebuah keset dengan gambar bunga matahari. Untuk pertahanan, ia membuat orang-orangan sawah yang dipakaikan topi fedora dan kacamata hitam. Gembul sangat bangga. Rumah itu, menurutnya, tidak memancarkan aura "makanan lezat di dalam", melainkan "pesta teh filosofis sedang berlangsung, silakan bergabung jika Anda sudah tidak lagi bernafsu pada daging".
 
-Pak Arjuna berjalan mondar-mandir di depan kelas. "Fotografi sejati," lanjutnya, sambil menunjuk sebuah foto buram di proyektor yang tampak seperti pertarungan antara seekor ayam dan mesin cuci, "adalah tentang menangkap subjek yang dinamis! Subjek yang punya kehendak! Subjek yang... tidak akan mengeluh jika hasil fotonya jelek karena mereka punya prioritas lain!"
+Dari kejauhan, terdengar lenguhan serak khas para zombi, tetapi Gembul hanya menganggapnya sebagai suara kolektif warga yang sedang mengeluhkan kemacetan pagi.
 
-Dodo, yang duduk di barisan depan, hanya bisa mengangguk pelan sambil memeluk erat kamera barunya. Ia hanya ingin memotret Mochi, kucing oranye favoritnya, yang hobinya hanya tidur. Sepertinya Mochi masuk dalam kategori subjek pasrah yang dibenci Pak Arjuna.
+## Proyek Ranting Artistik dan Kesombongan Struktural
 
-"Untuk pertemuan minggu depan," Pak Arjuna mengumumkan dengan mata berbinar, "kita akan langsung praktik. Saya sudah siapkan beberapa model khusus. Mereka sedikit pemalu dan tidak banyak bicara, tapi sangat ekspresif dengan caranya sendiri. Pastikan baterai kamera kalian penuh dan siapkan lensa terbaik kalian untuk low-light photography."
+Gembil Pigarro, si anak tengah, adalah kebalikannya. Ia adalah seorang teknokrat, pengikut tren, dan pelanggan setia kanal video "Bangun Sendiri Shelter Kiamatmu dalam 30 Menit". Ia mencemooh kesederhanaan Gembul. "Jerami? Itu tidak sustainable, Kak! Tidak aerodinamis!"
 
-## Model Praktik yang Disediakan oleh Instruktur
+Rumah Gembil terbuat dari ranting. Tapi bukan sembarang ranting. Ini adalah "ranting artisanal hasil kurasi" yang ia kumpulkan sendiri. Ia menyusunnya dalam pola geometris yang rumit yang katanya terinspirasi dari arsitektur sarang lebah vegan. Atapnya terbuat dari dedaunan besar yang dianyam dengan teknik macrame. Secara estetika, rumah itu tampak mengagumkan, seolah-olah sebuah kafe kopi kekinian memutuskan untuk tumbuh di tengah hutan. Secara struktural, rumah itu memiliki integritas yang setara dengan setumpuk kartu remi di tengah badai.
 
-Minggu berikutnya, kelas tidak diadakan di ruang utama, melainkan di gudang belakang balai serbaguna yang lebih remang dan berdebu. Pak Arjuna menyambut murid-muridnya dengan senyum seorang ilmuwan gila yang baru saja berhasil menyilangkan durian dengan telepon genggam.
+"Ini bukan cuma rumah," jelas Gembil sambil menyetel panel surya seukuran piring makan untuk mengisi daya power bank\-nya. "Ini adalah sebuah statement. Sebuah pernyataan bahwa bahkan di tengah apokalips, kita tetap bisa tampil gaya dan ramah lingkungan."
 
-"Baiklah, para maestro! Siap untuk tantangan?" tanyanya retoris. "Hari ini kita akan belajar memotret gerak, emosi, dan ketegangan. Jangan takut, model-model kita sudah jinak."
+Gembluk, si bungsu, hanya bisa memijat pelipisnya melihat kelakuan kedua kakaknya.
 
-Dengan gerakan teatrikal, ia membuka sebuah pintu besi tua di ujung gudang. Dari kegelapan di baliknya, tiga sosok muncul perlahan. Mereka berjalan dengan langkah yang diseret, tubuh yang sedikit bungkuk, dan tatapan kosong. Salah satunya mengenakan seragam hansip yang kancingnya salah pasang. Yang lain, seorang wanita, rambutnya acak-acakan tapi masih berusaha merapikannya dengan gerakan lambat yang canggung. Mereka mengeluarkan suara erangan pelan, yang terdengar lebih mirip keluhan seseorang yang baru sadar cicilan KPR-nya belum lunas.
+## Tetangga Baru dan Alergi yang Meruntuhkan Peradaban
 
-Ruangan itu hening seketika. Dodo membeku, tangannya gemetar. Itu... zombi. Bukan zombi cepat dan ganas seperti di film-film Star Battles, tapi zombi versi lambat, bingung, dan tampak butuh secangkir kopi.
+Di bukit seberang, baru saja pindah seekor serigala bernama Suroso. Suroso adalah serigala paruh baya yang sopan, sedikit canggung, dan menderita rinitis alergi yang parah. Ia sama sekali tidak peduli pada wabah zombi; prioritas utamanya saat ini adalah menyeduh secangkir teh tubruk hangat untuk menenangkan diri setelah lelah pindahan. Saat itulah ia menyadari bencana terbesar dalam hidupnya: gulanya habis.
 
-"Pak... i-itu..." seorang peserta wanita bernama Laras angkat bicara, bukan dengan nada takut, melainkan penasaran. "Ini color grading\-nya sengaja dibuat pucat kehijauan atau memang properti pencahayaannya, Pak?"
+Dengan membawa cangkir kosong, Suroso berjalan menuruni bukit. Ia melihat tiga bangunan baru. Yang pertama, sebuah gundukan jerami yang tampak hangat. "Ah, tetangga yang bersahaja," pikirnya. Ia pun mengetuk pintu jerami itu dengan sopan.
 
-Pak Arjuna tertawa bangga. "Bukan dua-duanya, Mbak Laras! Inilah model kita! Kenalkan, Ujang, Siti, dan Kosim. Mereka adalah relawan dari program 'Revitalisasi Estetika Temporer' saya."
+"Permisi...!"
 
-## Aturan Emas Fotografi Mayat Hidup
+Gembul, yang sedang bermeditasi, terlonjak kaget. Ia mengintip lewat celah jerami dan melihat moncong besar dengan gigi-gigi tajam. Di otaknya yang dipenuhi optimisme, alarm bahaya akhirnya berbunyi, meski dengan nada yang salah. "ZOMBI MUTAN! DIA BISA BICARA!" pekiknya dalam hati.
 
-"Tenang, tenang! Mereka tidak berbahaya!" seru Pak Arjuna, melihat kepanikan di wajah sebagian besar muridnya. "Mereka hanya... sedikit tidak hidup. Saya menyuntikkan serum khusus hasil riset pribadi saya, terbuat dari ekstrak jamur langka dan minuman energi kadaluwarsa. Efeknya membuat mereka bergerak lambat dan sangat fotogenik. Satu-satunya insting mereka adalah mencari komposisi cahaya yang bagus."
+"Anu... Mas... Boleh minta gul... gul... HATCHIII!" Tepat saat itu, debu jerami yang beterbangan masuk ke hidung Suroso. Ia bersin dengan kekuatan setara mesin jet ukuran sedang.
 
-Terbukti, zombi berhansip Ujang tiba-tiba berhenti di bawah satu-satunya bola lampu yang masih menyala, memiringkan kepalanya, seolah menemukan key light yang sempurna untuk menonjolkan tekstur kulitnya yang pucat.
+HUUUUFFFF... PUFFFF!
 
-Pak Arjuna lalu menjelaskan aturan mainnya.  
-"Satu: Gunakan flash! Cahaya kilat menarik perhatian mereka dan membuat mereka 'berpose'. Jangan khawatir, retina mereka sudah tidak berfungsi secara optimal."  
-"Dua: Fokus pada mata! Mata adalah jendela jiwa, bahkan jika jiwanya sedang cuti panjang tanpa batas waktu."  
-"Tiga: Jaga jarak aman. Bukan untuk keselamatan kalian, tapi untuk mendapatkan framing yang lebih baik. Prinsip rule of thirds tetap berlaku!"  
-"Dan yang terpenting," Pak Arjuna mengeluarkan sebuah sachet dari sakunya, "jika salah satu dari mereka terlalu agresif dalam mencari sudut foto, mereka punya satu kelemahan. Aroma MSG pekat dari bumbu mi instan rasa soto spesial. Mereka membencinya lebih dari apa pun."
+Embusan dahsyat itu membuat rumah jerami Gembul tercerai-berai seperti dandelion yang ditiup. Jerami beterbangan ke segala arah, menyingkap Gembul yang duduk bersila dengan ekspresi kaget yang luar biasa. Suroso, yang matanya berair karena alergi, hanya bisa melihat siluet babi yang berlari tunggang langgang sambil berteriak, "SERANGAN PSIKOKINETIK!"
 
-## Kekacauan Berbingkai Sempurna
+## Insiden Kedua dan Kesalahpahaman Aerodinamis
 
-Sesi pemotretan pun dimulai dalam suasana yang sureal. Dodo, yang masih setengah tidak percaya, mencoba memberanikan diri. Ia mengarahkan lensanya pada zombi Siti, yang sedang menatap dinding dengan ekspresi yang bisa diinterpretasikan sebagai perenungan mendalam tentang fana.
+Gembul berlari ke rumah Gembil. "Tutup pintunya! Ada serigala super dengan kemampuan paru-paru penghancur!"
 
-KLIK!
+Gembil tertawa meremehkan. "Tenang, Kak. Rumahku dirancang untuk menahan guncangan. Aerodinamikanya sempurna."
 
-Lampu kilat dari kamera Dodo menyala. Seketika, Siti menoleh. Matanya yang kusam terpaku pada Dodo. Ia mulai berjalan ke arahnya, bukan dengan cepat, tapi dengan gaya seorang model di atas catwalk yang kelelahan.
+Tak lama, Suroso tiba, masih memegang cangkir kosongnya. Ia tampak lebih putus asa. "Maaf... saya tidak sengaja... Saya cuma mau pinjam gu... gu... HATCHOOO!" Kali ini, serbuk sari dari bunga-bunga liar yang menempel di ranting-ranting "artisanal" Gembil yang jadi pemicunya.
 
-Panik, Dodo mundur. Tangannya yang gemetar tanpa sengaja menekan tombol yang salah di kameranya, mengaktifkan mode burst-flash. Lampu kilatnya kini berkedip-kedip cepat seperti di diskotek.
+HUUUUFFFF... PUFFFF!
 
-Efeknya sungguh di luar dugaan. Zombi Siti, terpesona oleh kerlipan cahaya, berhenti dan mulai berpose. Satu tangan di pinggang, kepala dimiringkan, tatapan kosongnya kini terlihat seperti ekspresi haute couture. Zombi Kosim, yang tadinya asyik mengamati bayangannya sendiri, melihat kerlipan itu dan ikut bergabung, mencoba merebut perhatian dengan pose yang lebih dramatis, mengangkat kedua tangannya ke atas. Terjadilah persaingan pose yang hening dan lambat di antara dua mayat hidup.
+Bersin kedua Suroso menciptakan getaran frekuensi tinggi yang aneh. Struktur ranting Gembil, yang memang sudah goyah, bergetar hebat sejenak sebelum akhirnya ambruk ke dalam tumpukan kayu yang sangat artistik dan sama sekali tidak berguna. Gembil dan Gembul menatap nanar puing-puing statement arsitektur mereka.
 
-Sementara itu, Laras dengan tenang sudah memasang kameranya di atas tripod. "Pak Kosim, geser sedikit ke kiri, cahayanya kurang pas di pipi," ujarnya dengan nada profesional. Kosim menurut, menggeser kakinya 20 sentimeter dengan patuh.
+"Aerodinamikanya salah perhitungan!" jerit Gembil sebelum ikut lari menyusul Gembul. Suroso, yang kini semakin pusing, hanya bisa bergumam, "Duh, kok jadi begini..."
 
-Pak Arjuna bertepuk tangan dengan gembira. "Luar biasa! Kalian lihat? Kalian menangkap esensi mereka! Inilah fotografi! Bukan sekadar gambar, tapi cerita!"
+## Benteng Bata, Pintu Baja, dan Solusi Saniter
 
-Dodo, di tengah kebingungannya, melihat hasil fotonya di layar LCD. Ia tanpa sengaja berhasil mengabadikan sebuah gambar yang anehnya sempurna: zombi Siti dalam pose diva yang angkuh, dengan zombi Kosim menjadi latar belakang yang cemburu. Komposisinya pas, fokusnya tajam, dan emosinya... yah, emosinya bisa diperdebatkan, tapi jelas ada.
+Kedua babi itu tiba di rumah Gembluk, si bungsu, dengan napas tersengal-sengal. Rumah Gembluk tidak bisa disebut rumah. Itu adalah sebuah bunker. Dindingnya terbuat dari bata merah ganda dengan lapisan mortar anti-ledakan. Pintunya terbuat dari baja tebal, dan jendelanya adalah kaca anti-peluru berukuran kecil.
 
-Mungkin, pikir Dodo, memotret Mochi si kucing oranye tidak akan terasa sama lagi setelah ini.
+"Sudah kubilang, kan?" kata Gembluk dengan nada datar sambil membukakan pintu baja dengan sebuah decitan berat. "Optimisme dan estetika tidak bisa menghentikan proyektil biologis berkecepatan tinggi."
+
+Di luar, Suroso akhirnya sampai. Ia kini benar-benar putus asa. Tehnya sudah dingin. Ia menggedor pintu baja itu. "TOLONG! SAYA HANYA BUTUH GULA SATU SENDOK TEH!"
+
+Di dalam, Gembul dan Gembil gemetar ketakutan. "Dia tahu jumlah kita! Dia mau memakan kita satu per satu!" bisik Gembul.
+
+Tapi Gembluk, sang insinyur, menatap monitor keamanan dengan kening berkerut. Ia tidak melihat monster. Ia melihat sebuah "anomali biologis tak dikenal yang menunjukkan tingkat agresi moderat". Ia tidak meraih senapan, melainkan sebuah tombol besar berwarna merah dengan tulisan: "SISTEM DEKONTAMINASI EKSTERNAL".
+
+Ia menekannya.
+
+Dari sebuah nosel tersembunyi di atas pintu, semburan busa disinfektan bertekanan tinggi menghantam Suroso. Busa itu berbau lemon dan pinus, dan yang terpenting, mengandung antihistamin dosis industri. Suroso basah kuyup dari kepala sampai ekor, tetapi untuk pertama kalinya dalam satu jam, hidungnya terasa lega. Alerginya reda.
+
+Ia berhenti menggedor. Ia mengambil napas dalam-dalam yang jernih. Lalu, dengan suara yang tenang dan sopan, ia berbicara ke interkom, "Permisi, Mas Babi. Maaf mengganggu. Kira-kira, punya gula sedikit? Buat teh."
+
+Di dalam bunker, keheningan total menyelimuti tiga bersaudara Pigarro. Mereka saling berpandangan. Di monitor, mereka bisa melihat serigala yang basah kuyup itu berdiri dengan sopan. Jauh di belakangnya, beberapa zombi berjalan terseok-seok melewati halaman, sama sekali tidak tertarik pada drama gula yang sedang terjadi.
+
+Gembluk menghela napas panjang. "Sepertinya," katanya pelan, "kita salah fokus pada ancaman yang ada."
 
 ---
 
-**Illustration:** "In a dimly lit community hall warehouse, a slow-moving, confused-looking zombie in a poorly buttoned security guard uniform is suddenly striking a dramatic high-fashion vogue pose. One hand is on its hip, head tilted back, illuminated by the powerful, rapid flashing from a panicked student's camera just a few feet away. In the background, another zombie is trying to photobomb the scene with an equally dramatic but clumsy pose."
+**Illustration:** "A sophisticated, high-tech brick bunker with a steel door. In front of it, a drenched and miserable-looking wolf, Suroso, is holding an empty teacup. He looks pleadingly towards the small viewport in the door, from which three little pig snouts are peeking out with expressions of utter confusion. In the background, a few slow, clumsy zombies in tattered clothes are shambling past, completely ignored by the main characters."

@@ -1,89 +1,53 @@
-# Perburuan Makhluk Metalik Beroda Empat
+# Kisah Tiga Saudara dan Satu Angkutan Umum
 
-Di Akademi Seni Terapan Tepian Sungai, sebuah institusi yang namanya jauh lebih megah daripada bangunannya yang terjepit di antara toko fotokopi dan warung soto, kelas Fotografi Dasar 101 adalah sebuah ritus peralihan. Namun, tahun ini, kelas tersebut diampu oleh Baskoro Purnomo Adiwilaga, seorang pria yang meyakini bahwa kamera bukanlah alat untuk merekam kenangan, melainkan senjata untuk memburu jiwa. Dan pelajaran hari ini adalah tentang mangsa yang paling sulit ditaklukkan: bis kota.
+Tiga bersaudara dari keluarga Babi memutuskan bahwa konsep properti tapak adalah sisa-sisa peradaban kuno yang membosankan. Diilhami oleh tren kehidupan nomaden yang mereka lihat di kanal YouVid, mereka memulai sebuah revolusi arsitektur personal. Namun, revolusi mereka menemui hambatan terbesar: seorang petugas dinas perhubungan dengan dedikasi kerja yang melampaui akal sehat dan seekor serigala. Kebetulan, keduanya adalah individu yang sama.
 
-## Filosofi Rana dan Rusa Kota
+## Revolusi Properti di Atas Roda
 
-"Lupakan semua yang kalian tahu tentang komposisi, segitiga eksposur, dan golden hour!" Baskoro berkoar di depan kelasnya yang berisi lima mahasiswa yang tampak bingung. "Itu semua adalah taktik para pengumpul gambar, bukan pemburu esensi! Kita, di kelas ini, adalah penganut aliran Fotografi Kinetik Predatoris!"
+Piko, si anak sulung, adalah seorang visioner. Setidaknya, begitulah ia menjuluki dirinya sendiri di profil media sosialnya. Visinya kali ini berbentuk sebuah bus kota tua yang sudah pensiun, seri "Trans-Harmoni" yang ia beli dengan harga murah dari pelelangan aset daerah. "Ini bukan sekadar kendaraan," katanya pada kedua adiknya dengan tatapan menerawang, "Ini adalah kanvas untuk gaya hidup masa depan. Mobilitas bertemu domestisitas."
 
-Ia menepuk sebuah proyektor tua yang menampilkan gambar buram seekor rusa di tengah hutan. "Lihat ini! Seekor mangsa. Ia waspada. Liar. Setiap jepretan adalah pertaruhan antara kesabaran sang pemburu dan insting sang buruan."
+Adik-adiknya tidak begitu yakin, terutama saat melihat Piko membangun "rumah"-nya di bagian belakang bus. Menggunakan material yang ia sebut sebagai "komposit organik hasil daur ulang," yang pada dasarnya adalah tumpukan kardus bekas kopi kekinian yang dilem menjadi satu, ia mendirikan sebuah struktur yang lebih mirip instalasi seni konseptual yang gagal daripada sebuah hunian. Di papan penunjuk rute digital di depan bus, Piko dengan bangga memprogram tulisan berjalan: RUTE: SURGA DUNIAWI <-> CICILAN NERAKA.
 
-Kemudian, ia mengganti slide ke gambar sebuah bis kota Jalur 7B yang sedang ngetem dengan menyedihkan di sebuah terminal. Asap knalpotnya seperti desahan pasrah.
+Peki, anak tengah, adalah seorang pragmatis yang suka meniru tapi dengan sedikit peningkatan. Ia melihat ide kakaknya dan berpikir, "Konsepnya bagus, eksekusinya menyedihkan." Ia pun membeli bus serupa dan membangun rumahnya dari papan partikel sisa pameran furnitur. Sedikit lebih kokoh dari kardus, tapi tetap mengeluarkan suara berderit yang mengkhawatirkan setiap kali ada angin sepoi-sepoi. Papan rute di busnya berbunyi: TUJUAN: KARIER MAPAN <-> MAGER DI JALAN.
 
-"Dan ini," lanjut Baskoro dengan nada dramatis, "adalah mangsa kita hari ini. Makhluk paling berbahaya di rimba beton Kota Kembang Sepatu."
+Lalu ada Poko, si bungsu. Poko adalah seorang insinyur. Ia tidak banyak bicara, ia hanya mengukur, menghitung, dan memesan material secara daring. Ia juga membeli bus "Trans-Harmoni", namun ia melucuti interiornya hingga ke sasis. Ia memperkuat rangkanya dengan balok baja, memasang sistem suspensi hidrolik independen, dan membangun rumahnya dari bata ringan super-komposit yang biasa dipakai untuk membangun bunker anti-asteroid. Atapnya dipasangi panel surya dan sebuah piringan parabola kecil. Dari luar, busnya tampak seperti persilangan antara angkot dan benteng pertahanan. Papan rutenya hanya menampilkan tulisan statis dan tegas: GARASI <-> DAPUR. JANGAN DIGANGGU.
 
-Seorang mahasiswi bernama Mawar, yang memeluk kamera barunya seolah itu anak kucing, mengangkat tangan. "Maaf, Pak. Tapi... itu kan cuma bis. Dia nggak lari."
+## Serigala Berseragam
 
-Baskoro tersenyum tipis, senyum seseorang yang akan membagikan kebijaksanaan yang berat. "Justru itu bahayanya, Mawar. Hewan ini... sudah kehilangan insting untuk lari. Jiwanya telah dijinakkan oleh rutinitas, oleh aspal panas, oleh jadwal yang monoton. Ia tidak akan lari dari lensamu. Ia akan menatapmu dengan kekosongan metaliknya, menantangmu untuk menemukan percik kehidupan sekecil apa pun di dalam badannya yang lelah. Memotret rusa itu mudah. Memotret jiwa dari bis yang sudah menyerah? Itulah puncak seni perburuan."
+Masalah dimulai ketika trio bus tersebut memutuskan untuk parkir di sebuah teluk jalan yang kebetulan merupakan wilayah patroli Slamet Serigala. Slamet bukan serigala biasa. Ia adalah Kepala Seksi Penertiban Kendaraan Tidak Lazim di Dinas Perhubungan Kota Antah-Berantah. Baginya, hukum dan peraturan lalu lintas adalah puisi terindah di dunia. Melihat bus Piko adalah sebuah penghinaan terhadap estetika keteraturan yang ia junjung tinggi.
 
-Di pojok ruangan, Dodo, seorang mahasiswa yang mengikuti kelas ini hanya karena SKS-nya kurang satu, menghela napas begitu dalam hingga debu di lantai sedikit bergeser.
+Dengan langkah tegap, Slamet mendekati bus kardus itu. "Selamat siang," sapanya dengan nada datar yang mengerikan. "Bisa saya lihat surat izin modifikasi kendaraan dan uji kelayakan KIR untuk struktur tambahan ini?"
 
-## Persiapan Ekspedisi Jalur 7B
+Piko, yang sedang menyeduh kopi di dalam rumah kardusnya, menjulurkan kepala keluar jendela. "Ini bukan struktur tambahan, Pak. Ini seni. Sebuah ekspresi kebebasan."
 
-Pak Baskoro tidak mengajak mereka ke halte terdekat. Oh, tidak. Itu untuk amatir. Ia menyebutnya "ekspedisi". Mereka berkumpul di sebuah gang sempit yang menghadap ke rute utama yang dilewati Jalur 7B.
+"Kebebasan Anda berakhir di mana peraturan lalu lintas dimulai," balas Slamet, sambil mengeluarkan buku peraturan setebal bantal. "Menurut Pasal 307 tentang Tata Cara Pengangkutan Barang, muatan tidak boleh melebihi dimensi kendaraan. Struktur kardus Anda jelas melanggar." Slamet tidak berteriak "Aku akan tiup rumahmu sampai hancur!". Sebaliknya, ia berkata, "Dengan kewenangan yang saya miliki, saya akan melakukan uji guncang manual untuk memeriksa stabilitas muatan."
 
-"Perhatikan lingkungan," bisik Pak Baskoro, seolah mereka sedang mengintai macan tutul salju. "Kita harus berbaur. Dodo, kausmu yang bergambar band 'Metalika' itu terlalu mencolok. Lain kali pakai warna abu-abu trotoar atau cokelat lumpur."
+Slamet lalu mengguncang-guncang badan bus dengan kekuatan seorang predator puncak yang frustrasi oleh birokrasi. Rumah kardus itu bergoyang seperti jeli sebelum akhirnya ambruk menjadi tumpukan sampah yang menyedihkan. Piko melompat keluar tepat waktu dan berlari tunggang langgang ke bus milik Peki.
 
-Dodo hanya menatapnya datar.
+## Pengejaran dengan Kecepatan Rendah
 
-"Mawar, atur kameramu ke mode senyap. Suara shutter bisa mengejutkan mangsa kita, membuatnya 'menutup diri' secara emosional," lanjutnya. "Kita harus mendekat tanpa menimbulkan riak di udara. Kendalikan aroma fotografi kalian!"
+Slamet, dengan kepuasan dingin di matanya, berjalan menuju bus kedua. Drama yang sama terulang. Kali ini, ia mengutip pasal tentang penggunaan material yang tidak standar untuk karoseri. Setelah argumen singkat, ia kembali melakukan "uji guncang manual". Rumah papan partikel itu bertahan sedikit lebih lama, mengeluarkan suara retakan yang memilukan sebelum akhirnya terbelah dua. Piko dan Peki kini berdua berlari menuju benteng bergerak milik Poko.
 
-Mawar mengangguk serius, lalu berbisik, "Aroma fotografi itu seperti apa, Pak? Apakah parfum saya mengganggu?"
+Mereka melompat masuk tepat saat Poko mengunci pintu hidroliknya dengan suara mendesis. Slamet tiba di depan bus Poko, napasnya sedikit terengah-engah. Ia menatap struktur bata yang kokoh itu dengan campuran antara kekaguman dan kemarahan.
 
-"Bukan, Mawar. Itu adalah aura keinginanmu untuk memotret. Mangsa bisa merasakannya," jawab Pak Baskoro dengan keyakinan penuh.
+"Ini... ini sudah keterlaluan!" seru Slamet, menunjuk bus itu. "Ini bukan lagi kendaraan, ini bangunan ilegal berjalan! Mana IMB-nya? Mana analisis dampak lingkungan lalu lintasnya?"
 
-Mereka menunggu. Lima belas menit terasa seperti tiga hari di Sabana Serengeti versi pinggir jalan. Akhirnya, dari kejauhan, sesosok makhluk biru dan reyot yang familiar muncul. Bis Jalur 7B.
+Dari dalam, melalui interkom yang dipasang Poko, terdengar jawaban tenang, "Semua perizinan sedang diproses secara daring, Pak. Diperkirakan selesai dalam 3 sampai 500 hari kerja. Mohon tunggu."
 
-"Target terlihat!" desis Pak Baskoro, memberi isyarat tangan yang mungkin ia pelajari dari film aksi murahan. "Tahan napas... siapkan senjata... tunggu momen yang tepat..."
+Slamet kehabisan kata-kata. Ia mencoba mengguncang bus itu, tapi yang bergoyang hanya tubuhnya sendiri. Bus itu tidak bergeming seinci pun. Ia meniup peluitnya sekuat tenaga, tapi suara peluit itu diredam oleh dinding kedap suara milik Poko. Di dalam, ketiga saudara itu sedang menikmati teh hangat sambil menonton serial "Star Battles: The Mandalorian" di layar televisi Poko.
 
-Bis itu mendekat, melambat, lalu berhenti tepat di depan mereka untuk menurunkan seorang ibu dengan tiga kantong belanjaan. Momen itu sempurna. Sinar matahari sore menerpa sisi bis yang penuh goresan, menciptakan tekstur yang dramatis.
+## Solusi Final yang Tidak Terduga
 
-"SEKARANG!" komando Pak Baskoro.
+Kalah secara fisik dan argumentatif, Slamet tidak menyerah. Seorang birokrat sejati selalu punya senjata pamungkas. Ia kembali ke posnya dan datang lagi dengan membawa sebuah gembok roda raksasa, yang biasanya digunakan untuk menertibkan truk tronton yang parkir sembarangan.
 
-Mawar mengangkat kameranya dengan panik, membidik, dan menekan tombol. KLIK. Hasilnya: foto hitam sempurna. Ia lupa membuka penutup lensa. Dodo berhasil mengambil beberapa gambar, tapi Pak Baskoro menggeleng kecewa.
+Dengan susah payah, ia memasang gembok kuning cerah itu di salah satu roda depan bus Poko. Ia berdiri dengan tangan di pinggang, tersenyum penuh kemenangan. "Coba saja bergerak sekarang," gumamnya.
 
-"Terlalu sopan, Dodo! Kamu seperti sedang meminta izin. Tidak ada agresi predatoris! Kamu membelainya dengan fotonmu, bukan menikamnya dengan cahaya!"
+Dari dalam bus, Poko melihat aksi Slamet dari kamera CCTV. Ia menghela napas, meletakkan cangkir tehnya, lalu menekan beberapa tombol di dasbornya yang tampak seperti kokpit pesawat. Terdengar suara mendesis hidrolik yang kuat. Perlahan tapi pasti, seluruh badan bus itu terangkat sekitar 30 sentimeter dari tanah, disangga oleh empat kaki penyangga baja yang keluar dari bawah sasis.
 
-Bis itu pun berlalu, meninggalkan mereka dalam awan kegagalan yang berbau solar.
+Kemudian, dengan aktuator lain, roda depan yang digembok itu sedikit ditarik masuk ke dalam lengkungan rodanya. Dengan keempat roda kini menggantung di udara, Poko menyalakan mesin dieselnya yang senyap, memasukkan persneling, dan bus itu mulai bergerak maju dengan sangat pelan, 'berjalan' di atas kaki-kaki hidroliknya seperti seekor kepiting lapis baja.
 
-## Rencana B, atau Umpan Kerupuk
-
-"Pendekatan langsung gagal," kata Pak Baskoro sambil mondar-mandir di gang. "Makhluk itu terlalu tangguh. Cangkangnya terlalu tebal. Kita harus memancing jiwanya keluar dari dalam."
-
-Tiba-tiba matanya berbinar. Ia teringat sebuah detail penting dari risetnya. "Sopir bis itu! Pak Ucup! Dia punya satu kelemahan. Satu ritual yang tidak pernah berubah."
-
-Dodo mendengus. "Ritual apa? Berhenti untuk makan siang?"
-
-"Lebih dalam dari itu," sahut Pak Baskoro. "Kerupuk kaleng! Pak Ucup tidak pernah terlihat tanpa kaleng kerupuk udang legendaris di samping kursinya. Itu adalah konstanta dalam dunianya yang kacau. Kita akan menggunakan itu."
-
-Rencananya pun terbentuk, sebuah rencana yang absurditasnya hanya bisa dipahami dalam logika Fotografi Kinetik Predatoris. Mawar akan berperan sebagai umpan. Ia akan naik ke bis itu di halte berikutnya, mendekati Pak Ucup, dan menawarinya sebungkus kerupuk kulit ikan premium dengan rasa telur asin yang sedang tren.
-
-"Gangguan terhadap ritualnya," jelas Pak Baskoro, "akan menciptakan disonansi kognitif pada sang sopir. Kejutan ini akan merambat melalui sistem kemudi, ke sasis, dan akhirnya memaksa jiwa sejati sang bis untuk menunjukkan dirinya, walau hanya sedetik. Saat itulah, Dodo, kamu akan menembak dari luar."
-
-"Pak," kata Dodo dengan suara lelah. "Kita ini mau foto bis atau mau jadi sales kerupuk?"
-
-"Jangan berpikir sempit, Dodo! Ini adalah perang psikologis!"
-
-## Momen Puncak di Dalam Perut Binatang
-
-Dengan jantung berdebar, Mawar naik ke bis. Ia berjalan ke depan, melewati tatapan penumpang lain. Pak Ucup, seorang pria paruh baya dengan ekspresi sekeras beton cor, sedang mengemudi dengan satu tangan, sementara tangan lainnya sesekali menyiduk kerupuk dari kaleng birunya yang ikonik.
-
-"Permisi, Pak," cicit Mawar sambil menyodorkan sebungkus kerupuk ikan mahal. "Mau coba?"
-
-Pak Ucup melirik kerupuk itu, lalu melirik Mawar, lalu kembali melirik jalanan. Tanpa mengubah ekspresinya sedikit pun, ia mengambil satu lagi kerupuk dari kalengnya, menggigitnya dengan bunyi KRAUK yang tegas, dan terus mengemudi. Rencana itu gagal total.
-
-Mawar hendak mundur dengan perasaan malu, tapi tepat pada saat itu, seekor kucing kampung kurus dengan lincah melompat dari trotoar, masuk melalui jendela sopir yang terbuka, dan mendarat dengan anggun di atas dasbor yang panas.
-
-Seketika, topeng stoik Pak Ucup luruh. Wajahnya yang keras melembut, dan sebuah senyum tulus yang luar biasa lebar merekah di bibirnya. "Eeeh, si Belang mampir lagi," gumamnya sambil mengelus kepala kucing itu dengan lembut.
-
-Dari seberang jalan, Pak Baskoro melihat pemandangan itu melalui teropongnya. Matanya membelalak. Itu dia! Momen kebenaran! Bukan karena kerupuk, tapi karena seekor kucing!
-
-"ITU JIWANYA! JIWA BIS ITU TERUNGKAP MELALUI SOPIRNYA! SERANG, DODO, SERAAAANG!" teriaknya, melupakan semua taktik senyapnya.
-
-Tersentak oleh teriakan itu dan oleh pemandangan yang anehnya mengharukan di dalam bis, Dodo secara refleks mengangkat kameranya. Ia tidak berpikir tentang agresi atau perburuan. Ia hanya melihat momen yang jujur. KLIK.
-
-Ia berhasil menangkapnya. Sebuah foto yang luar biasa: di dalam interior bis yang usang dan gelap, seberkas cahaya keemasan menerobos jendela, menyinari wajah seorang sopir sangar yang tersenyum penuh kasih sayang pada seekor kucing di dasbornya. Di latar belakang, wajah bingung Mawar yang memegang sebungkus kerupuk ikan menambah lapisan komedi yang tak ternilai. Itu adalah foto jiwa seekor bis kota.
+Slamet Serigala hanya bisa berdiri mematung, mulutnya ternganga. Di aspal, tergeletak sebuah gembok roda raksasa yang kini tampak seperti monumen kekalahan birokrasi atas inovasi yang absurd. Bus benteng itu terus bergerak menjauh, dan di papan rute digitalnya, Poko telah mengganti tulisannya menjadi: STATUS: BEBAS ATURAN -> MENUJU WARUNG KOPI TERDEKAT.
 
 ---
 
-**Illustration:** "A slightly panicked young man in a busy city street, pointing his DSLR camera. In the foreground, a slightly crazed photography instructor is making frantic 'attack' hand gestures. The main focus, visible through the windshield of a grimy city bus, is the bus driver, a stoic-looking man who has broken into a huge, joyful smile as he pets a small cat sitting on his dashboard. Sunlight streams through the dirty window, illuminating the scene."
+**Illustration:** "A frustrated wolf in a traffic warden uniform stands dumbfounded on an asphalt road, staring at a giant, bright yellow wheel clamp lying uselessly on the ground. In the background, a heavily fortified city bus that looks like a brick bunker on wheels is slowly 'walking' away on four hydraulic stilts, leaving the wolf and his clamp behind. The bus's digital destination sign reads: 'MENUJU WARUNG KOPI'."

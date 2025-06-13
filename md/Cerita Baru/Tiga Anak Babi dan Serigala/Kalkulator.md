@@ -1,63 +1,99 @@
-# Babad Pembebasan Tombol Plus-Minus
+# Satu Ditambah Satu Sama Dengan Masalah
 
-Kelas fotografi dasar di Institut Kesenian Klenik Jatinangor (IKKJ) menjanjikan pengenalan dunia visual yang akan membuka mata. Instrukturnya, Pak Tirtayasa, adalah seorang maestro lokal yang konon pernah magang di bawah bayang-bayang Anselm Adamantium. Namun, seorang mahasiswi baru bernama Rini mulai curiga bahwa "membuka mata" yang dijanjikan mungkin lebih bersifat metaforis dan sedikit membingungkan, terutama ketika pelajaran pertama berpusat pada sebuah objek yang sama sekali tidak fotogenik.
+Tiga saudara babi memutuskan untuk mandiri, masing-masing dengan filosofi arsitektur yang sangat berbeda. Namun, proyek pembangunan mereka di Lembah Dengkur yang tenang tiba-tiba diawasi oleh auditor eksternal yang paling ditakuti di wilayah itu: seorang serigala dengan gelar insinyur dan obsesi terhadap standar operasional prosedur. Perseteruan mereka tidak akan diselesaikan dengan kekuatan paru-paru, melainkan dengan perdebatan sengit tentang angka, efisiensi, dan validitas sebuah kalkulator warisan yang agak aneh.
 
-## Subjek Agung yang Diremehkan
+## Proyek Ambisius Gembok dan Koefisien Keberuntungan
 
-Ruangan itu remang-remang, hanya diterangi satu lampu sorot yang menyorot tajam ke sebuah alas beludru merah di tengah ruangan. Di atas alas itu, dengan segala kemegahan yang bisa diharapkan dari plastik abu-abu murahan, bertengger sebuah kalkulator. Bukan kalkulator ilmiah yang canggih, melainkan model saku merek "Kalkulex 707" yang layarnya bahkan tidak memiliki lampu latar.
+Gembok adalah babi yang hidup di dunia angka. Baginya, alam semesta adalah serangkaian persamaan yang bisa dipecahkan, dan kebahagiaan adalah hasil dari perhitungan yang akurat. Warisan paling berharga di keluarganya bukanlah resep sup kacang polong, melainkan sebuah "Kalkulator Warisan Mbah Sastro". Benda itu bukan kalkulator biasa. Selain tombol angka dan operasi standar, ia memiliki tombol-tombol aneh seperti Probabilitas Nasib Sial (%), Koefisien Keberuntungan, dan sebuah tombol misterius berlabel Urusan Belakangan.
 
-"Perhatikan baik-baik, para calon pembingkai cahaya!" suara Pak Tirtayasa menggelegar, memecah kesunyian. Beliau adalah pria paruh baya dengan rompi fotografer yang memiliki lebih banyak kantong daripada fungsi, dan kacamata yang selalu melorot ke ujung hidungnya. "Di hadapan kalian, bukanlah sekadar alat hitung. Ini adalah... prima materia. Materi primordial dari semua subjek fotografi!"
+Saat ini, Gembok sedang merencanakan pembangunan rumahnya. Di atas meja kerjanya yang penuh dengan kertas grafik, ia menekan tombol-tombol kalkulator dengan khidmat.
 
-Rini, yang duduk di barisan depan sambil memeluk kamera DSLR sewaan, bertukar pandang dengan Budi di sebelahnya. Budi hanya mengangkat bahu, seolah pasrah pada takdir aneh yang membawanya ke kelas ini. Tujuan Rini sederhana: belajar memotret produk keripik singkong balado buatannya agar terlihat menggiurkan di media sosial. Ia sama sekali tidak menyangka jalannya menuju kesuksesan wirausaha harus melewati filosofi mendalam sebuah Kalkulex 707.
+"Oke," gumamnya. "Jika aku menggunakan bata bersertifikasi ISO 9001, dengan asumsi kecepatan angin maksimum 40 km/jam dari arah barat daya, dikalikan dengan Koefisien Keberuntungan 0.87... maka fondasi ini akan tahan guncangan setara dengan sepuluh gajah yang sedang melakukan senam aerobik."
 
-"Anda mungkin berpikir," lanjut Pak Tirtayasa, berjalan mengitari kalkulator itu seperti seekor pemangsa yang mengagumi mangsanya, "apa istimewanya benda ini? Kenapa tidak memotret bunga? Atau senja di atas Waduk Saguling? Atau potret seorang gadis desa yang lugu?"
+Sementara itu, kedua saudaranya punya pendekatan yang lebih... santai. Gembul, si sulung yang berjiwa seniman, membangun rumahnya dari jerami estetika. "Aku tidak butuh angka," katanya sambil menata sebatang jerami dengan sudut kemiringan artistik. "Aku membangun dengan perasaan."
 
-Ia berhenti sejenak, menatap para mahasiswanya dengan tajam. "Karena semua itu kebohongan!" serunya. "Bunga akan layu! Senja akan ditelan malam! Dan gadis desa itu, lima menit setelah difoto, mungkin sedang sibuk tawar-menawar harga sewa power bank! Kepalsuan!"
+Gembil, si anak tengah yang pragmatis, memilih ranting kayu. Dia sempat meminjam Kalkulator Warisan itu, tapi hanya untuk menghitung berapa langkah minimal yang harus dia tempuh untuk mengambil ranting dari hutan terdekat. "Optimalisasi tenaga kerja," jelasnya. "Rumahku adalah monumen efisiensi."
 
-## Filsafat Fotografi Numerik
+Gembok hanya bisa menggelengkan kepalanya melihat rumah kedua saudaranya. Menurut perhitungannya, rumah Gembul memiliki Probabilitas Nasib Sial sebesar 98.4%, sementara rumah Gembil, meski lebih baik, masih memiliki tingkat risiko "Duh, Gawat Juga" menurut skala kalkulatornya.
 
-Pak Tirtayasa mengetuk layar LCD kalkulator itu dengan jarinya. "Tapi ini... ini adalah kejujuran murni. Di dalamnya tidak ada pretensi, tidak ada emosi palsu. Hanya ada logika dingin yang absolut. Angka!"
+## Inspeksi Mendadak dari Serigala Santoso, S.T.
 
-Menurut Pak Tirtayasa, seluruh alam semesta fotografi adalah manifestasi angka. Sebuah lanskap megah? Hanyalah "kumpulan persamaan fraktal yang tak terbatas." Sebuah potret yang menyentuh? "Ekspresi biokimiawi yang dapat dikuantifikasi." Tapi sebuah kalkulator? Ia adalah sumbernya. Ia adalah sang nabi dari dunia numerik.
+Masalah dimulai ketika sebuah sedan abu-abu tua berhenti di depan rumah jerami Gembul. Keluarlah sesosok serigala jangkung yang mengenakan kemeja safari, celana bahan, dan membawa sebuah koper aluminium. Dia adalah Serigala Santoso, Sarjana Teknik, Magister Engineering. Dia bukan serigala biasa yang tertarik pada barbekyu babi. Dia adalah seorang konsultan struktur independen yang memiliki alergi parah terhadap konstruksi yang tidak sesuai standar.
 
-"Lihat tombol ini," katanya sambil menunjuk tombol tambah (+). "Ini adalah simbol optimisme. Harapan akan penambahan, pertumbuhan, dan akumulasi. Lalu lihat tombol kurang (-). Tragedi! Kehilangan! Sebuah drama sunyi dalam sepotong karet!"
+"Selamat siang," kata Santoso dengan nada datar, sambil mengetuk tiang jerami yang paling dekat. "Saya di sini untuk melakukan audit keselamatan bangunan non-permanen di area Lembah Dengkur."
 
-Rini mulai mencatat di buku catatannya, bukan karena ia setuju, melainkan karena ia takut melupakan tingkat keanehan ini untuk diceritakan pada ibunya nanti. Catatannya berbunyi: Tombol (+) = Optimis. Tombol (-) = Sedih. Tombol (%) = Mungkin krisis paruh baya? Tanya Pak Tirta nanti.
+Gembul, yang sedang mengagumi karyanya, menjawab, "Ini bukan bangunan, Pak. Ini adalah instalasi seni yang bisa dihuni."
 
-"Dan puncaknya," bisik Pak Tirtayasa, seolah akan membocorkan rahasia negara, "adalah tombol 'C'. Clear. Nol. Kekosongan. Ketiadaan. Inilah tantangan terbesar seorang fotografer! Bukan memotret sesuatu, tapi memotret potensi dari ketiadaan! Mampukah Anda menangkap esensi angka nol sebelum ia menjadi angka satu?"
+Santoso mengeluarkan sebuah anemometer, alat pengukur kecepatan angin, dari kopernya. "Menurut data BMKG (Badan Meteorologi, Klimatologi, dan Ga Mungkin salah), hari ini akan ada hembusan angin kategori 'Agak Kencang'. Struktur jerami Anda ini, berdasarkan perhitungan cepat saya, memiliki integritas struktural setara dengan tumpukan kartu remi di tengah badai."
 
-Budi di sebelah Rini mengangguk-angguk dengan sungguh-sungguh, seolah baru saja mendapatkan pencerahan ilahi. Rini, sebaliknya, mulai membayangkan keripik singkongnya. Mungkin jika ditata membentuk angka delapan, Pak Tirtayasa akan lebih menghargainya.
+"Anda tidak mengerti seni!" protes Gembul.
 
-## Latihan Praktik: Menangkap Getaran Kosong
+"Saya mengerti fisika," balas Santoso. Ia lalu mengeluarkan sebuah kipas angin industri dari kopernya. "Saya tidak akan 'menghuff dan mempuff'. Itu metode yang tidak terukur. Saya akan memberikan simulasi hembusan angin terkontrol sebesar 15 knot."
 
-"Baik, sekarang tugas kalian!" Pak Tirtayasa bertepuk tangan. "Ambil kamera kalian. Tapi ingat, jangan potret wujud fisiknya. Itu pekerjaan para amatir! Saya mau kalian memotret jiwanya! Potretlah kemungkinan tak terbatas dari persamaan 5 x 5 sebelum tombol '=' ditekan! Tangkap ketegangan antara angka tujuh dan delapan! Rasakan auranya!"
+Lima detik kemudian, instalasi seni Gembul yang bisa dihuni itu terbang dan menjadi bagian dari ekosistem sebagai sarang burung dadakan di tiga pohon berbeda. Gembul tidak lari ketakutan. Dia hanya berdiri dengan tangan terlipat, tersinggung secara artistik. Santoso mencatat sesuatu di papan jalannya. "Gagal uji stres. Subjek direkomendasikan untuk mengungsi."
 
-Para mahasiswa mulai bergerak dengan canggung. Beberapa mencoba memotret dari sudut yang sangat rendah, seolah ingin menangkap perspektif seekor semut yang sedang merenungi tombol akar kuadrat. Budi terlihat paling serius. Ia tidak mengarahkan kameranya ke kalkulator, melainkan ke ruang kosong sekitar satu jengkal di atasnya, sambil memejamkan mata dan sesekali bergumam, "Getarannya... aku merasakannya..."
+## Perdebatan Sengit di Atas Ranting Efisiensi
 
-Rini menghela napas. Jiwa, esensi, getaran kuantum... semua itu terdengar sangat melelahkan. Ia hanya ingin foto yang bagus dan tajam. Dengan pragmatisme seorang calon pengusaha keripik, ia mengatur ISO, menyetel apertur ke f/8 untuk kedalaman ruang yang pas, mencari fokus yang tajam pada logo "Kalkulex 707", lalu menekan tombol rana. Cekrek. Hasilnya adalah sebuah foto kalkulator yang terang, jelas, dan sangat... biasa. Foto sebuah kalkulator. Tidak lebih, tidak kurang.
+Selanjutnya, Serigala Santoso tiba di rumah ranting milik Gembil. Gembil menyambutnya dengan percaya diri.
 
-## Evaluasi yang Melampaui Akal Sehat
+"Silakan diperiksa, Pak. Setiap ranting diletakkan dengan kalkulasi efisiensi energi tertinggi," kata Gembil bangga.
 
-Satu per satu, hasil karya mereka ditransfer ke laptop Pak Tirtayasa dan ditampilkan di proyektor. Foto Budi adalah yang pertama. Sebuah gambar hitam buram dengan sedikit kilatan cahaya tak beraturan.
+Santoso mengitari rumah itu sambil mengetuk-ngetuk dindingnya. "Efisien, ya. Tapi di mana margin keamanannya? Anda menggunakan jumlah ranting minimum absolut. Bagaimana jika ada satu ranting yang kualitasnya di bawah standar? Seluruh struktur akan terganggu. Ini seperti tim sepak bola yang hanya punya sebelas pemain tanpa ada pemain cadangan!"
 
-"Ah!" seru Pak Tirtayasa dengan mata berbinar. "Luar biasa, Budi! Anda tidak memotret objeknya, tapi Anda berhasil menangkap interferensi gelombang kemungkinan di sekitarnya! Ini bukan foto, ini adalah diagram realitas alternatif! Cemerlang!"
+"Pemain cadangan itu tidak efisien! Mereka hanya duduk dan digaji!" bantah Gembil. "Rumah ini adalah puncak dari prinsip just-in-time manufacturing!"
 
-Budi tersenyum bangga, meski jelas ia sendiri tidak tahu apa yang baru saja ia lakukan.
+"Prinsip itu untuk pabrik mobil, bukan tempat tinggal!" seru Santoso, mulai kehilangan kesabarannya. "Izinkan saya mendemonstrasikan dengan uji vibrasi minor."
 
-Kemudian, giliran foto Rini. Gambar kalkulator yang tajam dan bersih itu terpampang di layar. Ruangan hening sejenak. Pak Tirtayasa melepas kacamatanya, mengusapnya dengan kain, lalu memakainya kembali. Ia menatap layar dengan ekspresi kecewa yang mendalam, seperti seorang ayah yang melihat anaknya memilih jurusan akuntansi padahal sudah disiapkan padepokan silat.
+Dia mengeluarkan sebuah alat yang tampak seperti palu karet raksasa dengan motor di ujungnya, lalu menempelkannya ke dinding. Dengan getaran yang terkalkulasi, rumah ranting itu mulai berderak dan akhirnya roboh menjadi tumpukan kayu bakar yang sangat rapi.
 
-"Rini..." ucapnya lirih, penuh kesedihan. "Ini... ini teknisnya sempurna. Pencahayaannya bagus, fokusnya tajam." Ia berhenti, menarik napas berat. "Tapi ini hanya sebuah gambar. Sebuah dokumentasi fisik yang dangkal. Kamu memotret cangkangnya, tapi kamu meninggalkan mutiaranya. Di mana perjuangan angka tiga yang ingin membagi dirinya sendiri? Di mana dilema tombol memori? Ini... ini hanya plastik, Rini. Tanpa jiwa."
+Gembil menatap reruntuhan rumahnya. "Huh. Perhitunganku pasti meleset di variabel 'gangguan eksternal oleh serigala pedantik'." Tanpa banyak bicara, dia dan Gembul berlari menuju benteng terakhir: rumah bata milik Gembok.
 
-Rini menunduk, antara malu dan ingin tertawa. Usahanya untuk menjadi fotografer yang kompeten secara teknis justru menjadi sebuah kegagalan filosofis.
+## Final Showdown: Persamaan Diferensial Parsial vs. Paru-paru Legendaris
 
-Pak Tirtayasa mematikan proyektor dan berjalan kembali ke depan. "Pelajaran hari ini adalah," katanya, "bahwa subjek sejati seringkali tersembunyi. Lain kali, kita akan belajar memotret hal yang lebih fundamental lagi."
+Ketika Serigala Santoso tiba di rumah Gembok, ia disambut oleh keheningan. Rumah itu berdiri kokoh, setiap batanya tersusun sempurna, dengan adukan semen yang terlihat sangat presisi. Santoso tersenyum tipis. Ini adalah tantangan yang sesungguhnya.
 
-Ia membungkuk, membalik Kalkulex 707 itu, dan membuka penutup baterainya, memperlihatkan dua baterai AA merek "Energi Badak".
+"Saya tahu kalian di dalam!" teriak Santoso. "Struktur bata Anda terlihat impresif, Tuan Gembok. Tapi saya yakin ada celah dalam perhitungan Anda!"
 
-"Kita akan belajar memotret sumber kekuatannya," bisiknya dengan penuh hormat. "Rahim dari segala kalkulasi."
+Sebuah slot surat kecil di pintu terbuka. Gembok menjawab dari dalam, "Tidak mungkin, Tuan Serigala. Setiap sudut, setiap beban, bahkan potensi kelembapan udara telah saya masukkan ke dalam Kalkulator Warisan Mbah Sastro. Rumah ini secara matematis tidak bisa dihancurkan."
 
-Rini memutuskan, saat itu juga, bahwa untuk foto keripik singkongnya, kamera ponsel dengan filter "Clarendon" dari Instagrem sudah lebih dari cukup.
+Apa yang terjadi selanjutnya bukanlah adegan tiup-meniup, melainkan perdebatan teknik sipil paling sengit dalam sejarah Lembah Dengkur.
+
+"Bagaimana dengan ekspansi termal diurnal?!" teriak Santoso.
+
+"Sudah diperhitungkan dengan koefisien muai panas 0.000012 per derajat Celsius!" balas Gembok.
+
+"Tekanan lateral tanah?!"
+
+"Dibatasi oleh dinding penahan geotekstil!"
+
+"Probabilitas meteorit kecil?!"
+
+"Di bawah ambang batas statistik yang perlu dikhawatirkan, menurut tombol Probabilitas Nasib Sial!"
+
+Serigala Santoso kehabisan argumen. Kalkulasi babi ini sempurna, bahkan sedikit gila. Frustrasi, ia memutuskan untuk kembali ke metode kuno, sebuah metode yang ia benci karena tidak ilmiah.
+
+"Baiklah! Jika logika dan angka gagal, saya terpaksa menggunakan Prosedur Operasional Standar Legendaris: metode Tekanan Paru-paru Maksimal!"
+
+Ia mengambil napas dalam-dalam, mengabaikan semua prinsip rekayasa yang ia pegang teguh, dan meniup sekuat tenaga ke arah rumah bata itu. Rumah itu tidak bergeming sedikit pun. Bahkan pot bunga di jendela tidak goyang.
+
+## Kesimpulan yang Tidak Terduga dan Tagihan Konsultasi
+
+Pintu terbuka perlahan. Gembok berdiri di sana dengan angkuh, diapit oleh Gembul dan Gembil. Mereka siap menghadapi apa pun.
+
+Serigala Santoso, terengah-engah, hanya merapikan kembali kemejanya. Dia tidak menyeringai lapar. Dia malah mengeluarkan sebuah buku faktur dari kopernya.
+
+"Baiklah, Tuan-tuan," katanya sambil menulis. "Uji stres untuk tiga properti, ditambah konsultasi teknik, dan satu demonstrasi kegagalan metode non-ilmiah... totalnya adalah tiga ratus koin perak."
+
+Ketiga babi itu melongo. Mereka tidak takut dimakan. Mereka ketakutan melihat tagihan.
+
+"Tagihan?!" pekik Gembil. "Anda menghancurkan dua rumah kami!"
+
+"Saya tidak menghancurkannya," koreksi Santoso dengan tenang. "Saya mengidentifikasi titik kegagalan fatal pada struktur yang sudah ada. Itu adalah jasa konsultasi. Rumah Tuan Gembok lulus uji, jadi hanya dikenakan biaya inspeksi. Mohon dilunasi dalam tiga puluh hari."
+
+Sambil menyerahkan lembar tagihan, Serigala Santoso kembali ke mobilnya dan pergi, meninggalkan tiga babi yang kini menghadapi krisis yang jauh lebih nyata daripada serigala lapar. Gembok menatap tagihan itu, lalu menatap Kalkulator Warisan Mbah Sastro di tangannya.
+
+"Cepat," katanya pada saudara-saudaranya. "Kita perlu menghitung skema cicilan dan potensi bunga jika kita telat bayar."
 
 ---
 
-**Illustration:** "A bizarre photography class. In the center, a cheap, grey calculator sits on a red velvet pedestal under a single dramatic spotlight. An eccentric instructor in a safari vest with too many pockets passionately gestures at it. A confused female student in the foreground holds a DSLR camera, looking utterly bewildered, with a thought bubble above her head clearly showing a bag of spicy cassava chips."
+**Illustration:** "A hyper-detailed cartoon scene. Inside a meticulously built brick house, three anthropomorphic pigs in hard hats stare intently at a glowing, overly complex calculator. Through the window, a frustrated anthropomorphic wolf wearing an engineer's uniform (complete with a tie and a name tag that reads 'Santoso, S.T.') is holding a large industrial fan and a clipboard, shouting at the house. Mathematical formulas float in the air between them."

@@ -1,79 +1,80 @@
-# Sebuah Potret Tentang Nenek Moyang Buah Durian
+# Satu Hembusan Napas Demi Kemurnian Garis Keturunan
 
-Budi Susetyo mendaftar di kelas fotografi dengan satu tujuan sederhana: belajar cara mengambil foto liburan yang layak diunggah di media sosial tanpa membuat teman-temannya mempertanyakan pilihan hidupnya. Ia membayangkan akan belajar tentang segitiga exposure, komposisi, dan mungkin sedikit tentang filter. Ia sama sekali tidak membayangkan bahwa pelajaran pertamanya akan melibatkan silsilah keluarga sebuah buah berduri dan kamera yang sepertinya beroperasi menggunakan prinsip-prinsip fisika yang belum ditemukan.
+Di sebuah lembah yang lebih dikenal karena variasi jamur kupingnya yang eksotis ketimbang arsitekturnya, hiduplah tiga ekor babi bersaudara. Mereka bukanlah babi biasa yang puas berguling-guling di lumpur dan mendiskusikan harga pasar terkini untuk dedak. Mereka adalah babi-babi dengan ambisi, kekhawatiran, dan, yang paling penting, sebuah rahasia genetik yang tersimpan dalam sertifikat yang dilaminating dengan buruk.
 
-## Bab I: Dia Hanya Ingin Belajar Tentang Aperture
+## Babak I: Krisis Properti dan Obsesi Bulu
 
-Kelas Fotografi Dasar 101 diadakan di Balai Warga Serbaguna Kelurahan Mekar Asri. Aromanya merupakan perpaduan unik antara kapur barus, debu arsip kelurahan, dan sisa bau rendang dari acara syukuran semalam. Di depan kelas, berdiri instruktur mereka, Pak Tirtayasa Sudirohusodo, seorang pria paruh baya dengan rambut perak yang berdiri menantang gravitasi dan kacamata yang selalu bertengger di ujung hidungnya, seolah-olah hidungnya sendiri adalah sebuah tebing curam.
+Saudara tertua, Porkyono, adalah seorang visioner—setidaknya menurut dirinya sendiri. Ia menolak jerami biasa karena dianggap terlalu mainstream. Ia membangun rumahnya dari alang-alang pilihan yang dikeringkan secara organik di bawah sinar bulan purnama. "Ini bukan soal kekuatan," jelasnya pada saudara-saudaranya yang skeptis. "Ini soal statement estetika. Rumah ini bernapas." Kenyataannya, rumah itu memang terlalu banyak bernapas, terutama saat angin sepoi-sepoi datang dan menggeser dinding ruang tamunya ke posisi baru di sebelah dapur. Obsesi utama Porkyono bukanlah properti, melainkan bulu tubuhnya sendiri. Setiap pagi ia menghabiskan waktu dua jam untuk menyisir dan mengaplikasikan serum "Bulu Babi Premium Mengkilap" yang ia racik sendiri dari embun dan getah pinus.
 
-"Selamat pagi, para calon maestro lensa!" sapa Pak Tirtayasa dengan suara yang terlalu bersemangat untuk pukul sembilan pagi di sebuah balai warga. "Lupakan semua yang kalian kira kalian tahu tentang fotografi. ISO? Shutter speed? Itu semua hanyalah angka-angka fana untuk para pengrajin gambar, bukan seniman!"
+Saudara kedua, Nugraha, adalah seorang pragmatis yang sinis. Ia mencibir rumah alang-alang Porkyono dan rumah bata Adibrata. "Terlalu rapuh," katanya soal yang pertama. "Terlalu berlebihan," komentarnya soal yang kedua. Solusinya adalah sebuah mahakarya efisiensi biaya: rumah dari kayu lapis sisa proyek mebel desa sebelah. Rumah itu kokoh, asal tidak ada yang bersandar terlalu keras atau bersin ke arah yang salah. Nugraha menghabiskan waktunya dengan membaca jurnal-jurnal ekonomi dan mengeluh tentang inflasi harga paku.
 
-Budi, yang semalaman suntuk menonton video tutorial tentang ISO, merasakan kekecewaan kecil menusuk hatinya.
+Yang bungsu, Adibrata, adalah seorang intelektual yang cemas. Rumahnya terbuat dari bata merah super padat yang setiap batanya ia uji secara personal dengan cara menjatuhkannya ke atas labu. Di dalam benteng kecilnya, ia menyimpan koleksi buku-buku langka, sebuah perangkat kimia sederhana, dan yang paling berharga: Sertifikat Silsilah Emas keluarga mereka. Sertifikat itu, yang ditulis dengan tinta cumi purba, menyatakan bahwa mereka adalah keturunan langsung dari Babi Legendaris Arung Pralambaga, seekor babi yang konon mampu menemukan jamur truffle hanya dengan indra keenamnya.
 
-"Hari ini," lanjut Pak Tirtayasa, matanya berbinar-binar ganjil, "kita akan mempelajari fondasi paling dasar dari seni menangkap jiwa: memotret jejak genetik!"
+## Babak II: Kunjungan Tak Diundang dari Ahli Silsilah
 
-Hening. Satu-satunya suara adalah dengung kipas angin gantung yang engselnya sudah lelah dengan kehidupan. Budi melirik peserta lain. Seorang ibu-ibu yang membawa kamera DSLR baru tampak sama bingungnya. Seorang remaja tanggung di pojok ruangan terlihat lebih tertarik pada game di ponselnya.
+Suatu siang, saat Porkyono sedang mencoba gaya sisiran baru, sesosok figur tinggi kurus mengetuk (dengan buku-buku jarinya, sangat sopan) pintu alang-alangnya. Dia adalah Serigala Sutresno. Ia tidak tampak buas. Ia mengenakan kacamata berbingkai tanduk, membawa tas kerja dari kulit, dan memiliki tatapan seseorang yang baru saja kalah dalam debat panjang tentang filologi.
 
-"Memotret... apa, Pak?" tanya Budi memberanikan diri.
+"Selamat siang," kata Sutresno dengan suara bariton yang terpelajar. "Saya di sini bukan untuk urusan konsumsi predator-mangsa yang klise itu. Saya seorang genealogis. Saya mencari bukti."
 
-"Informasi genetik! DNA! Silsilah tak kasat mata yang teranyam dalam setiap sel makhluk hidup!" seru Pak Tirtayasa sambil menggebrak meja proyektor yang tidak menyala. "Bagaimana mungkin kita bisa menangkap esensi sejati sebuah subjek jika kita hanya memotret kulit luarnya? Itu dangkal! Kita harus memotret nenek moyangnya!"
+Porkyono, yang kacamatanya sedikit melorot, bertanya, "Bukti apa? Bahwa serum bulu saya adalah yang terbaik di lembah ini? Tentu saja!"
 
-Budi menghela napas panjang. Sepertinya, foto liburannya tahun ini akan tetap buram.
+"Bukan," jawab Sutresno sabar. "Saya mencari Sertifikat Silsilah Emas. Menurut riset saya, ada kemungkinan 14.7% bahwa nenek moyang saya, Serigala Agung Angin Ribut, sebenarnya memiliki percabangan genetik dengan trah Arung Pralambaga. Ini akan merevolusi pemahaman kita tentang evolusi kanivora-herbivora!" Ia menjelaskan teorinya selama lima belas menit, lengkap dengan diagram yang ia gambar di udara.
 
-## Bab II: Subjek Pemotretan yang Mulia
+Porkyono, yang tidak mengerti sepatah katapun, hanya berkata, "Maaf, Anda menghalangi cahaya matahari yang optimal untuk pengeringan serum saya," lalu menutup pintu alang-alangnya.
 
-"Dan inilah subjek kita hari ini!" umum Pak Tirtayasa dengan dramatis, sambil menyingkap kain beludru merah dari atas sebuah meja kecil.
+## Babak III: Teknik Hembusan Aerodinamis Terkalkulasi
 
-Di atas meja itu, tergeletak sebuah durian. Bukan sembarang durian. Warnanya keemasan, duri-durinya tampak simetris sempurna, dan mengeluarkan aroma yang menurut Pak Tirtayasa adalah "wangi bangsawan", sementara menurut Budi lebih mirip kaus kaki yang terlupakan di dalam tas olahraga.
+Ditolak, Sutresno menghela napas. Tapi ini bukan napas frustrasi biasa. Ia membuka tas kerjanya, mengeluarkan anemometer digital untuk mengukur kecepatan angin, dan sebuah spirometer untuk mengukur kapasitas paru-parunya.
 
-"Hadirin sekalian, perkenalkan!" Pak Tirtayasa merentangkan tangannya seolah sedang memperkenalkan seorang rockstar. "Durian Montong Keturunan Bangsawan Silsilah Emas!"
+"Baiklah, kita gunakan Rencana B," gumamnya.
 
-Lagi-lagi hening. Remaja di pojok bahkan berhenti bermain game untuk menatap Pak Tirtayasa dengan tatapan kasihan.
+Ia mengambil posisi, menghitung sudut, mempertimbangkan kelembapan udara, lalu menarik napas dalam-dalam. Itu bukan sekadar tiupan. Itu adalah sebuah "Hembusan Aerodinamis Terkalkulasi". Udara melesat dengan presisi ilmiah dan meruntuhkan rumah alang-alang Porkyono menjadi tumpukan rumput kering yang artistik. Porkyono, dengan bulu acak-acakan, lari tunggang langgang ke rumah kayu lapis Nugraha.
 
-"Durian ini bukan buah biasa," jelas Pak Tirtayasa, suaranya kini bergetar karena emosi. "Kakek buyutnya adalah pemenang kontes durian tingkat kecamatan tahun 1978\. Nenek dari pihak ayahnya pernah selamat dari serangan hama wereng paling dahsyat dalam sejarah Desa Sukamaju. Garis keturunannya bersih, murni, dan penuh perjuangan! Dan tugas kita... adalah menangkap semua kisah itu dalam satu bingkai foto."
+Sutresno dengan tenang berjalan ke rumah Nugraha. "Tuan-tuan," serunya dari luar. "Saya hanya ingin memverifikasi sebuah hipotesis ilmiah!"
 
-Budi menatap durian itu, lalu ke kameranya. Ia bertanya-tanya apakah ada mode 'potret silsilah' di menunya. Ia ragu. Ia hanya ingin tahu kenapa fotonya selalu terlalu gelap atau terlalu terang.
+Dari dalam, Nugraha balas berteriak, "Pergi! Atau saya akan melemparkan data inflasi kuartal terakhir ke arahmu!"
 
-## Bab III: Kamera Kuantum dan Film Kromosomik
+Sutresno kembali berkonsultasi dengan peralatannya. "Struktur kayu lapis membutuhkan pendekatan frekuensi resonansi," gumamnya. Ia mengambil napas lagi, kali ini mengeluarkan serangkaian embusan pendek dan cepat yang membuat seluruh bangunan bergetar hebat sebelum akhirnya ambruk seperti setumpuk kartu.
 
-"Kamera biasa tidak akan bisa," kata Pak Tirtayasa sambil mengeluarkan sebuah kamera tua dari tas kulit yang sudah mengelupas. Kamera itu tampak seperti kamera film antik, tapi dengan beberapa modifikasi aneh: sebuah antena kecil mencuat dari atasnya dan lensanya berkilau dengan warna pelangi yang tidak wajar.
+Porkyono dan Nugraha kini berlari ke benteng bata milik Adibrata, mengunci pintu baja di belakang mereka.
 
-"Ini adalah 'Tirtacam 5000'," bisiknya penuh hormat. "Tidak menangkap foton cahaya, tapi menangkap resonansi genealogis. Lensanya bukan terbuat dari kaca, tapi dari kristal kuantum yang saya gali sendiri dari halaman belakang rumah."
+## Babak IV: kebuntuan Bata Merah dan Tes DNA Darurat
 
-Budi menahan keinginan untuk bertanya apakah halaman belakang rumah Pak Tirtayasa kebetulan berada di dekat reaktor nuklir.
+Sutresno menatap rumah bata Adibrata dengan kekaguman seorang profesional. "Luar biasa. Kualitas semennya bagus," katanya pada diri sendiri. Ia mencoba teknik hembusan terkuatnya, namun yang terjadi hanyalah ia merasa sedikit pusing dan beberapa daun di pohon terdekat berguguran.
 
-"Dan filmnya," lanjut Pak Tirtayasa, menunjukkan sebuah gulungan film yang berwarna perak kusam. "Bukan film seluloid. Ini Film Kromosomik Sensitivitas Tinggi. Setiap emulsinya dirancang untuk bereaksi terhadap pasangan basa adenin, guanin, sitosin, dan timin."
+Di dalam, kepanikan melanda. Nugraha sedang menghitung potensi kerugian finansial, sementara Porkyono meratapi gaya rambutnya yang hancur. Tapi Adibrata, sang intelektual, otaknya berputar kencang.
 
-Penjelasan itu terdengar sangat ilmiah dan sangat omong kosong pada saat yang bersamaan. Budi merasa otaknya mulai mengalami korsleting. "Jadi... uh... shutter speed-nya diatur di berapa, Pak?"
+"Tunggu!" serunya. "Klaimnya didasarkan pada hubungan DNA, kan? Kita tidak perlu memberinya sertifikat. Kita hanya perlu memberinya... bukti."
 
-Pak Tirtayasa menatap Budi dengan tatapan yang biasa diberikan seorang filsuf pada seekor semut yang sibuk membawa remah roti. "Nak Budi, kita tidak berurusan dengan sepersekian detik. Kita berurusan dengan warisan puluhan generasi. Anda tidak menekan tombol. Anda... menyalurkan koneksi."
+Adibrata berlari ke laboratorium mininya. "Sutresno!" teriaknya lewat lubang kunci. "Kami akan memberimu bukti yang kau cari! Tapi dengan cara kami!"
 
-## Bab IV: Momen Penentuan: Klik! Zzzwoooop!
+Sebuah negosiasi yang aneh pun terjadi melalui lubang pintu. Adibrata mengusulkan tes DNA komparatif di tempat. Sutresno, yang tertarik dengan metode ilmiah, setuju.
 
-Pak Tirtayasa menyerahkan Tirtacam 5000 pada Budi. Rasanya berat dan sedikit hangat. "Sekarang, Nak Budi. Rasakan. Rasakan koneksi Anda dengan sang durian. Jangan pikirkan aperture. Pikirkan tentang perjuangan nenek moyangnya melawan kekeringan! Pikirkan tentang kebanggaan kakek buyutnya saat diarak keliling kampung!"
+Adibrata menyuruh Sutresno untuk menyelipkan beberapa helai bulu dari ekornya melalui celah di bawah pintu. Di dalam, ia melakukan hal yang paling menyakitkan bagi saudaranya: ia mencabut sehelai bulu dari punggung Porkyono yang paling berkilau. "Ini demi ilmu pengetahuan, Kak!" isak Adibrata.
 
-Budi menatap durian itu melalui jendela bidik. Yang ia lihat hanyalah buah berduri. Ia mencoba berkonsentrasi. Ia tidak tahu apa-apa tentang nenek moyang durian itu, jadi ia mulai memikirkan kakeknya sendiri yang sangat suka makan durian. Cukup dekat, pikirnya.
+Ia memasukkan kedua sampel—bulu serigala dan bulu babi premium—ke dalam perangkat analisis DNA rumahan yang ia rakit dari blender bekas dan mikroskop mainan.
 
-"Fokuskan energi batinmu pada lensa resonansi! Sekarang!" perintah Pak Tirtayasa.
+## Babak V: Sebuah Kesimpulan yang Meragukan dan Berbulu
 
-Dengan gugup, Budi menekan tombol shutter. Alih-alih suara "klik" yang memuaskan, kamera itu mengeluarkan suara aneh yang melengking: "ZZZWWWOOOOP!" Antena kecil di atasnya bergetar hebat selama dua detik, lalu diam.
+Setelah dua puluh menit yang menegangkan, diiringi suara dengungan aneh dari perangkat Adibrata, hasilnya keluar di selembar kertas thermal. Ketiganya berkerumun untuk membaca.
 
-"Sempurna!" seru Pak Tirtayasa, matanya berkaca-kaca. "Saya bisa merasakannya! Getaran dari tahun 1978 begitu kuat!"
+Hasil Analisis Komparatif:
 
-## Bab V: Hasil Cetak yang Menggugah Sanubari
+* Sampel A (Serigala Sutresno): 99.9% Canis lupus, 0.1% jejak serbuk gergaji.
+* Sampel B (Porkyono): 99.8% Sus scrofa domesticus, 0.2%... Bahan Karpet.
 
-Proses "cuci cetak" tidak melibatkan kamar gelap. Pak Tirtayasa hanya memasukkan Film Kromosomik itu ke dalam sebuah kotak sepatu yang terhubung ke stopkontak dengan kabel acak-acakan. Kotak itu berdengung selama semenit, lalu mengeluarkan selembar foto.
+Semua terdiam.
 
-Pak Tirtayasa mengambilnya dengan tangan gemetar dan meletakkannya di atas meja.
+"Bahan... karpet?" bisik Nugraha.
 
-Budi dan peserta lain mengerumun untuk melihat. Foto itu luar biasa aneh. Di tengah, ada gambar Durian Montong Keturunan Bangsawan Silsilah Emas dengan sangat jelas. Namun, yang membuat semua orang terdiam adalah apa yang ada di sekelilingnya. Dari durian itu, memancar garis-garis tipis berwarna keperakan, membentuk diagram silsilah keluarga yang rumit.
+Adibrata menatap hasil itu, lalu menatap bulu Porkyono. Serum getah pinus dan obsesi kakaknya pada kekakuan bulu ternyata telah mengubah komposisi keratinnya secara fundamental. Dari sudut pandang molekuler, bulu Porkyono lebih mirip dengan bahan pembuat permadani murahan daripada bulu mamalia.
 
-Di setiap ujung garis, di dalam kotak-kotak kecil, bukanlah nama, melainkan gambar durian-durian lain yang lebih kecil dan buram. Ada yang bentuknya lonjong, ada yang lebih pucat. Dan yang paling luar biasa, salah satu gambar durian di posisi paling atas—yang diasumsikan Budi adalah sang kakek buyut legendaris—tampak memakai sebuah medali emas kecil yang berkilauan.
+Ia menunjukkan hasilnya pada Sutresno lewat jendela. Sang serigala genealogis menatap kertas itu dengan mata terbelalak. Seluruh teori hidupnya, riset bertahun-tahun, hancur oleh satu fakta absurd: leluhurnya yang legendaris kemungkinan besar bukanlah kerabat Babi Arung Pralambaga. Kemungkinan besar, Serigala Agung Angin Ribut hanya seekor serigala yang sangat menyukai tidur di atas karpet yang terbuat dari bulu babi.
 
-"Lihat!" isak Pak Tirtayasa sambil menunjuk foto itu. "Lihat kegagahan leluhurnya! Terpancar jelas! Inilah fotografi sejati, anak-anak! Bukan sekadar gambar, tapi sebuah biografi visual!"
+Sutresno tidak marah. Ia hanya tampak sangat, sangat lelah. Ia membereskan peralatannya, membungkuk sedikit, dan pergi tanpa sepatah kata pun.
 
-Budi menatap foto absurd itu. Sebuah potret durian dengan bagan silsilah berisi durian-durian lain, salah satunya berprestasi. Ia kemudian menatap kamera digitalnya yang canggih namun membosankan. Ia datang untuk belajar tentang exposure, tapi ia pulang dengan bukti fotografis bahwa sebuah durian bisa memiliki karier yang lebih cemerlang darinya. Liburannya mungkin masih akan menghasilkan foto yang jelek, tapi setidaknya, kini ia punya cerita yang sangat bagus.
+Minggu berikutnya, Porkyono membuka bisnis baru yang sukses: "Permadani Organik Anti-Serigala Porkyono", sementara Sutresno beralih karier menjadi konsultan interior, dengan spesialisasi pada tekstil eksotis. Dan ketiga babi itu belajar sebuah pelajaran berharga: terkadang, jawaban atas pertanyaan terbesar dalam hidup tidak terletak pada silsilah kuno, melainkan pada kualitas produk perawatan rambut yang meragukan.
 
 ---
 
-**Illustration:** "A strange, vintage-style photograph lies on a wooden table. The photo shows a single durian fruit. Emanating from the durian is a faint, glowing, hand-drawn family tree diagram. Instead of human faces, the boxes in the family tree contain tiny, blurry portraits of other durians. One of the 'ancestor' durians is proudly wearing a ridiculously tiny gold medal. A man with wild grey hair and glasses weeps emotionally as he points at the photo, while a younger, confused man looks on in bewilderment."
+**Illustration:** "A tall, thin wolf wearing nerdy glasses and a tweed jacket, holding a scientific spirometer to his mouth with one hand. He is aiming a ridiculously focused gust of wind at a sturdy red brick house. From a window in the house, three pigs are looking at a small piece of paper with confused expressions. One of the pigs has incredibly stiff, shiny bristles that look like a broom."

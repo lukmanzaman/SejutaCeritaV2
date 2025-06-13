@@ -1,73 +1,89 @@
-# Sebuah Risalah Tentang Klorin dan Mamalia Cerdas
+# Ketika Konsultan Kelautan Menentukan Nasib Tiga Saudara
 
-Kelas Fotografi Dasar 101 yang diasuh oleh Pak Purbawisesa terkenal bukan karena kurikulumnya yang canggih, melainkan karena metode pengajarannya yang sering kali membuat logika para muridnya melakukan senam lantai. Untuk pertemuan kali ini, tema yang diumumkan adalah "Menangkap Dinamika Mamalia Laut". Para murid membayangkan perjalanan ke Ancol atau setidaknya pemutaran film dokumenter dengan proyektor antik. Mereka tidak pernah menyangka bahwa lokasinya adalah Kolam Renang Umum Tirta Kencana, yang lebih terkenal karena promo es teh gratis di hari Selasa ketimbang fauna lautnya.
+Kisah ini bukanlah tentang nafsu makan serigala atau ketahanan arsitektural babi, melainkan sebuah studi kasus yang rumit tentang peraturan zonasi properti di tepi perairan, dan bagaimana seekor mamalia laut yang sangat cerdas menjadi penentu utama dalam drama real estat berskala kecil. Ini adalah kisah tentang ambisi, birokrasi, dan ikan kembung sebagai alat pembayaran yang sah.
 
-## Pertanyaan yang Lebih Penting dari ISO
+## Ambisi Real Estat dan Material Seadanya
 
-Kehadiran seekor lumba-lumba hidung botol dewasa di Kolam Renang Umum Tirta Kencana sebenarnya bukan hal yang paling aneh yang pernah terjadi di kota itu. Rekor tersebut masih dipegang oleh insiden "Lomba Makan Kerupuk Vertikal" tahun lalu yang melibatkan sebuah drone dan saus kacang. Namun, bagi dua belas murid Pak Purbawisesa, pemandangan ini cukup untuk membuat pengaturan white balance di otak mereka menjadi kacau.
+Di sebuah tikungan muara yang indah namun secara administratif membingungkan, tinggallah tiga saudara babi: Purnomo, Sudiro, dan Bambang. Mereka baru saja mewarisi sebidang tanah strategis dan, seperti layaknya kaum muda yang penuh semangat wirausaha, memutuskan untuk terjun ke bisnis properti. Masing-masing memiliki visi yang sangat berbeda.
 
-Di jalur renang nomor 4, yang biasanya digunakan oleh bapak-bapak untuk latihan gaya batu, seekor lumba-lumba bernama Budi berenang dengan tenang. Ekspresinya adalah perpaduan antara kebosanan agung dan kesabaran seseorang yang sedang menanti angsuran KPR-nya lunas.
+Purnomo, yang tertua dan paling artistik, percaya pada konsep "pembangunan berkelanjutan yang menyatu dengan alam". Terjemahan praktisnya adalah membangun vila dari jerami press. Ia menyebutnya "Hunian Tropis Minimalis dengan Ventilasi Alami Tingkat Ekstrem". Di brosurnya, ia menyoroti fitur-fitur seperti "dinding yang dapat terurai secara hayati" dan "atap yang secara berkala menyediakan mulsa gratis untuk taman di sekitarnya".
 
-"Selamat pagi, para calon maestro lensa!" sapa Pak Purbawisesa. Ia mengenakan rompi fotografer dengan jumlah kantong yang melampaui kebutuhan logis seorang manusia, membuatnya tampak seperti persilangan antara nelayan dan petugas sensus. "Hari ini, kita tidak akan belajar tentang aperture. Kita tidak akan bicara soal shutter speed. Itu semua teknis, kulit luar dari seni!"
+Sudiro, si anak tengah yang pragmatis, menganggap jerami terlalu rapuh. Ia memilih pendekatan yang lebih kokoh: rumah panggung dari ranting-ranting kayu pilihan. Ia menamainya "Griya Rustic Organik dengan Fleksibilitas Struktural". Keunggulannya, menurut Sudiro, adalah jika ada bagian rumah yang rusak, penghuni tinggal berjalan ke hutan terdekat untuk mencari suku cadang.
 
-Lintang, seorang mahasiswi yang terlalu praktis untuk berada di kelas ini, mengangkat tangan. "Permisi, Pak. Saya ada pertanyaan teknis."
+Bambang, si bungsu, adalah satu-satunya yang pernah iseng membaca buku "Peraturan Tata Ruang Kawasan Pesisir Edisi Revisi ke-12". Ia dianggap aneh oleh kedua kakaknya. Sementara Purnomo dan Sudiro sibuk menyusun jerami dan mengikat ranting, Bambang menghabiskan waktu berbulan-bulan menggali pondasi dan menyusun batu bata dengan presisi yang menyakitkan. Ia tidak punya nama keren untuk rumahnya. Baginya, itu hanyalah "Bangunan Tahan Gempa, Tahan Angin, dan Sesuai Kode Etik Pembangunan No. 345/SK/2019".
 
-"Silakan, Lintang. Tapi ingat, seni sejati melampaui teknis," kata Pak Purbawisesa dengan tatapan bijak.
+## Kunjungan Tak Terduga dari Inspektorat
 
-"Kenapa lumba-lumbanya ada di kolam renang umum, Pak? Dan kenapa namanya Budi?"
+Suatu pagi yang cerah, ketika Purnomo sedang menjelaskan kepada calon klien (seekor kelinci yang skeptis) tentang bagaimana dinding jerami bisa menjadi sumber serat makanan darurat, sebuah mobil dinas berwarna kelabu berhenti di depan lahan mereka. Keluarlah sesosok serigala berpenampilan lelah. Ia tidak tampak lapar; ia tampak seperti seseorang yang sudah terlalu banyak melihat pelanggaran bangunan dalam hidupnya. Namanya Pak Sigit Wolantara, Kepala Sub-Direktorat Pengawasan Struktur Bangunan Zona Resapan.
 
-Pak Purbawisesa tersenyum penuh misteri. "Itu bukan pertanyaan teknis, Lintang. Itu pertanyaan filosofis. Dan jawabannya adalah: karena sewa habitat laut asli sedang mahal-mahalnya. Dan namanya Budi karena itu nama yang diberikan oleh pemiliknya, Mas Slamet, penjaga kolam renang ini. Pertanyaan lain?"
+"Selamat pagi," katanya dengan nada datar, sambil membuka map tebal. "Saya di sini untuk melakukan Uji Kelayakan Embusan Angin Standar (UKEAS) dan Audit Material."
 
-Seluruh kelas terdiam. Mereka memutuskan lebih mudah menerima kenyataan ini daripada mencoba memahaminya. Di sudut kolam, Mas Slamet, yang mengenakan kaos merah bertuliskan "JAGA JARAK, SAYA SEDANG TIDAK BERTUGAS", menguap lebar.
+Purnomo dan Sudiro saling pandang. "Uji apa, Pak?"
 
-## Filosofi Tetesan Air dan Senyum Seekor Budi
+Pak Sigit menghela napas panjang. Napas itu sendiri sudah cukup untuk membuat beberapa helai jerami dari atap vila Purnomo berterbangan. "Prosedur standar," katanya. Lalu, tanpa aba-aba, ia mengambil napas dalam-dalam dan mengembuskannya ke arah rumah jerami.
 
-"Lihatlah dia!" Pak Purbawisesa menunjuk Budi dengan dramatis. "Dia bukan sekadar hewan. Dia adalah simfoni basah, sebuah tarian kosmik yang terperangkap dalam medium H2O yang diberi sedikit kaporit! Tugas kalian bukan memotret lumba-lumba. Tugas kalian adalah memotret jiwa dari kerinduan seekor mamalia cerdas terhadap samudra luas, yang diekspresikan melalui ketidakpeduliannya terhadap ubin kolam yang pecah-pecah!"
+Frasa "Aku akan menghembus dan meniup hingga rumahmu hancur" ternyata adalah istilah teknis yang sangat literal dalam manual kerjanya. Vila Purnomo tidak hancur, ia lebih tepatnya tercerai-berai menjadi tumpukan kompos raksasa.
 
-Para murid saling pandang, mencoba menerjemahkan wejangan tersebut ke dalam setelan kamera mereka. Seorang murid bernama Joko dengan gugup menaikkan ISO-nya ke 6400, seolah-olah "jiwa" hanya bisa terlihat dalam kondisi minim cahaya.
+"Gagal," catat Pak Sigit di formulirnya.
 
-"Kalian salah fokus!" bentak Pak Purbawisesa, seakan bisa membaca pikiran mereka. "Kalian masih berpikir seperti tukang foto KTP! Coba rasakan energinya! Rasakan bagaimana setiap tetes air yang menetes dari siripnya menceritakan kisah tentang evolusi! Perhatikan senyumnya yang ambigu itu. Apakah itu senyum kebahagiaan? Atau senyum pasrah karena tahu makan siangnya hari ini adalah ikan kembung beku, bukan sarden segar?"
+Ia kemudian beralih ke rumah ranting Sudiro. Satu embusan kuat—yang menurut standar operasional setara dengan angin puting beliung skala mikro—membuat Griya Rustic Organik itu terlipat seperti kursi piknik.
 
-Selama satu jam berikutnya, para murid mencoba segala cara. Mereka mengambil foto dari sudut rendah, sudut tinggi, menggunakan mode burst, bahkan mencoba teknik panning saat Budi berenang pelan dari ujung ke ujung. Hasilnya sama saja: serangkaian foto yang tampak seperti dokumentasi "Lumba-Lumba Gabut di Hari Rabu". Tidak ada dinamika, tidak ada lompatan, tidak ada percikan air yang artistik. Budi hanya berputar-putar dengan kecepatan konstan, seolah sedang melakukan meditasi.
+"Gagal juga," tulisnya lagi, tanpa emosi. "Struktur terlalu fleksibel."
 
-## Seni Negosiasi dengan Penjaga Kolam
+Kedua babi itu menatap puing-puing mimpi mereka dengan nanar. Pak Sigit kemudian berjalan ke arah rumah bata Bambang. Ia mengamati strukturnya, mengetuk-ngetuk dinding dengan buku jarinya, dan menatap Bambang dengan curiga.
 
-Lintang, yang otaknya menolak untuk memproses filsafat air, menyadari satu hal. Pak Purbawisesa adalah seorang idealis. Budi adalah seorang profesional yang bosan. Kunci dari semua ini pastilah orang ketiga yang dari tadi sibuk membaca koran bekas bungkusan gorengan.
+"Ini... ini bata?" tanyanya, seolah melihat artefak dari peradaban kuno.
 
-Ia mendekati Mas Slamet dengan hati-hati. "Permisi, Mas."
+"Betul, Pak. Lengkap dengan adukan semen rasio 3:1 dan tulangan besi di setiap sudut," jawab Bambang bangga.
 
-Mas Slamet menurunkan korannya. Matanya menunjukkan minat yang setara dengan menonton cat mengering. "Ya?"
+Pak Sigit menghembus sekuat tenaga. Tidak ada yang terjadi, kecuali wajahnya yang memerah dan beberapa daun di pohon terdekat rontok. Ia mencoba lagi. Tetap kokoh. Dengan enggan, ia menatap formulirnya. Rumah itu jelas lulus UKEAS. Tapi ada satu masalah lagi.
 
-"Itu... Budi," kata Lintang sambil menunjuk ke arah kolam. "Bisa dibikin lompat, nggak, Mas? Buat tugas foto."
+"Rumah Anda berada kurang dari 50 meter dari bibir air," kata Pak Sigit, matanya berbinar licik. "Anda sudah mendapatkan persetujuan dari konsultan wajib?"
 
-Mas Slamet tersenyum tipis. "Oh, bisa. Tentu bisa. Tapi lompatan itu tidak gratis, Mbak. Ada harga energinya."
+## Klausul Lumba-lumba yang Terlupakan
 
-"Maksudnya?" Lintang mulai curiga.
+Bambang tertegun sejenak, lalu wajahnya memucat. Ia ingat pernah membacanya di halaman 247, catatan kaki nomor 11b. Sebuah klausul yang sering diabaikan oleh para pengembang nekat.
 
-"Budi itu lompat kalau ada stimulus positif," jelas Mas Slamet. "Stimulus positifnya biasanya datang dalam bentuk imbalan."
+"Maksud Bapak... Klausul Konsultasi Hidro-Akustik?" bisik Bambang.
 
-Lintang berpikir ini pasti soal uang sewa tambahan. "Berapa biayanya, Mas?"
+"Tepat sekali," sahut Pak Sigit sambil tersenyum tipis. "Setiap bangunan permanen di zona ini wajib lulus Analisis Getaran Resonansi Pondasi Bawah Air yang dilakukan oleh konsultan terakreditasi dari spesies Delphinidae. Di mana laporan dari lumba-lumba Anda?"
 
-Mas Slamet menggeleng. "Bukan soal uang. Saya sudah dibayar Pak Purba untuk Budi nongkrong di sini. Ini soal motivasi. Buat saya." Ia menunjuk warung kecil di seberang kolam. "Saya lihat dari tadi, belum ada yang nawarin saya Indomie kuah rasa kari ayam pakai telur setengah matang."
+Purnomo dan Sudiro menatap Bambang dengan bingung. "Lumba-lumba? Apa hubungannya lumba-lumba dengan rumah bata?" tanya Sudiro.
 
-Lintang tertegun. Pelajaran fotografi paling berharga hari itu ternyata bukan tentang komposisi, melainkan tentang barter mi instan.
+"Logikanya sederhana," jelas Pak Sigit, seolah sedang memberi kuliah. "Getaran dari konstruksi dan keberadaan struktur padat dapat mengganggu jalur navigasi ekolokasi mamalia laut. Oleh karena itu, hukum mengharuskan pondasi bangunan dites langsung oleh mereka untuk memastikan tidak menciptakan 'titik buta' akustik yang berbahaya. Ini demi keselamatan bersama."
 
-## Momen Puncak Rasa Ikan Kembung
+Drama ini bukan lagi tentang serigala yang ingin memangsa babi. Ini adalah tentang birokrasi antarspesies yang absurd.
 
-Setelah berdiskusi singkat dan mengumpulkan iuran dadakan sebesar tiga ribu rupiah per orang, semangkuk Indomie kari ayam dengan telur setengah matang yang sempurna berhasil dipersembahkan kepada Mas Slamet.
+## Negosiasi dengan Profesor Fin-tasticus
 
-Mas Slamet menyeruput kuahnya dengan khidmat, lalu berdiri. Ia mengeluarkan peluit dari sakunya dan meniupnya dengan nada yang aneh—mirip lagu pembuka sinetron laga tahun 90-an.
+Untungnya, Bambang adalah babi yang teliti. Ia sudah melakukan riset. Hanya ada satu konsultan lumba-lumba terakreditasi di seluruh muara itu: seorang ahli brilian namun eksentrik yang dikenal sebagai Profesor Lumba-lumba Fin-tasticus.
 
-Tiba-tiba, Budi yang tadinya lesu menjadi hidup. Ia melesat di bawah air, lalu melompat tinggi ke udara, memutar tubuhnya dengan elegan sebelum kembali masuk ke air dengan percikan yang megah.
+Mereka bertiga, ditemani Pak Sigit yang mengawasi, pergi ke dermaga terdekat. Bambang mengeluarkan sebuah gawai aneh dan meniup peluit ultrasonik. Tak lama kemudian, sebuah sirip punggung yang elegan membelah permukaan air.
 
-KLIK! KLIK! KLIK! KLIK!
+Profesor Fin-tasticus berkomunikasi melalui serangkaian siulan, klik, dan lompatan akrobatik yang kompleks. Bambang, menggunakan aplikasi penerjemah "Cetacean-to-Porcine" di gawainya, memulai negosiasi.
 
-Suara rana kamera terdengar serempak seperti senapan mesin. Para murid, yang tadinya putus asa, kini mendapatkan foto impian mereka. Lumba-lumba di udara, tetesan air membeku di sekelilingnya, cahaya sore memantul dari kulitnya yang basah. Sempurna.
+Klik-siul-siul! (Aplikasi: "Jadwal saya padat. Ada rapat dengan komite terumbu karang sore ini.")
 
-Pak Purbawisesa berdiri di tepi kolam, air mata menggenang di matanya. "Lihat! Lihat! Saat kalian menyatukan niat dan energi murni, alam semesta merespons! Kalian berhasil menangkap jiwanya!"
+"Kami mohon, Profesor," kata Bambang. "Ini darurat. Nasib investasi kami di ujung tanduk."
 
-Lintang hanya tersenyum sambil melihat Mas Slamet yang kini sedang sibuk mengunyah sisa telur. Ia belajar sesuatu yang sangat penting hari itu: di balik setiap karya seni yang agung, sering kali ada negosiasi sederhana yang melibatkan karbohidrat.
+Lompatan-putar-klik! (Aplikasi: "Tarif standar saya adalah dua peti ikan kembung kualitas ekspor, dibayar di muka.")
+
+Purnomo dan Sudiro menelan ludah. Mereka bangkrut. Bambang, dengan berat hati, menjaminkan traktor tuanya untuk mendapatkan pinjaman ikan dari koperasi nelayan terdekat.
+
+Setelah tarif disepakati, Profesor Fin-tasticus memulai pemeriksaannya. Ia berenang mengelilingi rumah bata itu, kepalanya bergerak-gerak, memancarkan gelombang sonar frekuensi tinggi. Di atas air, suasananya tegang. Pak Sigit menyilangkan tangan di dada, menunggu kesempatan untuk menulis "DITOLAK".
+
+Setelah lima belas menit yang terasa seperti selamanya, sang profesor melompat tinggi ke udara, melakukan salto ganda, dan mendarat dengan percikan yang anggun. Ia kemudian mengeluarkan serangkaian klik terakhir.
+
+Bambang menatap layar gawainya, wajahnya berubah-ubah antara lega dan cemas.
+
+"Jadi? Bagaimana hasilnya?" desak Pak Sigit.
+
+Bambang berdeham. "Profesor bilang... pondasinya sangat kokoh. Tidak akan menciptakan anomali akustik. Namun," Bambang berhenti sejenak, "ia mendeteksi bahwa campuran adukan semen di sisi barat sedikit terlalu banyak pasir. Tidak fatal, tapi akan menyebabkan kelembapan merembes dalam 15-20 tahun ke depan. Ia memberi nilai B-."
+
+Pak Sigit mendengus kecewa. Nilai B- sudah cukup untuk lulus. Dengan tangan yang tampak berat, ia mengeluarkan stempel dari sakunya dan membubuhkannya pada formulir Bambang. "DISETUJUI DENGAN CATATAN," bunyinya.
+
+Pada akhirnya, Bambang mendapatkan rumahnya. Purnomo dan Sudiro, untuk melunasi utang ikan kembung, terpaksa bekerja sebagai tukang kebun dan petugas kebersihan di properti adik mereka. Dan Pak Sigit Wolantara kembali ke kantornya, bermimpi tentang hari di mana ia menemukan pelanggaran yang cukup serius untuk benar-benar bisa menikmati pekerjaannya.
 
 ---
 
-**Illustration:** "A hyper-realistic digital painting of a dolphin leaping gracefully out of a mundane public swimming pool with faded blue tiles. In the foreground, an eccentric photography teacher in a safari vest strikes a dramatic, artistic pose. To the side, a bored-looking lifeguard in a red shirt is nonchalantly slurping instant noodles from a bowl, holding a small fish as if he just threw it. Confused students with cameras surround the pool."
+**Illustration:** "A hyper-detailed, whimsical scene. A dolphin wearing a tiny academic monocle is using echolocation (visible as concentric sonar rings in the water) to inspect the underwater foundation of a meticulously built brick house. On the riverbank, three anthropomorphic pigs in construction hard hats watch anxiously. One pig holds a smartphone with a soundwave app. In the background, a weary-looking wolf in a rumpled suit and tie holds a clipboard, looking impatient and ready to stamp a document."

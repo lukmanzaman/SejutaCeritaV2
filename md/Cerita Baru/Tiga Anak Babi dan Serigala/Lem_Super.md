@@ -1,91 +1,51 @@
-# Ketika Realitas Menolak untuk Diam
+# Sebuah Insiden Adhesif di Lembah Dengkur
 
-Lintang hanya ingin belajar cara mengambil foto senja yang bagus untuk diunggah ke media sosialnya. Ia tidak menyangka bahwa kelas fotografi dasar yang diikutinya akan membawanya ke perbatasan antara seni, filsafat, dan toko material bangunan. Dipandu oleh seorang profesor dengan logika yang bengkok, Lintang dan teman-teman sekelasnya menemukan bahwa alat paling penting dalam fotografi bukanlah kamera, melainkan sesuatu yang jauh lebih lengket.
+Di Lembah Dengkur yang permai, sebuah tempat yang namanya tidak mencerminkan tingkat kebisingan aktual tapi lebih kepada aspirasi kolektif para penghuninya, hiduplah tiga saudara babi dengan filosofi arsitektur yang sangat berbeda. Mereka bukanlah babi biasa yang puas dengan kubangan lumpur dan sisa makanan; mereka adalah para pemikir, para visioner. Kisah mereka seharusnya menjadi alegori tentang kerja keras, namun takdir, dalam wujud sebuah tabung kecil berisi zat lengket, memiliki rencana yang jauh lebih absurd.
 
-## Pelajaran Pertama: Metafisika Rana dan Diafragma
+## Tiga Visi, Tiga Kediaman
 
-"Fotografi," Profesor Agam Purnomo, S.Fot., M.Fil., memulai ceramahnya dengan suara yang bergetar penuh wibawa, "bukanlah sekadar menekan tombol. Bukan! Itu adalah tindakan pemaksaan kehendak fotografer terhadap realitas yang cair dan membangkang!"
+Babi pertama, Piggorio, adalah seorang penganut paham naturalisme radikal. Ia percaya bahwa sebuah hunian harus menjadi bagian dari alam, menyatu dan akhirnya kembali ke tanah tanpa meninggalkan jejak. Karena itu, ia membangun rumahnya dari jerami pilihan yang diimpor dari padang rumput tetangga. "Ini bukan kemalasan," jelasnya pada siapa pun yang mau mendengarkan (biasanya hanya beberapa ekor belalang sembah), "ini adalah pernyataan ekologis." Rumahnya, jujur saja, lebih mirip tumpukan sarang burung raksasa yang sedang mengalami krisis identitas.
 
-Lintang mengerjapkan mata. Di tangannya, sebuah kamera DSLR pinjaman terasa semakin berat. Ia melirik catatannya. Isinya baru satu baris: ISO - ??? Aperture - tanya nanti. Di sekelilingnya, lima belas murid lain mengangguk-angguk dengan khidmat, seolah baru saja menerima wahyu ilahi.
+Babi kedua, Pigcasso, adalah seorang seniman. Baginya, rumah bukanlah tempat berlindung, melainkan kanvas tiga dimensi. Ia membangun kediamannya dari ranting-ranting kayu yang ia susun secara acak, membentuk apa yang ia sebut sebagai "dekonstruksi ruang biner dalam medium arboreal." Strukturnya menentang gravitasi dengan cara yang membuat para insinyur sipil pusing dan para burung bingung di mana harus mendarat. Ia tidak menggunakan paku, melainkan simpul-simpul rumit yang ia pelajari dari buku panduan pelaut kuno.
 
-Kelas Fotografi Dasar 101 ini diadakan di sebuah ruangan yang lebih mirip gudang seorang filsuf eksentrik daripada studio foto. Tidak ada softbox atau latar belakang putih. Yang ada hanyalah papan tulis penuh diagram Venn yang menghubungkan "Plato" dengan "Kecepatan Rana", serta tumpukan buku-buku tebal berjudul seperti Semiotika Lensa dan Fenomenologi Fokus Manual.
+Babi ketiga, Pignatius, adalah seorang pragmatis hingga ke tulang sumsumnya. Ia tidak peduli dengan ekologi atau estetika. Ia hanya peduli pada satu hal: integritas struktural. Baginya, dunia adalah tempat yang penuh dengan variabel tak terduga—angin kencang, hujan deras, dan serigala dengan masalah pernapasan. Ia membangun rumahnya dari batu bata padat. Namun, Pignatius punya satu obsesi rahasia yang melampaui sekadar batu bata. Ia baru saja mendapatkan pasokan "Rekat Abadi 9000", sebuah lem super eksperimental yang menurut brosurnya "mampu menyatukan dua lubang hitam yang sedang bertengkar." Alih-alih menggunakan semen, Pignatius dengan cermat merekatkan setiap batu bata dengan zat ajaib ini, menciptakan sebuah benteng monolitik yang mulus tanpa celah.
 
-"Realitas," lanjut Profesor Agam sambil berjalan mondar-mandir dengan rompi fotografernya yang memiliki terlalu banyak saku, "selalu bergerak. Debu menari, cahaya bergeser, ekspresi memudar. Tugas kita sebagai fotografer adalah menghentikannya! Membekukannya! Kita harus mencapai apa yang saya sebut sebagai... Stasis Ontologis!"
+## Ambisi Seorang Serigala Pengrajin
 
-Seorang mahasiswa di barisan depan mengangkat tangan. "Profesor, apakah itu berarti kita harus menggunakan shutter speed yang sangat tinggi?"
+Jauh di dalam hutan, hiduplah Serigala Lupus von Howler. Lupus bukanlah serigala jahat stereotipikal. Ia tidak berminat memakan babi; dietnya sebagian besar terdiri dari beri-berian dan tahu organik. Gairah sejatinya adalah membuat diorama. Proyek terbarunya adalah replika miniatur pendaratan di bulan, lengkap dengan kawah-kawah yang dibuat dari biji selasih dan astronot dari remah roti. Masalahnya, lem kayu miliknya yang biasa tidak cukup kuat untuk menempelkan bendera Amerika (yang terbuat dari sehelai daun mint) ke permukaan biji selasih yang licin. Ia frustrasi. Reputasi artistiknya dipertaruhkan.
 
-Profesor Agam tersenyum tipis, senyum seseorang yang sedang berhadapan dengan anak kecil yang naif. "Pertanyaan yang bagus, tapi terlalu teknis. Terlalu dangkal. Kecepatan rana hanya membekukan sebuah momen. Tapi bagaimana jika kita ingin membekukan... subjek itu sendiri?"
+Suatu hari, seekor tupai yang gemar bergosip memberitahunya tentang Pignatius dan lem super legendarisnya. Mata Lupus berbinar. Ia tidak menginginkan daging babi; ia menginginkan teknologi adhesif superior. Ia harus mendapatkan lem itu. Dengan hati-hati, ia menyusun rencana yang ia yakini sangat brilian: pendekatan diplomatis.
 
-Lintang merasakan firasat buruk mulai merayap di benaknya. Ia hanya ingin tahu cara membuat latar belakang foto menjadi buram. Itu saja. Ia tidak mendaftar untuk sebuah krisis pemahaman tentang hakikat keberadaan.
+## Negosiasi yang Penuh Hembusan
 
-## Alat Fundamental yang Terlupakan
+Lupus tiba di rumah jerami Piggorio. Ia mengetuk dengan sopan. Tidak ada jawaban. Ia berdeham, lalu berseru dengan suara yang ia usahakan seramah mungkin, "Permisi, Tuan Babi yang terhormat! Bolehkah saya masuk untuk mendiskusikan akuisisi properti kimia?"
 
-"Hari ini," kata Profesor Agam, suaranya kini turun menjadi bisikan konspiratif, "saya akan memperkenalkan kalian pada alat paling fundamental dalam perangkat seorang fotografer sejati. Sesuatu yang bahkan lebih esensial daripada lensa prima."
+Piggorio, yang sedang bermeditasi, salah mengartikan ini sebagai ancaman primal. Ia berteriak panik. Lupus, yang menderita sedikit asma karena alergi serbuk sari, terkejut dan terbatuk keras. "Huff... puff!" Batuknya tidak kuat, tapi cukup untuk mengirim getaran ke seluruh struktur jerami yang rapuh itu. Rumah Piggorio pun runtuh menjadi tumpukan kompos yang rapi. Piggorio lari tunggang langgang ke rumah Pigcasso.
 
-Ia berjalan ke mejanya, membuka laci, dan dengan gerakan teatrikal, mengangkat sebuah benda kecil. Bukan filter polarisasi. Bukan kartu memori berkecepatan tinggi.
+Di rumah kayu artistik, situasinya berulang. Lupus mencoba menjelaskan, "Saya hanya ingin bertanya tentang formula polimer..." Pigcasso, mengira ini adalah kritik seni yang pedas, mulai melemparkan palet cat ke arahnya. Lupus mengelak, dan secara tidak sengaja bersin. "Haaa... puff-chiii!" Kali ini, rumah kayu yang memang sudah tidak stabil itu bergetar, kehilangan keseimbangan puitisnya, dan ambruk menjadi tumpukan kayu bakar yang artistik.
 
-Itu adalah sebuah tube kecil berwarna kuning-merah dengan gambar seekor gajah sedang duduk santai. Lem Super Gajah Duduk.
+Kedua babi itu kini berlari ke benteng batu bata Pignatius, sambil berteriak tentang serigala besar jahat dengan kekuatan paru-paru destruktif.
 
-Ruangan hening seketika. Lintang menatap tube lem itu, lalu ke kameranya, lalu kembali ke tube lem itu. Kalkulasi di otaknya tidak menemukan korelasi yang masuk akal. Mungkin profesor ini ingin memperbaiki tripodnya yang goyang.
+## Klimaks Rekat Abadi 9000
 
-"Inilah," deklarasi Profesor Agam dengan khidmat, "sang agen stasis! Perekat realitas! Penakluk entropi dalam kemasan tiga mililiter!"
+Lupus, yang kini benar-benar putus asa, tiba di depan rumah Pignatius. "Dengar!" teriaknya lewat lubang kunci. "Saya tidak mau memakan kalian! Saya seorang seniman! Saya hanya butuh setetes lem super Anda!"
 
-Para mahasiswa lain bergumam kagum. "Luar biasa," bisik seorang wanita berkacamata tebal di sebelah Lintang. "Kenapa aku tidak pernah memikirkannya?"
+Di dalam, Pignatius mengangkat alis. Seorang rekan pengrajin? Ia bisa menghargai itu. Setelah diskusi singkat yang penuh kesalahpahaman dengan saudara-saudaranya, Pignatius setuju. Ia tidak akan membuka pintu, tentu saja—itu melanggar protokol keamanan—tetapi ia bisa menyalurkan sedikit lem lewat slot surat.
 
-Lintang ingin berteriak, “Karena itu lem super! Fungsinya bukan untuk itu!” Tapi ia hanya bisa menelan ludah.
+Di sinilah kekacauan sesungguhnya dimulai.
 
-"Teorinya sederhana," jelas Profesor Agam, seolah sedang menjelaskan penemuan terbesar abad ini. "Untuk memotret sesuatu dengan sempurna, subjek tidak boleh bergerak. Sama sekali. Jika kita ingin memotret setetes embun di ujung daun, mengapa kita harus bergantung pada keberuntungan dan angin? Mengapa tidak... kita rekatkan saja embun itu di sana?"
+Pignatius dengan hati-hati mendorong tabung Rekat Abadi 9000 lewat slot. Namun, tangannya sedikit gemetar. Setetes kecil lem, tak lebih besar dari kepala jarum pentul, jatuh dan mendarat tepat di ujung cakar depan Lupus yang sedang menunggu di bawah slot surat. Terdengar bunyi 'clink' yang aneh saat tetesan itu mengering dalam sepersekian detik, merekatkan cakar Lupus secara permanen ke pintu batu bata yang kokoh itu.
 
-Logika itu, dalam keabsurdannya, terasa begitu salah sekaligus begitu... lurus. Lintang merasa otaknya mulai korslet.
+Lupus mencoba menarik cakarnya. Tidak bergerak. Pintu itu sekarang adalah bagian dari dirinya.
 
-## Praktik Menangkap Daun yang Jatuh Cinta pada Gravitasi
+Di dalam, Piggorio yang penasaran mengintip dari jendela untuk melihat apa yang terjadi. Saat ia menjulurkan moncongnya, Pignatius yang panik karena mendengar seruan Lupus, secara tidak sengaja menyenggol tabung lem di ambang jendela. Setetes lagi jatuh, kali ini mendarat di ujung moncong Piggorio, merekatkannya dengan sempurna ke kusen jendela.
 
-Tugas pertama mereka adalah memotret "Keindahan Fana Sebuah Daun Gugur."
+Pigcasso, melihat kedua individu itu dalam kesulitan, bergegas untuk membantu dengan cara yang hanya bisa dilakukan seorang seniman: ia mencoba membuat sketsa situasi tragis itu. Sambil bergerak mundur untuk mendapatkan perspektif yang lebih baik, ia tersandung dan baret wol ikoniknya terlempar, mendarat di punggung Piggorio yang basah oleh keringat panik. Dalam kelembapan itu, sisa uap dari lem di moncong Piggorio sudah cukup untuk menciptakan ikatan permanen antara baret dan punggung saudaranya.
 
-Tapi menurut filosofi Profesor Agam, sifat "fana" dan "gugur" itu adalah masalah yang harus dipecahkan, bukan dirayakan.
+Jadilah sebuah tablo yang hidup. Lupus von Howler menjadi penjaga pintu permanen yang tidak diinginkan. Piggorio menjadi hiasan jendela hidup yang bisa menguap. Dan Pigcasso kini terhubung secara fashion dengan saudaranya.
 
-"Kita tidak akan menunggu daun itu jatuh!" serunya sambil membagikan satu tube Lem Super Gajah Duduk kepada setiap mahasiswa. "Itu pasif! Kita, sebagai kreator, harus proaktif! Kita akan membuatnya jatuh... lalu menghentikannya di tengah jalan!"
-
-Rencananya adalah sebagai berikut: satu mahasiswa akan memegang sehelai daun kering, mengolesinya dengan lem super, lalu menempelkannya ke ranting pohon seolah-olah daun itu baru saja akan jatuh. Mahasiswa lain kemudian punya waktu tak terbatas untuk mencari sudut, pencahayaan, dan komposisi terbaik untuk memotret daun yang "terjebak dalam momen puitisnya".
-
-Hasilnya adalah bencana komedi.
-
-Mahasiswa pertama secara tidak sengaja merekatkan dua jarinya. Mahasiswa kedua berhasil menempelkan daunnya, tapi dalam posisi terbalik, membuatnya tampak seperti kelelawar cokelat yang kelelahan. Mahasiswa ketiga menjatuhkan tube lemnya, yang kemudian merekatkan sepatunya ke akar pohon.
-
-Lintang hanya berdiri di kejauhan, memegang kameranya, menyaksikan kekacauan itu dengan perasaan campur aduk antara ngeri dan geli. Ia belum membuka tutup lensanya sama sekali. Ia terlalu sibuk mencoba memproses pemandangan seorang calon fotografer yang mencoba melepaskan sepatunya dari cengkeraman akar pohon dengan menggunakan ranting lain.
-
-"Kurang penghayatan!" teriak Profesor Agam, tampak kecewa. "Kalian tidak merasakan kerekatan subjek-objek!"
-
-## Klimaks Kerekatan Emosional
-
-"Baiklah, cukup dengan alam!" putus Profesor Agam, mengumpulkan murid-muridnya yang sebagian jarinya kini berbalut plester. "Kita akan naik ke level selanjutnya: potret emosi manusia!"
-
-Subjeknya adalah Rini, mahasiswi paling antusias di kelas. Tugasnya: memotret "Air Mata Perpisahan yang Beku".
-
-"Rini, bayangkan kau akan berpisah dengan orang yang kau cintai selamanya," instruksi Profesor Agam. "Rasakan kesedihannya. Lalu, menangislah. Tapi hanya satu tetes air mata."
-
-Rini, seorang aktris drama yang gagal, berhasil memeras setetes air mata dari sudut matanya. Air mata itu mulai mengalir pelan di pipinya.
-
-"SEKARANG!" pekik Profesor Agam. Dengan kecepatan yang mengejutkan, ia menyambar tube Lem Super Gajah Duduk-nya. "Kita akan merekatkan air mata ini ke pipinya! Kita akan menangkap esensi kesedihan dalam bentuknya yang paling murni dan statis!"
-
-Ia membungkuk, ujung tube lem di tangannya gemetar karena semangat. Lintang menahan napas. Ini adalah puncak dari segala kegilaan.
-
-Profesor Agam mencoba mengoleskan setitik lem tepat di jalur air mata Rini. Namun, pada detik terakhir, tangannya terpeleset. Tube lem itu sedikit miring, dan bukan air mata yang terkena lem.
-
-Ujung jari telunjuk dan jari tengah Profesor Agam mendarat telak di pipi Rini yang masih basah, bersamaan dengan keluarnya gumpalan lem super yang murah hati.
-
-Selama sepersekian detik, tidak ada yang terjadi. Lalu, Profesor Agam mencoba menarik tangannya. Gagal.
-
-Wajahnya yang semula penuh semangat filosofis berubah menjadi panik murni. Wajah Rini yang tadinya berakting sedih berubah menjadi panik asli. Profesor Agam Purnomo, S.Fot., M.Fil., kini secara harfiah dan metaforis, terpaku pada subjeknya. Ia telah mencapai kerekatan subjek-objek yang paling ultimate.
-
-Di tengah keheningan yang canggung dan kepanikan yang mulai memuncak, Lintang akhirnya mengangkat kameranya. Ia tidak peduli lagi soal ISO, aperture, atau kecepatan rana. Ia hanya melihat sebuah pemandangan yang begitu absurd, begitu sempurna dalam kekacauannya.
-
-Seorang profesor fotografi yang terjebak, menempel pada wajah muridnya yang kebingungan, keduanya membeku dalam ekspresi horor yang otentik.
-
-Klik.
-
-Lintang akhirnya mengambil foto pertamanya hari itu. Dan entah kenapa, ia merasa telah belajar lebih banyak tentang "menangkap momen" daripada yang pernah ia bayangkan.
+Hanya Pignatius yang tersisa di dalam, memandangi tabung Rekat Abadi 9000 di tangannya dengan bangga. "Luar biasa," gumamnya pada diri sendiri, sama sekali tidak menyadari bencana sosial yang baru saja ia ciptakan. "Produk ini bekerja persis seperti yang diiklankan."
 
 ---
 
-**Illustration:** "A distinguished-looking but panicked photography professor in a safari vest has his fingers super-glued to the cheek of his equally panicked student. The student has a single, perfect teardrop glued mid-roll down their face. In the foreground, another student calmly takes a picture of this chaotic, absurd scene with a vintage camera."
+**Illustration:** "A cartoonish solid brick house. A frustrated wolf in an artist's apron has one paw permanently super-glued to the front door. Through a window, a pig with a horrified expression has his snout glued to the windowsill. A second pig, wearing a beret, is standing behind the window-pig, forever attached because his beret is glued to the first pig's back. Inside, a third pig in overalls looks at a tube of super glue with immense satisfaction, completely oblivious to the chaos."

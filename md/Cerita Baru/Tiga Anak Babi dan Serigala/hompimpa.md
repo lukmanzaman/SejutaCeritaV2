@@ -1,86 +1,115 @@
-# Satu Manggis, Tiga Telapak Tangan, dan Semesta yang Ragu-Ragu
+# Kisah Tiga Keberuntungan dan Satu Takdir yang Ganjil
 
-Di sanggar fotografi "Kilau Abadi", para murid tidak diajarkan tentang segitiga exposure, melainkan tentang poligami filosofis antara takdir, kesempatan, dan tombol shutter. Kelas fotografi dasar ini dipimpin oleh seorang maestro eksentrik yang meyakini bahwa foto terbaik tidak diambil, melainkan dipilih oleh alam semesta melalui prosedur yang paling sakral dan efisien: permainan tangan anak-anak. Ini adalah kisah tentang bagaimana cara memotret buah manggis menjadi sebuah ritual kosmis yang rumit.
+Di sebuah lembah yang subur namun secara logistik agak membingungkan, tiga ekor babi bersaudara menjalani hidup yang diatur oleh satu kaidah universal: hompimpa. Bagi mereka, metode kuno ini bukanlah sekadar permainan anak-anak, melainkan sebuah mekanisme arbitrase kosmik yang menentukan segalanya mulai dari jadwal mencuci piring hingga alokasi petak tanah warisan. Namun, kedatangan seekor serigala yang bukan hanya lapar, tetapi juga seorang filsuf hompimpa radikal, akan menguji keyakinan mereka hingga ke batas yang paling absurd.
 
-## Pria Bernama Lumino dan Teori Keraguan Cahaya
+## Aturan Agung Desa Rumpun Bambu
 
-Instruktur kelas, Pak Lumino Sinarjati, adalah seorang pria paruh baya dengan rambut yang seolah-olah baru saja berdebat sengit dengan sisir dan kalah telak. Kacamatanya tebal, membuatnya tampak seperti sedang mengamati dunia dari dua akuarium kecil. Hari itu, di kelas fotografi dasar 101, ia berdiri di depan tiga muridnya yang tampak bersemangat sekaligus bingung: Adit, yang membawa kamera DSLR pinjaman ayahnya yang lebih besar dari kepalanya; Rina, yang sangat pragmatis dan sudah membaca tiga buku manual kamera; dan Candra, yang lebih banyak diam dan sepertinya mendaftar hanya karena ruang kelasnya ber-AC.
+Tiga bersaudara itu memiliki nama yang mudah diingat: Pipo, Pepi, dan Popo.
 
-"Selamat pagi, para penangkap momen!" sapa Pak Lumino dengan suara yang terlalu bersemangat untuk jam sembilan pagi. "Lupakan ISO. Buang jauh-jauh pikiran tentang aperture. Shutter speed? Itu konsep untuk orang yang terburu-buru."
+Pipo, si sulung, adalah penganut aliran pasrah. Baginya, hompimpa adalah representasi kehendak alam semesta yang malas. Apa pun hasilnya, ia menerimanya dengan dengkuran ringan dan kembali tidur. Ia sering menang justru karena tidak pernah berpikir.
 
-Rina mengangkat tangan, alisnya berkerut. "Maaf, Pak. Tapi di buku yang saya baca, tiga hal itu adalah fondasi fotografi."
+Pepi, si tengah, adalah seorang teoretikus. Ia memiliki puluhan buku catatan yang berisi analisis statistik, teori probabilitas, dan studi psikologis tentang gerakan tangan lawan saat melakukan hompimpa. "Jika lawan mengedipkan mata 0,2 detik lebih lama," gumamnya pada diri sendiri, "ada kemungkinan 78,4% dia akan mengeluarkan telapak tangan putih. Kecuali jika hari itu hari Selasa dan angin bertiup dari barat laut." Ironisnya, Pepi hampir selalu kalah.
 
-Pak Lumino tersenyum penuh belas kasihan, seolah Rina baru saja mengklaim bahwa bumi itu datar dan terbuat dari kue lapis. "Buku, anakku, ditulis oleh manusia. Sedangkan cahaya? Cahaya ditulis oleh semesta. Dan percayalah, semesta itu penulis yang sangat plin-plan." Ia mengetuk-ngetuk papan tulis. "Cahaya itu bukan partikel atau gelombang. Cahaya itu ragu-ragu. Ia tidak pernah yakin mau ke mana. Tugas kita sebagai fotografer bukan mengaturnya, tapi memberinya pilihan terakhir yang tidak bisa ia tolak."
+Dan Popo, si bungsu, membenci hompimpa dengan segenap jiwa raganya. "Kita punya otak! Kita punya tangan untuk membangun, bukan untuk diadu nasibnya dengan suit ganjil ini!" serunya suatu pagi saat Pipo memenangkan potongan kue terakhir melalui hompimpa. "Ini tidak rasional!"
 
-Adit dan Candra saling pandang. Mereka jelas telah salah memilih tempat kursus. Seharusnya mereka ikut kelas membuat tembikar saja. Setidaknya di sana, kalau hasilnya aneh, bisa dibilang itu asbak.
+"Justru karena tidak rasional itulah ia adil," jawab Pipo sebelum melahap kuenya dan kembali mendengkur.
 
-## Subjek Agung: Sebuah Manggis di Meja Goyang
+Mereka tinggal di atas sepetak tanah luas yang diwariskan oleh kakek buyut mereka. Sesuai wasiat, tanah itu harus dibagi tiga. Tentu saja, cara pembagiannya diputuskan melalui hompimpa. Pipo mendapat bagian dengan tumpukan jerami yang nyaman untuk tidur. Pepi mendapat bagian dengan tumpukan kayu balok, yang langsung ia gunakan untuk membangun papan tulis raksasa guna merumuskan "Formula Gambreng Definitif". Dan Popo, dengan keberuntungan yang menyedihkan, mendapatkan bagian dengan tumpukan batu bata yang berat dan melelahkan. Ia satu-satunya yang benar-benar berniat membangun rumah.
 
-Pak Lumino kemudian berjalan ke tengah ruangan dan dengan penuh drama, menyingkap kain beludru dari sebuah meja kecil. Di atas meja itu, tergeletak satu buah manggis. Bukan manggis yang ranum dan fotogenik. Manggis ini tampak biasa saja, sedikit kusam, dan memiliki aura seseorang yang sudah pasrah dengan nasibnya.
+## Kedatangan Sang Ahli Gambreng
 
-"Inilah subjek kita hari ini," proklamir Pak Lumino. "Sebuah manggis."
+Suatu sore, saat Pepi sedang mencoba mengkalkulasi pengaruh fase bulan terhadap pilihan 'hitam' atau 'putih', sesosok figur tinggi dan kurus muncul di cakrawala. Ia adalah Serigala Wolfgang, seekor serigala yang tidak tertarik pada daging babi semata. Ia adalah seorang misionaris. Misinya: menyebarkan ajaran "Hompimpa Sejati" yang ia yakini sebagai satu-satunya jalan menuju pencerahan.
 
-Keheningan melanda ruangan.
+Wolfgang tidak mengancam akan meniup rumah mereka. Itu terlalu primitif. Ia berjalan dengan anggun ke tengah-tengah properti mereka, membawa sebuah gulungan perkamen tua.
 
-"Kita akan memotret... manggis?" tanya Adit, mencoba menyembunyikan kekecewaannya. Ia sudah membayangkan memotret model atau setidaknya pemandangan kota dari atas gedung.
+"Salam, wahai para praktisi Takdir Tangan," sapanya dengan suara bariton yang dalam dan terdengar seperti baru saja membaca kamus filsafat. "Saya, Wolfgang, telah datang untuk menantang Anda dalam Duel Agung Hompimpa. Pemenangnya akan menguasai seluruh lembah ini. Yang kalah... yah, yang kalah akan belajar tentang kerendahan hati."
 
-"Bukan sembarang memotret!" sergah Pak Lumino. "Kita akan menangkap jiwa\-nya. Momen ketika manggis ini berada di puncak kemanggisannya. Pertanyaannya bukanlah 'bagaimana' kita memotretnya, melainkan 'siapa' yang berhak memotretnya, dari sudut 'mana', dan pada detik ke 'berapa'."
+Pipo membuka satu matanya. "Boleh tiga ronde?"
 
-Rina sudah siap dengan argumen tentang komposisi rule of thirds dan golden ratio, tapi Pak Lumino mengangkat tangannya, menghentikan semua logika fotografis konvensional sebelum sempat terucap.
+Pepi langsung bersemangat. "Sebentar, saya perlu mengambil data! Apakah Anda kidal atau tidak? Apakah Anda punya riwayat artritis di keluarga Anda? Ini semua variabel penting!"
 
-"Untuk pertanyaan serumit ini," lanjutnya dengan nada serius, "kita tidak bisa menggunakan nalar manusia yang terbatas. Kita harus bertanya langsung kepada semesta. Dan semesta memiliki prosedur standar operasinya sendiri."
+Popo hanya bisa menepuk dahinya. "Kenapa tidak kita bangun pagar saja?" usulnya lemah, namun tidak ada yang mendengarkan.
 
-## Hompimpa Alaihim Gambreng: Prosedur Standar Kosmis
+Wolfgang tersenyum miring. "Tiga ronde. Satu babi, satu ronde. Mari kita mulai prosesi sakral ini."
 
-Pak Lumino menyuruh ketiga muridnya untuk berdiri melingkari meja manggis. Raut wajah mereka adalah campuran antara kebingungan, penyesalan, dan rasa penasaran yang aneh.
+## Ronde Pertama: Keberuntungan Si Pemalas
 
-"Sekarang," kata Pak Lumino, "kita akan melakukan ritual penentuan paling kuno dan akurat di galaksi ini. Hompimpa."
+Tantangan pertama adalah untuk memperebutkan tanah Pipo yang penuh jerami. Pipo, dengan enggan, maju ke depan. Wolfgang mengambil posisi kuda-kuda yang dramatis, matanya terpejam seolah sedang berkomunikasi dengan arwah para juara hompimpa.
 
-"Hompimpa?" ulang Rina, seolah kata itu terasa asing di lidahnya. "Seperti... permainan anak-anak itu?"
+"Hompimpa alaihim gambreng!" seru Wolfgang dengan penuh perasaan.
 
-"Tepat!" seru Pak Lumino, matanya berbinar. "Anak-anak adalah medium terbaik bagi semesta karena pikiran mereka belum tercemar oleh konsep seperti 'pajak penghasilan' dan 'cicilan KPR'. Mereka murni. Hompimpa adalah cara semesta melakukan eliminasi probabilitas. Setiap telapak tangan yang terbuka atau tertutup adalah sebuah 'ya' atau 'tidak' dari kosmos. Mari kita mulai!"
+Ia membuka telapak tangannya ke bawah (hitam). Pipo, yang setengah tertidur dan hanya mengayunkan tangannya dengan lunglai, secara tidak sengaja juga menunjukkan telapak tangan ke bawah (hitam).
 
-Dengan enggan, Adit, Rina, dan Candra mengulurkan tangan mereka.  
-"Hompimpa alaihim gambreng!" koor mereka dengan suara pelan dan canggung.  
-Adit dan Candra telapaknya putih. Rina hitam sendiri.  
-"Aha!" pekik Pak Lumino. "Semesta telah memutuskan! Rina, kamu kalah! Artinya, kamu tidak akan menjadi eksekutor utama. Kamu sekarang adalah 'Penjaga Keseimbangan Sudut'."
+"Ulang!" kata Wolfgang, sedikit terganggu.
 
-Rina hanya bisa melongo. Ia membayar kursus ini untuk menjadi fotografer, bukan penjaga keseimbangan sudut. Apa pun artinya itu.
+Mereka melakukannya lagi. Keduanya hitam. Lagi. Hitam. Lagi. Hitam. Ini terjadi tujuh belas kali berturut-turut. Pepi mencatat dengan panik di buku catatannya, menggumamkan sesuatu tentang anomali statistik yang bisa meruntuhkan fisika kuantum.
 
-Prosesnya tidak berhenti di situ. Adit dan Candra harus hompimpa lagi untuk menentukan siapa pemegang kamera. Candra menang. Adit kini ditugaskan menjadi "Pengatur Niat Cahaya". Tugasnya adalah berdiri di dekat jendela dan "berniat" agar cahaya jatuh dengan baik ke arah manggis.
+Pada percobaan kedelapan belas, Wolfgang, dengan keyakinan penuh akan proyeksi mentalnya, kembali memilih hitam. Pipo, yang sudah sangat bosan dan ingin kembali tidur, mengangkat tangannya untuk menguap. Gerakan menguap itu membuat punggung tangannya menghadap ke atas (putih).
 
-"Sekarang, Rina," perintah Pak Lumino. "Sebagai Penjaga Keseimbangan Sudut, kamu harus hompimpa dengan dirimu sendiri. Telapak putih berarti kita ambil dari sudut kiri, telapak hitam dari sudut kanan."
+"Putih! Kau menang!" seru Popo, tak percaya.
 
-Rina menatap Pak Lumino, lalu ke tangannya sendiri, lalu ke manggis. Ia merasa sedang terjebak dalam sebuah pertunjukan teater absurd. Ia pun melakukan hompimpa solo. Hasilnya: telapak putih.
+Wolfgang tertegun. "Tidak mungkin... Kekuatan kekosongan... Ketiadaan ambisi... ternyata bisa mengalahkan niat yang terfokus? Ini... ini sebuah pencerahan!" Ia mencatat sesuatu di gulungan perkamennya, lalu menatap Pipo dengan hormat. Pipo sudah kembali ke tumpukan jeraminya dan tertidur pulas.
 
-"Kiri! Semesta sudah memilih!"
+## Ronde Kedua: Tragedi Sang Intelektual
 
-## Eksekusi Fotografis Setelah Puluhan Keputusan Telapak Tangan
+Selanjutnya giliran Pepi, untuk memperebutkan tanahnya yang penuh kayu. Pepi maju dengan percaya diri, membawa serta papan tulis kecilnya.
 
-Proses ini berlanjut selama hampir satu jam. Mereka melakukan hompimpa untuk menentukan apakah akan menggunakan flash (semesta berkata tidak), apakah fokusnya di tangkai atau di badan manggis (semesta memilih tangkai), bahkan apakah fotonya akan berwarna atau hitam-putih (setelah tiga putaran hompimpa yang hasilnya seri, Pak Lumino menafsirkannya sebagai "warna sepia yang ragu-ragu").
+"Berdasarkan 17 iterasi sebelumnya yang menghasilkan warna hitam, dan satu anomali akibat kelelahan biologis," jelas Pepi pada Wolfgang yang tidak bertanya, "secara statistik, Anda terikat pada pola repetitif. Otak Anda akan secara bawah sadar mencoba memutus pola itu. Anda akan memilih putih. Oleh karena itu, saya, untuk menang, akan memilih putih juga, sehingga kita bisa mengulang hingga Anda kembali ke pola awal!"
 
-Akhirnya, semua keputusan telah dibuat oleh serangkaian permainan telapak tangan. Candra berdiri di posisi kiri, memegang kamera yang sudah diatur (pengaturannya pun diputuskan lewat hompimpa antara Adit dan Rina). Adit berdiri di dekat jendela, memejamkan mata sambil berkonsentrasi mengirim "niat baik" pada foton-foton cahaya. Rina memastikan meja tidak goyang.
+Wolfgang hanya menatapnya dengan tatapan kasihan. "Analisamu menarik, anak muda. Tapi kau melupakan satu hal: jiwa."
 
-"Sekarang, Candra!" bisik Pak Lumino penuh ketegangan. "Saat aku menghitung mundur dari tiga... tekan tombolnya. Biarkan semesta menyelesaikan karyanya!"
+"Hompimpa alaihim gambreng!"
 
-"Tiga... dua... satu... Jepret!"
+Pepi, dengan keyakinan 100% pada perhitungannya, menyajikan telapak tangan putihnya. Wolfgang, tanpa ragu, juga menyajikan telapak tangan putihnya.
 
-KLIK!
+"Lihat! Seperti yang kuprediksi!" seru Pepi. "Sekarang kita..."
 
-Suara shutter terdengar begitu nyaring di ruangan yang senyap itu. Candra menurunkan kamera dengan wajah datar. Pak Lumino segera merebut kamera dan melihat hasilnya di layar LCD kecil.
+"Belum selesai," potong Wolfgang. Ia lalu, dengan gerakan yang sangat pelan, membalik telapak tangannya menjadi hitam. "Peraturan sekunder pasal 3 ayat 4b dalam kitab Hompimpa Kuno menyatakan: 'Peserta dapat mengubah pilihan satu kali jika lawan sedang sibuk menjelaskan strateginya secara verbal'."
 
-Ia terdiam sejenak. Lalu, air mata mulai menggenang di sudut matanya. Ia tersenyum lebar.
+Pepi ternganga. Mulutnya membuka dan menutup seperti ikan kehabisan air. "Itu... itu tidak ada di buku manapun!"
 
-"Sempurna," bisiknya. "Benar-benar sempurna."
+"Karena buku tidak memiliki jiwa," jawab Wolfgang dengan tenang sambil menancapkan bendera kemenangannya di atas tumpukan kayu Pepi. Pepi jatuh terduduk, memeluk papan tulisnya, dan mengalami krisis ilmiah yang mendalam.
 
-Ia menunjukkan hasilnya kepada murid-muridnya. Foto itu sedikit goyang, fokusnya meleset dari tangkai dan malah mengenai taplak meja, dan cahayanya agak terlalu gelap. Itu adalah foto manggis yang secara teknis buruk.
+## Final Akbar: Wahyu Bersin yang Tak Terduga
 
-"Pak... ini kan..." Adit mencoba mencari kata yang sopan. "...jelek?"
+Kini hanya tersisa Popo dan tumpukan batu batanya yang berharga. Ia maju dengan lutut gemetar. Seluruh masa depannya, rumah impiannya, kini bergantung pada permainan konyol ini.
 
-Pak Lumino tertawa terbahak-bahak. "Anakku, kamu masih melihat dengan mata. Coba lihat dengan jiwa! Ini bukan sekadar foto manggis. Ini adalah bukti fisik dari puluhan keputusan kosmis! Setiap piksel di sini adalah hasil dari eliminasi kemungkinan lain! Ini bukan fotografi, ini adalah takdir yang tercetak! Kalian telah belajar pelajaran terpenting hari ini: cara membiarkan semesta mengambil fotonya sendiri."
+"Kau yang terakhir," kata Wolfgang, auranya kini terasa lebih agung setelah dua ronde. "Kau tampak tidak punya teori, tidak pula punya kepasrahan. Kau hanya punya... ketakutan. Mari kita lihat apa yang bisa dilakukan rasa takut."
 
-Adit, Rina, dan Candra menatap foto manggis yang buram itu, lalu saling berpandangan. Mereka tidak mendapatkan ilmu fotografi hari itu, tapi mereka mendapatkan sebuah cerita yang tidak akan dipercaya oleh siapa pun. Dan mungkin, itulah esensi dari sebuah gambar yang bagus.
+Popo menelan ludah. Ia tidak tahu harus memilih apa. Hitam? Putih? Ia menatap Wolfgang, lalu pada tumpukan batanya, lalu pada Pepi yang masih meratapi 'pasal 3 ayat 4b', dan Pipo yang mendengkur semakin keras. Semua ini begitu absurd. Begitu tidak masuk akal. Debu dari pertarungan sebelumnya mulai menggelitik hidungnya.
+
+"Hompimpa alaihim..." Wolfgang memulai mantranya.
+
+Popo merasakan sensasi aneh di hidungnya. Gatal yang tak tertahankan.
+
+"...gam..."
+
+Hidungnya berkedut hebat. Matanya mulai berair.
+
+"...BRENG!"
+
+Tepat saat Wolfgang membanting telapak tangannya ke bawah (hitam) dengan kekuatan seorang filsuf yang yakin akan takdirnya, Popo tidak bisa menahannya lagi.
+
+"Haa... Haa... HATCHIII!"
+
+Ia bersin dengan kekuatan yang luar biasa. Bersin yang lahir dari akumulasi frustrasi selama bertahun-tahun. Akibat sentakan bersin itu, tangannya yang seharusnya memilih, terlempar ke atas secara acak dan tidak terkendali. Tangannya tidak menunjukkan hitam atau putih. Jari telunjuknya secara tidak sengaja menunjuk lurus ke langit.
+
+Keheningan melanda lembah itu.
+
+Wolfgang menatap jari Popo yang menunjuk ke atas. Matanya membelalak. Ia tidak melihat sebuah jari, ia melihat sebuah simbol. Sebuah jawaban.
+
+"Bukan hitam... bukan putih..." bisiknya dengan suara bergetar. "Dia... dia memilih Langit. Pihak ketiga. Variabel yang tidak pernah kupertimbangkan. Transendensi! Dia tidak bermain di level kami! Dia menyerahkan hasilnya pada kosmos itu sendiri!"
+
+Wolfgang menjatuhkan gulungan perkamennya. Ia membungkuk dalam-dalam di hadapan Popo yang masih mengusap hidungnya.
+
+"Saya kalah," katanya. "Saya menghabiskan hidup saya mempelajari dualitas hitam dan putih, tapi Anda... Anda telah menunjukkan jalan yang melampaui itu semua. Saya harus pergi. Saya harus bermeditasi. Saya harus memahami makna 'Pilihan Ketiga'."
+
+Tanpa menoleh lagi, Serigala Wolfgang berjalan pergi meninggalkan lembah itu, menuju pegunungan untuk memulai hidup baru sebagai seorang pertapa, merenungkan teologi bersin.
+
+Popo berdiri termangu, masih sedikit pusing. Ia menang. Ia memenangkan segalanya karena sebuah bersin. Pepi segera berlari ke arahnya, bukan untuk memberi selamat, tapi untuk bertanya, "Popo, bisakah kamu ulangi sudut kemiringan bersinmu tadi? Aku pikir aku menemukan 'Gambit Bersin'!"
+
+Popo hanya menghela napas panjang dan menatap tumpukan batanya. Akhirnya, ia bisa mulai membangun rumahnya. Meskipun ia tahu, mulai hari itu, ia akan selamanya dikenal sebagai Sang Babi Bijak, Master Hompimpa Pilihan Langit. Sebuah gelar yang sangat ia benci.
 
 ---
 
-**Illustration:** "An eccentric, wild-haired photography teacher with thick glasses, ecstatically holding up a camera displaying a blurry photo of a single mangosteen. In the background, three bewildered students look on; one is standing by a window with his eyes closed in deep concentration, another is holding her own two hands out as if playing a game with herself, and the third just looks tired and confused. On a chalkboard behind them are nonsensical diagrams connecting 'Hompimpa' to 'Cosmic Light Rays'."
+**Illustration:** "A dramatic, low-angle shot of a climactic game of hompimpa. A small, pragmatic pig (Popo) is in the middle of a massive, uncontrollable sneeze, his hand flailing awkwardly with his index finger pointing straight up to the sky. Facing him is a tall, slender wolf (Wolfgang) dressed like a dramatic philosopher, looking on with an expression of profound shock and spiritual revelation, as if witnessing a miracle. In the background, two other pigs watch—one looking bored and half-asleep on a pile of straw (Pipo), the other furiously scribbling notes on a giant blackboard (Pepi)."

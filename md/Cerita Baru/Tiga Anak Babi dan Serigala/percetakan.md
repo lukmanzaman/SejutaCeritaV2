@@ -1,79 +1,55 @@
-# Manifesto Tinta dan Lensa yang Tersesat
+# Kisah Tentang Pentingnya Kontrak yang Jelas
 
-Pak Tumbak, seorang instruktur dengan reputasi yang mendahului dirinya—meski tak ada yang yakin reputasi apa tepatnya—memutuskan untuk membawa kelas fotografi dasar 101 ke level berikutnya. Murid-muridnya, sekelompok individu yang berharap bisa memotret matahari terbenam dengan lebih baik untuk media sosial, tidak menyadari bahwa mereka telah mendaftar untuk sebuah perjalanan spiritual yang menyamar sebagai kursus teknis. Pelajaran hari ini bukanlah tentang segitiga eksposur, melainkan tentang menangkap esensi dari subjek yang paling tidak fotogenik: sebuah mesin cetak tua.
+Di sebuah lembah yang subur nan permai, diapit oleh Bukit Sosis dan Sungai Kecap, berdirilah sebuah usaha keluarga yang dijalankan oleh tiga saudara. Mereka bukan peternak, bukan pula petani, melainkan pionir di bidang yang jauh lebih rumit dan penuh drama: percetakan. Usaha mereka, "Percetakan Tiga Saudara Sejahtera Abadi", dijalankan oleh Piguno, Pigda, dan Pigtiga, tiga ekor babi dengan etos kerja yang sangat berbeda, yang pada akhirnya menjadi sumber segala kekacauan yang akan datang.
 
-## Prolog di Ruang Kelas Penuh Teori Bengkok
+## Tiga Saudara dan Satu Naskah Keramat
 
-"Lupakan ISO. Buang jauh-jauh pikiran tentang aperture," kata Pak Tumbak sambil mondar-mandir di depan kelas. Beliau mengenakan rompi safari dengan terlalu banyak saku, seolah-olah siap memotret badak di tengah kota. "Hari ini, kita tidak akan menjadi juru potret. Kita akan menjadi penerjemah. Penerjemah jiwa mekanis."
+Piguno, si sulung, adalah seorang pragmatis tulen. Baginya, kecepatan dan kuantitas adalah segalanya. Kualitas adalah konsep abstrak yang diciptakan oleh orang-orang yang punya terlalu banyak waktu luang. Pigda, si anak tengah, lebih peduli pada estetika, namun estetikanya sebatas "terlihat mahal dari jarak lima meter". Ia adalah raja sampul mengkilap dan laminasi murahan. Terakhir, Pigtiga, si bungsu, adalah seorang perfeksionis yang menyebalkan. Ia bisa menghabiskan waktu seminggu hanya untuk memilih jenis font yang tepat untuk kata "dan", meyakini bahwa setiap koma memiliki jiwa yang harus dihormati.
 
-Seorang murid bernama Laras, yang sudah menghabiskan tiga malam menonton tutorial di YoTube tentang depth of field, mengangkat tangan dengan ragu. "Maaf, Pak. Jadi... kita tidak perlu bawa kamera?"
+Suatu hari, pintu percetakan mereka diketuk oleh klien yang reputasinya mendahului dirinya: Srigala Sastro, seorang pujangga legendaris yang karyanya dipuji setinggi langit, namun temperamennya lebih labil daripada harga cabai menjelang lebaran. Ia membawa sebuah naskah tebal berjudul "Ratapan Angin di Lembah Bawang", sebuah mahakarya yang, menurutnya, akan mendefinisikan ulang kesedihan puitis di milenium ini.
 
-Pak Tumbak berhenti, menatap Laras dengan pandangan yang merupakan campuran antara kasihan dan kekecewaan filosofis. "Oh, bawa saja kameramu, Laras. Bawa. Sama seperti seorang penyair membawa pulpen yang tintanya hampir habis ke tengah badai. Gunanya lebih bersifat simbolis."
+"Saya ingin naskah ini dicetak," kata Sastro dengan suara berat yang seolah mengandung gema dari seribu perpustakaan yang terbakar. "Tapi pahami ini, karya saya bukanlah sekadar kumpulan kata. Ini adalah simfoni kepedihan. Setiap huruf adalah not balok dalam orkestra kesunyian. Salah cetak satu spasi saja, sama dengan menusuk jantung seni itu sendiri."
 
-Seluruh kelas terdiam. Di sudut ruangan, Budi, seorang pemuda yang terlalu bersemangat, mencatat dengan cepat di buku notesnya: "Kamera = simbolis. Jiwa = mekanis." Ia menggarisbawahi kata "jiwa" tiga kali, merasa telah mendapatkan pencerahan pertama hari itu.
+Tiga bersaudara itu mengangguk serempak, meskipun hanya Pigtiga yang benar-benar mendengarkan. Piguno sudah menghitung potensi keuntungan, sementara Pigda sudah membayangkan sampul dengan gambar serigala melolong ke bulan yang diambil dari stok foto gratis.
 
-"Tugas kita," lanjut Pak Tumbak, "adalah mengunjungi Percetakan Gema Abadi. Di sana, bersemayam sebuah monster besi tua dari Jerman, Heidelberg Guntur Emas. Tugas kalian adalah memotretnya. Tapi bukan wujudnya. Bukan baut dan tuasnya. Kalian harus memotret bunyi\-nya. Memotret getaran\-nya. Memotret kerja kerasnya yang tak pernah dihargai."
+## Iterasi Jerami dan Kritikus yang Berangin
 
-Pak Tumbak menatap ke luar jendela dengan dramatis. "Dulu, saya bukan fotografer. Saya adalah seorang penjinak mesin. Saya berbicara dengan mereka. Dan hari ini, kalian akan belajar bahasa mereka melalui lensa."
+Proyek pertama jatuh ke tangan Piguno. "Cepat dan murah," pikirnya. "Pujangga mana yang peduli soal jenis kertas? Mereka terlalu sibuk meratapi nasib." Ia memutuskan untuk mencetak "Ratapan Angin di Lembah Bawang" dalam format pamflet, menggunakan kertas koran sisa dan dijilid hanya dengan satu buah staples di pojok kiri atas. Ia membangun area kerjanya sendiri di sudut gudang, menggunakan tumpukan kertas bekas sebagai dinding—sebuah benteng kerapuhan yang ia sebut efisiensi.
 
-## Ziarah ke Kuil Besi Berisik
+Ketika Srigala Sastro datang untuk mengambil cetakan pertama, ekspresinya berubah dari antisipasi artistik menjadi kengerian murni. Ia mengambil satu pamflet dengan dua jari, seolah sedang memegang serangga menjijikkan.
 
-Percetakan Gema Abadi lebih mirip bengkel kapal karam daripada tempat usaha. Udara di dalamnya pekat dengan bau tinta, minyak, dan keputusasaan ringan. Di tengah ruangan, Heidelberg Guntur Emas berderak dan bergemuruh seperti naga industrial yang sedang sakit perut. Mesin itu berukuran sebesar minibus, dan setiap gerakannya menghasilkan simfoni kebisingan yang akan membuat komposer musik paling avant-garde sekalipun menyerah dan memilih berternak hamster.
+"Ini... ini apa?" desisnya.
 
-Pak Roto, pemilik percetakan yang giginya lebih kuning dari kertas buram, menyambut mereka dengan teriakan yang nyaris tak terdengar di antara deru mesin. "SELAMAT DATANG! JANGAN SENTUH APA-APA, MESINNYA LAGI SENSITIF HARI INI!"
+"Edisi ekonomis, Pak Sastro! Ringan, mudah dibawa, ramah lingkungan!" sahut Piguno dengan bangga.
 
-Para murid mencengkeram kamera mereka seperti jimat pelindung. Laras mencoba mengukur cahaya, tapi lightmeter di kameranya sepertinya mengalami krisis identitas dan hanya menampilkan pesan eror. Budi, dengan semangat meluap, langsung tiarap di lantai, mencoba mendapatkan sudut dramatis dari bawah. Ia berhasil memotret genangan oli yang sangat detail.
+Sastro menarik napas dalam-dalam. Bukan untuk melolong, tapi untuk mengumpulkan seluruh kekecewaan puitis di dalam paru-parunya. "MAHAKARYA SAYA... KAU CETAK SEPERTI BROSUR PROMO SEDOT WC?!"
 
-Pak Tumbak tidak memegang kamera. Ia hanya berjalan mengelilingi mesin, sesekali menempelkan telinganya ke badan logamnya yang bergetar, mengangguk-angguk seolah sedang mendengarkan curahan hati seorang teman lama.
+Raungannya bukan sekadar teriakan. Itu adalah gelombang suara bertekanan tinggi yang dipenuhi metafora menyakitkan. Saat ia mengucapkan kata "WC", hembusan vokalnya yang dahsyat menerbangkan seluruh tumpukan pamflet. Dinding kertas Piguno bergetar dan ambruk menimpanya, menyisakan Piguno yang meringkuk di bawah tumpukan kertas bertuliskan "Diskon 50% untuk Pembelian Kedua". Iterasi pertama, yang terbuat dari "jerami" kertas murahan, telah dihancurkan oleh "tiupan" kritik sastra yang brutal.
 
-"Dengarkan!" teriaknya pada para murid. "Dengarkan ritme pistonnya! Itu adalah detak jantungnya! Kameramu harus bernapas selaras dengannya!"
+## Visi Kayu Lapis dan Amarah Bersampul Tipis
 
-Laras mencoba menyinkronkan napasnya dengan suara 'KLANG-JEDER-KROMPYANG' dari mesin itu dan hampir hiperventilasi.
+Melihat kegagalan kakaknya, Pigda maju. "Masalahnya bukan di kertas, tapi di presentasi," gumamnya dengan percaya diri. Ia mengambil alih proyek itu dan membangun ruang kerjanya sendiri dari panel-panel kayu lapis tipis—lebih kokoh dari kertas, tapi tetap meragukan.
 
-## Kegagalan Kolektif yang Artistik
+Pigda memutuskan untuk membuat buku bersampul tipis (soft cover). Ia mendesain sampul yang menampilkan gambar matahari terbenam di pantai (karena menurutnya Lembah Bawang itu kurang menjual) dan menggunakan lem paling murah yang bisa ia temukan untuk merekatkan halaman-halamannya. "Ini baru namanya buku!" serunya, sambil menepuk-nepuk tumpukan buku yang masih berbau lem kayu.
 
-Satu jam kemudian, semua murid berkumpul kembali dengan wajah lesu dan hasil foto yang sama-sama mengecewakan. Sebagian besar foto buram karena getaran. Sebagian lagi terlalu gelap. Foto milik Budi menampilkan koleksi noda oli, kabel kusut, dan ujung sepatunya sendiri dari berbagai sudut yang "eksperimental".
+Srigala Sastro kembali, kali ini dengan mata yang menyipit penuh curiga. Ia mengambil satu buku, mengamatinya, lalu membukanya perlahan. Terdengar suara "KRAK!" yang memilukan. Jilidan lemnya langsung patah. Halaman-halaman "Ratapan Angin di Lembah Bawang" berhamburan ke lantai seperti daun-daun di musim gugur kesedihan.
 
-Pak Tumbak meninjau hasil mereka satu per satu di layar kecil kamera dengan ekspresi seorang kritikus makanan yang baru saja mencicipi sup rasa kaus kaki.
+Kemarahan Sastro mencapai tingkat yang baru. Ia tidak berteriak, ia mendeklamasikan puisi amarah spontan. "OH, SAMPUL FANA! IKATANMU LEBIH RAPUH DARI JANJI SEORANG KORUPTOR!" Setiap suku kata yang ia ucapkan membuat dinding kayu lapis di ruang kerja Pigda bergetar. Saat ia mencapai klimaks puisinya, getaran suaranya membuat rak buku tipis di belakang Pigda bergoyang dan runtuh, menumpahkan buku-buku gagal cetak ke atasnya. Iterasi kedua, yang terbuat dari "kayu" lapis, telah diguncang hingga porak-poranda.
 
-"Tidak, tidak," gumamnya sambil melewati foto Laras yang secara teknis paling benar, tapi menurutnya "tidak punya perasaan". "Ini hanya gambar. Sebuah dokumentasi visual yang dingin. Di mana penderitaannya? Di mana keringat olinya? Di mana mimpinya untuk mencetak novel-novel legendaris, bukan hanya brosur diskon toko furnitur?"
+## Benteng Bata, Kertas Abadi, dan Epilog yang Mengikat
 
-Ia berhenti di foto Budi. "Yang ini..." Pak Tumbak menatap foto genangan oli dengan saksama. "...menarik. Kau berhasil menangkap kelelahan lantainya. Tapi bukan itu yang kita cari."
+Akhirnya, tibalah giliran Pigtiga. Dengan wajah serius, ia menghampiri Srigala Sastro yang sedang terduduk lesu di antara puing-puing sastra. "Pak Sastro," katanya pelan. "Beri saya satu kesempatan terakhir. Saya mengerti. Anda tidak butuh buku. Anda butuh monumen."
 
-Budi tampak bangga sekaligus bingung.
+Pigtiga menggunakan seluruh tabungannya. Ia tidak membangun sudut kerja; ia merenovasi seluruh bagian belakang percetakan menjadi studio yang kokoh berdinding bata merah, lengkap dengan peredam suara. Ia tidak menggunakan kertas biasa. Ia memesan "Kertas Abadi" edisi terbatas, sebuah material legendaris yang konon dibuat dari serat mineral vulkanik dan direkatkan dengan getah pohon purba.
 
-## Wahyu yang Tidak Menggunakan Baterai
+Selama seminggu penuh, Pigtiga bekerja tanpa henti. Ia menyusun huruf secara manual, memastikan setiap spasi memiliki makna. Ia menjahit jilidan dengan benang nilon berlapis baja. Sampulnya terbuat dari kulit tebal yang di-emboss dengan judul buku dalam font kaligrafi yang ia desain sendiri. Hasilnya bukan buku, melainkan sebuah artefak.
 
-"Kalian semua gagal," umum Pak Tumbak dengan nada tenang yang entah kenapa lebih menusuk daripada teriakan. "Dan itu bisa dimaklumi. Karena kalian menggunakan alat yang salah."
+Ketika Srigala Sastro datang untuk ketiga kalinya, ia sudah siap untuk meluapkan amarah pamungkas. Namun, ia terdiam saat melihat buku yang disodorkan Pigtiga. Buku itu terasa berat, kokoh, dan berwibawa. Ia mencoba merobek satu halaman, tapi jarinya yang sakit. Ia mencoba membantingnya, tapi ubin lantainya yang retak. Dengan putus asa, ia mencoba melolongkan kritik paling pedasnya, tapi dinding bata dan buku yang solid itu seolah menyerap semua amarahnya, hanya menyisakan keheningan.
 
-Ia menunjuk ke semua kamera yang tergantung di leher murid-muridnya. "Kalian mencoba menangkap jiwa dengan perangkap cahaya. Itu kesalahan fundamental. Jiwa tidak bisa ditangkap. Ia hanya bisa diajak untuk berekspresi."
+Perlahan, air mata mengalir di pipi Srigala Sastro. Ia memeluk buku itu erat-erat. "Akhirnya," bisiknya terharu. "Tubuh yang pantas untuk jiwa karyaku."
 
-Dengan gerakan teatrikal, Pak Tumbak mengeluarkan sesuatu dari salah satu sakunya. Bukan kamera. Bukan lensa. Melainkan selembar kertas foto kosong berukuran 5R.
-
-"Fotografi sejati," katanya, "tidak merekam realitas. Ia berkolaborasi dengannya."
-
-Para murid saling pandang. Mereka merasa telah membayar kursus fotografi tapi malah terjebak dalam seminar motivasi yang sangat aneh.
-
-## Ritual Sang Penjinak Mesin
-
-Pak Tumbak mendekati Heidelberg Guntur Emas. Ia membungkuk sedikit, seolah meminta izin. "Pak Roto! Boleh saya pinjam 'kanvas'-nya sebentar?" teriaknya.
-
-Pak Roto, yang sedang membersihkan noda tinta di dahinya, hanya mengacungkan jempol.
-
-Dengan kelembutan seorang pawang yang menangani ular kobra, Pak Tumbak mendekati bagian rol tinta mesin yang berputar. Ia tidak memasukkan kertas itu ke jalur kertas normal. Sebaliknya, ia menunggu momen yang tepat, lalu dengan gerakan cepat namun presisi, ia menyentuhkan permukaan kertas foto itu langsung ke rol tinta yang sedang bergerak selama sepersekian detik. Kemudian, ia menariknya kembali.
-
-Selanjutnya, ia membawa kertas itu ke area mekanis lain yang meneteskan sedikit oli, membiarkan setetes jatuh di sudut kertas. Terakhir, ia menekan kertas itu dengan ringan ke salah satu roda gigi besar, meninggalkan jejak samar polanya di permukaan kertas.
-
-Ia mengangkat kertas itu tinggi-tinggi. Di atasnya, kini terpampang sebuah karya abstrak: sebuah sapuan hitam tebal dari tinta, setitik noda minyak keemasan, dan cetakan parsial roda gigi yang samar. Tidak ada gambar mesin cetak sama sekali.
-
-"Inilah fotonya," kata Pak Tumbak dengan suara penuh kemenangan. "Ini bukan gambar mesin. Ini adalah hasil karyanya. Tanda tangannya. Ini adalah potret dirinya yang dibuat oleh dirinya sendiri. Inilah esensi dari Percetakan Gema Abadi."
-
-Kelas itu hening seketika, kebisingan mesin seolah menjadi musik latar dari pencerahan aneh ini. Laras membuka mulutnya, lalu menutupnya lagi, otaknya mencoba memproses bagaimana sebuah noda bisa disebut foto.
-
-Budi adalah yang pertama bertepuk tangan. "Jenius! Sungguh jenius, Pak! Sebuah dekonstruksi dari konsep fotografi itu sendiri!"
-
-Perlahan, yang lain ikut bertepuk tangan, lebih karena kebingungan sosial daripada pemahaman artistik. Mereka telah datang untuk belajar memotret, dan mereka pulang dengan pelajaran bahwa cara terbaik memotret mesin cetak adalah dengan membiarkan mesin itu menodai selembar kertas untukmu.
+"Ratapan Angin di Lembah Bawang" edisi Pigtiga memenangkan Penghargaan Sastra Nasional, bukan karena puisinya (yang ternyata terlalu melankolis untuk selera juri), melainkan untuk kategori khusus "Desain Buku Paling Mustahil Dirusak". Sejak saat itu, Percetakan Tiga Saudara Sejahtera Abadi menjadi terkenal, bukan sebagai pencetak karya sastra, melainkan sebagai spesialis pencetakan dokumen-dokumen yang butuh perlindungan maksimal, seperti surat wasiat, perjanjian utang-piutang, dan resep rahasia keluarga.
 
 ---
 
-**Illustration:** "A bizarre scene inside a noisy, old printing press factory. An eccentric, middle-aged Indonesian instructor in a safari vest, Pak Tumbak, is triumphantly holding up a sheet of photographic paper covered in abstract black ink smudges and oil stains. He has a look of profound artistic revelation. His students in the background look on with a mixture of utter confusion, awe, and disbelief. The giant, greasy printing machine looms behind them like an industrial beast."
+**Illustration:** "A hyper-detailed, dramatic scene. In a sturdy brick workshop filled with printing machinery, a small, diligent pig (Pigtiga) wearing artisan glasses proudly presents a lavishly bound book to a tall, dramatic wolf (Srigala Sastro) dressed as a beatnik poet. The wolf is weeping with joy, clutching the indestructible book, while in the background his two less competent pig brothers peek out fearfully from behind a printing press."

@@ -1,73 +1,83 @@
-# Seni Memahami Simetri yang Pemalu
+# Kisah Tiga Desainer dan Satu Konsultan Frustrasi
 
-Pak Tirtayasa Lensa, instruktur tunggal sekaligus pendiri "Akademi Fotografi Subjektif Anomali", percaya bahwa sebuah kamera hanyalah perpanjangan niat yang kikuk. Menurutnya, masalah utama fotografer pemula bukanlah soal aperture atau ISO, melainkan ketidakmampuan mereka bernegosiasi dengan realitas. Kelas Fotografi Dasar 101 hari ini memiliki satu tujuan sederhana namun secara filosofis rumit: memotret seekor bintang laut. Bukan sembarang bintang laut, tentu saja, melainkan spesimen yang memiliki sejarah emosional yang kompleks dan, menurut diagnosa Pak Tirtayasa, menderita demam panggung akut.
+Di pinggiran Desa Sukamundur, di mana logika seringkali mengambil cuti panjang tanpa pemberitahuan, hiduplah tiga ekor saudara babi yang baru saja diusir dari rumah induk mereka. Bukan karena kenakalan, melainkan karena perbedaan filosofi desain interior yang sudah tidak bisa ditoleransi. Ibu mereka penganut gaya minimalis Skandinavia, sementara ketiga anaknya sedang dalam fase eksperimental yang melibatkan banyak sekali glitter dan furnitur yang terbuat dari makaroni kering. Maka, dengan berat hati dan ransel penuh cita-cita arsitektural, mereka pun memulai hidup mandiri.
 
-## Orientasi Filosofis Lensa
+## Ambisi Arsitektural dan Pusaka Keluarga
 
-Studio Aquatica Minimalis milik Pak Tirtayasa tidak seperti studio pada umumnya. Ruangan itu bercat putih bersih, dengan satu-satunya perabotan adalah sebuah silinder marmer setinggi pinggang di tengah ruangan. Di atas silinder itu, dalam sebuah akuarium datar yang nyaris tak terlihat, bersemayamlah subjek hari ini: Bima, seekor bintang laut berwarna jingga pudar dengan lima lengan yang tampak letih.
+Ketiga saudara itu bernama Pigi, Pugu, dan Paga. Masing-masing memiliki visi yang berbeda tentang hunian ideal.
 
-"Selamat pagi, para calon peminjam jiwa," sapa Pak Tirtayasa. Suaranya tenang namun bergema, seolah-olah diucapkan dari dasar sumur kebijaksanaan. Ia sendiri adalah sebuah anomali visual: mengenakan kemeja safari penuh kantong, celana kargo, namun dengan sepasang kacamata baca mungil yang bertengger di ujung hidungnya. "Lupakan semua yang kalian baca di internet tentang golden hour atau rule of thirds. Itu semua adalah propaganda kaum realis yang membosankan. Hari ini, kita akan belajar tentang empati fotografis."
+Pigi, yang paling impulsif dan selalu mengikuti tren terbaru dari majalah "Griya Bling-Bling", memutuskan untuk membangun rumah dari jerami. Tapi bukan sembarang jerami. Ini adalah "Jerami Organik Bebas Gluten dengan Aroma Rumput Laut Pasca-Hujan" yang ia beli dengan harga selangit dari seorang influencer agrikultur. Rumahnya selesai dalam sehari, tampak seperti tumpukan sereal raksasa yang sangat modis namun secara struktural meragukan.
 
-Dua muridnya saling berpandangan. Pertama adalah Waskito, seorang pemuda yang terlalu antusias dengan teknologi. Ia datang membawa tas kamera yang lebih besar dari ransel pendaki gunung, berisi segala macam lensa dengan nama-nama seperti "Lensa Pembesaran Partikel Sub-Atomik 500mm". Kedua adalah Melati, seorang wanita muda yang tampaknya percaya bahwa semua benda memiliki aura dan bisa diajak bicara jika menggunakan nada yang tepat.
+Pugu, yang lebih pragmatis tapi juga sedikit culas, memilih kayu. Ia mendapatkan pasokan "Kayu Lapis Oplosan Berkualitas KW Super" dari seorang pedagang yang meyakinkannya bahwa material ini adalah rahasia di balik miringnya Menara Pisa. Rumahnya berbentuk kubus yang membosankan, dengan beberapa bagian yang sudah melengkung bahkan sebelum atapnya terpasang.
 
-"Subjek kita adalah Bima," lanjut Pak Tirtayasa, menunjuk ke arah bintang laut dengan dagunya. "Ia memiliki trauma. Tim kami menemukannya di dekat bangkai kapal keroncong di perairan utara. Ia terbiasa dengan alunan lembut biola dan ukulele, bukan dengan sorotan brutal lampu kilat dan tatapan predator dari lensa kamera."
+Lain halnya dengan Paga, si bungsu yang paling serius dan introspektif. Ia menolak tren fana dan material murahan. Ia memilih batu bata, yang ia cetak dan bakar sendiri satu per satu, sambil mendengarkan siniar tentang filsafat Stoikisme. Prosesnya memakan waktu berminggu-minggu. Di dalam rumah batanya yang kokoh, ia menyimpan satu-satunya pusaka keluarga yang ia anggap berharga: sebuah bintang laut kering yang diberi nama "Patricio Sang Penunjuk Arah". Menurut legenda keluarga yang Paga sendiri karang, Patricio bukanlah bintang laut biasa. Ia adalah Bintang Laut Penentu Arah Kiblat Estetika. Benda itu tidak menunjuk utara atau selatan, melainkan menunjuk ke arah komposisi warna, tata letak, dan harmoni visual yang paling sempurna di suatu ruangan. Bagi Paga, Patricio adalah kompas moral dan artistiknya.
 
-Waskito mengernyit. "Jadi, kita harus pakai diffuser, Pak? Atau atur white balance ke mode 'mendung' agar lebih lembut?"
+## Kedatangan Srigala Lupus, Sang Kritikus Desain
 
-Pak Tirtayasa tersenyum tipis. "Pertanyaan yang sangat teknis, Waskito. Dan sangat keliru. Masalahnya bukan pada cahaya, tapi pada niat. Bima bisa merasakan keinginan eksploitatif di balik setiap klik."
+Ketenangan Desa Sukamundur terusik oleh kedatangan Srigala Lupus. Lupus bukanlah serigala biasa yang lapar akan daging empuk. Ia adalah seorang arsitek gagal yang beralih profesi menjadi konsultan desain interior yang sangat frustrasi. Mimpinya untuk membangun gedung pencakar langit dengan konsep "Brutalisme Tropis" selalu ditolak klien, yang lebih memilih sesuatu yang "ada jendelanya". Kegagalan demi kegagalan membuatnya menjadi sosok yang sinis dan memiliki misi suci: memberantas semua bangunan dengan estetika buruk dari muka bumi.
 
-## Kegagalan Aperture dan Krisis Kepercayaan Diri Asteroidea
+Target pertamanya adalah rumah jerami Pigi. Lupus tidak datang dengan gigi terhunus, melainkan dengan clipboard, kacamata berbingkai tebal, dan meteran laser.
 
-Waskito mendapat giliran pertama. Dengan penuh percaya diri, ia memasang lensa makro raksasanya, yang ujungnya tampak seperti meriam kecil. Ia berlutut, mengatur fokus, dan mengintip melalui jendela bidik.
+"Permisi," kata Lupus dengan nada datar, mengetuk tiang jerami yang goyah. Pigi menjulurkan kepalanya keluar.
 
-Seketika itu juga, Bima, yang tadinya terbaring anggun dengan kelima lengannya terentang simetris, mulai bereaksi. Satu per satu lengannya melengkung ke dalam, membentuk gumpalan jingga yang canggung dan defensif. Ia tampak seperti kepalan tangan yang malu-malu.
+"Maaf, tidak terima sumbangan atau tawaran kartu kredit," kata Pigi cepat.
 
-"Lihat?" bisik Pak Tirtayasa kepada Melati. "Agresi. Lensa itu terlalu mengintimidasi. Bima merasa seperti sedang diinterogasi."
+"Saya di sini bukan untuk itu," balas Lupus, matanya memindai seluruh struktur. "Saya di sini untuk melakukan Audit Kelayakan Estetika. Dan terus terang, rumah Anda ini adalah sebuah kejahatan visual. Konsep pastoral yang gagal, eksekusi yang ceroboh, dan palet warnanya mengingatkan saya pada salad yang sudah basi."
 
-"Pak, dia tidak mau diam," keluh Waskito, terus mencoba mencari sudut. "Komposisinya jadi tidak beraturan. Ini seperti mencoba memotret bola benang kusut."
+"Apa? Ini kan gaya rustic-chic!" protes Pigi.
 
-"Karena Anda mendekatinya dengan logika seorang pemburu, bukan seorang sahabat," sahut Pak Tirtayasa. "Coba lagi, tapi kali ini, proyeksikan aura ketenangan. Bayangkan Anda adalah sebutir plankton yang lewat."
+"Ini rusty-check! Perlu diperiksa lagi kewarasannya!" Lupus menarik napas dalam-dalam. "Menurut Standar Nasional Arsitektur Bab 4 Pasal 2, setiap hunian harus mampu menahan Ujian Tekanan Angin. Mari kita simulasikan."
 
-Waskito mencoba menarik napas dalam-dalam, memejamkan mata, dan membayangkan dirinya sebagai plankton. Ketika ia membuka mata dan mengarahkan kameranya lagi, Bima sudah menggulung dirinya lebih rapat, nyaris menjadi sebuah bola pertahanan diri yang menyedihkan.
+Lupus tidak meniup dengan kemarahan, melainkan dengan teknik pernapasan diafragma terkontrol yang ia pelajari dari kelas yoga. "Huuuffff..." Embusan napasnya yang terukur dan efisien sudah cukup untuk membuat rumah jerami organik itu berhamburan seperti konfeti di pesta ulang tahun yang menyedihkan. Pigi memekik dan lari tunggang langgang menuju rumah kayu Pugu.
 
-Giliran Melati. Ia tidak mengeluarkan kamera. Sebaliknya, ia mendekati akuarium dengan perlahan, berjongkok, dan menatap Bima dengan tatapan penuh kasih. "Halo, Bima," bisiknya lembut. "Kamu cantik sekali hari ini. Jangan dengarkan lensa besar yang jahat itu. Aku hanya ingin mengagumimu."
+## Dialog Absurd dan Kegagalan Materialitas
 
-Ajaibnya, salah satu lengan Bima sedikit mengendur. Hanya sedikit, tapi itu sebuah kemajuan.
+Lupus mengikuti dengan santai sambil membuat catatan di clipboard-nya: "Struktur: Gagal total. Potensi daur ulang sebagai pakan ternak: tinggi."
 
-## Terapi Musik Keroncong dan Negosiasi Non-Verbal
+Di rumah Pugu, kedua babi itu mengunci pintu. Lupus mengetuk dengan sopan. "Permisi! Inspeksi lanjutan!"
 
-"Aha!" seru Pak Tirtayasa. "Pendekatan yang benar! Ia merespons empati. Sekarang, kita tingkatkan."
+"Pergi kau, monster pemakan babi!" teriak Pugu dari dalam.
 
-Pak Tirtayasa mengeluarkan sebuah pemutar kaset portabel model lama dari salah satu kantong kemeja safarinya. Ia memasukkan sebuah kaset dan menekan tombol play. Alunan musik keroncong "Bengawan Solo" yang sedikit serak mulai memenuhi studio.
+"Tolong jangan mendramatisir," kata Lupus, suaranya teredam pintu kayu lapis. "Saya tidak tertarik pada kandungan protein Anda. Saya tertarik pada materialitas yang tidak jujur dari hunian ini! Kayu lapis yang Anda gunakan ini adalah simbol kepura-puraan masyarakat modern! Ia ingin terlihat seperti kayu solid, tapi jiwanya rapuh seperti janji politisi!"
 
-"Bima tumbuh dengan musik ini," jelasnya. "Ini adalah zona nyamannya."
+"Dia... dia menganalisis pintu kita!" bisik Pigi pada Pugu.
 
-Diiringi melodi keroncong, Melati mulai bersenandung pelan. Waskito, di sisi lain, tampak frustrasi. Ia sedang membaca manual lensanya, mencoba mencari tahu apakah ada pengaturan 'Mode Keroncong' yang tersembunyi.
+"Ayo kita lakukan uji ketahanan material," ujar Lupus dari luar. Ia tidak meniup kali ini. Ia hanya mendorong pintu itu dengan satu jari. Engselnya copot dan seluruh dinding depan ambruk ke dalam, menampakkan Pigi dan Pugu yang sedang berpelukan ketakutan di atas sofa.
 
-Perlahan tapi pasti, Bima mulai rileks. Dua lengannya terulur, lalu tiga. Ia seolah-olah sedang meregangkan badan setelah tidur siang yang panjang.
+"Seperti yang saya duga," gumam Lupus, mencatat lagi. "Integritas struktural setara dengan kue wafer."
 
-"Sekarang, Waskito!" perintah Pak Tirtayasa. "Potret dia! Tapi jangan gunakan kamera utamamu. Terlalu formal. Gunakan sesuatu yang lebih kasual, lebih rendah hati."
+Kedua babi itu kini berlari secepat kilat menuju satu-satunya harapan mereka: rumah batu bata Paga.
 
-Waskito bingung. Ia melihat tumpukan peralatannya yang mahal. Rendah hati? Tidak ada satu pun barangnya yang bisa dideskripsikan seperti itu.
+## Wahyu Bintang Laut dan Resolusi yang Ganjil
 
-## Momen Pencerahan dan Klik yang Diberkati
+Di dalam benteng batanya, Paga sedang mengatur posisi Patricio Sang Penunjuk Arah di atas perapian. Ketika kedua saudaranya menerobos masuk dengan napas terengah-engah dan menceritakan tentang serigala kritikus desain, Paga hanya menghela napas. "Sudah kubilang, fondasi estetika itu penting."
 
-Tiba-tiba, Waskito mendapat ide. Sebuah ide yang terasa bodoh, tidak teknis, dan sama sekali tidak profesional, yang justru membuatnya sempurna untuk situasi ini.
+Lupus tiba di depan rumah Paga. Ia tidak mendorong, tidak meniup. Ia hanya berdiri di sana, menatap fasad bata yang tersusun rapi dengan kekaguman yang tulus. Air mata mulai menggenang di sudut matanya.
 
-Ia mengeluarkan ponselnya.
+"Indah..." bisiknya. "Simetri yang sempurna... Proporsi yang agung... Ini... ini adalah puisi yang membeku."
 
-Sambil membelakangi Bima, ia menyalakan kamera depan seolah-olah hendak berswafoto. Melati dan Pak Tirtayasa menatapnya dengan heran. Waskito tersenyum canggung ke layar ponselnya, sementara di latar belakang, Bima yang kini merasa tidak lagi menjadi pusat perhatian, akhirnya merentangkan kelima lengannya dengan sempurna. Ia berpose megah dalam simetri bintang lima yang agung, mungkin berpikir bahwa ancaman telah berlalu.
+Ia mengetuk pintu dengan lembut. Paga membukanya sedikit.
 
-Waskito, dengan gerakan jempol yang cekatan, mengatur posisi agar Bima masuk ke dalam bingkai di belakang kepalanya. Ia tidak melihat Bima secara langsung, hanya melalui pantulan di layar. Niatnya tersembunyi di balik tindakan narsis yang paling umum di abad ke-21.
+"Saya tidak akan menghancurkan rumah Anda," kata Lupus dengan suara bergetar. "Rumah Anda adalah sebuah mahakarya. Tapi... saya tahu Anda punya sesuatu di dalam sana. Sesuatu yang saya butuhkan lebih dari apa pun."
 
-KLIK.
+"Dagingku?" tanya Paga, alisnya terangkat.
 
-Suara rana elektronik yang lembut dari ponselnya nyaris tak terdengar di tengah alunan keroncong.
+"Bukan!" sergah Lupus. "Aku tahu kau menyimpan Bintang Laut Penentu Arah Kiblat Estetika! Aku telah mencarinya selama bertahun-tahun! Dengan benda itu, aku bisa membuktikan pada semua klien bodoh itu di mana letak keindahan sejati! Aku bisa membangun kembali karierku!"
 
-Ia membalikkan ponselnya dan menunjukkan hasilnya. Sebuah foto yang sempurna. Bima terhampar agung, dengan detail yang tajam, sementara di sudut bawah ada sedikit blur dari kuping Waskito.
+Paga terkesiap. Ia memandang Lupus, lalu memandang Patricio yang tergeletak anggun di atas perapian. Ia melihat keputusasaan di mata serigala itu—bukan keputusasaan seorang predator, melainkan keputusasaan seorang seniman yang karyanya tidak pernah dihargai.
 
-Pak Tirtayasa menatap foto itu, lalu menatap Waskito dengan ekspresi bangga yang langka. "Luar biasa," katanya. "Anda tidak memotretnya. Anda mengakalinya dengan kesopanan yang licik. Anda telah memahami pelajaran terpenting hari ini: cara terbaik untuk menangkap keindahan sejati adalah dengan berpura-pura melihat ke arah lain."
+Sebuah pemahaman baru muncul di benak Paga. Masalahnya bukanlah serigala jahat dan babi baik. Masalahnya adalah krisis kepercayaan diri artistik dalam skala besar.
+
+"Kau tidak akan bisa menanganinya," kata Paga dengan nada superioritas seorang kurator museum. "Kekuatan Patricio membutuhkan kepekaan tingkat tinggi. Jika digunakan untuk tujuan yang salah, ia bisa menyebabkan ketidakselarasan visual yang mampu membuat orang pusing tujuh keliling."
+
+Srigala Lupus jatuh berlutut. "Kumohon... pinjamkan saja... sebentar saja! Aku hanya ingin merancang satu kursi saja yang benar-benar nyaman dan indah secara proporsional!"
+
+Pigi dan Pugu mengintip dari belakang Paga, benar-benar bingung.
+
+Paga berpikir sejenak, menimang-nimang nasib sang serigala. Akhirnya, ia mengambil sebuah keputusan. "Baiklah. Aku tidak akan memberikannya padamu. Tapi aku akan menyewakannya. Dengan biaya konsultasi per jam. Dan aku yang akan memegang Patricio setiap saat. Anggap saja aku supervisor estetikamu."
+
+Wajah Srigala Lupus bersinar seperti baru saja memenangkan lotre desain. Dan begitulah, kisah yang seharusnya berakhir dengan perut serigala yang kenyang, malah berakhir dengan pendirian sebuah firma konsultan desain interior yang sangat aneh, "Paga & Lupus: Solusi Estetika Fundamental", di mana seekor babi dan seekor serigala berdebat sengit tentang penempatan pot tanaman yang benar, sementara dua babi lainnya menjadi staf magang yang tugas utamanya adalah membuat kopi dan menyapu sisa-sisa remah kue.
 
 ---
 
-**Illustration:** "A brightly lit, minimalist white studio. In the center, on a marble pedestal, is a single, dramatic-looking orange starfish, fully spread out. A young man with glasses has his back to the starfish, awkwardly holding a smartphone in selfie mode to secretly photograph the starfish behind him, a look of intense concentration on his face reflected on the phone screen. An eccentric instructor in a safari vest watches with a satisfied smile, holding an old cassette player playing music."
+**Illustration:** "A whimsical scene in front of a sturdy brick house. Three pigs with distinct personalities (one trendy, one shifty, one serious) look out from a window. The serious pig is holding a large, ornate, faintly glowing starfish. On the ground below, a wolf wearing a hard hat and a tool belt is crying dramatically on his knees, with a clipboard and a broken measuring tape lying beside him."

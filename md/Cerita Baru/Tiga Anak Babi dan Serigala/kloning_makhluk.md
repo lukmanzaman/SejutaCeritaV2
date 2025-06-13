@@ -1,101 +1,65 @@
-# Seni Mengabadikan Sebuah Kesalahan Genetik
+# Masalah Duplikasi di Distrik Rumpun Bambu
 
-Selamat datang di kelas fotografi paling aneh di Kota Rimbun Jaya. Di sini, seorang guru yang terlalu berdedikasi pada teknis mencoba mengajarkan dasar-dasar fotografi kepada murid-muridnya. Namun, subjek fotonya bukanlah mangkuk buah atau pemandangan senja, melainkan hasil dari sebuah terobosan bioteknologi yang sedikit merepotkan. Seorang murid baru harus belajar dengan cepat bahwa di kelas ini, salah mengatur shutter speed bisa jadi lebih sepele daripada salah menekan tombol lampu kilat.
+Di sebuah lembah permai yang terjepit di antara Bukit Sering Meringis dan Sungai Jarang Meluap, hiduplah tiga bersaudara dari spesies babi yang telah berevolusi melampaui sekadar berguling-guling di lumpur. Mereka adalah perwujudan dari tiga filosofi hidup yang berbeda, yang kebetulan akan diuji oleh kehadiran seekor predator tunggal dengan selera kuliner yang sangat spesifik. Namun, solusi yang mereka siapkan untuk menghadapi ancaman ini jauh lebih rumit, dan jauh lebih kacau, daripada sekadar urusan material bangunan.
 
-## Segitiga Eksposur dan Masalah Etika Multiplisitas
+## Tiga Visi Arsitektural yang Berbeda
 
-"Ingat, anak-anak," ujar Pak Tejo Purnomo dengan nada yang datar namun tegas, seolah sedang menjelaskan resep membuat nasi goreng. "Fotografi adalah permainan cahaya. Tiga pilar utamanya: ISO, aperture, dan shutter speed. Segitiga Eksposur. Kuasai ini, dan kalian bisa memotret apa saja. Bahkan mereka."
+Babi pertama, Gembul, adalah seorang penganut minimalisme radikal. Baginya, kepemilikan adalah beban. Itulah sebabnya ia membangun rumahnya dari jerami. Bukan karena ia malas, tetapi karena ia percaya pada "kefanaan properti". "Rumah ini," katanya kepada siapa pun yang mau mendengarkan (biasanya hanya beberapa semut yang lewat), "adalah metafora tentang betapa sementaranya eksistensi kita. Ia akan kembali ke tanah, sama seperti kita."
 
-Pak Tejo mengibaskan dagunya ke arah panggung kecil di sudut studio Balai Latihan Kerja Spiritual dan Praktis Kota Rimbun Jaya. Di atas panggung itu, di bawah sorotan lampu lembut, ada enam ekor tupai gembul berwarna cokelat keemasan yang identik. Mereka bergerak-gerak kecil, sesekali menggaruk kuping dengan kaki belakangnya secara serempak.
+Babi kedua, Gembil, adalah seorang seniman konseptual. Rumahnya, yang terbuat dari ranting-ranting kayu yang saling bertautan secara acak, bukanlah sebuah hunian, melainkan sebuah "instalasi seni spasial yang mempertanyakan dikotomi antara perlindungan dan keterbukaan." Ia sering berdiri di depan karyanya selama berjam-jam, mengangguk-angguk dalam, seolah-olah sedang mengapresiasi mahakarya di galeri ternama, meskipun atapnya sering bocor bahkan saat tidak hujan.
 
-Mawar, murid baru yang mendaftar karena brosurnya menjanjikan "pembelajaran visual yang mengubah cara pandang," mengangkat tangan dengan ragu. "Maaf, Pak Tejo. 'Mereka' itu siapa? Apakah... mereka bersaudara kembar enam?"
+Lalu ada Gembrot, si bungsu sekaligus yang paling pragmatis—atau begitulah kelihatannya. Ia membangun rumah dari batu bata. Namun, orang-orang salah sangka. Rumah itu bukanlah benteng, melainkan sebuah laboratorium. Gembrot adalah seorang ilmuwan otodidak yang terobsesi dengan bioteknologi. Baginya, solusi untuk masalah predator bukanlah dinding yang lebih tebal, melainkan intervensi biologis yang cerdas. Di dalam rumah batanya, tidak ada sofa yang nyaman atau perapian yang hangat. Yang ada hanyalah tabung-tabung reaksi yang bergelembung, kabel-kabel yang berseliweran, dan sebuah mesin besar di tengah ruangan yang diberi label: "Duplikator Ganda-Gandul 3000".
 
-Pak Tejo membetulkan letak kacamatanya. "Pertanyaan bagus, Mawar. Tapi kurang tepat. Mereka adalah Piko-7 sampai dengan Piko-12\. Klon dari Piko-1."
+## Proyek Ambisius dan Secercah DNA Serigala
 
-Seluruh kelas, kecuali Mawar, mengangguk paham.
+Ancaman yang mereka hadapi bernama Suroso. Serigala Suroso bukanlah serigala biasa. Ia adalah seorang food snob, seorang penikmat daging babi artisan. Ia tidak memburu babi untuk bertahan hidup; ia melakukannya untuk pengalaman gastronomi. Ia telah mendengar tentang tiga bersaudara ini dan menganggap mereka sebagai prospek "hidangan tiga-rasa" yang menarik.
 
-"Piko-1?" tanya Mawar lagi, otaknya mencoba memproses informasi tersebut.
+Gembrot, dengan logikanya yang aneh, menyimpulkan bahwa menghadapi Suroso secara langsung adalah tindakan primitif. "Mengapa kita harus bertahan," jelasnya pada Gembul dan Gembil yang menatapnya dengan bingung, "jika kita bisa melakukan dekonstruksi ancaman dari sumbernya?"
 
-"Ya. Piko-Asli," jelas Pak Tejo. "Seekor tupai gembul legendaris, model satwa profesional. Fotogenik luar biasa, tatapannya tajam, posenya selalu pas. Sayangnya, sekarang dia sudah jadi diva. Bayarannya per jam lebih mahal dari sewa studio ini sebulan, minta disediakan kacang kenari impor dari pegunungan Alpen, dan hanya mau bekerja jika daftar putar lagunya adalah jazz fusion era 80-an. Sangat tidak efisien."
+Beberapa minggu sebelumnya, Gembrot berhasil mendapatkan sampel biologis Suroso—sehelai bulu yang tertinggal di pangkas rambut langganan sang serigala (karena Suroso sangat peduli dengan penampilannya). Tujuannya bukanlah untuk membuat pasukan babi super. Rencananya jauh lebih brilian dan jauh lebih gila: ia akan mengkloning Suroso.
 
-Pak Tejo berjalan mendekati panggung. "Maka, hadirlah solusi ekonomisnya. Klon. Murah, banyak, dan jika satu kabur atau mogok kerja karena masalah kejiwaan minor, kita tinggal ambil stok baru dari inkubator di belakang. Hari ini, tugas kalian adalah memotret salah satu dari mereka dengan teknik low-key untuk menonjolkan tekstur bulu."
+"Dengan mempelajari duplikatnya," Gembrot berteori, "kita bisa menemukan kelemahan fisiologis dan psikologisnya. Mungkin ia punya alergi terhadap serbuk sari bunga sepatu? Atau fobia terhadap suara sendok yang jatuh ke lantai keramik? Informasi adalah senjata!"
 
-Ia berhenti dan menatap tajam ke seluruh muridnya. "Satu aturan paling penting. KRUSIAL. JANGAN. PERNAH. MENGGUNAKAN. LAMPU. KILAT. Stabilitas matriks fotonik mereka sangat rentan. Mengerti?"
+Maka, dengan tangan gemetar penuh antisipasi, ia memasukkan bulu Suroso ke dalam Duplikator Ganda-Gandul 3000, mengatur beberapa tombol, dan menekan tombol 'Mulai'. Mesin itu bergetar hebat, mengeluarkan asap berwarna ungu, dan menghasilkan suara seperti bebek yang sedang mencoba menyanyikan lagu opera.
 
-Semua mengangguk. Mawar hanya bisa menelan ludah, memandangi kamera DSLR pemulanya dengan perasaan campur aduk antara antusiasme dan firasat buruk.
+## Kedatangan Sang Penikmat Daging
 
-## Komposisi, Aturan Sepertiga, dan Tupai yang Sedikit Miring
+Sore itu, Suroso tiba di depan rumah jerami Gembul. Ia merapikan kerah bajunya, berdeham, dan mempersiapkan dialog intimidatif yang sudah ia latih di depan cermin.
 
-Mawar memilih Piko-9 sebagai modelnya. Klon yang satu ini terlihat sedikit lebih tenang, meskipun salah satu matanya tampak berkedip sepersekian detik lebih lambat dari mata yang lain, memberikan kesan bahwa ia sedang merenungkan keputusan hidup yang buruk.
+"Babi kecil, babi kecil, biarkan aku masuk!" raungnya dengan suara bariton yang dalam.
 
-"Baik, Piko-9," bisik Mawar pada dirinya sendiri. "Ikuti aturan sepertiga... tempatkan matamu di persimpangan garis imajiner..."
+Gembul hanya menyembulkan kepalanya dari jendela jerami. "Masuk saja, pintunya tidak dikunci. Tapi maaf, ruangannya sedang merefleksikan kehampaan kosmik, jadi agak berantakan."
 
-Masalahnya, Piko-9 tidak tertarik pada aturan sepertiga. Ia lebih tertarik pada tali kamera Mawar. Setiap kali Mawar berhasil mendapatkan fokus yang pas, Piko-9 akan bergerak tiba-tiba untuk mencoba menggapai tali yang menjuntai.
+Suroso mengernyit. Respons ini tidak ada di naskahnya. "Tidak! Aku akan menghirup dan menghembus dan meniup rumahmu sampai rata dengan tanah!"
 
-"Fokus pada mata, Mawar! Mata adalah jendela jiwa!" teriak Pak Tejo dari seberang ruangan. "Bahkan untuk sebuah fotokopi biologis!"
+Ia mengambil napas dalam-dalam, dadanya mengembang, siap untuk melepaskan embusan legendarisnya. Namun, tepat pada saat itu, pintu laboratorium Gembrot terbuka dengan suara mendesis.
 
-Mawar mencoba lagi. Ia mengatur ISO-nya ke 800, membuka aperture di f/2.8 untuk mendapatkan bokeh yang cantik di latar belakang. Ia menahan napas, jarinya siap menekan tombol rana. Piko-9 diam. Sempurna. Matanya yang sedikit tidak sinkron itu menatap lurus ke lensa, seolah menyimpan rahasia alam semesta atau setidaknya, lokasi kacang tersembunyi.
+## Parade Absurditas Kloning
 
-Ini dia momennya. Mawar menekan tombol...
+Keluarlah sesosok serigala yang... mirip Suroso, tapi tidak sepenuhnya. Ia berjalan menghampiri Suroso yang asli dengan postur sedikit membungkuk dan senyum canggung.
 
-...dan tidak terjadi apa-apa.
+"Permisi, Pak Suroso," kata klon pertama itu dengan suara yang sangat sopan. "Saya Suroso Versi 1.1\. Maaf mengganggu, tapi menurut kalkulasi saya, meniup rumah jerami ini akan menghasilkan penyebaran partikel debu yang tidak higienis. Mungkin Bapak mau mempertimbangkan untuk mengetuk saja?"
 
-"Hah?" Mawar melihat layar kameranya. Baterai berkedip merah. Habis. Dengan panik, ia merogoh tasnya, mencari baterai cadangan yang ia yakini sudah ia isi penuh semalam. Sialnya, yang ia temukan hanyalah bungkus permen jahe dan struk belanjaan dari minimarket.
+Suroso asli tertegun. Mulutnya masih terbuka, siap mengembus, tapi tidak ada udara yang keluar. Siapa ini?
 
-Pak Tejo menghampirinya. "Ada masalah, Mawar?"
+Sebelum ia bisa menjawab, sosok lain keluar. Serigala ini juga mirip Suroso, tetapi matanya menerawang jauh dan ia membawa setangkai bunga liar. "Saudaraku," katanya pada Suroso asli dengan nada puitis. "Mengapa kita harus merusak? Bukankah esensi serigala adalah melolong pada bulan, bukan meniup karya arsitektur fana? Mari kita renungkan makna dari 'embusan'." Ini adalah Suroso Versi 1.2, sang filsuf.
 
-"Baterai saya habis, Pak."
+Suroso asli mulai pusing. "Apa-apaan ini?" geramnya, menunjuk kedua klon itu.
 
-Pak Tejo menghela napas panjang, sebuah gestur yang menyiratkan kekecewaan mendalam pada ketidaksiapan generasi muda. "Ambil kamera cadangan di lemari nomor tiga. Tapi hati-hati, lampu kilat internalnya sedikit rewel. Pastikan dalam posisi nonaktif."
+Seakan belum cukup, dari pintu laboratorium keluar lagi satu makhluk. Bentuknya seperti Suroso, tetapi ukurannya hanya sebesar botol saus tomat. Ia berlari dengan kaki-kaki mungilnya dan mencoba menggeram, tetapi yang keluar hanyalah suara mencicit yang lucu. "Aku... akan... meniup... rumahmu!" cicit Suroso Versi 1.3 dengan susah payah, nyaris tidak mampu menggeser sehelai jerami pun.
 
-## Insiden Kilat dan Peleburan Fotonik
+## Krisis Identitas dan Negosiasi yang Aneh
 
-Dengan perasaan bersalah, Mawar mengambil kamera cadangan. Kamera itu terasa lebih berat dan tombol-tombolnya terasa asing. Ia kembali ke posisinya, mencoba menemukan pengaturan yang sama. Piko-9, untungnya, masih dalam pose meditatifnya.
+Suroso yang asli menatap ketiga duplikatnya: yang satu terlalu sopan, yang satu terlalu puitis, dan yang satu terlalu kecil. Ia menatap rumah jerami, lalu rumah ranting di kejauhan, dan akhirnya laboratorium batu bata tempat kekacauan ini berasal. Keinginan kulinernya lenyap seketika, digantikan oleh krisis identitas yang mendalam.
 
-"Oke, kali ini pasti berhasil," gumam Mawar.
+"Apakah aku ini? Apakah aku adalah serigala yang mengancam? Atau aku hanya serigala yang suka kerapian? Atau aku ini seorang penyair?" tanyanya pada dirinya sendiri, suaranya bergetar.
 
-Ia membidik. Ia menekan tombol rana setengah untuk mengunci fokus. Lampu hijau konfirmasi menyala. Ia menarik napas dalam-dalam dan menekan tombol rana sepenuhnya.
+Gembrot keluar dari labnya sambil membawa papan klip dan memakai kacamata. "Observasi awal berhasil!" serunya dengan gembira. "Ternyata, kloning tidak sempurna menghasilkan fragmentasi kepribadian. Ini penemuan besar!"
 
-KLIK!
+Pada akhirnya, tidak ada rumah yang ditiup hari itu. Suroso yang asli terlalu sibuk berdebat dengan versi filosofisnya tentang makna kehidupan, sementara versi sopannya mencoba menengahi, dan versi mininya mencoba mencuri sepotong keju dari Gembil yang sekarang menonton pertunjukan itu sambil makan camilan.
 
-...dan disusul dengan...
-
-BLITZ!
-
-Sebuah kilatan cahaya putih yang membutakan meledak dari kamera, menerangi seluruh studio selama sepersekian detik. Lampu kilat internal yang rewel itu ternyata memutuskan untuk aktif pada saat yang paling tidak tepat.
-
-Hening.
-
-Saat mata Mawar sudah bisa menyesuaikan diri kembali, ia melihat sesuatu yang salah. Sangat, sangat salah.
-
-Di atas panggung, Piko-7 hingga Piko-12 tidak lagi ada. Sebagai gantinya, di tempat mereka berdiri, kini ada satu gumpalan besar berbulu yang bergetar hebat. Keenam tupai itu berkedip-kedip seperti gambar televisi yang kehilangan sinyal, sebelum akhirnya melebur menjadi satu entitas tunggal yang mengerikan sekaligus menggelikan.
-
-Makhluk baru itu memiliki satu tubuh gembul seukuran bola basket, dua belas kaki kecil yang berebut mencari pijakan, dan enam ekor lebat yang mengibas ke arah yang berbeda-beda secara tidak sinkron. Puncaknya adalah satu kepala dengan enam pasang telinga dan sepasang mata besar yang memancarkan kebingungan kolektif dari enam kesadaran yang tiba-tiba berbagi satu tempurung kepala.
-
-"Oh, tidak," bisik Mawar ngeri.
-
-Pak Tejo berjalan mendekat dengan tenang. Ia tidak panik. Ia tidak berteriak. Ia hanya berdiri di samping Mawar, mengamati makhluk tupai poliamorf itu, lalu menghela napas panjang.
-
-"Mawar, Mawar," katanya dengan nada kecewa, sambil memijit pangkal hidungnya. "Sudah saya bilang, kan? Segitiga eksposur itu sakral. Sekarang lihat... depth of field\-nya jadi berantakan total."
-
-## Solusi Praktis dan Sesi Foto Bonus
-
-Mawar masih membeku, menatap hasil karyanya yang melanggar hukum fisika dan biologi. "Pak... apa... apa yang harus kita lakukan?"
-
-Pak Tejo tidak menjawab. Ia berjalan ke mejanya, membuka laci, dan mengeluarkan sebuah map berwarna krem. Ia meniup debu dari atasnya. "Tenang. Ini bukan pertama kalinya terjadi. Murid angkatan lalu tidak sengaja menyatukan tiga ekor kelinci percobaan dengan mesin pembuat kopi."
-
-Ia menyodorkan sebuah formulir pada Mawar. Judulnya: **FORMULIR INSIDEN PELEBURAN SUBJEK KLONING F-101**.
-
-Saat Mawar dengan tangan gemetar mulai mengisi namanya, Pak Tejo kembali menatap makhluk tupai baru itu. Makhluk itu telah berhenti bergetar dan sekarang sedang mencoba berjalan, yang hasilnya lebih mirip bola bulu yang tersandung kakinya sendiri berulang kali.
-
-Tiba-tiba, mata Pak Tejo berbinar. Sebuah percikan artistik menyala di dalam dirinya.
-
-"Tunggu sebentar," katanya. "Sebenarnya... ini subjek yang sangat menarik. Lihat komposisinya! Dinamis! Penuh drama! Kekacauan yang terstruktur!"
-
-Ia menepuk bahu Mawar. "Lupakan formulirnya sejenak. Ambil kameramu lagi. Coba potret dari sudut rendah, pakai lensa lebar. Tangkap 'perjuangan' dari kedua belas kakinya! Tonjolkan tekstur dari enam ekornya yang kontradiktif! Ini bukan lagi fotografi satwa, Mawar. Ini... ini adalah potret abstrak surealis!"
-
-Dan begitulah akhir dari pelajaran fotografi dasar pertama Mawar. Di bawah bimbingan Pak Tejo yang antusias, ia menghabiskan sisa sore itu mencoba menemukan sudut terbaik untuk memotret sebuah keajaiban bioteknologi yang salah total, belajar bahwa dalam seni, terkadang kesalahan terbesar bisa menjadi mahakarya yang paling tak terduga. Atau setidaknya, menjadi cerita yang sangat bagus untuk diceritakan.
+Tiga babi kecil itu selamat, bukan karena tembok batu bata yang kokoh, tetapi karena musuh mereka kini terlalu sibuk dengan sesi terapi kelompok dadakan di halaman depan rumah mereka. Gembrot mencatat semuanya, merencanakan makalah ilmiahnya yang berjudul: "Dampak Duplikasi Sub-Optimal pada Psike Canis Lupus: Sebuah Studi Kasus."
 
 ---
 
-**Illustration:** "A brightly lit, clean photography studio. In the center, a monstrously bizarre creature: a single, very chubby squirrel with one head, but with six bushy tails flailing in different directions and twelve tiny feet. A young woman with a camera looks on in stunned confusion, while a middle-aged instructor next to her calmly points at the creature, gesturing about photographic composition, completely unfazed."
+**Illustration:** "A surreal and funny scene in front of a brick laboratory-house. A large, well-dressed wolf (Suroso) stands in the middle, looking utterly confused and distressed. He is surrounded by three bizarre clones of himself: one is bowing politely while offering a pamphlet, another is dramatically sniffing a flower with a philosophical expression, and a third, tiny pocket-sized version of the wolf is angrily squeaking at his own feet. In the background, two pigs are casually watching the chaos, one from a flimsy straw house and the other from a sculpture-like stick house, both eating popcorn."

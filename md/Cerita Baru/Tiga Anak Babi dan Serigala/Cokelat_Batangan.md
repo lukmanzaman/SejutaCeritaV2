@@ -1,89 +1,69 @@
-# Teori Relativitas Sebuah Gula-Gula Cokelat
+# Kisah Salah Paham Paling Mahal di Lembah Dengkur
 
-Koko hanya ingin belajar dasar-dasar fotografi. Ia baru saja menukar seluruh tabungan Lebarannya dengan sebuah kamera mirrorless merek Soni Alfa 7C versi KW Super dari sebuah toko online dengan rating bintang 4.8 (dari 5 ulasan, tiga di antaranya ditulis oleh penjualnya sendiri). Tujuannya sederhana: agar foto-foto kucing tetangga yang sedang tidur di atas kap mobil bisa terlihat lebih dramatis dan artistik. Maka, ia mendaftarkan diri di "Kelas Fotografi Dasar 101: Menangkap Jiwa dalam Objek" yang diadakan di Balai Warga RW 09 Kompleks Perumahan Melati Senja. Pengajarnya, Pak Djarot Santoso, disebut-sebut sebagai seorang maestro.
+Di sebuah lembah subur yang dikenal sebagai Lembah Dengkur—bukan karena penduduknya malas, tetapi karena gema dari dengkuran kolektif mereka di malam hari konon bisa menidurkan bayi naga—tinggallah tiga bersaudara babi yang kariernya di bidang konstruksi berjalan ke arah yang sangat berbeda. Cerita mereka yang seharusnya menjadi dongeng kewaspadaan klasik, secara tak terduga dibelokkan oleh sebuah objek hasrat universal yang melampaui rasa takut akan predator: sebatang cokelat edisi super terbatas.
 
-## Selamat Datang di Dunia Partikel Cahaya
+## Krisis Arsitektural dan Sebuah Benda Pusaka
 
-Ruangan Balai Warga beraroma khas campuran debu, kamper, dan sisa antusiasme rapat ibu-ibu PKK semalam. Koko duduk di barisan depan, diapit oleh Laras, seorang mahasiswi desain yang mencatat semua hal dengan pulpen aneka warna, dan Doni, pria paruh baya yang terlihat lebih tertarik pada notifikasi di ponselnya daripada materi kelas.
+Tiga bersaudara itu adalah Poko, Paku, dan Piko. Poko, seorang penganut filosofi "efisiensi maksimal dengan usaha minimal", membangun rumahnya dari jerami yang diikat seadanya. Baginya, rumah adalah konsep fana, tempat singgah sementara sebelum tidur siang berikutnya. Paku, yang sedikit lebih pragmatis, membangun rumah dari kayu. Bukan kayu jati atau merbau, melainkan sisa-sisa palet pengiriman yang ia temukan di belakang pasar, beberapa masih berstempel "FRAGILE: ISI KERUPUK".
 
-Pak Djarot Santoso melangkah ke depan. Ia bukan tipe fotografer dengan rompi penuh kantong. Ia mengenakan kemeja batik pudar dengan motif mega mendung yang awannya tampak lebih gelisah dari biasanya, dan rambutnya yang gondrong acak-acakan seolah baru saja menemukan sebuah kebenaran universal di balik sofa.
+Lalu ada Piko. Piko memandang kedua saudaranya dengan tatapan campuran antara kasihan dan superioritas intelektual. Rumahnya terbuat dari bata merah padat, dengan fondasi beton bertulang, jendela anti-peluru lapis tiga, dan sistem keamanan yang terhubung ke satelit. Mengapa? Karena di dalam brankas titanium berlapis keramik di ruang bawah tanahnya, yang suhunya diatur presisi hingga 18,5° Celcius, tersimpan mahakarya kuliner terhebat abad ini: Cokelat Batangan Edisi Fajar Gerhana Merk 'Kiamat Manis'.
 
-"Selamat sore, para penangkap momen," sapanya dengan suara bariton yang dalam, seolah sedang menyiarkan berita duka cita kosmik. "Lupakan semua yang kalian tahu tentang aperture, ISO, dan shutter speed. Itu semua adalah mekanika kasar, perkakas tukang ledeng di dunia fotografi."
+Cokelat ini bukan sembarang cokelat. Hanya diproduksi sekali setiap 77 tahun saat terjadi gerhana matahari total yang bertepatan dengan panen kakao di lereng gunung berapi aktif. Konon, rasanya seperti "nostalgia akan masa depan yang tidak pernah terjadi" dan memiliki aftertaste kebijakan moneter yang sehat. Piko membelinya bukan untuk dimakan, melainkan sebagai aset investasi. Harganya sudah melampaui nilai gabungan rumah jerami dan rumah kayu saudaranya.
 
-Koko mengerjap. Ia baru semalaman menghafal apa itu Segitiga Eksposur. Doni mendengus pelan.
+## Tamu Tak Diundang dengan Masalah Pernapasan
 
-"Hari ini," lanjut Pak Djarot, matanya menyapu seisi ruangan dengan intensitas seorang nabi, "kita tidak akan memotret objek. Kita akan memotret... memori. Kita akan belajar Fotografi Partikel."
+Suatu sore yang cerah, sesosok figur ramping dan berbulu mendekati kediaman Poko. Dia adalah Wulfo, seekor serigala yang reputasinya di lembah itu lebih didasarkan pada desas-desus daripada bukti nyata. Wulfo tidak lapar akan daging babi. Dia lapar akan sesuatu yang jauh lebih spesifik.
 
-Hening. Laras mencatat "Fotografi Partikel???" dengan pulpen warna magenta dan memberinya tiga tanda seru. Koko menelan ludah, curiga ia salah masuk kelas. Mungkin ini kelas fisika kuantum yang menyamar.
+"Babi kecil, babi kecil, aku tahu benda itu ada padamu!" seru Wulfo dari luar, suaranya bergetar karena hasrat yang tak tertahankan.
 
-"Cahaya," Pak Djarot berkhotbah sambil berjalan mondar-mandir, "bukan sekadar gelombang atau partikel. Cahaya adalah kurir. Kurir yang membawa paket-paket data emosional dari masa lalu. Tugas kita sebagai fotografer sejati adalah mencegat paket itu dan membukanya dengan kamera kita."
+Poko, yang baru saja selesai merangkai bunga dandelion untuk hiasan atap jeraminya, mengintip keluar. Dia mengenali Wulfo dari poster "Waspada Predator Lokal" yang dipasang—secara ironis—di rumah Paku. Mengingat dongeng yang pernah diceritakan ibunya, Poko menjawab dengan lantang, "Tidak, tidak, tidak akan! Bahkan tidak demi sehelai pun janggut di daguku!"
 
-## Objek Studi: Chokoreto Kebahagiaan Abadi 78% Kakao Kuantum
+Poko merasa sangat bangga dengan improvisasinya. Sayangnya, dia tidak tahu bahwa Wulfo adalah seorang kolektor fanatik cokelat langka dan juga penderita alergi debu jerami yang parah. Saat Wulfo mencoba mengintip dari sela-sela dinding jerami yang tipis, partikel-partikel debu halus langsung menyerbu sinusnya.
 
-Pak Djarot kemudian mengeluarkan sebuah benda dari tas jinjingnya dengan gerakan khidmat, seolah sedang mengangkat sebuah artefak suci. Benda itu adalah sebatang cokelat.
+"Haaa... haaa... HATCHIIII!"
 
-Bukan sembarang cokelat. Bungkusnya berwarna emas menyilaukan dengan tulisan holografik: **Chokoreto Kebahagiaan Abadi – 78% Kakao Kuantum dari Lembah Bahagia.**
+Ledakan bersin Wulfo memiliki kekuatan setara kipas angin industri. Dinding jerami Poko, yang diikat dengan filosofi efisiensi, langsung tercerai-berai, menyisakan Poko yang berdiri termangu di atas fondasi tanahnya. Rumahnya lenyap dalam satu semburan alergi.
 
-"Ini," kata Pak Djarot, meletakkannya di atas meja kecil di tengah ruangan, "adalah subjek kita."
+## Eskalasi Alergi dan Diagnosis yang Keliru
 
-Doni akhirnya mengangkat kepala dari ponselnya. "Pak, maaf. Ini kelas motret produk atau gimana? Soalnya saya kira kita mau belajar motret pemandangan senja di atas jembatan tol."
+Dengan panik, Poko berlari tunggang langgang ke rumah kayu Paku, berteriak, "Dia menghancurkan rumahku dengan paru-parunya! Persis seperti di cerita!"
 
-Pak Djarot tersenyum sabar, senyum seseorang yang sedang menjelaskan konsep ruang-waktu pada seekor lalat. "Pertanyaan bagus. Tapi Anda salah. Ini bukan cokelat biasa. Ini adalah Kakao Kuantum. Setiap atom di dalam cokelat ini ditanam, dipanen, dan diolah dalam kondisi kebahagiaan murni. Para pekerjanya diwajibkan tertawa minimal delapan jam sehari. Cokelat ini... telah merekam momen kebahagiaan itu dalam struktur molekulernya."
+Paku, yang sedang sibuk mengamplas tulisan "ISI KERUPUK" dari salah satu dindingnya, segera mengunci pintu. Tak lama kemudian, Wulfo tiba. Matanya merah dan berair, napasnya tersengal-sengal. Dia bukan tampak buas, melainkan seperti seseorang yang baru saja kalah dalam pertarungan melawan tungau kasur.
 
-Koko menatap cokelat itu. Kelihatannya sama saja seperti cokelat batangan lain yang sering diskon di minimarket.
+"Tolong... (wheeze)... berikan... (huff)... cokelatnya!" pekik Wulfo sambil menggedor pintu kayu.
 
-"Tugas kalian hari ini," Pak Djarot melanjutkan, "adalah memotret cokelat ini dan melepaskan 'memori kebahagiaan' yang terperangkap di dalamnya. Kalian harus menangkap esensi kegembiraan itu, bukan sekadar gambar sebatang cokelat."
+Di dalam, Poko dan Paku hanya mendengar serangkaian geraman dan suara terengah-engah yang mengerikan. "Dia bilang dia mau makan kita!" bisik Poko. Paku mengangguk setuju, menggenggam palunya erat-erat.
 
-## Prosedur Pemotretan Non-Newtonian
+Frustrasi, Wulfo mencoba mengintip lewat celah di bawah pintu. Kesalahan fatal. Rumah Paku, yang terbuat dari kayu palet bekas, penuh dengan serbuk gergaji. Dosis alergen kedua yang jauh lebih kuat menghantam Wulfo.
 
-Instruksi yang diberikan Pak Djarot jauh dari kata teknis. Tidak ada pembicaraan tentang rule of thirds atau leading lines.
+"Haaaa... TCHOOOOOOO!"
 
-"Pertama," katanya, "kosongkan pikiran kalian. Bayangkan momen paling membahagiakan dalam hidup kalian. Mungkin saat kalian dibelikan sepeda baru waktu kecil, atau saat sadar tagihan kartu kredit bulan ini lebih kecil dari biasanya."
+Kali ini bersinnya lebih dahsyat. Getarannya merambat melalui struktur kayu yang dipaku seadanya. Engsel-engsel berderit, paku-paku melonggar, dan dalam gerakan lambat yang komikal, rumah kayu Paku ambruk menjadi tumpukan papan yang rapi, seolah-olah dibongkar oleh kru yang sangat efisien.
 
-Koko mencoba membayangkan momen saat ia berhasil menawar harga kamera KW Super-nya turun lima puluh ribu rupiah.
+## Puncak Negosiasi di Benteng Bata
 
-"Kedua, atur kamera kalian. Bukan ISO-nya. Atur frekuensi kamera kalian. Arahkan lensa ke cokelat, pejamkan mata, dan rasakan resonansi antara diri kalian, kamera, dan cokelat itu. Kalian akan tahu kapan harus menekan tombol shutter."
+Dua babi yang kini tunawisma itu berlari sekuat tenaga menuju benteng bata Piko. Mereka menggedor pintu bajanya sambil berteriak histeris.
 
-Laras mengangguk-angguk antusias. Doni memutar bola matanya begitu keras hingga Koko khawatir bola matanya akan copot.
+Piko membuka sebuah slot pengintai kecil di pintu. Dia melihat kedua saudaranya yang panik, dan di belakang mereka, Wulfo yang kini duduk di tanah, menangis tersedu-sedu sambil memegang inhaler. Piko, dengan logika dinginnya, tidak melihat monster. Dia melihat sebuah pola.
 
-"Dan yang paling penting," Pak Djarot berbisik, "aktifkan mode 'Temporal Resonance Capture' di kamera kalian."
+"Dia tidak mencoba menghancurkan rumah kalian," kata Piko dengan tenang melalui interkom. "Dia alergi terhadap material bangunan berkualitas rendah."
 
-Semua orang bingung. "Pak, di kamera saya adanya mode P, A, S, M, sama mode Pemandangan, Potret, dan Olahraga," kata Koko pelan.
+Pintu baja itu berdesis terbuka. Wulfo menatap Piko dengan mata memohon. "Aku tidak mau memakan kalian," isaknya. "Aku hanya... aku hanya ingin Cokelat 'Kiamat Manis'. Aku ketinggalan flash sale\-nya karena koneksi internetku lemot. Aku sudah mengincarnya selama 15 tahun!"
 
-Pak Djarot menepuk pundak Koko. "Itu nama komersialnya, Nak. Setiap kamera punya fungsi rahasianya. Cari tombol yang paling jarang kau sentuh, tombol yang kau tidak tahu fungsinya. Itulah dia."
+Terjadi keheningan yang canggung. Poko dan Paku saling berpandangan, bingung. Ini tidak ada dalam naskah cerita ibu mereka. Piko, di sisi lain, menatap Wulfo dengan sorot mata baru. Bukan mangsa dan pemangsa, melainkan sesama kolektor. Dia mengerti penderitaan itu.
 
-Koko menatap kameranya. Ada satu tombol kecil bertuliskan 'Fn/C4' yang tidak pernah berani ia tekan. Dengan ragu, ia menekannya. Layar kameranya berkedip sesaat, menampilkan ikon aneh berbentuk jam pasir yang dikelilingi gelombang.
+## Solusi Kapitalis dan Sarapan Pagi yang Canggung
 
-## Hasil yang Tidak Terduga dan Aroma Vanila
+"Aku tidak bisa memberikannya padamu begitu saja," kata Piko setelah berpikir sejenak. "Ini adalah aset investasi. Nilai apresiasinya 12% per tahun."
 
-Satu per satu murid maju. Laras mengambil foto dengan ekspresi penuh penghayatan, sementara Doni hanya menjepret asal-asalan lalu kembali memainkan ponselnya. Hasil foto mereka biasa saja.
+"Aku akan melakukan apa saja!" ratap Wulfo.
 
-Giliran Koko. Ia melangkah maju, jantungnya berdebar. Ia mencoba mengingat lagi perasaan puas saat tawar-menawarnya berhasil. Ia mengarahkan lensa Soni Alfa KW Super-nya ke cokelat Chokoreto Kebahagiaan Abadi. Ia menekan tombol 'Fn/C4' itu lagi, sesuai instruksi.
+Piko tersenyum tipis. "Aku punya banyak daun kering di halaman belakang. Dan aku lihat kau punya kemampuan paru-paru yang luar biasa. Bagaimana dengan sebuah kesepakatan?"
 
-Ia merasakan getaran aneh dari kameranya. Bukan getaran mekanis, tapi seperti dengungan rendah. Ia memicingkan mata, merasakan "resonansi" yang dikatakan Pak Djarot, dan menekan tombol shutter.
+Pagi berikutnya, penduduk Lembah Dengkur menyaksikan pemandangan yang aneh. Wulfo, dengan mata yang masih agak bengkak, berdiri di halaman Piko, mengambil napas dalam-dalam, lalu melepaskan serangkaian bersin terkontrol yang meniup semua daun kering ke dalam satu tumpukan yang sempurna. Sebagai imbalannya, Piko memberinya satu kotak—bukan satu batang, tapi satu kotak kecil—dari Cokelat 'Kiamat Manis'.
 
-KLIK.
-
-Cahaya flash tidak menyala. Sebaliknya, dari lensa kameranya keluar seberkas cahaya keemasan yang lembut dan menyelimuti cokelat itu selama sepersekian detik. Seketika, seisi ruangan dipenuhi aroma manis vanila dan kue ulang tahun. Samar-samar, terdengar gema tawa riang anak-anak yang sedang bermain. Seluruh suasana di Balai Warga yang pengap itu terasa hangat dan menyenangkan selama tiga detik.
-
-Kemudian, semua kembali normal.
-
-Pak Djarot bertepuk tangan dengan air mata berlinang. "Brilian! Sempurna! Kau berhasil, Nak!"
-
-Koko menatap layar kameranya. Foto yang dihasilkannya luar biasa. Cahaya yang jatuh pada cokelat itu tampak begitu lembut, bayangannya sempurna, dan ada semacam kilau hangat yang membuatnya terlihat bukan seperti makanan, melainkan sebuah kenangan indah. Itu adalah foto cokelat terbaik yang pernah ada.
-
-Ia lalu menatap cokelat aslinya di atas meja. Cokelat itu sekarang terlihat kusam. Warnanya sedikit pudar, seolah-olah seluruh 'jiwa'-nya telah tersedot habis. Penasaran, Pak Djarot mematahkan sepotong dan mengunyahnya.
-
-"Hambar," gumamnya. "Seperti kardus. Kau telah memindahkan seluruh kebahagiaannya ke dalam fotomu."
-
-## Pelajaran Selesai, Kebingungan Dimulai
-
-Kelas dibubarkan. Laras meminta tanda tangan Pak Djarot di buku catatannya. Doni buru-buru pergi sambil bergumam tentang "aliran sesat fotografi". Koko masih terpaku di tempat, memandangi fotonya. Ia berhasil. Ia mendapatkan foto yang artistik dan dramatis, jauh melebihi ekspektasinya untuk foto kucing tetangga.
-
-Masalahnya, ia sama sekali tidak tahu bagaimana cara mengulanginya. Ia mencoba menekan tombol 'Fn/C4' itu lagi, tapi yang muncul hanyalah menu untuk mengatur custom function. Tidak ada lagi ikon jam pasir bergelombang.
-
-Sambil berjalan pulang, Koko memandangi kamera KW Super-nya dengan perasaan campur aduk antara kagum dan bingung. Ia telah belajar memotret cokelat batangan, tetapi yang ia dapatkan adalah pelajaran tentang fisika kuantum, memori emosional, dan tombol kamera misterius yang sepertinya hanya berfungsi sekali seumur hidup. Mungkin, memotret kucing tetangga tidak memerlukan resonansi frekuensi sekompleks ini.
+Wulfo menerimanya dengan air mata bahagia, memakannya dengan khidmat seolah itu adalah benda suci. Poko dan Paku, yang kini tinggal sementara di kamar tamu Piko, hanya bisa menggelengkan kepala. Dunia ternyata jauh lebih rumit, dan jauh lebih aneh, daripada yang mereka kira. Dan terkadang, ancaman terbesar bukanlah serigala jahat, melainkan alergi musiman dan kegilaan para kolektor.
 
 ---
 
-**Illustration:** "A young man with a confused expression holds a slightly knock-off mirrorless camera. The camera is aimed at a single bar of chocolate on a small table. A faint, golden shimmering aura emanates from the camera's lens towards the chocolate, and the air around them seems to be filled with ghostly, translucent images of balloons and birthday cake. The instructor, an eccentric man with wild hair and a faded batik shirt, watches with intense satisfaction in the background."
+**Illustration:** "A wolf with red, watery eyes is ecstatically nibbling a single, tiny square of a fancy chocolate bar. In the background, he has just created a perfectly neat pile of leaves in a pig's yard by sneezing powerfully. Three pigs in hard hats are watching him from the porch of a hyper-secure brick fortress, one of them thoughtfully holding out a box of antihistamine pills."

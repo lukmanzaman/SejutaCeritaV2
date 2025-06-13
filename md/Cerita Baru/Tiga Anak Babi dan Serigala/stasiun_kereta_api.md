@@ -1,71 +1,93 @@
-# Seni Menangkap Gema yang Terlambat
+# Perihal Tiket Kereta dan Reputasi Bintang Lima
 
-Pak Tirtayasa Simalungun bukanlah seorang guru fotografi biasa. Beliau lebih suka menyebut dirinya "Penerjemah Fenomena Kuantum melalui Medium Lensa". Kelas fotografi dasar yang diadakannya, "FOTO-101: Membekukan Realitas", selalu penuh sesak, bukan karena pesertanya ingin belajar tentang aperture atau shutter speed, melainkan karena reputasi Pak Tirtayasa yang legendaris dalam mengubah hal paling biasa menjadi pengalaman yang membingungkan secara kosmis. Hari ini, lokasi praktiknya adalah Stasiun Kereta Api Kencana Pudar, sebuah bangunan peninggalan zaman entah kapan yang catnya lebih banyak mengelupas daripada menempel.
+Tiga saudara babi memutuskan bahwa membangun rumah dari material yang meragukan adalah model bisnis yang tidak berkelanjutan. Alih-alih menghadapi predator lokal dengan cetak biru arsitektur, mereka memilih solusi yang jauh lebih modern: melarikan diri dari kota menggunakan transportasi umum. Namun, mereka segera menemukan bahwa ancaman terbesar di stasiun kereta api bukanlah serigala yang lapar, melainkan trauma dari ulasan pelanggan yang buruk dan sistem pendingin udara yang tidak memadai.
 
-## Filosofi Lensa dan Lubang Cacing Lokal
+## Kepanikan di Peron Tiga Setengah
 
-"Anak-anak anomali sekalian," sapa Pak Tirtayasa dengan suara baritonnya yang teatrikal, tangannya merentang seolah ingin memeluk seluruh peron stasiun. "Lupakan segala yang kalian tahu tentang megapiksel. Itu adalah konsep borjuis untuk memenjarakan cahaya. Hari ini, kita tidak akan memotret stasiun. Kita akan memotret ingatan stasiun ini."
+Stasiun Sentral Antah Berantah berbau seperti campuran unik dari minyak rem, kekecewaan, dan bakwan yang digoreng tiga jam lalu. Di tengah keramaian yang lesu, tiga sosok merah muda menonjol seperti suar neon di pemakaman. Mereka adalah Piko, Pako, dan Puki, tiga bersaudara yang telah meninggalkan karir gagal mereka di bidang konstruksi residensial darurat.
 
-Di hadapannya berdiri tiga muridnya yang tersisa. Pertama, Rini, seorang calon akuntan yang sangat praktis, yang mengikuti kursus ini karena voucher diskon dari aplikasi belanja daring. Kedua, Budi, pemuda dengan rambut gondrong dan kaos band fiksi bernama "Partikel Tuhan", yang menganggap setiap kata Pak Tirtayasa adalah wahyu ilahi. Ketiga, Jojo, yang motivasinya hadir masih menjadi misteri, tetapi diduga kuat berkaitan dengan janjinya pada sang ibu.
+"Kau yakin ini kereta yang benar, Piko?" tanya Puki, yang paling pragmatis dari ketiganya. Ia menyipitkan mata ke arah papan jadwal keberangkatan yang berkedip-kedip dengan enggan, seolah-olah menampilkan informasi adalah sebuah beban berat.
 
-"Stasiun kereta api," Pak Tirtayasa melanjutkan, menepuk sebuah tiang berkarat dengan penuh kasih sayang, "adalah sebuah simpul temporal. Setiap kereta yang datang dan pergi tidak hanya membawa penumpang, tetapi juga menyeret serpihan-serpihan kemungkinan dari realitas lain. Tugas kita adalah menangkap 'gema' visualnya."
+Piko, si pencemas abadi, menggenggam selembar tiket kertas dengan erat. Keringat membasahi keningnya yang berkerut. "Pasti. Kereta Ekspres Fajar menuju 'Tempat yang Jauh dan Tanpa Serigala'. Petugas loket meyakinkanku. Dia bilang serigala di sana lebih suka salad quinoa dan menderita alergi daging."
 
-Rini mengangkat tangan dengan ragu. "Pak, maaf, untuk kondisi cahaya mendung seperti ini, sebaiknya ISO-nya diatur di angka berapa, ya?"
+Sementara itu, Pako, yang motivasi hidupnya berpusat pada perut, sedang menatap kios makanan dengan tatapan penuh kerinduan. "Apakah di 'Tempat yang Jauh dan Tanpa Serigala' itu ada warung sate yang enak? Dan yang lebih penting, apakah gerbong restorasi mereka menyajikan es teh dengan tingkat kemanisan yang bisa diatur?"
 
-Pak Tirtayasa menatapnya dengan pandangan yang biasa ia berikan pada orang yang bertanya apakah neutrino bisa dicocol dengan saus kacang. "ISO? Rini, Rini. Lupakan ISO! Itu akronim dangkal dari International Organization for Standardization. Kita di sini bermain dengan VSO: Vibrational Sensitivity Output. Rasakan frekuensi rel ini dengan telapak tanganmu!"
+"Fokus, Pako!" desis Piko. "Ini masalah hidup dan mati!"
 
-Budi, tanpa disuruh dua kali, langsung berjongkok dan menempelkan telinganya ke rel kereta, matanya terpejam. "Saya merasakannya, Pak! Getaran residu dari Kereta Argo Senja yang berangkat tahun 1992! Kondektur nya bernama Pak Slamet, dan ia sedang memikirkan cicilan panci."
+Tepat saat ia mengucapkan kata-kata itu, sesosok bayangan tinggi dan kurus muncul dari balik tiang peron. Sosok itu mengenakan jaket bomber usang dan celana jins yang terlalu ketat. Itu adalah Serigala Sastro, predator paling ditakuti di distrik itu, bukan karena taringnya, tetapi karena tatapannya yang menghakimi secara pasif-agresif.
 
-Pak Tirtayasa mengangguk puas. Jojo, sementara itu, sedang sibuk mencoba memotret seekor kecoa yang berjalan dengan pola geometris yang menurutnya menarik.
+Napas Piko tercekat. Puki secara refleks mendorong Pako ke depan sebagai tameng. Pako, yang terkejut, hampir menjatuhkan brosur menu yang baru saja ia pungut.
 
-## Latihan Praktis: Membidik Frekuensi Kereta
+"Kalian pikir bisa lari begitu saja?" suara Sastro terdengar serak, bukan karena amarah, tapi sepertinya karena dehidrasi ringan dan kekesalan yang mendalam.
 
-"Tugas pertama!" seru Pak Tirtayasa. "Potretlah 'kekosongan' di antara dua gerbong kereta yang sedang berhenti. Bukan gerbongnya, bukan celahnya, tetapi kekosongan metafisik di antaranya. Di sanalah portal-portal mikro sering terbuka."
+"Kami tidak punya rumah lagi untuk kau tiup!" pekik Piko. "Rumah jerami itu bahkan belum lulus inspeksi kelayakan, dan yang dari kayu rubuh karena rayap, bukan karena napasmu!"
 
-Rini menghela napas panjang. Ia memutuskan untuk mengabaikan instruksi tersebut dan mencoba teknik panning yang ia lihat di tutorial YoTube. Ia menyetel kameranya ke mode manual, mengatur shutter speed di 1/30 detik, dan menunggu kereta berikutnya datang. Baginya, "kekosongan metafisik" terdengar seperti sesuatu yang akan muncul di laporan audit jika ada penyelewengan dana.
+Sastro tertawa, sebuah suara kering seperti daun-daun di musim kemarau. "Oh, aku tidak peduli dengan properti kalian yang menyedihkan itu. Ini masalah... reputasi."
 
-Budi, di sisi lain, sudah menemukan "kekosongan"-nya. Ia memotret udara kosong di antara gerbong tangki air dan gerbong barang dengan mode long exposure, sambil bergumam tentang "foton-foton yang lelah" dan "spektrum kesedihan industrial". Hasil fotonya, tentu saja, hanya berupa gambar buram berwarna abu-abu.
+## Negosiasi yang Penuh Hembusan Napas
 
-Jojo berhasil menyelesaikan misinya memotret kecoa, lalu perhatiannya beralih ke mesin penjual minuman otomatis yang tampak kuno. Ia menghabiskan sepuluh menit berikutnya memotret mesin itu dari berbagai sudut, terpesona oleh pendaran lampu tombol minuman soda merek "Segar Bugar Rasa Semangka Asam" yang sudah tidak diproduksi sejak satu dekade lalu.
+Ketiga babi itu saling pandang dengan bingung. Reputasi? Apa yang serigala pedulikan tentang reputasi? Apakah ada semacam Peringkat Predator Tahunan yang tidak mereka ketahui?
 
-"Bagus, bagus!" komentar Pak Tirtayasa sambil lalu, tanpa benar-benar melihat hasil foto mereka. "Sekarang, bersiap untuk tantangan utama. Kereta Argo Halusinasi akan segera tiba di peron tiga. Kereta ini terkenal karena memiliki 'koefisien realitas' yang paling rendah. Kadang, jika kalian beruntung, kalian bisa menangkap anomali visual yang bocor dari dimensi penumpang."
+Sastro melangkah lebih dekat, mengabaikan pengumuman dari pengeras suara yang memberitahukan bahwa "kereta tujuan angan-angan telah dibatalkan karena realitas". Ia mengeluarkan ponsel pintarnya, layarnya retak di sudut. Dengan ibu jari yang cekatan, ia membuka sebuah aplikasi.
 
-"Anomali seperti apa, Pak?" tanya Rini, kini sedikit penasaran.
+"Aplikasi 'Go-Bek'," katanya dengan nada seorang jaksa yang membacakan dakwaan. "Kalian ingat? Selasa lalu. Aku memberi kalian tumpangan ke toko material. Aku bahkan memutarkan lagu-lagu pop nostalgia dari tahun 90-an."
 
-"Bisa apa saja," jawab Pak Tirtayasa misterius. "Pernah ada murid saya yang berhasil memotret jendela kereta yang menampakkan pemandangan padang gurun Mars selama 0,7 detik. Tapi yang paling sering muncul adalah Anomali Kucing Oranye."
+Piko dan Puki tampak kosong. Tapi Pako tiba-tiba tersentak. "Oh, yang itu! Yang mobilnya tidak ada tempat menaruh gelas! Aku harus memegang es teh-ku sepanjang jalan. Itu sangat tidak nyaman."
 
-## Kedatangan Argo Halusinasi dan Anomali Tak Terduga
+Wajah Sastro mengeras. "Tepat. Dan karena ketidaknyamanan trivial itu, kalian memberiku... SATU BINTANG!" Ia mengucapkan kata 'satu bintang' seolah itu adalah kutukan kuno. "Kalian tahu apa akibatnya? Rating sempurnaku yang 5.0 kini ternoda menjadi 4.9\. Karirku sebagai Mitra Pengemudi Teladan kini hancur!"
 
-Deru kereta mulai terdengar. Argo Halusinasi, sebuah rangkaian gerbong ekonomi dengan warna biru dan kuning yang sudah pudar, meluncur pelan memasuki stasiun. Pak Tirtayasa berdiri tegak, kameranya diangkat seperti senapan. "Sekarang! Rasakan pergeseran fabrikanya! Bidik jendelanya! Cari ketidaksesuaiannya!"
+Napasnya mulai menjadi berat dan cepat. Ini bukan persiapan untuk meniup sesuatu, melainkan gejala dari apa yang dokternya sebut "Sindrom Hiperventilasi Agresif Akibat Ulasan Buruk".
 
-Budi panik. Ia memutar-mutar lensa kameranya dengan liar, mencoba mencari "pergeseran fabrika" hingga pusing sendiri. Jojo sudah menyerah dan kini sedang bernegosiasi dengan mesin minuman yang sepertinya telah menelan uang koinnya.
+"Tunggu, jadi kau tidak akan memakan kami?" tanya Puki, sedikit kecewa karena antiklimaksnya.
 
-Rini, di sisi lain, melihat momen yang sempurna. Kereta bergerak dengan kecepatan yang pas untuk teknik panning. Ia membidik salah satu jendela, menekan tombol rana, dan menggerakkan kameranya mengikuti laju kereta dengan mulus. Latar belakang peron menjadi buram artistik, sementara jendela kereta tetap relatif tajam. Ia cukup puas dengan hasilnya.
+"Makan kalian? Itu tidak akan memperbaiki ratingku!" erang Sastro. "Aku menuntut kalian mengubah ulasan itu. Beri aku lima bintang. Tulis sesuatu yang bagus. Sebutkan bahwa 'pengemudi memiliki selera musik yang eklektik dan aura misterius yang menawan'."
 
-Tepat saat ia selesai, seekor kucing oranye gemuk yang entah dari mana datangnya, melompat dari atas tumpukan karung ke depan lensa Rini, tepat di antara dirinya dan kereta. KLIK. Refleksnya membuat ia menekan tombol rana sekali lagi.
+Sementara negosiasi aneh ini berlangsung, Pako, yang merasa bosan, menyelinap ke kios terdekat. Ia kembali beberapa saat kemudian sambil mengunyah bakwan panas dan membawa sebotol kecil "Saus Sambal Super Pedas Cap Meringis" yang ia masukkan ke dalam sakunya.
 
-"Sudah!" seru Pak Tirtayasa saat kereta berhenti. "Mari kita evaluasi hasil karya kalian, wahai para penangkap foton!"
+## Logika Kios Makanan dan Solusi Tak Terduga
 
-## Evaluasi Hasil yang Melampaui Spektrum Cahaya
+Kereta Ekspres Fajar membunyikan klaksonnya, sebuah suara melengking yang menandakan keberangkatan segera. Piko panik. Tiket di tangannya terasa seperti akan terbakar.
 
-Mereka berkumpul di bawah papan jadwal keberangkatan yang beberapa angkanya sudah copot. Budi menunjukkan hasil fotonya dengan bangga: sebuah mahakarya keburaman abstrak yang menurutnya menangkap "pergerakan jiwa kolektif para komuter". Pak Tirtayasa hanya memberinya tepukan di bahu sambil berkata, "Potensial, Budi, sangat potensial."
+"Kita tidak punya waktu untuk ini!" jeritnya. "Sastro, kami akan mengubahnya nanti, kami janji! Kirim saja tautannya!"
 
-Jojo menunjukkan serangkaian foto mesin minuman otomatis dan satu foto close-up sepatunya sendiri. "Ini merepresentasikan perjuangan manusia melawan kapitalisme mesin yang tidak responsif, Pak," katanya dengan wajah serius. Pak Tirtayasa mengangguk dalam. "Sebuah kritik sosial yang tajam, Jojo."
+"Tidak! Sekarang juga!" desak Sastro. Stres membuatnya semakin terengah-engah. Udara di sekitarnya mulai bergetar. Sebuah papan iklan tua yang tergantung di langit-langit stasiun mulai bergoyang berbahaya. Ia tidak sedang mencoba meniupnya; itu adalah efek samping dari kepanikannya.
 
-Lalu, giliran Rini. Dengan enggan ia menunjukkan foto panning\-nya yang pertama. "Cukup teknis," komentar Pak Tirtayasa. "Tapi di mana jiwanya? Di mana retakan realitasnya?"
+Puki mengamati situasi dengan kepala dingin. Ia melihat Piko yang di ambang kehancuran, Sastro yang akan meledak (secara metaforis dan mungkin sedikit harfiah), dan Pako yang dengan santai mencoba memutuskan apakah akan mencocol bakwannya dengan saus atau tidak.
 
-"Oh, ada satu lagi, Pak," kata Rini. "Tapi ini kecelakaan."
+Lalu, sebuah ide cemerlang, yang hanya bisa lahir dari perpaduan keputusasaan dan pengamatan tajam terhadap hal-hal sepele, muncul di benaknya. Masalahnya bukan serigala. Masalahnya adalah rating bintang satu. Dan solusi untuk masalah modern seringkali tidak masuk akal.
 
-Ia menunjukkan foto kedua. Di layar kamera terlihat latar belakang peron yang buram, siluet kereta yang bergerak, dan di bagian depan, dengan fokus yang luar biasa tajam dan detail yang sempurna, adalah seekor kucing oranye di udara, satu matanya menyipit, mulutnya sedikit terbuka, seolah berteriak "Kaget!".
+"Baiklah, Sastro," kata Puki dengan tenang, melangkah maju. "Kau ingin kami merasakan 'panasnya' kemarahanmu karena ulasan itu, kan?"
 
-Pak Tirtayasa terdiam. Matanya membelalak. Ia merebut kamera dari tangan Rini dengan gemetar.
+Sastro mengangguk cepat, napasnya semakin memburu. "Ya! Aku ingin kalian mengerti penderitaanku!"
 
-"Ini... ini dia..." bisiknya penuh kekaguman. "Kalian lihat? Kalian lihat?! Bukan sekadar kucing! Ini adalah entitas non-linear yang memanifestasikan dirinya dalam bentuk felin domestik! Sebuah kebocoran dimensional yang sempurna! Rini! Kamu berhasil! Kamu menangkap Anomali Kucing Oranye!"
+"Oke," kata Puki. Ia berbalik, merebut botol saus sambal dari saku Pako yang terkejut. "Kalau begitu, rasakan ini dulu."
 
-Rini hanya bisa melongo, menatap foto kucing yang kebetulan lewat itu. Budi menatap foto itu dengan iri, sementara Jojo akhirnya berhasil mendapatkan minumannya setelah menendang mesin itu tiga kali.
+## Resolusi Bintang Lima dan Keberangkatan yang Tertunda
 
-Minggu depannya, foto "Anomali Kucing Oranye" karya Rini dipajang di galeri kecil Pak Tirtayasa dengan judul: "Interupsi Temporal No. 7: Ketika Kosmos Mengeong". Rini mendapatkan nilai A+, dan voucher diskon yang tersisa ia gunakan untuk membeli makanan kucing kalengan dalam jumlah besar.
+Sebelum Sastro bisa memproses apa yang terjadi, Puki membuka tutup botol kecil itu dan dengan gerakan cepat, menyemprotkan seluruh isinya ke mulut Sastro yang sedang ternganga karena hiperventilasi.
+
+Untuk sesaat, dunia hening. Bahkan suara pengumuman stasiun pun seolah terdiam.
+
+Lalu, Sastro membeku. Matanya melotot. Wajahnya berubah dari abu-abu pucat menjadi merah padam. Ia tidak lagi terengah-engah karena stres. Ia sekarang terengah-engah karena api literal dari neraka cabai sedang membakar setiap sel di lidahnya. Sindrom hiperventilasinya seketika sembuh, digantikan oleh kondisi yang jauh lebih mendesak: "Sindrom Butuh-Satu-Galon-Susu-Sekarang-Juga".
+
+"Haaaa... haaaa... Aiiirrr..." desahnya, suaranya kini hanya bisikan penuh penderitaan.
+
+Saat Sastro berlari panik mencari keran air, klakson kereta berbunyi untuk terakhir kalinya dan perlahan-lahan bergerak meninggalkan peron. Mereka ketinggalan kereta. Tiket di tangan Piko kini hanyalah secarik kertas tak berharga.
+
+Anehnya, tidak ada yang merasa terlalu sedih.
+
+Beberapa menit kemudian, keempatnya duduk di meja yang sama di kantin stasiun yang remang-remang. Sastro, dengan lidah yang masih terasa bengkak, menatap botol saus sambal kosong di atas meja dengan ekspresi antara ngeri dan hormat.
+
+"Aku... aku harus mengakui," katanya terbata-bata. "Itu... efektif."
+
+Puki mengangguk. "Terkadang, kau hanya perlu kejutan pada sistem."
+
+Pako, yang sudah memesan porsi kedua, menawari Sastro sepotong bakwan. "Jadi... bagaimana kalau kami ubah ratingnya jadi lima bintang, dengan catatan 'Pengemudi sangat tangguh dan bisa menangani situasi pedas'?"
+
+Sastro tersenyum untuk pertama kalinya, senyum yang sedikit sakit. "Aku suka itu."
+
+Mereka mungkin telah gagal melarikan diri, tetapi mereka telah menemukan sesuatu yang lebih baik: pemahaman lintas spesies yang aneh, dan solusi medis yang tidak konvensional untuk masalah yang sangat modern.
 
 ---
 
-**Illustration:** "A highly eccentric photography instructor with wild, graying hair and a dramatic scarf is ecstatically pointing at a digital camera screen. The screen shows a slightly motion-blurred photo of an old train, but in the foreground is a perfectly focused, very mundane orange tabby cat caught mid-jump, looking startled. The female student holding the camera has a completely bewildered expression, while in the background, another male student is trying to 'feel the vibrations' by placing his ear against a railway track."
+**Illustration:** "A cartoonish gray wolf in a driver's uniform is sitting at a grimy train station food stall table with three small pigs. The wolf's eyes are watering profusely, and his tongue is hanging out, red and steaming. One pig is patting his back sympathetically, another is staring sadly at a now-useless train ticket, and the third pig is happily dipping a fried fritter into a tiny, empty bottle of extremely spicy-looking hot sauce labeled 'Cap Meringis'. The station looks slightly dilapidated, with a flickering sign for 'Peron 3.5' in the background."

@@ -1,83 +1,83 @@
-# Risalah Agung Sang Pemungut Rongsokan Kosmik
+# Proyek Ambisius di Padang Ilalang
 
-Selamat datang di kelas Fotografi Fundamental 101 bersama Pak Sobirin, seorang instruktur yang memandang dunia melalui prisma filosofi yang agak miring dan lensa telefoto yang sangat mahal. Hari ini, para muridnya yang penuh semangat—atau setidaknya penuh rasa ingin tahu—akan mempelajari subjek yang paling disalahpahami dalam kerajaan fauna: burung pemakan bangkai. Pak Sobirin percaya bahwa memotret mereka bukan sekadar soal teknik, tetapi sebuah upaya menangkap martabat di tengah kefanaan, sebuah dialog antara kamera dan sang pemungut rongsokan kosmik.
+Kisah ini berpusat pada tiga wiraswastawan properti ambisius yang usahanya terusik oleh seorang tetangga dengan keluhan kronis dan sepasang konsultan misterius yang memiliki minat sangat spesifik pada kesehatan sang tetangga. Apa yang dimulai sebagai sengketa pembangunan sederhana segera berubah menjadi negosiasi bisnis yang paling canggung dalam sejarah fauna.
 
-## Filosofi Rana Getir dan Lensa 50mm
+## Bab Satu: Fondasi yang Goyah dan Optimisme yang Berlebihan
 
-"Lupakan apa yang kalian tahu tentang burung hering atau kondor," Pak Sobirin memulai sesi di sebuah padang ilalang kering di pinggiran kota Antah-Berantah. Suaranya serak berwibawa, seolah-olah ia sedang membacakan puisi epik, bukan memberi pengarahan kelas fotografi. "Mereka bukan sekadar pemakan sisa. Mereka adalah editor terakhir dari naskah kehidupan. Mereka adalah komite kebersihan alam semesta. Tugas kita hari ini adalah menangkap keagungan mereka, bukan kebrutalan mereka."
+Di sebuah hamparan padang ilalang yang cerah, tiga saudara—yang sebenarnya tidak bersaudara tapi menganggap nama "Tiga Rekan Kerja Propertindo" kurang menjual—memulai megaproyek mereka. Mereka adalah Eka, si perencana; Dwi, si pelaksana; dan Tri, yang tugas utamanya adalah merasa cemas dan menanyakan apakah mereka sudah mengurus IMB.
 
-Di hadapannya, tiga murid menyimak dengan tingkat pemahaman yang bervariasi.
+Proyek pertama adalah sebuah unit hunian berkonsep "eko-minimalis", yang dalam bahasa awam berarti gubuk jerami.
 
-Pertama adalah Maimunah, seorang teknisi laboratorium yang mendekati fotografi dengan presisi ilmiah. "Pak, untuk menangkap martabat, lebih baik pakai ISO rendah dengan shutter speed berapa? Apakah martabat lebih terlihat jelas di bukaan f/2.8 atau f/8?" tanyanya sambil membersihkan lensanya untuk kelima kalinya dalam sepuluh menit.
+"Lihat," kata Eka dengan bangga, menepuk dinding jerami yang sedikit bergoyang. "Ini bukan sekadar rumah. Ini adalah pernyataan gaya hidup. Menyatu dengan alam, rendah emisi karbon, dan biaya materialnya hampir nol."
 
-Kedua adalah Jajang, seorang pemuda yang lebih tertarik pada potensi branding pribadinya ketimbang subjek fotonya. Kameranya lebih sering diarahkan ke wajahnya sendiri. "Jadi, angle yang bagus buat selfie dengan latar belakang 'editor kosmik' itu dari bawah atau dari atas, Pak? Biar kelihatan deep gitu," katanya sambil merapikan rambutnya menggunakan pantulan layar kameranya.
+"Dindingnya barusan rontok sedikit saat kau tepuk," celetuk Tri, sambil menunjuk segumpal jerami di tanah.
 
-Ketiga adalah Lilis, seorang ibu rumah tangga yang baru menemukan hobi fotografi minggu lalu setelah menonton video tutorial di Yutub. Ia mencatat semua yang dikatakan Pak Sobirin di buku catatan bergambar anak kucing. "Oh, jadi mereka editor... saya kira mereka hanya lapar," gumamnya dengan mata berbinar-binar, seolah baru saja menerima sebuah pencerahan spiritual.
+"Itu bukan rontok," sanggah Dwi, yang baru selesai mengikat simpul terakhir dengan seutas rumput liar. "Itu fitur ventilasi alami. Kita jual sebagai nilai tambah."
 
-Pak Sobirin menghela napas panjang. "Fokus, anak-anak. Martabat tidak bisa diukur dengan f-stop, Maimunah. Dan ia tidak bisa dijadikan properti influencer, Jajang. Kalian harus merasakannya. Sekarang, ikuti saya. Saya telah menyiapkan... panggungnya."
+Mereka bertiga mengagumi karya mereka. Sebuah rumah yang secara aerodinamis lebih buruk daripada layang-layang yang salah desain, namun di mata mereka, itu adalah tiket menuju kekayaan. Mereka sudah memasang spanduk di depannya: "CLUSTER RUMPUT EMAS. UNIT TERBATAS. DP 0%."
 
-## Objek Mulia yang Terbuat dari Kedelai
+## Bab Dua: Keluhan dari Tetangga yang Terengah-engah
 
-Pak Sobirin membawa mereka ke tengah padang, di mana sebuah objek tergeletak di atas terpal biru. Objek itu adalah... sebuah patung kerbau seukuran aslinya. Namun, ada yang aneh dengan patung itu. Warnanya putih pucat, teksturnya sedikit berpori, dan saat angin bertiup, salah satu tanduknya yang kurang kokoh tampak bergetar lembut.
+Masalah dimulai ketika calon pembeli pertama mereka—yang juga satu-satunya tetangga mereka—datang berkunjung. Namanya Pak Wuliman, seekor serigala pensiunan yang membeli tanah di sebelah untuk menikmati masa tuanya dengan tenang. Sayangnya, ketenangan itu kini terusik oleh suara palu, gergaji, dan perdebatan sengit tentang di mana seharusnya letak jendela imajiner.
 
-"Ini... kerbau albino, Pak?" tanya Lilis, takjub.
+Pak Wuliman berjalan pelan ke arah gubuk jerami. Ia bukan serigala yang beringas; sebaliknya, ia menderita kondisi langka yang disebut Hiperventilasi Destruktif Periodik. Emosi yang kuat atau debu bisa memicu serangan batuk hebat yang bunyinya memang mirip embusan angin topan.
 
-Pak Sobirin tersenyum bangga. "Bukan. Ini adalah persembahan kita. Sebuah metafora kefanaan yang terbuat dari tahu sutra seberat 80 kilogram, dipahat selama tiga hari tiga malam."
+"Permisi, Bapak-bapak Babi..." sapanya dengan sopan, mencoba menahan napas agar tidak menghirup debu jerami yang beterbangan.
 
-Hening sejenak. Hanya suara angin dan Jajang yang berbisik ke kameranya, "Konten hari ini: kerbau tahu."
+"Ah, calon klien!" seru Eka. "Selamat datang di masa depan hunian, Pak! Boleh saya jelaskan keunggulan sistem drainase alami kami?" Ia menunjuk ke tanah becek di bawah atap.
 
-Maimunah segera mendekat, mengetuk-ngetuk paha tahu itu. "Struktur densitasnya tidak merata, Pak. Ini akan mempengaruhi bagaimana cahaya jatuh di atasnya. Apakah Bapak sudah mempertimbangkan white balance untuk subjek berbasis kedelai?"
+"Sebenarnya saya ke sini mau komplain soal..." Pak Wuliman berhenti, sebutir debu jerami masuk ke hidungnya. Matanya membelalak. Dadanya mulai kembang kempis. "Hah... Hah... Saya cuma mau bilang... HAHHH... suara proyek kalian... HUUUUFFFFFF!!!"
 
-"Ini bukan soal teknis, Maimunah! Ini adalah simbol!" seru Pak Sobirin, sedikit frustrasi. "Kita tidak menyajikan kematian, kita menyajikan gagasan tentang kematian. Burung-burung itu akan mengerti. Mereka bijaksana."
+Sebuah embusan udara dahsyat, yang merupakan hasil dari satu batuk epik, meluncur dari mulut Pak Wuliman. Gubuk jerami itu tidak punya kesempatan. Dalam sekejap, struktur yang mereka banggakan itu kembali menjadi tumpukan jerami biasa.
 
-Jajang mengangkat bahu. "Kurang edgy sih, Pak. Kalau dikasih saus tiram mungkin lebih dramatis."
+Eka, Dwi, dan Tri menatap nanar.
 
-Lilis menatap kerbau tahu itu dengan iba. "Kasihan sekali dia. Mengorbankan dirinya demi seni."
+"Lihat," bisik Tri pada Dwi. "Aku bilang juga apa, kita butuh fondasi cakar ayam."
 
-## Penolakan Gastronomis dari Ketinggian
+Pak Wuliman, yang kini terengah-engah, hanya bisa menatap horor pada puing-puing di hadapannya. "Maaf," katanya lirih. "Asma saya kambuh."
 
-Sesuai prediksi Pak Sobirin, tak lama kemudian, titik-titik hitam mulai muncul di langit yang biru. Mereka berputar-putar, semakin besar, semakin dekat. Para 'editor kosmik' telah tiba. Para murid segera mengambil posisi, kamera siap sedia.
+## Bab Tiga: Konsultan Purna-Kehidupan Elang Abadi
 
-Seekor burung hering besar mendarat sekitar sepuluh meter dari kerbau tahu itu. Ia memiringkan kepalanya, menatap patung kedelai itu dengan tatapan yang sulit diartikan. Beberapa temannya ikut mendarat di sekitarnya. Mereka saling memandang, lalu kembali menatap kerbau tahu itu.
+Jauh di atas pohon beringin yang berjarak beberapa ratus meter, dua pasang mata mengamati kejadian itu dengan saksama. Mereka adalah Parman dan Parno, dua ekor burung pemakan bangkai yang telah beralih profesi dari pemulung alamiah menjadi pengusaha jasa. Perusahaan rintisan mereka bernama "Layanan Purna-Kehidupan Elang Abadi".
 
-Lalu, tidak ada yang terjadi.
+"Catat, Parno," kata Parman, sambil mengamati lewat teropongnya. "Subjek Wuliman menunjukkan penurunan kapasitas paru-paru sekitar 15% setelah insiden properti jerami. Proyeksi kita masih akurat."
 
-Satu burung menggaruk-garuk tanah. Yang lain membersihkan bulunya. Yang paling besar bahkan tampak menguap. Mereka sama sekali tidak tertarik pada metafora kefanaan seberat 80 kilogram di hadapan mereka.
+Parno, yang memegang papan klip dan sebuah kalkulator, mengangguk serius. "Betul, Parman. Dengan tingkat stres seperti ini, ditambah kualitas udara di lokasi konstruksi, kita bisa mempercepat jadwal 'akuisisi klien' hingga kuartal ketiga tahun ini."
 
-"Mungkin mereka sedang mengapresiasi komposisinya dulu, Pak," Lilis mencoba menghibur.
+"Bagus. Sangat bagus," gumam Parman. "Potensinya luar biasa. Ia adalah aset berjalan... atau lebih tepatnya, aset yang terengah-engah."
 
-Pak Sobirin mulai berkeringat. "Sabar... mereka sedang membaca auranya. Koneksi spiritual butuh waktu."
+Mereka bukanlah burung jahat. Mereka hanya melihat sebuah celah pasar. Di dunia yang serba cepat ini, siapa yang punya waktu untuk mengurus hal-hal tak terduga? Layanan mereka menawarkan paket pra-kebutuhan lengkap: pemantauan kesehatan proaktif, layanan penjemputan prioritas pasca-insiden fatal, dan paket memorial dengan pilihan musik instrumental. Mereka melihat Pak Wuliman bukan sebagai mangsa, tapi sebagai klien premium di masa depan.
 
-Lima belas menit berlalu. Burung-burung itu kini duduk berkelompok di atas pohon kering di kejauhan, memandangi mereka dengan ekspresi yang bisa dideskripsikan sebagai kebosanan mutlak. Seolah-olah mereka sedang menunggu pertunjukan yang lebih menarik.
+## Bab Empat: Eskalasi Bisnis dan Intervensi Tak Terduga
 
-"Pak," Maimunah berujar datar. "Saya rasa hipotesis Bapak salah. Data observasi menunjukkan subjek menolak stimulus. Mungkin ada variabel yang tidak terkontrol."
+Tak kapok, Tiga Saudara Propertindo mendirikan unit kedua mereka: sebuah rumah dari ranting dan kayu bekas. Mereka menamainya "VILLA KAYU RUSTIK". Kali ini, mereka memaku beberapa bagian, membuatnya sedikit lebih kokoh daripada setumpuk kayu bakar.
 
-## Intervensi Sosis Artisan dan Puncak Estetika
+Pak Wuliman datang lagi, kali ini membawa surat keluhan tertulis dan memakai masker. "Bapak-bapak, kali ini saya serius," ia memulai, suaranya teredam masker. "Getaran dari pemakuan kayu itu membuat koleksi piringan hitam saya jatuh dari rak!"
 
-Rasa putus asa mulai menyelimuti Pak Sobirin. Seluruh filosofinya tentang martabat dan kebijaksanaan burung hering runtuh di hadapan sebongkah tahu yang diabaikan.
+"Justru itu seninya, Pak!" sahut Dwi. "Getaran alami yang membuat Anda merasa hidup!"
 
-Di saat itulah, Jajang, yang sudah mati gaya, memutuskan untuk berimprovisasi. "Biar saya bikin lebih menarik!" katanya. Ia membuka tas propertinya yang luar biasa besar, mengeluarkan seuntai sosis asap artisan yang ia beli untuk bekal. Sosis itu beraroma kuat, campuran daging sapi wagyu, lada hitam, dan sedikit aroma rosemary.
+Frustrasi, Pak Wuliman melepas maskernya untuk berbicara lebih jelas. Kesalahan fatal. Serbuk gergaji halus yang melayang di udara langsung menyergap sistem pernapasannya. "HAHHH... HAHHH... SAYA TIDAK MAU MERASA HIDUP SEPERTI INI... HUUUUUUUUFFFFFF!!!"
 
-"JANGAN!" teriak Pak Sobirin, tapi terlambat.
+Rumah kayu itu berderak, bergoyang, lalu ambruk menjadi tumpukan ranting yang artistik. Tri pingsan sesaat.
 
-Dengan gerakan teatrikal, Jajang melemparkan untaian sosis itu ke atas kepala kerbau tahu, membuatnya tampak seperti mengenakan kalung atau mahkota yang sangat aneh.
+Di atas pohon, Parman dan Parno saling memberikan tos dengan ujung sayap mereka. "Luar biasa! Tingkat stresnya menembus prediksi! Siapkan brosur paket platinum, Parno!" seru Parman.
 
-Reaksi dari langit seketika.
+Akhirnya, para babi membangun rumah terakhir mereka dari batu bata yang mereka beli dengan sisa modal. Kokoh, solid, dan membosankan. Pak Wuliman, kini benar-benar marah, datang untuk ketiga kalinya. Ia sudah siap untuk meluapkan segalanya. Ia menarik napas dalam-dalam, siap untuk melepaskan batuk paling dahsyat dalam hidupnya.
 
-Burung-burung yang tadinya lesu mendadak hidup. Dengan pekikan yang sama sekali tidak terdengar bijaksana, mereka menukik turun seperti skuadron tempur. Dalam hitungan detik, kerbau tahu yang malang itu diserbu. Bukan untuk dimakan, tapi untuk dipanjat demi merebut sosis artisan Jajang.
+Namun, sebelum ia bisa mengembuskan napas, dua sosok mendarat dengan anggun di hadapannya. Parman dan Parno, mengenakan dasi kupu-kupu kecil.
 
-Kekacauan yang fotogenik pun terjadi.
+"Selamat siang, Bapak Wuliman," sapa Parman dengan nada seorang profesional. "Kami dari Layanan Purna-Kehidupan Elang Abadi. Bolehkah kami menyita waktu Bapak sebentar?"
 
-Maimunah, melupakan semua teorinya, langsung mengaktifkan mode burst. Cek-cek-cek-cek! Kameranya bekerja tanpa henti, menangkap momen dramatis seekor hering menarik sosis dari paruh temannya. "AKSI! AKHIRNYA ADA AKSI!" teriaknya gembira.
+Pak Wuliman berhenti, napasnya yang besar tertahan di dadanya. Tiga babi mengintip dari jendela, sama sekali bingung.
 
-Lilis, dengan air mata haru, memotret pemandangan itu. "Oh, lihatlah perjuangan mereka! Ini adalah metafora tentang kapitalisme yang merenggut kebahagiaan sederhana!"
+"Melihat kondisi kesehatan Bapak yang, mari kita sebut, 'dinamis'," lanjut Parno sambil membuka sebuah brosur mengilap, "kami ingin menawarkan paket eksklusif 'Angin Terakhir'. Ini sudah termasuk layanan penjemputan ekspres, eulogi yang ditulis oleh penyair profesional, dan pilihan lokasi peristirahatan terakhir dengan pemandangan matahari terbenam."
 
-Jajang, tentu saja, sudah berpose. "Oke, guys! Selfie dengan para editor kosmik yang sedang menikmati sosis wagyu! Jangan lupa like and subscribe!"
+Pak Wuliman menatap mereka, lalu ke brosur, lalu kembali ke mereka. Amarahnya menguap, digantikan oleh kebingungan total. "Apakah... apakah kalian baru saja mencoba menjual paket pemakaman kepada saya?"
 
-Hanya Pak Sobirin yang berdiri membeku. Ia menatap pemandangan itu—burung-burung agung bertengkar memperebutkan sosis di atas patung tahu—dan merasakan seluruh bangunan filosofisnya hancur berkeping-keping. Mereka bukan editor kosmik. Mereka bukan pemungut rongsokan yang agung. Mereka hanya sekumpulan unggas lapar yang ternyata punya selera mahal.
+"Bukan sekadar menjual, Pak," koreksi Parman dengan lembut. "Kami menawarkan ketenangan pikiran. Anggap saja ini investasi jangka panjang. Ada diskon 30% jika Bapak tanda tangan hari ini."
 
-"Martabat mereka... telah terkomodifikasi," bisiknya dengan getir, sementara di sekelilingnya, suara rana kamera berpadu dengan pekikan gembira para pemakan sosis. Kelas fotografi hari itu, ternyata, sukses besar.
+Kisah itu tidak berakhir dengan rumah yang hancur, melainkan dengan Pak Wuliman yang duduk di teras bata sambil bernegosiasi alot dengan dua burung pemakan bangkai mengenai syarat dan ketentuan polis asuransi kematiannya. Sementara itu, Eka, Dwi, dan Tri hanya bisa menonton dari dalam, menyadari bahwa masalah terbesar mereka bukanlah serigala yang batuk, melainkan pasar properti yang kini memiliki kompetitor dari industri yang sama sekali berbeda.
 
 ---
 
-**Illustration:** "A hyper-realistic, dramatic photograph of a giant, slightly lopsided tofu carving in the shape of a water buffalo, sitting in a dusty field. Several large vultures are ferociously tearing apart a string of gourmet artisan sausages that have been draped over the tofu buffalo's head like a crown. In the foreground, a photography student is ecstatically taking pictures, while in the background, a dishevelled instructor looks on with an expression of profound philosophical despair."
+**Illustration:** "A hilarious, awkward scene. In the foreground, a well-dressed vulture in a tiny suit and tie enthusiastically presents a glossy brochure to a sickly, wheezing wolf who is leaning against a sturdy brick house. The wolf looks confused and slightly offended. In the background, another vulture takes notes on a clipboard. Three pigs in construction hard hats peek out from behind the brick house, looking utterly bewildered by the business negotiation happening on their front lawn."

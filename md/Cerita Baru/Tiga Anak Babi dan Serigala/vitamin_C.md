@@ -1,71 +1,89 @@
-# Sebuah Ode Visual untuk Sariawan yang Tak Terjadi
+# Revolusi Oranye di Lembah Rerumputan
 
-Pak Tejo Quantum bukanlah instruktur fotografi biasa. Beliau lebih suka disebut sebagai "Pemandu Visi" atau "Arsitek Piksel Konseptual". Kelas fotografi dasarnya yang diadakan di "Sanggar Lensa Kemanusiaan"—sebuah aula serbaguna yang baunya merupakan perpaduan kompleks antara karbol, debu tua, dan ambisi yang kandas—selalu penuh. Bukan karena kurikulumnya yang jelas, melainkan karena deskripsi promosinya yang menjanjikan "pembukaan mata batin melalui medium cahaya". Para pesertanya adalah campuran aneh antara ibu-ibu yang ingin membuat foto kue untuk media sosial, anak muda yang baru membeli kamera cicilan, dan beberapa pensiunan yang sekadar mencari kegiatan.
+Di sebuah lembah yang permai, di mana efisiensi dan inovasi lebih dihargai daripada tradisi, hiduplah tiga ekor babi bersaudara yang bukan sekadar babi, melainkan usahawan rintisan di bidang properti. Mereka tidak puas dengan dongeng masa lalu dan bertekad mengubah narasi leluhur mereka. Namun, ambisi mereka akan diuji oleh seekor serigala yang tidak lapar akan daging, melainkan menderita masalah kesehatan yang sangat spesifik dan memalukan.
 
-## Instruksi yang Lebih Abstrak dari Lukisan Kubisme
+## Ambisi Arsitektural dan Obsesi Asam Askorbat
 
-"Selamat pagi, para pejuang apertur!" sapa Pak Tejo, jenggotnya yang dipilin rapi seolah ikut bergetar seirama dengan antusiasmenya. Hari ini, di atas meja di depannya, tidak ada model ataupun objek yang indah. Hanya ada sebuah papan tulis putih.
+Ketiga bersaudara itu bernama Piggi, Poggo, dan Piggoro. Masing-masing memiliki filosofi konstruksi yang berbeda secara radikal.
 
-"Hari ini," lanjutnya dengan nada dramatis, "kita akan memotret sesuatu yang esensial. Sesuatu yang menjaga gusi kita tetap kokoh dan semangat kita tetap menyala. Hari ini... kita akan memotret Vitamin C."
+Piggi, si sulung, adalah seorang purist. Ia percaya pada material organik dan biodegradable. Rumahnya, yang ia sebut "Struktur Jerami Holistik," seratus persen terbuat dari jerami gandum pilihan yang ia klaim memiliki "frekuensi vibrasi positif." Sayangnya, properti strukturalnya setara dengan setumpuk salad kering.
 
-Hening sejenak. Para peserta saling pandang. Budi, seorang pemuda yang berharap kelas ini bisa membantunya memotret kaos kaki untuk toko daringnya, dengan ragu mengangkat sebuah jeruk sunkist dari tasnya. Di sebelahnya, Mawar, yang kameranya masih berbau toko, mengeluarkan sebotol tablet vitamin C effervescent.
+Poggo, anak tengah, adalah seorang pragmatis. Ia mencemooh idealisme kakaknya. "Frekuensi positif tidak akan menahan angin musim," cibirnya, sambil membangun rumah dari ranting-ranting kayu. Ia tidak menggunakan sembarang ranting; ia menyebutnya "Rangka Kayu Jati Rekondisi dengan Sertifikasi Ketahanan Cuaca." Rumahnya memang lebih kokoh, tapi dari kejauhan tampak seperti sarang burung yang kelewat ambisius.
 
-Pak Tejo tersenyum penuh belas kasihan, seolah sedang memandangi anak-anak TK yang mencoba memahami fisika kuantum.
+Lalu ada Piggoro, si bungsu dan sang visioner. Ia menganggap kedua kakaknya ketinggalan zaman. Selama berbulan-bulan, Piggoro mengurung diri di laboratoriumnya, yang lebih mirip dapur industri. Ia terobsesi dengan satu hal: potensi struktural dari asam askorbat, atau yang lebih dikenal sebagai vitamin C. Setelah ratusan percobaan yang melibatkan dehidrasi, kompresi hidrolik, dan sedikit gumaman motivasi pada subjek penelitiannya, ia berhasil. Ia menciptakan material revolusioner: **Bata-J™ (Bata Jeruk Terkompresi)**.
 
-"Bukan, bukan, bukan," katanya sambil menggelengkan kepala pelan. "Kalian berpikir terlalu... terikat pada materi. Jeruk itu hanyalah wadah. Tablet itu hanyalah bentuk padat dari sebuah konsep. Yang saya ingin kalian potret bukanlah bendanya, melainkan esensinya. Getaran frekuensinya! Aura perjuangannya melawan radikal bebas! Tangkaplah jiwa dari asam askorbat itu sendiri!"
+Bata-J™ adalah balok berwarna oranye cerah, sekeras baja, dengan aroma sitrus yang samar. Menurut Piggoro, setiap bata mengandung vitamin C setara dengan 800 buah jeruk Sunkist. "Ini bukan sekadar rumah," Piggoro menjelaskan kepada kelinci tetangga yang kebingungan, "Ini adalah suplemen kesehatan yang bisa kau tinggali."
 
-Budi pelan-pelan memasukkan kembali jeruknya ke dalam tas. Mungkin lebih baik ia memotret kaos kakinya saja. Setidaknya kaos kaki tidak memiliki jiwa yang perlu ditangkap.
+## Seekor Serigala dengan Masalah Gusi
 
-## Kegagalan Kolektif dalam Spektrum Cahaya
+Jauh di dalam hutan, hiduplah Serigala Suroso. Suroso bukanlah serigala jahat stereotipikal. Ia seorang vegetarian paruh waktu karena alasan etis (dan karena mengejar kelinci terlalu melelahkan). Masalah utama Suroso bukanlah kelaparan, melainkan kondisi medis yang kronis dan agak memalukan: defisiensi vitamin C akut.
 
-Satu jam berikutnya adalah sebuah parade kebingungan yang indah. Mawar, dengan semangat seorang pemula, mencoba memotret tablet vitamin C yang ia larutkan dalam segelas air. Ia menggunakan mode makro, menangkap setiap gelembung udara yang naik ke permukaan dengan detail yang tajam.
+Gusinya sering berdarah saat ia mencoba tersenyum ramah pada tupai. Napasnya terengah-engah bukan karena nafsu predator, melainkan karena staminanya yang buruk. Ia merasa lesu, sendinya ngilu, dan semangat hidupnya setipis rumah jerami Piggi. Dokter hewannya, seekor burung hantu bijaksana yang mengenakan kacamata baca, telah memperingatkannya. "Suroso, kau butuh asupan sitrus, atau kau akan berakhir sebagai mitos yang lesu."
 
-"Terlalu literal!" komentar Pak Tejo saat melihat hasilnya di layar kamera. "Ini foto air bergelembung dengan rasa jeruk, Mawar. Bukan kesehatan. Di mana vitalitasnya? Saya tidak merasakan pertahanan imunitas dari foto ini."
+Suatu hari, Suroso mendengar desas-desus dari seekor tikus tanah informan tentang "sumber vitamin C ajaib" di lembah seberang. Sebuah harapan baru menyala di hatinya yang letih. Dengan sisa-sisa tenaganya, ia berjalan terseok-seok menuju lembah, bukan untuk meneror, melainkan untuk mencari penyembuhan.
 
-Budi, yang pragmatis, memutuskan untuk mencoba pendekatan klasik. Ia meletakkan jeruknya di atas kain putih, menyinarinya dengan lampu dari samping untuk menciptakan bayangan yang dramatis. Hasilnya adalah foto jeruk yang tajam, jernih, dan sangat komersial.
+## Dialog Terapeutik yang Gagal di Rumah Jerami
 
-"Ini foto untuk katalog supermarket, Budi!" decak Pak Tejo. "Ini foto tentang 'Beli 2 Gratis 1'. Di mana semangatnya? Di mana perjuangannya melawan skorbut yang mengintai para pelaut di abad ke-17? Tidak ada narasinya!"
+Suroso tiba di depan "Struktur Jerami Holistik" milik Piggi. Ia mengetuk pelan dengan cakarnya yang gemetar.
 
-Lain lagi dengan Sinta, seorang mahasiswi desain yang selalu ingin tampil beda. Ia mengupas sebuah jeruk, menata kulitnya dalam bentuk spiral yang artistik, lalu menyemprotkan sedikit air agar terlihat segar. Ia bermain dengan depth of field yang sempit, menciptakan gambar yang abstrak dan cantik.
+"Permisi... Tuan Babi?" panggil Suroso dengan suara serak. "Saya Suroso. Saya tidak bermaksud mengganggu, tapi saya punya masalah medis... saya butuh vitamin C."
 
-Pak Tejo mengangguk-angguk kecil. "Menarik... kamu sudah mulai mendekati gerbangnya, Sinta. Kamu sudah menyentuh kulitnya, tapi belum merasuk ke dalam jiwanya. Ini baru sebatas wacana tentang kesegaran, belum menjadi manifestasi dari perlindungan seluler."
+Piggi mengintip dari jendela jeraminya. Matanya membelalak. Seekor serigala! Insting turun-temurunnya langsung aktif.
 
-Para peserta mulai terlihat putus asa. Bagaimana cara memotret sesuatu yang tidak terlihat, yang hanya sebuah konsep nutrisi?
+"Pergi kau, monster pemakan daging!" pekik Piggi. "Kau tidak akan mendapatkan serat organikku!"
 
-## Demonstrasi Kuantum dan Seekor Kucing Ompong
+"Bukan serat, tapi vitamin!" balas Suroso, frustrasi. "Gusi saya... rasanya seperti spons basah!"
 
-Melihat keputusasaan di wajah murid-muridnya, Pak Tejo menghela napas panjang. "Baiklah. Mungkin kalian butuh pemicu visual. Lupakan kamera kalian sejenak. Buka mata batin kalian."
+Untuk menunjukkan betapa putus asanya dia, Suroso mengambil napas dalam-dalam untuk menjelaskan lebih lanjut. Namun, karena kondisi parunya yang lemah, napas itu keluar sebagai sebuah embusan yang tak terkendali. HUUUUFFFF!
 
-Ia berjalan ke sudut ruangan, ke arah Si Ompong, kucing sanggar yang legendaris karena kemalasannya yang luar biasa dan jumlah giginya yang mendekati nol. Si Ompong sedang tertidur pulas di atas sebuah kursi plastik, mulutnya sedikit terbuka, memperlihatkan gusi berwarna merah muda yang sehat.
+Rumah jerami itu bergetar, lalu ambruk menjadi tumpukan kompos yang rapi.
 
-Pak Tejo menunjuk kucing itu dengan jari telunjuknya, seolah sedang menunjuk sebuah konstelasi bintang baru.
+Suroso terbelalak ngeri. Piggi menjerit dan berlari ke arah rumah Poggo, sambil berteriak, "Tolong! Ada serigala anarkis dengan kekuatan paru-paru destruktif!"
 
-"Lihat!" serunya dengan suara bergetar. "Lihat dia! Si Ompong! Seekor makhluk yang hidup dari belas kasihan dan sisa makanan. Tapi perhatikan gusinya! Sehat! Tidak ada tanda-tanda sariawan! Kenapa? Karena ekosistem sanggar ini memberinya nutrisi yang cukup!"
+## Negosiasi yang Semakin Rumit
 
-Ia berlutut di sebelah kucing itu. "Ini! Inilah dia! Manifestasi visual dari kecukupan Vitamin C! Bukan jeruknya, bukan tabletnya, tapi hasil akhirnya! Ketiadaan penyakit! Gusi yang sehat dari seekor kucing tua! Itulah puisi asam askorbat! Potret itu! Tangkap esensi kesehatan primordial itu!"
+Suroso mengikuti, merasa sangat bersalah. Ia menemukan Piggi yang panik bersembunyi di dalam rumah ranting Poggo.
 
-Seluruh kelas membeku. Mereka diminta untuk memotret gusi sehat seekor kucing ompong sebagai representasi dari Vitamin C. Logika telah meninggalkan ruangan dan digantikan oleh sesuatu yang jauh lebih aneh dan agung.
+"Dengar, ini semua salah paham!" seru Suroso dari luar. "Saya hanya butuh sedikit bantuan kesehatan! Mungkin sejumput jeruk? Atau sepotong lemon?"
 
-## Pencerahan Rasa Jeruk
+Poggo, merasa lebih percaya diri dengan "Rangka Kayu Jati Rekondisi"-nya, membuka jendela kecil. "Kau pikir kami sebodoh itu? Kau ingin menghancurkan properti kami dan memakannya! Pergilah sebelum aku menelepon asosiasi pemilik rumah!"
 
-Mawar menatap kameranya, lalu ke arah Si Ompong, lalu kembali ke kameranya, otaknya mencoba memproses instruksi yang mustahil itu. Sinta sudah tiarap di lantai, mencoba mencari sudut terbaik untuk memotret rongga mulut Si Ompong tanpa membuatnya terbangun.
+Frustrasi Suroso mencapai puncaknya. Kepalanya pusing karena kekurangan nutrisi. Ia merasakan geli di hidungnya, pertanda bersin akan datang. Ia mencoba menahannya, tapi gagal.
 
-Di tengah kekacauan itu, Budi, yang sudah mencapai puncak kejengkelannya, mengangkat kameranya. Tapi ia tidak mengarahkannya pada Si Ompong. Ia mengarahkannya pada seluruh pemandangan di depannya: Pak Tejo yang berpose dramatis di sebelah kucing, Sinta yang merayap di lantai seperti seorang prajurit, dan Mawar yang memasang ekspresi kebingungan murni. Cekrek. Ia mengambil satu foto.
+"HAAA... HAAA... HAAATSCHIIII!"
 
-Ia berjalan ke arah Pak Tejo dan menunjukkan hasilnya.
+Bersin yang dahsyat itu, diperkuat oleh keputusasaan, menghasilkan gelombang kejut yang cukup untuk merontokkan sambungan-sambungan ranting Poggo. Rumah kayu itu roboh dengan bunyi berderak yang menyedihkan, seperti tumpukan sate raksasa yang digulingkan.
 
-Foto itu menangkap segalanya. Antusiasme absurd Pak Tejo, upaya Sinta yang berlebihan, dan kepolosan Mawar yang bingung, semuanya terbingkai dalam cahaya redup aula serbaguna.
+Kedua babi itu kini lari tunggang langgang menuju benteng terakhir: rumah Bata-J™ milik Piggoro.
 
-Pak Tejo menatap foto di layar kamera Budi. Ia terdiam untuk waktu yang sangat lama. Wajahnya yang biasanya penuh semangat kini terlihat khusyuk. Setetes air mata perlahan mengalir di pipinya, membelah jalan di antara jenggotnya yang terpelihara baik.
+## Puncak Revolusi Oranye
 
-"Anakku," bisiknya dengan suara tercekat. "Kamu... kamu berhasil."
+Suroso tiba di depan rumah Piggoro, terengah-engah dan hampir pingsan. Namun kemudian, ia mencium sesuatu. Aroma samar yang familier. Manis, segar, dan penuh harapan. Aroma sitrus.
 
-Budi mengerutkan kening. "Berhasil apa, Pak? Ini kan foto Bapak sama teman-teman."
+Ia memandang rumah itu. Dindingnya yang solid berwarna oranye cerah. Suroso tidak bodoh. Ia menghubungkan titik-titiknya. Rumah itu... adalah sumber vitamin C.
 
-"Tidak," sahut Pak Tejo, menatap Budi dengan tatapan seorang guru yang bangga. "Kamu tidak memotret Vitamin C. Kamu memotret kebutuhan akan Vitamin C. Kekacauan ini, kebingungan ini, pencarian yang sia-sia ini... inilah kondisi manusia sebelum tercerahkan oleh asam askorbat. Ini adalah potret kerentanan kita! Potret jiwa yang merindukan pencerahan nutrisi! Ini... sebuah mahakarya!"
+Di dalam, Piggoro sedang memantau "Sensor Integritas Struktural" di laptopnya saat kedua kakaknya menerobos masuk sambil berteriak-teriak tentang "serigala berkekuatan super."
 
-Budi hanya bisa melongo. Ia datang untuk belajar memotret kaos kaki, dan pulang dengan sebuah mahakarya filosofis tentang defisiensi vitamin. Mungkin, ia berpikir, dunia fotografi memang lebih aneh dari yang ia kira.
+Piggoro mendesah. "Tidak ada yang namanya kekuatan super. Yang ada hanyalah penerapan fisika yang tidak efisien terhadap material yang substandard."
+
+Saat itulah Suroso tidak lagi berusaha berbicara. Dipenuhi oleh insting hewani yang didorong oleh kebutuhan nutrisi, ia melakukan satu-satunya hal yang logis baginya. Ia mendekati dinding dan mulai... menjilatinya.
+
+Pintu terbuka. Piggoro keluar, tidak dengan ketakutan, melainkan dengan kekesalan seorang ilmuwan yang karyanya tidak dihargai.
+
+"Permisi," kata Piggoro dengan nada datar. "Tolong jangan menjilati properti saya. Anda bisa merusak lapisan pelindung anti-UV berbahan dasar lilin lebah."
+
+Suroso berhenti, dengan sisa-sisa tenaga ia menunjuk mulutnya dan mengerang. "Vita... min..."
+
+Akhirnya, Piggoro melihatnya. Gusi yang pucat, mata yang sayu, napas yang terengah-engah. Ia bukan monster. Ia adalah... pasar potensial.
+
+Sebuah bola lampu menyala di atas kepala Piggoro. "Tunggu sebentar," katanya. "Apakah Anda menderita skorbut?"
+
+Suroso mengangguk lemah.
+
+Piggoro tersenyum. Ini bukan krisis. Ini adalah peluang bisnis. "Begini saja," usul Piggoro. "Saya akan memberikan Anda beberapa bata kelas B yang sedikit cacat produksinya. Sebagai gantinya, Anda harus menandatangani surat pernyataan dan bersedia menjadi wajah untuk kampanye pemasaran saya: 'Bata-J™: Solusi Konstruksi Sekaligus Suplemen Harian Anda!'"
+
+Dan begitulah, dongeng itu berakhir bukan dengan serigala yang jatuh ke dalam kuali, melainkan dengan seekor serigala yang menandatangani kontrak endorsement, dua babi yang belajar tentang pentingnya inovasi material, dan seorang jenius wirausahawan babi yang siap meluncurkan produk properti-kesehatan pertama di dunia.
 
 ---
 
-**Illustration:** "A bizarre photography class. An eccentric instructor with wild hair and a neatly twisted beard, named Pak Tejo Quantum, is dramatically pointing at a lazy, old, toothless cat sleeping on a plastic chair. He proclaims it is the 'visual manifestation of Vitamin C'. A female student in the foreground looks at her high-end camera with total confusion, while another student is on the floor, trying to take a close-up photo of the cat's gums. The setting is a humble, slightly dusty community hall."
+**Illustration:** "A stylish, anthropomorphic pig in a white lab coat and glasses stands proudly with his arms crossed in front of his house, which is built from glowing orange bricks. A scrawny, pathetic-looking wolf is on his knees, desperately licking one of the bricks with a blissful expression on his face, as if it's the most delicious thing in the world. A small, professional sign on the lawn reads: 'Piggoro's Bata-J™: Hunian & Kesehatan'."

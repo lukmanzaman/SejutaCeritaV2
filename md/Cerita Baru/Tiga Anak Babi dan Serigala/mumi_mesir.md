@@ -1,73 +1,67 @@
-# Seni Mengabadikan yang Sudah Abadi
+# Kisah Tiga Debu dan Satu Ambisi Arkeologis
 
-Kelas Fotografi Dasar 101 di Pusat Kegiatan Belajar Masyarakat Kota Rengat-Rengat biasanya diisi dengan materi standar: memotret mangkok buah, bunga di taman, atau kucing tetangga yang sedang mengantuk. Namun, hari itu, instruktur eksentrik bernama Pak Tirtayasa Wibisono-Notonegoro memutuskan untuk menaikkan level materi. Ia percaya bahwa untuk memahami esensi cahaya dan bayangan, seorang fotografer harus berhadapan dengan subjek yang memiliki kedalaman sejarah, martabat yang tak lekang oleh waktu, dan yang paling penting, tidak akan banyak bergerak atau mengeluh soal honor.
+Di sebuah komplek perumahan bernama "Lembah Babi Sejahtera", hiduplah tiga ekor babi bersaudara yang baru saja lulus dari program inkubator wirausaha. Mereka memutuskan untuk mengaplikasikan ilmu mereka dalam bidang yang paling fundamental: properti. Namun, pendekatan mereka terhadap konstruksi sangat mencerminkan kepribadian masing-masing dan, terus terang, nilai mata kuliah "Manajemen Risiko" mereka.
 
-## Pembukaan yang Tidak Biasa
+## Properti, Pragmatisme, dan Penyewa Paling Diam di Dunia
 
-"Selamat pagi, para calon maestro lensa," sapa Pak Tirtayasa dengan semangat yang terlalu berlebihan untuk jam sembilan pagi. Beliau mengenakan rompi safari dengan jumlah saku yang secara matematis mustahil, dan sebuah kacamata yang bertengger di ujung hidungnya. "Hari ini, kita akan melupakan sejenak teori segitiga eksposur yang membosankan. Kita akan langsung praktik. Subjek kita hari ini adalah... model tamu istimewa."
+Piko, si sulung yang menganut filosofi "selesai cepat, santai lebih lama," membangun rumahnya dari jerami. Bukan sembarang jerami, menurut brosurnya, ini adalah "Jerami Organik Aerodinamis" yang pada dasarnya adalah jerami biasa yang harganya tiga kali lipat. Di sebelahnya, Poko, anak tengah yang terobsesi dengan estetika "rustic-industrial," membangun rumah dari ranting-ranting pohon. Ia menghabiskan seminggu penuh hanya untuk memastikan setiap ranting memiliki sudut kemiringan yang Instagrammable.
 
-Dengan gerak teatrikal, ia menarik kain beludru kumal yang menutupi sebuah objek tinggi dan kurus di tengah ruangan. Di baliknya, berdiri sebuah sarkofagus Mesir kuno, sedikit tergores di sana-sini, dengan lukisan mata Horus yang seolah menatap para siswa dengan tatapan menghakimi.
+Lalu ada Pako, si bungsu. Pako adalah anomali. Ia membaca buku. Ia bahkan membaca catatan kaki di dalam buku. Ia membangun rumahnya dari bata merah, lengkap dengan pondasi cakar ayam, asuransi properti, dan sistem keamanan berbasis detektor gerakan yang kadang salah mengira daun jatuh sebagai ancaman tingkat nasional. Rumahnya kokoh, membosankan, dan secara finansial paling masuk akal.
 
-Ruangan hening seketika. Junaedi, seorang pemuda yang sangat antusias dan membawa kamera dengan lensa yang lebih mahal dari motornya, ternganga. Di sebelahnya, Ririn, seorang karyawati yang mengambil kelas ini hanya untuk mengisi waktu luang, menyipitkan mata.
+Kecerdasan Pako tidak berhenti di situ. Menyadari ia punya satu kamar kosong dan cicilan KPR yang tidak akan lunas dengan sendirinya, Pako memasang iklan di rubrik "Disewakan" di koran lokal. Iklannya singkat: "Kamar disewakan. Tenang, tidak berisik, penyewa pendiam diutamakan."
 
-"Pak," Ririn memberanikan diri. "Itu... properti film, ya? Sewa di mana?"
+Seminggu kemudian, ia mendapatkan penyewa yang sempurna. Namanya Firaun Ankh-Keteplak III. Ia adalah seorang mumi dari Dinasti ke-19 Mesir Kuno. Ia sangat pendiam, tidak pernah mengeluh soal masakan, dan selalu membayar sewa tepat waktu dengan kepingan emas kuno yang, setelah Pako cek di pegadaian, nilainya ternyata jauh di atas harga sewa. Satu-satunya kekurangan Ankh-Keteplak III adalah kebiasaannya meninggalkan jejak debu di mana-mana dan sesekali batuk kering yang terdengar seperti amplas digesekkan ke papan. Bagi Pako, ini adalah kesepakatan terbaik sepanjang sejarah properti Lembah Babi Sejahtera.
 
-Pak Tirtayasa terkekeh, seolah pertanyaan itu adalah lelucon paling lucu yang pernah ia dengar. "Properti? Ririn, perkenalkan. Ini Menkheperre, bendahara agung dari Dinasti ke-18\. Beliau adalah warisan dari kakek buyut saya yang seorang kolektor barang-barang... unik. Anggap saja beliau adalah asisten dosen saya."
+## Serigala yang Bukan Sekadar Serigala
 
-Sarkofagus itu diam saja, yang mana merupakan reaksi yang cukup bisa dimaklumi untuk sebuah peti mati berusia 3.500 tahun.
+Masalah dimulai bukan dalam bentuk angin topan atau bencana alam, melainkan dalam bentuk sesosok serigala bernama Wolfgang. Wolfgang bukan serigala biasa yang tertarik pada gastronomi berbasis babi. Ia adalah seorang sejarawan seni independen, kurator paruh waktu, dan kolektor fanatik barang antik dengan etika kerja yang sangat fleksibel.
 
-Junaedi, dengan mata berbinar, mengangkat kameranya. "Wow! Luar biasa, Pak! Berapa megapixel yang ideal untuk menangkap aura purbakalanya? Apakah filter vintage akan mengurangi otentisitasnya?"
+Suatu sore, saat sedang melakukan pengamatan burung (ia mengklaim itu untuk riset tentang motif unggas pada keramik Dinasti Ming, tapi sebenarnya ia hanya suka melihat burung kutilang), teropongnya tanpa sengaja mengarah ke jendela rumah Pako. Di sana, di antara pot bunga dan tumpukan majalah parenting, ia melihatnya: Sarkofagus emas Ankh-Keteplak III yang legendaris, yang selama ini dianggap hilang ditelan zaman.
 
-"Pertanyaan bagus, Junaedi!" seru Pak Tirtayasa. "Tapi tahan dulu. Sebelum memotret, kita harus memahami subjeknya. Menkheperre ini orangnya sedikit pemalu dan tidak suka lampu kilat. Bisa merusak suasana hatinya yang sudah stabil selama tiga milenium terakhir."
+Wolfgang hampir tersedak kue scone-nya. Itu adalah mahakarya seni yang tak ternilai, sebuah artefak historis yang seharusnya berada di museum dengan kontrol kelembapan dan penjagaan 24 jam, bukan di kamar sewaan di sebelah rumah yang terbuat dari ranting! Bagi Wolfgang, ini bukan lagi soal akuisisi, ini adalah misi penyelamatan budaya.
 
-## Teori Komposisi dan Martabat Firaun
+## Dialog Antikultur dan Metode Akuisisi Paksa
 
-Pak Tirtayasa mulai mondar-mandir di depan Menkheperre, menjelaskan konsep fotografi dengan analogi yang semakin absurd.
+Wolfgang memutuskan untuk memulai operasinya dari titik terlemah. Ia mendatangi rumah jerami Piko dengan membawa map berisi proposal akuisisi setebal 50 halaman.
 
-"Lihat," katanya sambil menunjuk ukiran di sarkofagus. "Aturan sepertiga. Pastikan mata Menkheperre yang terlukis ini jatuh di salah satu titik persimpangan imajiner. Ini akan memberikan kesan bahwa beliau sedang melamunkan kebijakan gandum di tepi Sungai Nil, bukan sekadar... yah, berdiam diri di dalam kotak."
+"Selamat siang, Tuan Babi," sapa Wolfgang dengan nada yang ia latih untuk terdengar berwibawa. "Saya di sini untuk sebuah misi penyelamatan arkeologis yang sangat penting. Saya mendeteksi keberadaan artefak tak ternilai di sekitar sini."
 
-Ia kemudian membahas pencahayaan. "Gunakan cahaya alami dari jendela. Kita ingin low-key lighting untuk menonjolkan tekstur dan retakan-retakan bersejarah pada peti beliau. Anggap saja setiap retakan itu adalah kerutan bijaksana. Jangan pakai flash langsung! Itu tidak sopan. Seperti menyalakan lampu stadion di wajah seseorang yang sedang tidur nyenyak."
+Piko, yang sedang mencoba meniup gelembung sabun berbentuk trapesium, menatapnya kosong. "Oh, maaf, Pak. Kalau mau nawarin asuransi jiwa atau panci set, saya lagi nggak minat."
 
-Ririn mengangkat tangan lagi, wajahnya datar. "Pak, izin bertanya. Itu debunya perlu dilap dulu atau tidak? Soalnya kayaknya bisa memengaruhi white balance."
+"Bukan!" sergah Wolfgang, sedikit kehilangan ketenangannya. "Ini tentang Firaun Ankh-Keteplak III!"
 
-Pak Tirtayasa berhenti dan menatap Ririn dengan tatapan serius. "Ririn, itu bukan debu. Itu adalah partikel waktu. Itu adalah sisa-sisa atmosfer Thebes yang terbawa hingga ke Kota Rengat-Rengat. Membersihkannya sama dengan menghapus sejarah. Biarkan saja. Anggap itu... glitter alami."
+"Oh, si Bapak pendiam itu? Tetangga baru di rumah Pako. Kenapa? Mau pinjam gula?"
 
-Junaedi mengangguk-angguk dengan penuh pemahaman, mencatat di buku kecilnya: "Partikel waktu = glitter alami."
+Kesabaran Wolfgang habis. Ia menghela napas panjang karena frustrasi. Helaan napas seorang sejarawan seni yang melihat mahakarya diperlakukan sembrono ternyata memiliki kekuatan yang tak terduga. Rumah jerami organik aerodinamis milik Piko langsung terberai menjadi tumpukan jerami biasa yang berantakan. Piko hanya bisa menatap nanar. "Garansi konstruksinya ternyata nggak mencakup helaan napas kecewa, ya."
 
-Sesi pun dimulai. Para siswa mulai mencari sudut terbaik. Suara klik rana kamera yang lembut sesekali memecah keheningan, bercampur dengan aroma samar kapur barus dan rempah-rempah kering yang menguar dari sarkofagus.
+Piko lari ke rumah Poko. Wolfgang menyusul, kini lebih gusar. "Dengar kalian, para Filistin!" teriaknya dari luar rumah ranting. "Serahkan mumi itu! Ia milik dunia!"
 
-## Insiden Sudut Pandang Favorit
+Poko menjulurkan kepalanya dari jendela. "Maaf, Pak Serigala, bisa tidak berteriak? Getarannya merusak tatanan feng shui ranting saya. Lagipula, siapa yang peduli sama perban bekas? Estetikanya nol."
 
-Junaedi adalah yang paling bersemangat. Ia merangkak di lantai, berdiri di atas kursi, dan mencoba segala macam sudut yang mustahil. Namun, ia merasa ada yang kurang. Semua fotonya terasa datar.
+Penghinaan terhadap estetika ini adalah pemicu terakhir bagi Wolfgang. Ia tidak lagi menghela napas. Ia meniup. Bukan tiupan magis seperti di dongeng, tapi tiupan penuh amarah dari paru-paru yang terlatih oleh debat-debat akademis yang panjang dan sengit. Rumah ranting Poko ambruk menjadi tumpukan kayu bakar yang artistik.
 
-"Pak Tirtayasa," bisiknya, "Saya rasa profil kiri Beliau kurang fotogenik. Boleh saya geser sedikit supaya dapat profil kanan? Sepertinya pencahayaannya lebih dramatis dari sisi sana."
+## Pengepungan Bata dan Negosiasi Absurd
 
-Wajah Pak Tirtayasa langsung berubah pias. "Jangan, Junaedi! Jangan sekali-kali! Menkheperre punya sisi favorit, dan itu adalah sisi yang menghadap jendela. Beliau sudah berada di posisi itu sejak tahun 1973 saat kakek saya menempatkannya di sini. Mengubahnya bisa... mengganggu keseimbangannya."
+Piko dan Poko tunggang langgang menuju benteng terakhir: rumah bata Pako. Mereka mengunci pintu dan jendela rapat-rapat.
 
-Tetapi Junaedi, didorong oleh hasrat artistik yang meluap-luap, tidak mengindahkan nasihat itu. Ia berpikir, ah, hanya digeser sedikit saja tidak akan apa-apa.
+Wolfgang berdiri di luar, kini terengah-engah. Ia tahu meniup rumah bata adalah tindakan sia-sia. Jadi, ia beralih ke taktik yang lebih beradab. Ia mulai memberikan ceramah panjang lebar melalui lubang surat tentang pentingnya pelestarian warisan budaya.
 
-Dengan segenap kekuatan, ia mendorong ujung sarkofagus yang berat itu. Awalnya tidak terjadi apa-apa. Lalu, dengan suara berderit pelan yang terdengar seperti erangan dari zaman baheula, sarkofagus itu bergeser sekitar dua sentimeter.
+"ANDA TIDAK MENGERTI! KADAR PH UDARA DI SINI BISA MERUSAK LANEN PEMBUNGKUSNYA!" teriaknya.
 
-Dan kemudian, terjadilah bencana kecil.
+Dari dalam, Pako balas berteriak dengan tenang, "SUDAH SAYA PASANG HUMIDIFIER DI KAMARNYA! TAGIHAN LISTRIKNYA MASUK BIAYA SEWA!"
 
-Sebuah gumpalan debu kuno yang sangat pekat menyembur keluar dari celah sarkofagus, seperti jin yang baru bebas dari botolnya. Ruangan itu langsung dipenuhi kabut cokelat yang membuat semua orang terbatuk-batuk. Di tengah kepanikan itu, sepotong kecil perban linen yang sudah rapuh, mungkin seukuran perangko, terlepas dari salah satu celah dan melayang pelan sebelum mendarat dengan lembut di lantai keramik.
+Wolfgang mencoba taktik lain. Ia mencoba menyogok mereka dengan satu set lengkap ensiklopedia Britanika. Piko sempat tergoda, tapi Pako menolaknya. "Maaf, kami sudah langganan Wikipedia Premium."
 
-## Pelajaran Terpenting dalam Fotografi
+Di tengah kekacauan itu, pintu kamar Firaun Ankh-Keteplak III berderit terbuka. Sang mumi berjalan pelan ke ruang tamu, menyeret kakinya yang terbalut perban. Ia menenteng sebuah papan tulis kecil. Dengan gerakan lambat, ia menulis sesuatu dengan kapur:
 
-Ketika debu mulai mereda, pemandangannya cukup tragis. Junaedi berdiri mematung, kameranya tergantung lemas di lehernya. Ririn sedang mengipasi wajahnya dengan buku catatan.
+"BISA LEBIH TENANG? SAYA SEDANG MENCOBA NONTON ULANGAN SERIAL IKATAN KASIH."
 
-Pak Tirtayasa tidak marah. Ia hanya tampak sangat, sangat kecewa. Dengan langkah pelan dan penuh hormat, ia mendekati potongan perban kecil di lantai. Ia memungutnya dengan hati-hati seolah itu adalah permata paling berharga di dunia.
+Semua terdiam. Wolfgang, Piko, Poko, dan Pako menatap papan tulis itu. Seluruh premis agung Wolfgang tentang penyelamatan artefak suci runtuh dalam sekejap. Objek pemujaannya, misteri dari masa lalu, ternyata hanyalah seorang pensiunan yang ingin menikmati sinetron dengan damai.
 
-"Junaedi," katanya dengan suara lirih. "Pelajaran terpenting dalam fotografi bukanlah tentang ISO atau aperture. Pelajaran terpenting adalah empati. Menghormati subjekmu."
+Wolfgang menatap rumah bata itu untuk terakhir kalinya, lalu menatap langit. Ia berbalik, berjalan gontai, dan pulang ke rumah untuk menulis esai pedas berjudul: "Kiamat Intelektual: Ketika Pensiunan Firaun Lebih Memilih Sinetron daripada Pelestarian Diri."
 
-Ia berjalan ke arah sarkofagus dan dengan lembut mencoba menyelipkan kembali potongan perban itu ke celahnya, sambil bergumam pelan, "Maafkan dia, Menkheperre. Dia masih muda. Belum paham arti martabat."
-
-Junaedi menunduk, merasa bersalah bukan karena hampir merusak artefak tak ternilai, tapi karena telah mengecewakan asisten dosen yang pendiam itu.
-
-Ririn, setelah berhasil membersihkan tenggorokannya, bertanya dengan nada praktis, "Jadi, Pak... untuk kelas minggu depan, apakah kita akan memotret mangkok buah lagi? Rasanya lebih aman. Dan apakah kita dapat kompensasi untuk risiko kesehatan akibat menghirup debu mumi?"
-
-Pak Tirtayasa hanya tersenyum samar, menepuk-nepuk sarkofagusnya dengan penuh kasih sayang. Pelajaran hari itu memang telah selesai, meninggalkan para siswanya dengan sebuah pemahaman baru: terkadang, foto terbaik adalah foto yang tidak pernah diambil.
+Pako menutup tirai. "Nah, kan," katanya pada saudara-saudaranya. "Sudah kubilang, penyewa yang baik itu sulit dicari."
 
 ---
 
-**Illustration:** "An eccentric photography teacher in a safari vest tenderly trying to tuck a tiny piece of ancient linen bandage back into a crack in a tall Egyptian sarcophagus. In the foreground, a young student with a ridiculously large camera looks on with guilt. In the background, another female student is nonchalantly dusting off her shoulders, looking unimpressed. The scene is set in a mundane classroom with plastic chairs and a whiteboard."
+**Illustration:** "A funny cartoon scene. A wolf in a tweed jacket and spectacles stands frustrated outside a sturdy brick house, holding a megaphone. Inside, three pigs peer out the window; one pig calmly holds up a rental contract. Through another window, a silhouette of an Egyptian mummy can be seen sitting comfortably in an armchair, watching TV."

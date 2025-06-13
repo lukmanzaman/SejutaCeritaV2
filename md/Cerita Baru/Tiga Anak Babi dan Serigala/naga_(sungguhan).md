@@ -1,75 +1,72 @@
-# Tentang Skala Prioritas dan Sisik yang Berkilau
+# Kisah Pelik Sengketa Lahan di Lembah Antah Berantah
 
-Kelas fotografi dasar yang diajar oleh Pak Baskoro Wening terkenal bukan karena kurikulumnya yang revolusioner, tetapi karena sesi praktik lapangannya yang, secara halus, tak terlupakan. Bagi para murid angkatan ini, pelajaran tentang komposisi dan pencahayaan akan diuji pada subjek yang tidak hanya menantang secara teknis, tetapi juga secara fundamental mempertanyakan keputusan hidup mereka untuk mendaftar di kelas ini sejak awal. Ini adalah kisah tentang bagaimana menyeimbangkan aperture, nyali, dan akal sehat di hadapan seekor naga.
+Di sebuah lembah terpencil yang seharusnya menjadi surga bagi para pengembang properti pemula, tiga saudara babi menemukan bahwa membaca brosur secara teliti lebih penting daripada keahlian arsitektur. Ketika regulator lokal ternyata memiliki standar yang jauh lebih panas dari perkiraan, kekacauan pun terjadi, melibatkan serigala yang terlalu patuh pada prosedur dan pemilik lahan yang hanya ingin tidur siang dengan tenang.
 
-## Formulir Persetujuan Risiko dan Lensa Wajib
+## Izin Mendirikan Bangunan yang Dipertanyakan
 
-"Tolong tanda tangan di tiga tempat," kata Pak Baskoro Wening dengan nada datar yang biasanya ia gunakan saat menjelaskan perbedaan antara lensa prime dan lensa zoom. "Satu di sini, menyatakan Anda paham risiko tersambar petir mendadak meskipun cuaca cerah. Satu di sini, untuk risiko disorientasi spasial akibat anomali magnetik lokal. Dan yang paling penting, di bagian bawah, persetujuan bahwa pihak penyelenggara tidak bertanggung jawab atas kehilangan anggota tubuh, jiwa, atau filter lensa yang retak."
+Di Lembah Dengkur Tenang—sebuah nama yang ironisnya akan segera kehilangan relevansinya—tiga saudara babi memutuskan untuk memulai hidup mandiri. Mereka adalah Pumba, Gumba, dan Bumba. Mereka baru saja membeli tiga petak tanah berdampingan dari sebuah iklan daring yang menjanjikan "pemandangan spektakuler dan bebas gangguan," sebuah klaim yang secara teknis tidak bohong, hanya kurang lengkap.
 
-Dodo, seorang pemuda yang bergabung dengan kelas ini karena mengira akan memotret model-model busana atau mungkin pemandangan matahari terbenam di pantai, menelan ludah. Keringat dingin membasahi keningnya. Di hadapannya, selembar kertas tebal penuh dengan istilah hukum yang rumit dan klausul-klausul yang mengerikan. Ini lebih mirip pendaftaran untuk misi ke planet lain daripada praktik lapangan mata kuliah Fotografi Dasar 101.
+Pumba, si bungsu yang merupakan seorang visioner dengan anggaran terbatas, memutuskan membangun rumah dari jerami. Tapi bukan sembarang jerami. Ini adalah "Jerami Organik Aerodinamis Lintas-Angkasa," yang menurut penjualnya di TokoPadi, memiliki kekuatan tensil setara sutra laba-laba dan bobot lebih ringan dari angan-angan. Rumahnya selesai dalam sehari, tampak seperti tumpukan spageti emas yang sangat artistik dan sangat mudah terbakar.
 
-"Pak," Dodo memberanikan diri bertanya, suaranya sedikit bergetar. "Memangnya kita mau motret apa, Pak? Gunung berapi aktif dari jarak dekat?"
+Gumba, si anak tengah yang lebih pragmatis namun sama malasnya, memilih kayu. Ia membeli "Ranting Kayu Jati Sonokeling Kosmik," yang konon berasal dari pohon yang tumbuh di kawah meteor. Ranting-ranting itu memang kokoh, tetapi juga memancarkan cahaya redup di malam hari dan sesekali mengeluarkan suara dengungan rendah, yang dianggap Gumba sebagai fitur keamanan gratis. Rumah kayunya berdiri tegak, mirip tumpukan tusuk sate raksasa yang sedang bermeditasi.
 
-Pak Baskoro membenarkan letak kacamata bacanya. "Sesuatu yang lebih... organik, Do. Dan pastikan semua membawa filter polarisasi. Wajib. Saya tidak mau lihat ada refleksi berlebihan pada hasil foto kalian. Highlight yang blown out adalah dosa fotografi yang tak terampuni, lebih buruk daripada kehilangan jari, kalau menurut saya."
+Bumba, si sulung yang paranoid dan telah membaca terlalu banyak forum konspirasi, tidak mau ambil risiko. Ia menginvestasikan seluruh tabungannya untuk "Bata Interdimensional Berlapis Keramik Anti-Panas." Setiap bata diklaim mampu menahan suhu inti matahari selama lima detik—lebih dari cukup, menurutnya. Rumahnya adalah sebuah bunker kubus berwarna abu-abu kusam yang tidak memiliki jendela, karena jendela adalah "kelemahan struktural yang mengundang tatapan tak diundang." Pumba dan Gumba sering mengejeknya, menyebut rumah itu sebagai "monumen kecemasan."
 
-Argumen itu, dengan logikanya yang aneh, entah kenapa cukup untuk membuat semua murid diam dan menandatangani formulir tersebut. Mereka berbaris rapi di belakang Pak Baskoro, berjalan melewati gerbang raksasa bertuliskan "Cagar Alam Naga Swasta Lembah Dengkur - Dilarang Membuat Gerakan Tiba-Tiba & Membawa Makanan Berbau Menyengat".
+"Kalian tidak mengerti," kata Bumba sambil mengelap batanya dengan kain mikrofiber. "Brosur tanah ini menyebutkan 'peraturan zonasi yang unik'. Itu kode untuk 'waspadalah terhadap bahaya tak terduga'."  
+"Bahaya apa? Kelinci yang terlalu berisik?" cibir Pumba dari rumah jeraminya.
 
-## Subjek Praktik Bernama Klakson
+## Inspektur Lapangan dengan Masalah Pernapasan
 
-Mereka tiba di sebuah lembah luas yang sunyi. Di tengahnya, meringkuk sesosok makhluk yang membuat Dodo mempertanyakan semua film dokumenter alam yang pernah ia tonton. Makhluk itu sebesar dua bus pariwisata yang ditumpuk, ditutupi sisik hijau zamrud yang berkilauan lembut di bawah sinar matahari pagi. Asap tipis mengepul dari kedua lubang hidungnya setiap kali ia menghela napas panjang, menghasilkan suara dengkuran dalam yang sepertinya menjadi asal-usul nama lembah ini.
+Masalah datang bukan dalam bentuk kelinci, melainkan seekor serigala bernama Wulfredo. Wulfredo bukanlah serigala biasa yang lapar akan daging babi. Ia adalah Inspektur Senior Divisi Kepatuhan dan Estetika Properti untuk seluruh Lembah Dengkur Tenang. Ia mendekati properti Pumba dengan langkah terukur, membawa papan klip dan mengenakan rompi keselamatan berwarna oranye terang.
 
-"Anak-anak, perkenalkan subjek kita hari ini," ujar Pak Baskoro dengan antusiasme seorang pemandu museum yang sedang memamerkan diorama. "Namanya Klakson. Usianya sekitar 300 tahun, masih tergolong remaja labil. Jadi, mohon pengertiannya jika dia sedikit moody."
+"Permisi," kata Wulfredo dengan suara serak yang terdengar seperti amplas menggesek kayu. "Saya Wulfredo dari Kantor Pengelolaan Lahan. Saya di sini untuk melakukan audit bangunan tak berizin."
 
-Para murid membeku. Kamera Kenon dan Nikun mereka terasa seperti mainan di hadapan pemandangan itu. Klakson, sang naga, membuka satu matanya yang sebesar piring makan, menatap rombongan manusia kecil itu dengan ekspresi bosan yang transenden.
+Pumba keluar dengan senyum percaya diri. "Silakan, Pak. Rumah saya ramah lingkungan dan futuristik."
 
-"Baik, kita mulai," lanjut Pak Baskoro, sama sekali tidak terpengaruh. "Perhatikan! Sisik naga memiliki properti pemantul cahaya yang unik. Mirip seperti memotret mobil metalik, tapi mobil ini bisa menyemburkan api jika tidak suka dengan sudut pengambilan gambarmu. Di sinilah filter polarisasi kalian berperan! Putar filternya sampai kilau pada sisik punggungnya berkurang, tapi jangan sampai terlihat kusam. Kita mau kesan megah, bukan kesan habis dicuci pakai sabun colek."
+Wulfredo mengetuk-ngetuk dinding jerami dengan pulpennya. "Hmm. Menurut Peraturan 17-B ayat 3, semua struktur harus memiliki ketahanan terhadap 'emisi sonik frekuensi tinggi'. Jerami ini, meskipun aerodinamis, jelas tidak memenuhi syarat. Saya harus melakukan tes pembongkaran standar."
 
-Seorang murid di barisan belakang pingsan diam-diam. Tidak ada yang memperhatikannya karena semua terlalu sibuk mencoba memasang filter polarisasi dengan tangan gemetaran.
+Sebelum Pumba bisa bertanya apa itu "tes pembongkaran standar," Wulfredo menarik napas dalam-dalam, lalu mengembuskannya. Ini bukan embusan biasa. Itu adalah embusan yang terkalibrasi, sebuah hembusan sonik terkonsentrasi yang ia pelajari di seminar "Teknik Demolisi Non-Eksplosif". Rumah jerami Pumba langsung berhamburan menjadi debu emas yang beterbangan anggun di udara.
 
-## Golden Hour versus Semburan Api
+Pumba ternganga. Wulfredo hanya mencatat di papan klipnya. "Gagal. Pelanggaran kode 404: Struktur Tidak Ditemukan."
 
-Pelajaran pun dimulai dengan sungguh-sungguh. Pak Baskoro berjalan mondar-mandir di belakang murid-muridnya, mengoreksi postur mereka seolah-olah mereka sedang berada di studio yang aman dan nyaman.
+Ia kemudian pindah ke rumah Gumba. Prosesnya sama. "Ranting kosmik ini melanggar peraturan tentang polusi cahaya dan suara," jelas Wulfredo sebelum melakukan prosedur serupa. Rumah kayu itu runtuh berkeping-keping. "Gagal. Pelanggaran kode 502: Integritas Buruk."
 
-"Dodo, ISO-mu terlalu tinggi! Memangnya kamu mau cetak foto ini di baliho? Turunkan ke 100! Biarkan rana yang bekerja lebih lambat!" seru Pak Baskoro.
+Pumba dan Gumba berlari ketakutan ke rumah Bumba, menggedor-gedor pintu bajanya. "Bumba! Buka! Ada serigala gila dari dinas tata kota!"
 
-"Tapi Pak," bisik Dodo, "kalau rana-nya lambat, nanti kalau naganya bergerak sedikit saja fotonya jadi blur."
+Wulfredo tiba dengan tenang di depan benteng bata Bumba. Ia menghela napas. "Yang ini terlihat merepotkan." Ia mencoba teknik hembusan standarnya. Tidak ada yang terjadi. Ia mencoba "Hembusan Badai Tropis" level 2\. Batanya bahkan tidak bergetar. Ia mencoba "Raungan Supernova Miniatur" yang dilarang di tujuh lembah lain. Paling-paling, hanya cat di pintu Bumba yang sedikit tergores.
 
-"Itulah seninya, Do! Kamu harus bisa mengantisipasi momen saat Klakson diam merenung. Biasanya terjadi setelah dia selesai menguap. Ada jeda sekitar 1,7 detik. Manfaatkan itu," jelas Pak Baskoro seolah itu adalah pengetahuan umum.
+Wulfredo menyandarkan tubuhnya ke dinding bata, kehabisan napas dan frustrasi. "Sialan," gumamnya. "Struktur ini terlalu patuh pada peraturan. Saya harus... saya harus mengajukan eskalasi."
 
-Tiba-tiba, Klakson meregangkan lehernya yang panjang dan mengeluarkan semburan api kecil ke udara, mungkin karena gatal atau sekadar iseng. Semburan itu menciptakan bola cahaya oranye cemerlang yang menerangi seluruh lembah. Para murid spontan merunduk, kecuali Pak Baskoro.
+## Rapat Tinjauan Manajemen Darurat
 
-"Nah, lihat! Contoh backlight yang dramatis! Cepat, ukur white balance kalian! Setel ke mode 'Shade' atau 'Cloudy' untuk mendapatkan warna api yang lebih hangat! Jangan panik! Momen seperti ini tidak datang dua kali!" teriaknya, lebih bersemangat daripada sebelumnya. "Siapa yang dapat foto tadi? Angkat tangan! Kalian harus lebih cepat dari api!"
+Mengajukan eskalasi di Lembah Dengkur Tenang bukanlah proses yang sederhana. Wulfredo harus mengisi Formulir 7B-Nafas-Gagal, yang harus diserahkan secara pribadi kepada atasannya. Dan atasannya adalah alasan utama mengapa lembah itu dinamai Lembah Dengkur Tenang.
 
-Dodo, yang masih tiarap di tanah sambil memeluk kameranya, berpikir bahwa bertahan hidup seharusnya menjadi prioritas utama. Namun, tatapan tajam Pak Baskoro membuatnya perlahan bangkit dan kembali mengarahkan lensanya ke arah naga.
+Wulfredo berjalan ke gua besar di ujung lembah, tempat atasannya sedang tidur siang. Di dalam gua, tumpukan emas dan permata berkilauan, bukan sebagai harta, melainkan sebagai alas tidur yang nyaman. Di atasnya, meringkuk sesosok makhluk raksasa bersisik merah keemasan: Naga Ignis Komodoensis Rex, Pemilik Sah, Penguasa Tunggal, dan Manajer Umum Lembah Dengkur Tenang.
 
-## Kegunaan Tak Terduga dari Filter Polarisasi
+Dengkuran sang naga menyebabkan kerikil kecil bergetar. Wulfredo berdeham dengan gugup. "Permisi... Tuan Ignis?"
 
-Klakson tampaknya mulai terganggu dengan kilatan blitz sporadis dari beberapa murid yang lupa mematikan lampu kilat internal mereka. Ia mendengus kesal, kepulan asap dari hidungnya kini lebih pekat dan berbau belerang.
+Satu mata emas raksasa terbuka, pupilnya vertikal dan penuh dengan kekesalan karena tidurnya terganggu. "Wulfredo. Ini lebih baik penting. Apakah ini tentang angsa-angsa yang lagi-lagi membangun dermaga ilegal di danau saya?"
 
-"Perhatian, sepertinya subjek kita akan bersin," kata Pak Baskoro dengan nada seorang pengamat cuaca yang memprediksi gerimis. "Saat naga bersin, ia akan mengeluarkan percikan api kecil. Ini kesempatan emas untuk mendapatkan efek bokeh yang... yah, berapi-api. Siapkan kamera kalian."
+"Bukan, Tuan. Lebih buruk. Ada penghuni liar. Tiga babi. Dua rumah sudah saya tertibkan sesuai prosedur, tapi yang ketiga... bahannya terlalu bagus. Bata interdimensional. Saya tidak bisa merobohkannya dengan hembusan standar."
 
-Benar saja, Klakson menarik kepalanya ke belakang, dan Dodo tahu sesuatu yang besar akan terjadi. Dalam sepersekian detik kepanikan, otaknya hanya bisa mengingat satu hal: instruksi terakhir Pak Baskoro tentang filter polarisasi. Saat Klakson memajukan kepalanya untuk bersin, Dodo tidak menekan tombol rana. Alih-alih, ia mencopot filter polarisasi dari lensanya dan mengangkatnya dengan tangan gemetar, tepat di antara wajahnya dan sang naga.
+Sang naga menghela napas, dan hembusan itu sendiri cukup untuk membuat Wulfredo terlempar beberapa meter ke belakang. Asap belerang tipis keluar dari lubang hidungnya. "Bata interdimensional? Di lembah saya? Mereka pikir ini apa, perumahan subsidi kosmik? Kenapa mereka membangun di sini?"
 
-HATCHIII!
+"Mereka bilang mereka membeli tanahnya dari iklan daring, Tuan," jawab Wulfredo sambil merapikan rompinya.
 
-Sebuah percikan api seukuran bola tenis melesat lurus ke arah Dodo. Ajaibnya, percikan itu mengenai filter polarisasi di tangan Dodo. Alih-alih meledak, energinya justru terbiaskan oleh lapisan-lapisan optik filter itu, pecah menjadi spektrum warna pelangi yang indah sebelum lenyap tak berbekas. Dodo, dalam keterkejutannya, tanpa sengaja menekan tombol rana kameranya yang masih menggantung di lehernya.
+"Iklan daring," desis Ignis. "Sudah kubilang, jangan pernah percaya apa pun yang tidak terukir di loh batu. Baiklah. Ayo kita selesaikan ini. Saya butuh tidur."
 
-Seluruh lembah hening sejenak. Klakson mengedipkan matanya, terlihat sedikit lega setelah bersin. Pak Baskoro berjalan santai menghampiri Dodo yang masih mematung.
+Sang naga merentangkan sayapnya dan terbang keluar gua, mendarat dengan dentuman lembut di depan rumah bata Bumba. Di dalam, ketiga babi itu gemetaran, mengintip dari lubang intip pintu.
 
-"Sudah saya bilang, kan," kata Pak Baskoro sambil menepuk bahu Dodo. "Filter polarisasi itu penting. Sekarang, coba kita lihat hasilnya."
+Ignis tidak repot-repot menyemburkan api atau mengaum. Itu terlalu dramatis dan boros energi. Ia hanya menatap rumah itu, lalu menatap tanah di bawahnya. Dengan konsentrasi penuh, ia memanaskan tanah di sekeliling fondasi rumah dengan napasnya yang terkontrol, mengubah batu dan tanah menjadi magma cair yang menggelegak.
 
-## Evaluasi dan Sebuah Foto Legendaris
+Perlahan tapi pasti, bunker bata Bumba yang kokoh itu mulai tenggelam ke dalam tanah yang meleleh, seperti sesendok es krim di atas kue cokelat panas.
 
-Di layar kecil kamera Dodo, terpampang sebuah gambar yang mustahil. Foto itu menangkap ekspresi Klakson yang tampak sedikit konyol sesaat setelah bersin, dengan latar belakang percikan api yang telah menjadi pelangi kabur. Komposisinya miring, fokusnya sedikit meleset, tapi ada sesuatu yang luar biasa di sana.
+"Lihat, Wulfredo," kata sang naga dengan nada datar seorang manajer yang lelah. "Terkadang, masalahnya bukan pada bangunannya, tapi pada fondasinya. Ini bukan pembongkaran. Ini... relokasi vertikal. Catat itu."
 
-Pak Baskoro menatap gambar itu selama hampir satu menit penuh. Dodo menahan napas, siap menerima omelan tentang komposisi yang berantakan.
+Ketiga babi itu akhirnya berhasil keluar lewat palka darurat di atap, tepat sebelum seluruh rumah itu lenyap ditelan bumi. Mereka menatap naga raksasa yang sedang menguap, dan serigala yang dengan rajin menulis di papan klipnya.
 
-"Dodo," kata Pak Baskoro akhirnya, suaranya terdengar serius. "Lihat. Berkat kamu memegang filter itu, tidak ada glare sedikit pun di sisik hidungnya. Highlight\-nya terkontrol dengan sempurna. Ini... ini adalah contoh manajemen pencahayaan pada subjek bersisik yang paling baik yang pernah saya lihat."
-
-Ia menatap Dodo dengan sorot mata penuh penghargaan yang belum pernah Dodo lihat sebelumnya. "Kamu dapat nilai A. Foto ini akan saya pajang di brosur tahun depan."
-
-Dodo hanya bisa mengangguk pelan. Ia selamat dari maut dan, yang lebih penting, berhasil memuaskan standar fotografi Pak Baskoro Wening yang absurd. Ia belajar satu hal hari itu: dalam fotografi, dan mungkin juga dalam hidup, terkadang alat yang tepat yang digunakan dengan cara yang salah pada saat yang tepat bisa menghasilkan sesuatu yang legendaris.
+Bumba menoleh ke saudara-saudaranya. "Sudah kubilang, kan? 'Peraturan zonasi yang unik'."
 
 ---
 
-**Illustration:** "A terrified young man in a safari vest, crouching low, holding up a circular polarizing lens filter with one hand as a shield. A small, bright spark of fire from a gigantic green dragon's sneeze is hitting the filter and scattering into a beautiful, harmless rainbow. The dragon in the background has a comical post-sneeze expression. The man's other hand is accidentally pressing the shutter on his Kenon camera, which hangs from his neck."
+**Illustration:** "A massive, majestic, yet very sleepy-looking dragon with golden scales is having a very formal and annoyed conversation with a small wolf who is wearing a tiny orange safety vest and holding a clipboard. In the background, three anthropomorphic pigs watch in terror from the roof hatch of a ridiculously over-engineered brick bunker that is slowly sinking into molten ground."
