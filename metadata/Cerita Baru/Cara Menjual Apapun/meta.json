@@ -1,992 +1,1412 @@
 {
-  "name": "tematikX016",
-  "path": "Cerita Baru/tematikX016",
+  "name": "Cara Menjual Apapun",
+  "path": "Cerita Baru/Cara Menjual Apapun",
   "files": [
     {
       "name": "Ban_Bekas.md",
       "title": "Filosofi Lingkaran Karet dan Keuntungan Tak Terduga",
-      "path": "Cerita Baru/tematikX016/Ban_Bekas.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Ban_Bekas.md",
       "lastModifiedDate": "2025-06-12T00:39:03+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Bawang_Putih.md",
       "title": "Seni Defensif Melawan Monolog Tak Diundang",
-      "path": "Cerita Baru/tematikX016/Bawang_Putih.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Bawang_Putih.md",
       "lastModifiedDate": "2025-06-12T13:58:18+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "Beras.md",
+      "title": "Sebuah Studi Kasus Mengenai Biji-bijian yang Melawan Takdir",
+      "path": "Cerita Baru/Cara Menjual Apapun/Beras.md",
+      "lastModifiedDate": "2025-06-13T20:15:41.328110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "Cendol.md",
       "title": "Manifesto Cairan Hijau dan Ruang Hampa",
-      "path": "Cerita Baru/tematikX016/Cendol.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Cendol.md",
       "lastModifiedDate": "2025-06-12T15:30:23.828155+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Prinsip Kekosongan Esensial dalam Sebuah Bungkus Aluminium Foil",
+      "path": "Cerita Baru/Cara Menjual Apapun/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-13T14:19:38.307770+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Ikan_tuna.md",
       "title": "Seni Menjual Keheningan di Pasar Ikan",
-      "path": "Cerita Baru/tematikX016/Ikan_tuna.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Ikan_tuna.md",
       "lastModifiedDate": "2025-06-12T13:43:42+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Ode untuk Angka dan Sambal Terasi",
+      "path": "Cerita Baru/Cara Menjual Apapun/Kalkulator.md",
+      "lastModifiedDate": "2025-06-13T14:36:27.667236+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "Kereta_Api.md",
       "title": "Cara Menjual Sesuatu yang Sama Sekali Tidak Berguna",
-      "path": "Cerita Baru/tematikX016/Kereta_Api.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Kereta_Api.md",
       "lastModifiedDate": "2025-06-12T22:13:21.063185+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Argumen Melawan Termodinamika",
+      "path": "Cerita Baru/Cara Menjual Apapun/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-13T14:53:11.967330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "Korek_Api.md",
       "title": "Teori Konspirasi Secercah Harapan",
-      "path": "Cerita Baru/tematikX016/Korek_Api.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Korek_Api.md",
       "lastModifiedDate": "2025-06-12T22:30:26.691160+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "Lem_Super.md",
+      "title": "Sebuah Ode untuk Daya Rekat Tertinggi",
+      "path": "Cerita Baru/Cara Menjual Apapun/Lem_Super.md",
+      "lastModifiedDate": "2025-06-13T14:48:51.262392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "Menu_sarapan.md",
       "title": "Seni Menaklukkan Pagi yang Keras Kepala",
-      "path": "Cerita Baru/tematikX016/Menu_sarapan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Menu_sarapan.md",
       "lastModifiedDate": "2025-06-12T22:22:04.137892+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Nyamuk.md",
       "title": "Seni Menjual Dengungan di Telinga Anda",
-      "path": "Cerita Baru/tematikX016/Nyamuk.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Nyamuk.md",
       "lastModifiedDate": "2025-06-12T21:49:39.938315+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Pelelangan.md",
       "title": "Sebuah Lubang di Dinding dan Kesempatan Emas yang Mengikutinya",
-      "path": "Cerita Baru/tematikX016/Pelelangan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Pelelangan.md",
       "lastModifiedDate": "2025-06-12T13:45:22+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Permen_Karet.md",
       "title": "Seni Menjual Udara kepada Orang yang Tidak Membutuhkan Paru-paru",
-      "path": "Cerita Baru/tematikX016/Permen_Karet.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Permen_Karet.md",
       "lastModifiedDate": "2025-06-12T16:20:56.008097+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Manifesto Mengenai Karet dan Kebebasan",
+      "path": "Cerita Baru/Cara Menjual Apapun/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-13T14:16:41.223890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "Sikat_Gigi.md",
       "title": "Sebuah Ode untuk Kalsium Karbonat dan Bulu Nilon",
-      "path": "Cerita Baru/tematikX016/Sikat_Gigi.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/Sikat_Gigi.md",
       "lastModifiedDate": "2025-06-12T21:46:46.202855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Seni Sublim Menjual Jiwa Kedelai",
+      "path": "Cerita Baru/Cara Menjual Apapun/TempeTahu.md",
+      "lastModifiedDate": "2025-06-13T13:41:11.706325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Sebuah Teori Tentang Segala yang Bisa Dijual",
+      "path": "Cerita Baru/Cara Menjual Apapun/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-13T14:45:50.071425+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "air_putih.md",
       "title": "Kisah Tentang Kejernihan yang Rumit",
-      "path": "Cerita Baru/tematikX016/air_putih.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/air_putih.md",
       "lastModifiedDate": "2025-06-12T21:45:18.947583+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "alat_kantor.md",
+      "title": "Ketika Stapler Menemukan Takdirnya",
+      "path": "Cerita Baru/Cara Menjual Apapun/alat_kantor.md",
+      "lastModifiedDate": "2025-06-13T13:36:43.640254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "alun-alun.md",
       "title": "Cara Menjual Angin dan Kenangan Kolektif",
-      "path": "Cerita Baru/tematikX016/alun-alun.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/alun-alun.md",
       "lastModifiedDate": "2025-06-12T15:28:56.715376+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "anak_magang.md",
       "title": "Manual Penjualan Konsep Udara Kosong",
-      "path": "Cerita Baru/tematikX016/anak_magang.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/anak_magang.md",
       "lastModifiedDate": "2025-06-12T22:24:54.702007+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "anggota_DPR.md",
       "title": "Ketika Diskon Mengalahkan Diplomasi",
-      "path": "Cerita Baru/tematikX016/anggota_DPR.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/anggota_DPR.md",
       "lastModifiedDate": "2025-06-12T16:23:51.722578+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Teori Relativitas Kesialan Komersial",
+      "path": "Cerita Baru/Cara Menjual Apapun/angka_sial.md",
+      "lastModifiedDate": "2025-06-13T14:15:11.559148+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "antrian_panjang.md",
       "title": "Teori Kotak Kosong dan Konsekuensinya yang Penuh Sesak",
-      "path": "Cerita Baru/tematikX016/antrian_panjang.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/antrian_panjang.md",
       "lastModifiedDate": "2025-06-12T15:56:57.794773+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "apokalips_zombie.md",
       "title": "Prioritas Utama di Tengah Kekacauan Dunia",
-      "path": "Cerita Baru/tematikX016/apokalips_zombie.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/apokalips_zombie.md",
       "lastModifiedDate": "2025-06-12T00:37:35+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "asinanacar.md",
       "title": "Sebuah Toples dan Teori Tentang Kerinduan",
-      "path": "Cerita Baru/tematikX016/asinanacar.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/asinanacar.md",
       "lastModifiedDate": "2025-06-12T22:54:34.411914+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "aspirin.md",
       "title": "Seni Menciptakan Kebutuhan Primer",
-      "path": "Cerita Baru/tematikX016/aspirin.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/aspirin.md",
       "lastModifiedDate": "2025-06-12T13:51:45+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "audisi_superhero.md",
       "title": "Sebuah Presentasi Kekuatan Super yang Agak Laen",
-      "path": "Cerita Baru/tematikX016/audisi_superhero.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/audisi_superhero.md",
       "lastModifiedDate": "2025-06-12T16:19:27.519084+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "babi_hutan.md",
+      "title": "Sebuah Risalah Tentang Taring dan Target Pasar",
+      "path": "Cerita Baru/Cara Menjual Apapun/babi_hutan.md",
+      "lastModifiedDate": "2025-06-13T14:51:45.516336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "bajak_laut.md",
       "title": "Ketika Jangkar Bertemu Diagram Lingkaran",
-      "path": "Cerita Baru/tematikX016/bajak_laut.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/bajak_laut.md",
       "lastModifiedDate": "2025-06-12T16:11:05.682633+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "baju_hazmat.md",
       "title": "Seni Menjual Udara di Tengah Badai Berduri",
-      "path": "Cerita Baru/tematikX016/baju_hazmat.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/baju_hazmat.md",
       "lastModifiedDate": "2025-06-12T21:55:37.566141+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "baju_selam.md",
+      "title": "Sebuah Ode untuk Karet dan Optimisme",
+      "path": "Cerita Baru/Cara Menjual Apapun/baju_selam.md",
+      "lastModifiedDate": "2025-06-13T13:32:10.972724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "baking_soda.md",
       "title": "Serbuk Putih Ajaib dan Dilema Keseimbangan Kosmik",
-      "path": "Cerita Baru/tematikX016/baking_soda.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/baking_soda.md",
       "lastModifiedDate": "2025-06-12T22:35:30.936584+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "balsem_gosok.md",
       "title": "Seni Menjual Kehangatan pada Matahari",
-      "path": "Cerita Baru/tematikX016/balsem_gosok.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/balsem_gosok.md",
       "lastModifiedDate": "2025-06-12T23:01:40.718611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Kekuatan Voltase Melawan Kegelapan Hampa",
+      "path": "Cerita Baru/Cara Menjual Apapun/baterai.md",
+      "lastModifiedDate": "2025-06-13T14:18:07.606279+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "beton.md",
       "title": "Seni Memadatkan Perasaan yang Bergejolak",
-      "path": "Cerita Baru/tematikX016/beton.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/beton.md",
       "lastModifiedDate": "2025-06-12T15:55:29.963358+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "bintang_laut.md",
       "title": "Sebuah Bintang untuk Ruang Tamu yang Kesepian",
-      "path": "Cerita Baru/tematikX016/bintang_laut.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/bintang_laut.md",
       "lastModifiedDate": "2025-06-12T23:06:01.725064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Argumen yang Terlalu Meyakinkan",
+      "path": "Cerita Baru/Cara Menjual Apapun/bis_kota.md",
+      "lastModifiedDate": "2025-06-13T14:09:12.830352+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "bonsai.md",
       "title": "Seni Menjual Kehampaan dalam Pot",
-      "path": "Cerita Baru/tematikX016/bonsai.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/bonsai.md",
       "lastModifiedDate": "2025-06-12T15:08:04.406860+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "budaya_amerika_(americana).md",
       "title": "Kisah Seorang Peniaga Harapan dan Jeans Bekas",
-      "path": "Cerita Baru/tematikX016/budaya_amerika_(americana).md",
+      "path": "Cerita Baru/Cara Menjual Apapun/budaya_amerika_(americana).md",
       "lastModifiedDate": "2025-06-12T13:48:39+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "budaya_mesir_kuno.md",
       "title": "Monumen Abadi untuk Tempe Orek",
-      "path": "Cerita Baru/tematikX016/budaya_mesir_kuno.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/budaya_mesir_kuno.md",
       "lastModifiedDate": "2025-06-12T16:06:39.473333+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "bumper_cars.md",
+      "title": "Sebuah Ode untuk Benturan yang Terencana",
+      "path": "Cerita Baru/Cara Menjual Apapun/bumper_cars.md",
+      "lastModifiedDate": "2025-06-13T13:44:07.465227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "bunga_bangkai.md",
       "title": "Kisah Tentang Hidung dan Gengsi yang Tidak Sejalan",
-      "path": "Cerita Baru/tematikX016/bunga_bangkai.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/bunga_bangkai.md",
       "lastModifiedDate": "2025-06-12T15:05:08.612695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Rahasia di Balik Kelopak Kuning Raksasa",
+      "path": "Cerita Baru/Cara Menjual Apapun/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-13T14:07:35.919528+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "burung_pemakan_bangkai.md",
       "title": "Sebuah Argumen Ornitologis untuk Profitabilitas",
-      "path": "Cerita Baru/tematikX016/burung_pemakan_bangkai.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/burung_pemakan_bangkai.md",
       "lastModifiedDate": "2025-06-12T13:53:16+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "cabai.md",
+      "title": "Sebuah Teori Tentang Rasa Pedas dan Ambisi Kosmik",
+      "path": "Cerita Baru/Cara Menjual Apapun/cabai.md",
+      "lastModifiedDate": "2025-06-13T14:47:18.490843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "capybara.md",
       "title": "Sebuah Risalah Tentang Ketenangan Berbulu",
-      "path": "Cerita Baru/tematikX016/capybara.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/capybara.md",
       "lastModifiedDate": "2025-06-12T21:57:01.107691+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "cara_baru_pengawetan_makanan.md",
       "title": "Filosofi Pintu Kulkas dan Gado-Gado yang Tak Pernah Basi",
-      "path": "Cerita Baru/tematikX016/cara_baru_pengawetan_makanan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/cara_baru_pengawetan_makanan.md",
       "lastModifiedDate": "2025-06-12T16:12:40.645796+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "caviar.md",
       "title": "Sebuah Kisah Tentang Kerupuk dan Partikel Tuhan",
-      "path": "Cerita Baru/tematikX016/caviar.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/caviar.md",
       "lastModifiedDate": "2025-06-12T16:16:18.569389+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Sebuah Teori Penjualan Untuk Rempah yang Kesepian",
+      "path": "Cerita Baru/Cara Menjual Apapun/cengkeh.md",
+      "lastModifiedDate": "2025-06-13T14:42:47.996648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Sebuah Gundukan dan Tiga Hukum Termodinamika Pemasaran",
+      "path": "Cerita Baru/Cara Menjual Apapun/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-13T14:27:16.281270+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "cosplay.md",
       "title": "Seni Menjelma Demi Laba",
-      "path": "Cerita Baru/tematikX016/cosplay.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/cosplay.md",
       "lastModifiedDate": "2025-06-12T22:19:13.136936+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "cumi-cumi.md",
       "title": "Sebuah Risalah Tentang Elastisitas Permintaan",
-      "path": "Cerita Baru/tematikX016/cumi-cumi.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/cumi-cumi.md",
       "lastModifiedDate": "2025-06-12T22:20:41.522199+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "dadu.md",
       "title": "Sebuah Ode untuk Probabilitas dan Keripik Singkong",
-      "path": "Cerita Baru/tematikX016/dadu.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/dadu.md",
       "lastModifiedDate": "2025-06-12T15:17:56.273335+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "daerah_kutub.md",
       "title": "Sebuah Kisah Tentang Diferensiasi Produk",
-      "path": "Cerita Baru/tematikX016/daerah_kutub.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/daerah_kutub.md",
       "lastModifiedDate": "2025-06-12T22:39:42.161382+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Seni Menjual Hampa Udara dan Kenangan Masa Lalu",
+      "path": "Cerita Baru/Cara Menjual Apapun/daun_kering.md",
+      "lastModifiedDate": "2025-06-13T13:42:42.973374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Seni Menjual Hembusan Napas Kemarin Sore",
+      "path": "Cerita Baru/Cara Menjual Apapun/daur_ulang.md",
+      "lastModifiedDate": "2025-06-13T13:30:46.333649+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "dosen_filsafat.md",
       "title": "Batu yang Menggulingkan Logika Pasar",
-      "path": "Cerita Baru/tematikX016/dosen_filsafat.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/dosen_filsafat.md",
       "lastModifiedDate": "2025-06-12T22:51:41.385271+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "drama_berseri.md",
+      "title": "Kisah Puding yang Mempertanyakan Segalanya",
+      "path": "Cerita Baru/Cara Menjual Apapun/drama_berseri.md",
+      "lastModifiedDate": "2025-06-13T14:41:08.421149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "durian.md",
       "title": "Sebuah Teori Tentang Aroma dan Ketajaman",
-      "path": "Cerita Baru/tematikX016/durian.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/durian.md",
       "lastModifiedDate": "2025-06-12T16:26:50.246373+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "efek_placebo.md",
       "title": "Seni Membotolkan Keyakinan",
-      "path": "Cerita Baru/tematikX016/efek_placebo.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/efek_placebo.md",
       "lastModifiedDate": "2025-06-12T13:56:33+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Seni Menaklukkan Dahaga Universal",
+      "path": "Cerita Baru/Cara Menjual Apapun/es_campur.md",
+      "lastModifiedDate": "2025-06-13T14:39:34.414107+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "es_krim.md",
       "title": "Kisah Legendaris Pendingin Jiwa di Puncak Bara",
-      "path": "Cerita Baru/tematikX016/es_krim.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/es_krim.md",
       "lastModifiedDate": "2025-06-12T22:10:21.796488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Seni Menjual Angin dan Kenarsisan Diri",
+      "path": "Cerita Baru/Cara Menjual Apapun/fans_club.md",
+      "lastModifiedDate": "2025-06-13T13:45:34.107373+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "food_court.md",
       "title": "Sebuah Teori Tentang Kekosongan dan Mangkuk Soto",
-      "path": "Cerita Baru/tematikX016/food_court.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/food_court.md",
       "lastModifiedDate": "2025-06-12T16:14:08.412378+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "fosil.md",
       "title": "Sebuah Bidal dan Teori Segitiga Semesta",
-      "path": "Cerita Baru/tematikX016/fosil.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/fosil.md",
       "lastModifiedDate": "2025-06-12T16:09:36.589038+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "ganggang.md",
       "title": "Sebuah Studi Kasus tentang Gravitasi Aspirasi",
-      "path": "Cerita Baru/tematikX016/ganggang.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/ganggang.md",
       "lastModifiedDate": "2025-06-12T22:11:47.554670+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "geografi.md",
       "title": "Sebuah Lekukan di Peta Keuntungan",
-      "path": "Cerita Baru/tematikX016/geografi.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/geografi.md",
       "lastModifiedDate": "2025-06-12T22:58:52.094286+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "gosip_selebriti.md",
       "title": "Seni Mengemas Udara Kosong",
-      "path": "Cerita Baru/tematikX016/gosip_selebriti.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/gosip_selebriti.md",
       "lastModifiedDate": "2025-06-12T22:33:27.303125+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "gula_pasir.md",
       "title": "Filosofi Butiran Kristal dan Seni Menaklukkan Keengganan",
-      "path": "Cerita Baru/tematikX016/gula_pasir.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/gula_pasir.md",
       "lastModifiedDate": "2025-06-12T22:55:59.674956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Risalah Tentang Kambing dan Konsekuensi Logisnya",
+      "path": "Cerita Baru/Cara Menjual Apapun/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-13T14:13:42.738948+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "halloween.md",
       "title": "Kisah Pemasaran Labu Oranye dan Kesalahpahaman Terstruktur",
-      "path": "Cerita Baru/tematikX016/halloween.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/halloween.md",
       "lastModifiedDate": "2025-06-12T16:08:09.590295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Sebuah Presentasi Mengenai Aset Tak Berwujud",
+      "path": "Cerita Baru/Cara Menjual Apapun/hantu.md",
+      "lastModifiedDate": "2025-06-13T13:53:11.461840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Usaha Sampingan yang Sedikit Keluar Jalur",
+      "path": "Cerita Baru/Cara Menjual Apapun/hewan_purba.md",
+      "lastModifiedDate": "2025-06-13T13:39:42.764326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Sebuah Kisah Tentang Lubang di Hati dan Selada di Pipa",
+      "path": "Cerita Baru/Cara Menjual Apapun/hidroponik.md",
+      "lastModifiedDate": "2025-06-13T20:17:11.330826+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "higienitas.md",
       "title": "Kisah Hantu Bersertifikat dan Wangi Bunga Mawar",
-      "path": "Cerita Baru/tematikX016/higienitas.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/higienitas.md",
       "lastModifiedDate": "2025-06-12T15:09:33.322452+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "hompimpa.md",
       "title": "Seni Kuno Menentukan Pemenang Pasar",
-      "path": "Cerita Baru/tematikX016/hompimpa.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/hompimpa.md",
       "lastModifiedDate": "2025-06-12T00:41:15+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "hukum_fisika.md",
       "title": "Kisah Sebuah Sisir dan Gaya Gesek Antarpribadi",
-      "path": "Cerita Baru/tematikX016/hukum_fisika.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/hukum_fisika.md",
       "lastModifiedDate": "2025-06-12T15:26:50.121892+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "igloo.md",
       "title": "Filsafat Menjual Benda Dingin di Neraka Khatulistiwa",
-      "path": "Cerita Baru/tematikX016/igloo.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/igloo.md",
       "lastModifiedDate": "2025-06-12T15:41:26.968646+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "ikan_asin.md",
       "title": "Seekor Ikan Asin Bisa Mengubah Takdirmu",
-      "path": "Cerita Baru/tematikX016/ikan_asin.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/ikan_asin.md",
       "lastModifiedDate": "2025-06-12T15:16:25.063372+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "ikan_bandeng.md",
+      "title": "Kisah Penjualan Paling Mustahil di Sebelah Warung Kopi",
+      "path": "Cerita Baru/Cara Menjual Apapun/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-13T14:58:11.742681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "ikan_hiu.md",
       "title": "Sebuah Terobosan dalam Dunia Aerodinamika Personal",
-      "path": "Cerita Baru/tematikX016/ikan_hiu.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/ikan_hiu.md",
       "lastModifiedDate": "2025-06-12T16:25:19.731793+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "info_genetikDNA.md",
       "title": "Sebuah Presentasi Mengenai Heliks Ganda dan Diskon Es Kopi",
-      "path": "Cerita Baru/tematikX016/info_genetikDNA.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/info_genetikDNA.md",
       "lastModifiedDate": "2025-06-12T14:58:15.643123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Ketika Jemari Bicara Soal Deterjen",
+      "path": "Cerita Baru/Cara Menjual Apapun/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-13T14:00:05.219192+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "irigasi.md",
       "title": "Sebuah Pelajaran Tentang Kelembapan Relatif dan Ambisi Manusia",
-      "path": "Cerita Baru/tematikX016/irigasi.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/irigasi.md",
       "lastModifiedDate": "2025-06-12T23:00:18.982878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Teori Keniscayaan Sebungkus Lemper",
+      "path": "Cerita Baru/Cara Menjual Apapun/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-13T14:55:16.680959+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "jaringan_server.md",
       "title": "Sebuah Ode untuk Konektivitas dan Lumut",
-      "path": "Cerita Baru/tematikX016/jaringan_server.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/jaringan_server.md",
       "lastModifiedDate": "2025-06-12T22:36:53.559413+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "junk_food.md",
       "title": "Ketika Udara Menjadi Primadona",
-      "path": "Cerita Baru/tematikX016/junk_food.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/junk_food.md",
       "lastModifiedDate": "2025-06-12T16:00:33.432842+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "kafein.md",
+      "title": "Manual Penjualan di Negeri Para Pemimpi",
+      "path": "Cerita Baru/Cara Menjual Apapun/kafein.md",
+      "lastModifiedDate": "2025-06-13T14:21:09.329379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "kamera_polaroid.md",
       "title": "Seni Menangkap Momen Fana",
-      "path": "Cerita Baru/tematikX016/kamera_polaroid.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kamera_polaroid.md",
       "lastModifiedDate": "2025-06-12T21:51:09.621330+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kamus.md",
       "title": "Sebuah Argumen Mengenai Gravitasi Huruf A",
-      "path": "Cerita Baru/tematikX016/kamus.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kamus.md",
       "lastModifiedDate": "2025-06-12T13:54:54+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "kapal_selam.md",
+      "title": "Sebuah Argumen Meyakinkan Tentang Kegunaan Klakson di Bawah Air",
+      "path": "Cerita Baru/Cara Menjual Apapun/kapal_selam.md",
+      "lastModifiedDate": "2025-06-13T14:34:47.360332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "karat_logam.md",
       "title": "Sebuah Ode untuk Oksidasi",
-      "path": "Cerita Baru/tematikX016/karat_logam.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/karat_logam.md",
       "lastModifiedDate": "2025-06-12T15:59:05.754646+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "karet_gelang.md",
       "title": "Sebuah Benda dengan Potensi Tak Terhingga",
-      "path": "Cerita Baru/tematikX016/karet_gelang.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/karet_gelang.md",
       "lastModifiedDate": "2025-06-12T15:49:37.684177+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "karnaval.md",
+      "title": "Manual Lapangan untuk Aspirasi yang Dikemas",
+      "path": "Cerita Baru/Cara Menjual Apapun/karnaval.md",
+      "lastModifiedDate": "2025-06-13T13:33:38.310813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "kartu_kredit.md",
       "title": "Seni Menjual Udara Kepada Ikan",
-      "path": "Cerita Baru/tematikX016/kartu_kredit.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kartu_kredit.md",
       "lastModifiedDate": "2025-06-12T16:22:21.728026+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "kayu_bakar.md",
+      "title": "Seni Menciptakan Kebutuhan yang Tidak Pernah Ada",
+      "path": "Cerita Baru/Cara Menjual Apapun/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-13T13:51:38.232868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "kebosanan.md",
       "title": "Sebuah Ode untuk Kekosongan yang Laku Keras",
-      "path": "Cerita Baru/tematikX016/kebosanan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kebosanan.md",
       "lastModifiedDate": "2025-06-12T13:50:13+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kedinginan.md",
       "title": "Ketika Rasa Dingin Menjadi Komoditas Utama",
-      "path": "Cerita Baru/tematikX016/kedinginan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kedinginan.md",
       "lastModifiedDate": "2025-06-12T15:12:30.650301+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "kegalauan.md",
+      "title": "Ketika Sebuah Sisir Mempertanyakan Arah Hidupmu",
+      "path": "Cerita Baru/Cara Menjual Apapun/kegalauan.md",
+      "lastModifiedDate": "2025-06-13T14:10:40.218059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "kehausan.md",
       "title": "Sebuah Kisah Tentang Menjual Gurun di Tengah Musim Hujan",
-      "path": "Cerita Baru/tematikX016/kehausan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kehausan.md",
       "lastModifiedDate": "2025-06-12T15:52:31.939311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Sebuah Risalah Tentang Perut dan Ambisi",
+      "path": "Cerita Baru/Cara Menjual Apapun/kekenyangan.md",
+      "lastModifiedDate": "2025-06-13T13:35:12.219672+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kelelawar.md",
       "title": "Seni Menjual Angin dan Solusi Nokturnal",
-      "path": "Cerita Baru/tematikX016/kelelawar.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kelelawar.md",
       "lastModifiedDate": "2025-06-12T15:23:47.936010+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepadatan_penduduk.md",
       "title": "Beban Ruang dan Waktu dalam Kemasan Sachet",
-      "path": "Cerita Baru/tematikX016/kepadatan_penduduk.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kepadatan_penduduk.md",
       "lastModifiedDate": "2025-06-12T15:36:19.695019+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepala_ikan.md",
       "title": "Sebuah Ode untuk Struktur Kranioskeletal",
-      "path": "Cerita Baru/tematikX016/kepala_ikan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kepala_ikan.md",
       "lastModifiedDate": "2025-06-12T15:45:06.632674+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepiting.md",
       "title": "Kisah Capit yang Menentukan Takdir",
-      "path": "Cerita Baru/tematikX016/kepiting.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kepiting.md",
       "lastModifiedDate": "2025-06-12T22:45:24.244635+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "keripik.md",
+      "title": "Kisah Sekantong Kesunyian yang Terjual Habis",
+      "path": "Cerita Baru/Cara Menjual Apapun/keripik.md",
+      "lastModifiedDate": "2025-06-13T14:01:31.127654+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "kesepian.md",
       "title": "Sebuah Botol Berisi Ketiadaan yang Sangat Diperlukan",
-      "path": "Cerita Baru/tematikX016/kesepian.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kesepian.md",
       "lastModifiedDate": "2025-06-12T15:53:57.375640+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kloning_makhluk.md",
-      "title": "**Developing a Concept**",
-      "path": "Cerita Baru/tematikX016/kloning_makhluk.md",
-      "lastModifiedDate": "2025-06-12T15:14:55.382201+00:00",
-      "readingTimeMinutes": 2
+      "title": "Seni Menjual Sesuatu yang Seharusnya Tidak Ada",
+      "path": "Cerita Baru/Cara Menjual Apapun/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-13T13:29:16.205535+00:00",
+      "readingTimeMinutes": 4
     },
     {
       "name": "klub_debat.md",
       "title": "Strategi Penjualan Paling Sunyi di Alam Semesta",
-      "path": "Cerita Baru/tematikX016/klub_debat.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/klub_debat.md",
       "lastModifiedDate": "2025-06-12T00:47:02+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Sebuah Ode untuk Kelembapan Visual",
+      "path": "Cerita Baru/Cara Menjual Apapun/kolam_renang.md",
+      "lastModifiedDate": "2025-06-13T14:28:47.449039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Selembar Kertas Kecil yang Mengguncang Bursa Efek Batin",
+      "path": "Cerita Baru/Cara Menjual Apapun/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-13T13:47:07.820951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Ketika Kekosongan Menjadi Komoditas Utama",
+      "path": "Cerita Baru/Cara Menjual Apapun/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-13T14:30:19.414765+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "komik_jepang_(manga).md",
       "title": "Seni Menjual Masalah, Bukan Solusi",
-      "path": "Cerita Baru/tematikX016/komik_jepang_(manga).md",
+      "path": "Cerita Baru/Cara Menjual Apapun/komik_jepang_(manga).md",
       "lastModifiedDate": "2025-06-12T15:10:57.296452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Sebuah Cerita Tentang Keuntungan dan Menguap Kosmik",
+      "path": "Cerita Baru/Cara Menjual Apapun/kopi_instan.md",
+      "lastModifiedDate": "2025-06-13T13:57:51.364918+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kotak_pensil.md",
       "title": "Seni Menjual Kekosongan Konseptual",
-      "path": "Cerita Baru/tematikX016/kotak_pensil.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kotak_pensil.md",
       "lastModifiedDate": "2025-06-12T23:04:35.192771+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kubus_rubik.md",
       "title": "Sebuah Kotak dan Seni Menjual Kekacauan",
-      "path": "Cerita Baru/tematikX016/kubus_rubik.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kubus_rubik.md",
       "lastModifiedDate": "2025-06-12T22:17:42.300293+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kuliner_ekstrem.md",
       "title": "Seni Menjual Sengatan Listrik Berbumbu Kacang",
-      "path": "Cerita Baru/tematikX016/kuliner_ekstrem.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/kuliner_ekstrem.md",
       "lastModifiedDate": "2025-06-12T21:42:28.469007+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lagu_anak-anak.md",
       "title": "Seekor Cicak dan Sebuah Polis Asuransi",
-      "path": "Cerita Baru/tematikX016/lagu_anak-anak.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/lagu_anak-anak.md",
       "lastModifiedDate": "2025-06-12T22:08:50.475993+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lampu_petromax.md",
       "title": "Teori Kebutuhan Terbalik dan Seekor Badak Ngesot",
-      "path": "Cerita Baru/tematikX016/lampu_petromax.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/lampu_petromax.md",
       "lastModifiedDate": "2025-06-12T21:48:13.809699+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lapangan_kosong.md",
       "title": "Sebuah Ode untuk Ketiadaan",
-      "path": "Cerita Baru/tematikX016/lapangan_kosong.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/lapangan_kosong.md",
       "lastModifiedDate": "2025-06-12T22:57:22.766928+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lebah.md",
       "title": "Rahasia Menjual Udara dan Mengemas Angin",
-      "path": "Cerita Baru/tematikX016/lebah.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/lebah.md",
       "lastModifiedDate": "2025-06-12T21:43:54.578864+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lemak_nabati.md",
       "title": "Seni Melicinkan Realitas",
-      "path": "Cerita Baru/tematikX016/lemak_nabati.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/lemak_nabati.md",
       "lastModifiedDate": "2025-06-12T22:53:08.264821+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lumba-lumba.md",
       "title": "Seni Menjajakan Mamalia Laut Berbisik",
-      "path": "Cerita Baru/tematikX016/lumba-lumba.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/lumba-lumba.md",
       "lastModifiedDate": "2025-06-12T15:01:23.964322+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "majalah_fesyen.md",
       "title": "Seekor Merpati Tidak Pernah Membaca Majalah",
-      "path": "Cerita Baru/tematikX016/majalah_fesyen.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/majalah_fesyen.md",
       "lastModifiedDate": "2025-06-12T15:03:34.662137+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "makanan_beku.md",
       "title": "Teori Tunggal Hasrat dan Sebungkus Cireng Dingin",
-      "path": "Cerita Baru/tematikX016/makanan_beku.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/makanan_beku.md",
       "lastModifiedDate": "2025-06-12T15:06:40.048068+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "makanan_impor.md",
       "title": "Kisah Spektakuler Sebungkus Kudapan Beku",
-      "path": "Cerita Baru/tematikX016/makanan_impor.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/makanan_impor.md",
       "lastModifiedDate": "2025-06-12T22:06:01.482105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Sebuah Argumen Manis Tentang Ketiadaan",
+      "path": "Cerita Baru/Cara Menjual Apapun/manisan.md",
+      "lastModifiedDate": "2025-06-13T14:56:42.770349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Sebuah Batu, Dua Takdir, dan Diskon Lima Persen",
+      "path": "Cerita Baru/Cara Menjual Apapun/manusia_purba.md",
+      "lastModifiedDate": "2025-06-13T14:31:44.450848+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "marketing.md",
       "title": "Sebuah Kisah Tentang Dua Sentimeter Martabat",
-      "path": "Cerita Baru/tematikX016/marketing.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/marketing.md",
       "lastModifiedDate": "2025-06-12T22:43:59.873363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "medusa.md",
+      "title": "Seni Menjual Solusi Anti-Merpati yang Elegan",
+      "path": "Cerita Baru/Cara Menjual Apapun/medusa.md",
+      "lastModifiedDate": "2025-06-13T14:50:18.321955+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "meme_di_internet.md",
       "title": "Sebuah Batu, Seekor Kucing, dan Puncak Peradaban Pemasaran",
-      "path": "Cerita Baru/tematikX016/meme_di_internet.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/meme_di_internet.md",
       "lastModifiedDate": "2025-06-12T22:29:05.216463+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "mengantuk.md",
       "title": "Kisah Spektakuler Sebuah Kelopak Mata yang Ogah Diajak Kompromi",
-      "path": "Cerita Baru/tematikX016/mengantuk.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/mengantuk.md",
       "lastModifiedDate": "2025-06-12T15:37:55.994556+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "mental_baja.md",
       "title": "Bagaimana Sebongkah Batu Menjelaskan Semesta",
-      "path": "Cerita Baru/tematikX016/mental_baja.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/mental_baja.md",
       "lastModifiedDate": "2025-06-12T15:20:56.987943+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "mentega.md",
       "title": "Sebuah Risalah Tentang Hidup yang Lebih Licin",
-      "path": "Cerita Baru/tematikX016/mentega.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/mentega.md",
       "lastModifiedDate": "2025-06-12T15:31:59.240797+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "mesin_jet.md",
       "title": "Sebuah Solusi Aerodinamis untuk Masalah Jemuran Basah",
-      "path": "Cerita Baru/tematikX016/mesin_jet.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/mesin_jet.md",
       "lastModifiedDate": "2025-06-12T13:46:59+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "mesin_uap.md",
+      "title": "Seni Menciptakan Kebutuhan yang Tidak Pernah Ada",
+      "path": "Cerita Baru/Cara Menjual Apapun/mesin_uap.md",
+      "lastModifiedDate": "2025-06-13T14:33:19.907664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Ketika Departemen Keuangan Membutuhkan Sedikit Legenda",
+      "path": "Cerita Baru/Cara Menjual Apapun/minotaur.md",
+      "lastModifiedDate": "2025-06-13T14:22:37.736468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "minuman_kaleng.md",
       "title": "Sebuah Solusi Elegan untuk Keriuhan yang Tak Terhindarkan",
-      "path": "Cerita Baru/tematikX016/minuman_kaleng.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/minuman_kaleng.md",
       "lastModifiedDate": "2025-06-12T00:50:00+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Sukses Menjual Udara Berkarbonasi Rasa Penyesalan",
+      "path": "Cerita Baru/Cara Menjual Apapun/minuman_soda.md",
+      "lastModifiedDate": "2025-06-13T14:06:00.085338+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "minyak_goreng.md",
       "title": "Sebuah Ode untuk Kaus Kaki yang Kesepian",
-      "path": "Cerita Baru/tematikX016/minyak_goreng.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/minyak_goreng.md",
       "lastModifiedDate": "2025-06-12T23:03:06.219151+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "msg_(monosodium_glutamat).md",
       "title": "Kisah Tentang Rasa dan Seorang Pria yang Sedikit Terlalu Jenius",
-      "path": "Cerita Baru/tematikX016/msg_(monosodium_glutamat).md",
+      "path": "Cerita Baru/Cara Menjual Apapun/msg_(monosodium_glutamat).md",
       "lastModifiedDate": "2025-06-12T00:42:46+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "mumi_mesir.md",
       "title": "Sebuah Proposisi Nilai dari Zaman Antik",
-      "path": "Cerita Baru/tematikX016/mumi_mesir.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/mumi_mesir.md",
       "lastModifiedDate": "2025-06-12T21:39:29.259553+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "naga_(sungguhan).md",
       "title": "Sebuah Presentasi Penjualan yang Sedikit Hangat",
-      "path": "Cerita Baru/tematikX016/naga_(sungguhan).md",
+      "path": "Cerita Baru/Cara Menjual Apapun/naga_(sungguhan).md",
       "lastModifiedDate": "2025-06-12T15:14:02.518770+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "neanderthal.md",
+      "title": "Kisah Hangat Sebuah Batu",
+      "path": "Cerita Baru/Cara Menjual Apapun/neanderthal.md",
+      "lastModifiedDate": "2025-06-13T13:54:53.326342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "nitrogen_cair.md",
       "title": "Tentang Seni Menawarkan Kesejukan Abadi dalam Termos",
-      "path": "Cerita Baru/tematikX016/nitrogen_cair.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/nitrogen_cair.md",
       "lastModifiedDate": "2025-06-12T21:52:35.363710+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "pabrik.md",
       "title": "Sebuah Proposisi Cair yang Sarat Emosi",
-      "path": "Cerita Baru/tematikX016/pabrik.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/pabrik.md",
       "lastModifiedDate": "2025-06-12T16:03:34.222893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Kisah Tentang Gasing yang Hanya Melayang Setiap Hari Selasa",
+      "path": "Cerita Baru/Cara Menjual Apapun/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-13T14:03:01.499587+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "papan_reklame.md",
       "title": "Sebuah Studi Kasus Tentang Bayangan dan Keuntungan",
-      "path": "Cerita Baru/tematikX016/papan_reklame.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/papan_reklame.md",
       "lastModifiedDate": "2025-06-12T14:56:42.853932+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "paracetamol.md",
       "title": "Sebuah Tablet untuk Sang Pahlawan Perunggu",
-      "path": "Cerita Baru/tematikX016/paracetamol.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/paracetamol.md",
       "lastModifiedDate": "2025-06-12T21:54:07.091043+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "partikel_subatomik.md",
       "title": "Seni Persuasi Tingkat Elementer",
-      "path": "Cerita Baru/tematikX016/partikel_subatomik.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/partikel_subatomik.md",
       "lastModifiedDate": "2025-06-12T22:01:38.857980+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "pembaca_berita.md",
       "title": "Seni Menyampaikan Fakta yang Paling Menguntungkan",
-      "path": "Cerita Baru/tematikX016/pembaca_berita.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/pembaca_berita.md",
       "lastModifiedDate": "2025-06-12T15:48:03.290040+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "penemuan_bersejarah.md",
       "title": "Seni Menjual Angin Kepada Fosil",
-      "path": "Cerita Baru/tematikX016/penemuan_bersejarah.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/penemuan_bersejarah.md",
       "lastModifiedDate": "2025-06-12T22:38:16.005657+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "penghapus_karet.md",
       "title": "Sebuah Alat Untuk Kesempatan Kedua",
-      "path": "Cerita Baru/tematikX016/penghapus_karet.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/penghapus_karet.md",
       "lastModifiedDate": "2025-06-12T22:27:43.046923+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "penjual_kaki_lima.md",
       "title": "Sebuah Gerobak dan Prinsip Fundamental Alam Semesta",
-      "path": "Cerita Baru/tematikX016/penjual_kaki_lima.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/penjual_kaki_lima.md",
       "lastModifiedDate": "2025-06-12T22:04:34.934753+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "percetakan.md",
       "title": "Ketika Kertas Lebih Penting dari Angin",
-      "path": "Cerita Baru/tematikX016/percetakan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/percetakan.md",
       "lastModifiedDate": "2025-06-12T15:25:19.389754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Sebuah Batu, Grafik, dan Sedikit Tipu Daya",
+      "path": "Cerita Baru/Cara Menjual Apapun/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-13T13:48:44.810764+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "perjalanan_antariksa.md",
       "title": "Sebuah Risalah Tentang Menjajakan Kekosongan",
-      "path": "Cerita Baru/tematikX016/perjalanan_antariksa.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/perjalanan_antariksa.md",
       "lastModifiedDate": "2025-06-12T22:31:57.525532+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "permainan_monopoli.md",
       "title": "Teori Hebat Lahir dari Keputusasaan di Kotak Permainan",
-      "path": "Cerita Baru/tematikX016/permainan_monopoli.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/permainan_monopoli.md",
       "lastModifiedDate": "2025-06-12T22:00:06.394287+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "persaingan_antar_kementrian.md",
       "title": "Ketika Ikan Kembung Menantang Takdir",
-      "path": "Cerita Baru/tematikX016/persaingan_antar_kementrian.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/persaingan_antar_kementrian.md",
       "lastModifiedDate": "2025-06-12T16:05:06.725570+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "persilangan_hewan_antar-spesies.md",
       "title": "Sebuah Presentasi Produk yang Sedikit Berbulu",
-      "path": "Cerita Baru/tematikX016/persilangan_hewan_antar-spesies.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/persilangan_hewan_antar-spesies.md",
       "lastModifiedDate": "2025-06-12T22:03:08.576969+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "piramid.md",
       "title": "Piramida, Roti Lapis, dan Takdir yang Agak Lembap",
-      "path": "Cerita Baru/tematikX016/piramid.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/piramid.md",
       "lastModifiedDate": "2025-06-12T22:46:50.104594+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "pohon_sakura.md",
       "title": "Sebuah Pelajaran Tentang Angin dan Kelopak Bunga",
-      "path": "Cerita Baru/tematikX016/pohon_sakura.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/pohon_sakura.md",
       "lastModifiedDate": "2025-06-12T22:16:16.273400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Proposal yang Lebih Dingin dari Es Itu Sendiri",
+      "path": "Cerita Baru/Cara Menjual Apapun/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-13T14:24:11.656982+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "rapat_rutin.md",
       "title": "Tentang Frekuensi Kopi Tumpah dan Seni Menjual Angin",
-      "path": "Cerita Baru/tematikX016/rapat_rutin.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/rapat_rutin.md",
       "lastModifiedDate": "2025-06-12T15:19:33.357564+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "restoran.md",
       "title": "Seni Menukar Lapar dengan Sebuah Pertanyaan",
-      "path": "Cerita Baru/tematikX016/restoran.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/restoran.md",
       "lastModifiedDate": "2025-06-12T00:45:41+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "roller_coaster.md",
       "title": "Sebuah Argumen Ilmiah tentang Gravitasi dan Labu Raksasa",
-      "path": "Cerita Baru/tematikX016/roller_coaster.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/roller_coaster.md",
       "lastModifiedDate": "2025-06-12T22:26:16.615434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Pelajaran Paling Fundamental di Muka Bumi",
+      "path": "Cerita Baru/Cara Menjual Apapun/rumput.md",
+      "lastModifiedDate": "2025-06-13T14:38:01.384566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Sebuah Risalah Tentang Higienitas Kuantum",
+      "path": "Cerita Baru/Cara Menjual Apapun/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-13T14:04:32.616679+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "saluran_got.md",
       "title": "Sebuah Monumen Beton Bagi Kenangan yang Terlupakan",
-      "path": "Cerita Baru/tematikX016/saluran_got.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/saluran_got.md",
       "lastModifiedDate": "2025-06-12T16:28:18.207449+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "sambal_pedas.md",
       "title": "Sebuah Seminar Tentang Penderitaan yang Menguntungkan",
-      "path": "Cerita Baru/tematikX016/sambal_pedas.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/sambal_pedas.md",
       "lastModifiedDate": "2025-06-12T21:40:58.000610+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "seafood.md",
+      "title": "Filosofi Sebuah Lengan Tentakel",
+      "path": "Cerita Baru/Cara Menjual Apapun/seafood.md",
+      "lastModifiedDate": "2025-06-13T13:56:22.306974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "selfie.md",
       "title": "Wajah Ini Seharga Cicilan Rumah",
-      "path": "Cerita Baru/tematikX016/selfie.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/selfie.md",
       "lastModifiedDate": "2025-06-12T22:07:22.196908+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "semprotan_serangga.md",
       "title": "Seni Menciptakan Masalah Demi Solusi",
-      "path": "Cerita Baru/tematikX016/semprotan_serangga.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/semprotan_serangga.md",
       "lastModifiedDate": "2025-06-12T15:51:02.492365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Cara Mengubah Sehelai Kain Menjadi Sebuah Peradaban",
+      "path": "Cerita Baru/Cara Menjual Apapun/serbet_meja.md",
+      "lastModifiedDate": "2025-06-13T13:38:13.182833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Strategi Pemasaran Paling Cemerlang",
+      "path": "Cerita Baru/Cara Menjual Apapun/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-13T14:44:17.324459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Prinsip Piramida dan Seekor Kapibara",
+      "path": "Cerita Baru/Cara Menjual Apapun/sirkus.md",
+      "lastModifiedDate": "2025-06-13T14:12:10.705238+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "skuter.md",
       "title": "Sebuah Teori Penjualan Untuk Benda Paling Tidak Berguna di Dunia",
-      "path": "Cerita Baru/tematikX016/skuter.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/skuter.md",
       "lastModifiedDate": "2025-06-12T22:48:13.007950+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "sop_ayam.md",
       "title": "Satu Mangkok Untuk Menguasai Semuanya",
-      "path": "Cerita Baru/tematikX016/sop_ayam.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/sop_ayam.md",
       "lastModifiedDate": "2025-06-12T15:34:57.749763+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "sop_buntut.md",
       "title": "Ketika Kuah Menjadi Kanvas",
-      "path": "Cerita Baru/tematikX016/sop_buntut.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/sop_buntut.md",
       "lastModifiedDate": "2025-06-12T15:42:54.565972+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Pelajaran Paling Mahal di Dunia",
+      "path": "Cerita Baru/Cara Menjual Apapun/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-13T14:25:47.584830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Filosofi Ikan Mentah di Tengah Hamparan Gulai",
+      "path": "Cerita Baru/Cara Menjual Apapun/sushisashimi.md",
+      "lastModifiedDate": "2025-06-13T13:50:07.593656+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "taksi.md",
       "title": "Kebenaran Mutlak Terletak di Dalam Argo",
-      "path": "Cerita Baru/tematikX016/taksi.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/taksi.md",
       "lastModifiedDate": "2025-06-12T15:22:21.507297+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "taman_bermain.md",
       "title": "Sebuah Argumen Ilmiah tentang Faedah Perosotan Berkarat",
-      "path": "Cerita Baru/tematikX016/taman_bermain.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/taman_bermain.md",
       "lastModifiedDate": "2025-06-12T22:23:27.379361+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "tanda_tanya.md",
       "title": "Sebuah Seminar Tentang Kekosongan yang Berharga",
-      "path": "Cerita Baru/tematikX016/tanda_tanya.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/tanda_tanya.md",
       "lastModifiedDate": "2025-06-12T00:44:13+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "tenaga_nuklir.md",
       "title": "Ilmu Pemasaran Tingkat Dewa dan Segala Konsekuensinya",
-      "path": "Cerita Baru/tematikX016/tenaga_nuklir.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/tenaga_nuklir.md",
       "lastModifiedDate": "2025-06-12T22:42:34.143269+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "termos.md",
       "title": "Sebuah Argumen Penjualan di Tepi Jurang Belerang",
-      "path": "Cerita Baru/tematikX016/termos.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/termos.md",
       "lastModifiedDate": "2025-06-12T15:33:28.709479+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "terowongan.md",
       "title": "Seni Menjual Kekosongan",
-      "path": "Cerita Baru/tematikX016/terowongan.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/terowongan.md",
       "lastModifiedDate": "2025-06-12T22:41:11.054769+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "tokoh_figuran.md",
       "title": "Sebuah Pelajaran Tentang Permintaan dan Penawaran Gaib",
-      "path": "Cerita Baru/tematikX016/tokoh_figuran.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/tokoh_figuran.md",
       "lastModifiedDate": "2025-06-12T16:17:50.412590+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "topi_timah.md",
       "title": "Sebuah Pencerahan Mengenai Gelombang dan Keinginan",
-      "path": "Cerita Baru/tematikX016/topi_timah.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/topi_timah.md",
       "lastModifiedDate": "2025-06-12T15:46:41.370311+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "traktor.md",
       "title": "Menjual Jiwa Benda Mati Kepada yang Hidup",
-      "path": "Cerita Baru/tematikX016/traktor.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/traktor.md",
       "lastModifiedDate": "2025-06-12T13:59:57+00:00",
       "readingTimeMinutes": 6
     },
     {
       "name": "travel_murah.md",
       "title": "Sebuah Studi Kasus Tentang Kenop Pintu dan Kebahagiaan Abadi",
-      "path": "Cerita Baru/tematikX016/travel_murah.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/travel_murah.md",
       "lastModifiedDate": "2025-06-12T15:39:19.264890+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "vampir.md",
       "title": "Sebuah Argumen Penjualan yang Sangat Meyakinkan",
-      "path": "Cerita Baru/tematikX016/vampir.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/vampir.md",
       "lastModifiedDate": "2025-06-12T16:01:59.919766+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "vitamin_C.md",
       "title": "Seni Menjual Sesuatu yang Sama Sekali Tidak Dibutuhkan",
-      "path": "Cerita Baru/tematikX016/vitamin_C.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/vitamin_C.md",
       "lastModifiedDate": "2025-06-12T00:48:31+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "voucher_belanja.md",
       "title": "Ketika Potensi Lebih Berharga Daripada Kenyataan",
-      "path": "Cerita Baru/tematikX016/voucher_belanja.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/voucher_belanja.md",
       "lastModifiedDate": "2025-06-12T22:14:50.084908+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "warung_pojok.md",
       "title": "Sebuah Risalah Tentang Kopi dan Ketiadaan Pelanggan",
-      "path": "Cerita Baru/tematikX016/warung_pojok.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/warung_pojok.md",
       "lastModifiedDate": "2025-06-12T21:58:35.273088+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "zat_besi.md",
       "title": "Martabat Sebuah Garis Jemuran",
-      "path": "Cerita Baru/tematikX016/zat_besi.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/zat_besi.md",
       "lastModifiedDate": "2025-06-12T14:59:53.955885+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "zombie.md",
       "title": "Strategi Segmentasi Pasar yang Sedikit Membusuk",
-      "path": "Cerita Baru/tematikX016/zombie.md",
+      "path": "Cerita Baru/Cara Menjual Apapun/zombie.md",
       "lastModifiedDate": "2025-06-12T22:50:13.416981+00:00",
       "readingTimeMinutes": 5
     }
   ],
   "folders": [],
-  "fileCount": 140,
-  "readingTimeMinutes": 622,
-  "totalFileCount": 140,
-  "totalReadingTimeMinutes": 622,
-  "lastUpdated": "2025-06-12T23:08:03.164856+00:00"
+  "fileCount": 200,
+  "readingTimeMinutes": 891,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 891,
+  "lastUpdated": "2025-06-13T22:09:11.246369+00:00"
 }

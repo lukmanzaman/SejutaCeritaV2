@@ -7,8 +7,8 @@
       "name": "Cerita Baru",
       "path": "Cerita Baru",
       "metadataPath": "Cerita Baru/meta.json",
-      "totalFileCount": 6019,
-      "totalReadingTimeMinutes": 27197
+      "totalFileCount": 6515,
+      "totalReadingTimeMinutes": 29427
     },
     {
       "name": "chatgpt",
@@ -34,7 +34,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 2023131,
-  "totalReadingTimeMinutes": 15262235,
-  "lastUpdated": "2025-06-13T22:08:16.814199+00:00"
+  "totalFileCount": 2023627,
+  "totalReadingTimeMinutes": 15264465,
+  "lastUpdated": "2025-06-13T22:09:18.196760+00:00"
 }

@@ -18,6 +18,13 @@
       "totalReadingTimeMinutes": 901
     },
     {
+      "name": "Akhir Dunia",
+      "path": "Cerita Baru/Akhir Dunia",
+      "metadataPath": "Cerita Baru/Akhir Dunia/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 885
+    },
+    {
       "name": "Aturan Pemerintah",
       "path": "Cerita Baru/Aturan Pemerintah",
       "metadataPath": "Cerita Baru/Aturan Pemerintah/meta.json",
@@ -30,6 +37,20 @@
       "metadataPath": "Cerita Baru/Bahan Bakar Mobil/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 913
+    },
+    {
+      "name": "Cara Menghasilkan Uang",
+      "path": "Cerita Baru/Cara Menghasilkan Uang",
+      "metadataPath": "Cerita Baru/Cara Menghasilkan Uang/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 890
+    },
+    {
+      "name": "Cara Menjual Apapun",
+      "path": "Cerita Baru/Cara Menjual Apapun",
+      "metadataPath": "Cerita Baru/Cara Menjual Apapun/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 891
     },
     {
       "name": "Cinderella",
@@ -60,11 +81,32 @@
       "totalReadingTimeMinutes": 893
     },
     {
+      "name": "Fotografi Dasar",
+      "path": "Cerita Baru/Fotografi Dasar",
+      "metadataPath": "Cerita Baru/Fotografi Dasar/meta.json",
+      "totalFileCount": 10,
+      "totalReadingTimeMinutes": 44
+    },
+    {
+      "name": "Gratis Tapi Tak Ada yang Mau",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau",
+      "metadataPath": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 891
+    },
+    {
       "name": "Hansel dan Gretel",
       "path": "Cerita Baru/Hansel dan Gretel",
       "metadataPath": "Cerita Baru/Hansel dan Gretel/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 983
+    },
+    {
+      "name": "Kisah 1001 Malam",
+      "path": "Cerita Baru/Kisah 1001 Malam",
+      "metadataPath": "Cerita Baru/Kisah 1001 Malam/meta.json",
+      "totalFileCount": 199,
+      "totalReadingTimeMinutes": 943
     },
     {
       "name": "Mie Instan Rasa Baru",
@@ -116,58 +158,16 @@
       "totalReadingTimeMinutes": 11512
     },
     {
-      "name": "tematikX015",
-      "path": "Cerita Baru/tematikX015",
-      "metadataPath": "Cerita Baru/tematikX015/meta.json",
-      "totalFileCount": 141,
-      "totalReadingTimeMinutes": 624
-    },
-    {
-      "name": "tematikX016",
-      "path": "Cerita Baru/tematikX016",
-      "metadataPath": "Cerita Baru/tematikX016/meta.json",
-      "totalFileCount": 140,
-      "totalReadingTimeMinutes": 622
-    },
-    {
-      "name": "tematikX017",
-      "path": "Cerita Baru/tematikX017",
-      "metadataPath": "Cerita Baru/tematikX017/meta.json",
-      "totalFileCount": 141,
-      "totalReadingTimeMinutes": 631
-    },
-    {
-      "name": "tematikX018",
-      "path": "Cerita Baru/tematikX018",
-      "metadataPath": "Cerita Baru/tematikX018/meta.json",
-      "totalFileCount": 137,
-      "totalReadingTimeMinutes": 655
-    },
-    {
-      "name": "tematikX019",
-      "path": "Cerita Baru/tematikX019",
-      "metadataPath": "Cerita Baru/tematikX019/meta.json",
-      "totalFileCount": 79,
-      "totalReadingTimeMinutes": 350
-    },
-    {
-      "name": "tematikX020",
-      "path": "Cerita Baru/tematikX020",
-      "metadataPath": "Cerita Baru/tematikX020/meta.json",
-      "totalFileCount": 65,
-      "totalReadingTimeMinutes": 304
-    },
-    {
-      "name": "tematikX021",
-      "path": "Cerita Baru/tematikX021",
-      "metadataPath": "Cerita Baru/tematikX021/meta.json",
-      "totalFileCount": 10,
-      "totalReadingTimeMinutes": 44
+      "name": "Tiga Anak Babi dan Serigala",
+      "path": "Cerita Baru/Tiga Anak Babi dan Serigala",
+      "metadataPath": "Cerita Baru/Tiga Anak Babi dan Serigala/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 916
     }
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 6019,
-  "totalReadingTimeMinutes": 27197,
-  "lastUpdated": "2025-06-12T23:08:03.644722+00:00"
+  "totalFileCount": 6515,
+  "totalReadingTimeMinutes": 29427,
+  "lastUpdated": "2025-06-13T22:09:18.196760+00:00"
 }

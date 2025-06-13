@@ -1,999 +1,1412 @@
 {
-  "name": "tematikX017",
-  "path": "Cerita Baru/tematikX017",
+  "name": "Gratis Tapi Tak Ada yang Mau",
+  "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau",
   "files": [
     {
       "name": "Ban_Bekas.md",
       "title": "Kronik Kesialan Empat Lingkaran Karet",
-      "path": "Cerita Baru/tematikX017/Ban_Bekas.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Ban_Bekas.md",
       "lastModifiedDate": "2025-06-12T01:12:24+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Bawang_Putih.md",
       "title": "Tragedi di Gang Buntu Nomor Tujuh",
-      "path": "Cerita Baru/tematikX017/Bawang_Putih.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Bawang_Putih.md",
       "lastModifiedDate": "2025-06-12T13:57:07+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "Beras.md",
+      "title": "Satu Karung Kebosanan Murni",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Beras.md",
+      "lastModifiedDate": "2025-06-13T13:56:38.168340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "Cendol.md",
       "title": "Sebuah Argumen di Bawah Pohon Nangka",
-      "path": "Cerita Baru/tematikX017/Cendol.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Cendol.md",
       "lastModifiedDate": "2025-06-12T15:29:56.936875+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Gema Batin di Lorong Supermarket",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-13T14:17:13.182890+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Ikan_tuna.md",
       "title": "Seekor Ikan yang Sebaiknya Ditolak",
-      "path": "Cerita Baru/tematikX017/Ikan_tuna.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Ikan_tuna.md",
       "lastModifiedDate": "2025-06-12T14:57:00.194995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Alat yang Menghitung Harga Segalanya",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Kalkulator.md",
+      "lastModifiedDate": "2025-06-13T14:33:51.058053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Masalah Seukuran Tiga Gerbong",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-13T13:29:45.172439+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Tawaran yang Terlalu Murah Hati",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-13T14:50:41.372535+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Korek_Api.md",
       "title": "Konsekuensi Tak Terduga dari Sebuah Benda Menyala",
-      "path": "Cerita Baru/tematikX017/Korek_Api.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Korek_Api.md",
       "lastModifiedDate": "2025-06-12T22:26:10.447939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Kisah Tentang Ikatan yang Terlalu Erat",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Lem_Super.md",
+      "lastModifiedDate": "2025-06-13T14:46:02.774096+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Menu_sarapan.md",
       "title": "Ketika Omelet Menawarkan Pilihan Karir",
-      "path": "Cerita Baru/tematikX017/Menu_sarapan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Menu_sarapan.md",
       "lastModifiedDate": "2025-06-12T22:17:14.961238+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Nyamuk.md",
       "title": "Kisah Secangkir Ambisi yang Gatal",
-      "path": "Cerita Baru/tematikX017/Nyamuk.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Nyamuk.md",
       "lastModifiedDate": "2025-06-12T21:45:41.299140+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Pelelangan.md",
       "title": "Hadiah Paling Murah di Seluruh Semesta",
-      "path": "Cerita Baru/tematikX017/Pelelangan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Pelelangan.md",
       "lastModifiedDate": "2025-06-12T13:43:57+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Permen_Karet.md",
       "title": "Sebuah Transaksi Akustik yang Gagal Total",
-      "path": "Cerita Baru/tematikX017/Permen_Karet.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Permen_Karet.md",
       "lastModifiedDate": "2025-06-12T16:23:24.670671+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "Sandal_Jepit.md",
+      "title": "Kisah Bising Sepasang Alas Kaki Biru",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-13T14:14:14.859607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "Sikat_Gigi.md",
       "title": "Harga Sebuah Senyuman Lebar",
-      "path": "Cerita Baru/tematikX017/Sikat_Gigi.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/Sikat_Gigi.md",
       "lastModifiedDate": "2025-06-12T16:17:27.951536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Sebuah Masalah Gizi Skala Astronomi",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/TempeTahu.md",
+      "lastModifiedDate": "2025-06-13T13:38:53.003029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Sebuah Teori Tentang Gravitasi dan Gorden",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-13T14:43:09.608279+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "air_putih.md",
       "title": "Seni Menghindari Anugerah",
-      "path": "Cerita Baru/tematikX017/air_putih.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/air_putih.md",
       "lastModifiedDate": "2025-06-12T15:59:41.532097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Misteri Benda-Benda yang Ingin Cuti Selamanya",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/alat_kantor.md",
+      "lastModifiedDate": "2025-06-13T13:34:14.808745+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "alun-alun.md",
       "title": "Sebuah Warisan yang Lebih Baik Ditolak",
-      "path": "Cerita Baru/tematikX017/alun-alun.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/alun-alun.md",
       "lastModifiedDate": "2025-06-12T15:28:29.640392+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "anak_magang.md",
       "title": "Sebuah Kisah Tentang Kopi dan Konsekuensi",
-      "path": "Cerita Baru/tematikX017/anak_magang.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/anak_magang.md",
       "lastModifiedDate": "2025-06-12T22:20:19.213145+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "anggota_DPR.md",
       "title": "Sebuah Masalah Dengan Proporsi Legislatif",
-      "path": "Cerita Baru/tematikX017/anggota_DPR.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/anggota_DPR.md",
       "lastModifiedDate": "2025-06-12T16:26:18.883749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Kisah Tentang Kopi dan Algoritma yang Kejam",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/angka_sial.md",
+      "lastModifiedDate": "2025-06-13T14:12:44.729599+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "antrian_panjang.md",
       "title": "Sebuah Penawaran yang Terlalu Murah untuk Diambil",
-      "path": "Cerita Baru/tematikX017/antrian_panjang.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/antrian_panjang.md",
       "lastModifiedDate": "2025-06-12T15:58:13.156991+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "apokalips_zombie.md",
       "title": "Tawaran Paling Merepotkan Sepanjang Sejarah Kompleks Perumahan",
-      "path": "Cerita Baru/tematikX017/apokalips_zombie.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/apokalips_zombie.md",
       "lastModifiedDate": "2025-06-12T00:42:49+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "asinanacar.md",
       "title": "Kisah Tragis Sendok yang Lelah",
-      "path": "Cerita Baru/tematikX017/asinanacar.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/asinanacar.md",
       "lastModifiedDate": "2025-06-12T22:52:52.849375+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "aspirin.md",
       "title": "Sebuah Penolakan Penuh Prinsip di Frekuensi Rendah",
-      "path": "Cerita Baru/tematikX017/aspirin.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/aspirin.md",
       "lastModifiedDate": "2025-06-12T13:50:31+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "audisi_superhero.md",
       "title": "Ketika Takdir Mengetuk dengan Brosur Fotokopian",
-      "path": "Cerita Baru/tematikX017/audisi_superhero.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/audisi_superhero.md",
       "lastModifiedDate": "2025-06-12T16:21:56.111585+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "babi_hutan.md",
+      "title": "Ketika Urusan Pekarangan Menjadi Rumit",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/babi_hutan.md",
+      "lastModifiedDate": "2025-06-13T14:49:10.671827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "bajak_laut.md",
       "title": "Masalahnya Bukan di Gratisnya",
-      "path": "Cerita Baru/tematikX017/bajak_laut.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/bajak_laut.md",
       "lastModifiedDate": "2025-06-12T16:12:56.863796+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "baju_hazmat.md",
       "title": "Pakaian Pelindung dari Martabat Diri",
-      "path": "Cerita Baru/tematikX017/baju_hazmat.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/baju_hazmat.md",
       "lastModifiedDate": "2025-06-12T21:51:33.643281+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "baju_selam.md",
       "title": "Sebuah Warisan yang Terlalu Kedap Air",
-      "path": "Cerita Baru/tematikX017/baju_selam.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/baju_selam.md",
       "lastModifiedDate": "2025-06-12T22:46:55.362784+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "baking_soda.md",
       "title": "Sebuah Risalah Tentang Sodium Bikarbonat dan Martabat yang Terkikis",
-      "path": "Cerita Baru/tematikX017/baking_soda.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/baking_soda.md",
       "lastModifiedDate": "2025-06-12T22:32:02.333998+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "balsem_gosok.md",
       "title": "Sebuah Tawaran yang Lebih Baik Ditolak",
-      "path": "Cerita Baru/tematikX017/balsem_gosok.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/balsem_gosok.md",
       "lastModifiedDate": "2025-06-12T23:00:16.710286+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "baterai.md",
+      "title": "Sebuah Kesalahan Filantropis di Gang Melati",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/baterai.md",
+      "lastModifiedDate": "2025-06-13T14:15:42.939590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "beton.md",
       "title": "Sebuah Monumen yang Tidak Pernah Diminta",
-      "path": "Cerita Baru/tematikX017/beton.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/beton.md",
       "lastModifiedDate": "2025-06-12T15:56:42.633367+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "bintang_laut.md",
       "title": "Polemik Lima Sudut di Teras Rumah",
-      "path": "Cerita Baru/tematikX017/bintang_laut.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/bintang_laut.md",
       "lastModifiedDate": "2025-06-12T23:04:47.348310+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "bis_kota.md",
+      "title": "Sebuah Tawaran yang Terlalu Baik untuk Ditolak",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/bis_kota.md",
+      "lastModifiedDate": "2025-06-13T14:06:39.243527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "bonsai.md",
       "title": "Sebuah Hadiah yang Lebih Mirip Hukuman",
-      "path": "Cerita Baru/tematikX017/bonsai.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/bonsai.md",
       "lastModifiedDate": "2025-06-12T15:06:33.196546+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "budaya_amerika_(americana).md",
       "title": "Kisah Penawaran yang Lebih Sulit Ditolak Daripada Diterima",
-      "path": "Cerita Baru/tematikX017/budaya_amerika_(americana).md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/budaya_amerika_(americana).md",
       "lastModifiedDate": "2025-06-12T13:47:13+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "budaya_mesir_kuno.md",
       "title": "Sebuah Penawaran yang Terlalu Piramidal untuk Ditolak",
-      "path": "Cerita Baru/tematikX017/budaya_mesir_kuno.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/budaya_mesir_kuno.md",
       "lastModifiedDate": "2025-06-12T16:08:27.742548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Sebuah Masalah Kelayakan yang Berdenting",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/bumper_cars.md",
+      "lastModifiedDate": "2025-06-13T13:41:51.619740+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "bunga_bangkai.md",
       "title": "Babad Wangi yang Tidak Diharapkan",
-      "path": "Cerita Baru/tematikX017/bunga_bangkai.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/bunga_bangkai.md",
       "lastModifiedDate": "2025-06-12T15:03:39.059594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Sebuah Tawaran yang Terlalu Cerah",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-13T14:05:12.494320+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "burung_pemakan_bangkai.md",
       "title": "Solusi Ekologis di Teras Tetangga",
-      "path": "Cerita Baru/tematikX017/burung_pemakan_bangkai.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/burung_pemakan_bangkai.md",
       "lastModifiedDate": "2025-06-12T13:52:11+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "cabai.md",
+      "title": "Sebuah Kisah Tentang Kedermawanan yang Terlalu Jujur",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/cabai.md",
+      "lastModifiedDate": "2025-06-13T14:44:34.652218+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "capybara.md",
       "title": "Sebuah Studi Kasus tentang Keberuntungan yang Salah Alamat",
-      "path": "Cerita Baru/tematikX017/capybara.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/capybara.md",
       "lastModifiedDate": "2025-06-12T21:53:01.214230+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "cara_baru_pengawetan_makanan.md",
       "title": "Ketika Teknologi Bertemu Patah Hati Skala Mikro",
-      "path": "Cerita Baru/tematikX017/cara_baru_pengawetan_makanan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/cara_baru_pengawetan_makanan.md",
       "lastModifiedDate": "2025-06-12T16:14:27.032333+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "caviar.md",
       "title": "Hadiah yang Lebih Merepotkan dari Utang Pinjol",
-      "path": "Cerita Baru/tematikX017/caviar.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/caviar.md",
       "lastModifiedDate": "2025-06-12T16:18:56.442289+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "cengkeh.md",
+      "title": "Aroma Penyesalan di Pagi Hari",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/cengkeh.md",
+      "lastModifiedDate": "2025-06-13T14:40:01.236547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Sebuah Hadiah yang Lebih Baik Ditolak",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-13T14:24:39.784437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "cosplay.md",
       "title": "Sebuah Baju Zirah dan Konsekuensi Puitisnya",
-      "path": "Cerita Baru/tematikX017/cosplay.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/cosplay.md",
       "lastModifiedDate": "2025-06-12T22:14:20.802636+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "cumi-cumi.md",
       "title": "Teori Relativitas Kesialan",
-      "path": "Cerita Baru/tematikX017/cumi-cumi.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/cumi-cumi.md",
       "lastModifiedDate": "2025-06-12T22:15:48.933419+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "dadu.md",
       "title": "Kenapa Pak RT Ngotot Menyingkirkan Benda Kecil Itu",
-      "path": "Cerita Baru/tematikX017/dadu.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/dadu.md",
       "lastModifiedDate": "2025-06-12T15:16:49.558426+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "daerah_kutub.md",
       "title": "Sebuah Penawaran yang Terlalu Dingin untuk Ditolak",
-      "path": "Cerita Baru/tematikX017/daerah_kutub.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/daerah_kutub.md",
       "lastModifiedDate": "2025-06-12T22:36:26.984201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Sebuah Penolakan Terhadap Keresahan",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/daun_kering.md",
+      "lastModifiedDate": "2025-06-13T13:40:24.302431+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "daur_ulang.md",
       "title": "Sebuah Kotak Berisi Nostalgia Orang Lain",
-      "path": "Cerita Baru/tematikX017/daur_ulang.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/daur_ulang.md",
       "lastModifiedDate": "2025-06-12T22:30:32.027847+00:00",
       "readingTimeMinutes": 6
     },
     {
       "name": "dosen_filsafat.md",
       "title": "Kutukan Hadiah Paling Bergengsi",
-      "path": "Cerita Baru/tematikX017/dosen_filsafat.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/dosen_filsafat.md",
       "lastModifiedDate": "2025-06-12T22:49:54.545708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Ketika Guntur Menyambar di Ruang Tamu",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/drama_berseri.md",
+      "lastModifiedDate": "2025-06-13T14:38:29.188703+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "durian.md",
       "title": "Buah yang Datang dengan Manual Penggunaan 300 Halaman",
-      "path": "Cerita Baru/tematikX017/durian.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/durian.md",
       "lastModifiedDate": "2025-06-12T21:41:28.374384+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "efek_placebo.md",
       "title": "Sebotol Keyakinan yang Terlalu Jujur",
-      "path": "Cerita Baru/tematikX017/efek_placebo.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/efek_placebo.md",
       "lastModifiedDate": "2025-06-12T13:55:35+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "es_campur.md",
+      "title": "Kisah Gema yang Tak Diundang",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/es_campur.md",
+      "lastModifiedDate": "2025-06-13T14:36:58.594027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "es_krim.md",
       "title": "Sebuah Tawaran yang Terlalu Dingin Untuk Ditolak",
-      "path": "Cerita Baru/tematikX017/es_krim.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/es_krim.md",
       "lastModifiedDate": "2025-06-12T22:06:20.229003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Apresiasi yang Agak Keliru",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/fans_club.md",
+      "lastModifiedDate": "2025-06-13T13:43:21.551538+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "food_court.md",
       "title": "Sebuah Warisan yang Lebih Baik Ditolak",
-      "path": "Cerita Baru/tematikX017/food_court.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/food_court.md",
       "lastModifiedDate": "2025-06-12T16:16:00.579798+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "fosil.md",
       "title": "Hadiah yang Sebaiknya Ditolak Saja",
-      "path": "Cerita Baru/tematikX017/fosil.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/fosil.md",
       "lastModifiedDate": "2025-06-12T16:11:32.177775+00:00",
       "readingTimeMinutes": 6
     },
     {
       "name": "ganggang.md",
       "title": "Seni Memberi Sesuatu yang Tidak Diinginkan",
-      "path": "Cerita Baru/tematikX017/ganggang.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/ganggang.md",
       "lastModifiedDate": "2025-06-12T22:07:51.382433+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "geografi.md",
       "title": "Sebuah Kisah Tentang Hadiah yang Sebaiknya Ditolak",
-      "path": "Cerita Baru/tematikX017/geografi.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/geografi.md",
       "lastModifiedDate": "2025-06-12T22:57:20.221110+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "gosip_selebriti.md",
       "title": "Masalah Rembesan di Plafon Kamar Mandi",
-      "path": "Cerita Baru/tematikX017/gosip_selebriti.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/gosip_selebriti.md",
       "lastModifiedDate": "2025-06-12T22:28:59.863776+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "gula_pasir.md",
       "title": "Insiden Butiran Kristal di Persimpangan Jalan",
-      "path": "Cerita Baru/tematikX017/gula_pasir.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/gula_pasir.md",
       "lastModifiedDate": "2025-06-12T22:54:14.919351+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Trofi yang Terus Mendidih",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-13T14:11:12.013949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "halloween.md",
       "title": "Perihal Paket Kejutan yang Tak Pernah Dipesan",
-      "path": "Cerita Baru/tematikX017/halloween.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/halloween.md",
       "lastModifiedDate": "2025-06-12T16:09:57.312131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Transaksi Paling Tidak Menguntungkan di Sejarah Semesta",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/hantu.md",
+      "lastModifiedDate": "2025-06-13T13:50:48.283016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Kisah Tentang Bonsai dan Cakar yang Tak Diundang",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/hewan_purba.md",
+      "lastModifiedDate": "2025-06-13T13:37:16.115988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Perihal Selada dan Kewajiban Kosmik",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/hidroponik.md",
+      "lastModifiedDate": "2025-06-13T14:52:09.449066+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "higienitas.md",
       "title": "Sebuah Misi Pemberantasan Aroma Pribadi",
-      "path": "Cerita Baru/tematikX017/higienitas.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/higienitas.md",
       "lastModifiedDate": "2025-06-12T15:08:01.104523+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "hompimpa.md",
       "title": "Tragedi Satu Tangan di Atas yang Lainnya",
-      "path": "Cerita Baru/tematikX017/hompimpa.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/hompimpa.md",
       "lastModifiedDate": "2025-06-12T01:15:29+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "hukum_fisika.md",
       "title": "Kisah Pak Tiko dan Promosi Gagal dari Dimensi Lain",
-      "path": "Cerita Baru/tematikX017/hukum_fisika.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/hukum_fisika.md",
       "lastModifiedDate": "2025-06-12T15:25:33.721233+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "igloo.md",
       "title": "Tragedi Benda Dingin di Iklim Tropis",
-      "path": "Cerita Baru/tematikX017/igloo.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/igloo.md",
       "lastModifiedDate": "2025-06-12T15:42:00.766278+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "ikan_asin.md",
       "title": "Aroma yang Menggugat Martabat",
-      "path": "Cerita Baru/tematikX017/ikan_asin.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/ikan_asin.md",
       "lastModifiedDate": "2025-06-12T15:15:13.714130+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "ikan_bandeng.md",
+      "title": "Bencana Dapur Skala Tektonik",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-13T14:56:43.503279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "ikan_hiu.md",
       "title": "Kisah Hadiah Utama yang Lebih Baik Ditolak Saja",
-      "path": "Cerita Baru/tematikX017/ikan_hiu.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/ikan_hiu.md",
       "lastModifiedDate": "2025-06-12T16:27:45.276685+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "info_genetikDNA.md",
       "title": "Sebaiknya Tidak Tahu Daripada Tahu Gratis",
-      "path": "Cerita Baru/tematikX017/info_genetikDNA.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/info_genetikDNA.md",
       "lastModifiedDate": "2025-06-12T14:00:16+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Sebuah Ode untuk Jari yang Kram",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-13T13:58:08.737266+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "irigasi.md",
       "title": "Sebuah Tawaran yang Terlalu Banyak Berkata-kata",
-      "path": "Cerita Baru/tematikX017/irigasi.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/irigasi.md",
       "lastModifiedDate": "2025-06-12T22:58:48.018497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Satu Gigitan Menuju Pencerahan Wijen",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-13T14:53:42.917556+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "jaringan_server.md",
       "title": "Warisan yang Tidak Pernah Diminta",
-      "path": "Cerita Baru/tematikX017/jaringan_server.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/jaringan_server.md",
       "lastModifiedDate": "2025-06-12T22:33:31.828371+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "junk_food.md",
       "title": "Anomali Gastronomi di Atas Lembah",
-      "path": "Cerita Baru/tematikX017/junk_food.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/junk_food.md",
       "lastModifiedDate": "2025-06-12T16:02:39.099016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Anomali di Pagi Hari yang Terlalu Bersemangat",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kafein.md",
+      "lastModifiedDate": "2025-06-13T14:18:39.100758+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kamera_polaroid.md",
       "title": "Kisah Sebuah Koreksi Spontan",
-      "path": "Cerita Baru/tematikX017/kamera_polaroid.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kamera_polaroid.md",
       "lastModifiedDate": "2025-06-12T21:47:04.324185+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kamus.md",
       "title": "Kisah Benda Paling Murah Hati di Muka Bumi",
-      "path": "Cerita Baru/tematikX017/kamus.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kamus.md",
       "lastModifiedDate": "2025-06-12T13:54:05+00:00",
       "readingTimeMinutes": 6
     },
     {
+      "name": "kapal_selam.md",
+      "title": "Sebuah Warisan yang Lebih Baik Dibiarkan Tenggelam",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kapal_selam.md",
+      "lastModifiedDate": "2025-06-13T14:32:18.666903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "karat_logam.md",
       "title": "Sebuah Ode untuk Oksidasi yang Gagal Total",
-      "path": "Cerita Baru/tematikX017/karat_logam.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/karat_logam.md",
       "lastModifiedDate": "2025-06-12T16:01:11.715396+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "karet_gelang.md",
       "title": "Melodi yang Tak Kunjung Usai dan Konspirasi Alat Tulis Kantor",
-      "path": "Cerita Baru/tematikX017/karet_gelang.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/karet_gelang.md",
       "lastModifiedDate": "2025-06-12T15:50:52.442898+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "karnaval.md",
+      "title": "Hadiah yang Terus Memberi",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/karnaval.md",
+      "lastModifiedDate": "2025-06-13T13:31:20.706662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "kartu_kredit.md",
       "title": "Konsekuensi dari Satu Gesekan Saja",
-      "path": "Cerita Baru/tematikX017/kartu_kredit.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kartu_kredit.md",
       "lastModifiedDate": "2025-06-12T16:24:51.863102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Ketika Hangat Berarti Mundur",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-13T13:49:19.123122+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kebosanan.md",
       "title": "Sebuah Perdebatan Mengenai Ketiadaan Stimulus di Persimpangan Jalan",
-      "path": "Cerita Baru/tematikX017/kebosanan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kebosanan.md",
       "lastModifiedDate": "2025-06-12T13:48:49+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kedinginan.md",
       "title": "Sebuah Inovasi yang Terlalu Harfiah",
-      "path": "Cerita Baru/tematikX017/kedinginan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kedinginan.md",
       "lastModifiedDate": "2025-06-12T15:10:49.468356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Sebuah Proposisi Bisnis yang Terlalu Murah Hati",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kegalauan.md",
+      "lastModifiedDate": "2025-06-13T14:08:06.009694+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kehausan.md",
       "title": "Sebuah Inovasi yang Sebaiknya Tetap Menjadi Ide",
-      "path": "Cerita Baru/tematikX017/kehausan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kehausan.md",
       "lastModifiedDate": "2025-06-12T15:53:46.629506+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Ketika Kenikmatan Terakhir Telah Direnggut",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kekenyangan.md",
+      "lastModifiedDate": "2025-06-13T13:32:43.943611+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kelelawar.md",
       "title": "Proposal Bisnis di Teras Rumah Saat Senja",
-      "path": "Cerita Baru/tematikX017/kelelawar.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kelelawar.md",
       "lastModifiedDate": "2025-06-12T15:22:34.998115+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepadatan_penduduk.md",
       "title": "Tentang Hadiah yang Sebaiknya Ditolak",
-      "path": "Cerita Baru/tematikX017/kepadatan_penduduk.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kepadatan_penduduk.md",
       "lastModifiedDate": "2025-06-12T15:36:01.949618+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepala_ikan.md",
       "title": "Sebuah Masalah Akustik Skala Kecil",
-      "path": "Cerita Baru/tematikX017/kepala_ikan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kepala_ikan.md",
       "lastModifiedDate": "2025-06-12T15:46:16.705308+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepiting.md",
       "title": "Sebuah Tawaran yang Terlalu Enak untuk Ditolak, dan Memang Seharusnya Ditolak",
-      "path": "Cerita Baru/tematikX017/kepiting.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kepiting.md",
       "lastModifiedDate": "2025-06-12T22:42:27.776016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Teori Konspirasi Rasa Bawang",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/keripik.md",
+      "lastModifiedDate": "2025-06-13T13:59:38.268162+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kesepian.md",
       "title": "Sebuah Tawaran yang Lebih Buruk dari Sambal Tanpa Cabai",
-      "path": "Cerita Baru/tematikX017/kesepian.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kesepian.md",
       "lastModifiedDate": "2025-06-12T15:55:18.217540+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kloning_makhluk.md",
       "title": "Ketika Hadiah Gratis Membawa Bon Pembelian Malu",
-      "path": "Cerita Baru/tematikX017/kloning_makhluk.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kloning_makhluk.md",
       "lastModifiedDate": "2025-06-12T15:13:48.709303+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "klub_debat.md",
       "title": "Sebuah Paket yang Lebih Baik Ditolak",
-      "path": "Cerita Baru/tematikX017/klub_debat.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/klub_debat.md",
       "lastModifiedDate": "2025-06-12T01:25:32+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Sebuah Tawaran yang Terlalu Basah untuk Ditolak",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kolam_renang.md",
+      "lastModifiedDate": "2025-06-13T14:26:13.746194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Sebuah Masalah Filateli yang Agak Rumit",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-13T13:44:51.576401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Tawaran yang Terlalu Rendah Untuk Ditolak",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-13T14:27:42.305083+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "komik_jepang_(manga).md",
       "title": "Ketika Gravitasi Membaca Komik",
-      "path": "Cerita Baru/tematikX017/komik_jepang_(manga).md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/komik_jepang_(manga).md",
       "lastModifiedDate": "2025-06-12T15:09:30.725739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Satu Cangkir Pencerahan yang Tidak Diinginkan",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kopi_instan.md",
+      "lastModifiedDate": "2025-06-13T13:55:12.128827+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kotak_pensil.md",
       "title": "Beban Biru Langit Berhias Awan Cumulonimbus",
-      "path": "Cerita Baru/tematikX017/kotak_pensil.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kotak_pensil.md",
       "lastModifiedDate": "2025-06-12T23:03:13.708271+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kubus_rubik.md",
       "title": "Sebuah Benda yang Lebih Dihindari Daripada Tagihan Kartu Kredit",
-      "path": "Cerita Baru/tematikX017/kubus_rubik.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kubus_rubik.md",
       "lastModifiedDate": "2025-06-12T22:12:49.602968+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kuliner_ekstrem.md",
       "title": "Sebuah Tragedi yang Ditawarkan Cuma-Cuma",
-      "path": "Cerita Baru/tematikX017/kuliner_ekstrem.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/kuliner_ekstrem.md",
       "lastModifiedDate": "2025-06-12T15:40:33.907634+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lagu_anak-anak.md",
       "title": "Harga Sebuah Melodi Gratis",
-      "path": "Cerita Baru/tematikX017/lagu_anak-anak.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/lagu_anak-anak.md",
       "lastModifiedDate": "2025-06-12T22:04:48.181773+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lampu_petromax.md",
       "title": "Sebuah Ode untuk Kekecewaan Bertekanan Tinggi",
-      "path": "Cerita Baru/tematikX017/lampu_petromax.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/lampu_petromax.md",
       "lastModifiedDate": "2025-06-12T21:44:18.738533+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lapangan_kosong.md",
       "title": "Kepemilikan yang Lebih Buruk dari Utang Pinjol",
-      "path": "Cerita Baru/tematikX017/lapangan_kosong.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/lapangan_kosong.md",
       "lastModifiedDate": "2025-06-12T22:55:45.706681+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "lebah.md",
       "title": "Sebuah Tawaran yang Terlalu Banyak Dengungnya",
-      "path": "Cerita Baru/tematikX017/lebah.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/lebah.md",
       "lastModifiedDate": "2025-06-12T15:44:46.982637+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lemak_nabati.md",
       "title": "Ketika Kemakmuran Mengetuk Pintu Terlalu Keras",
-      "path": "Cerita Baru/tematikX017/lemak_nabati.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/lemak_nabati.md",
       "lastModifiedDate": "2025-06-12T22:51:26.576737+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "lumba-lumba.md",
       "title": "Sebuah Kesalahan Strategis Berukuran Mamalia",
-      "path": "Cerita Baru/tematikX017/lumba-lumba.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/lumba-lumba.md",
       "lastModifiedDate": "2025-06-12T21:39:55.815595+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "majalah_fesyen.md",
       "title": "Sebuah Perangkap Berkilau di Atas Rak Majalah",
-      "path": "Cerita Baru/tematikX017/majalah_fesyen.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/majalah_fesyen.md",
       "lastModifiedDate": "2025-06-12T15:02:05.794485+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "makanan_beku.md",
       "title": "Sebuah Melodi yang Lebih Dingin dari Es",
-      "path": "Cerita Baru/tematikX017/makanan_beku.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/makanan_beku.md",
       "lastModifiedDate": "2025-06-12T15:05:05.386071+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "makanan_impor.md",
       "title": "Ketika Merpati Lebih Paham Fisika Kuantum",
-      "path": "Cerita Baru/tematikX017/makanan_impor.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/makanan_impor.md",
       "lastModifiedDate": "2025-06-12T22:01:51.521411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Logika Bening di Balik Belimbing Wuluh",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/manisan.md",
+      "lastModifiedDate": "2025-06-13T14:55:16.679779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Masalah Datang Tanpa Ongkos Kirim",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/manusia_purba.md",
+      "lastModifiedDate": "2025-06-13T14:29:13.284637+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "marketing.md",
       "title": "Aset Tak Berwujud yang Sebaiknya Tetap Tak Terlihat",
-      "path": "Cerita Baru/tematikX017/marketing.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/marketing.md",
       "lastModifiedDate": "2025-06-12T22:40:57.968808+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "medusa.md",
+      "title": "Masalah Tetangga Sebelah Bukan Apa-Apa Dibanding Ini",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/medusa.md",
+      "lastModifiedDate": "2025-06-13T14:47:37.903311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "meme_di_internet.md",
       "title": "Sebuah Risalah Tentang Nilai dan Seekor Kucing yang Berjoget",
-      "path": "Cerita Baru/tematikX017/meme_di_internet.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/meme_di_internet.md",
       "lastModifiedDate": "2025-06-12T22:24:40.140186+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "mengantuk.md",
       "title": "Insomnia Bukan Lagi Masalah Utama",
-      "path": "Cerita Baru/tematikX017/mengantuk.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/mengantuk.md",
       "lastModifiedDate": "2025-06-12T15:37:31.888098+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "mental_baja.md",
       "title": "Sebuah Argumen Tentang Kerupuk yang Terlalu Keras",
-      "path": "Cerita Baru/tematikX017/mental_baja.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/mental_baja.md",
       "lastModifiedDate": "2025-06-12T15:19:45.802467+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "mentega.md",
       "title": "Kisah Pria yang Menjadi Narator Hidupnya Sendiri",
-      "path": "Cerita Baru/tematikX017/mentega.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/mentega.md",
       "lastModifiedDate": "2025-06-12T15:31:32.126009+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "mesin_jet.md",
       "title": "Hadiah yang Sebaiknya Ditolak",
-      "path": "Cerita Baru/tematikX017/mesin_jet.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/mesin_jet.md",
       "lastModifiedDate": "2025-06-12T13:45:35+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Kisah Tentang Kemandirian Energi dan Bunga Kamboja",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/mesin_uap.md",
+      "lastModifiedDate": "2025-06-13T14:30:42.517327+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Hadiah yang Sebaiknya Ditolak dengan Sopan",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/minotaur.md",
+      "lastModifiedDate": "2025-06-13T14:20:11.749037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "minuman_kaleng.md",
       "title": "Sebuah Keputusan Sepele di Lorong Parkir 4B",
-      "path": "Cerita Baru/tematikX017/minuman_kaleng.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/minuman_kaleng.md",
       "lastModifiedDate": "2025-06-12T01:28:34+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "minuman_soda.md",
+      "title": "Warisan Berkarbonasi Pak Tirtayasa",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/minuman_soda.md",
+      "lastModifiedDate": "2025-06-13T14:03:40.769506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "minyak_goreng.md",
       "title": "Ketika Bintang Jatuh ke Dalam Wajan",
-      "path": "Cerita Baru/tematikX017/minyak_goreng.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/minyak_goreng.md",
       "lastModifiedDate": "2025-06-12T23:01:46.283383+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "msg_(monosodium_glutamat).md",
       "title": "Ketika Kelezatan Menjadi Terlalu Jujur",
-      "path": "Cerita Baru/tematikX017/msg_(monosodium_glutamat).md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/msg_(monosodium_glutamat).md",
       "lastModifiedDate": "2025-06-12T01:16:56+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "mumi_mesir.md",
       "title": "Sebuah Masalah Berusia Empat Ribu Tahun",
-      "path": "Cerita Baru/tematikX017/mumi_mesir.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/mumi_mesir.md",
       "lastModifiedDate": "2025-06-12T15:00:41.409505+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "naga_(sungguhan).md",
       "title": "Ketika Warisan Bukan Hanya Sekadar Tanah dan Emas",
-      "path": "Cerita Baru/tematikX017/naga_(sungguhan).md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/naga_(sungguhan).md",
       "lastModifiedDate": "2025-06-12T15:12:15.229548+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "neanderthal.md",
+      "title": "Hadiah Utama yang Tidak Tercantum di Brosur",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/neanderthal.md",
+      "lastModifiedDate": "2025-06-13T13:52:26.560176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "nitrogen_cair.md",
       "title": "Sebuah Visi yang Terlalu Dingin",
-      "path": "Cerita Baru/tematikX017/nitrogen_cair.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/nitrogen_cair.md",
       "lastModifiedDate": "2025-06-12T21:48:33.423805+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "pabrik.md",
       "title": "Warisan yang Lebih Lengket dari Selai",
-      "path": "Cerita Baru/tematikX017/pabrik.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/pabrik.md",
       "lastModifiedDate": "2025-06-12T16:05:36.186697+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "pameran_budaya.md",
+      "title": "Sebuah Tiket Menuju Penyesalan Abadi",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-13T14:01:13.957760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "papan_reklame.md",
       "title": "Monumen Untuk Rasa Cukup",
-      "path": "Cerita Baru/tematikX017/papan_reklame.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/papan_reklame.md",
       "lastModifiedDate": "2025-06-12T01:13:55+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "paracetamol.md",
       "title": "Elegi Kepala Berdenyut dan Kearifan yang Tak Diundang",
-      "path": "Cerita Baru/tematikX017/paracetamol.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/paracetamol.md",
       "lastModifiedDate": "2025-06-12T21:50:08.221755+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "partikel_subatomik.md",
       "title": "Hadiah yang Lebih Merepotkan Daripada Utang Pinjol",
-      "path": "Cerita Baru/tematikX017/partikel_subatomik.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/partikel_subatomik.md",
       "lastModifiedDate": "2025-06-12T21:57:26.282973+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "pembaca_berita.md",
       "title": "Di Balik Setiap Angka Ada Sebuah Berita",
-      "path": "Cerita Baru/tematikX017/pembaca_berita.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/pembaca_berita.md",
       "lastModifiedDate": "2025-06-12T15:49:21.966027+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "penemuan_bersejarah.md",
       "title": "Sebuah Masalah Sebesar Lubang di Halaman Belakang",
-      "path": "Cerita Baru/tematikX017/penemuan_bersejarah.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/penemuan_bersejarah.md",
       "lastModifiedDate": "2025-06-12T22:34:59.549972+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "penghapus_karet.md",
       "title": "Sebuah Alat Tulis dan Konsekuensi Pintu yang Hilang",
-      "path": "Cerita Baru/tematikX017/penghapus_karet.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/penghapus_karet.md",
       "lastModifiedDate": "2025-06-12T22:23:09.318920+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "penjual_kaki_lima.md",
       "title": "Sebuah Penghargaan yang Tidak Tertera dalam Kontrak Kerja",
-      "path": "Cerita Baru/tematikX017/penjual_kaki_lima.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/penjual_kaki_lima.md",
       "lastModifiedDate": "2025-06-12T22:00:19.795727+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "percetakan.md",
       "title": "Sebuah Warisan yang Lebih Baik Dikubur Saja",
-      "path": "Cerita Baru/tematikX017/percetakan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/percetakan.md",
       "lastModifiedDate": "2025-06-12T15:24:04.157346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Pusaka Keluarga yang Bikin Masuk Angin",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-13T13:46:24.240037+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "perjalanan_antariksa.md",
       "title": "Sebuah Presentasi Mengenai Kesempatan Emas dan Pot Bunga",
-      "path": "Cerita Baru/tematikX017/perjalanan_antariksa.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/perjalanan_antariksa.md",
       "lastModifiedDate": "2025-06-12T22:27:36.541318+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "permainan_monopoli.md",
       "title": "Kisah Kotak Pandora Beraroma Karton Bekas",
-      "path": "Cerita Baru/tematikX017/permainan_monopoli.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/permainan_monopoli.md",
       "lastModifiedDate": "2025-06-12T21:55:58.736412+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "persaingan_antar_kementrian.md",
       "title": "Proyek Agung Dua Takhta di Taman Kota",
-      "path": "Cerita Baru/tematikX017/persaingan_antar_kementrian.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/persaingan_antar_kementrian.md",
       "lastModifiedDate": "2025-06-12T16:07:02.126776+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "persilangan_hewan_antar-spesies.md",
       "title": "Sebuah Masalah Aerodinamis di Rapat RT",
-      "path": "Cerita Baru/tematikX017/persilangan_hewan_antar-spesies.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/persilangan_hewan_antar-spesies.md",
       "lastModifiedDate": "2025-06-12T21:58:51.297311+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "piramid.md",
       "title": "Sebuah Masalah Berbentuk Segitiga Sama Kaki",
-      "path": "Cerita Baru/tematikX017/piramid.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/piramid.md",
       "lastModifiedDate": "2025-06-12T22:44:02.567378+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "pohon_sakura.md",
       "title": "Sebuah Penawaran yang Terlalu Indah untuk Ditolak, dan Memang Seharusnya Begitu",
-      "path": "Cerita Baru/tematikX017/pohon_sakura.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/pohon_sakura.md",
       "lastModifiedDate": "2025-06-12T22:11:23.751003+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "proposal_bisnis.md",
+      "title": "Kisah Fotokopian Terkutuk dan Kesialan yang Dioper-oper",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-13T14:21:39.012968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "rapat_rutin.md",
       "title": "Gema Abadi yang Tak Pernah Diinginkan",
-      "path": "Cerita Baru/tematikX017/rapat_rutin.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/rapat_rutin.md",
       "lastModifiedDate": "2025-06-12T15:18:20.971451+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "restoran.md",
       "title": "Kisah Tentang Garpu yang Terlalu Berat",
-      "path": "Cerita Baru/tematikX017/restoran.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/restoran.md",
       "lastModifiedDate": "2025-06-12T01:19:55+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "roller_coaster.md",
       "title": "Sebuah Kisah Tentang Kedermawanan yang Terlalu Vertikal",
-      "path": "Cerita Baru/tematikX017/roller_coaster.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/roller_coaster.md",
       "lastModifiedDate": "2025-06-12T22:21:42.478840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Bencana yang Tumbuh dari Halaman Sebelah",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/rumput.md",
+      "lastModifiedDate": "2025-06-13T14:35:21.282543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Anomali Tiga Detik di Ujung Jari",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-13T20:15:38.600774+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "saluran_got.md",
       "title": "Warisan Pipa Maestro Pangarso",
-      "path": "Cerita Baru/tematikX017/saluran_got.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/saluran_got.md",
       "lastModifiedDate": "2025-06-12T21:42:50.511278+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "sambal_pedas.md",
       "title": "Satu-Satunya Sinyal yang Tidak Ingin Kau Tangkap",
-      "path": "Cerita Baru/tematikX017/sambal_pedas.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/sambal_pedas.md",
       "lastModifiedDate": "2025-06-12T15:26:56.614813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Sebuah Risalah tentang Gatal Kosmik dan Saus Cocol",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/seafood.md",
+      "lastModifiedDate": "2025-06-13T13:53:47.417484+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "selfie.md",
       "title": "Ketika Sprei Menjadi Kanvas Kehidupan",
-      "path": "Cerita Baru/tematikX017/selfie.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/selfie.md",
       "lastModifiedDate": "2025-06-12T22:03:20.347320+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "semprotan_serangga.md",
       "title": "Kisah Tentang Hadiah yang Lebih Berisik dari Masalahnya",
-      "path": "Cerita Baru/tematikX017/semprotan_serangga.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/semprotan_serangga.md",
       "lastModifiedDate": "2025-06-12T15:52:19.919341+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "serbet_meja.md",
+      "title": "Beban Moral dari Selembar Kain Katun",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/serbet_meja.md",
+      "lastModifiedDate": "2025-06-13T13:35:45.852503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Kesia-siaan Spektakuler Pandu Gempita",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-13T14:41:38.389495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Seekor Gajah di Ruang Tamu Bukanlah Metafora",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/sirkus.md",
+      "lastModifiedDate": "2025-06-13T14:09:41.818704+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "skuter.md",
       "title": "Bising Hening di Atas Dua Roda",
-      "path": "Cerita Baru/tematikX017/skuter.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/skuter.md",
       "lastModifiedDate": "2025-06-12T22:45:33.106152+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "sop_ayam.md",
       "title": "Hidangan Pencerahan yang Tak Pernah Laku",
-      "path": "Cerita Baru/tematikX017/sop_ayam.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/sop_ayam.md",
       "lastModifiedDate": "2025-06-12T15:34:28.201470+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "sop_buntut.md",
       "title": "Sebuah Tragedi Kuah Bening",
-      "path": "Cerita Baru/tematikX017/sop_buntut.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/sop_buntut.md",
       "lastModifiedDate": "2025-06-12T15:43:25.640410+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Warisan yang Berderit dan Berasap",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-13T14:23:11.742945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Hadiah yang Sulit Ditelan",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/sushisashimi.md",
+      "lastModifiedDate": "2025-06-13T13:47:54.479081+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "taksi.md",
       "title": "Tentang Perjalanan yang Sebaiknya Dihindari",
-      "path": "Cerita Baru/tematikX017/taksi.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/taksi.md",
       "lastModifiedDate": "2025-06-12T15:21:11.180518+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "taman_bermain.md",
       "title": "Warisan yang Berputar-putar dan Mengeluh",
-      "path": "Cerita Baru/tematikX017/taman_bermain.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/taman_bermain.md",
       "lastModifiedDate": "2025-06-12T22:18:49.432362+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "tanda_tanya.md",
       "title": "Kisah Tentang Kepastian Sebungkus Bumbu Pecel",
-      "path": "Cerita Baru/tematikX017/tanda_tanya.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/tanda_tanya.md",
       "lastModifiedDate": "2025-06-12T01:18:21+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "tenaga_nuklir.md",
       "title": "Sebuah Penolakan Berpendar dalam Gelap",
-      "path": "Cerita Baru/tematikX017/tenaga_nuklir.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/tenaga_nuklir.md",
       "lastModifiedDate": "2025-06-12T22:39:30.264266+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "termos.md",
       "title": "Sebuah Hadiah yang Lebih Baik Ditolak",
-      "path": "Cerita Baru/tematikX017/termos.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/termos.md",
       "lastModifiedDate": "2025-06-12T15:32:58.729399+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "terowongan.md",
       "title": "Kisah Sebuah Hadiah yang Sebaiknya Tetap Terkubur",
-      "path": "Cerita Baru/tematikX017/terowongan.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/terowongan.md",
       "lastModifiedDate": "2025-06-12T22:37:57.238966+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "tokoh_figuran.md",
       "title": "Masalah Utama Bukan Harganya, Tapi Keberadaannya",
-      "path": "Cerita Baru/tematikX017/tokoh_figuran.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/tokoh_figuran.md",
       "lastModifiedDate": "2025-06-12T16:20:21.177356+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "topi_timah.md",
       "title": "Benda Alumunium yang Lebih Baik Dihindari Ketimbang Cicilan",
-      "path": "Cerita Baru/tematikX017/topi_timah.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/topi_timah.md",
       "lastModifiedDate": "2025-06-12T15:47:51.939117+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "traktor.md",
       "title": "Sebuah Polemik Mekanis di Hari Selasa",
-      "path": "Cerita Baru/tematikX017/traktor.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/traktor.md",
       "lastModifiedDate": "2025-06-12T13:58:47+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "travel_murah.md",
       "title": "Tentang Konsekuensi Menjadi Bagian dari Atraksi",
-      "path": "Cerita Baru/tematikX017/travel_murah.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/travel_murah.md",
       "lastModifiedDate": "2025-06-12T15:39:03.883852+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "vampir.md",
       "title": "Kepusingan Promosi Beli Satu Gratis Satu",
-      "path": "Cerita Baru/tematikX017/vampir.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/vampir.md",
       "lastModifiedDate": "2025-06-12T16:04:04.537102+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "vitamin_C.md",
       "title": "Ketika Niat Baik Berujung Koreografi Insektoida",
-      "path": "Cerita Baru/tematikX017/vitamin_C.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/vitamin_C.md",
       "lastModifiedDate": "2025-06-12T01:27:02+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "voucher_belanja.md",
       "title": "Sebuah Tragedi Bernilai Nol Rupiah",
-      "path": "Cerita Baru/tematikX017/voucher_belanja.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/voucher_belanja.md",
       "lastModifiedDate": "2025-06-12T22:09:57.869173+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "warung_pojok.md",
       "title": "Ketika Gravitasi Menjadi Masalah Personalia",
-      "path": "Cerita Baru/tematikX017/warung_pojok.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/warung_pojok.md",
       "lastModifiedDate": "2025-06-12T21:54:29.138162+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "zat_besi.md",
       "title": "Sebuah Kisah Tentang Kedermawanan yang Agak Berkarat",
-      "path": "Cerita Baru/tematikX017/zat_besi.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/zat_besi.md",
       "lastModifiedDate": "2025-06-12T14:58:35.608894+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "zombie.md",
       "title": "Hadiah Paling Merepotkan di Muka Bumi",
-      "path": "Cerita Baru/tematikX017/zombie.md",
+      "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/zombie.md",
       "lastModifiedDate": "2025-06-12T22:48:24.120918+00:00",
       "readingTimeMinutes": 5
     }
   ],
   "folders": [],
-  "fileCount": 141,
-  "readingTimeMinutes": 631,
-  "totalFileCount": 141,
-  "totalReadingTimeMinutes": 631,
-  "lastUpdated": "2025-06-12T23:08:03.322110+00:00"
+  "fileCount": 200,
+  "readingTimeMinutes": 891,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 891,
+  "lastUpdated": "2025-06-13T22:09:12.499228+00:00"
 }

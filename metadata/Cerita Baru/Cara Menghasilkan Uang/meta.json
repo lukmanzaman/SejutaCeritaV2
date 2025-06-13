@@ -1,999 +1,1412 @@
 {
-  "name": "tematikX015",
-  "path": "Cerita Baru/tematikX015",
+  "name": "Cara Menghasilkan Uang",
+  "path": "Cerita Baru/Cara Menghasilkan Uang",
   "files": [
     {
       "name": "Ban_Bekas.md",
       "title": "Sebuah Usaha yang Agak Miring",
-      "path": "Cerita Baru/tematikX015/Ban_Bekas.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Ban_Bekas.md",
       "lastModifiedDate": "2025-06-12T00:39:05+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Bawang_Putih.md",
       "title": "Aroma Cuan di Jaringan Nirkabel",
-      "path": "Cerita Baru/tematikX015/Bawang_Putih.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Bawang_Putih.md",
       "lastModifiedDate": "2025-06-12T13:57:06+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "Beras.md",
+      "title": "Nasib Butir Padi di Persimpangan Frekuensi",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Beras.md",
+      "lastModifiedDate": "2025-06-13T13:54:25.749293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "Cendol.md",
       "title": "Kisah Kenaikan Tak Terduga Butiran Hijau Kenyal",
-      "path": "Cerita Baru/tematikX015/Cendol.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Cendol.md",
       "lastModifiedDate": "2025-06-12T15:29:10.212265+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "Cokelat_Batangan.md",
+      "title": "Sebuah Formula yang Lebih Manis dari Gula",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-13T14:15:44.777542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "Ikan_tuna.md",
       "title": "Seni Mengarahkan Samudera di Depan Jendela Anda",
-      "path": "Cerita Baru/tematikX015/Ikan_tuna.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Ikan_tuna.md",
       "lastModifiedDate": "2025-06-12T13:42:58+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Jawaban Paling Akurat Sedunia Ternyata Bergantung pada Kualitas Kerupuk",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Kalkulator.md",
+      "lastModifiedDate": "2025-06-13T14:32:23.093091+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Kereta_Api.md",
       "title": "Ketika Kecepatan Bertemu Noda Membandel",
-      "path": "Cerita Baru/tematikX015/Kereta_Api.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Kereta_Api.md",
       "lastModifiedDate": "2025-06-12T22:10:19.740467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Risalah Tentang Hembusan yang Penuh Tujuan",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-13T14:49:09.073983+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Korek_Api.md",
       "title": "Sebuah Teori Tentang Gesekan dan Perasaan",
-      "path": "Cerita Baru/tematikX015/Korek_Api.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Korek_Api.md",
       "lastModifiedDate": "2025-06-12T22:28:04.295333+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "Lem_Super.md",
+      "title": "Sebuah Solusi Permanen untuk Masalah Sementara",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Lem_Super.md",
+      "lastModifiedDate": "2025-06-13T14:44:33.523242+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "Menu_sarapan.md",
       "title": "Ketika Ayam Tak Lagi Berasal dari Kandang yang Sama",
-      "path": "Cerita Baru/tematikX015/Menu_sarapan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Menu_sarapan.md",
       "lastModifiedDate": "2025-06-12T22:19:17.914020+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Nyamuk.md",
       "title": "Ode untuk Sebuah Gatal yang Menguntungkan",
-      "path": "Cerita Baru/tematikX015/Nyamuk.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Nyamuk.md",
       "lastModifiedDate": "2025-06-12T21:46:44.971782+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "Pelelangan.md",
       "title": "Sertifikat Kepemilikan Aroma Hujan",
-      "path": "Cerita Baru/tematikX015/Pelelangan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Pelelangan.md",
       "lastModifiedDate": "2025-06-12T13:44:26+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Permen_Karet.md",
       "title": "Ketika Rasa Menjadi Komoditas",
-      "path": "Cerita Baru/tematikX015/Permen_Karet.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Permen_Karet.md",
       "lastModifiedDate": "2025-06-12T16:21:22.397575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Revolusi Karet dari Gang Sempit",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-13T14:12:41.537498+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "Sikat_Gigi.md",
       "title": "Sebuah Terobosan di Persimpangan Gang Buntu",
-      "path": "Cerita Baru/tematikX015/Sikat_Gigi.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/Sikat_Gigi.md",
       "lastModifiedDate": "2025-06-12T16:16:08.161476+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "TempeTahu.md",
+      "title": "Babad Prosesor Kedelai dan Getaran Jiwa Semesta",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/TempeTahu.md",
+      "lastModifiedDate": "2025-06-13T13:36:11.009352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Logika Kaus Kaki yang Hilang di Balik Layar",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-13T14:41:36.382568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "air_putih.md",
       "title": "Seni Subtil Membotolkan Perasaan",
-      "path": "Cerita Baru/tematikX015/air_putih.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/air_putih.md",
       "lastModifiedDate": "2025-06-12T15:58:08.804788+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "alat_kantor.md",
+      "title": "Kekayaan di Ujung Jari Telunjuk",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/alat_kantor.md",
+      "lastModifiedDate": "2025-06-13T13:32:29.497072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "alun-alun.md",
       "title": "Ketika Getaran Nostalgia Menjadi Komoditas",
-      "path": "Cerita Baru/tematikX015/alun-alun.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/alun-alun.md",
       "lastModifiedDate": "2025-06-12T15:27:40.888582+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "anak_magang.md",
       "title": "Manifesto Termodinamika Ruang Rapat",
-      "path": "Cerita Baru/tematikX015/anak_magang.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/anak_magang.md",
       "lastModifiedDate": "2025-06-12T22:22:08.392256+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "anggota_DPR.md",
       "title": "Sebuah Metode Revolusioner Untuk Mengisi Kekosongan",
-      "path": "Cerita Baru/tematikX015/anggota_DPR.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/anggota_DPR.md",
       "lastModifiedDate": "2025-06-12T16:24:16.745739+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "angka_sial.md",
+      "title": "Bisnis Anti-Mainstream Paling Menguntungkan di Abad Ini",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/angka_sial.md",
+      "lastModifiedDate": "2025-06-13T14:11:08.460548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "antrian_panjang.md",
       "title": "Sebuah Risalah Tentang Penantian yang Menguntungkan",
-      "path": "Cerita Baru/tematikX015/antrian_panjang.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/antrian_panjang.md",
       "lastModifiedDate": "2025-06-12T15:56:37.909693+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "apokalips_zombie.md",
       "title": "Sebuah Proposisi Bisnis di Tengah Hiruk Pikuk yang Agak Membusuk",
-      "path": "Cerita Baru/tematikX015/apokalips_zombie.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/apokalips_zombie.md",
       "lastModifiedDate": "2025-06-12T00:37:35+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "asinanacar.md",
       "title": "Mentimun yang Mengubah Nasibnya Sendiri",
-      "path": "Cerita Baru/tematikX015/asinanacar.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/asinanacar.md",
       "lastModifiedDate": "2025-06-12T22:53:37.907286+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "aspirin.md",
       "title": "Pusing yang Menjadi Mahakarya",
-      "path": "Cerita Baru/tematikX015/aspirin.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/aspirin.md",
       "lastModifiedDate": "2025-06-12T13:50:43+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "audisi_superhero.md",
       "title": "Kisah Gelas Kopi yang Tak Pernah Penuh",
-      "path": "Cerita Baru/tematikX015/audisi_superhero.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/audisi_superhero.md",
       "lastModifiedDate": "2025-06-12T16:19:50.221385+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "babi_hutan.md",
+      "title": "Ketika Hidung Joni Menjadi Harapan Desa",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/babi_hutan.md",
+      "lastModifiedDate": "2025-06-13T14:47:38.709599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "bajak_laut.md",
       "title": "Sebuah Pivot Strategis di Perairan Digital",
-      "path": "Cerita Baru/tematikX015/bajak_laut.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/bajak_laut.md",
       "lastModifiedDate": "2025-06-12T16:11:44.309803+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "baju_hazmat.md",
       "title": "Sebuah Teori Tentang Keindahan dan Partikel Debu",
-      "path": "Cerita Baru/tematikX015/baju_hazmat.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/baju_hazmat.md",
       "lastModifiedDate": "2025-06-12T21:52:45.477834+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "baju_selam.md",
       "title": "Kisah Neoprene dan Puncak Kenikmatan Kuliner",
-      "path": "Cerita Baru/tematikX015/baju_selam.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/baju_selam.md",
       "lastModifiedDate": "2025-06-12T22:48:34.762379+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "baking_soda.md",
       "title": "Ketika Ambisi Berwarna Putih Cemerlang",
-      "path": "Cerita Baru/tematikX015/baking_soda.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/baking_soda.md",
       "lastModifiedDate": "2025-06-12T22:33:55.827890+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "balsem_gosok.md",
       "title": "Sebuah Ode untuk Panas dan Dingin di Era Digital",
-      "path": "Cerita Baru/tematikX015/balsem_gosok.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/balsem_gosok.md",
       "lastModifiedDate": "2025-06-12T23:00:41.159031+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "baterai.md",
+      "title": "Bisnis Tegangan Tinggi di Gang Kenari",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/baterai.md",
+      "lastModifiedDate": "2025-06-13T14:14:14.819591+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "beton.md",
       "title": "Seni Melawan Jari yang Gatal",
-      "path": "Cerita Baru/tematikX015/beton.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/beton.md",
       "lastModifiedDate": "2025-06-12T15:55:05.118385+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "bintang_laut.md",
       "title": "Ramalan Lima Penjuru dan Aroma Terasi",
-      "path": "Cerita Baru/tematikX015/bintang_laut.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/bintang_laut.md",
       "lastModifiedDate": "2025-06-12T23:05:02.081217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Perjalanan Menuju Halte Ketiadaan",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/bis_kota.md",
+      "lastModifiedDate": "2025-06-13T14:05:06.852659+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "bonsai.md",
       "title": "Sebuah Pohon Kecil dan Hukum Peluang yang Agak Lentur",
-      "path": "Cerita Baru/tematikX015/bonsai.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/bonsai.md",
       "lastModifiedDate": "2025-06-12T15:07:17.294760+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "budaya_amerika_(americana).md",
       "title": "Usaha Rintisan yang Seharusnya Tetap Menjadi Rintisan",
-      "path": "Cerita Baru/tematikX015/budaya_amerika_(americana).md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/budaya_amerika_(americana).md",
       "lastModifiedDate": "2025-06-12T13:47:31+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "budaya_mesir_kuno.md",
       "title": "Ketika Bebek Disalahpahami Secara Monumental",
-      "path": "Cerita Baru/tematikX015/budaya_mesir_kuno.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/budaya_mesir_kuno.md",
       "lastModifiedDate": "2025-06-12T16:07:13.839301+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "bumper_cars.md",
+      "title": "Ketika Fisika Kuantum Bertemu Pasar Malam",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/bumper_cars.md",
+      "lastModifiedDate": "2025-06-13T13:39:18.034810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "bunga_bangkai.md",
       "title": "Parfum Kejujuran Tertinggi",
-      "path": "Cerita Baru/tematikX015/bunga_bangkai.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/bunga_bangkai.md",
       "lastModifiedDate": "2025-06-12T15:04:13.501731+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "bunga_matahari.md",
+      "title": "Koneksi yang Mekar di Pagi Hari",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-13T14:03:33.881858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "burung_pemakan_bangkai.md",
       "title": "Seekor Burung Nasar Tidak Pernah Terlambat, Ia Tiba Tepat Saat Dibutuhkan",
-      "path": "Cerita Baru/tematikX015/burung_pemakan_bangkai.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/burung_pemakan_bangkai.md",
       "lastModifiedDate": "2025-06-12T13:52:28+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "cabai.md",
+      "title": "Ketika Nilai Tukar Terasa Pedas di Lidah",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/cabai.md",
+      "lastModifiedDate": "2025-06-13T14:43:04.890691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "capybara.md",
       "title": "Sebuah Investasi Emosional Berbulu Cokelat",
-      "path": "Cerita Baru/tematikX015/capybara.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/capybara.md",
       "lastModifiedDate": "2025-06-12T21:54:07.653468+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "cara_baru_pengawetan_makanan.md",
       "title": "Revolusi Pangan dari Meja Makan yang Lengket",
-      "path": "Cerita Baru/tematikX015/cara_baru_pengawetan_makanan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/cara_baru_pengawetan_makanan.md",
       "lastModifiedDate": "2025-06-12T16:13:13.569014+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "caviar.md",
       "title": "Sebuah Kisah Tentang Butiran Mutiara dari Peradaban Got",
-      "path": "Cerita Baru/tematikX015/caviar.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/caviar.md",
       "lastModifiedDate": "2025-06-12T21:43:47.616204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma Amnesia Minor dan Tusuk Gigi Mahoni",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/cengkeh.md",
+      "lastModifiedDate": "2025-06-13T14:38:45.007282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Sebuah Ode untuk Dinding dan Ambisi",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-13T14:23:15.519845+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "cosplay.md",
       "title": "Sengketa Pohon Mangga dan Kebijaksanaan Sintetis",
-      "path": "Cerita Baru/tematikX015/cosplay.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/cosplay.md",
       "lastModifiedDate": "2025-06-12T22:16:22.845980+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "cumi-cumi.md",
       "title": "Seekor Cumi Tidak Akan Membuatmu Kaya, Kecuali Kamu Tahu Caranya",
-      "path": "Cerita Baru/tematikX015/cumi-cumi.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/cumi-cumi.md",
       "lastModifiedDate": "2025-06-12T22:17:52.144293+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "dadu.md",
       "title": "Kisah Tentang Bagaimana Probabilitas Menjadi Sedikit Lebih Sopan",
-      "path": "Cerita Baru/tematikX015/dadu.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/dadu.md",
       "lastModifiedDate": "2025-06-12T15:16:43.855593+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "daerah_kutub.md",
       "title": "Kisah Bongkahan Es Paling Fotogenik di Dunia",
-      "path": "Cerita Baru/tematikX015/daerah_kutub.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/daerah_kutub.md",
       "lastModifiedDate": "2025-06-12T22:38:26.033738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Ketika Alam Menyimpan Kata Sandi",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/daun_kering.md",
+      "lastModifiedDate": "2025-06-13T13:37:41.533177+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "daur_ulang.md",
       "title": "Mesin yang Mengubah Keluhan Menjadi Cuan",
-      "path": "Cerita Baru/tematikX015/daur_ulang.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/daur_ulang.md",
       "lastModifiedDate": "2025-06-12T22:32:32.501041+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "dosen_filsafat.md",
+      "title": "Ketika Seekor Ikan Membutuhkan Terapi Wacana",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-13T20:15:49.004532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Tak Ada Asap Jika Tak Ada yang Menyalakan Kompornya",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/drama_berseri.md",
+      "lastModifiedDate": "2025-06-13T14:37:20.307868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "durian.md",
       "title": "Koneksi Beraroma Kesejahteraan",
-      "path": "Cerita Baru/tematikX015/durian.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/durian.md",
       "lastModifiedDate": "2025-06-12T16:27:07.462316+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "efek_placebo.md",
       "title": "Kisah Air Keran yang Menemukan Jati Dirinya",
-      "path": "Cerita Baru/tematikX015/efek_placebo.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/efek_placebo.md",
       "lastModifiedDate": "2025-06-12T13:55:34+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "es_campur.md",
+      "title": "Sebuah Mangkuk Berisi Kemarin Sore",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/es_campur.md",
+      "lastModifiedDate": "2025-06-13T14:35:36.620528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "es_krim.md",
       "title": "Aroma Nostalgia dalam Semangkuk Dingin",
-      "path": "Cerita Baru/tematikX015/es_krim.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/es_krim.md",
       "lastModifiedDate": "2025-06-12T22:07:26.799423+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "fans_club.md",
+      "title": "Harmoni dalam Dompet Kosong",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/fans_club.md",
+      "lastModifiedDate": "2025-06-13T13:40:51.424895+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "food_court.md",
       "title": "Ketika Soto Lupa Cara Berteleportasi",
-      "path": "Cerita Baru/tematikX015/food_court.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/food_court.md",
       "lastModifiedDate": "2025-06-12T16:14:43.946104+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "fosil.md",
       "title": "Ketika Batu Punya Perasaan dan Dompet Punya Harapan",
-      "path": "Cerita Baru/tematikX015/fosil.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/fosil.md",
       "lastModifiedDate": "2025-06-12T16:10:07.536584+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "ganggang.md",
       "title": "Kisah Kedaluwarsa Kekayaan di Lembah Lumut",
-      "path": "Cerita Baru/tematikX015/ganggang.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/ganggang.md",
       "lastModifiedDate": "2025-06-12T22:08:52.436611+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "geografi.md",
       "title": "Sebuah Proposal Bisnis yang Sangat Spesifik",
-      "path": "Cerita Baru/tematikX015/geografi.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/geografi.md",
       "lastModifiedDate": "2025-06-12T22:57:53.974553+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "gosip_selebriti.md",
       "title": "Panen Kabar Angin di Kebun Belakang",
-      "path": "Cerita Baru/tematikX015/gosip_selebriti.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/gosip_selebriti.md",
       "lastModifiedDate": "2025-06-12T22:31:11.295898+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "gula_pasir.md",
       "title": "Sebuah Traktat tentang Kemurnian Finansial",
-      "path": "Cerita Baru/tematikX015/gula_pasir.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/gula_pasir.md",
       "lastModifiedDate": "2025-06-12T22:55:02.057604+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "gulai_kambing.md",
+      "title": "Resonansi Bumbu dan Partikel Emas yang Kecewa",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-13T14:09:38.177869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "halloween.md",
       "title": "Musim Gugur yang Tak Lazim di Jati Rimbun",
-      "path": "Cerita Baru/tematikX015/halloween.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/halloween.md",
       "lastModifiedDate": "2025-06-12T16:08:40.033315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Bisnis Jaringan Alam Sebelah",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/hantu.md",
+      "lastModifiedDate": "2025-06-13T13:48:20.011842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Seekor Burung Gendut dan Filosofi Keterlambatan",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/hewan_purba.md",
+      "lastModifiedDate": "2025-06-13T13:34:38.956763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Ketika Ambisi Berwujud Cairan Bening",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/hidroponik.md",
+      "lastModifiedDate": "2025-06-13T14:50:36.311634+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "higienitas.md",
       "title": "Kisah Ketika Kebersihan Menjadi Terlalu Licin",
-      "path": "Cerita Baru/tematikX015/higienitas.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/higienitas.md",
       "lastModifiedDate": "2025-06-12T15:08:43.515403+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "hompimpa.md",
       "title": "Sebuah Risalah Tentang Arbitrase Kinetik Tangan",
-      "path": "Cerita Baru/tematikX015/hompimpa.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/hompimpa.md",
       "lastModifiedDate": "2025-06-12T00:42:04+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "hukum_fisika.md",
       "title": "Kisah Mesin Penurun Harga dan Seekor Kucing yang Skeptis",
-      "path": "Cerita Baru/tematikX015/hukum_fisika.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/hukum_fisika.md",
       "lastModifiedDate": "2025-06-12T15:24:40.672341+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "igloo.md",
       "title": "Bisnis Dingin di Tengah Tropis yang Panas",
-      "path": "Cerita Baru/tematikX015/igloo.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/igloo.md",
       "lastModifiedDate": "2025-06-12T15:40:55.876699+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "ikan_asin.md",
       "title": "Strategi Pasar Niche untuk Makhluk Pipih",
-      "path": "Cerita Baru/tematikX015/ikan_asin.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/ikan_asin.md",
       "lastModifiedDate": "2025-06-12T21:39:28.126315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Ketika Sisik Menggantikan Senar",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-13T14:55:09.018948+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "ikan_hiu.md",
       "title": "Sebuah Misi Penting di Atas Punggung Predator",
-      "path": "Cerita Baru/tematikX015/ikan_hiu.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/ikan_hiu.md",
       "lastModifiedDate": "2025-06-12T16:25:47.120347+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "info_genetikDNA.md",
       "title": "Resep Warisan dari Leluhur yang Tak Dikenal",
-      "path": "Cerita Baru/tematikX015/info_genetikDNA.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/info_genetikDNA.md",
       "lastModifiedDate": "2025-06-12T14:56:37.547197+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "interpretive_dance.md",
+      "title": "Ketika Algoritma Bertemu Gerakan Pinggul",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-13T13:55:59.511216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "irigasi.md",
       "title": "Sebuah Risalah Tentang Hidrasi dan Pencerahan Batin",
-      "path": "Cerita Baru/tematikX015/irigasi.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/irigasi.md",
       "lastModifiedDate": "2025-06-12T22:59:17.261757+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "jajanan_pasar.md",
+      "title": "Manifesto Kenyal Seorang Maestro",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-13T14:52:07.524272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "jaringan_server.md",
       "title": "Ketika Efisiensi Bertemu Santan Kelapa",
-      "path": "Cerita Baru/tematikX015/jaringan_server.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/jaringan_server.md",
       "lastModifiedDate": "2025-06-12T22:35:22.049602+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "junk_food.md",
       "title": "Estetika Sisa Saus Saset",
-      "path": "Cerita Baru/tematikX015/junk_food.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/junk_food.md",
       "lastModifiedDate": "2025-06-12T16:01:05.911399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Merpati Tidak Pernah Ingkar Janji Selama Stok Kafein Aman",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kafein.md",
+      "lastModifiedDate": "2025-06-13T14:17:14.172816+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kamera_polaroid.md",
       "title": "Sebuah Alat Pencetak Optimisme dan Tagihannya",
-      "path": "Cerita Baru/tematikX015/kamera_polaroid.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kamera_polaroid.md",
       "lastModifiedDate": "2025-06-12T21:48:17.794834+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kamus.md",
       "title": "Alfabet Perasaan yang Dijual Eceran",
-      "path": "Cerita Baru/tematikX015/kamus.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kamus.md",
       "lastModifiedDate": "2025-06-12T13:54:04+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Usaha Kuliner Paling Tenggelam di Nusantara",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kapal_selam.md",
+      "lastModifiedDate": "2025-06-13T14:30:51.864254+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "karat_logam.md",
       "title": "Ketika Besi Menyerah pada Takdir",
-      "path": "Cerita Baru/tematikX015/karat_logam.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/karat_logam.md",
       "lastModifiedDate": "2025-06-12T15:59:35.757344+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "karet_gelang.md",
       "title": "Sebuah Simfoni dalam Tarikan dan Sentilan",
-      "path": "Cerita Baru/tematikX015/karet_gelang.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/karet_gelang.md",
       "lastModifiedDate": "2025-06-12T15:49:48.414942+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "karnaval.md",
+      "title": "Kisah Spektakuler Gelembung Sabun Cuci Piring",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/karnaval.md",
+      "lastModifiedDate": "2025-06-13T13:29:35.911221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "kartu_kredit.md",
       "title": "Sebuah Terobosan Finansial Berbasis Pesimisme",
-      "path": "Cerita Baru/tematikX015/kartu_kredit.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kartu_kredit.md",
       "lastModifiedDate": "2025-06-12T16:22:49.526697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Aroma Kesuksesan yang Sedikit Gosong",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-13T13:46:51.027836+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kebosanan.md",
       "title": "Ketika Hampa Menjadi Harta",
-      "path": "Cerita Baru/tematikX015/kebosanan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kebosanan.md",
       "lastModifiedDate": "2025-06-12T13:49:07+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kedinginan.md",
       "title": "Sebuah Ode untuk Kipas Angin yang Pensiun",
-      "path": "Cerita Baru/tematikX015/kedinginan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kedinginan.md",
       "lastModifiedDate": "2025-06-12T15:11:39.437266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Cara Paling Elegan Untuk Tetap Merana",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kegalauan.md",
+      "lastModifiedDate": "2025-06-13T14:06:38.540538+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kehausan.md",
       "title": "Air Mata Pun Ada Harganya",
-      "path": "Cerita Baru/tematikX015/kehausan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kehausan.md",
       "lastModifiedDate": "2025-06-12T15:52:00.573055+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Ketika Perut Menjadi Kanvas Profesional",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kekenyangan.md",
+      "lastModifiedDate": "2025-06-13T13:31:04.559121+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kelelawar.md",
       "title": "Aroma Rezeki dari Kegelapan Gua",
-      "path": "Cerita Baru/tematikX015/kelelawar.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kelelawar.md",
       "lastModifiedDate": "2025-06-12T15:22:35.858495+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepadatan_penduduk.md",
       "title": "Ketika Berjalan Kaki Menjadi Lebih Rumit Dari Mekanika Kuantum",
-      "path": "Cerita Baru/tematikX015/kepadatan_penduduk.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kepadatan_penduduk.md",
       "lastModifiedDate": "2025-06-12T15:35:11.717238+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepala_ikan.md",
       "title": "Sebuah Kisah Tentang Nada dan Tulang Belulang",
-      "path": "Cerita Baru/tematikX015/kepala_ikan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kepala_ikan.md",
       "lastModifiedDate": "2025-06-12T15:45:21.505188+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kepiting.md",
       "title": "Harmoni Koral dan Karapas",
-      "path": "Cerita Baru/tematikX015/kepiting.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kepiting.md",
       "lastModifiedDate": "2025-06-12T22:44:14.340922+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "keripik.md",
+      "title": "Sebuah Risalah Tentang Kentang yang Terlalu Banyak Berpikir",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/keripik.md",
+      "lastModifiedDate": "2025-06-13T13:57:32.955115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "kesepian.md",
       "title": "Satu-Satunya Cara Menghangatkan Kota",
-      "path": "Cerita Baru/tematikX015/kesepian.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kesepian.md",
       "lastModifiedDate": "2025-06-12T15:53:35.183450+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "kloning_makhluk.md",
       "title": "Bisnis Langit dan Semangkuk Mi Instan",
-      "path": "Cerita Baru/tematikX015/kloning_makhluk.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kloning_makhluk.md",
       "lastModifiedDate": "2025-06-12T15:14:34.630904+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "klub_debat.md",
       "title": "Ketika Kata-kata Menjadi Komoditas Utama",
-      "path": "Cerita Baru/tematikX015/klub_debat.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/klub_debat.md",
       "lastModifiedDate": "2025-06-12T00:47:56+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "kolam_renang.md",
+      "title": "Ketika Air Lebih Berharga Dari Emas Cair",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kolam_renang.md",
+      "lastModifiedDate": "2025-06-13T14:24:45.609456+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Kisah Tentang Rasa yang Tak Seharusnya Ada",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-13T13:42:23.646534+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Ketika Kolong Menjadi Lahan Basah",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-13T14:26:16.812925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "komik_jepang_(manga).md",
       "title": "Ketika Kopi Disuplai Energi Bintang Jatuh",
-      "path": "Cerita Baru/tematikX015/komik_jepang_(manga).md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/komik_jepang_(manga).md",
       "lastModifiedDate": "2025-06-12T15:10:13.392741+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "kopi_instan.md",
+      "title": "Seni Merobek Plastik dan Ketenangan Batin",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kopi_instan.md",
+      "lastModifiedDate": "2025-06-13T13:52:53.959215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "kotak_pensil.md",
       "title": "Benda Pusaka dari Dasar Laci Meja Belajar",
-      "path": "Cerita Baru/tematikX015/kotak_pensil.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kotak_pensil.md",
       "lastModifiedDate": "2025-06-12T23:03:30.759483+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "kubus_rubik.md",
       "title": "Ketika Kekacauan Menemukan Jodohnya",
-      "path": "Cerita Baru/tematikX015/kubus_rubik.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kubus_rubik.md",
       "lastModifiedDate": "2025-06-12T22:14:53.847251+00:00",
       "readingTimeMinutes": 6
     },
     {
       "name": "kuliner_ekstrem.md",
       "title": "Ketika Micin Lebih Penting Dari Fisika Kuantum",
-      "path": "Cerita Baru/tematikX015/kuliner_ekstrem.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/kuliner_ekstrem.md",
       "lastModifiedDate": "2025-06-12T15:39:29.889663+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lagu_anak-anak.md",
       "title": "Sebuah Terobosan di Dunia Perkreditan Panci",
-      "path": "Cerita Baru/tematikX015/lagu_anak-anak.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/lagu_anak-anak.md",
       "lastModifiedDate": "2025-06-12T22:05:57.638669+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lampu_petromax.md",
       "title": "Sebuah Teori Tentang Cahaya dan Ayam Goreng",
-      "path": "Cerita Baru/tematikX015/lampu_petromax.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/lampu_petromax.md",
       "lastModifiedDate": "2025-06-12T21:45:18.069915+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "lapangan_kosong.md",
       "title": "Ketika Kekosongan Menjadi Sumber Penghasilan",
-      "path": "Cerita Baru/tematikX015/lapangan_kosong.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/lapangan_kosong.md",
       "lastModifiedDate": "2025-06-12T22:56:28.930100+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "lebah.md",
       "title": "Ketika Indeks Saham Beraroma Kembang Sepatu",
-      "path": "Cerita Baru/tematikX015/lebah.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/lebah.md",
       "lastModifiedDate": "2025-06-12T15:43:54.605072+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lemak_nabati.md",
       "title": "Masa Depan Tersimpan dalam Stoples",
-      "path": "Cerita Baru/tematikX015/lemak_nabati.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/lemak_nabati.md",
       "lastModifiedDate": "2025-06-12T22:52:04.299729+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "lumba-lumba.md",
       "title": "Sebuah Polemik Antar Spesies Mengenai Logistik Kelautan",
-      "path": "Cerita Baru/tematikX015/lumba-lumba.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/lumba-lumba.md",
       "lastModifiedDate": "2025-06-12T14:59:34.863863+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "majalah_fesyen.md",
       "title": "Ketika Dompet Kulit Buaya Muncul dari Selembar Kertas",
-      "path": "Cerita Baru/tematikX015/majalah_fesyen.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/majalah_fesyen.md",
       "lastModifiedDate": "2025-06-12T15:02:41.756355+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "makanan_beku.md",
       "title": "Sebuah Argumen Tentang Kayu Manis di Lorong Waktu",
-      "path": "Cerita Baru/tematikX015/makanan_beku.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/makanan_beku.md",
       "lastModifiedDate": "2025-06-12T15:05:47.202220+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "makanan_impor.md",
       "title": "Sebongkah Keju dan Teori Psikologi yang Rapuh",
-      "path": "Cerita Baru/tematikX015/makanan_impor.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/makanan_impor.md",
       "lastModifiedDate": "2025-06-12T22:03:05.136132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Ketika Nada Si Minor Bertemu Gula Pasir",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/manisan.md",
+      "lastModifiedDate": "2025-06-13T14:53:34.016232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Kisah Satu-Satunya Konsultan Branding dari Zaman Batu",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/manusia_purba.md",
+      "lastModifiedDate": "2025-06-13T14:27:45.441934+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "marketing.md",
       "title": "Pencerahan Instan, Cicilan Ringan",
-      "path": "Cerita Baru/tematikX015/marketing.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/marketing.md",
       "lastModifiedDate": "2025-06-12T22:42:50.768803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Sebuah Solusi Rambut Anti Badai dan Logika",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/medusa.md",
+      "lastModifiedDate": "2025-06-13T14:46:07.740157+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "meme_di_internet.md",
       "title": "Krisis Semikonduktor Rasa Melon",
-      "path": "Cerita Baru/tematikX015/meme_di_internet.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/meme_di_internet.md",
       "lastModifiedDate": "2025-06-12T22:26:30.125457+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "mengantuk.md",
       "title": "Ketika Menguap Menjadi Seni Tingkat Tinggi",
-      "path": "Cerita Baru/tematikX015/mengantuk.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/mengantuk.md",
       "lastModifiedDate": "2025-06-12T15:36:34.630705+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "mental_baja.md",
       "title": "Kisah Telinga Kanan yang Menolak Menyerah",
-      "path": "Cerita Baru/tematikX015/mental_baja.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/mental_baja.md",
       "lastModifiedDate": "2025-06-12T15:19:42.077977+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "mentega.md",
       "title": "Revolusi Gumpalan Kuning di Ujung Sendok",
-      "path": "Cerita Baru/tematikX015/mentega.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/mentega.md",
       "lastModifiedDate": "2025-06-12T15:30:40.873192+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "mesin_jet.md",
       "title": "Sebuah Ode untuk Arang dan Avtur",
-      "path": "Cerita Baru/tematikX015/mesin_jet.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/mesin_jet.md",
       "lastModifiedDate": "2025-06-12T13:45:55+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Kisah Awan Kustom dan Kopi Rasa Kucing",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/mesin_uap.md",
+      "lastModifiedDate": "2025-06-13T14:29:20.643912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Solusi Navigasi Untuk Ruang yang Rumit",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/minotaur.md",
+      "lastModifiedDate": "2025-06-13T14:18:48.087340+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "minuman_kaleng.md",
       "title": "Revolusi Paling Sunyi di Tepi Jalan Raya",
-      "path": "Cerita Baru/tematikX015/minuman_kaleng.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/minuman_kaleng.md",
       "lastModifiedDate": "2025-06-12T00:50:52+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "minuman_soda.md",
+      "title": "Kisah Gelembung yang Melawan Gravitasi",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/minuman_soda.md",
+      "lastModifiedDate": "2025-06-13T14:02:04.846169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "minyak_goreng.md",
       "title": "Manifesto Optik dari Dapur Pak Tejo",
-      "path": "Cerita Baru/tematikX015/minyak_goreng.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/minyak_goreng.md",
       "lastModifiedDate": "2025-06-12T23:02:06.518965+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "msg_(monosodium_glutamat).md",
       "title": "Ketika Gurih Menjadi Sebuah Filosofi",
-      "path": "Cerita Baru/tematikX015/msg_(monosodium_glutamat).md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/msg_(monosodium_glutamat).md",
       "lastModifiedDate": "2025-06-12T00:43:37+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "mumi_mesir.md",
       "title": "Kisah Usaha Cuci Kering yang Beraroma Sejarah",
-      "path": "Cerita Baru/tematikX015/mumi_mesir.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/mumi_mesir.md",
       "lastModifiedDate": "2025-06-12T15:01:06.239117+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "naga_(sungguhan).md",
       "title": "Sebuah Solusi Keringat Emosional",
-      "path": "Cerita Baru/tematikX015/naga_(sungguhan).md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/naga_(sungguhan).md",
       "lastModifiedDate": "2025-06-12T15:13:06.038728+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "neanderthal.md",
+      "title": "Sebuah Disrupsi Evolusioner di Lantai 27",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/neanderthal.md",
+      "lastModifiedDate": "2025-06-13T13:49:51.969299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "nitrogen_cair.md",
       "title": "Satu Sendok Perasaan Beku",
-      "path": "Cerita Baru/tematikX015/nitrogen_cair.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/nitrogen_cair.md",
       "lastModifiedDate": "2025-06-12T21:49:51.088896+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "pabrik.md",
       "title": "Sebuah Solusi Cemerlang untuk Langit yang Monoton",
-      "path": "Cerita Baru/tematikX015/pabrik.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/pabrik.md",
       "lastModifiedDate": "2025-06-12T16:04:13.351015+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "pameran_budaya.md",
+      "title": "Kisah Satu Persen Niat dan Sembilan Puluh Sembilan Persen Nekat",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-13T13:58:58.691396+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "papan_reklame.md",
       "title": "Kisah Lampu LED dan Hati yang Gundah",
-      "path": "Cerita Baru/tematikX015/papan_reklame.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/papan_reklame.md",
       "lastModifiedDate": "2025-06-12T00:40:36+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "paracetamol.md",
       "title": "Seni yang Membuat Dompet dan Kepala Sama-sama Ringan",
-      "path": "Cerita Baru/tematikX015/paracetamol.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/paracetamol.md",
       "lastModifiedDate": "2025-06-12T21:51:13.661726+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "partikel_subatomik.md",
       "title": "Sebuah Masalah Rasa di Tingkat Fundamental",
-      "path": "Cerita Baru/tematikX015/partikel_subatomik.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/partikel_subatomik.md",
       "lastModifiedDate": "2025-06-12T21:58:41.339708+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "pembaca_berita.md",
       "title": "Anomali Frekuensi Vokal di Prime Time",
-      "path": "Cerita Baru/tematikX015/pembaca_berita.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/pembaca_berita.md",
       "lastModifiedDate": "2025-06-12T15:48:22.765787+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "penemuan_bersejarah.md",
       "title": "Sebuah Kisah Tentang Alas Kaki dan Ambisi yang Tak Terukur",
-      "path": "Cerita Baru/tematikX015/penemuan_bersejarah.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/penemuan_bersejarah.md",
       "lastModifiedDate": "2025-06-12T22:36:52.777187+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "penghapus_karet.md",
       "title": "Sebuah Solusi untuk Kesalahan Secuil Garam",
-      "path": "Cerita Baru/tematikX015/penghapus_karet.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/penghapus_karet.md",
       "lastModifiedDate": "2025-06-12T22:25:01.551226+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "penjual_kaki_lima.md",
       "title": "Gerimis di Atas Aspal Kini Tersedia Dalam Kemasan Botol",
-      "path": "Cerita Baru/tematikX015/penjual_kaki_lima.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/penjual_kaki_lima.md",
       "lastModifiedDate": "2025-06-12T22:01:41.136678+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "percetakan.md",
       "title": "Mesin Cetak yang Lupa Caranya Berbohong",
-      "path": "Cerita Baru/tematikX015/percetakan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/percetakan.md",
       "lastModifiedDate": "2025-06-12T21:40:52.434769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Seekor Unggas dan Teori Konspirasi Portofolio",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-13T13:43:50.494722+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "perjalanan_antariksa.md",
       "title": "Sebuah Misi Kuliner di Luar Nalar",
-      "path": "Cerita Baru/tematikX015/perjalanan_antariksa.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/perjalanan_antariksa.md",
       "lastModifiedDate": "2025-06-12T22:29:36.655042+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "permainan_monopoli.md",
       "title": "Peta Harta Karun yang Sebenarnya Terbuat dari Karton",
-      "path": "Cerita Baru/tematikX015/permainan_monopoli.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/permainan_monopoli.md",
       "lastModifiedDate": "2025-06-12T21:57:13.410996+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "persaingan_antar_kementrian.md",
       "title": "Seni Absurd Mencari Dana Segar",
-      "path": "Cerita Baru/tematikX015/persaingan_antar_kementrian.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/persaingan_antar_kementrian.md",
       "lastModifiedDate": "2025-06-12T16:05:40.061130+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "persilangan_hewan_antar-spesies.md",
       "title": "Sebuah Teori Mengenai Aerodinamika Unggas dan Alergi Debu",
-      "path": "Cerita Baru/tematikX015/persilangan_hewan_antar-spesies.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/persilangan_hewan_antar-spesies.md",
       "lastModifiedDate": "2025-06-12T22:00:10.739281+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "piramid.md",
       "title": "Kisah Puncak Ketenangan dan Sebotol Sambal",
-      "path": "Cerita Baru/tematikX015/piramid.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/piramid.md",
       "lastModifiedDate": "2025-06-12T22:45:43.142138+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "pohon_sakura.md",
       "title": "Sebuah Inovasi yang Terlalu Wangi",
-      "path": "Cerita Baru/tematikX015/pohon_sakura.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/pohon_sakura.md",
       "lastModifiedDate": "2025-06-12T22:13:14.638490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Kepanikan Font Times New Roman Ukuran 12",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-13T14:20:14.918029+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "rapat_rutin.md",
       "title": "Kisah Kopi Pahit dan Partikel Kejemuan",
-      "path": "Cerita Baru/tematikX015/rapat_rutin.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/rapat_rutin.md",
       "lastModifiedDate": "2025-06-12T15:18:09.937257+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "restoran.md",
       "title": "Satu Porsi Perasaan yang Terlupakan",
-      "path": "Cerita Baru/tematikX015/restoran.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/restoran.md",
       "lastModifiedDate": "2025-06-12T00:46:23+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "roller_coaster.md",
       "title": "Wahana Spekulasi Paling Jujur di Dunia",
-      "path": "Cerita Baru/tematikX015/roller_coaster.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/roller_coaster.md",
       "lastModifiedDate": "2025-06-12T22:23:37.755882+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "rumput.md",
+      "title": "Ketika Aroma Embun Pagi Menjadi Komoditas",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/rumput.md",
+      "lastModifiedDate": "2025-06-13T14:33:58.674060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Sabun Ini Tidak Direkomendasikan oleh Ahli Dermatologi Manapun",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-13T14:00:30.866718+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "saluran_got.md",
       "title": "Kisah Hidung yang Menemukan Panggilan Jiwa di Tempat Tak Terduga",
-      "path": "Cerita Baru/tematikX015/saluran_got.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/saluran_got.md",
       "lastModifiedDate": "2025-06-12T16:28:33.886730+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "sambal_pedas.md",
       "title": "Sebuah Solusi Termodinamika untuk Hewan Peliharaan Digital",
-      "path": "Cerita Baru/tematikX015/sambal_pedas.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/sambal_pedas.md",
       "lastModifiedDate": "2025-06-12T15:26:12.734147+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "seafood.md",
+      "title": "Ketika Lautan Memutuskan untuk Menjadi Musisi",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/seafood.md",
+      "lastModifiedDate": "2025-06-13T13:51:21.315540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "selfie.md",
       "title": "Ekonomi Berbasis Kedipan Mata",
-      "path": "Cerita Baru/tematikX015/selfie.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/selfie.md",
       "lastModifiedDate": "2025-06-12T22:04:31.269576+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "semprotan_serangga.md",
       "title": "Sebuah Kaleng Penyemprot dan Teori Seni Konseptual",
-      "path": "Cerita Baru/tematikX015/semprotan_serangga.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/semprotan_serangga.md",
       "lastModifiedDate": "2025-06-12T21:42:27.344141+00:00",
       "readingTimeMinutes": 4
     },
     {
+      "name": "serbet_meja.md",
+      "title": "Sebuah Manifesto dari Noda Sambal Terasi",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/serbet_meja.md",
+      "lastModifiedDate": "2025-06-13T20:17:23.359898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Kisah Hangat Seorang Pengusaha Pencerahan",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-13T14:40:09.090835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Sebuah Janji yang Melayang-layang di Udara",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/sirkus.md",
+      "lastModifiedDate": "2025-06-13T14:08:06.018045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
       "name": "skuter.md",
       "title": "Bisnis Getaran Jiwa di Atas Dua Roda",
-      "path": "Cerita Baru/tematikX015/skuter.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/skuter.md",
       "lastModifiedDate": "2025-06-12T22:47:09.068527+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "sop_ayam.md",
       "title": "Kepanikan dalam Semangkuk Kaldu Hangat",
-      "path": "Cerita Baru/tematikX015/sop_ayam.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/sop_ayam.md",
       "lastModifiedDate": "2025-06-12T15:33:45.456221+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "sop_buntut.md",
       "title": "Nada Terakhir dari Panci Perunggu",
-      "path": "Cerita Baru/tematikX015/sop_buntut.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/sop_buntut.md",
       "lastModifiedDate": "2025-06-12T15:42:29.260526+00:00",
       "readingTimeMinutes": 5
     },
     {
+      "name": "stasiun_kereta_api.md",
+      "title": "Filsafat Ruang Tunggu dan Seni Menjual Waktu yang Hilang",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-13T14:21:44.329607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Kisah Lidah yang Lebih Tajam dari Katana",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/sushisashimi.md",
+      "lastModifiedDate": "2025-06-13T13:45:19.835807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
       "name": "taksi.md",
       "title": "Argometer yang Berputar ke Arah Hati",
-      "path": "Cerita Baru/tematikX015/taksi.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/taksi.md",
       "lastModifiedDate": "2025-06-12T15:21:09.322797+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "taman_bermain.md",
       "title": "Sebuah Proposal Bisnis yang Agak Menggelincir",
-      "path": "Cerita Baru/tematikX015/taman_bermain.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/taman_bermain.md",
       "lastModifiedDate": "2025-06-12T22:20:42.611993+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "tanda_tanya.md",
       "title": "Bisnis Paling Absurd di Dusun Ngawang-Awang",
-      "path": "Cerita Baru/tematikX015/tanda_tanya.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/tanda_tanya.md",
       "lastModifiedDate": "2025-06-12T00:45:00+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "tenaga_nuklir.md",
       "title": "Sebuah Perkara Kehangatan Abadi dan Kuah Santan",
-      "path": "Cerita Baru/tematikX015/tenaga_nuklir.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/tenaga_nuklir.md",
       "lastModifiedDate": "2025-06-12T22:41:22.800670+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "termos.md",
       "title": "Sebuah Risalah Mengenai Ketenangan dan Suhu Optimal",
-      "path": "Cerita Baru/tematikX015/termos.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/termos.md",
       "lastModifiedDate": "2025-06-12T15:32:10.830789+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "terowongan.md",
       "title": "Seni Meresap Rasa Melalui Frekuensi Rendah",
-      "path": "Cerita Baru/tematikX015/terowongan.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/terowongan.md",
       "lastModifiedDate": "2025-06-12T22:39:56.829717+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "tokoh_figuran.md",
       "title": "Seni Menjadi Latar Belakang yang Mengesankan",
-      "path": "Cerita Baru/tematikX015/tokoh_figuran.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/tokoh_figuran.md",
       "lastModifiedDate": "2025-06-12T16:18:17.515305+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "topi_timah.md",
       "title": "Sebuah Usaha Rintisan Berbasis Alumunium Foil",
-      "path": "Cerita Baru/tematikX015/topi_timah.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/topi_timah.md",
       "lastModifiedDate": "2025-06-12T15:46:53.926835+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "traktor.md",
       "title": "Gerakan Anggun di Atas Lumpur",
-      "path": "Cerita Baru/tematikX015/traktor.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/traktor.md",
       "lastModifiedDate": "2025-06-12T13:58:38+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "travel_murah.md",
       "title": "Perkara Roti Lapis di Kaki Menara Eiffel",
-      "path": "Cerita Baru/tematikX015/travel_murah.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/travel_murah.md",
       "lastModifiedDate": "2025-06-12T15:38:01.370205+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "vampir.md",
       "title": "Sebuah Kolaborasi Bisnis di Ambang Senja",
-      "path": "Cerita Baru/tematikX015/vampir.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/vampir.md",
       "lastModifiedDate": "2025-06-12T16:02:33.849585+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "vitamin_C.md",
       "title": "Kisah Spektrum Emosi di Gang Kenari",
-      "path": "Cerita Baru/tematikX015/vitamin_C.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/vitamin_C.md",
       "lastModifiedDate": "2025-06-12T00:49:28+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "voucher_belanja.md",
       "title": "Sebuah Teori Tentang Keberuntungan yang Lengket",
-      "path": "Cerita Baru/tematikX015/voucher_belanja.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/voucher_belanja.md",
       "lastModifiedDate": "2025-06-12T22:11:50.208381+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "warung_pojok.md",
       "title": "Sebuah Studi Kasus Mengenai Divergensi Bisnis dan Waktu",
-      "path": "Cerita Baru/tematikX015/warung_pojok.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/warung_pojok.md",
       "lastModifiedDate": "2025-06-12T21:55:41.017989+00:00",
       "readingTimeMinutes": 5
     },
     {
       "name": "zat_besi.md",
       "title": "Kisah Spektakuler Sang Maestro Keseimbangan Logam",
-      "path": "Cerita Baru/tematikX015/zat_besi.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/zat_besi.md",
       "lastModifiedDate": "2025-06-12T14:58:05.389479+00:00",
       "readingTimeMinutes": 4
     },
     {
       "name": "zombie.md",
       "title": "Bisnis Logistik Paling Gigih di Kota Gembira",
-      "path": "Cerita Baru/tematikX015/zombie.md",
+      "path": "Cerita Baru/Cara Menghasilkan Uang/zombie.md",
       "lastModifiedDate": "2025-06-12T22:50:02.560553+00:00",
       "readingTimeMinutes": 5
     }
   ],
   "folders": [],
-  "fileCount": 141,
-  "readingTimeMinutes": 624,
-  "totalFileCount": 141,
-  "totalReadingTimeMinutes": 624,
-  "lastUpdated": "2025-06-12T23:08:03.023797+00:00"
+  "fileCount": 200,
+  "readingTimeMinutes": 890,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 890,
+  "lastUpdated": "2025-06-13T22:09:11.040799+00:00"
 }
