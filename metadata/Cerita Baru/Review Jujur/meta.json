@@ -1,0 +1,1412 @@
+{
+  "name": "Review Jujur",
+  "path": "Cerita Baru/Review Jujur",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Risalah Mengenai Kemediuman Karet",
+      "path": "Cerita Baru/Review Jujur/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-15T09:11:26.093389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Ketika Reputasi Rempah Runtuh Akibat Satu Paragraf",
+      "path": "Cerita Baru/Review Jujur/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-15T09:38:48.370165+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Ulasan yang Sebenarnya Tidak Ingin Anda Dengar",
+      "path": "Cerita Baru/Review Jujur/Beras.md",
+      "lastModifiedDate": "2025-06-15T13:05:47.750815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Analisis Komprehensif Terhadap Entitas Hijau Menggeliat",
+      "path": "Cerita Baru/Review Jujur/Cendol.md",
+      "lastModifiedDate": "2025-06-15T10:12:47.020645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Ketika Krisis Kosmik Terasa Manis di Lidah",
+      "path": "Cerita Baru/Review Jujur/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-15T13:26:46.964414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Seekor Ikan Tidak Akan Pernah Memahami Konsep KPI",
+      "path": "Cerita Baru/Review Jujur/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-15T09:25:11.016819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Kisah Angka yang Terlalu Jujur",
+      "path": "Cerita Baru/Review Jujur/Kalkulator.md",
+      "lastModifiedDate": "2025-06-15T14:47:20.222786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Ode untuk Goncangan dan Dendeng",
+      "path": "Cerita Baru/Review Jujur/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-15T11:41:29.761678+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Diskursus Aerodinamis Mengenai Ketenangan",
+      "path": "Cerita Baru/Review Jujur/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-15T13:59:48.940971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Api yang Menghangatkan Perut Sekaligus Menghancurkan Jiwa",
+      "path": "Cerita Baru/Review Jujur/Korek_Api.md",
+      "lastModifiedDate": "2025-06-15T11:59:45.462153+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Sebuah Meditasi Tentang Kelekatan Permanen",
+      "path": "Cerita Baru/Review Jujur/Lem_Super.md",
+      "lastModifiedDate": "2025-06-15T13:55:18.064465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Sebuah Analisis Formal Terhadap Ayam Suwir",
+      "path": "Cerita Baru/Review Jujur/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-15T11:50:42.479191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Tinjauan Kritis Terhadap Layanan Aeronautika Malam Hari",
+      "path": "Cerita Baru/Review Jujur/Nyamuk.md",
+      "lastModifiedDate": "2025-06-15T11:17:55.047037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Sebuah Evaluasi Atas Gema Langkah yang Keliru",
+      "path": "Cerita Baru/Review Jujur/Pelelangan.md",
+      "lastModifiedDate": "2025-06-15T09:26:36.510437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Kisah Pencarian Rasa yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Review Jujur/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-15T11:07:21.937625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Satu-Satunya Bintang yang Paling Dihindari di Muka Bumi",
+      "path": "Cerita Baru/Review Jujur/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-15T13:23:36.586741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Ketika Getaran Kosmik Bertemu Kebersihan Gigi",
+      "path": "Cerita Baru/Review Jujur/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-15T11:01:07.871253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Krisis Identitas di Atas Piring Saji",
+      "path": "Cerita Baru/Review Jujur/TempeTahu.md",
+      "lastModifiedDate": "2025-06-15T12:47:20.795125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Catatan Kritis Atas Insiden Semangka Terbakar",
+      "path": "Cerita Baru/Review Jujur/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-15T13:52:10.543095+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Kisah Tentang Lidah yang Terlalu Peka",
+      "path": "Cerita Baru/Review Jujur/air_putih.md",
+      "lastModifiedDate": "2025-06-15T14:39:45.730643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Riwayat Kelam Penjepret Kertas Merah Marun",
+      "path": "Cerita Baru/Review Jujur/alat_kantor.md",
+      "lastModifiedDate": "2025-06-15T12:42:31.516446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Ketika Sebuah Lapangan Dinilai dengan Standar di Luar Nalar",
+      "path": "Cerita Baru/Review Jujur/alun-alun.md",
+      "lastModifiedDate": "2025-06-15T10:11:14.287357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Babad Keju Kambing dan Pertimbangan Moral di Lantai Tujuh",
+      "path": "Cerita Baru/Review Jujur/anak_magang.md",
+      "lastModifiedDate": "2025-06-15T11:53:38.022593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Kisah Sebuah Bintang Satu dan Janji yang Tidak Termasuk Garansi",
+      "path": "Cerita Baru/Review Jujur/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-15T11:10:22.098949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Ulasan Produk Universal yang Agak Mengecewakan",
+      "path": "Cerita Baru/Review Jujur/angka_sial.md",
+      "lastModifiedDate": "2025-06-15T13:22:03.078744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Kritik Profesional Terhadap Seni Menunggu",
+      "path": "Cerita Baru/Review Jujur/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-15T10:41:52.167237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Sebuah Evaluasi Kritis Terhadap Akhir Dunia",
+      "path": "Cerita Baru/Review Jujur/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-15T09:09:54.536135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Sebuah Analisis Kuantum Mengenai Cuka dan Asam",
+      "path": "Cerita Baru/Review Jujur/asinanacar.md",
+      "lastModifiedDate": "2025-06-15T12:26:14.663874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Satu Tablet untuk Mengakhiri Segalanya",
+      "path": "Cerita Baru/Review Jujur/aspirin.md",
+      "lastModifiedDate": "2025-06-15T09:32:41.973911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Mengapa Asuransi Properti Adalah Kekuatan Super yang Sebenarnya",
+      "path": "Cerita Baru/Review Jujur/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-15T11:05:51.034643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Seekor Subjek yang Enggan Bekerja Sama",
+      "path": "Cerita Baru/Review Jujur/babi_hutan.md",
+      "lastModifiedDate": "2025-06-15T13:58:19.890872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Opini yang Mampu Menenggelamkan Reputasi",
+      "path": "Cerita Baru/Review Jujur/bajak_laut.md",
+      "lastModifiedDate": "2025-06-15T10:56:32.835127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Pernyataan Resmi Mengenai Ventilasi Tetangga",
+      "path": "Cerita Baru/Review Jujur/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-15T11:23:12.161902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Manuver Taktis di Tengah Arus Mudik Keluarga",
+      "path": "Cerita Baru/Review Jujur/baju_selam.md",
+      "lastModifiedDate": "2025-06-15T14:42:47.818992+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Keputusan Final Sang Maestro Partikel Bubuk",
+      "path": "Cerita Baru/Review Jujur/baking_soda.md",
+      "lastModifiedDate": "2025-06-15T12:05:40.393773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Seni Kehangatan di Persimpangan Takdir",
+      "path": "Cerita Baru/Review Jujur/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-15T12:33:15.296469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Ketika Sebuah Ulasan Mengguncang Fondasi Korporasi",
+      "path": "Cerita Baru/Review Jujur/baterai.md",
+      "lastModifiedDate": "2025-06-15T13:25:18.894248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Monolit Abu-abu yang Menyinggung Perasaan",
+      "path": "Cerita Baru/Review Jujur/beton.md",
+      "lastModifiedDate": "2025-06-15T10:40:20.763494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Profesi Paling Rumit di Dasar Samudera",
+      "path": "Cerita Baru/Review Jujur/bintang_laut.md",
+      "lastModifiedDate": "2025-06-15T12:37:49.816025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Catatan Kritis Mengenai Getaran Semesta di Atas Roda Karet",
+      "path": "Cerita Baru/Review Jujur/bis_kota.md",
+      "lastModifiedDate": "2025-06-15T13:16:36.335751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Seni Mengkritik Keheningan Sebuah Dahan",
+      "path": "Cerita Baru/Review Jujur/bonsai.md",
+      "lastModifiedDate": "2025-06-15T09:51:47.087313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Sebuah Ode untuk Daging Asap dan Kesalahpahaman Antarbenua",
+      "path": "Cerita Baru/Review Jujur/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-15T09:29:44.629500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Kisah Seorang Kritikus dan Peradaban yang Agak Kurang Bumbu",
+      "path": "Cerita Baru/Review Jujur/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-15T10:51:38.593135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Sebuah Analisis Mendalam Mengenai Tabrakan Terencana",
+      "path": "Cerita Baru/Review Jujur/bumper_cars.md",
+      "lastModifiedDate": "2025-06-15T12:50:21.583376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Sebuah Evaluasi Olfaktori yang Sedikit Menyesakkan",
+      "path": "Cerita Baru/Review Jujur/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:48:43.496562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Sebuah Evaluasi Kritis Terhadap Optimisme Berwarna Kuning",
+      "path": "Cerita Baru/Review Jujur/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-15T13:15:05.615453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Seni Menikmati Hidangan yang Sudah Tidak Bernyawa",
+      "path": "Cerita Baru/Review Jujur/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:34:11.192264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Disertasi Tentang Ledakan Termonuklir Skala Mikro di Lidah",
+      "path": "Cerita Baru/Review Jujur/cabai.md",
+      "lastModifiedDate": "2025-06-15T13:53:49.014958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Ketika Ambisi Bertemu Level Rebahan Tertinggi",
+      "path": "Cerita Baru/Review Jujur/capybara.md",
+      "lastModifiedDate": "2025-06-15T11:24:45.008453+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Sebuah Paha Ayam yang Menentang Aliran Waktu",
+      "path": "Cerita Baru/Review Jujur/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-15T10:58:08.274409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Laporan Teknis Mengenai Substansi Gelatin Berbutir",
+      "path": "Cerita Baru/Review Jujur/caviar.md",
+      "lastModifiedDate": "2025-06-15T11:02:43.716492+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Mesin yang Berbau Seperti Konspirasi Dapur",
+      "path": "Cerita Baru/Review Jujur/cengkeh.md",
+      "lastModifiedDate": "2025-06-15T13:49:09.032230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Ketika Presisi Mengalahkan Nalar",
+      "path": "Cerita Baru/Review Jujur/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-15T13:34:27.659529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Ketika Sebuah Kostum Ditimbang di Neraca Takdir",
+      "path": "Cerita Baru/Review Jujur/cosplay.md",
+      "lastModifiedDate": "2025-06-15T11:47:37.672669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Kotak Itu Sebenarnya Berisi Kekecewaan yang Licin",
+      "path": "Cerita Baru/Review Jujur/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-15T11:49:06.340912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Kisah Bintang Lima yang Mengguncang Keseimbangan Semesta",
+      "path": "Cerita Baru/Review Jujur/dadu.md",
+      "lastModifiedDate": "2025-06-15T10:01:29.216626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Sebuah Tragedi Satu Koma Tujuh Bintang",
+      "path": "Cerita Baru/Review Jujur/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-15T12:10:19.553223+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Sebuah Analisis Mendalam Mengenai Ketiadaan Klorofil",
+      "path": "Cerita Baru/Review Jujur/daun_kering.md",
+      "lastModifiedDate": "2025-06-15T12:48:47.282881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Sebuah Kursi Plastik Mempertanyakan Takdirnya",
+      "path": "Cerita Baru/Review Jujur/daur_ulang.md",
+      "lastModifiedDate": "2025-06-15T12:04:13.621306+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Sebuah Laporan Ilmiah Tentang Aroma Buah Surga",
+      "path": "Cerita Baru/Review Jujur/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-15T12:23:10.606820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Seni Mengkritik Bangunan Emosional",
+      "path": "Cerita Baru/Review Jujur/drama_berseri.md",
+      "lastModifiedDate": "2025-06-15T13:47:42.115558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Sebuah Laporan Minor dari Sektor 7G",
+      "path": "Cerita Baru/Review Jujur/durian.md",
+      "lastModifiedDate": "2025-06-15T11:13:24.112913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sambal Ini Sebenarnya Biasa Saja",
+      "path": "Cerita Baru/Review Jujur/efek_placebo.md",
+      "lastModifiedDate": "2025-06-15T09:37:09.422503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Sebuah Mangkuk yang Mengguncang Fondasi Akademis",
+      "path": "Cerita Baru/Review Jujur/es_campur.md",
+      "lastModifiedDate": "2025-06-15T13:46:06.762179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Ketika Sendok Bertemu Janji Semesta",
+      "path": "Cerita Baru/Review Jujur/es_krim.md",
+      "lastModifiedDate": "2025-06-15T11:38:37.348724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Ketika Ketiadaan Menjadi Idola",
+      "path": "Cerita Baru/Review Jujur/fans_club.md",
+      "lastModifiedDate": "2025-06-15T12:51:48.271777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Satu Kalimat Jujur dan Konsekuensi Spasialnya",
+      "path": "Cerita Baru/Review Jujur/food_court.md",
+      "lastModifiedDate": "2025-06-15T10:59:38.731699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Sebuah Bintang Satu untuk Dinosaurus yang Mengecewakan",
+      "path": "Cerita Baru/Review Jujur/fosil.md",
+      "lastModifiedDate": "2025-06-15T10:54:51.250067+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Sebuah Evaluasi Kritis Terhadap Keheningan yang Terlalu Hijau",
+      "path": "Cerita Baru/Review Jujur/ganggang.md",
+      "lastModifiedDate": "2025-06-15T11:40:01.116081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Pria yang Menggugat Kemiringan Bumi",
+      "path": "Cerita Baru/Review Jujur/geografi.md",
+      "lastModifiedDate": "2025-06-15T14:44:21.270390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Kisah Pembersih Noda Reputasi Profesional",
+      "path": "Cerita Baru/Review Jujur/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-15T12:02:46.894844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Traktat tentang Kebahagiaan Butiran Kristal",
+      "path": "Cerita Baru/Review Jujur/gula_pasir.md",
+      "lastModifiedDate": "2025-06-15T12:27:51.863548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Pencerahan di Dasar Mangkuk",
+      "path": "Cerita Baru/Review Jujur/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-15T14:45:48.640412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Inspeksi Mendadak di Malam Penuh Labu Ukir",
+      "path": "Cerita Baru/Review Jujur/halloween.md",
+      "lastModifiedDate": "2025-06-15T10:53:14.408536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Catatan Lapangan Seorang Profesional Spektral",
+      "path": "Cerita Baru/Review Jujur/hantu.md",
+      "lastModifiedDate": "2025-06-15T12:59:42.592235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Sebuah Ode untuk Jemuran yang Hilang",
+      "path": "Cerita Baru/Review Jujur/hewan_purba.md",
+      "lastModifiedDate": "2025-06-15T12:45:44.831783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Krisis Kejiwaan Sebatang Selada",
+      "path": "Cerita Baru/Review Jujur/hidroponik.md",
+      "lastModifiedDate": "2025-06-15T14:48:45.519067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Pertarungan Agung di Atas Washtafel",
+      "path": "Cerita Baru/Review Jujur/higienitas.md",
+      "lastModifiedDate": "2025-06-15T09:53:17.637175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Catatan Lapangan Mengenai Arbitrase Telapak Tangan",
+      "path": "Cerita Baru/Review Jujur/hompimpa.md",
+      "lastModifiedDate": "2025-06-15T09:14:24.572906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Laporan Mengenai Kinerja Gravitasi Universal",
+      "path": "Cerita Baru/Review Jujur/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-15T10:08:05.722753+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Sebuah Evaluasi Kritis Terhadap Geometri Beku",
+      "path": "Cerita Baru/Review Jujur/igloo.md",
+      "lastModifiedDate": "2025-06-15T10:25:03.630888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Traktat Ilmiah Tentang Rasa Haus",
+      "path": "Cerita Baru/Review Jujur/ikan_asin.md",
+      "lastModifiedDate": "2025-06-15T10:00:06.351812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Traktat Filosofis Mengenai Duri dan Kesabaran",
+      "path": "Cerita Baru/Review Jujur/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-15T14:05:01.359310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Keluhan Mengenai Kinerja Sensor Proksimitas Akuatik",
+      "path": "Cerita Baru/Review Jujur/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-15T11:11:55.070652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Keluhan Seorang Pelanggan Terhadap Desain Produk Warisan",
+      "path": "Cerita Baru/Review Jujur/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-15T09:41:45.112603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Ketika Kaki dan Tangan Berkata Lebih Keras Daripada Semprotan Serangga",
+      "path": "Cerita Baru/Review Jujur/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-15T13:07:23.554625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Ketika Air Menemukan Jati Diri yang Berbeda",
+      "path": "Cerita Baru/Review Jujur/irigasi.md",
+      "lastModifiedDate": "2025-06-15T12:31:39.697105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Sebuah Analisis Mendalam Tentang Tekstur Kenyal",
+      "path": "Cerita Baru/Review Jujur/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-15T14:02:02.293561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Ode untuk Koneksi yang Terlalu Puitis",
+      "path": "Cerita Baru/Review Jujur/jaringan_server.md",
+      "lastModifiedDate": "2025-06-15T12:07:16.195077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Kisah Tentang Konsekuensi Gigitan Pertama",
+      "path": "Cerita Baru/Review Jujur/junk_food.md",
+      "lastModifiedDate": "2025-06-15T10:45:33.098699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Kafein Adalah Pinjaman Online dengan Bunga Paling Aneh",
+      "path": "Cerita Baru/Review Jujur/kafein.md",
+      "lastModifiedDate": "2025-06-15T13:28:15.047004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Seni Mengabadikan Ketiadaan",
+      "path": "Cerita Baru/Review Jujur/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-15T14:41:16.327522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamus.md",
+      "title": "Kisah Gagal Paham Seputar Properti Aerodinamis Sebuah Buku Tebal",
+      "path": "Cerita Baru/Review Jujur/kamus.md",
+      "lastModifiedDate": "2025-06-15T09:35:37.509683+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Bukan Sekadar Masalah Tekanan Hidrostatis",
+      "path": "Cerita Baru/Review Jujur/kapal_selam.md",
+      "lastModifiedDate": "2025-06-15T13:42:12.509749+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Kisah Tentang Keindahan yang Rapuh dan Berwarna Jingga",
+      "path": "Cerita Baru/Review Jujur/karat_logam.md",
+      "lastModifiedDate": "2025-06-15T10:44:02.813160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Gravitasi Benda-Benda yang Diremehkan",
+      "path": "Cerita Baru/Review Jujur/karet_gelang.md",
+      "lastModifiedDate": "2025-06-15T10:34:17.517140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Tentang Gula-Gula Kapas dan Integritas Struktural Realitas",
+      "path": "Cerita Baru/Review Jujur/karnaval.md",
+      "lastModifiedDate": "2025-06-15T12:39:27.875734+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Kisah Tagihan Hujan Gerimis yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Review Jujur/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-15T11:08:52.549173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Kisah Bara Api dan Kekecewaan yang Mendalam",
+      "path": "Cerita Baru/Review Jujur/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-15T12:58:09.802165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Duel Sunyi di Atas Bantal Sofa Beludru",
+      "path": "Cerita Baru/Review Jujur/kebosanan.md",
+      "lastModifiedDate": "2025-06-15T09:31:13.976668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Sebuah Traktat Ilmiah Mengenai Suhu dan Martabak Keju",
+      "path": "Cerita Baru/Review Jujur/kedinginan.md",
+      "lastModifiedDate": "2025-06-15T14:33:44.089873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Tentang Bintang-Bintang yang Diberikan Pada Perasaan Hampa",
+      "path": "Cerita Baru/Review Jujur/kegalauan.md",
+      "lastModifiedDate": "2025-06-15T13:18:17.901106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Kisah Tentang Pria yang Menganggap Air Putih Terlalu Mainstream",
+      "path": "Cerita Baru/Review Jujur/kehausan.md",
+      "lastModifiedDate": "2025-06-15T10:37:15.932948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Gravitasi Piring Nasi Terakhir",
+      "path": "Cerita Baru/Review Jujur/kekenyangan.md",
+      "lastModifiedDate": "2025-06-15T12:40:59.984266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Ulasan Benda Terbang yang Agak Mengecewakan Namun Puitis",
+      "path": "Cerita Baru/Review Jujur/kelelawar.md",
+      "lastModifiedDate": "2025-06-15T14:36:48.441300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Seni Merebut Ruang dengan Mulut Terbuka Lebar",
+      "path": "Cerita Baru/Review Jujur/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-15T10:18:53.513395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Sebuah Laporan Audit Mengenai Hening",
+      "path": "Cerita Baru/Review Jujur/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-15T10:29:35.007185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Diskursus Mengenai Integritas Struktural Kapitasea",
+      "path": "Cerita Baru/Review Jujur/kepiting.md",
+      "lastModifiedDate": "2025-06-15T12:16:15.919740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Keripik Itu Ternyata Punya Agenda Tersembunyi",
+      "path": "Cerita Baru/Review Jujur/keripik.md",
+      "lastModifiedDate": "2025-06-15T13:08:59.339529+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Dengung Kosmik dan Rating Bintang Lima untuk Hampa",
+      "path": "Cerita Baru/Review Jujur/kesepian.md",
+      "lastModifiedDate": "2025-06-15T10:38:51.074729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Kisah Ayam dan Algoritma Pedas",
+      "path": "Cerita Baru/Review Jujur/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-15T09:58:36.048231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Ketika Argumen Lebih Keras dari Kenyataan",
+      "path": "Cerita Baru/Review Jujur/klub_debat.md",
+      "lastModifiedDate": "2025-06-15T09:20:41.820894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Babad Kejatuhan Sebuah Imperium Kaporit",
+      "path": "Cerita Baru/Review Jujur/kolam_renang.md",
+      "lastModifiedDate": "2025-06-15T13:35:59.220196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Perekat yang Menyatukan Semesta, Tapi Kurang Lengket",
+      "path": "Cerita Baru/Review Jujur/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-15T12:53:25.801060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Investigasi Fundamental di Ketinggian Nol Sentimeter",
+      "path": "Cerita Baru/Review Jujur/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-15T13:37:28.617681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Kala Akurasi Mengalahkan Imajinasi",
+      "path": "Cerita Baru/Review Jujur/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-15T09:54:48.958586+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Ketika Lidah Menentukan Nasib Semesta (yang Dikemas Sachet)",
+      "path": "Cerita Baru/Review Jujur/kopi_instan.md",
+      "lastModifiedDate": "2025-06-15T13:04:10.046270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Benda dan Konsekuensi Aerodinamisnya",
+      "path": "Cerita Baru/Review Jujur/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-15T12:36:19.044510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Sebuah Analisis Mendalam Mengenai Benda Kotak Berwarna",
+      "path": "Cerita Baru/Review Jujur/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-15T11:46:04.105324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Profesi Paling Disalahpahami di Kota Meranggas",
+      "path": "Cerita Baru/Review Jujur/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-15T10:23:31.597317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Laporan yang Seharusnya Tidak Pernah Ditulis",
+      "path": "Cerita Baru/Review Jujur/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-15T11:37:07.305837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Elegi Cahaya dan Keputusasaan Praktis",
+      "path": "Cerita Baru/Review Jujur/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-15T11:16:25.325181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Sebuah Ode untuk Ketiadaan yang Menjanjikan",
+      "path": "Cerita Baru/Review Jujur/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-15T12:29:24.696175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Ketika Bunga Mawar Memberi Bintang Satu",
+      "path": "Cerita Baru/Review Jujur/lebah.md",
+      "lastModifiedDate": "2025-06-15T10:28:04.587811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Tragedi di Suhu Tujuh Derajat Celcius",
+      "path": "Cerita Baru/Review Jujur/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-15T12:24:39.248975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Ulasan yang Terlalu Basah dan Asin",
+      "path": "Cerita Baru/Review Jujur/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-15T09:43:56.079722+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Sebuah Analisis Kuantum Terhadap Warna Beige",
+      "path": "Cerita Baru/Review Jujur/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-15T09:47:07.790981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Krisis Nugget dan Runtuhnya Sendi-Sendi Realitas",
+      "path": "Cerita Baru/Review Jujur/makanan_beku.md",
+      "lastModifiedDate": "2025-06-15T09:50:18.331876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Lidah yang Bisa Mengubah Peta Geopolitik",
+      "path": "Cerita Baru/Review Jujur/makanan_impor.md",
+      "lastModifiedDate": "2025-06-15T11:33:58.055369+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Tentang Rasa yang Tidak Bisa Bohong",
+      "path": "Cerita Baru/Review Jujur/manisan.md",
+      "lastModifiedDate": "2025-06-15T14:03:32.125051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Laporan Perjalanan Dinas yang Sedikit Tidak Direkomendasikan",
+      "path": "Cerita Baru/Review Jujur/manusia_purba.md",
+      "lastModifiedDate": "2025-06-15T13:39:05.416460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Nasib Malang Seorang Pelanggan Konsep",
+      "path": "Cerita Baru/Review Jujur/marketing.md",
+      "lastModifiedDate": "2025-06-15T12:14:43.663167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "medusa.md",
+      "title": "Potongan Rambut Sebagus Ini Seharusnya Ilegal",
+      "path": "Cerita Baru/Review Jujur/medusa.md",
+      "lastModifiedDate": "2025-06-15T13:56:45.128584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Sebuah Analisis Mendalam Tentang Hal yang Seharusnya Tidak Perlu Dianalisis",
+      "path": "Cerita Baru/Review Jujur/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-15T11:58:06.944115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Evaluasi Kualitatif Terhadap Fenomena Penurunan Kesadaran Sesaat",
+      "path": "Cerita Baru/Review Jujur/mengantuk.md",
+      "lastModifiedDate": "2025-06-15T10:20:26.549756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Kurcaci Taman yang Kurang Aerodinamis",
+      "path": "Cerita Baru/Review Jujur/mental_baja.md",
+      "lastModifiedDate": "2025-06-15T10:04:35.123911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Pria yang Berdialog dengan Produk Olahan Susu",
+      "path": "Cerita Baru/Review Jujur/mentega.md",
+      "lastModifiedDate": "2025-06-15T10:14:21.515036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Sebuah Ulasan Produk yang Sedikit Terlalu Panas",
+      "path": "Cerita Baru/Review Jujur/mesin_jet.md",
+      "lastModifiedDate": "2025-06-15T09:28:08.642033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Dedikasi Pagi yang Agak Terlalu Bersemangat",
+      "path": "Cerita Baru/Review Jujur/mesin_uap.md",
+      "lastModifiedDate": "2025-06-15T13:40:37.699284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Sebuah Evaluasi Kinerja Lintas Spesies",
+      "path": "Cerita Baru/Review Jujur/minotaur.md",
+      "lastModifiedDate": "2025-06-15T13:29:47.884734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Lidah yang Terlalu Jujur di Era Post-Kebenaran",
+      "path": "Cerita Baru/Review Jujur/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-15T09:23:45.613523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Ketika Gelembung Berbicara Terlalu Keras",
+      "path": "Cerita Baru/Review Jujur/minuman_soda.md",
+      "lastModifiedDate": "2025-06-15T13:13:29.573318+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Kisah Tentang Kejernihan yang Hampir Mustahil Dicapai",
+      "path": "Cerita Baru/Review Jujur/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-15T12:34:48.307294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Sebuah Risalah Mengenai Frekuensi Kelima dan Semangkuk Mi Ayam",
+      "path": "Cerita Baru/Review Jujur/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-15T09:16:06.029527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Sebuah Evaluasi Kinerja Lintas Milenium",
+      "path": "Cerita Baru/Review Jujur/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-15T09:45:33.385401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Ketika Ekspektasi Bertemu Semburan Api",
+      "path": "Cerita Baru/Review Jujur/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-15T09:57:03.566814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Manusia Purba Tidak Suka Busa",
+      "path": "Cerita Baru/Review Jujur/neanderthal.md",
+      "lastModifiedDate": "2025-06-15T13:01:13.864100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Sebuah Ulasan Produk yang Tidak Direkomendasikan untuk Insomnia",
+      "path": "Cerita Baru/Review Jujur/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-15T11:20:06.277376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Tiga Bintang untuk Euforia Juara Lomba Kerupuk",
+      "path": "Cerita Baru/Review Jujur/pabrik.md",
+      "lastModifiedDate": "2025-06-15T10:48:35.435336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Kronik Kritis dari Lapangan Badminton",
+      "path": "Cerita Baru/Review Jujur/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-15T13:10:31.561300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Kisah Sabun Colek yang Mengguncang Kancah Seni Rupa Kontemporer",
+      "path": "Cerita Baru/Review Jujur/papan_reklame.md",
+      "lastModifiedDate": "2025-06-15T09:12:55.938337+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sebuah Laporan Profesional Mengenai Ketiadaan Rasa Sakit",
+      "path": "Cerita Baru/Review Jujur/paracetamol.md",
+      "lastModifiedDate": "2025-06-15T11:21:40.043106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Kisah Sendok Teh yang Mengguncang Fondasi Realitas",
+      "path": "Cerita Baru/Review Jujur/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-15T11:29:20.857660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Dasi Menentukan Nasib Realita",
+      "path": "Cerita Baru/Review Jujur/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-15T10:32:43.745362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Sepasang Alas Kaki yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Review Jujur/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-15T12:08:48.594258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sebuah Kronik tentang Kekeliruan Fundamental",
+      "path": "Cerita Baru/Review Jujur/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-15T11:56:38.732525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Sebuah Gerobak dan Kegelisahan Aerodinamis",
+      "path": "Cerita Baru/Review Jujur/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-15T11:32:28.057424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Mesin Ini Seharusnya Diberi Peringatan Kesehatan",
+      "path": "Cerita Baru/Review Jujur/percetakan.md",
+      "lastModifiedDate": "2025-06-15T14:38:16.528491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Ketika Ayam Jantan Menentukan Arah Pasar",
+      "path": "Cerita Baru/Review Jujur/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-15T12:55:06.830357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Evaluasi Bintang Dua di Hamparan Kosong",
+      "path": "Cerita Baru/Review Jujur/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-15T12:01:11.678744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Sebuah Tragedi di Atas Papan Kardus Lipat",
+      "path": "Cerita Baru/Review Jujur/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-15T11:27:51.266309+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Ketika Prestise Diukur dalam Satuan Galon",
+      "path": "Cerita Baru/Review Jujur/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-15T10:50:11.704574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Catatan Pinggir dari Peternakan Gado-Gado",
+      "path": "Cerita Baru/Review Jujur/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-15T11:30:57.493834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sudut Pandang yang Kurang Lancip",
+      "path": "Cerita Baru/Review Jujur/piramid.md",
+      "lastModifiedDate": "2025-06-15T12:17:52.416226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Sebuah Evaluasi Atas Keindahan yang Terburu-buru",
+      "path": "Cerita Baru/Review Jujur/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-15T11:44:33.702553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Dokumen yang Seharusnya Tidak Dicicipi",
+      "path": "Cerita Baru/Review Jujur/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-15T13:31:21.966999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Efek Samping Kopi dan Kesimpulan Rapat yang Terlalu Harfiah",
+      "path": "Cerita Baru/Review Jujur/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-15T10:03:03.816077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Sebuah Laporan Kuliner dari Tepi Realitas",
+      "path": "Cerita Baru/Review Jujur/restoran.md",
+      "lastModifiedDate": "2025-06-15T09:19:07.043673+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Investigasi Gravitasi dan Kehampaan Emosional",
+      "path": "Cerita Baru/Review Jujur/roller_coaster.md",
+      "lastModifiedDate": "2025-06-15T11:55:10.216474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Laporan Terakhir dari Ketinggian Tiga Sentimeter",
+      "path": "Cerita Baru/Review Jujur/rumput.md",
+      "lastModifiedDate": "2025-06-15T13:44:38.801987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Ketika Jari-Jemari Kehilangan Arah",
+      "path": "Cerita Baru/Review Jujur/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-15T13:12:00.450006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Gema dari Bawah Aspal",
+      "path": "Cerita Baru/Review Jujur/saluran_got.md",
+      "lastModifiedDate": "2025-06-15T11:14:57.874922+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Ketika Ulasan Kuliner Menjadi Urusan Tingkat Tinggi",
+      "path": "Cerita Baru/Review Jujur/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-15T10:09:40.542275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Sebuah Laporan dari Dasar Palung Hati",
+      "path": "Cerita Baru/Review Jujur/seafood.md",
+      "lastModifiedDate": "2025-06-15T13:02:38.650550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Ketika Validasi Datang Dari Dimensi Lain",
+      "path": "Cerita Baru/Review Jujur/selfie.md",
+      "lastModifiedDate": "2025-06-15T11:35:32.685835+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Sebuah Investigasi Ilmiah Atas Klaim Kepunahan Lokal",
+      "path": "Cerita Baru/Review Jujur/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-15T10:35:46.255308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Selembar Kain yang Hampir Melenyapkan Konsep Sarapan Pagi",
+      "path": "Cerita Baru/Review Jujur/serbet_meja.md",
+      "lastModifiedDate": "2025-06-15T12:44:12.302118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Keluhan Pelanggan yang Sedikit Kosmik",
+      "path": "Cerita Baru/Review Jujur/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-15T13:50:38.552918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Ketika Bintang Lima Diberikan untuk Alasan yang Salah",
+      "path": "Cerita Baru/Review Jujur/sirkus.md",
+      "lastModifiedDate": "2025-06-15T13:19:49.551404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Sebuah Ode untuk Besi dan Kecepatan Rata-Rata",
+      "path": "Cerita Baru/Review Jujur/skuter.md",
+      "lastModifiedDate": "2025-06-15T12:19:31.882282+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Dunia Nyaris Sempurna Berkat Satu Mangkok Kaldu",
+      "path": "Cerita Baru/Review Jujur/sop_ayam.md",
+      "lastModifiedDate": "2025-06-15T10:17:20.430391+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Ketika Seorang Pelanggan Meminta Garansi Kelezatan Lintas Dimensi",
+      "path": "Cerita Baru/Review Jujur/sop_buntut.md",
+      "lastModifiedDate": "2025-06-15T10:26:31.359228+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Usaha Menakar Jiwa Sebuah Peron",
+      "path": "Cerita Baru/Review Jujur/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-15T13:32:52.902181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Laporan Audit Terhadap Seekor Ikan",
+      "path": "Cerita Baru/Review Jujur/sushisashimi.md",
+      "lastModifiedDate": "2025-06-15T12:56:39.787759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Bintang Lima untuk Pergeseran Realitas yang Lumayan Mulus",
+      "path": "Cerita Baru/Review Jujur/taksi.md",
+      "lastModifiedDate": "2025-06-15T14:35:18.336902+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Tinjauan Objektif Mengenai Wahana Pemecah Fisika",
+      "path": "Cerita Baru/Review Jujur/taman_bermain.md",
+      "lastModifiedDate": "2025-06-15T11:52:07.235011+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Sebuah Evaluasi Kritis Terhadap Lengkungan Paling Berpengaruh di Dunia",
+      "path": "Cerita Baru/Review Jujur/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-15T09:17:32.919270+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Sebuah Mangkuk yang Terlalu Hangat",
+      "path": "Cerita Baru/Review Jujur/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-15T12:13:16.114495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Keputusan Akhir di Ambang Batas Subuh",
+      "path": "Cerita Baru/Review Jujur/termos.md",
+      "lastModifiedDate": "2025-06-15T10:15:47.567540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Gema yang Terlalu Jujur",
+      "path": "Cerita Baru/Review Jujur/terowongan.md",
+      "lastModifiedDate": "2025-06-15T12:11:48.491920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Laporan Tahunan Mengenai Sebuah Anomali Minor",
+      "path": "Cerita Baru/Review Jujur/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-15T11:04:17.543213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Seni Melindungi Pikiran di Era Digital",
+      "path": "Cerita Baru/Review Jujur/topi_timah.md",
+      "lastModifiedDate": "2025-06-15T10:31:08.354875+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sebuah Diskursus Mengenai Estetika Baja dan Lumpur",
+      "path": "Cerita Baru/Review Jujur/traktor.md",
+      "lastModifiedDate": "2025-06-15T09:40:15.939771+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Sebuah Perjalanan yang Menguji Definisi 'Sampai'",
+      "path": "Cerita Baru/Review Jujur/travel_murah.md",
+      "lastModifiedDate": "2025-06-15T10:21:57.143251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Sebuah Catatan Kaki Tentang Rasa dan Keabadian",
+      "path": "Cerita Baru/Review Jujur/vampir.md",
+      "lastModifiedDate": "2025-06-15T10:47:08.455106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Kisah Tentang Sariawan Kosmik dan Solusinya yang Berkarbonasi",
+      "path": "Cerita Baru/Review Jujur/vitamin_C.md",
+      "lastModifiedDate": "2025-06-15T09:22:14.620473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Sebuah Investigasi Mendalam Terhadap Nilai Tukar Emosi",
+      "path": "Cerita Baru/Review Jujur/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-15T11:42:59.617451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Sebuah Laporan Mengenai Sup Iga dan Paradoks Waktu",
+      "path": "Cerita Baru/Review Jujur/warung_pojok.md",
+      "lastModifiedDate": "2025-06-15T11:26:18.168563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Ulasan Bintang Satu untuk Komponen Feronium",
+      "path": "Cerita Baru/Review Jujur/zat_besi.md",
+      "lastModifiedDate": "2025-06-15T14:32:13.755614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Ekskursi Kritis di Tengah Gerombolan",
+      "path": "Cerita Baru/Review Jujur/zombie.md",
+      "lastModifiedDate": "2025-06-15T12:21:39.807852+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 857,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 857,
+  "lastUpdated": "2025-06-15T15:33:34.331668+00:00"
+}

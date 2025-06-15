@@ -46,6 +46,20 @@
       "totalReadingTimeMinutes": 922
     },
     {
+      "name": "Bila Anda Ternyata",
+      "path": "Cerita Baru/Bila Anda Ternyata",
+      "metadataPath": "Cerita Baru/Bila Anda Ternyata/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 899
+    },
+    {
+      "name": "Cara Berdamai",
+      "path": "Cerita Baru/Cara Berdamai",
+      "metadataPath": "Cerita Baru/Cara Berdamai/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 921
+    },
+    {
       "name": "Cara Menghasilkan Uang",
       "path": "Cerita Baru/Cara Menghasilkan Uang",
       "metadataPath": "Cerita Baru/Cara Menghasilkan Uang/meta.json",
@@ -65,6 +79,13 @@
       "metadataPath": "Cerita Baru/Cinderella/meta.json",
       "totalFileCount": 96,
       "totalReadingTimeMinutes": 472
+    },
+    {
+      "name": "Dasar Negara",
+      "path": "Cerita Baru/Dasar Negara",
+      "metadataPath": "Cerita Baru/Dasar Negara/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 966
     },
     {
       "name": "Disertasi S3",
@@ -109,6 +130,20 @@
       "totalReadingTimeMinutes": 983
     },
     {
+      "name": "Investasi Menguntungkan",
+      "path": "Cerita Baru/Investasi Menguntungkan",
+      "metadataPath": "Cerita Baru/Investasi Menguntungkan/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 880
+    },
+    {
+      "name": "Kementrian Baru",
+      "path": "Cerita Baru/Kementrian Baru",
+      "metadataPath": "Cerita Baru/Kementrian Baru/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 920
+    },
+    {
       "name": "Kisah 1001 Malam",
       "path": "Cerita Baru/Kisah 1001 Malam",
       "metadataPath": "Cerita Baru/Kisah 1001 Malam/meta.json",
@@ -151,6 +186,13 @@
       "totalReadingTimeMinutes": 895
     },
     {
+      "name": "Pengganti Internet",
+      "path": "Cerita Baru/Pengganti Internet",
+      "metadataPath": "Cerita Baru/Pengganti Internet/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 944
+    },
+    {
       "name": "Pinokio",
       "path": "Cerita Baru/Pinokio",
       "metadataPath": "Cerita Baru/Pinokio/meta.json",
@@ -158,11 +200,32 @@
       "totalReadingTimeMinutes": 43
     },
     {
+      "name": "Review Jujur",
+      "path": "Cerita Baru/Review Jujur",
+      "metadataPath": "Cerita Baru/Review Jujur/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 857
+    },
+    {
       "name": "Si Kancil",
       "path": "Cerita Baru/Si Kancil",
       "metadataPath": "Cerita Baru/Si Kancil/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 930
+    },
+    {
+      "name": "Sidang PBB",
+      "path": "Cerita Baru/Sidang PBB",
+      "metadataPath": "Cerita Baru/Sidang PBB/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 888
+    },
+    {
+      "name": "Sinetron Azab",
+      "path": "Cerita Baru/Sinetron Azab",
+      "metadataPath": "Cerita Baru/Sinetron Azab/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 920
     },
     {
       "name": "Snow White",
@@ -184,11 +247,18 @@
       "metadataPath": "Cerita Baru/Tiga Anak Babi dan Serigala/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 922
+    },
+    {
+      "name": "Tugas Murid",
+      "path": "Cerita Baru/Tugas Murid",
+      "metadataPath": "Cerita Baru/Tugas Murid/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 949
     }
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 7305,
-  "totalReadingTimeMinutes": 33086,
-  "lastUpdated": "2025-06-15T01:33:24.286863+00:00"
+  "totalFileCount": 9305,
+  "totalReadingTimeMinutes": 42230,
+  "lastUpdated": "2025-06-15T15:33:35.057959+00:00"
 }

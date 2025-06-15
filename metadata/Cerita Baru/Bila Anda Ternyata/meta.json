@@ -1,0 +1,1412 @@
+{
+  "name": "Bila Anda Ternyata",
+  "path": "Cerita Baru/Bila Anda Ternyata",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kisah Pergulatan Batin di Lereng Kompleks Perumahan",
+      "path": "Cerita Baru/Bila Anda Ternyata/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-15T09:12:09.655660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Kiat-Kiat Menghadapi Takdir Saat Cucian Anda Hanyut",
+      "path": "Cerita Baru/Bila Anda Ternyata/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-15T09:39:45.215496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Sebuah Riwayat Butir yang Menolak Menjadi Nasi",
+      "path": "Cerita Baru/Bila Anda Ternyata/Beras.md",
+      "lastModifiedDate": "2025-06-15T13:06:11.719676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Krisis Identitas di Siang Bolong",
+      "path": "Cerita Baru/Bila Anda Ternyata/Cendol.md",
+      "lastModifiedDate": "2025-06-15T10:16:17.788857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Teori Segala Sesuatu yang Ternyata Lumayan Meleleh",
+      "path": "Cerita Baru/Bila Anda Ternyata/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-15T13:28:28.943927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Optimalisasi Hidrodinamis dan Isu-Isu Lainnya di Samudera Lepas",
+      "path": "Cerita Baru/Bila Anda Ternyata/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-15T09:25:52.292383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Dilema Tujuh Segmen",
+      "path": "Cerita Baru/Bila Anda Ternyata/Kalkulator.md",
+      "lastModifiedDate": "2025-06-15T13:45:07.057060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Kisah Seorang Pria yang Selalu Tepat Waktu",
+      "path": "Cerita Baru/Bila Anda Ternyata/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-15T11:41:17.320061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Disertasi Mengenai Teori Rotasi Terapan",
+      "path": "Cerita Baru/Bila Anda Ternyata/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-15T14:02:42.724532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Ketika Seseorang Menemukan Takdirnya yang Mudah Terbakar",
+      "path": "Cerita Baru/Bila Anda Ternyata/Korek_Api.md",
+      "lastModifiedDate": "2025-06-15T11:57:55.151475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Kisah Pria yang Terlalu Lengket pada Dunia",
+      "path": "Cerita Baru/Bila Anda Ternyata/Lem_Super.md",
+      "lastModifiedDate": "2025-06-15T13:57:48.598703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Seni Bertahan Hidup di Atas Piring Keramik",
+      "path": "Cerita Baru/Bila Anda Ternyata/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-15T11:50:19.329509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Hasrat Ganjil di Kala Senja",
+      "path": "Cerita Baru/Bila Anda Ternyata/Nyamuk.md",
+      "lastModifiedDate": "2025-06-15T11:17:00.548732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Nasib yang Ditawar di Jam Makan Siang",
+      "path": "Cerita Baru/Bila Anda Ternyata/Pelelangan.md",
+      "lastModifiedDate": "2025-06-15T09:27:35.867278+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Catatan Lengket dari Sisi Lain Kesadaran",
+      "path": "Cerita Baru/Bila Anda Ternyata/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-15T14:42:37.222165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Ketika Kesadaran Terjebak di Bawah Telapak Kaki",
+      "path": "Cerita Baru/Bila Anda Ternyata/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-15T13:25:17.044274+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Catatan Harian dari Sisi Lain Cermin Kamar Mandi",
+      "path": "Cerita Baru/Bila Anda Ternyata/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-15T11:00:30.579898+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Ketika Dunia Terlihat dari Sudut Pandang Talenan",
+      "path": "Cerita Baru/Bila Anda Ternyata/TempeTahu.md",
+      "lastModifiedDate": "2025-06-15T12:47:49.262747+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Narasi Ilmiah Tentang Roti Panggang yang Gosong",
+      "path": "Cerita Baru/Bila Anda Ternyata/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-15T13:54:40.215496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Seni Bertahan Hidup di Dalam Gelas Sendiri",
+      "path": "Cerita Baru/Bila Anda Ternyata/air_putih.md",
+      "lastModifiedDate": "2025-06-15T10:43:54.528410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Kisah Metalik Seorang Mantan Akuntan",
+      "path": "Cerita Baru/Bila Anda Ternyata/alat_kantor.md",
+      "lastModifiedDate": "2025-06-15T12:42:44.561121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Sebuah Studi Kasus Mengenai Geografi Personal",
+      "path": "Cerita Baru/Bila Anda Ternyata/alun-alun.md",
+      "lastModifiedDate": "2025-06-15T10:14:50.972510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Sebuah Pertanyaan Mengenai Tujuan dan Noda Kopi",
+      "path": "Cerita Baru/Bila Anda Ternyata/anak_magang.md",
+      "lastModifiedDate": "2025-06-15T11:52:32.250101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Petaka Setelah Rapat Paripurna Pukul Tiga Pagi",
+      "path": "Cerita Baru/Bila Anda Ternyata/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-15T11:09:19.176635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Catatan Kaki Ontologis yang Kurang Beruntung",
+      "path": "Cerita Baru/Bila Anda Ternyata/angka_sial.md",
+      "lastModifiedDate": "2025-06-15T13:23:38.105756+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Ketika Seseorang Sadar Dirinya Adalah Sebuah Fenomena Tunggu",
+      "path": "Cerita Baru/Bila Anda Ternyata/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-15T10:42:23.607629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Seni Memasak yang Melampaui Batas Kewarasan",
+      "path": "Cerita Baru/Bila Anda Ternyata/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-15T09:10:40.954857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Krisis Identitas Rasa Asam Manis",
+      "path": "Cerita Baru/Bila Anda Ternyata/asinanacar.md",
+      "lastModifiedDate": "2025-06-15T12:26:25.134567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Kisah Tentang Reda yang Terlambat Datang",
+      "path": "Cerita Baru/Bila Anda Ternyata/aspirin.md",
+      "lastModifiedDate": "2025-06-15T09:33:45.087736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Kisah Lipatan yang Mengubah Segalanya",
+      "path": "Cerita Baru/Bila Anda Ternyata/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-15T11:05:14.666913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Pertimbangan Filosofis Mengenai Umbi-umbian",
+      "path": "Cerita Baru/Bila Anda Ternyata/babi_hutan.md",
+      "lastModifiedDate": "2025-06-15T14:00:58.893035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Ketika Panggilan Laut Lebih Kencang dari Dering Alarm Pagi",
+      "path": "Cerita Baru/Bila Anda Ternyata/bajak_laut.md",
+      "lastModifiedDate": "2025-06-15T14:41:09.698568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Catatan Kaki Tentang Elastisitas Karet Sintetis",
+      "path": "Cerita Baru/Bila Anda Ternyata/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-15T11:22:32.722481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Ketika Aku Sadar Aku Hanyalah Sebuah Cangkang Karet",
+      "path": "Cerita Baru/Bila Anda Ternyata/baju_selam.md",
+      "lastModifiedDate": "2025-06-15T12:20:14.722474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Ketika Sifat Asli Anda Ternyata Sedikit Berbusa",
+      "path": "Cerita Baru/Bila Anda Ternyata/baking_soda.md",
+      "lastModifiedDate": "2025-06-15T12:04:21.154154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Kisah Hangat Seorang Pria Biasa",
+      "path": "Cerita Baru/Bila Anda Ternyata/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-15T12:34:17.396936+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Kisah Seseorang yang Selalu Ingin Tidur Siang",
+      "path": "Cerita Baru/Bila Anda Ternyata/baterai.md",
+      "lastModifiedDate": "2025-06-15T13:26:51.568353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Sebuah Esai Tentang Agregat Halus dan Identitas Diri",
+      "path": "Cerita Baru/Bila Anda Ternyata/beton.md",
+      "lastModifiedDate": "2025-06-15T10:40:49.568314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Tentang Seni Melepas dan Menumbuhkan Kembali",
+      "path": "Cerita Baru/Bila Anda Ternyata/bintang_laut.md",
+      "lastModifiedDate": "2025-06-15T14:48:43.940128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Kronik Perjalanan Sebuah Rute yang Tidak Terduga",
+      "path": "Cerita Baru/Bila Anda Ternyata/bis_kota.md",
+      "lastModifiedDate": "2025-06-15T13:17:23.500499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Kisah Ranting yang Terlalu Banyak Berpikir",
+      "path": "Cerita Baru/Bila Anda Ternyata/bonsai.md",
+      "lastModifiedDate": "2025-06-15T09:53:21.284867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Ketika Seseorang Secara Harfiah Menjadi Sebuah Gaya Hidup",
+      "path": "Cerita Baru/Bila Anda Ternyata/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-15T09:30:42.667876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Ketika Piramida Mendesak Dibangun di Atas Garasi",
+      "path": "Cerita Baru/Bila Anda Ternyata/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-15T10:51:59.362694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Riwayat Getar Pinggang yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Bila Anda Ternyata/bumper_cars.md",
+      "lastModifiedDate": "2025-06-15T12:50:58.736080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Krisis Identitas di Dalam Pot Gerabah",
+      "path": "Cerita Baru/Bila Anda Ternyata/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:50:22.050838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Sinar Mentari Ternyata Tak Gratis",
+      "path": "Cerita Baru/Bila Anda Ternyata/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-15T13:15:45.711598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Seekor Burung Nazar Tidak Pernah Salah Memilih Menunya",
+      "path": "Cerita Baru/Bila Anda Ternyata/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-15T14:32:05.840502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Tragedi Pedas di Atas Piring Seng",
+      "path": "Cerita Baru/Bila Anda Ternyata/cabai.md",
+      "lastModifiedDate": "2025-06-15T13:56:17.333617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Seekor Mamalia Pengerat Ternyata Memiliki Pertanyaan",
+      "path": "Cerita Baru/Bila Anda Ternyata/capybara.md",
+      "lastModifiedDate": "2025-06-15T11:24:06.272863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Seni Menjaga Jarak Dengan Sebuah Bakwan",
+      "path": "Cerita Baru/Bila Anda Ternyata/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-15T10:57:24.999114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Esai Tentang Filateli dan Keringat Berkilau",
+      "path": "Cerita Baru/Bila Anda Ternyata/caviar.md",
+      "lastModifiedDate": "2025-06-15T11:02:05.838499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Manual Darurat Bagi Insan Beraroma Hangat",
+      "path": "Cerita Baru/Bila Anda Ternyata/cengkeh.md",
+      "lastModifiedDate": "2025-06-15T13:51:26.229539+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Pagi yang Menentukan Nasib Mayones di Komplek Perumahan",
+      "path": "Cerita Baru/Bila Anda Ternyata/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-15T13:35:36.446820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Anomali di Lorong Tiga",
+      "path": "Cerita Baru/Bila Anda Ternyata/cosplay.md",
+      "lastModifiedDate": "2025-06-15T11:47:21.932029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Manifesto Delapan Lengan dan Secangkir Kopi Pahit",
+      "path": "Cerita Baru/Bila Anda Ternyata/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-15T11:48:47.946595+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Sebuah Teori Mengenai Probabilitas dan Sambal",
+      "path": "Cerita Baru/Bila Anda Ternyata/dadu.md",
+      "lastModifiedDate": "2025-06-15T10:03:07.362502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Suhu Tubuh Normal Adalah Mitos Urban",
+      "path": "Cerita Baru/Bila Anda Ternyata/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-15T12:09:04.116731+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Strategi Aerodinamis Menghadapi Takdir",
+      "path": "Cerita Baru/Bila Anda Ternyata/daun_kering.md",
+      "lastModifiedDate": "2025-06-15T12:49:23.265270+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Jiwa KW Dua dan Garansi yang Hampir Hangus",
+      "path": "Cerita Baru/Bila Anda Ternyata/daur_ulang.md",
+      "lastModifiedDate": "2025-06-15T12:02:44.806426+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Catatan Pinggir Tentang Martabat Akademis",
+      "path": "Cerita Baru/Bila Anda Ternyata/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-15T12:23:19.813254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Ketika Dinding Keempat Retak dan Udara Beraroma Lavender",
+      "path": "Cerita Baru/Bila Anda Ternyata/drama_berseri.md",
+      "lastModifiedDate": "2025-06-15T13:49:49.221673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "durian.md",
+      "title": "Krisis Identitas Paling Harum di Muka Bumi",
+      "path": "Cerita Baru/Bila Anda Ternyata/durian.md",
+      "lastModifiedDate": "2025-06-15T11:12:22.263576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Ketika Ekspektasi Menjadi Deskripsi Pekerjaan",
+      "path": "Cerita Baru/Bila Anda Ternyata/efek_placebo.md",
+      "lastModifiedDate": "2025-06-15T09:38:15.961258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Manual Bertahan Hidup di Iklim Tropis",
+      "path": "Cerita Baru/Bila Anda Ternyata/es_campur.md",
+      "lastModifiedDate": "2025-06-15T13:48:15.716702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Kisah Seorang Pria yang Takut pada Anak Kecil dan Sendok",
+      "path": "Cerita Baru/Bila Anda Ternyata/es_krim.md",
+      "lastModifiedDate": "2025-06-15T11:38:10.344262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Kisah Seorang Pria dan Gema Sanjungannya Sendiri",
+      "path": "Cerita Baru/Bila Anda Ternyata/fans_club.md",
+      "lastModifiedDate": "2025-06-15T12:52:37.185896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Masalah Manajemen Properti di Tingkat Mikro",
+      "path": "Cerita Baru/Bila Anda Ternyata/food_court.md",
+      "lastModifiedDate": "2025-06-15T10:59:02.955984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Catatan Harian Sebuah Batu Berbentuk Aneh",
+      "path": "Cerita Baru/Bila Anda Ternyata/fosil.md",
+      "lastModifiedDate": "2025-06-15T10:55:13.530682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Seni Fotosintesis di Ruang Tamu",
+      "path": "Cerita Baru/Bila Anda Ternyata/ganggang.md",
+      "lastModifiedDate": "2025-06-15T11:39:39.094803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Sebuah Gatal yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Bila Anda Ternyata/geografi.md",
+      "lastModifiedDate": "2025-06-15T12:31:13.540893+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sebuah Riwayat Singkat Tentang Kerupuk dan Ketenaran",
+      "path": "Cerita Baru/Bila Anda Ternyata/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-15T12:01:11.049870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Argumen Melawan Kelembapan Udara",
+      "path": "Cerita Baru/Bila Anda Ternyata/gula_pasir.md",
+      "lastModifiedDate": "2025-06-15T12:28:08.055237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Aroma Kesadaran di Mangkuk Keramik",
+      "path": "Cerita Baru/Bila Anda Ternyata/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-15T13:21:58.082006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Kopi Pahit dan Malam Penuh Jeruk",
+      "path": "Cerita Baru/Bila Anda Ternyata/halloween.md",
+      "lastModifiedDate": "2025-06-15T10:53:38.886771+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Seni Menembus Tembok Tanpa Membayar Cicilan",
+      "path": "Cerita Baru/Bila Anda Ternyata/hantu.md",
+      "lastModifiedDate": "2025-06-15T12:59:50.403620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Pagi yang Sedikit Lebih Berbuku-buku Dari Biasanya",
+      "path": "Cerita Baru/Bila Anda Ternyata/hewan_purba.md",
+      "lastModifiedDate": "2025-06-15T12:46:07.825751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Ketika Fotosintesis Bukan Pilihan",
+      "path": "Cerita Baru/Bila Anda Ternyata/hidroponik.md",
+      "lastModifiedDate": "2025-06-15T14:04:11.310246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Ketika Sabun Batangan Menjadi Panggilan Jiwa",
+      "path": "Cerita Baru/Bila Anda Ternyata/higienitas.md",
+      "lastModifiedDate": "2025-06-15T09:54:51.719839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Risalah Ganjil Tangan Penentu Takdir",
+      "path": "Cerita Baru/Bila Anda Ternyata/hompimpa.md",
+      "lastModifiedDate": "2025-06-15T09:15:23.917616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Ketika Semesta Berkonspirasi Melawan Secangkir Teh",
+      "path": "Cerita Baru/Bila Anda Ternyata/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-15T10:11:42.903479+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Realisasi Properti Pribadi yang Agak Dingin",
+      "path": "Cerita Baru/Bila Anda Ternyata/igloo.md",
+      "lastModifiedDate": "2025-06-15T10:26:36.639580+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Riwayat Singkat Tubuh yang Diawetkan",
+      "path": "Cerita Baru/Bila Anda Ternyata/ikan_asin.md",
+      "lastModifiedDate": "2025-06-15T10:01:37.889484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Pagi yang Agak Amis",
+      "path": "Cerita Baru/Bila Anda Ternyata/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-15T14:07:45.701851+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Riwayat Ganjil Seorang Manajer Profesional di Bawah Laut",
+      "path": "Cerita Baru/Bila Anda Ternyata/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-15T11:10:48.014335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Sebuah Instruksi Manual Untuk Menjadi Diri Sendiri",
+      "path": "Cerita Baru/Bila Anda Ternyata/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-15T09:42:45.050798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Ketika Tubuh Punya Agendanya Sendiri",
+      "path": "Cerita Baru/Bila Anda Ternyata/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-15T13:07:46.427668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Kiat Menjaga Aliran Tetap Jernih",
+      "path": "Cerita Baru/Bila Anda Ternyata/irigasi.md",
+      "lastModifiedDate": "2025-06-15T12:32:43.517467+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Hirarki Manis Kehidupan Penuh Warna",
+      "path": "Cerita Baru/Bila Anda Ternyata/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-15T14:05:39.750553+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Tubuhku Bukanlah Milikku Seorang",
+      "path": "Cerita Baru/Bila Anda Ternyata/jaringan_server.md",
+      "lastModifiedDate": "2025-06-15T12:05:53.751318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebuah Epifani di Dalam Kantong Plastik Beku",
+      "path": "Cerita Baru/Bila Anda Ternyata/junk_food.md",
+      "lastModifiedDate": "2025-06-15T10:46:59.343413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Sebuah Memo Internal Tentang Peningkatan Kinerja Tak Terduga",
+      "path": "Cerita Baru/Bila Anda Ternyata/kafein.md",
+      "lastModifiedDate": "2025-06-15T13:30:03.812323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Usaha Menolak Mengabadikan Kucing Tidur",
+      "path": "Cerita Baru/Bila Anda Ternyata/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-15T14:44:18.985385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Ketika Kata Menjadi Takdir",
+      "path": "Cerita Baru/Bila Anda Ternyata/kamus.md",
+      "lastModifiedDate": "2025-06-15T09:36:42.521275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Riwayat Ganjil Perut yang Bergelora",
+      "path": "Cerita Baru/Bila Anda Ternyata/kapal_selam.md",
+      "lastModifiedDate": "2025-06-15T13:43:32.211478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Krisis Identitas yang Berlangsung Sangat Perlahan",
+      "path": "Cerita Baru/Bila Anda Ternyata/karat_logam.md",
+      "lastModifiedDate": "2025-06-15T10:45:24.778140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Manual Bertahan Hidup Saat Elastisitas Diri Terungkap",
+      "path": "Cerita Baru/Bila Anda Ternyata/karet_gelang.md",
+      "lastModifiedDate": "2025-06-15T10:34:47.703142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Ketika Riuh Rendah Menjadi Nama Tengah Anda",
+      "path": "Cerita Baru/Bila Anda Ternyata/karnaval.md",
+      "lastModifiedDate": "2025-06-15T12:39:41.162801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Ketika Batas Maksimum Adalah Harga Diri",
+      "path": "Cerita Baru/Bila Anda Ternyata/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-15T11:07:40.406589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Seni Merawat Takdir yang Hangat",
+      "path": "Cerita Baru/Bila Anda Ternyata/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-15T12:58:19.145726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Kronik Perjuangan Melawan Keriuhan yang Keterlaluan",
+      "path": "Cerita Baru/Bila Anda Ternyata/kebosanan.md",
+      "lastModifiedDate": "2025-06-15T09:32:18.286140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Insiden Secangkir Kopi Pagi dan Isu Termodinamika Lokal",
+      "path": "Cerita Baru/Bila Anda Ternyata/kedinginan.md",
+      "lastModifiedDate": "2025-06-15T09:57:47.635346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Ketika Sendu Menjadi Deskripsi Pekerjaan",
+      "path": "Cerita Baru/Bila Anda Ternyata/kegalauan.md",
+      "lastModifiedDate": "2025-06-15T13:18:55.341828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Kisah Pria yang Selalu Lupa Membawa Pelembap",
+      "path": "Cerita Baru/Bila Anda Ternyata/kehausan.md",
+      "lastModifiedDate": "2025-06-15T10:37:47.835240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Kisah Pria yang Menolak Bergerak Setelah Makan Siang",
+      "path": "Cerita Baru/Bila Anda Ternyata/kekenyangan.md",
+      "lastModifiedDate": "2025-06-15T12:41:13.547054+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Ketika Gravitasi Terasa Aneh",
+      "path": "Cerita Baru/Bila Anda Ternyata/kelelawar.md",
+      "lastModifiedDate": "2025-06-15T10:08:29.116447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Strategi Menghadapi Keramaian Saat Sendirian",
+      "path": "Cerita Baru/Bila Anda Ternyata/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-15T10:21:25.735649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Anomali Pagi Hari di Blok C Nomor 7",
+      "path": "Cerita Baru/Bila Anda Ternyata/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-15T14:37:57.744841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Studi Kasus Mengenai Konsumsi Bumbu Dapur Berlebihan",
+      "path": "Cerita Baru/Bila Anda Ternyata/kepiting.md",
+      "lastModifiedDate": "2025-06-15T12:15:22.312000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Seni Menavigasi Kerapuhan Fana",
+      "path": "Cerita Baru/Bila Anda Ternyata/keripik.md",
+      "lastModifiedDate": "2025-06-15T13:09:18.330383+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Seni Menggembalakan Diri Sendiri",
+      "path": "Cerita Baru/Bila Anda Ternyata/kesepian.md",
+      "lastModifiedDate": "2025-06-15T10:39:16.208149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Seni Bertahan Hidup Saat Garansi Anda Habis",
+      "path": "Cerita Baru/Bila Anda Ternyata/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-15T10:00:08.019527+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Ketika Sarapan Menjadi Sidang Paripurna",
+      "path": "Cerita Baru/Bila Anda Ternyata/klub_debat.md",
+      "lastModifiedDate": "2025-06-15T09:21:26.815962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Manual Darurat Untuk Jiwa yang Beriak",
+      "path": "Cerita Baru/Bila Anda Ternyata/kolam_renang.md",
+      "lastModifiedDate": "2025-06-15T13:37:12.502774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Pria yang Terlipat di Sudut Amplop",
+      "path": "Cerita Baru/Bila Anda Ternyata/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-15T12:54:22.038464+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Manual Pertahanan Terhadap Benda Dengung Metalik",
+      "path": "Cerita Baru/Bila Anda Ternyata/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-15T13:38:39.686514+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Seni Mengaudit Realitas",
+      "path": "Cerita Baru/Bila Anda Ternyata/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-15T09:56:27.501755+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Satu Sachet Kesadaran di Pagi Hari",
+      "path": "Cerita Baru/Bila Anda Ternyata/kopi_instan.md",
+      "lastModifiedDate": "2025-06-15T13:04:33.687733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Selembar Takdir Berbahan Nilon Poliester",
+      "path": "Cerita Baru/Bila Anda Ternyata/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-15T12:37:29.929175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Seni Menjaga Kewarasan Saat Tubuhmu Adalah Teka-Teki Berwarna",
+      "path": "Cerita Baru/Bila Anda Ternyata/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-15T11:45:49.018532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Ketika Sebuah Warung Jadi Terlalu Otentik",
+      "path": "Cerita Baru/Bila Anda Ternyata/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-15T10:25:06.825070+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Sebuah Teori Konspirasi Tentang Nyamuk dan Gravitasi",
+      "path": "Cerita Baru/Bila Anda Ternyata/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-15T11:36:39.513935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Strategi Bertahan Hidup di Tengah Kepungan Nyamuk",
+      "path": "Cerita Baru/Bila Anda Ternyata/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-15T11:15:27.881140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Pagi yang Sedikit Lebih Luas dari Biasanya",
+      "path": "Cerita Baru/Bila Anda Ternyata/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-15T12:29:45.257804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Strategi Korporat untuk Krisis Entomologi",
+      "path": "Cerita Baru/Bila Anda Ternyata/lebah.md",
+      "lastModifiedDate": "2025-06-15T10:29:39.530941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Manifesto Titik Leleh Seorang Pria Paruh Baya",
+      "path": "Cerita Baru/Bila Anda Ternyata/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-15T12:24:49.961820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Catatan Harian Seorang Mamalia yang Agak Basah",
+      "path": "Cerita Baru/Bila Anda Ternyata/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-15T09:45:44.903697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Strategi Mengilap di Dunia yang Fana",
+      "path": "Cerita Baru/Bila Anda Ternyata/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-15T09:48:52.589540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Kisah Dingin Sebongkah Ambisi",
+      "path": "Cerita Baru/Bila Anda Ternyata/makanan_beku.md",
+      "lastModifiedDate": "2025-06-15T09:51:48.420314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sertifikat Itu Beraroma Melati dan Keputusasaan",
+      "path": "Cerita Baru/Bila Anda Ternyata/makanan_impor.md",
+      "lastModifiedDate": "2025-06-15T11:33:38.529009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Strategi Optimalisasi Diri di Kala Krisis Gula",
+      "path": "Cerita Baru/Bila Anda Ternyata/manisan.md",
+      "lastModifiedDate": "2025-06-15T14:53:15.793065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Sebuah Kisah Tentang Alis yang Menyatu dan Keinginan Membakar Sate",
+      "path": "Cerita Baru/Bila Anda Ternyata/manusia_purba.md",
+      "lastModifiedDate": "2025-06-15T13:40:21.331645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Slogan di Atas Piring Pisang Goreng",
+      "path": "Cerita Baru/Bila Anda Ternyata/marketing.md",
+      "lastModifiedDate": "2025-06-15T12:13:48.613592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Seni Mengelola Masalah Kontak Mata yang Serius",
+      "path": "Cerita Baru/Bila Anda Ternyata/medusa.md",
+      "lastModifiedDate": "2025-06-15T13:59:23.666361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Spatula yang Mengguncang Jagat Maya",
+      "path": "Cerita Baru/Bila Anda Ternyata/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-15T11:56:15.931446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Kronik Sebuah Perjuangan Melawan Terang",
+      "path": "Cerita Baru/Bila Anda Ternyata/mengantuk.md",
+      "lastModifiedDate": "2025-06-15T10:22:57.734467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Tentang Kekuatan Batin yang Terlalu Harfiah",
+      "path": "Cerita Baru/Bila Anda Ternyata/mental_baja.md",
+      "lastModifiedDate": "2025-06-15T10:05:25.690197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Kisah Perjuangan Melawan Termodinamika",
+      "path": "Cerita Baru/Bila Anda Ternyata/mentega.md",
+      "lastModifiedDate": "2025-06-15T14:35:45.374380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Ketika Bersin Tak Lagi Menjadi Urusan Pribadi",
+      "path": "Cerita Baru/Bila Anda Ternyata/mesin_jet.md",
+      "lastModifiedDate": "2025-06-15T09:29:09.061690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Dilema Tentang Sarapan Pagi dan Tekanan Internal",
+      "path": "Cerita Baru/Bila Anda Ternyata/mesin_uap.md",
+      "lastModifiedDate": "2025-06-15T13:41:54.773420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Masalah Tanduk dan Tata Ruang Kota",
+      "path": "Cerita Baru/Bila Anda Ternyata/minotaur.md",
+      "lastModifiedDate": "2025-06-15T13:31:35.765404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Manual Menghadapi Kiamat Berkarbonasi",
+      "path": "Cerita Baru/Bila Anda Ternyata/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-15T09:24:26.848703+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Manual Menghadapi Gelembung Takdir",
+      "path": "Cerita Baru/Bila Anda Ternyata/minuman_soda.md",
+      "lastModifiedDate": "2025-06-15T13:14:07.007799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Takdir Seseorang yang Digoreng Keadaan",
+      "path": "Cerita Baru/Bila Anda Ternyata/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-15T12:35:51.085918+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Kisah Pria yang Terlalu Lezat untuk Kebaikan Sendiri",
+      "path": "Cerita Baru/Bila Anda Ternyata/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-15T09:16:51.354738+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Seni Merawat Diri di Era Modern",
+      "path": "Cerita Baru/Bila Anda Ternyata/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-15T09:47:21.466740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Ketika Asuransi Kesehatan Tidak Mencakup Keratinosis Spontan",
+      "path": "Cerita Baru/Bila Anda Ternyata/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-15T14:33:33.623058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Ketika Punggungmu Diciptakan Untuk Memikul Rusa, Bukan Cicilan KPR",
+      "path": "Cerita Baru/Bila Anda Ternyata/neanderthal.md",
+      "lastModifiedDate": "2025-06-15T13:01:25.724468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Sebuah Risalah Tentang Menjaga Jarak Aman",
+      "path": "Cerita Baru/Bila Anda Ternyata/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-15T11:19:25.070818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Sebuah Studi Kasus Tentang Efisiensi Produksi Personal",
+      "path": "Cerita Baru/Bila Anda Ternyata/pabrik.md",
+      "lastModifiedDate": "2025-06-15T10:49:57.329392+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Seni Instalasi dan Tragedi Teh Hangat Kuku",
+      "path": "Cerita Baru/Bila Anda Ternyata/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-15T13:10:51.495552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Tentang Manusia, Kucing, dan Pajak yang Tak Terduga",
+      "path": "Cerita Baru/Bila Anda Ternyata/papan_reklame.md",
+      "lastModifiedDate": "2025-06-15T09:13:50.161170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Ketika Demam Bukan Lagi Masalah Orang Lain",
+      "path": "Cerita Baru/Bila Anda Ternyata/paracetamol.md",
+      "lastModifiedDate": "2025-06-15T11:20:58.373229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Ketika Niat Menjadi Getaran Kuantum",
+      "path": "Cerita Baru/Bila Anda Ternyata/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-15T11:29:06.745701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Manual Manajemen Mikro Untuk Kestabilan Makro",
+      "path": "Cerita Baru/Bila Anda Ternyata/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-15T10:33:17.678563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Kisah Punggung yang Menulis Ulang Sejarah",
+      "path": "Cerita Baru/Bila Anda Ternyata/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-15T12:07:32.346756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Seni Subtil Menjadi Tiada",
+      "path": "Cerita Baru/Bila Anda Ternyata/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-15T11:54:46.546474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Protokol Fundamental Entitas Tahu Gejrot Tunggal",
+      "path": "Cerita Baru/Bila Anda Ternyata/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-15T11:32:06.363050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Sebuah Anomali Fisiologis dan Seni Mencetak Undangan",
+      "path": "Cerita Baru/Bila Anda Ternyata/percetakan.md",
+      "lastModifiedDate": "2025-06-15T10:10:02.820265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Riwayat Singkat Pria yang Takut Bersin",
+      "path": "Cerita Baru/Bila Anda Ternyata/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-15T12:56:12.011389+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Peta yang Tidak Pernah Minta Dilahirkan",
+      "path": "Cerita Baru/Bila Anda Ternyata/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-15T11:59:37.506185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Laporan Medis Mengenai Inflasi Properti Internal",
+      "path": "Cerita Baru/Bila Anda Ternyata/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-15T11:27:23.634026+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Kisah Pria yang Alergi pada Kata Sepakat",
+      "path": "Cerita Baru/Bila Anda Ternyata/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-15T14:39:34.409692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Masalah Sirip di Tengah Komplek Perumahan",
+      "path": "Cerita Baru/Bila Anda Ternyata/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-15T11:30:40.764555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Masalah Sudut Pandang dan Batu Pasir",
+      "path": "Cerita Baru/Bila Anda Ternyata/piramid.md",
+      "lastModifiedDate": "2025-06-15T12:16:59.627564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Manual Manajemen Krisis Lignifikasi Personal",
+      "path": "Cerita Baru/Bila Anda Ternyata/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-15T11:44:18.370709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Dokumen Penting Belajar Cara Membuat Martabak",
+      "path": "Cerita Baru/Bila Anda Ternyata/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-15T13:33:11.638973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Sebuah Kewajiban Setiap Selasa Pagi",
+      "path": "Cerita Baru/Bila Anda Ternyata/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-15T15:09:58.033535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Sebuah Epifani Rasa Soto dan Genteng Bocor",
+      "path": "Cerita Baru/Bila Anda Ternyata/restoran.md",
+      "lastModifiedDate": "2025-06-15T09:19:52.775736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Risalah Tentang Gerak Naik dan Turun yang Tak Terhindarkan",
+      "path": "Cerita Baru/Bila Anda Ternyata/roller_coaster.md",
+      "lastModifiedDate": "2025-06-15T14:47:16.197209+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Reinkarnasi yang Terlalu Harfiah",
+      "path": "Cerita Baru/Bila Anda Ternyata/rumput.md",
+      "lastModifiedDate": "2025-06-15T13:46:41.658649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Kisah Tragis di Tepi Wastafel",
+      "path": "Cerita Baru/Bila Anda Ternyata/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-15T13:12:29.854412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Manual Menavigasi Arus Deras Kehidupan",
+      "path": "Cerita Baru/Bila Anda Ternyata/saluran_got.md",
+      "lastModifiedDate": "2025-06-15T11:13:54.877903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Riwayat Singkat Sebuah Ledakan Rasa",
+      "path": "Cerita Baru/Bila Anda Ternyata/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-15T10:13:15.516659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Ketika Gugatan Hukum Tak Mampu Menghentikan Laju Antena",
+      "path": "Cerita Baru/Bila Anda Ternyata/seafood.md",
+      "lastModifiedDate": "2025-06-15T13:02:58.683685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Hari Ketika Pak RT Menjadi Sedikit Terfilter",
+      "path": "Cerita Baru/Bila Anda Ternyata/selfie.md",
+      "lastModifiedDate": "2025-06-15T11:35:06.817494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Ketika Takdir Beraroma Sereh",
+      "path": "Cerita Baru/Bila Anda Ternyata/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-15T10:36:17.265632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Seni Melipat Diri di Tengah Krisis Saus Kacang",
+      "path": "Cerita Baru/Bila Anda Ternyata/serbet_meja.md",
+      "lastModifiedDate": "2025-06-15T12:44:25.069129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Sebuah Masalah Sudut Datang dan Sudut Pantul",
+      "path": "Cerita Baru/Bila Anda Ternyata/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-15T13:53:03.162667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Riwayat Bakat Terpendam Seorang Pria Biasa",
+      "path": "Cerita Baru/Bila Anda Ternyata/sirkus.md",
+      "lastModifiedDate": "2025-06-15T13:20:23.291819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Catatan Harian Sebuah Mesin yang Takut Hujan",
+      "path": "Cerita Baru/Bila Anda Ternyata/skuter.md",
+      "lastModifiedDate": "2025-06-15T12:18:40.201925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Ketika Kaldunya Mulai Mendidih",
+      "path": "Cerita Baru/Bila Anda Ternyata/sop_ayam.md",
+      "lastModifiedDate": "2025-06-15T10:19:57.186264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Manual Keselamatan Bagi Jiwa yang Gurih",
+      "path": "Cerita Baru/Bila Anda Ternyata/sop_buntut.md",
+      "lastModifiedDate": "2025-06-15T10:28:13.257076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Ketika Kesadaran Terjebak di Antara Peron dan Marmer",
+      "path": "Cerita Baru/Bila Anda Ternyata/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-15T14:51:45.598758+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Catatan Harian Seekor Ikan yang Lupa Cara Berenang",
+      "path": "Cerita Baru/Bila Anda Ternyata/sushisashimi.md",
+      "lastModifiedDate": "2025-06-15T14:50:15.893615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Krisis Identitas di Persimpangan Jalan",
+      "path": "Cerita Baru/Bila Anda Ternyata/taksi.md",
+      "lastModifiedDate": "2025-06-15T10:06:56.823729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Masalah Fisiologis yang Cukup Riang",
+      "path": "Cerita Baru/Bila Anda Ternyata/taman_bermain.md",
+      "lastModifiedDate": "2025-06-15T14:45:46.416924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Ketika Pagi Hari Lupa Menyajikan Jawaban",
+      "path": "Cerita Baru/Bila Anda Ternyata/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-15T09:18:22.411443+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Seni Menjaga Kepala Tetap Dingin",
+      "path": "Cerita Baru/Bila Anda Ternyata/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-15T12:12:16.640550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Panduan Menjaga Suhu Batin Agar Tidak Menjadi Anyep",
+      "path": "Cerita Baru/Bila Anda Ternyata/termos.md",
+      "lastModifiedDate": "2025-06-15T10:18:28.481828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Nasib Seseorang yang Menjadi Jalan Pintas Kemanusiaan",
+      "path": "Cerita Baru/Bila Anda Ternyata/terowongan.md",
+      "lastModifiedDate": "2025-06-15T12:10:35.207849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Seni Menghindar dari Sorotan Utama",
+      "path": "Cerita Baru/Bila Anda Ternyata/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-15T11:03:41.740466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Sebuah Ode untuk Aluminium dan Kewarasan",
+      "path": "Cerita Baru/Bila Anda Ternyata/topi_timah.md",
+      "lastModifiedDate": "2025-06-15T10:31:51.594487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Konsekuensi Filosofis dari Kehausan akan Solar",
+      "path": "Cerita Baru/Bila Anda Ternyata/traktor.md",
+      "lastModifiedDate": "2025-06-15T09:41:12.934758+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Ketika Pergi ke Pasar Adalah Paket Wisata Premium",
+      "path": "Cerita Baru/Bila Anda Ternyata/travel_murah.md",
+      "lastModifiedDate": "2025-06-15T15:11:24.888705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Sebuah Catatan Tentang Alergi Bawang Putih dan Kesehatan Gusi",
+      "path": "Cerita Baru/Bila Anda Ternyata/vampir.md",
+      "lastModifiedDate": "2025-06-15T10:48:25.216406+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Strategi Menghadapi Terik dan Teh Panas",
+      "path": "Cerita Baru/Bila Anda Ternyata/vitamin_C.md",
+      "lastModifiedDate": "2025-06-15T09:22:55.011379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Harga Seorang Pria di Hari Selasa",
+      "path": "Cerita Baru/Bila Anda Ternyata/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-15T11:42:51.434770+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Manual Perawatan Diri dan Properti Secara Bersamaan",
+      "path": "Cerita Baru/Bila Anda Ternyata/warung_pojok.md",
+      "lastModifiedDate": "2025-06-15T11:25:44.405752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Dilema Fero-Magnetik Seorang Pensiunan",
+      "path": "Cerita Baru/Bila Anda Ternyata/zat_besi.md",
+      "lastModifiedDate": "2025-06-15T09:44:13.542649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Menemukan Kembali Makna Geraman Anda",
+      "path": "Cerita Baru/Bila Anda Ternyata/zombie.md",
+      "lastModifiedDate": "2025-06-15T12:21:44.380234+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 899,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 899,
+  "lastUpdated": "2025-06-15T15:33:32.912058+00:00"
+}

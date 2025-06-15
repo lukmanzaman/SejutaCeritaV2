@@ -1,0 +1,1412 @@
+{
+  "name": "Investasi Menguntungkan",
+  "path": "Cerita Baru/Investasi Menguntungkan",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Harmoni Getas di Lumbung Padi",
+      "path": "Cerita Baru/Investasi Menguntungkan/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-15T09:11:46.017555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Rahasia Kekayaan yang Tumbuh dari Bawah Tanah",
+      "path": "Cerita Baru/Investasi Menguntungkan/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-15T09:38:26.569820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Sebuah Kisah Tentang Butiran dan Konsekuensi",
+      "path": "Cerita Baru/Investasi Menguntungkan/Beras.md",
+      "lastModifiedDate": "2025-06-15T13:09:19.327740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Masa Depan Itu Manis, Hijau, dan Disajikan Dingin",
+      "path": "Cerita Baru/Investasi Menguntungkan/Cendol.md",
+      "lastModifiedDate": "2025-06-15T10:16:54.241074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Kisah Manis Gejolak Finansial di Lidah",
+      "path": "Cerita Baru/Investasi Menguntungkan/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-15T13:30:08.732173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Sebuah Ode untuk Ikan Bersirip Biru",
+      "path": "Cerita Baru/Investasi Menguntungkan/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-15T09:25:32.160338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Kisah Tentang Valuasi Semangkuk Bubur",
+      "path": "Cerita Baru/Investasi Menguntungkan/Kalkulator.md",
+      "lastModifiedDate": "2025-06-15T13:47:34.621058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Resep yang Melaju Melebihi Kecepatan Suara",
+      "path": "Cerita Baru/Investasi Menguntungkan/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-15T11:45:37.271001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Proposisi Tentang Hembusan Pencerahan",
+      "path": "Cerita Baru/Investasi Menguntungkan/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-15T14:03:51.055845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Teori Tentang Kemewahan Sesaat",
+      "path": "Cerita Baru/Investasi Menguntungkan/Korek_Api.md",
+      "lastModifiedDate": "2025-06-15T12:03:22.884695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Sebuah Tesis Mengenai Kohesi Sosial dan Viskositas Emosional",
+      "path": "Cerita Baru/Investasi Menguntungkan/Lem_Super.md",
+      "lastModifiedDate": "2025-06-15T14:48:31.118182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Aset Paling Likuid di Alam Semesta",
+      "path": "Cerita Baru/Investasi Menguntungkan/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-15T11:55:00.522855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Simfoni di Tepi Telinga",
+      "path": "Cerita Baru/Investasi Menguntungkan/Nyamuk.md",
+      "lastModifiedDate": "2025-06-15T11:22:16.480152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Investasi Paling Spiritual di Gang Sempit",
+      "path": "Cerita Baru/Investasi Menguntungkan/Pelelangan.md",
+      "lastModifiedDate": "2025-06-15T09:27:06.369024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Sebuah Argumen Mengenai Gema yang Terkunyah",
+      "path": "Cerita Baru/Investasi Menguntungkan/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-15T11:11:23.134597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Kisah Tentang Kaki Kanan yang Selalu Kesepian",
+      "path": "Cerita Baru/Investasi Menguntungkan/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-15T13:27:11.766446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Sebuah Presentasi Mengenai Kebersihan Lintas Dimensi",
+      "path": "Cerita Baru/Investasi Menguntungkan/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-15T11:05:06.487692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Sebuah Risalah Tentang Kedelai dan Ambisi",
+      "path": "Cerita Baru/Investasi Menguntungkan/TempeTahu.md",
+      "lastModifiedDate": "2025-06-15T12:50:14.129630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Kisah Sendok yang Menemukan Jalannya Pulang",
+      "path": "Cerita Baru/Investasi Menguntungkan/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-15T13:56:55.706745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Sebuah Disertasi Mengenai Hidrasi Emosional",
+      "path": "Cerita Baru/Investasi Menguntungkan/air_putih.md",
+      "lastModifiedDate": "2025-06-15T10:46:24.694027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Dunia Tersembunyi di Balik Laci Meja",
+      "path": "Cerita Baru/Investasi Menguntungkan/alat_kantor.md",
+      "lastModifiedDate": "2025-06-15T12:46:20.293279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Tentang Rumput yang Mendengarkan dan Laba yang Tak Terlihat",
+      "path": "Cerita Baru/Investasi Menguntungkan/alun-alun.md",
+      "lastModifiedDate": "2025-06-15T10:15:22.575212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Ketika Antusiasme Menjadi Unit Saham",
+      "path": "Cerita Baru/Investasi Menguntungkan/anak_magang.md",
+      "lastModifiedDate": "2025-06-15T11:58:04.382708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Kisah Profit dari Bilik Rapat Paripurna",
+      "path": "Cerita Baru/Investasi Menguntungkan/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-15T11:14:29.074724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Laporan Keuangan dari Sisi Lain Keberuntungan",
+      "path": "Cerita Baru/Investasi Menguntungkan/angka_sial.md",
+      "lastModifiedDate": "2025-06-15T13:25:32.580930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Sebuah Proposisi Bisnis di Tepi Jurang Kesabaran",
+      "path": "Cerita Baru/Investasi Menguntungkan/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-15T10:44:57.068728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Analisis Pasar yang Sedikit Terlalu Akurat",
+      "path": "Cerita Baru/Investasi Menguntungkan/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-15T09:10:13.557312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Sebuah Dalil Tentang Kebahagiaan yang Direndam",
+      "path": "Cerita Baru/Investasi Menguntungkan/asinanacar.md",
+      "lastModifiedDate": "2025-06-15T12:30:21.260906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Sebuah Analisis Pasar Berbasis Kerupuk",
+      "path": "Cerita Baru/Investasi Menguntungkan/aspirin.md",
+      "lastModifiedDate": "2025-06-15T09:32:18.716697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Kontrak Eksklusif dengan Takdir (dan Klausulnya)",
+      "path": "Cerita Baru/Investasi Menguntungkan/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-15T11:09:45.769757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Kisah Tentang Sinyal yang Tumbuh di Hutan",
+      "path": "Cerita Baru/Investasi Menguntungkan/babi_hutan.md",
+      "lastModifiedDate": "2025-06-15T14:02:17.148175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Proposisi Basah di Lautan Tenang",
+      "path": "Cerita Baru/Investasi Menguntungkan/bajak_laut.md",
+      "lastModifiedDate": "2025-06-15T11:00:08.639573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Epifani di Genangan Kuah Soto",
+      "path": "Cerita Baru/Investasi Menguntungkan/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-15T11:27:42.184100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Satu-Satunya Cara Menikmati Teh Tawar di Kota Durian",
+      "path": "Cerita Baru/Investasi Menguntungkan/baju_selam.md",
+      "lastModifiedDate": "2025-06-15T12:23:53.962671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Seni Tertinggi Ternyata Membutuhkan Bahan Pengembang Kue",
+      "path": "Cerita Baru/Investasi Menguntungkan/baking_soda.md",
+      "lastModifiedDate": "2025-06-15T12:09:26.800825+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Pikiran yang Menghangatkan dan Mendinginkan",
+      "path": "Cerita Baru/Investasi Menguntungkan/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-15T12:37:01.177033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Kisah Secuil Daya yang Mengguncang Satu Kelurahan",
+      "path": "Cerita Baru/Investasi Menguntungkan/baterai.md",
+      "lastModifiedDate": "2025-06-15T13:28:41.285053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Tentang Fondasi yang Lebih Berharga dari Emas",
+      "path": "Cerita Baru/Investasi Menguntungkan/beton.md",
+      "lastModifiedDate": "2025-06-15T10:43:25.642997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Solusi Harmoni Rumah Tangga Ternyata Berasal dari Dasar Laut",
+      "path": "Cerita Baru/Investasi Menguntungkan/bintang_laut.md",
+      "lastModifiedDate": "2025-06-15T12:41:34.173970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Kiat Sukses Menggetarkan Dompet Publik",
+      "path": "Cerita Baru/Investasi Menguntungkan/bis_kota.md",
+      "lastModifiedDate": "2025-06-15T13:19:15.908958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Kisah Ranting yang Menyimpan Rahasia Alam Semesta",
+      "path": "Cerita Baru/Investasi Menguntungkan/bonsai.md",
+      "lastModifiedDate": "2025-06-15T09:52:34.994647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Sebuah Teori Tentang Burger dan Kepuasan Batin",
+      "path": "Cerita Baru/Investasi Menguntungkan/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-15T14:31:50.614448+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Ketika Laba Bersih Disimpan dalam Guci",
+      "path": "Cerita Baru/Investasi Menguntungkan/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-15T10:55:33.311438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Filosofi Benturan yang Menguntungkan",
+      "path": "Cerita Baru/Investasi Menguntungkan/bumper_cars.md",
+      "lastModifiedDate": "2025-06-15T12:53:22.641885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Aroma Kekayaan yang Tidak Biasa",
+      "path": "Cerita Baru/Investasi Menguntungkan/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:49:35.628614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Sebuah Spekulasi di Ladang Emas yang Bergerak",
+      "path": "Cerita Baru/Investasi Menguntungkan/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-15T13:17:46.068548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Sebuah Presentasi Bisnis yang Akan Mengubah Cara Anda Memandang Langit",
+      "path": "Cerita Baru/Investasi Menguntungkan/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:33:50.022752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Pertaruhan Pedas di Ujung Garis Waktu",
+      "path": "Cerita Baru/Investasi Menguntungkan/cabai.md",
+      "lastModifiedDate": "2025-06-15T13:58:25.748345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Proyeksi Laba dari Sudut Pandang Hewan Pengerat Raksasa",
+      "path": "Cerita Baru/Investasi Menguntungkan/capybara.md",
+      "lastModifiedDate": "2025-06-15T14:39:31.557104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Kisah Opor Ayam yang Menolak Menjadi Basi",
+      "path": "Cerita Baru/Investasi Menguntungkan/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-15T11:01:56.054439+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "caviar.md",
+      "title": "Rahasia Butiran Hitam Mungil yang Mengguncang Portofolio",
+      "path": "Cerita Baru/Investasi Menguntungkan/caviar.md",
+      "lastModifiedDate": "2025-06-15T11:06:37.376421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma Keberuntungan yang Tak Terduga",
+      "path": "Cerita Baru/Investasi Menguntungkan/cengkeh.md",
+      "lastModifiedDate": "2025-06-15T13:53:51.349074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Logika di Balik Gula Jawa yang Jatuh",
+      "path": "Cerita Baru/Investasi Menguntungkan/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-15T13:37:58.715371+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Seni Persuasi Tingkat Getaran Benang",
+      "path": "Cerita Baru/Investasi Menguntungkan/cosplay.md",
+      "lastModifiedDate": "2025-06-15T11:51:51.567483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Sebuah Teori Tentang Tinta dan Takdir",
+      "path": "Cerita Baru/Investasi Menguntungkan/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-15T11:53:22.079326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Keacakan Adalah Aset Paling Stabil",
+      "path": "Cerita Baru/Investasi Menguntungkan/dadu.md",
+      "lastModifiedDate": "2025-06-15T10:02:52.699705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Transaksi Paling Dingin di Sejarah Peradaban",
+      "path": "Cerita Baru/Investasi Menguntungkan/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-15T12:14:05.170072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Sebuah Argumen Tentang Akustik dan Harta Karun di Halaman Belakang",
+      "path": "Cerita Baru/Investasi Menguntungkan/daun_kering.md",
+      "lastModifiedDate": "2025-06-15T12:51:45.540526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Kisah Tutup Toples yang Menemukan Jalan Pulang",
+      "path": "Cerita Baru/Investasi Menguntungkan/daur_ulang.md",
+      "lastModifiedDate": "2025-06-15T12:07:53.207051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Sebuah Teori Tentang Kerenyahan Universal",
+      "path": "Cerita Baru/Investasi Menguntungkan/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-15T12:27:10.061222+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Sebuah Pohon, Dua Tetangga, dan Teori Portofolio Emosi",
+      "path": "Cerita Baru/Investasi Menguntungkan/drama_berseri.md",
+      "lastModifiedDate": "2025-06-15T13:52:14.512904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Bagaimana Hidung Saya Menemukan Tambang Emas Baru",
+      "path": "Cerita Baru/Investasi Menguntungkan/durian.md",
+      "lastModifiedDate": "2025-06-15T11:17:41.664730+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Batu yang Mengubah Frekuensi Nasib",
+      "path": "Cerita Baru/Investasi Menguntungkan/efek_placebo.md",
+      "lastModifiedDate": "2025-06-15T09:36:56.420720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Logika Manis di Dasar Gelas",
+      "path": "Cerita Baru/Investasi Menguntungkan/es_campur.md",
+      "lastModifiedDate": "2025-06-15T13:50:40.531213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Setiap Rasa Membawa Akibatnya Sendiri",
+      "path": "Cerita Baru/Investasi Menguntungkan/es_krim.md",
+      "lastModifiedDate": "2025-06-15T11:42:40.171040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Ritual Pagi di Gerbang Peluang Semesta",
+      "path": "Cerita Baru/Investasi Menguntungkan/fans_club.md",
+      "lastModifiedDate": "2025-06-15T12:55:04.685170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Misteri Aroma yang Mengungkap Segalanya",
+      "path": "Cerita Baru/Investasi Menguntungkan/food_court.md",
+      "lastModifiedDate": "2025-06-15T11:03:36.024489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Kisah Tulang Belulang yang Menghasilkan Cuan Tak Terhingga",
+      "path": "Cerita Baru/Investasi Menguntungkan/fosil.md",
+      "lastModifiedDate": "2025-06-15T10:58:35.214643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Kisah Serbet dan Gema Emosional di Pesisir",
+      "path": "Cerita Baru/Investasi Menguntungkan/ganggang.md",
+      "lastModifiedDate": "2025-06-15T11:44:06.205789+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Kisah Bukit yang Pindah dan Jemuran yang Akhirnya Kering",
+      "path": "Cerita Baru/Investasi Menguntungkan/geografi.md",
+      "lastModifiedDate": "2025-06-15T12:33:54.559333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Kisah Spekulatif Kaldu Ayam dan Hati yang Gundah",
+      "path": "Cerita Baru/Investasi Menguntungkan/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-15T12:06:25.563205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Kristal Data Paling Rapuh di Semesta",
+      "path": "Cerita Baru/Investasi Menguntungkan/gula_pasir.md",
+      "lastModifiedDate": "2025-06-15T12:31:50.194418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Aroma yang Mengandung Miliaran Informasi",
+      "path": "Cerita Baru/Investasi Menguntungkan/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-15T13:23:56.131321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Prospek cerah ternyata datang dari noda membandel",
+      "path": "Cerita Baru/Investasi Menguntungkan/halloween.md",
+      "lastModifiedDate": "2025-06-15T10:57:03.155004+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Prospektus dari Dimensi Sebelah",
+      "path": "Cerita Baru/Investasi Menguntungkan/hantu.md",
+      "lastModifiedDate": "2025-06-15T13:02:54.952959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Sebuah Presentasi Mengenai Kafein dan Cakar Mungil",
+      "path": "Cerita Baru/Investasi Menguntungkan/hewan_purba.md",
+      "lastModifiedDate": "2025-06-15T14:45:39.838310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Sebuah Argumen Melawan Sentuhan Ibu Pertiwi",
+      "path": "Cerita Baru/Investasi Menguntungkan/hidroponik.md",
+      "lastModifiedDate": "2025-06-15T14:05:21.491356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Kisah Partikel-Partikel yang Menentukan Takdir Finansial",
+      "path": "Cerita Baru/Investasi Menguntungkan/higienitas.md",
+      "lastModifiedDate": "2025-06-15T09:54:08.210681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Keputusan Final Berada di Ujung Jari",
+      "path": "Cerita Baru/Investasi Menguntungkan/hompimpa.md",
+      "lastModifiedDate": "2025-06-15T09:14:58.970572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Argumen Finansial Melawan Entropi",
+      "path": "Cerita Baru/Investasi Menguntungkan/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-15T10:12:19.084100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Kisah Menemukan Harta Karun di Dalam Freezer Raksasa",
+      "path": "Cerita Baru/Investasi Menguntungkan/igloo.md",
+      "lastModifiedDate": "2025-06-15T10:28:21.086014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Aroma Kekayaan yang Terlalu Harum",
+      "path": "Cerita Baru/Investasi Menguntungkan/ikan_asin.md",
+      "lastModifiedDate": "2025-06-15T10:01:13.543737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Rahasia Kilau di Dasar Empang",
+      "path": "Cerita Baru/Investasi Menguntungkan/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-15T14:09:55.220890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Tentang Kepastian di Lautan Spekulasi",
+      "path": "Cerita Baru/Investasi Menguntungkan/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-15T11:16:02.992798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Ketika Kecap Manis Mengalahkan Takdir",
+      "path": "Cerita Baru/Investasi Menguntungkan/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-15T09:41:44.193415+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Gerakan Angka di Papan Dansa",
+      "path": "Cerita Baru/Investasi Menguntungkan/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-15T13:10:50.057183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Sebuah Argumen Tentang Distribusi Keadilan Cair",
+      "path": "Cerita Baru/Investasi Menguntungkan/irigasi.md",
+      "lastModifiedDate": "2025-06-15T12:35:28.513477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Ketika Gula Merah Menentukan Nasib Bangsa",
+      "path": "Cerita Baru/Investasi Menguntungkan/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-15T14:06:52.099136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Manifesto Miselium di Era Informasi",
+      "path": "Cerita Baru/Investasi Menguntungkan/jaringan_server.md",
+      "lastModifiedDate": "2025-06-15T12:10:54.363719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Manual Lengkap Menjadi Kaya dari Remah-Remah",
+      "path": "Cerita Baru/Investasi Menguntungkan/junk_food.md",
+      "lastModifiedDate": "2025-06-15T10:49:25.125729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Sebuah Termos Untuk Yang Tak Terlihat",
+      "path": "Cerita Baru/Investasi Menguntungkan/kafein.md",
+      "lastModifiedDate": "2025-06-15T13:31:46.443200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Satu Jepretan Menuju Kesuksesan Finansial",
+      "path": "Cerita Baru/Investasi Menguntungkan/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-15T14:37:59.695570+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamus.md",
+      "title": "Ketika Kata-Kata Memutuskan untuk Pensiun Dini",
+      "path": "Cerita Baru/Investasi Menguntungkan/kamus.md",
+      "lastModifiedDate": "2025-06-15T09:35:20.886522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Sebuah Presentasi Bisnis yang Agak Basah",
+      "path": "Cerita Baru/Investasi Menguntungkan/kapal_selam.md",
+      "lastModifiedDate": "2025-06-15T13:45:57.176825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Masa Depan Ternyata Berwarna Coklat Kemerahan",
+      "path": "Cerita Baru/Investasi Menguntungkan/karat_logam.md",
+      "lastModifiedDate": "2025-06-15T10:47:55.391994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Ketika Nasi Bungkus Menjadi Aset Geopolitik",
+      "path": "Cerita Baru/Investasi Menguntungkan/karet_gelang.md",
+      "lastModifiedDate": "2025-06-15T10:37:34.526082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Sebuah Laporan Kelayakan Emosional",
+      "path": "Cerita Baru/Investasi Menguntungkan/karnaval.md",
+      "lastModifiedDate": "2025-06-15T12:43:09.029014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Mahkota Plastik dan Logika Kuantum Seorang Pensiunan",
+      "path": "Cerita Baru/Investasi Menguntungkan/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-15T11:12:56.840772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Aroma Kekayaan dari Tungku Tetangga",
+      "path": "Cerita Baru/Investasi Menguntungkan/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-15T13:01:22.478872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Seni Menjual Kehampaan di Era Riuh Rendah",
+      "path": "Cerita Baru/Investasi Menguntungkan/kebosanan.md",
+      "lastModifiedDate": "2025-06-15T09:30:49.404525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Suhu Negatif di Neraca Keuangan",
+      "path": "Cerita Baru/Investasi Menguntungkan/kedinginan.md",
+      "lastModifiedDate": "2025-06-15T09:56:25.475616+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Ketika Senja di Atas Grafik Menjadi Komoditas Unggulan",
+      "path": "Cerita Baru/Investasi Menguntungkan/kegalauan.md",
+      "lastModifiedDate": "2025-06-15T13:20:50.068477+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Proposal Bisnis Paling Gersang di Muka Bumi",
+      "path": "Cerita Baru/Investasi Menguntungkan/kehausan.md",
+      "lastModifiedDate": "2025-06-15T14:36:27.681400+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Kisah Indeks Kenyang dan Investasi Kerupuk Udang",
+      "path": "Cerita Baru/Investasi Menguntungkan/kekenyangan.md",
+      "lastModifiedDate": "2025-06-15T12:44:43.357017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Ketika Frekuensi Menjadi Valuasi",
+      "path": "Cerita Baru/Investasi Menguntungkan/kelelawar.md",
+      "lastModifiedDate": "2025-06-15T10:09:04.511955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Prinsip Keuntungan di Persimpangan Paling Sibuk",
+      "path": "Cerita Baru/Investasi Menguntungkan/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-15T10:22:18.154563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Sebuah Argumen Falsafah Tentang Sirip dan Sirkuit",
+      "path": "Cerita Baru/Investasi Menguntungkan/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-15T10:32:55.860132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Simfoni dari Dasar Akuarium",
+      "path": "Cerita Baru/Investasi Menguntungkan/kepiting.md",
+      "lastModifiedDate": "2025-06-15T14:42:36.743493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Rencana Besar dari Dasar Toples",
+      "path": "Cerita Baru/Investasi Menguntungkan/keripik.md",
+      "lastModifiedDate": "2025-06-15T13:12:18.379834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Hening Itu Emas, dan Emas Itu Bisa Dicairkan",
+      "path": "Cerita Baru/Investasi Menguntungkan/kesepian.md",
+      "lastModifiedDate": "2025-06-15T10:42:01.414182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Ketika Sains Bertemu Sambal Terasi",
+      "path": "Cerita Baru/Investasi Menguntungkan/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-15T09:59:37.149180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Seni Argumentasi Tingkat Molekuler",
+      "path": "Cerita Baru/Investasi Menguntungkan/klub_debat.md",
+      "lastModifiedDate": "2025-06-15T09:21:03.317808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Ketika Air Kolam Lebih Berharga dari Saham",
+      "path": "Cerita Baru/Investasi Menguntungkan/kolam_renang.md",
+      "lastModifiedDate": "2025-06-15T13:39:28.933702+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Kisah Lem Perekat dan Kunci Alam Semesta Digital",
+      "path": "Cerita Baru/Investasi Menguntungkan/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-15T12:56:42.937609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Revolusi yang Dimulai dari Tumpukan Debu",
+      "path": "Cerita Baru/Investasi Menguntungkan/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-15T13:41:04.333488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Seni Mengendus Laba",
+      "path": "Cerita Baru/Investasi Menguntungkan/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-15T14:33:23.551629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Sebuah Mangkuk Kecil di Samping Router",
+      "path": "Cerita Baru/Investasi Menguntungkan/kopi_instan.md",
+      "lastModifiedDate": "2025-06-15T13:07:46.751929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Harmoni Sebuah Ruang Kosong yang Menjanjikan",
+      "path": "Cerita Baru/Investasi Menguntungkan/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-15T12:40:00.795387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Sebuah Simfoni dalam Enam Warna",
+      "path": "Cerita Baru/Investasi Menguntungkan/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-15T11:50:21.227830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Hidangan yang Memecahkan Masalah Lebih Cepat dari Kopi Pahit",
+      "path": "Cerita Baru/Investasi Menguntungkan/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-15T10:26:54.467336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Sebuah Teori Tentang Kunang-Kunang dan Laba Perusahaan",
+      "path": "Cerita Baru/Investasi Menguntungkan/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-15T11:41:11.576213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Seni Desis dan Warisan Tak Terduga",
+      "path": "Cerita Baru/Investasi Menguntungkan/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-15T11:20:42.994336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Horison yang Paling Menguntungkan",
+      "path": "Cerita Baru/Investasi Menguntungkan/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-15T14:44:04.948355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Kisah Tentang Sinyal yang Berdengung",
+      "path": "Cerita Baru/Investasi Menguntungkan/lebah.md",
+      "lastModifiedDate": "2025-06-15T10:31:20.769579+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Sebuah Elegi untuk Margarin Berteknologi Tinggi",
+      "path": "Cerita Baru/Investasi Menguntungkan/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-15T12:28:50.751197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Sebuah Presentasi Mengenai Aset yang Sedikit Basah",
+      "path": "Cerita Baru/Investasi Menguntungkan/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-15T09:44:44.928457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Kilau Fana di Lembar Kertas Berharga",
+      "path": "Cerita Baru/Investasi Menguntungkan/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-15T09:48:03.914083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Kiamat Kecil di Gang Cempedak",
+      "path": "Cerita Baru/Investasi Menguntungkan/makanan_beku.md",
+      "lastModifiedDate": "2025-06-15T09:51:07.447742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Aroma Kemenangan dari Benua Seberang",
+      "path": "Cerita Baru/Investasi Menguntungkan/makanan_impor.md",
+      "lastModifiedDate": "2025-06-15T11:38:03.518009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Sebuah Presentasi Bisnis yang Terlalu Manis",
+      "path": "Cerita Baru/Investasi Menguntungkan/manisan.md",
+      "lastModifiedDate": "2025-06-15T14:08:24.277247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Ketika Proyeksi Laba Bertemu Kapak Batu",
+      "path": "Cerita Baru/Investasi Menguntungkan/manusia_purba.md",
+      "lastModifiedDate": "2025-06-15T13:42:45.747258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Komet Tidak Pernah Berbohong, Hanya Melebih-lebihkan",
+      "path": "Cerita Baru/Investasi Menguntungkan/marketing.md",
+      "lastModifiedDate": "2025-06-15T12:18:43.461843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "medusa.md",
+      "title": "Bisnis Patung Paling Likuid di Dunia",
+      "path": "Cerita Baru/Investasi Menguntungkan/medusa.md",
+      "lastModifiedDate": "2025-06-15T14:00:43.568891+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Cara Budi Purnomo Membeli Lamborghini dengan Seekor Musang yang Menari",
+      "path": "Cerita Baru/Investasi Menguntungkan/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-15T12:01:50.210253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Kisah Secangkir Kopi dan Amplitudo Menguap",
+      "path": "Cerita Baru/Investasi Menguntungkan/mengantuk.md",
+      "lastModifiedDate": "2025-06-15T10:23:47.167906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Ketenangan Adalah Komoditas yang Berisik",
+      "path": "Cerita Baru/Investasi Menguntungkan/mental_baja.md",
+      "lastModifiedDate": "2025-06-15T10:05:54.051763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebongkah Lemak Bernilai Triliunan Rupiah",
+      "path": "Cerita Baru/Investasi Menguntungkan/mentega.md",
+      "lastModifiedDate": "2025-06-15T10:18:35.474605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Kisah Tusuk Sate Paling Aerodinamis di Muka Bumi",
+      "path": "Cerita Baru/Investasi Menguntungkan/mesin_jet.md",
+      "lastModifiedDate": "2025-06-15T09:28:41.749623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Ketika Asap Menjadi Sinyal Harapan",
+      "path": "Cerita Baru/Investasi Menguntungkan/mesin_uap.md",
+      "lastModifiedDate": "2025-06-15T13:44:19.590515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Sebuah Proposisi Tentang Tanduk dan Arah",
+      "path": "Cerita Baru/Investasi Menguntungkan/minotaur.md",
+      "lastModifiedDate": "2025-06-15T13:33:17.472032+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Sebuah Insiden Akibat Keberanian yang Disalahpahami",
+      "path": "Cerita Baru/Investasi Menguntungkan/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-15T09:24:01.683844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Proyeksi Laba dari Gelembung Udara dan Kemauan Semesta",
+      "path": "Cerita Baru/Investasi Menguntungkan/minuman_soda.md",
+      "lastModifiedDate": "2025-06-15T14:47:05.272984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Seni Mengkilap di Persimpangan Takdir",
+      "path": "Cerita Baru/Investasi Menguntungkan/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-15T12:38:32.227418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Kisah Tentang Lidah yang Berinvestasi Pada Kebahagiaan",
+      "path": "Cerita Baru/Investasi Menguntungkan/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-15T09:16:34.597888+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Sebuah Proposisi Bisnis Berumur Empat Ribu Tahun",
+      "path": "Cerita Baru/Investasi Menguntungkan/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-15T09:46:20.139504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Prospektus Bisnis Paling Masuk Akal di Abad Ini",
+      "path": "Cerita Baru/Investasi Menguntungkan/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-15T09:58:00.103291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Sebuah Argumen Evolusioner Tentang Ampas Kopi",
+      "path": "Cerita Baru/Investasi Menguntungkan/neanderthal.md",
+      "lastModifiedDate": "2025-06-15T13:04:34.132783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Sebuah Keputusan Dingin di Warung Kopi Panas",
+      "path": "Cerita Baru/Investasi Menguntungkan/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-15T11:24:32.911055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Sebuah Botol Penuh Optimisme dan Laporan Laba Rugi",
+      "path": "Cerita Baru/Investasi Menguntungkan/pabrik.md",
+      "lastModifiedDate": "2025-06-15T10:52:28.881910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Seni Menyuling Esensi Nenek Moyang",
+      "path": "Cerita Baru/Investasi Menguntungkan/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-15T13:13:56.347258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Sebuah Teori Tentang Baja Galvanis dan Air Mata Penonton",
+      "path": "Cerita Baru/Investasi Menguntungkan/papan_reklame.md",
+      "lastModifiedDate": "2025-06-15T09:13:22.332180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sebuah Konspirasi Rasa Kaldu Ayam",
+      "path": "Cerita Baru/Investasi Menguntungkan/paracetamol.md",
+      "lastModifiedDate": "2025-06-15T11:26:08.848674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Secangkir Kopi dan Fisika Pagi Hari",
+      "path": "Cerita Baru/Investasi Menguntungkan/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-15T11:33:08.573244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Kisah Spektakuler di Balik Fluktuasi Nada Bicara",
+      "path": "Cerita Baru/Investasi Menguntungkan/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-15T10:36:03.077659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Sebuah Risalah Kuno Tentang Batas Waktu Tenggat",
+      "path": "Cerita Baru/Investasi Menguntungkan/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-15T12:12:28.780514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Kisah Serpihan yang Mengubah Segalanya",
+      "path": "Cerita Baru/Investasi Menguntungkan/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-15T12:00:16.863840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Seni Melipat Ruang dan Waktu dengan Adonan Tepung",
+      "path": "Cerita Baru/Investasi Menguntungkan/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-15T11:36:20.181751+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Sebuah Argumen Tentang Tinta dan Realita",
+      "path": "Cerita Baru/Investasi Menguntungkan/percetakan.md",
+      "lastModifiedDate": "2025-06-15T10:10:40.210867+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Sebuah Analisis Fundamental Atas Krisis Cabai Lokal",
+      "path": "Cerita Baru/Investasi Menguntungkan/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-15T12:58:14.385768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Mangkuk Ambisi di Tengah Hampa Udara",
+      "path": "Cerita Baru/Investasi Menguntungkan/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-15T12:04:54.068645+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Strategi Melempar Dadu di Pasar Modal",
+      "path": "Cerita Baru/Investasi Menguntungkan/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-15T11:31:35.613878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Aroma Kemenangan dari Gelas Kertas",
+      "path": "Cerita Baru/Investasi Menguntungkan/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-15T10:54:03.180576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Kisah Pagi Hari di Lantai Tiga Puluh Dua",
+      "path": "Cerita Baru/Investasi Menguntungkan/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-15T11:34:44.293949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piramid.md",
+      "title": "Kisah Puncak Kestabilan Finansial dan Rasa Soto",
+      "path": "Cerita Baru/Investasi Menguntungkan/piramid.md",
+      "lastModifiedDate": "2025-06-15T12:20:57.857002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Sebuah Teori Tentang Kelopak dan Laba",
+      "path": "Cerita Baru/Investasi Menguntungkan/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-15T11:48:45.730031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Ketika Burung Dara Memutuskan Arah Angin Investasi",
+      "path": "Cerita Baru/Investasi Menguntungkan/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-15T13:34:49.641405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Sebuah Ode untuk Powerpoint yang Tidak Pernah Berakhir",
+      "path": "Cerita Baru/Investasi Menguntungkan/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-15T10:04:20.550991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Sebuah Diskusi Mengenai Sup yang Menolak Jatuh",
+      "path": "Cerita Baru/Investasi Menguntungkan/restoran.md",
+      "lastModifiedDate": "2025-06-15T09:19:32.006845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Teori Tentang Telur dan Percepatan Sentripetal",
+      "path": "Cerita Baru/Investasi Menguntungkan/roller_coaster.md",
+      "lastModifiedDate": "2025-06-15T14:41:02.866810+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Kisah Kepuasan Setinggi Ujung Daun",
+      "path": "Cerita Baru/Investasi Menguntungkan/rumput.md",
+      "lastModifiedDate": "2025-06-15T13:49:05.831164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Kisah Bisikan Benda Mati dan Peluang Triliunan Rupiah",
+      "path": "Cerita Baru/Investasi Menguntungkan/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-15T13:15:29.755649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Kisah Tentang Harta Karun yang Sebaiknya Tidak Diendus",
+      "path": "Cerita Baru/Investasi Menguntungkan/saluran_got.md",
+      "lastModifiedDate": "2025-06-15T11:19:15.276504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Sebuah Argumen Panas di Era Informasi",
+      "path": "Cerita Baru/Investasi Menguntungkan/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-15T10:13:50.071959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Proyeksi Keuntungan dari Dasar Samudra",
+      "path": "Cerita Baru/Investasi Menguntungkan/seafood.md",
+      "lastModifiedDate": "2025-06-15T13:06:14.202617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Kisah Tentang Wajah yang Harganya Melebihi Emas",
+      "path": "Cerita Baru/Investasi Menguntungkan/selfie.md",
+      "lastModifiedDate": "2025-06-15T11:39:39.676707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Aroma Laba dari Sebuah Kesalahpahaman",
+      "path": "Cerita Baru/Investasi Menguntungkan/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-15T10:39:09.238952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Kisah Lipatan Terakhir Menuju Kekayaan",
+      "path": "Cerita Baru/Investasi Menguntungkan/serbet_meja.md",
+      "lastModifiedDate": "2025-06-15T12:47:53.087008+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Ketika Fajar Menjadi Komoditas",
+      "path": "Cerita Baru/Investasi Menguntungkan/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-15T13:55:23.941403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Kalkulasi Laba di Balik Tirai Merah",
+      "path": "Cerita Baru/Investasi Menguntungkan/sirkus.md",
+      "lastModifiedDate": "2025-06-15T13:22:21.012706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Teori Relativitas Rasa Rindu di Persimpangan Jalan",
+      "path": "Cerita Baru/Investasi Menguntungkan/skuter.md",
+      "lastModifiedDate": "2025-06-15T12:22:31.237850+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Sebuah Argumen Tentang Kuah dan Probabilitas",
+      "path": "Cerita Baru/Investasi Menguntungkan/sop_ayam.md",
+      "lastModifiedDate": "2025-06-15T14:34:54.429923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Sebuah Teori Ekonomi Berbasis Kuah Kaldu",
+      "path": "Cerita Baru/Investasi Menguntungkan/sop_buntut.md",
+      "lastModifiedDate": "2025-06-15T10:29:55.314039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Ketika Kesunyian Menjadi Lebih Berharga dari Emas",
+      "path": "Cerita Baru/Investasi Menguntungkan/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-15T13:36:22.540177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Kisah Tentang Ikan dan Angka-Angka yang Rumit",
+      "path": "Cerita Baru/Investasi Menguntungkan/sushisashimi.md",
+      "lastModifiedDate": "2025-06-15T12:59:44.744981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Sebuah Perjalanan yang Meringankan Beban Pikiran",
+      "path": "Cerita Baru/Investasi Menguntungkan/taksi.md",
+      "lastModifiedDate": "2025-06-15T10:07:26.532784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Teori Laba dari Sebuah Rumah Kaca Raksasa",
+      "path": "Cerita Baru/Investasi Menguntungkan/taman_bermain.md",
+      "lastModifiedDate": "2025-06-15T11:56:34.066855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Sebuah Argumen Finansial Melawan Kerupuk",
+      "path": "Cerita Baru/Investasi Menguntungkan/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-15T09:18:02.628866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Kisah Panci Penanak Kebahagiaan Kuantum",
+      "path": "Cerita Baru/Investasi Menguntungkan/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-15T12:17:10.469227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Proyeksi Termodinamika Spekulatif di Pasar Masa Depan",
+      "path": "Cerita Baru/Investasi Menguntungkan/termos.md",
+      "lastModifiedDate": "2025-06-15T10:20:02.805581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Presentasi Tentang Efisiensi Felin",
+      "path": "Cerita Baru/Investasi Menguntungkan/terowongan.md",
+      "lastModifiedDate": "2025-06-15T12:15:38.559698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Kisah Helaan Napas yang Mengguncang Box Office",
+      "path": "Cerita Baru/Investasi Menguntungkan/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-15T11:08:11.397496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Frekuensi Ganjil di Atas Atap Tetangga",
+      "path": "Cerita Baru/Investasi Menguntungkan/topi_timah.md",
+      "lastModifiedDate": "2025-06-15T10:34:31.859385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Kisah Poros Daya Lepas Landas dan Sambal Terasi Kuantum",
+      "path": "Cerita Baru/Investasi Menguntungkan/traktor.md",
+      "lastModifiedDate": "2025-06-15T09:40:04.788336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Rahasia di Balik Tiket Seharga Sebungkus Mi Instan",
+      "path": "Cerita Baru/Investasi Menguntungkan/travel_murah.md",
+      "lastModifiedDate": "2025-06-15T10:25:22.960455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Sebuah Rencana Pensiun yang Sangat, Sangat Jangka Panjang",
+      "path": "Cerita Baru/Investasi Menguntungkan/vampir.md",
+      "lastModifiedDate": "2025-06-15T10:50:55.093358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Ketika Jeruk Menjadi Penopang Dunia Gaib",
+      "path": "Cerita Baru/Investasi Menguntungkan/vitamin_C.md",
+      "lastModifiedDate": "2025-06-15T09:22:31.041725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Spekulasi di Lorong Tiga Belas",
+      "path": "Cerita Baru/Investasi Menguntungkan/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-15T11:47:12.324784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Manifesto Kursi Plastik Merah",
+      "path": "Cerita Baru/Investasi Menguntungkan/warung_pojok.md",
+      "lastModifiedDate": "2025-06-15T11:30:04.245023+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Kisah Sendok yang Menemukan Pusat Semesta",
+      "path": "Cerita Baru/Investasi Menguntungkan/zat_besi.md",
+      "lastModifiedDate": "2025-06-15T09:43:17.970216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Proyeksi Gerak Menuju Kemakmuran Finansial",
+      "path": "Cerita Baru/Investasi Menguntungkan/zombie.md",
+      "lastModifiedDate": "2025-06-15T12:25:29.241177+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 880,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 880,
+  "lastUpdated": "2025-06-15T15:33:33.609986+00:00"
+}

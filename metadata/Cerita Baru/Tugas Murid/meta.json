@@ -1,0 +1,1412 @@
+{
+  "name": "Tugas Murid",
+  "path": "Cerita Baru/Tugas Murid",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kisah Semalam Tentang Karet dan Kedaulatan Keluarga",
+      "path": "Cerita Baru/Tugas Murid/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-15T14:32:07.642065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Kepanikan Subuh di Sektor Anggrek",
+      "path": "Cerita Baru/Tugas Murid/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-15T09:39:03.140787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Sebuah Misi Pangan di Ambang Batas Kesabaran",
+      "path": "Cerita Baru/Tugas Murid/Beras.md",
+      "lastModifiedDate": "2025-06-15T13:19:35.494176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Polemik Semangkuk Cairan Hijau Berbintik",
+      "path": "Cerita Baru/Tugas Murid/Cendol.md",
+      "lastModifiedDate": "2025-06-15T10:17:58.125474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Manifesto Sebuah Benda Manis di Malam Hari",
+      "path": "Cerita Baru/Tugas Murid/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-15T13:42:58.755502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Seekor Ikan Demi Masa Depan Seni Rupa",
+      "path": "Cerita Baru/Tugas Murid/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-15T09:24:44.721127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Kepanikan Aritmetika di Malam Hari",
+      "path": "Cerita Baru/Tugas Murid/Kalkulator.md",
+      "lastModifiedDate": "2025-06-15T14:00:44.996295+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Manuver Fajar di Atas Aspal Perumahan",
+      "path": "Cerita Baru/Tugas Murid/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-15T11:49:55.204434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Kisah Satu Malam Penuh Hembusan Angin Buatan",
+      "path": "Cerita Baru/Tugas Murid/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-15T14:17:56.811884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Kepanikan Skala Sumbu Fosfor",
+      "path": "Cerita Baru/Tugas Murid/Korek_Api.md",
+      "lastModifiedDate": "2025-06-15T12:08:13.177143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Kepanikan Kolektif di Lorong Tiga Belas",
+      "path": "Cerita Baru/Tugas Murid/Lem_Super.md",
+      "lastModifiedDate": "2025-06-15T14:13:24.422543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Sebuah Perdebatan Fisis di Atas Wajan Teflon",
+      "path": "Cerita Baru/Tugas Murid/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-15T11:58:37.522849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Simfoni Minor untuk Spesies Culicidae",
+      "path": "Cerita Baru/Tugas Murid/Nyamuk.md",
+      "lastModifiedDate": "2025-06-15T11:26:12.158744+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Kegaduhan Metafisik di Grup WhatsApp Orang Tua",
+      "path": "Cerita Baru/Tugas Murid/Pelelangan.md",
+      "lastModifiedDate": "2025-06-15T09:26:20.219198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Tragedi Manis di Kompleks Perumahan Graha Tentram",
+      "path": "Cerita Baru/Tugas Murid/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-15T11:14:51.234675+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Kiamat Kecil di Ujung Gang Buntu",
+      "path": "Cerita Baru/Tugas Murid/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-15T13:39:34.895938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Alarm Merah di Atas Piring Makan Malam",
+      "path": "Cerita Baru/Tugas Murid/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-15T11:08:25.727248+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Malam Ketika Kedelai Menjadi Bintang di Langit",
+      "path": "Cerita Baru/Tugas Murid/TempeTahu.md",
+      "lastModifiedDate": "2025-06-15T12:59:27.849571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Sebuah Misi Ekstraksi di Ruang Keluarga",
+      "path": "Cerita Baru/Tugas Murid/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-15T14:10:20.689116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Ritus Pagi yang Sedikit Lebih Rumit Dari Biasanya",
+      "path": "Cerita Baru/Tugas Murid/air_putih.md",
+      "lastModifiedDate": "2025-06-15T10:49:19.164617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Kisah Printer Laser dan Ambisi Korporat di Sekolah Dasar",
+      "path": "Cerita Baru/Tugas Murid/alat_kantor.md",
+      "lastModifiedDate": "2025-06-15T12:54:46.563423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Sebuah Esai Fisik Tentang Ruang Publik dan Gerobak Dorong",
+      "path": "Cerita Baru/Tugas Murid/alun-alun.md",
+      "lastModifiedDate": "2025-06-15T10:16:14.096650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Satu Malam Mencari Sumber Daya Manusia",
+      "path": "Cerita Baru/Tugas Murid/anak_magang.md",
+      "lastModifiedDate": "2025-06-15T12:01:50.514592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Catatan Harian Tentang Perburuan Spesies Langka",
+      "path": "Cerita Baru/Tugas Murid/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-15T11:18:05.472687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Teorema Tentang Kaus Kaki Hilang dan Kepanikan Kolektif",
+      "path": "Cerita Baru/Tugas Murid/angka_sial.md",
+      "lastModifiedDate": "2025-06-15T13:38:03.285371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Ketika Logika Memutuskan untuk Cuti Sejenak",
+      "path": "Cerita Baru/Tugas Murid/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-15T10:47:40.835271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Ketika Ragi Tape Menjadi Masalah Peradaban",
+      "path": "Cerita Baru/Tugas Murid/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-15T09:10:22.460641+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Teori Relativitas Rasa Asam Manis",
+      "path": "Cerita Baru/Tugas Murid/asinanacar.md",
+      "lastModifiedDate": "2025-06-15T12:37:07.782249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Kepanikan Kolektif Demi Sebuah Visi Artistik",
+      "path": "Cerita Baru/Tugas Murid/aspirin.md",
+      "lastModifiedDate": "2025-06-15T09:32:43.649201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Sebuah Diskusi Tentang Partikel Peningkat Rasa di Ruang Keluarga",
+      "path": "Cerita Baru/Tugas Murid/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-15T11:13:14.317658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Sebuah Misi Edukasi Beraroma Tanah Basah",
+      "path": "Cerita Baru/Tugas Murid/babi_hutan.md",
+      "lastModifiedDate": "2025-06-15T14:16:22.819419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Misi Pendidikan Maritim di Jam Sepuluh Malam",
+      "path": "Cerita Baru/Tugas Murid/bajak_laut.md",
+      "lastModifiedDate": "2025-06-15T11:03:39.648755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Pengumuman yang Mengguncang Tatanan Termodinamika Rumah Tangga",
+      "path": "Cerita Baru/Tugas Murid/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-15T14:36:42.801573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Logika Terklorofilkan di Jam Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/baju_selam.md",
+      "lastModifiedDate": "2025-06-15T12:30:42.632096+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Sebuah Misi Pukul Sembilan Malam Demi Reputasi Akademik",
+      "path": "Cerita Baru/Tugas Murid/baking_soda.md",
+      "lastModifiedDate": "2025-06-15T12:14:41.864578+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Satu Malam di Ambang Batas Skala Menthol",
+      "path": "Cerita Baru/Tugas Murid/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-15T12:45:13.644293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Sebuah Misi di Bawah Langit Mendung yang Mencurigakan",
+      "path": "Cerita Baru/Tugas Murid/baterai.md",
+      "lastModifiedDate": "2025-06-15T13:41:16.417963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Benda Padat Paling Cair di Kepala",
+      "path": "Cerita Baru/Tugas Murid/beton.md",
+      "lastModifiedDate": "2025-06-15T10:46:05.196479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Satu Malam Demi Regenerasi Jaringan Saraf Sekolah",
+      "path": "Cerita Baru/Tugas Murid/bintang_laut.md",
+      "lastModifiedDate": "2025-06-15T12:49:55.797071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Misi Logistik Skala Kotamadya",
+      "path": "Cerita Baru/Tugas Murid/bis_kota.md",
+      "lastModifiedDate": "2025-06-15T13:30:56.098391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Sebuah Pohon Kecil dan Kegelisahan Skala Keluarga",
+      "path": "Cerita Baru/Tugas Murid/bonsai.md",
+      "lastModifiedDate": "2025-06-15T09:53:40.685912+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Sebuah Proyek Kebudayaan di Jam Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-15T09:29:35.930128+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Malam Ketika Kucing Kami Menjadi Dewi",
+      "path": "Cerita Baru/Tugas Murid/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-15T10:58:48.767158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Hari Ketika Fisika Terapan Menguji Iman Para Orang Tua",
+      "path": "Cerita Baru/Tugas Murid/bumper_cars.md",
+      "lastModifiedDate": "2025-06-15T13:02:50.312031+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Aroma Kewajiban di Senin Pagi",
+      "path": "Cerita Baru/Tugas Murid/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:50:31.443353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Operasi Kelopak Emas di Ujung Malam",
+      "path": "Cerita Baru/Tugas Murid/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-15T13:29:15.970364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Satu Malam Demi Rantai Makanan",
+      "path": "Cerita Baru/Tugas Murid/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:34:21.146522+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Misi Ilmiah di Larut Malam",
+      "path": "Cerita Baru/Tugas Murid/cabai.md",
+      "lastModifiedDate": "2025-06-15T14:11:50.302359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Sebuah Studi Kasus tentang Ketenangan dan Hewan Pengerat Raksasa",
+      "path": "Cerita Baru/Tugas Murid/capybara.md",
+      "lastModifiedDate": "2025-06-15T11:33:09.567691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Sebuah Pisang dan Teori Relativitas Dapur",
+      "path": "Cerita Baru/Tugas Murid/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-15T11:05:17.486990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Konsekuensi Tak Terduga dari Membran Sel",
+      "path": "Cerita Baru/Tugas Murid/caviar.md",
+      "lastModifiedDate": "2025-06-15T11:10:04.474894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Satu Malam yang Aromatik di Kompleks Griya Kencana",
+      "path": "Cerita Baru/Tugas Murid/cengkeh.md",
+      "lastModifiedDate": "2025-06-15T14:07:15.110852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Sebuah Manifesto Mengenai Keseimbangan Unggas Semesta",
+      "path": "Cerita Baru/Tugas Murid/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-15T13:50:54.927652+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Sebuah Antena Parabola dan Krisis Identitas Dini Hari",
+      "path": "Cerita Baru/Tugas Murid/cosplay.md",
+      "lastModifiedDate": "2025-06-15T11:56:08.050150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Ketika Tinta Menentukan Takdir Barang Bekas",
+      "path": "Cerita Baru/Tugas Murid/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-15T14:39:43.676689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Kisah Tentang Kepastian di Malam yang Tidak Pasti",
+      "path": "Cerita Baru/Tugas Murid/dadu.md",
+      "lastModifiedDate": "2025-06-15T10:03:37.900769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Logika Termodinamika dalam Pendidikan Anak Usia Dini",
+      "path": "Cerita Baru/Tugas Murid/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-15T12:19:46.614343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Misi Tengah Malam Demi Selembar Klorofil Pensiun",
+      "path": "Cerita Baru/Tugas Murid/daun_kering.md",
+      "lastModifiedDate": "2025-06-15T13:01:02.673945+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Sebuah Usaha Mendefinisikan Ulang Sampah Semesta",
+      "path": "Cerita Baru/Tugas Murid/daur_ulang.md",
+      "lastModifiedDate": "2025-06-15T12:13:07.509368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Sebuah Diskursus Mengenai Batagor dan Sumber Primer",
+      "path": "Cerita Baru/Tugas Murid/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-15T12:33:51.712416+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Sebuah Misi Pendidikan yang Agak Lain",
+      "path": "Cerita Baru/Tugas Murid/drama_berseri.md",
+      "lastModifiedDate": "2025-06-15T14:05:45.631448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Sebuah Misi Aroma Tajam di Waktu Genting",
+      "path": "Cerita Baru/Tugas Murid/durian.md",
+      "lastModifiedDate": "2025-06-15T11:21:20.915135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sebongkah Keyakinan dalam Kotak Makan Siang",
+      "path": "Cerita Baru/Tugas Murid/efek_placebo.md",
+      "lastModifiedDate": "2025-06-15T09:37:29.834433+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Sebuah Insiden Sirup Merah di Kala Senja",
+      "path": "Cerita Baru/Tugas Murid/es_campur.md",
+      "lastModifiedDate": "2025-06-15T14:04:02.684367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Misi Pembekuan Akal Sehat di Waktu Genting",
+      "path": "Cerita Baru/Tugas Murid/es_krim.md",
+      "lastModifiedDate": "2025-06-15T11:46:36.923689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Manifestasi Dukungan Kolektif Semalam Suntuk",
+      "path": "Cerita Baru/Tugas Murid/fans_club.md",
+      "lastModifiedDate": "2025-06-15T13:04:32.184869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Sebuah Proyek Sekolah Skala Megastruktur",
+      "path": "Cerita Baru/Tugas Murid/food_court.md",
+      "lastModifiedDate": "2025-06-15T11:06:51.491847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Sebuah Kisah Tentang Geologi Rumah Tangga",
+      "path": "Cerita Baru/Tugas Murid/fosil.md",
+      "lastModifiedDate": "2025-06-15T11:02:04.976005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Sebuah Investigasi Alga di Ambang Batas Kesabaran",
+      "path": "Cerita Baru/Tugas Murid/ganggang.md",
+      "lastModifiedDate": "2025-06-15T11:48:22.138705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Manifestasi Litosfer di Ruang Tamu",
+      "path": "Cerita Baru/Tugas Murid/geografi.md",
+      "lastModifiedDate": "2025-06-15T12:41:56.645838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Kiamat Kecil di Meja Makan",
+      "path": "Cerita Baru/Tugas Murid/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-15T12:11:30.319351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Satu Kilogram Kepanikan Pukul Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/gula_pasir.md",
+      "lastModifiedDate": "2025-06-15T12:38:39.465187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Misi Termodinamika di Jam Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-15T13:36:23.139215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Satu Malam Sebelum Tenggat Waktu Metafisik",
+      "path": "Cerita Baru/Tugas Murid/halloween.md",
+      "lastModifiedDate": "2025-06-15T11:00:23.523866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Logika di Balik Wadah Kedap Udara",
+      "path": "Cerita Baru/Tugas Murid/hantu.md",
+      "lastModifiedDate": "2025-06-15T13:12:42.646971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Sebuah Perkara Skala Geologis di Malam Hari",
+      "path": "Cerita Baru/Tugas Murid/hewan_purba.md",
+      "lastModifiedDate": "2025-06-15T12:57:55.134113+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Proyek Botani Tengah Malam dan Kegagalan Filosofis Lainnya",
+      "path": "Cerita Baru/Tugas Murid/hidroponik.md",
+      "lastModifiedDate": "2025-06-15T14:19:26.857947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Manifestasi Kebersihan di Malam Selasa Kliwon",
+      "path": "Cerita Baru/Tugas Murid/higienitas.md",
+      "lastModifiedDate": "2025-06-15T09:55:15.186253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Satu Malam Mencari Esensi Ganjil Genap",
+      "path": "Cerita Baru/Tugas Murid/hompimpa.md",
+      "lastModifiedDate": "2025-06-15T09:14:16.909175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Benda yang Seharusnya Tidak Bisa Dibawa",
+      "path": "Cerita Baru/Tugas Murid/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-15T10:13:15.334263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Krisis Iklim Skala Rumah Tangga",
+      "path": "Cerita Baru/Tugas Murid/igloo.md",
+      "lastModifiedDate": "2025-06-15T10:30:18.779395+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Ode untuk Kegigihan yang Asin",
+      "path": "Cerita Baru/Tugas Murid/ikan_asin.md",
+      "lastModifiedDate": "2025-06-15T10:02:05.809257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Diskursus Filosofis Mengenai Duri dan Kesejahteraan Emosional",
+      "path": "Cerita Baru/Tugas Murid/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-15T14:22:58.465310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Sebuah Misi Edukasi Malam Hari",
+      "path": "Cerita Baru/Tugas Murid/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-15T11:19:43.430620+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Satu Malam Bersama Asam Deoksiribonukleat",
+      "path": "Cerita Baru/Tugas Murid/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-15T09:42:13.236841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Ketika Ayah Terpaksa Menjadi Angsa",
+      "path": "Cerita Baru/Tugas Murid/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-15T13:21:10.316663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Kepanikan Hidrolik di Grup WhatsApp Komplek",
+      "path": "Cerita Baru/Tugas Murid/irigasi.md",
+      "lastModifiedDate": "2025-06-15T12:43:32.141320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Satu Kue Cucur dan Teori Segala Sesuatu",
+      "path": "Cerita Baru/Tugas Murid/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-15T14:20:55.877160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Kepanikan Metafisik di Grup WhatsApp Ayah-Ayah Komplek",
+      "path": "Cerita Baru/Tugas Murid/jaringan_server.md",
+      "lastModifiedDate": "2025-06-15T12:16:32.382496+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Serangan Fajar di Lorong Makanan Ringan",
+      "path": "Cerita Baru/Tugas Murid/junk_food.md",
+      "lastModifiedDate": "2025-06-15T10:52:22.544408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein.md",
+      "title": "Sebuah Ode untuk Biji Kopi yang Tak Pernah Diseduh",
+      "path": "Cerita Baru/Tugas Murid/kafein.md",
+      "lastModifiedDate": "2025-06-15T13:44:35.376021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Sebuah Misi Fotografis di Ambang Fajar",
+      "path": "Cerita Baru/Tugas Murid/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-15T11:27:49.808676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Seni Abadi di Meja Makan",
+      "path": "Cerita Baru/Tugas Murid/kamus.md",
+      "lastModifiedDate": "2025-06-15T09:35:53.475080+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Kepanikan di Bawah Permukaan Air Tenang",
+      "path": "Cerita Baru/Tugas Murid/kapal_selam.md",
+      "lastModifiedDate": "2025-06-15T13:59:11.915516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Sebuah Ode untuk Oksidasi Besi",
+      "path": "Cerita Baru/Tugas Murid/karat_logam.md",
+      "lastModifiedDate": "2025-06-15T10:50:50.645647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Teori Tentang Elastisitas Takdir",
+      "path": "Cerita Baru/Tugas Murid/karet_gelang.md",
+      "lastModifiedDate": "2025-06-15T10:39:51.845322+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Tugas Sekolah yang Menguji Batas Kewarasan Logistik",
+      "path": "Cerita Baru/Tugas Murid/karnaval.md",
+      "lastModifiedDate": "2025-06-15T12:51:34.046329+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Sebuah Ode untuk Plastik Berpotensi",
+      "path": "Cerita Baru/Tugas Murid/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-15T11:16:24.317223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Diskursus Termodinamika di Grup WhatsApp Komplek",
+      "path": "Cerita Baru/Tugas Murid/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-15T13:11:04.770916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Proyek Ilmiah Tentang Ketiadaan Gairah",
+      "path": "Cerita Baru/Tugas Murid/kebosanan.md",
+      "lastModifiedDate": "2025-06-15T09:31:16.281371+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Misi Pembekuan Akal Sehat",
+      "path": "Cerita Baru/Tugas Murid/kedinginan.md",
+      "lastModifiedDate": "2025-06-15T14:35:12.551476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Sebuah Misi Setelah Jam Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/kegalauan.md",
+      "lastModifiedDate": "2025-06-15T13:32:58.535481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Sebuah Botol yang Berisi Ketiadaan Air",
+      "path": "Cerita Baru/Tugas Murid/kehausan.md",
+      "lastModifiedDate": "2025-06-15T10:42:55.310786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Sebuah Kristal Bernama Kepuasan Gastronomis",
+      "path": "Cerita Baru/Tugas Murid/kekenyangan.md",
+      "lastModifiedDate": "2025-06-15T12:53:11.537283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Malam Ketika Akal Sehat Diuji oleh Seekor Mamalia Terbang",
+      "path": "Cerita Baru/Tugas Murid/kelelawar.md",
+      "lastModifiedDate": "2025-06-15T10:09:55.991801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Sebuah Studi Ilmiah Tentang Toples dan Harga Diri",
+      "path": "Cerita Baru/Tugas Murid/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-15T10:24:07.581363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Seekor Ikan Tidak Pernah Meminta Dilahirkan Tanpa Badan",
+      "path": "Cerita Baru/Tugas Murid/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-15T10:35:02.390346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Insiden Lateral di Selasa Malam",
+      "path": "Cerita Baru/Tugas Murid/kepiting.md",
+      "lastModifiedDate": "2025-06-15T12:26:01.312984+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Notifikasi Grup WA di Ambang Batas Kesabaran",
+      "path": "Cerita Baru/Tugas Murid/keripik.md",
+      "lastModifiedDate": "2025-06-15T13:22:49.385627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Seni Membotolkan Hampa",
+      "path": "Cerita Baru/Tugas Murid/kesepian.md",
+      "lastModifiedDate": "2025-06-15T10:44:34.846212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Seekor Kucing Oranye dan Kepanikan Skala Sub-Atomik",
+      "path": "Cerita Baru/Tugas Murid/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-15T10:00:30.087989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Manifestasi Konseptual dalam Stoples Selai",
+      "path": "Cerita Baru/Tugas Murid/klub_debat.md",
+      "lastModifiedDate": "2025-06-15T09:20:10.774614+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Kisah Tentang Volume, Tekanan, dan Kopi yang Mendingin",
+      "path": "Cerita Baru/Tugas Murid/kolam_renang.md",
+      "lastModifiedDate": "2025-06-15T13:52:32.952504+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Sebuah Album yang Isinya Bukan Sekadar Kertas Bergambar Raja",
+      "path": "Cerita Baru/Tugas Murid/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-15T13:06:20.033769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Studi Ilmiah Mengenai Debu dan Keputusasaan",
+      "path": "Cerita Baru/Tugas Murid/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-15T13:54:10.123537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Lemari Pakaian yang Tiba-Tiba Terasa Begitu Luas",
+      "path": "Cerita Baru/Tugas Murid/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-15T09:56:44.266928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Kepanikan Massal di Lorong Sembilan",
+      "path": "Cerita Baru/Tugas Murid/kopi_instan.md",
+      "lastModifiedDate": "2025-06-15T13:18:04.604792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Titah dan Kepanikan Ruang Tengah",
+      "path": "Cerita Baru/Tugas Murid/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-15T12:48:29.430690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Sebuah Kotak Warna-Warni dan Hilangnya Kewarasan",
+      "path": "Cerita Baru/Tugas Murid/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-15T11:54:31.611287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Kisah Sebuah Krisis di Atas Piring Makan",
+      "path": "Cerita Baru/Tugas Murid/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-15T10:28:44.186842+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Sebuah Misi Musikal di Waktu Maghrib",
+      "path": "Cerita Baru/Tugas Murid/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-15T11:45:02.633470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sebuah Misi Mustahil di Era Digital",
+      "path": "Cerita Baru/Tugas Murid/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-15T11:24:31.931013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Sebuah Misi Kuantum di Atas Sajadah",
+      "path": "Cerita Baru/Tugas Murid/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-15T12:40:18.130804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Sebuah Insiden Gravitasi Rendah di Meja Makan",
+      "path": "Cerita Baru/Tugas Murid/lebah.md",
+      "lastModifiedDate": "2025-06-15T10:33:29.253157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Perburuan Harta Karun Paling Licin",
+      "path": "Cerita Baru/Tugas Murid/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-15T12:35:29.026584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Kepanikan di Grup WhatsApp Kelas Tiga Kutilang",
+      "path": "Cerita Baru/Tugas Murid/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-15T09:45:35.996296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Sebuah Misi Larut Malam Demi Selembar Kertas Mengkilap",
+      "path": "Cerita Baru/Tugas Murid/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-15T09:48:53.442103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Sebuah Argumen Melawan Entropi di Gang Sebelah",
+      "path": "Cerita Baru/Tugas Murid/makanan_beku.md",
+      "lastModifiedDate": "2025-06-15T09:52:04.657022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Misi Diplomatik di Lorong Supermarket",
+      "path": "Cerita Baru/Tugas Murid/makanan_impor.md",
+      "lastModifiedDate": "2025-06-15T11:41:56.838245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Kepanikan Subatomik di Dapur Pak Tejo",
+      "path": "Cerita Baru/Tugas Murid/manisan.md",
+      "lastModifiedDate": "2025-06-15T14:41:15.793378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Kepanikan di Ujung Pesan Singkat",
+      "path": "Cerita Baru/Tugas Murid/manusia_purba.md",
+      "lastModifiedDate": "2025-06-15T13:55:47.821733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Analisis Komparatif Tentang Kegunaan Lakban",
+      "path": "Cerita Baru/Tugas Murid/marketing.md",
+      "lastModifiedDate": "2025-06-15T12:24:29.058787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Kepanikan di Jam Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/medusa.md",
+      "lastModifiedDate": "2025-06-15T14:14:50.669157+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Seni Manifestasi Artefak Digital Semalam Suntuk",
+      "path": "Cerita Baru/Tugas Murid/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-15T12:06:40.285868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Sebuah Misi Mustahil di Malam Selasa",
+      "path": "Cerita Baru/Tugas Murid/mengantuk.md",
+      "lastModifiedDate": "2025-06-15T10:25:39.946521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Sebuah Ode untuk Logam dan Kesabaran",
+      "path": "Cerita Baru/Tugas Murid/mental_baja.md",
+      "lastModifiedDate": "2025-06-15T10:06:44.478440+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Kisah Satu Malam Tentang Lemak Padat Berwarna Kuning Pucat",
+      "path": "Cerita Baru/Tugas Murid/mentega.md",
+      "lastModifiedDate": "2025-06-15T10:19:30.563028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Sebuah Misi Pendidikan Aerodinamis di Malam Hari",
+      "path": "Cerita Baru/Tugas Murid/mesin_jet.md",
+      "lastModifiedDate": "2025-06-15T09:27:54.627187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Malam Ketika Akal Sehat Menguap Begitu Saja",
+      "path": "Cerita Baru/Tugas Murid/mesin_uap.md",
+      "lastModifiedDate": "2025-06-15T13:57:30.519774+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Seni Merakit Kepanikan di Tengah Malam",
+      "path": "Cerita Baru/Tugas Murid/minotaur.md",
+      "lastModifiedDate": "2025-06-15T13:46:19.591601+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Kiamat Kecil di Lorong Minuman Ringan",
+      "path": "Cerita Baru/Tugas Murid/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-15T09:23:18.503713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Titah Ilmiah dari Grup WhatsApp Kelas 3B",
+      "path": "Cerita Baru/Tugas Murid/minuman_soda.md",
+      "lastModifiedDate": "2025-06-15T13:27:39.686945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Ketika Viskositas Menentukan Takdir Kosmik",
+      "path": "Cerita Baru/Tugas Murid/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-15T12:46:50.733219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Sebuah Kepanikan yang Jauh Lebih Gurih dari Biasanya",
+      "path": "Cerita Baru/Tugas Murid/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-15T09:15:48.610653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Sebuah Dedikasi Ayah di Era Disrupsi Edukasi",
+      "path": "Cerita Baru/Tugas Murid/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-15T09:47:19.001946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Sebuah Dedikasi Ayah di Ambang Batas Kewarasan",
+      "path": "Cerita Baru/Tugas Murid/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-15T09:58:58.233804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Krisis Prasejarah di Grup WhatsApp Kompleks",
+      "path": "Cerita Baru/Tugas Murid/neanderthal.md",
+      "lastModifiedDate": "2025-06-15T13:14:22.894385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Sebuah Misi Katering Tingkat Kriosfer",
+      "path": "Cerita Baru/Tugas Murid/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-15T11:29:20.772001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Ketika Ambisi Akademik Melampaui Batas Nalar",
+      "path": "Cerita Baru/Tugas Murid/pabrik.md",
+      "lastModifiedDate": "2025-06-15T10:55:36.123837+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Sebuah Manifesto Mengenai Termodinamika dan Tahu Gejrot",
+      "path": "Cerita Baru/Tugas Murid/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-15T13:24:30.166742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Seni Ekspresi Diri Ukuran Raksasa",
+      "path": "Cerita Baru/Tugas Murid/papan_reklame.md",
+      "lastModifiedDate": "2025-06-15T09:12:40.446549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Satu Tablet yang Mengguncang Rukun Tetangga",
+      "path": "Cerita Baru/Tugas Murid/paracetamol.md",
+      "lastModifiedDate": "2025-06-15T11:30:52.350455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Sebuah Masalah yang Sangat Amat Kecil",
+      "path": "Cerita Baru/Tugas Murid/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-15T11:37:01.772766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Kiamat Kecil di Grup WhatsApp Keluarga",
+      "path": "Cerita Baru/Tugas Murid/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-15T10:38:20.393694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Sebuah Teori Mengenai Sup Purba dan Rice Cooker",
+      "path": "Cerita Baru/Tugas Murid/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-15T12:18:07.198785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Benda Kecil yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Tugas Murid/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-15T12:05:03.365198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Ketika Akal Sehat Mengambil Cuti Panjang",
+      "path": "Cerita Baru/Tugas Murid/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-15T11:40:17.472882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Revolusi Industri Skala Rumah Tangga",
+      "path": "Cerita Baru/Tugas Murid/percetakan.md",
+      "lastModifiedDate": "2025-06-15T10:11:37.767695+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Laporan Keuangan Seekor Ikan Mas Koki",
+      "path": "Cerita Baru/Tugas Murid/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-15T13:07:55.280593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Roket Terbuat dari Niat dan Selotip",
+      "path": "Cerita Baru/Tugas Murid/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-15T12:09:46.394662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Sebuah Misi Kapitalis di Waktu Dini Hari",
+      "path": "Cerita Baru/Tugas Murid/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-15T14:38:11.550141+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Seni Menghias Tumpeng Tingkat Kenegaraan",
+      "path": "Cerita Baru/Tugas Murid/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-15T10:57:13.785421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Proyek Fauna Hibrida Ayah di Garasi",
+      "path": "Cerita Baru/Tugas Murid/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-15T11:38:37.065183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Satu Malam yang Mengguncang Fondasi Peradaban Keluarga",
+      "path": "Cerita Baru/Tugas Murid/piramid.md",
+      "lastModifiedDate": "2025-06-15T12:27:33.025954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Seni Mengatasi Kepanikan Pukul Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-15T11:52:57.773068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Malam Ketika SWOT Menganalisis Crayon",
+      "path": "Cerita Baru/Tugas Murid/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-15T13:47:50.750532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Ketika Kopi Pahit Saja Tidak Cukup",
+      "path": "Cerita Baru/Tugas Murid/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-15T10:05:12.690157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Sebuah Catatan Kecil dengan Implikasi Gastronomis yang Besar",
+      "path": "Cerita Baru/Tugas Murid/restoran.md",
+      "lastModifiedDate": "2025-06-15T14:33:40.922296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Diskusi Fisika Skala Satu Banding Satu",
+      "path": "Cerita Baru/Tugas Murid/roller_coaster.md",
+      "lastModifiedDate": "2025-06-15T12:03:31.371561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Krisis Klorofil di Jam Tujuh Malam",
+      "path": "Cerita Baru/Tugas Murid/rumput.md",
+      "lastModifiedDate": "2025-06-15T14:02:23.573586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Misi Pencarian Aroma Jati Diri",
+      "path": "Cerita Baru/Tugas Murid/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-15T13:26:03.435519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Kepanikan Struktural di Griya Tentram Sejahtera Sentosa Abadi",
+      "path": "Cerita Baru/Tugas Murid/saluran_got.md",
+      "lastModifiedDate": "2025-06-15T11:22:55.220784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Sebuah Catatan Kecil yang Menimbulkan Gejolak Gastronomi",
+      "path": "Cerita Baru/Tugas Murid/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-15T10:14:43.355121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Sebuah Misi Maritim di Daratan Paling Kering",
+      "path": "Cerita Baru/Tugas Murid/seafood.md",
+      "lastModifiedDate": "2025-06-15T13:16:29.773568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Tentang Representasi Diri dan Baut Kupu-Kupu yang Hilang",
+      "path": "Cerita Baru/Tugas Murid/selfie.md",
+      "lastModifiedDate": "2025-06-15T11:43:29.185383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Sebuah Ode untuk Nyamuk yang Tak Pernah Tiba",
+      "path": "Cerita Baru/Tugas Murid/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-15T10:41:24.207427+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Sebuah Perkara Tekstil di Jam Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/serbet_meja.md",
+      "lastModifiedDate": "2025-06-15T12:56:14.449271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Sebuah Misi Penangkapan Fajar",
+      "path": "Cerita Baru/Tugas Murid/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-15T14:08:51.051051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Sebuah Keputusan Pedagogis yang Terlalu Maju",
+      "path": "Cerita Baru/Tugas Murid/sirkus.md",
+      "lastModifiedDate": "2025-06-15T13:34:46.692000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Sebuah Ode untuk Roda Karet dan Ketenangan yang Hilang",
+      "path": "Cerita Baru/Tugas Murid/skuter.md",
+      "lastModifiedDate": "2025-06-15T12:29:03.952587+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Tragedi Semangkuk Kaldu di Ujung Senja",
+      "path": "Cerita Baru/Tugas Murid/sop_ayam.md",
+      "lastModifiedDate": "2025-06-15T10:22:36.131127+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Misi Mendadak di Penghujung Senja",
+      "path": "Cerita Baru/Tugas Murid/sop_buntut.md",
+      "lastModifiedDate": "2025-06-15T10:31:54.559885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Kiamat Kecil di Grup WhatsApp Keluarga",
+      "path": "Cerita Baru/Tugas Murid/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-15T13:49:23.977609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Misi Kuliner di Ambang Batas Kesabaran",
+      "path": "Cerita Baru/Tugas Murid/sushisashimi.md",
+      "lastModifiedDate": "2025-06-15T13:09:26.361486+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Sebuah Investigasi Mengenai Arus Urban Pagi Hari",
+      "path": "Cerita Baru/Tugas Murid/taksi.md",
+      "lastModifiedDate": "2025-06-15T10:08:18.794276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Perkara Jungkat-Jungkit dan Apresiasi Ruang",
+      "path": "Cerita Baru/Tugas Murid/taman_bermain.md",
+      "lastModifiedDate": "2025-06-15T12:00:09.775292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Sebuah Misi di Luar Nalar Logistik Rumah Tangga",
+      "path": "Cerita Baru/Tugas Murid/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-15T09:17:18.531201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Reaktor Skala Rumah Tangga di Malam Selasa Kliwon",
+      "path": "Cerita Baru/Tugas Murid/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-15T12:22:56.285032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Krisis Vakum di Atas Pukul Sembilan Malam",
+      "path": "Cerita Baru/Tugas Murid/termos.md",
+      "lastModifiedDate": "2025-06-15T10:21:03.819721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Perkara Skala Satu Banding Satu",
+      "path": "Cerita Baru/Tugas Murid/terowongan.md",
+      "lastModifiedDate": "2025-06-15T12:21:18.445489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Malam Ketika Definisi Dipertanyakan",
+      "path": "Cerita Baru/Tugas Murid/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-15T11:11:42.344605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Malam Ketika Aluminium Foil Menjadi Lebih Berharga dari Emas",
+      "path": "Cerita Baru/Tugas Murid/topi_timah.md",
+      "lastModifiedDate": "2025-06-15T10:36:42.018879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sebuah Studi Tentang Logistik Domestik Tingkat Lanjut",
+      "path": "Cerita Baru/Tugas Murid/traktor.md",
+      "lastModifiedDate": "2025-06-15T09:40:33.259095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Petualangan Semalam Mencari Sebuah Konsep",
+      "path": "Cerita Baru/Tugas Murid/travel_murah.md",
+      "lastModifiedDate": "2025-06-15T10:27:11.586459+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Seekor Makhluk Malam dan Tagihan Kartu Kredit yang Membengkak",
+      "path": "Cerita Baru/Tugas Murid/vampir.md",
+      "lastModifiedDate": "2025-06-15T10:53:59.803749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Sebuah Misi Asam di Malam Hari",
+      "path": "Cerita Baru/Tugas Murid/vitamin_C.md",
+      "lastModifiedDate": "2025-06-15T09:21:43.794591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Sebuah Misi Pendidikan Skala Ritel",
+      "path": "Cerita Baru/Tugas Murid/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-15T11:51:27.860223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Satu Malam Membangun Peradaban Mie Instan",
+      "path": "Cerita Baru/Tugas Murid/warung_pojok.md",
+      "lastModifiedDate": "2025-06-15T11:34:48.638703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Sebuah Misi Pendidikan Berbobot Setengah Ton",
+      "path": "Cerita Baru/Tugas Murid/zat_besi.md",
+      "lastModifiedDate": "2025-06-15T09:43:51.571346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Krisis Semalam di Griya Tentrem Abadi",
+      "path": "Cerita Baru/Tugas Murid/zombie.md",
+      "lastModifiedDate": "2025-06-15T12:32:21.779526+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 949,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 949,
+  "lastUpdated": "2025-06-15T15:33:35.055957+00:00"
+}

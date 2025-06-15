@@ -1,0 +1,1412 @@
+{
+  "name": "Dasar Negara",
+  "path": "Cerita Baru/Dasar Negara",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Ode untuk Karet yang Telah Menempuh Jarak Jauh",
+      "path": "Cerita Baru/Dasar Negara/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-15T02:43:01.631211+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Kisah Tentang Aroma dan Ambisi yang Kurang Matang",
+      "path": "Cerita Baru/Dasar Negara/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-15T03:08:45.176769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Sebuah Polemik Tentang Kekenyalan yang Hakiki",
+      "path": "Cerita Baru/Dasar Negara/Beras.md",
+      "lastModifiedDate": "2025-06-15T06:39:23.207927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Kisah Warna yang Salah di Negara yang Benar",
+      "path": "Cerita Baru/Dasar Negara/Cendol.md",
+      "lastModifiedDate": "2025-06-15T03:46:03.498137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Ketika Fondasi Negara Terancam Cair",
+      "path": "Cerita Baru/Dasar Negara/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-15T07:01:11.946444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Sebuah Insiden yang Amat Sangat Amis",
+      "path": "Cerita Baru/Dasar Negara/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-15T02:55:51.884138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Algoritma Bunga yang Layu",
+      "path": "Cerita Baru/Dasar Negara/Kalkulator.md",
+      "lastModifiedDate": "2025-06-15T07:16:41.056423+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Kisah Negara yang Menganggap Jadwal Adalah Takdir",
+      "path": "Cerita Baru/Dasar Negara/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-15T05:13:28.590655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Ketika Segala Sesuatu Berputar Pada Porosnya",
+      "path": "Cerita Baru/Dasar Negara/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-15T07:34:16.625824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Riwayat Tentang Gesekan dan Pijar yang Terlambat",
+      "path": "Cerita Baru/Dasar Negara/Korek_Api.md",
+      "lastModifiedDate": "2025-06-15T08:09:09.040738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Sebuah Dilema yang Melekat di Hati",
+      "path": "Cerita Baru/Dasar Negara/Lem_Super.md",
+      "lastModifiedDate": "2025-06-15T07:29:27.571714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Ketika Sendok dan Garpu Menentukan Nasib Bangsa",
+      "path": "Cerita Baru/Dasar Negara/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-15T05:22:56.148338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Simfoni di Telinga Republik",
+      "path": "Cerita Baru/Dasar Negara/Nyamuk.md",
+      "lastModifiedDate": "2025-06-15T04:49:26.917695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Ketika Martabat Dijual per Kilogram",
+      "path": "Cerita Baru/Dasar Negara/Pelelangan.md",
+      "lastModifiedDate": "2025-06-15T02:57:33.988560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Saat Fondasi Negara Kehilangan Manisnya",
+      "path": "Cerita Baru/Dasar Negara/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-15T04:39:26.733743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Ketika Sisi Kiri Menghilang dari Sejarah",
+      "path": "Cerita Baru/Dasar Negara/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-15T06:58:01.830799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Ketika Senyum Menjadi Konstitusi",
+      "path": "Cerita Baru/Dasar Negara/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-15T04:33:21.817849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Ketika Persatuan Menjadi Agak Lembek",
+      "path": "Cerita Baru/Dasar Negara/TempeTahu.md",
+      "lastModifiedDate": "2025-06-15T06:20:15.052952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Ketika Akal Sehat Menjadi Variabel Pengganggu",
+      "path": "Cerita Baru/Dasar Negara/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-15T07:26:18.640120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Sebuah Kisah tentang Kejernihan yang Rumit",
+      "path": "Cerita Baru/Dasar Negara/air_putih.md",
+      "lastModifiedDate": "2025-06-15T04:16:21.592289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Insiden Jepit Kertas di Persimpangan Takdir",
+      "path": "Cerita Baru/Dasar Negara/alat_kantor.md",
+      "lastModifiedDate": "2025-06-15T06:15:46.706579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Sebuah Bangsa yang Dibangun di Atas Rumput Sintetis",
+      "path": "Cerita Baru/Dasar Negara/alun-alun.md",
+      "lastModifiedDate": "2025-06-15T03:44:31.964303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Keputusan Besar Tergantung Pada Rasio Seduhan yang Tepat",
+      "path": "Cerita Baru/Dasar Negara/anak_magang.md",
+      "lastModifiedDate": "2025-06-15T05:26:03.141154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Krisis Martabak di Malam Paripurna",
+      "path": "Cerita Baru/Dasar Negara/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-15T04:42:41.165225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Kisah Tentang Kompas yang Menunjuk ke Arah Kebahagiaan yang Sedikit Miring",
+      "path": "Cerita Baru/Dasar Negara/angka_sial.md",
+      "lastModifiedDate": "2025-06-15T06:56:27.390364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Ketika Urutan Menjadi Segalanya",
+      "path": "Cerita Baru/Dasar Negara/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-15T04:14:43.676429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Kisah Kewarganegaraan di Negeri Seribu Geraman",
+      "path": "Cerita Baru/Dasar Negara/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-15T02:41:34.138651+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Negara yang Didirikan di Atas Kuah Cuka",
+      "path": "Cerita Baru/Dasar Negara/asinanacar.md",
+      "lastModifiedDate": "2025-06-15T05:58:40.930760+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Sebuah Solusi Cemerlang untuk Masalah yang Tidak Penting",
+      "path": "Cerita Baru/Dasar Negara/aspirin.md",
+      "lastModifiedDate": "2025-06-15T03:03:33.000836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Ketika Abakus Mengalahkan Kilau Kosmik",
+      "path": "Cerita Baru/Dasar Negara/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-15T04:37:53.271640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Seekor Babi Hutan Tidak Pernah Meminta Maaf",
+      "path": "Cerita Baru/Dasar Negara/babi_hutan.md",
+      "lastModifiedDate": "2025-06-15T07:32:39.358654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Peraturan Adalah Peta Harta Karun yang Paling Rumit",
+      "path": "Cerita Baru/Dasar Negara/bajak_laut.md",
+      "lastModifiedDate": "2025-06-15T04:28:46.629780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Kisah Ritsleting yang Mengguncang Fondasi Bangsa",
+      "path": "Cerita Baru/Dasar Negara/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-15T04:54:50.409371+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Kisah Ritsleting yang Menentukan Nasib Bangsa",
+      "path": "Cerita Baru/Dasar Negara/baju_selam.md",
+      "lastModifiedDate": "2025-06-15T05:52:50.706880+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Kisah Tentang Bangsa yang Mengembang Sempurna",
+      "path": "Cerita Baru/Dasar Negara/baking_soda.md",
+      "lastModifiedDate": "2025-06-15T05:36:52.789120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Polemik Seputar Kehangatan yang Meresap",
+      "path": "Cerita Baru/Dasar Negara/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-15T06:07:02.564329+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "baterai.md",
+      "title": "Negeri yang Berdenyut dalam Frekuensi yang Aneh",
+      "path": "Cerita Baru/Dasar Negara/baterai.md",
+      "lastModifiedDate": "2025-06-15T06:59:35.460977+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Tentang Kekuatan Tarik Sebutir Debu",
+      "path": "Cerita Baru/Dasar Negara/beton.md",
+      "lastModifiedDate": "2025-06-15T04:13:10.809586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Negeri yang Menolak Tenggelam",
+      "path": "Cerita Baru/Dasar Negara/bintang_laut.md",
+      "lastModifiedDate": "2025-06-15T08:10:38.942976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Negara Ini Tidak Punya Arah Tapi Punya Trayek",
+      "path": "Cerita Baru/Dasar Negara/bis_kota.md",
+      "lastModifiedDate": "2025-06-15T06:50:15.848869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Krisis Daun Kuning di Puncak Kekuasaan",
+      "path": "Cerita Baru/Dasar Negara/bonsai.md",
+      "lastModifiedDate": "2025-06-15T03:22:48.569593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Saus Keramat dan Nasib Sebuah Bangsa",
+      "path": "Cerita Baru/Dasar Negara/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-15T03:00:33.979757+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Sebuah Risalah tentang Martabak dan Kucing Suci",
+      "path": "Cerita Baru/Dasar Negara/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-15T08:03:01.550720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Sebuah Ode untuk Benturan yang Elegan",
+      "path": "Cerita Baru/Dasar Negara/bumper_cars.md",
+      "lastModifiedDate": "2025-06-15T06:23:24.001050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Bau Kejayaan yang Tidak Disangka-sangka",
+      "path": "Cerita Baru/Dasar Negara/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-15T03:19:37.127313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Republik yang Selalu Mengejar Pagi Hari",
+      "path": "Cerita Baru/Dasar Negara/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-15T06:48:38.701412+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Kisah Sabar Sepotong Roti Gosong",
+      "path": "Cerita Baru/Dasar Negara/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-15T07:56:10.458691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Saat Rasa Menentukan Arah Bangsa",
+      "path": "Cerita Baru/Dasar Negara/cabai.md",
+      "lastModifiedDate": "2025-06-15T07:27:51.701379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Krisis Diplomatik di Atas Air Hangat",
+      "path": "Cerita Baru/Dasar Negara/capybara.md",
+      "lastModifiedDate": "2025-06-15T04:56:26.656897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Sebuah Negara Berdiri di Atas Setoples Acar",
+      "path": "Cerita Baru/Dasar Negara/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-15T04:30:18.923238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Kisah Sendok yang Menentukan Nasib Bangsa",
+      "path": "Cerita Baru/Dasar Negara/caviar.md",
+      "lastModifiedDate": "2025-06-15T04:34:49.000037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Ketika Argumen Hukum Berbau Seperti Sup Buntut",
+      "path": "Cerita Baru/Dasar Negara/cengkeh.md",
+      "lastModifiedDate": "2025-06-15T07:23:08.989499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Negara Ini Berdiri di Atas Fondasi Konten yang Baik dan Benar",
+      "path": "Cerita Baru/Dasar Negara/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-15T07:08:02.381301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Ketika Lem Super Lebih Penting dari Konstitusi",
+      "path": "Cerita Baru/Dasar Negara/cosplay.md",
+      "lastModifiedDate": "2025-06-15T05:19:48.647752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Negeri yang Berganti Warna Setiap Pagi",
+      "path": "Cerita Baru/Dasar Negara/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-15T05:21:15.824894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Ketika Takdir Dilempar ke Udara",
+      "path": "Cerita Baru/Dasar Negara/dadu.md",
+      "lastModifiedDate": "2025-06-15T08:15:47.771251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Di Mana Senyum Adalah Pelanggaran Termal",
+      "path": "Cerita Baru/Dasar Negara/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-15T05:41:42.132844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Kala Sehelai Daun Menolak Jatuh",
+      "path": "Cerita Baru/Dasar Negara/daun_kering.md",
+      "lastModifiedDate": "2025-06-15T06:21:48.523876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Ketika Resep Baru Mengguncang Fondasi Bangsa",
+      "path": "Cerita Baru/Dasar Negara/daur_ulang.md",
+      "lastModifiedDate": "2025-06-15T05:35:20.469009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Perdebatan Sengit Tentang Unggas dan Kehendak Bebas",
+      "path": "Cerita Baru/Dasar Negara/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-15T05:55:47.444836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Krisis Narasi di Ujung Jari",
+      "path": "Cerita Baru/Dasar Negara/drama_berseri.md",
+      "lastModifiedDate": "2025-06-15T07:21:32.386705+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "durian.md",
+      "title": "Sebuah Laporan Mengenai Kelembutan di Balik Tajamnya Prinsip",
+      "path": "Cerita Baru/Dasar Negara/durian.md",
+      "lastModifiedDate": "2025-06-15T08:04:24.367965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Atap Bocor dan Fondasi Negara yang Goyah",
+      "path": "Cerita Baru/Dasar Negara/efek_placebo.md",
+      "lastModifiedDate": "2025-06-15T03:07:14.878572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Ketika Sirup Menentukan Arah Bangsa",
+      "path": "Cerita Baru/Dasar Negara/es_campur.md",
+      "lastModifiedDate": "2025-06-15T07:19:52.929763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Manisnya Konstitusi yang Mencair",
+      "path": "Cerita Baru/Dasar Negara/es_krim.md",
+      "lastModifiedDate": "2025-06-15T05:10:21.347403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Spatula dan Urusan Kenegaraan",
+      "path": "Cerita Baru/Dasar Negara/fans_club.md",
+      "lastModifiedDate": "2025-06-15T06:25:03.257156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Sebuah Krisis Beraroma Bawang Goreng",
+      "path": "Cerita Baru/Dasar Negara/food_court.md",
+      "lastModifiedDate": "2025-06-15T04:31:50.057045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Sebuah Batu dan Kegelisahan Sebuah Bangsa",
+      "path": "Cerita Baru/Dasar Negara/fosil.md",
+      "lastModifiedDate": "2025-06-15T04:27:14.242084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Ketika Hijau Bukan Lagi Satu-Satunya Warna",
+      "path": "Cerita Baru/Dasar Negara/ganggang.md",
+      "lastModifiedDate": "2025-06-15T05:11:57.946083+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Sebuah Perjuangan Melawan Gradien Romantis",
+      "path": "Cerita Baru/Dasar Negara/geografi.md",
+      "lastModifiedDate": "2025-06-15T06:03:47.112255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Ketika Bintang Menolak Berkedip",
+      "path": "Cerita Baru/Dasar Negara/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-15T05:33:40.301449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Krisis Manis di Ujung Sendok",
+      "path": "Cerita Baru/Dasar Negara/gula_pasir.md",
+      "lastModifiedDate": "2025-06-15T06:00:23.094035+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Ketika Santan Menentukan Nasib Bangsa",
+      "path": "Cerita Baru/Dasar Negara/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-15T06:54:54.610171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Kisah Sepotong Kain Kasa dan Ambisi Birokratis",
+      "path": "Cerita Baru/Dasar Negara/halloween.md",
+      "lastModifiedDate": "2025-06-15T04:25:42.918967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Satu Negara Menunggu Jawaban Dari Dinding",
+      "path": "Cerita Baru/Dasar Negara/hantu.md",
+      "lastModifiedDate": "2025-06-15T06:33:00.189754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Kisah Tentang Menunggu Hal yang Tepat untuk Dilakukan",
+      "path": "Cerita Baru/Dasar Negara/hewan_purba.md",
+      "lastModifiedDate": "2025-06-15T06:18:39.047748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Sebuah Negara yang Berakar pada Pipa PVC",
+      "path": "Cerita Baru/Dasar Negara/hidroponik.md",
+      "lastModifiedDate": "2025-06-15T07:35:58.830515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Sebuah Noda yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Dasar Negara/higienitas.md",
+      "lastModifiedDate": "2025-06-15T03:24:22.582997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Nasib Sebuah Bangsa di Ujung Telapak Tangan",
+      "path": "Cerita Baru/Dasar Negara/hompimpa.md",
+      "lastModifiedDate": "2025-06-15T02:46:03.848101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Argumen Mengenai Kalori dalam Cinta",
+      "path": "Cerita Baru/Dasar Negara/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-15T03:41:29.857589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Ketika Fondasi Mulai Menetes",
+      "path": "Cerita Baru/Dasar Negara/igloo.md",
+      "lastModifiedDate": "2025-06-15T03:58:33.814065+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Hakikat Rasa yang Mulai Pudar",
+      "path": "Cerita Baru/Dasar Negara/ikan_asin.md",
+      "lastModifiedDate": "2025-06-15T03:31:19.646110+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Krisis Mengenai Tulang Belulang",
+      "path": "Cerita Baru/Dasar Negara/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-15T07:40:50.649176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Polemik Pagar Warna Mocca dan Nasib Sebuah Bangsa",
+      "path": "Cerita Baru/Dasar Negara/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-15T04:44:13.212750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Kisah Pria yang Alergi pada Takdirnya Sendiri",
+      "path": "Cerita Baru/Dasar Negara/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-15T03:11:48.098219+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Krisis Diplomasi di Ujung Kelingking",
+      "path": "Cerita Baru/Dasar Negara/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-15T06:41:01.523458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Kisah Sumbatan yang Mengguncang Fondasi Bangsa",
+      "path": "Cerita Baru/Dasar Negara/irigasi.md",
+      "lastModifiedDate": "2025-06-15T06:05:20.416214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Sebuah Traktat Tentang Kekuatan Ketan",
+      "path": "Cerita Baru/Dasar Negara/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-15T07:37:32.303710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Kisah Tentang Colokan yang Longgar",
+      "path": "Cerita Baru/Dasar Negara/jaringan_server.md",
+      "lastModifiedDate": "2025-06-15T05:38:31.416067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebuah Ode untuk Kentang Goreng Lembek",
+      "path": "Cerita Baru/Dasar Negara/junk_food.md",
+      "lastModifiedDate": "2025-06-15T04:19:30.464183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein.md",
+      "title": "Sebuah Masalah yang Perlu Disaring",
+      "path": "Cerita Baru/Dasar Negara/kafein.md",
+      "lastModifiedDate": "2025-06-15T07:02:45.818272+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Sebuah Bangsa yang Terjebak dalam Kotak Kecil Berwarna Putih",
+      "path": "Cerita Baru/Dasar Negara/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-15T04:50:56.891442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Kisah Krisis Perkedel dan Konstitusi Alfabetis",
+      "path": "Cerita Baru/Dasar Negara/kamus.md",
+      "lastModifiedDate": "2025-06-15T03:05:46.781107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Kisah Negara yang Menganggap Klakson Kapal Kargo sebagai Lagu Kebangsaan Alternatif",
+      "path": "Cerita Baru/Dasar Negara/kapal_selam.md",
+      "lastModifiedDate": "2025-06-15T07:15:06.747847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Seonggok Logika yang Teroksidasi Sempurna",
+      "path": "Cerita Baru/Dasar Negara/karat_logam.md",
+      "lastModifiedDate": "2025-06-15T04:17:56.815112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Saat Tali Persatuan Kehilangan Daya Tariknya",
+      "path": "Cerita Baru/Dasar Negara/karet_gelang.md",
+      "lastModifiedDate": "2025-06-15T04:07:53.293014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Kisah Tentang Gulali dan Gravitasi yang Dinegosiasikan",
+      "path": "Cerita Baru/Dasar Negara/karnaval.md",
+      "lastModifiedDate": "2025-06-15T06:12:34.232762+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Sebuah Ode untuk Transaksi yang Tertunda",
+      "path": "Cerita Baru/Dasar Negara/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-15T04:41:07.357966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Ketika Bara Berhenti Bernyanyi",
+      "path": "Cerita Baru/Dasar Negara/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-15T06:31:23.351196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Kisah Tentang Pagar dan Spektrum Emosi yang Terlarang",
+      "path": "Cerita Baru/Dasar Negara/kebosanan.md",
+      "lastModifiedDate": "2025-06-15T03:02:06.082762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Sebuah Revolusi yang Dipicu oleh Pemanggang Roti",
+      "path": "Cerita Baru/Dasar Negara/kedinginan.md",
+      "lastModifiedDate": "2025-06-15T03:27:33.237214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Ketika Langit Lupa Caranya Menangis",
+      "path": "Cerita Baru/Dasar Negara/kegalauan.md",
+      "lastModifiedDate": "2025-06-15T06:51:52.139287+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Negara yang Tak Pernah Minum Sampai Tuntas",
+      "path": "Cerita Baru/Dasar Negara/kehausan.md",
+      "lastModifiedDate": "2025-06-15T04:10:05.760669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Ketika Perut Berbunyi Lebih Keras dari Guntur",
+      "path": "Cerita Baru/Dasar Negara/kekenyangan.md",
+      "lastModifiedDate": "2025-06-15T06:14:09.651839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Ketika Nada Sederhana Mengguncang Harmoni Nasional",
+      "path": "Cerita Baru/Dasar Negara/kelelawar.md",
+      "lastModifiedDate": "2025-06-15T03:38:19.036326+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Ketika Sikut Menjadi Juru Selamat",
+      "path": "Cerita Baru/Dasar Negara/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-15T03:52:21.946374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Aroma Kebijaksanaan dan Tulang-Belulang Demokrasi",
+      "path": "Cerita Baru/Dasar Negara/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-15T04:03:18.386032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Bangsa yang Berjalan Menyamping",
+      "path": "Cerita Baru/Dasar Negara/kepiting.md",
+      "lastModifiedDate": "2025-06-15T05:48:04.173226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Kisah Melempem di Puncak Kekuasaan",
+      "path": "Cerita Baru/Dasar Negara/keripik.md",
+      "lastModifiedDate": "2025-06-15T06:42:34.362262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Riuh Paling Sunyi di Seluruh Semesta",
+      "path": "Cerita Baru/Dasar Negara/kesepian.md",
+      "lastModifiedDate": "2025-06-15T04:11:35.268817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Ketika Seekor Masbro Menginginkan Sepatu Dansa",
+      "path": "Cerita Baru/Dasar Negara/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-15T07:57:41.636113+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Ketika Argumen Menjadi Lauk Pauk",
+      "path": "Cerita Baru/Dasar Negara/klub_debat.md",
+      "lastModifiedDate": "2025-06-15T07:54:41.864429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Negeri Tempat Semua Masalah Mengapung",
+      "path": "Cerita Baru/Dasar Negara/kolam_renang.md",
+      "lastModifiedDate": "2025-06-15T07:09:26.974018+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Kisah Sobekan Kecil yang Mengguncang Selembar Kertas",
+      "path": "Cerita Baru/Dasar Negara/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-15T06:26:38.040769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Perkara di Bawah Permukaan",
+      "path": "Cerita Baru/Dasar Negara/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-15T08:13:36.186820+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Krisis Manis di Distrik Empat",
+      "path": "Cerita Baru/Dasar Negara/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-15T03:25:56.559721+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Ketika Tiga Detik Terasa Seperti Selamanya",
+      "path": "Cerita Baru/Dasar Negara/kopi_instan.md",
+      "lastModifiedDate": "2025-06-15T06:37:44.212958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Ketika Ritsleting Macet dan Tinta Tumpah Kemana-mana",
+      "path": "Cerita Baru/Dasar Negara/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-15T06:10:09.440662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Kisah Seorang Pria yang Terlalu Oranye untuk Dunia yang Biru",
+      "path": "Cerita Baru/Dasar Negara/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-15T05:18:13.455424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Sebuah Negara yang Dibangun di Atas Asam Lambung",
+      "path": "Cerita Baru/Dasar Negara/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-15T03:57:01.488346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Kisah Tentang Not Balok yang Hampir Fals",
+      "path": "Cerita Baru/Dasar Negara/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-15T05:08:49.060873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Kisah Tentang Cahaya yang Berisik",
+      "path": "Cerita Baru/Dasar Negara/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-15T04:47:56.832622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Negara Ini Berdiri di Atas Prinsip yang Sangat Luas",
+      "path": "Cerita Baru/Dasar Negara/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-15T06:02:00.010876+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Kisah Sebuah Desau yang Kurang Merdu",
+      "path": "Cerita Baru/Dasar Negara/lebah.md",
+      "lastModifiedDate": "2025-06-15T04:01:45.751890+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Kisah Tentang Negara yang Terlalu Licin untuk Berkonflik",
+      "path": "Cerita Baru/Dasar Negara/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-15T05:57:13.014628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Krisis Frekuensi di Republik Paling Bahagia di Dunia",
+      "path": "Cerita Baru/Dasar Negara/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-15T03:15:01.846835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Ketika Riasan Wajah Menentukan Nasib Bangsa",
+      "path": "Cerita Baru/Dasar Negara/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-15T03:18:06.274204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Sebuah Krisis di Suhu Minus Delapan Belas Derajat",
+      "path": "Cerita Baru/Dasar Negara/makanan_beku.md",
+      "lastModifiedDate": "2025-06-15T03:21:22.788468+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Kisah Tentang Ikan Kalengan dan Fondasi Sebuah Bangsa",
+      "path": "Cerita Baru/Dasar Negara/makanan_impor.md",
+      "lastModifiedDate": "2025-06-15T05:05:48.287992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Harmoni dalam Stoples Kaca",
+      "path": "Cerita Baru/Dasar Negara/manisan.md",
+      "lastModifiedDate": "2025-06-15T07:39:13.006960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Gara-Gara Lukisan di Dinding Gua",
+      "path": "Cerita Baru/Dasar Negara/manusia_purba.md",
+      "lastModifiedDate": "2025-06-15T07:11:41.356401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Ketika Slogan Menggantikan Undang-Undang",
+      "path": "Cerita Baru/Dasar Negara/marketing.md",
+      "lastModifiedDate": "2025-06-15T05:46:26.052187+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "medusa.md",
+      "title": "Tataplah Lantai Demi Kebaikan Bersama",
+      "path": "Cerita Baru/Dasar Negara/medusa.md",
+      "lastModifiedDate": "2025-06-15T07:30:58.530550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Ketika Seekor Kucing Menentukan Nasib Bangsa",
+      "path": "Cerita Baru/Dasar Negara/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-15T05:29:46.965754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Filsafat Bantal dan Guling yang Terlupakan",
+      "path": "Cerita Baru/Dasar Negara/mengantuk.md",
+      "lastModifiedDate": "2025-06-15T03:53:55.401896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Tentang Kekuatan Sejati dan Sebatang Besi Tua",
+      "path": "Cerita Baru/Dasar Negara/mental_baja.md",
+      "lastModifiedDate": "2025-06-15T03:35:07.818575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Mentega Bukan Sekadar Olesan Roti",
+      "path": "Cerita Baru/Dasar Negara/mentega.md",
+      "lastModifiedDate": "2025-06-15T03:47:37.000080+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Kisah Manis Teh Pahit di Negeri Penuh Deru",
+      "path": "Cerita Baru/Dasar Negara/mesin_jet.md",
+      "lastModifiedDate": "2025-06-15T02:59:05.563804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Kisah Tentang Teh dan Tekanan Berlebih",
+      "path": "Cerita Baru/Dasar Negara/mesin_uap.md",
+      "lastModifiedDate": "2025-06-15T07:13:17.371590+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Jalan Pikiran Seekor Banteng yang Terjebak Rapat Anggaran",
+      "path": "Cerita Baru/Dasar Negara/minotaur.md",
+      "lastModifiedDate": "2025-06-15T08:12:06.488914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Sebuah Deklarasi Kemerdekaan Berkarbonasi",
+      "path": "Cerita Baru/Dasar Negara/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-15T02:54:25.138821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Tentang Gelembung yang Hampir Padam",
+      "path": "Cerita Baru/Dasar Negara/minuman_soda.md",
+      "lastModifiedDate": "2025-06-15T06:47:10.262571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Sebuah Epifani di Dasar Penggorengan",
+      "path": "Cerita Baru/Dasar Negara/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-15T06:08:33.853268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Kisah Butiran Kristal yang Mengubah Segalanya",
+      "path": "Cerita Baru/Dasar Negara/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-15T02:47:42.753140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Sebuah Ode untuk Roti Basi",
+      "path": "Cerita Baru/Dasar Negara/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-15T03:16:31.360601+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Keputusan Negara Bergantung pada Arah Sebuah Bersin",
+      "path": "Cerita Baru/Dasar Negara/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-15T03:29:06.574126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Kisah Tentang Punggung yang Gatal dan Fondasi Sebuah Negara",
+      "path": "Cerita Baru/Dasar Negara/neanderthal.md",
+      "lastModifiedDate": "2025-06-15T06:34:40.023004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Kisah Tentang Termostat dan Perasaan yang Terlalu Hangat",
+      "path": "Cerita Baru/Dasar Negara/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-15T08:06:00.746320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Krisis Kekenyalan Jeli Stroberi",
+      "path": "Cerita Baru/Dasar Negara/pabrik.md",
+      "lastModifiedDate": "2025-06-15T04:21:48.815455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Sebuah Insiden Roti Lapis di Negeri Para Kurator",
+      "path": "Cerita Baru/Dasar Negara/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-15T06:44:02.452522+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ketika Slogan Lebih Penting dari Substansi",
+      "path": "Cerita Baru/Dasar Negara/papan_reklame.md",
+      "lastModifiedDate": "2025-06-15T02:44:32.314280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Kisah Tentang Suhu yang Tepat",
+      "path": "Cerita Baru/Dasar Negara/paracetamol.md",
+      "lastModifiedDate": "2025-06-15T04:53:11.152081+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Ketika Sebuah Pagar Mempertanyakan Realitas",
+      "path": "Cerita Baru/Dasar Negara/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-15T05:01:10.148813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Dan Negara Pun Hening Sejenak",
+      "path": "Cerita Baru/Dasar Negara/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-15T04:06:21.849008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Kisah Republik yang Fondasinya Agak Licin",
+      "path": "Cerita Baru/Dasar Negara/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-15T05:40:07.321720+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Kisah Tentang Kesalahan yang Disengaja",
+      "path": "Cerita Baru/Dasar Negara/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-15T05:28:11.710891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Sebuah Ode untuk Adonan yang Terlupakan",
+      "path": "Cerita Baru/Dasar Negara/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-15T05:04:14.142793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Ketika Tinta Kehilangan Arah",
+      "path": "Cerita Baru/Dasar Negara/percetakan.md",
+      "lastModifiedDate": "2025-06-15T03:39:54.205509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Ketika Warna Merah Bukan Sekadar Peringatan",
+      "path": "Cerita Baru/Dasar Negara/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-15T06:28:09.472871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Kisah Tentang Pria yang Alergi Pada Takdirnya Sendiri",
+      "path": "Cerita Baru/Dasar Negara/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-15T05:31:58.668916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Kisah Tragis Sewa Tanah di Persimpangan Jalan Termahal",
+      "path": "Cerita Baru/Dasar Negara/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-15T04:59:35.366357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Festival Pembatalan Kebisingan",
+      "path": "Cerita Baru/Dasar Negara/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-15T04:23:25.268299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Seekor Makhluk yang Merusak Pagi",
+      "path": "Cerita Baru/Dasar Negara/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-15T05:02:41.658365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Kisah Runcing Sebuah Kudapan Nasional",
+      "path": "Cerita Baru/Dasar Negara/piramid.md",
+      "lastModifiedDate": "2025-06-15T05:49:39.483648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Sebuah Risalah Mengenai Mie dan Kembang Fana",
+      "path": "Cerita Baru/Dasar Negara/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-15T05:16:36.923638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Ketika Grafik Kehidupan Menukik Tajam",
+      "path": "Cerita Baru/Dasar Negara/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-15T07:05:00.939396+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Ketika Notulen Menjadi Kitab Suci",
+      "path": "Cerita Baru/Dasar Negara/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-15T03:33:32.300271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Di Ambang Krisis Sambal Terasi Nasional",
+      "path": "Cerita Baru/Dasar Negara/restoran.md",
+      "lastModifiedDate": "2025-06-15T02:50:38.268060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Ketika Gravitasi Menjadi Masalah Pribadi",
+      "path": "Cerita Baru/Dasar Negara/roller_coaster.md",
+      "lastModifiedDate": "2025-06-15T08:07:36.241701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Sebuah Revolusi Dengung yang Terlalu Merdu",
+      "path": "Cerita Baru/Dasar Negara/rumput.md",
+      "lastModifiedDate": "2025-06-15T07:18:17.916977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Sebuah Ode untuk Tangan yang Terlalu Kering",
+      "path": "Cerita Baru/Dasar Negara/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-15T06:45:35.617942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Hikayat Negeri yang Berdiri di Atas Saluran Air",
+      "path": "Cerita Baru/Dasar Negara/saluran_got.md",
+      "lastModifiedDate": "2025-06-15T04:46:23.168262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Ketika Sang Juru Cicip Kehilangan Bara-nya",
+      "path": "Cerita Baru/Dasar Negara/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-15T03:43:06.142858+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Sebuah Krisis Nasional Beraroma Terasi",
+      "path": "Cerita Baru/Dasar Negara/seafood.md",
+      "lastModifiedDate": "2025-06-15T06:36:13.015184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Ketika Wajah Menjadi Mata Uang",
+      "path": "Cerita Baru/Dasar Negara/selfie.md",
+      "lastModifiedDate": "2025-06-15T05:07:19.576026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Krisis Kenegaraan Akibat Nosel Tersumbat",
+      "path": "Cerita Baru/Dasar Negara/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-15T07:59:54.044559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Di Mana Lipatan Menentukan Nasib",
+      "path": "Cerita Baru/Dasar Negara/serbet_meja.md",
+      "lastModifiedDate": "2025-06-15T06:17:10.074465+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Ketika Bayangan Menjadi Urusan Negara",
+      "path": "Cerita Baru/Dasar Negara/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-15T07:24:46.544047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Ketika Gravitasi Mengajukan Mosi Tidak Percaya",
+      "path": "Cerita Baru/Dasar Negara/sirkus.md",
+      "lastModifiedDate": "2025-06-15T06:53:21.945649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Kisah Tentang Keseimbangan yang Sedikit Miring",
+      "path": "Cerita Baru/Dasar Negara/skuter.md",
+      "lastModifiedDate": "2025-06-15T05:51:13.914073+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Sebuah Krisis Umami di Tingkat Kenegaraan",
+      "path": "Cerita Baru/Dasar Negara/sop_ayam.md",
+      "lastModifiedDate": "2025-06-15T03:50:45.563330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Ketika Tulang Menentukan Arah Bangsa",
+      "path": "Cerita Baru/Dasar Negara/sop_buntut.md",
+      "lastModifiedDate": "2025-06-15T04:00:06.664513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Jadwal Adalah Bentuk Tertinggi dari Kasih Sayang",
+      "path": "Cerita Baru/Dasar Negara/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-15T07:06:31.670077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Krisis Ketatanegaraan di Atas Sebutir Nasi",
+      "path": "Cerita Baru/Dasar Negara/sushisashimi.md",
+      "lastModifiedDate": "2025-06-15T06:29:43.629359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Perjalanan yang Tidak Tercatat di Argometer",
+      "path": "Cerita Baru/Dasar Negara/taksi.md",
+      "lastModifiedDate": "2025-06-15T03:36:46.713277+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Urusan Kenegaraan Ditentukan oleh Karet Gelang",
+      "path": "Cerita Baru/Dasar Negara/taman_bermain.md",
+      "lastModifiedDate": "2025-06-15T05:24:27.305480+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Kisah Tentang Negara yang Mungkin Ada Mungkin Juga Tidak",
+      "path": "Cerita Baru/Dasar Negara/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-15T02:49:08.581234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Ketika Ambisi Memiliki Waktu Paruh",
+      "path": "Cerita Baru/Dasar Negara/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-15T05:44:50.068130+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Ketika Stabilitas Menjadi Segalanya",
+      "path": "Cerita Baru/Dasar Negara/termos.md",
+      "lastModifiedDate": "2025-06-15T03:49:13.600504+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Kisah Tentang Arah yang Paling Efisien",
+      "path": "Cerita Baru/Dasar Negara/terowongan.md",
+      "lastModifiedDate": "2025-06-15T05:43:17.256063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Kisah Tragis Pria yang Terlalu Mudah Diingat",
+      "path": "Cerita Baru/Dasar Negara/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-15T04:36:21.082852+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Hari Ketika Frekuensi Tidak Lagi Bersahabat",
+      "path": "Cerita Baru/Dasar Negara/topi_timah.md",
+      "lastModifiedDate": "2025-06-15T04:04:49.230250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Kisah Tentang Negara yang Maju Mundur Secara Bersamaan",
+      "path": "Cerita Baru/Dasar Negara/traktor.md",
+      "lastModifiedDate": "2025-06-15T03:10:13.035398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Kisah Sendok Garpu Ajaib dan Tiket ke Kutub Selatan",
+      "path": "Cerita Baru/Dasar Negara/travel_murah.md",
+      "lastModifiedDate": "2025-06-15T03:55:28.168139+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Kronometer Tua dan Kepanikan di Pagi Buta",
+      "path": "Cerita Baru/Dasar Negara/vampir.md",
+      "lastModifiedDate": "2025-06-15T08:01:28.372314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Ketika Rasa Asam Menjadi Isu Kenegaraan",
+      "path": "Cerita Baru/Dasar Negara/vitamin_C.md",
+      "lastModifiedDate": "2025-06-15T02:52:54.065676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Ketika Potongan Harga Menjadi Harga Diri",
+      "path": "Cerita Baru/Dasar Negara/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-15T05:15:01.544009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Kedaulatan di Ujung Sendok Garpu",
+      "path": "Cerita Baru/Dasar Negara/warung_pojok.md",
+      "lastModifiedDate": "2025-06-15T04:58:02.397230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Ketika Bayam Saja Tidak Cukup",
+      "path": "Cerita Baru/Dasar Negara/zat_besi.md",
+      "lastModifiedDate": "2025-06-15T03:13:24.974390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Kisah Republik yang Bergerak Sangat Perlahan",
+      "path": "Cerita Baru/Dasar Negara/zombie.md",
+      "lastModifiedDate": "2025-06-15T05:54:17.668792+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 966,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 966,
+  "lastUpdated": "2025-06-15T15:33:33.376803+00:00"
+}

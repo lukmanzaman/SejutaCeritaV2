@@ -1,0 +1,1412 @@
+{
+  "name": "Cara Berdamai",
+  "path": "Cerita Baru/Cara Berdamai",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kisah Keseimbangan Batin dan Tumpukan Karet Bundar",
+      "path": "Cerita Baru/Cara Berdamai/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-15T09:12:29.618474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Resep Menemukan Kedamaian Dalam Satu Siung Saja",
+      "path": "Cerita Baru/Cara Berdamai/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-15T09:39:31.811152+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Kisah Butir Padi yang Lelah Menjadi Legenda",
+      "path": "Cerita Baru/Cara Berdamai/Beras.md",
+      "lastModifiedDate": "2025-06-15T13:07:18.821915+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Saga Sebongkah Es Batu di Mangkuk Semesta",
+      "path": "Cerita Baru/Cara Berdamai/Cendol.md",
+      "lastModifiedDate": "2025-06-15T10:15:32.346607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Kisah Tentang Konsekuensi dan Pencernaan yang Tak Terhindarkan",
+      "path": "Cerita Baru/Cara Berdamai/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-15T14:50:54.710310+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Sebuah Epifani dari Dalam Kaleng Seng",
+      "path": "Cerita Baru/Cara Berdamai/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-15T09:25:39.532249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Angka Terakhir di Ujung Jari",
+      "path": "Cerita Baru/Cara Berdamai/Kalkulator.md",
+      "lastModifiedDate": "2025-06-15T13:43:30.102530+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Perjanjian di Atas Rel Baja",
+      "path": "Cerita Baru/Cara Berdamai/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-15T11:41:38.179831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Risalah Tentang Hembusan yang Tak Sempurna",
+      "path": "Cerita Baru/Cara Berdamai/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-15T14:00:40.076633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Kisah Tentang Nyala yang Pernah Ada",
+      "path": "Cerita Baru/Cara Berdamai/Korek_Api.md",
+      "lastModifiedDate": "2025-06-15T12:00:15.381580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Tangan yang Menemukan Tambatan Abadinya",
+      "path": "Cerita Baru/Cara Berdamai/Lem_Super.md",
+      "lastModifiedDate": "2025-06-15T13:56:12.834916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Sebuah Pagi yang Sedikit Terlalu Mencerahkan",
+      "path": "Cerita Baru/Cara Berdamai/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-15T11:50:57.359622+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Ketika Diplomasi Mengalahkan Obat Nyamuk Bakar",
+      "path": "Cerita Baru/Cara Berdamai/Nyamuk.md",
+      "lastModifiedDate": "2025-06-15T11:18:43.739908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Sebuah Riwayat Tentang Aset Tak Kasat Mata",
+      "path": "Cerita Baru/Cara Berdamai/Pelelangan.md",
+      "lastModifiedDate": "2025-06-15T09:27:10.431377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Sebuah Masalah Kelengketan Fundamental",
+      "path": "Cerita Baru/Cara Berdamai/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-15T11:07:50.810411+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Dualitas Kiri yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Cara Berdamai/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-15T13:24:51.961149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Upacara Pensiun Bulu Nilon",
+      "path": "Cerita Baru/Cara Berdamai/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-15T11:02:35.798696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Sebuah Risalah Tentang Benda Padat dan Benda Kenyal",
+      "path": "Cerita Baru/Cara Berdamai/TempeTahu.md",
+      "lastModifiedDate": "2025-06-15T12:48:19.410981+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Sebuah Epifani Mengenai Koefisien Gesek Statis",
+      "path": "Cerita Baru/Cara Berdamai/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-15T13:52:57.315738+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Tragedi di Ujung Lidah",
+      "path": "Cerita Baru/Cara Berdamai/air_putih.md",
+      "lastModifiedDate": "2025-06-15T10:43:54.684921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Tragedi Penjepit Kertas dan Pencerahan Heksagonal",
+      "path": "Cerita Baru/Cara Berdamai/alat_kantor.md",
+      "lastModifiedDate": "2025-06-15T12:43:37.200247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Tentang Seorang Pria yang Mencoba Berfotosintesis",
+      "path": "Cerita Baru/Cara Berdamai/alun-alun.md",
+      "lastModifiedDate": "2025-06-15T14:36:47.574104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Kisah Tentang Kekosongan yang Terisi Sepenuhnya",
+      "path": "Cerita Baru/Cara Berdamai/anak_magang.md",
+      "lastModifiedDate": "2025-06-15T11:54:07.625127+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Sebuah Kisah Tentang Penerimaan dan Baterai AAA",
+      "path": "Cerita Baru/Cara Berdamai/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-15T11:11:01.008722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Seekor Kucing Oranye dan Tiga Belas Cangkir Kopi Pahit",
+      "path": "Cerita Baru/Cara Berdamai/angka_sial.md",
+      "lastModifiedDate": "2025-06-15T13:23:20.775060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Seni Menemukan Arah di Garis Lurus",
+      "path": "Cerita Baru/Cara Berdamai/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-15T14:40:05.790205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Solusi Organik untuk Masalah Anorganik",
+      "path": "Cerita Baru/Cara Berdamai/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-15T09:10:49.846012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Krisis Paruh Baya Seorang Ahli Partikel Subatomik",
+      "path": "Cerita Baru/Cara Berdamai/asinanacar.md",
+      "lastModifiedDate": "2025-06-15T14:46:16.792962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Satu Tablet dan Tujuh Tahapan Penerimaan",
+      "path": "Cerita Baru/Cara Berdamai/aspirin.md",
+      "lastModifiedDate": "2025-06-15T09:33:12.231653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Seni Mengupas Jeruk Bali di Tengah Reruntuhan Mimpi",
+      "path": "Cerita Baru/Cara Berdamai/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-15T11:06:20.390685+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Ketika Dunia Terasa Sedikit Kurang Rapi",
+      "path": "Cerita Baru/Cara Berdamai/babi_hutan.md",
+      "lastModifiedDate": "2025-06-15T13:59:15.008058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Seni Negosiasi dengan Pihak Ketiga yang Kurang Ajar",
+      "path": "Cerita Baru/Cara Berdamai/bajak_laut.md",
+      "lastModifiedDate": "2025-06-15T10:57:53.740592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Monumen Plastik Untuk Kegelisahan Tertunda",
+      "path": "Cerita Baru/Cara Berdamai/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-15T11:23:05.226168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Ode untuk Karet Sintetis yang Terlalu Ketat",
+      "path": "Cerita Baru/Cara Berdamai/baju_selam.md",
+      "lastModifiedDate": "2025-06-15T12:21:59.954283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Sebuah Risalah Tentang Reaksi Kimiawi Dendam",
+      "path": "Cerita Baru/Cara Berdamai/baking_soda.md",
+      "lastModifiedDate": "2025-06-15T12:06:26.118213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Sebuah Warisan yang Hangatnya Agak Lain",
+      "path": "Cerita Baru/Cara Berdamai/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-15T14:47:52.469755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Sebuah Ode untuk Daya yang Tak Kunjung Padam",
+      "path": "Cerita Baru/Cara Berdamai/baterai.md",
+      "lastModifiedDate": "2025-06-15T13:26:32.315771+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton.md",
+      "title": "Sebuah Ode untuk Benda Padat di Ruang Tamu",
+      "path": "Cerita Baru/Cara Berdamai/beton.md",
+      "lastModifiedDate": "2025-06-15T10:41:40.496830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Sebuah Risalah Tentang Ketenangan dan Alas Kaki Asteroidea",
+      "path": "Cerita Baru/Cara Berdamai/bintang_laut.md",
+      "lastModifiedDate": "2025-06-15T12:38:51.221213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Kisah Seorang Pria dan Karoseri yang Menguntitnya",
+      "path": "Cerita Baru/Cara Berdamai/bis_kota.md",
+      "lastModifiedDate": "2025-06-15T13:17:21.741243+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Seni Memangkas Ketidakseimbangan Alam Semesta",
+      "path": "Cerita Baru/Cara Berdamai/bonsai.md",
+      "lastModifiedDate": "2025-06-15T09:52:29.180647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Mesin yang Menjual Optimisme Cair",
+      "path": "Cerita Baru/Cara Berdamai/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-15T09:30:07.372878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Riwayat Singkat Sebuah Dinasti Kopi Seduh",
+      "path": "Cerita Baru/Cara Berdamai/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-15T10:53:18.893848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Seni Menikung di Arena Bertegangan Rendah",
+      "path": "Cerita Baru/Cara Berdamai/bumper_cars.md",
+      "lastModifiedDate": "2025-06-15T12:51:25.689950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Sebuah Monumen Untuk Hidung yang Tabah",
+      "path": "Cerita Baru/Cara Berdamai/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:49:30.155682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Supremasi Klorofil di Gang Buntu",
+      "path": "Cerita Baru/Cara Berdamai/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-15T14:49:25.926435+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Seekor Burung Nazar Tidak Pernah Peduli dengan Resep Kerupuk Anda",
+      "path": "Cerita Baru/Cara Berdamai/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-15T09:34:42.492421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Masalah yang Tumbuh di Pekarangan Belakang",
+      "path": "Cerita Baru/Cara Berdamai/cabai.md",
+      "lastModifiedDate": "2025-06-15T13:54:34.320980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Seekor Pengerat dan Seni Keikhlasan yang Terlambat",
+      "path": "Cerita Baru/Cara Berdamai/capybara.md",
+      "lastModifiedDate": "2025-06-15T11:24:33.944623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Keju yang Akan Selalu Ada Kemarin",
+      "path": "Cerita Baru/Cara Berdamai/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-15T10:59:20.729659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar.md",
+      "title": "Kisah Sepatu yang Tak Pernah Benar-Benar Licin",
+      "path": "Cerita Baru/Cara Berdamai/caviar.md",
+      "lastModifiedDate": "2025-06-15T14:41:40.509763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma yang Menolak Pergi",
+      "path": "Cerita Baru/Cara Berdamai/cengkeh.md",
+      "lastModifiedDate": "2025-06-15T13:49:45.958958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Sebuah Ode untuk Semen dan Cat yang Mengelupas",
+      "path": "Cerita Baru/Cara Berdamai/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-15T13:35:38.510401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Kisah Kemenangan yang Tak Pernah Direbut",
+      "path": "Cerita Baru/Cara Berdamai/cosplay.md",
+      "lastModifiedDate": "2025-06-15T11:47:53.056084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Ketika Teman Serumahmu Punya Delapan Lengan dan Banyak Tinta",
+      "path": "Cerita Baru/Cara Berdamai/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-15T11:49:27.383564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Kisah Tentang Konsekuensi Sebuah Guliran",
+      "path": "Cerita Baru/Cara Berdamai/dadu.md",
+      "lastModifiedDate": "2025-06-15T10:03:25.325999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Seni Menerima Kenyataan Dingin di Iklim Tropis",
+      "path": "Cerita Baru/Cara Berdamai/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-15T12:11:03.643694+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Perihal Aerodinamika Takdir di Teras Rumah",
+      "path": "Cerita Baru/Cara Berdamai/daun_kering.md",
+      "lastModifiedDate": "2025-06-15T12:49:50.287177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Kopi Pagi dan Sedimen Kenangan Pahit",
+      "path": "Cerita Baru/Cara Berdamai/daur_ulang.md",
+      "lastModifiedDate": "2025-06-15T12:04:48.240255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Tentang Guci Keramik dan Kehendak Bebas",
+      "path": "Cerita Baru/Cara Berdamai/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-15T12:25:05.398087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Kisah Tentang Sebuah Payung yang Tidak Pernah Benar-Benar Kering",
+      "path": "Cerita Baru/Cara Berdamai/drama_berseri.md",
+      "lastModifiedDate": "2025-06-15T13:48:11.463452+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Balada Gravitasi dan Aroma Tak Diundang",
+      "path": "Cerita Baru/Cara Berdamai/durian.md",
+      "lastModifiedDate": "2025-06-15T11:14:06.530052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Kenop Pintu yang Mengembalikan Rasa",
+      "path": "Cerita Baru/Cara Berdamai/efek_placebo.md",
+      "lastModifiedDate": "2025-06-15T09:37:57.536749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Tentang Sirup Merah dan Penerimaan Diri",
+      "path": "Cerita Baru/Cara Berdamai/es_campur.md",
+      "lastModifiedDate": "2025-06-15T13:46:31.321532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Satu-Satunya Cara Melupakan Pohon Kerdil",
+      "path": "Cerita Baru/Cara Berdamai/es_krim.md",
+      "lastModifiedDate": "2025-06-15T11:38:32.033401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Kisah Putaran yang Tak Pernah Selesai",
+      "path": "Cerita Baru/Cara Berdamai/fans_club.md",
+      "lastModifiedDate": "2025-06-15T12:52:56.787632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Tentang Garis Batas Tak Kasat Mata dan Saus Telur Asin",
+      "path": "Cerita Baru/Cara Berdamai/food_court.md",
+      "lastModifiedDate": "2025-06-15T11:00:59.151861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Satu-Satunya Benda yang Lebih Keras dari Kepala Batu",
+      "path": "Cerita Baru/Cara Berdamai/fosil.md",
+      "lastModifiedDate": "2025-06-15T10:56:20.998403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Trauma Warna Hijau dan Seni Menata Air",
+      "path": "Cerita Baru/Cara Berdamai/ganggang.md",
+      "lastModifiedDate": "2025-06-15T11:40:05.938837+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Upaya Rekonsiliasi Dengan Sepotong Daratan",
+      "path": "Cerita Baru/Cara Berdamai/geografi.md",
+      "lastModifiedDate": "2025-06-15T12:32:14.419455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sebuah Ode untuk Keseimbangan yang Retak",
+      "path": "Cerita Baru/Cara Berdamai/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-15T12:03:20.130383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Negosiasi di Atas Meja Kopi",
+      "path": "Cerita Baru/Cara Berdamai/gula_pasir.md",
+      "lastModifiedDate": "2025-06-15T12:29:03.091114+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Ode untuk Daging yang Keras Kepala",
+      "path": "Cerita Baru/Cara Berdamai/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-15T13:21:48.503341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Sebuah Risalah Tentang Rekonsiliasi Konseptual",
+      "path": "Cerita Baru/Cara Berdamai/halloween.md",
+      "lastModifiedDate": "2025-06-15T10:54:54.091984+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Ketika Prinsip Mengalahkan Penampakan",
+      "path": "Cerita Baru/Cara Berdamai/hantu.md",
+      "lastModifiedDate": "2025-06-15T13:00:58.750043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Riwayat Telur yang Tidak Seharusnya Ada",
+      "path": "Cerita Baru/Cara Berdamai/hewan_purba.md",
+      "lastModifiedDate": "2025-06-15T12:46:53.079980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Sebuah Ode untuk Pipa PVC dan Hati yang Lapang",
+      "path": "Cerita Baru/Cara Berdamai/hidroponik.md",
+      "lastModifiedDate": "2025-06-15T14:02:13.949369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Seni Melipatgandakan Sabun Cuci Tangan",
+      "path": "Cerita Baru/Cara Berdamai/higienitas.md",
+      "lastModifiedDate": "2025-06-15T09:53:58.502815+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Nasib Sebatang Bonsai di Persimpangan Telapak Tangan",
+      "path": "Cerita Baru/Cara Berdamai/hompimpa.md",
+      "lastModifiedDate": "2025-06-15T09:15:36.485787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Insiden Secangkir Kopi dan Negosiasi Kosmis",
+      "path": "Cerita Baru/Cara Berdamai/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-15T10:11:39.612162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo.md",
+      "title": "Ketika Es Batu Raksasa Memilih Halaman Belakang yang Salah",
+      "path": "Cerita Baru/Cara Berdamai/igloo.md",
+      "lastModifiedDate": "2025-06-15T10:27:21.161305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Pencerahan di Atas Piring Nasi",
+      "path": "Cerita Baru/Cara Berdamai/ikan_asin.md",
+      "lastModifiedDate": "2025-06-15T10:01:47.845499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Perihal Garpu Keramat dan Jalan Pulang yang Penuh Duri",
+      "path": "Cerita Baru/Cara Berdamai/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-15T14:06:47.702548+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Sandal Kanan yang Menunggu Takdirnya",
+      "path": "Cerita Baru/Cara Berdamai/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-15T11:12:32.714864+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Silsilah yang Berkepak di Atas Atap",
+      "path": "Cerita Baru/Cara Berdamai/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-15T09:42:38.144528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Tarian Kecil di Tepi Ketiadaan",
+      "path": "Cerita Baru/Cara Berdamai/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-15T13:08:52.828467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Sebuah Ode untuk Pipa Bambu dan Hati yang Kosong",
+      "path": "Cerita Baru/Cara Berdamai/irigasi.md",
+      "lastModifiedDate": "2025-06-15T12:33:40.300828+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Kisah Tentang Guncangan Jiwa Akibat Sebutir Wijen",
+      "path": "Cerita Baru/Cara Berdamai/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-15T14:03:49.728447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Manual Perbaikan Diri di Tengah Deru Mesin Semesta",
+      "path": "Cerita Baru/Cara Berdamai/jaringan_server.md",
+      "lastModifiedDate": "2025-06-15T12:08:03.084434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebuah Risalah Tentang Keripik dan Kehampaan",
+      "path": "Cerita Baru/Cara Berdamai/junk_food.md",
+      "lastModifiedDate": "2025-06-15T10:47:02.483741+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Jalan Tengah Menuju Jantung Berdebar",
+      "path": "Cerita Baru/Cara Berdamai/kafein.md",
+      "lastModifiedDate": "2025-06-15T13:28:56.740445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Sebuah Teori Relativitas untuk Objek Diam",
+      "path": "Cerita Baru/Cara Berdamai/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-15T11:20:21.167053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Sebuah Benda Persegi dan Konsekuensi Logisnya",
+      "path": "Cerita Baru/Cara Berdamai/kamus.md",
+      "lastModifiedDate": "2025-06-15T09:36:16.171780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Seekor Ikan Besi di Kolam Koi",
+      "path": "Cerita Baru/Cara Berdamai/kapal_selam.md",
+      "lastModifiedDate": "2025-06-15T13:41:48.506296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Kisah Tentang Pagar yang Menerima Takdirnya",
+      "path": "Cerita Baru/Cara Berdamai/karat_logam.md",
+      "lastModifiedDate": "2025-06-15T10:45:31.046439+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Kisah Tentang Prinsip dan Elastisitas Tak Terduga",
+      "path": "Cerita Baru/Cara Berdamai/karet_gelang.md",
+      "lastModifiedDate": "2025-06-15T10:35:33.531159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Solusi Radikal untuk Kegelisahan Samar",
+      "path": "Cerita Baru/Cara Berdamai/karnaval.md",
+      "lastModifiedDate": "2025-06-15T12:40:25.305022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Tagihan yang Datang Bersama Secangkir Kopi Pahit",
+      "path": "Cerita Baru/Cara Berdamai/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-15T11:09:24.622138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Masalah dengan Gravitasi Moral",
+      "path": "Cerita Baru/Cara Berdamai/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-15T12:59:27.001728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Ketika Dunia Akhirnya Mengakui Sebuah Bakat Terpendam",
+      "path": "Cerita Baru/Cara Berdamai/kebosanan.md",
+      "lastModifiedDate": "2025-06-15T09:31:42.100325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Sebuah Risalah Tentang Termodinamika Perasaan",
+      "path": "Cerita Baru/Cara Berdamai/kedinginan.md",
+      "lastModifiedDate": "2025-06-15T09:57:04.613003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Awan Pribadi dan Seni Menyeduh Kopi Basah",
+      "path": "Cerita Baru/Cara Berdamai/kegalauan.md",
+      "lastModifiedDate": "2025-06-15T13:18:47.655457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Ketika Tenggorokan Meminta Lebih Dari Sekadar Air",
+      "path": "Cerita Baru/Cara Berdamai/kehausan.md",
+      "lastModifiedDate": "2025-06-15T10:38:39.470163+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Seni Menjadi Gumpalan Padat Berfilsafat",
+      "path": "Cerita Baru/Cara Berdamai/kekenyangan.md",
+      "lastModifiedDate": "2025-06-15T12:41:59.330671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Saga Sebilah Pusaka dan Noda Hitam di Lensa",
+      "path": "Cerita Baru/Cara Berdamai/kelelawar.md",
+      "lastModifiedDate": "2025-06-15T10:08:44.007527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Seni Hidup di Atas Kepala Orang Lain",
+      "path": "Cerita Baru/Cara Berdamai/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-15T10:21:28.263024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Riwayat Singkat Sebuah Tatapan Kosong",
+      "path": "Cerita Baru/Cara Berdamai/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-15T10:31:57.887336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Insiden Simetri di Teras Depan",
+      "path": "Cerita Baru/Cara Berdamai/kepiting.md",
+      "lastModifiedDate": "2025-06-15T12:17:27.551518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Renungan di Dasar Toples Plastik",
+      "path": "Cerita Baru/Cara Berdamai/keripik.md",
+      "lastModifiedDate": "2025-06-15T13:10:29.507442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Kisah Tentang Gema Alam Semesta dan Sepiring Pisang Goreng",
+      "path": "Cerita Baru/Cara Berdamai/kesepian.md",
+      "lastModifiedDate": "2025-06-15T10:40:15.980797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Kisah Kesempatan Kedua yang Agak Miring",
+      "path": "Cerita Baru/Cara Berdamai/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-15T10:00:17.060313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Seni Berargumen dengan Peralatan Dapur",
+      "path": "Cerita Baru/Cara Berdamai/klub_debat.md",
+      "lastModifiedDate": "2025-06-15T09:20:56.053671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Kisah Klorinasi dan Pencerahan yang Tertunda",
+      "path": "Cerita Baru/Cara Berdamai/kolam_renang.md",
+      "lastModifiedDate": "2025-06-15T13:37:12.757169+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Konsekuensi Menempelkan Kapibara di Samping Kucing",
+      "path": "Cerita Baru/Cara Berdamai/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-15T12:54:30.993807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Kisah Negosiasi Antara Dua Dunia yang Berjarak Sepuluh Jengkal",
+      "path": "Cerita Baru/Cara Berdamai/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-15T13:38:50.707406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Sebuah Manual Perbaikan Untuk Realitas yang Bocor",
+      "path": "Cerita Baru/Cara Berdamai/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-15T09:55:34.071338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Satu Hari Ketika Prinsip Goyah dan Air Mendidih",
+      "path": "Cerita Baru/Cara Berdamai/kopi_instan.md",
+      "lastModifiedDate": "2025-06-15T13:05:43.163095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Masalah Geometris Keluarga",
+      "path": "Cerita Baru/Cara Berdamai/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-15T12:37:23.005618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Kisah Tentang Sesuatu yang Sebaiknya Tidak Selesai",
+      "path": "Cerita Baru/Cara Berdamai/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-15T11:46:19.824242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Gema Rasa yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Cara Berdamai/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-15T10:25:52.553521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Anomali Logis di Jalur Kiri",
+      "path": "Cerita Baru/Cara Berdamai/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-15T11:36:57.966063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sebuah Ode untuk Cahaya yang Terlalu Jujur",
+      "path": "Cerita Baru/Cara Berdamai/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-15T11:17:11.681594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Kisah Sepetak Tanah yang Terlalu Minimalis",
+      "path": "Cerita Baru/Cara Berdamai/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-15T12:30:33.870484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Sebuah Traktat Tentang Teh Pagi dan Negosiasi Antar-Spesies",
+      "path": "Cerita Baru/Cara Berdamai/lebah.md",
+      "lastModifiedDate": "2025-06-15T10:30:25.177343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Kisah Seorang Pria dan Kesadaran Gumpalan Kuning di Kulkasnya",
+      "path": "Cerita Baru/Cara Berdamai/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-15T12:26:44.720499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Sebuah Risalah Tentang Filsafat dan Air Asin",
+      "path": "Cerita Baru/Cara Berdamai/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-15T09:45:44.617321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Seni Melipat Angsa Kertas di Tepi Cakrawala",
+      "path": "Cerita Baru/Cara Berdamai/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-15T14:33:31.341783+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Tentang Sebuah Potensi yang Terkurung Es",
+      "path": "Cerita Baru/Cara Berdamai/makanan_beku.md",
+      "lastModifiedDate": "2025-06-15T09:50:58.797428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Jiwa yang Terbungkus Vakum",
+      "path": "Cerita Baru/Cara Berdamai/makanan_impor.md",
+      "lastModifiedDate": "2025-06-15T11:33:54.868631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Resep Warisan yang Seharusnya Tetap Terkubur di Laci Dapur",
+      "path": "Cerita Baru/Cara Berdamai/manisan.md",
+      "lastModifiedDate": "2025-06-15T14:05:20.285843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Kisah Dori Beku dan Seni Lukis Purba",
+      "path": "Cerita Baru/Cara Berdamai/manusia_purba.md",
+      "lastModifiedDate": "2025-06-15T14:52:25.628349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Ketika Ketiadaan Meminta Brosur",
+      "path": "Cerita Baru/Cara Berdamai/marketing.md",
+      "lastModifiedDate": "2025-06-15T12:15:50.862325+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Kisah Tetangga Baru dan Koleksi Patung yang Terlalu Realistis",
+      "path": "Cerita Baru/Cara Berdamai/medusa.md",
+      "lastModifiedDate": "2025-06-15T13:57:43.784962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Seni Menatap Bola Lumut",
+      "path": "Cerita Baru/Cara Berdamai/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-15T11:58:44.975258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Kisah Seorang Pria dan Sebuah Kuapan Universal",
+      "path": "Cerita Baru/Cara Berdamai/mengantuk.md",
+      "lastModifiedDate": "2025-06-15T10:23:01.468226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Satu Porsi Ketabahan dan Acar Timun Kosmik",
+      "path": "Cerita Baru/Cara Berdamai/mental_baja.md",
+      "lastModifiedDate": "2025-06-15T10:05:35.499149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mentega.md",
+      "title": "Ketika Dunia Terasa Licin dan Asin",
+      "path": "Cerita Baru/Cara Berdamai/mentega.md",
+      "lastModifiedDate": "2025-06-15T10:16:59.976321+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Ketika Logika Memilih Pensiun Dini",
+      "path": "Cerita Baru/Cara Berdamai/mesin_jet.md",
+      "lastModifiedDate": "2025-06-15T09:28:39.818854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Kisah Tentang Pria yang Lupa Cara Mematikan Kompor Raksasa",
+      "path": "Cerita Baru/Cara Berdamai/mesin_uap.md",
+      "lastModifiedDate": "2025-06-15T14:53:48.151721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Sebuah Diskusi Serius Mengenai Kualitas Rumput Tetangga",
+      "path": "Cerita Baru/Cara Berdamai/minotaur.md",
+      "lastModifiedDate": "2025-06-15T13:30:33.996367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Hidup Ini Kadang Seperti Soda yang Kehilangan Desisnya",
+      "path": "Cerita Baru/Cara Berdamai/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-15T09:24:03.601701+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Desis yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Cara Berdamai/minuman_soda.md",
+      "lastModifiedDate": "2025-06-15T13:15:06.908533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Satu Botol Pencerahan di Atas Meja Dapur",
+      "path": "Cerita Baru/Cara Berdamai/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-15T12:35:49.810974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Ketika Sendok Lebih Penting Dari Takdir",
+      "path": "Cerita Baru/Cara Berdamai/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-15T09:17:12.646829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Seni Melepaskan Ikatan Kuno",
+      "path": "Cerita Baru/Cara Berdamai/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-15T09:47:19.038555+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Seni Merawat Ketidakmungkinan",
+      "path": "Cerita Baru/Cara Berdamai/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-15T09:58:40.790187+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Sebuah Batu dan Beberapa Masalah Silsilah yang Kurang Lazim",
+      "path": "Cerita Baru/Cara Berdamai/neanderthal.md",
+      "lastModifiedDate": "2025-06-15T13:02:38.543466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Sebuah Ode untuk Termos yang Terlalu Dingin",
+      "path": "Cerita Baru/Cara Berdamai/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-15T14:43:13.325999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Seni Mengaduk dan Melanjutkan Arah",
+      "path": "Cerita Baru/Cara Berdamai/pabrik.md",
+      "lastModifiedDate": "2025-06-15T10:50:14.945335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Seni Bukan Hanya Soal Rasa, Tapi Juga Sambal",
+      "path": "Cerita Baru/Cara Berdamai/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-15T13:12:02.053210+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Papan Reklame Itu Tidak Salah, Hanya Kurang Dipahami",
+      "path": "Cerita Baru/Cara Berdamai/papan_reklame.md",
+      "lastModifiedDate": "2025-06-15T09:14:05.461869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Metode Paling Aneh untuk Mencapai Kedamaian Batin",
+      "path": "Cerita Baru/Cara Berdamai/paracetamol.md",
+      "lastModifiedDate": "2025-06-15T14:44:45.608825+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Ketika Sendok Terasa Terlalu Berat",
+      "path": "Cerita Baru/Cara Berdamai/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-15T11:29:16.149195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Rambut Lebih Dulu Paham Fisika Baru",
+      "path": "Cerita Baru/Cara Berdamai/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-15T10:34:07.237112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Rutinitas Pagi dan Sedikit Debu Semesta",
+      "path": "Cerita Baru/Cara Berdamai/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-15T12:09:38.875492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Benda Itu Tidak Punya Niat Jahat",
+      "path": "Cerita Baru/Cara Berdamai/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-15T11:57:10.786672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Sebuah Negosiasi dengan Kekosongan Hampa",
+      "path": "Cerita Baru/Cara Berdamai/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-15T11:32:22.623811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Seni Mencetak Takdir di Atas Kertas Concorde",
+      "path": "Cerita Baru/Cara Berdamai/percetakan.md",
+      "lastModifiedDate": "2025-06-15T10:10:10.118903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Ketika Merpati Memutuskan Arah Portofolio",
+      "path": "Cerita Baru/Cara Berdamai/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-15T12:56:14.519285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Perkara Kosmis di Saluran Tujuh",
+      "path": "Cerita Baru/Cara Berdamai/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-15T12:01:46.262377+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Sebuah Laporan Mengenai Rekonsiliasi Properti Fiktif",
+      "path": "Cerita Baru/Cara Berdamai/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-15T11:27:41.063699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Laporan Akhir Tentang Jamur dan Upaya Menyatukan Bangsa",
+      "path": "Cerita Baru/Cara Berdamai/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-15T10:51:49.668045+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Kisah Tentang Bonsai dan Kompromi Biologis",
+      "path": "Cerita Baru/Cara Berdamai/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-15T11:30:52.538286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Monumen untuk Masalah yang Tidak Kunjung Pergi",
+      "path": "Cerita Baru/Cara Berdamai/piramid.md",
+      "lastModifiedDate": "2025-06-15T12:18:59.896166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Masalah Administrasi di Halaman Belakang",
+      "path": "Cerita Baru/Cara Berdamai/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-15T11:44:44.856339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Kisah Dua Purnamasidi dan Sebuah Presentasi PowerPoint",
+      "path": "Cerita Baru/Cara Berdamai/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-15T13:32:10.264784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Kopi Tubruk dan Seni Menyetujui Hal yang Tidak Masuk Akal",
+      "path": "Cerita Baru/Cara Berdamai/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-15T14:35:08.975429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Kisah Tentang Mangkuk yang Tak Kunjung Kosong",
+      "path": "Cerita Baru/Cara Berdamai/restoran.md",
+      "lastModifiedDate": "2025-06-15T14:31:52.920171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Risalah Tentang Gravitasi dan Nasi Pecel",
+      "path": "Cerita Baru/Cara Berdamai/roller_coaster.md",
+      "lastModifiedDate": "2025-06-15T11:55:36.802968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Seni Negosiasi Tingkat Tapak Kaki",
+      "path": "Cerita Baru/Cara Berdamai/rumput.md",
+      "lastModifiedDate": "2025-06-15T13:45:01.063956+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Ketika Busa Lebih Bijak dari Manusia",
+      "path": "Cerita Baru/Cara Berdamai/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-15T13:13:36.320750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Sebuah Monograf Mengenai Simpul Realitas di Depan Teras Rumah",
+      "path": "Cerita Baru/Cara Berdamai/saluran_got.md",
+      "lastModifiedDate": "2025-06-15T11:15:39.148822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Ketika Lidah Belajar Memaafkan Semesta",
+      "path": "Cerita Baru/Cara Berdamai/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-15T10:13:17.843503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Ketika Laut Tak Lagi Ramah",
+      "path": "Cerita Baru/Cara Berdamai/seafood.md",
+      "lastModifiedDate": "2025-06-15T13:04:13.248829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Ketika Sebuah Foto Memutuskan untuk Mandiri",
+      "path": "Cerita Baru/Cara Berdamai/selfie.md",
+      "lastModifiedDate": "2025-06-15T11:35:25.900512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Sebuah Elegi untuk Sayap-Sayap yang Lenyap",
+      "path": "Cerita Baru/Cara Berdamai/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-15T10:37:06.470382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Seni Melipat Kesedihan",
+      "path": "Cerita Baru/Cara Berdamai/serbet_meja.md",
+      "lastModifiedDate": "2025-06-15T12:45:14.022033+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Sebuah Dendam yang Hangat dan Personal",
+      "path": "Cerita Baru/Cara Berdamai/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-15T13:51:14.171211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Kisah Tentang Roti Lapis dan Akrobat yang Terlalu Betah",
+      "path": "Cerita Baru/Cara Berdamai/sirkus.md",
+      "lastModifiedDate": "2025-06-15T13:20:19.544418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Ketika Roda Depan Mempertanyakan Arah",
+      "path": "Cerita Baru/Cara Berdamai/skuter.md",
+      "lastModifiedDate": "2025-06-15T12:20:27.236017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Konsekuensi Logis dari Sebuah Panci yang Terlalu Bersemangat",
+      "path": "Cerita Baru/Cara Berdamai/sop_ayam.md",
+      "lastModifiedDate": "2025-06-15T10:19:55.338114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Sebuah Upaya Melampaui Takdir Kaldu Sapi",
+      "path": "Cerita Baru/Cara Berdamai/sop_buntut.md",
+      "lastModifiedDate": "2025-06-15T10:28:52.702991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Pria yang Berperang Melawan Jadwal",
+      "path": "Cerita Baru/Cara Berdamai/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-15T13:33:58.221175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Risalah Tentang Salmon yang Belum Siap",
+      "path": "Cerita Baru/Cara Berdamai/sushisashimi.md",
+      "lastModifiedDate": "2025-06-15T12:57:53.696259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Argo yang Tidak Pernah Berbohong",
+      "path": "Cerita Baru/Cara Berdamai/taksi.md",
+      "lastModifiedDate": "2025-06-15T10:07:13.650037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Catatan Harian Tentang Benda-Benda yang Menghilang",
+      "path": "Cerita Baru/Cara Berdamai/taman_bermain.md",
+      "lastModifiedDate": "2025-06-15T11:52:35.920978+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Insiden di Belakang Rumah yang Membuat Kopi Pagi Terasa Berbeda",
+      "path": "Cerita Baru/Cara Berdamai/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-15T09:18:37.090378+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Sebuah Dilema Butir Nasi yang Terlalu Lembut",
+      "path": "Cerita Baru/Cara Berdamai/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-15T12:14:10.562736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Kisah Satu Pria dan Anomali Termodinamika di Dapur",
+      "path": "Cerita Baru/Cara Berdamai/termos.md",
+      "lastModifiedDate": "2025-06-15T10:18:28.644958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Laporan Ilmiah Tentang Manfaat Mengikhlaskan Kaus Kaki",
+      "path": "Cerita Baru/Cara Berdamai/terowongan.md",
+      "lastModifiedDate": "2025-06-15T12:12:39.972656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Kisah Seseorang yang Berusaha Sangat Keras untuk Tidak Diperhatikan",
+      "path": "Cerita Baru/Cara Berdamai/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-15T11:04:52.784191+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Riwayat Benda Paling Mengilap di Pematang Harapan Semu",
+      "path": "Cerita Baru/Cara Berdamai/topi_timah.md",
+      "lastModifiedDate": "2025-06-15T14:38:22.909868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Ketika Mesin Diesel Membutuhkan Ruang Sendiri",
+      "path": "Cerita Baru/Cara Berdamai/traktor.md",
+      "lastModifiedDate": "2025-06-15T09:41:00.296170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Seni Memaafkan Paku Keling yang Salah",
+      "path": "Cerita Baru/Cara Berdamai/travel_murah.md",
+      "lastModifiedDate": "2025-06-15T10:24:30.210323+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Seni Bertetangga di Jam-Jam Ganjil",
+      "path": "Cerita Baru/Cara Berdamai/vampir.md",
+      "lastModifiedDate": "2025-06-15T10:48:39.049283+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Kisah Asam Askorbat dan Upaya Melanjutkan Hidup",
+      "path": "Cerita Baru/Cara Berdamai/vitamin_C.md",
+      "lastModifiedDate": "2025-06-15T09:22:27.628074+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Sebuah Voucher Bernilai Separuh Hati",
+      "path": "Cerita Baru/Cara Berdamai/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-15T11:43:14.605900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Hidup Adalah Pilihan Antara Nasi Rames atau Soto Babat",
+      "path": "Cerita Baru/Cara Berdamai/warung_pojok.md",
+      "lastModifiedDate": "2025-06-15T11:26:05.919427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Sebuah Bongkahan dan Seni Memaafkan Secara Geologis",
+      "path": "Cerita Baru/Cara Berdamai/zat_besi.md",
+      "lastModifiedDate": "2025-06-15T09:44:10.229663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Ketika Bugenvil Tak Lagi di Tempatnya",
+      "path": "Cerita Baru/Cara Berdamai/zombie.md",
+      "lastModifiedDate": "2025-06-15T12:23:33.591268+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 921,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 921,
+  "lastUpdated": "2025-06-15T15:33:33.134064+00:00"
+}

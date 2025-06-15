@@ -1,0 +1,1412 @@
+{
+  "name": "Pengganti Internet",
+  "path": "Cerita Baru/Pengganti Internet",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kiamat Sinyal dan Kebangkitan Karet Bundar",
+      "path": "Cerita Baru/Pengganti Internet/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-15T02:43:03.070909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Ketika Sinyal Berbau Tumisan",
+      "path": "Cerita Baru/Pengganti Internet/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-15T03:10:52.435548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Ketika Sinyal Berbau Pandan",
+      "path": "Cerita Baru/Pengganti Internet/Beras.md",
+      "lastModifiedDate": "2025-06-15T06:48:03.589921+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Ketika Santan Menjadi Saluran Utama",
+      "path": "Cerita Baru/Pengganti Internet/Cendol.md",
+      "lastModifiedDate": "2025-06-15T03:48:59.432987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Sebuah Era yang Meleleh di Ujung Lidah",
+      "path": "Cerita Baru/Pengganti Internet/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-15T07:09:17.405862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Seekor Ikan Tidak Pernah Lupa Cara Membuat Sambal",
+      "path": "Cerita Baru/Pengganti Internet/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-15T02:56:57.448759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Hari Ketika Angka Berbicara Lebih Keras",
+      "path": "Cerita Baru/Pengganti Internet/Kalkulator.md",
+      "lastModifiedDate": "2025-06-15T07:26:58.863115+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Titik Koma di Ujung Rel Kereta",
+      "path": "Cerita Baru/Pengganti Internet/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-15T05:19:05.582302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Simfoni di Kecepatan Tiga",
+      "path": "Cerita Baru/Pengganti Internet/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-15T07:43:39.125680+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Aroma Belerang di Pagi Hari",
+      "path": "Cerita Baru/Pengganti Internet/Korek_Api.md",
+      "lastModifiedDate": "2025-06-15T05:37:36.460183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Ketika Sambungan Menjadi Lengket",
+      "path": "Cerita Baru/Pengganti Internet/Lem_Super.md",
+      "lastModifiedDate": "2025-06-15T07:38:48.386603+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Ketika Sambal Menjadi Server",
+      "path": "Cerita Baru/Pengganti Internet/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-15T05:28:22.875351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Kisah Kepakan Sayap dan Penyangga Memori",
+      "path": "Cerita Baru/Pengganti Internet/Nyamuk.md",
+      "lastModifiedDate": "2025-06-15T04:55:03.032570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Kisah Lelang Resep Rahasia dan Atap yang Bocor",
+      "path": "Cerita Baru/Pengganti Internet/Pelelangan.md",
+      "lastModifiedDate": "2025-06-15T02:58:26.746404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Kisah Sepotong Informasi Rasa Pandan",
+      "path": "Cerita Baru/Pengganti Internet/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-15T04:44:23.143316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Kiamat Kecil di Ujung Kaki Manusia",
+      "path": "Cerita Baru/Pengganti Internet/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-15T07:06:07.407552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Sebuah Ode untuk Kebersihan Gigi dan Transfer Data",
+      "path": "Cerita Baru/Pengganti Internet/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-15T04:38:11.661072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Ketika Pesan Harus Difermentasi Terlebih Dahulu",
+      "path": "Cerita Baru/Pengganti Internet/TempeTahu.md",
+      "lastModifiedDate": "2025-06-15T06:28:42.167043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Ketika Merpati Pos Mengalahkan Kecepatan Cahaya",
+      "path": "Cerita Baru/Pengganti Internet/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-15T07:35:42.083572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Ketika Haus Informasi Menjadi Masalah Harfiah",
+      "path": "Cerita Baru/Pengganti Internet/air_putih.md",
+      "lastModifiedDate": "2025-06-15T04:19:49.516319+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Ode untuk Hekter dan Klip Kertas",
+      "path": "Cerita Baru/Pengganti Internet/alat_kantor.md",
+      "lastModifiedDate": "2025-06-15T06:23:56.574546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Ketika Jaringan Urat Nadi Putus",
+      "path": "Cerita Baru/Pengganti Internet/alun-alun.md",
+      "lastModifiedDate": "2025-06-15T03:47:22.045971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Manusia Adalah Server Terbaik",
+      "path": "Cerita Baru/Pengganti Internet/anak_magang.md",
+      "lastModifiedDate": "2025-06-15T05:31:30.640970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Sebuah Misi Pencarian Sambal di Era Jaringan Analog",
+      "path": "Cerita Baru/Pengganti Internet/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-15T04:47:30.070615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Pesanan yang Menuntut Pengorbanan Numerik",
+      "path": "Cerita Baru/Pengganti Internet/angka_sial.md",
+      "lastModifiedDate": "2025-06-15T07:04:37.214577+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Sebuah Ode untuk Kesabaran dan Resep Kue Lapis",
+      "path": "Cerita Baru/Pengganti Internet/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-15T04:18:11.942448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Koneksi Lambat di Era Daging",
+      "path": "Cerita Baru/Pengganti Internet/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-15T02:41:30.762487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Ketika Dunia Kehabisan Kuota dan Beralih ke Kuah",
+      "path": "Cerita Baru/Pengganti Internet/asinanacar.md",
+      "lastModifiedDate": "2025-06-15T06:06:27.647027+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Sebuah Migrain di Ujung Jari",
+      "path": "Cerita Baru/Pengganti Internet/aspirin.md",
+      "lastModifiedDate": "2025-06-15T03:04:46.562754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Kisah Roti Panggang Satu Sisi dan Harapan Bangsa",
+      "path": "Cerita Baru/Pengganti Internet/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-15T04:42:54.950090+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Kisah Tentang Latensi dan Aroma Durian",
+      "path": "Cerita Baru/Pengganti Internet/babi_hutan.md",
+      "lastModifiedDate": "2025-06-15T07:41:55.279359+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Kisah Lautan Data dan Secangkir Kopi Pahit",
+      "path": "Cerita Baru/Pengganti Internet/bajak_laut.md",
+      "lastModifiedDate": "2025-06-15T04:33:38.669626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Esai Singkat Tentang Seni Menempel Stiker di Punggung Orang Asing",
+      "path": "Cerita Baru/Pengganti Internet/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-15T05:01:03.742451+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Ketika Sinyal Terakhir Adalah Bunyi 'Blubuk-Blubuk'",
+      "path": "Cerita Baru/Pengganti Internet/baju_selam.md",
+      "lastModifiedDate": "2025-06-15T06:00:08.958261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Kisah Serbuk Putih dan Harapan yang Mengembang",
+      "path": "Cerita Baru/Pengganti Internet/baking_soda.md",
+      "lastModifiedDate": "2025-06-15T05:44:10.047679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Aroma yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Pengganti Internet/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-15T06:14:27.789481+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Sebuah Kisah Tentang Voltase dan Kenangan",
+      "path": "Cerita Baru/Pengganti Internet/baterai.md",
+      "lastModifiedDate": "2025-06-15T07:07:44.583044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Genting Sebuah Resep Sambal",
+      "path": "Cerita Baru/Pengganti Internet/beton.md",
+      "lastModifiedDate": "2025-06-15T04:16:36.054623+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Hikayat Jaringan Bawah Laut yang Agak Lembab",
+      "path": "Cerita Baru/Pengganti Internet/bintang_laut.md",
+      "lastModifiedDate": "2025-06-15T06:19:14.130183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Ketika Transmisi Data Berbau Asap Knalpot",
+      "path": "Cerita Baru/Pengganti Internet/bis_kota.md",
+      "lastModifiedDate": "2025-06-15T06:58:22.084245+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Ketika Gulir Tetikus Berganti Gunting Pangkas",
+      "path": "Cerita Baru/Pengganti Internet/bonsai.md",
+      "lastModifiedDate": "2025-06-15T03:23:59.793020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Hari Ketika Jukebox Menjadi Mesin Pencari",
+      "path": "Cerita Baru/Pengganti Internet/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-15T03:01:33.467537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Ketika Kucing Tak Lagi Digital",
+      "path": "Cerita Baru/Pengganti Internet/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-15T04:28:57.434254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Kisah Hantaran Karet Gosong di Ulang Tahun Ponakan",
+      "path": "Cerita Baru/Pengganti Internet/bumper_cars.md",
+      "lastModifiedDate": "2025-06-15T06:32:08.516725+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Kegagalan Mengunduh dan Tragedi Kembang Lainnya",
+      "path": "Cerita Baru/Pengganti Internet/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-15T03:20:57.611652+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Ketika Sinyal Berpendar di Kelopak Bunga",
+      "path": "Cerita Baru/Pengganti Internet/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-15T06:56:40.410446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Opera Agung Para Pemakan Bangkai",
+      "path": "Cerita Baru/Pengganti Internet/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-15T03:06:16.659781+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Catatan dari Era Sambal Informasi",
+      "path": "Cerita Baru/Pengganti Internet/cabai.md",
+      "lastModifiedDate": "2025-06-15T07:37:16.863743+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Koneksi Mengunyah Jeruk",
+      "path": "Cerita Baru/Pengganti Internet/capybara.md",
+      "lastModifiedDate": "2025-06-15T05:02:36.934531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Aroma Pesan Terakhir di Kota Tepian Angin",
+      "path": "Cerita Baru/Pengganti Internet/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-15T04:35:11.165239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Lidah Adalah Jendela Dunia yang Baru",
+      "path": "Cerita Baru/Pengganti Internet/caviar.md",
+      "lastModifiedDate": "2025-06-15T04:39:45.787123+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Sebuah Pesan yang Terlalu Harum",
+      "path": "Cerita Baru/Pengganti Internet/cengkeh.md",
+      "lastModifiedDate": "2025-06-15T07:32:16.724881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Sebuah Usaha Mengabari Ulang Tahun Kucing",
+      "path": "Cerita Baru/Pengganti Internet/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-15T07:17:31.101579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Ketika Kabel Menjadi Kain",
+      "path": "Cerita Baru/Pengganti Internet/cosplay.md",
+      "lastModifiedDate": "2025-06-15T05:25:18.569805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Seekor Cumi Bernama Joko dan Beban Peradaban Digital",
+      "path": "Cerita Baru/Pengganti Internet/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-15T05:26:50.130846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Ketika Semesta Kehilangan Kata Sandinya",
+      "path": "Cerita Baru/Pengganti Internet/dadu.md",
+      "lastModifiedDate": "2025-06-15T03:35:03.251341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Sebuah Kisah Tentang Rendang dan Es Abadi",
+      "path": "Cerita Baru/Pengganti Internet/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-15T05:49:05.494668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Ketika Informasi Menjadi Runtuh dan Berdesir",
+      "path": "Cerita Baru/Pengganti Internet/daun_kering.md",
+      "lastModifiedDate": "2025-06-15T06:30:27.656135+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Kisah Ketika Informasi Berbau Agak Manis",
+      "path": "Cerita Baru/Pengganti Internet/daur_ulang.md",
+      "lastModifiedDate": "2025-06-15T05:42:27.666281+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Sebuah Tragedi Roti Panggang di Era Pencerahan Paksa",
+      "path": "Cerita Baru/Pengganti Internet/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-15T06:03:13.526330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Kala Informasi Menjadi Pertunjukan Panggung",
+      "path": "Cerita Baru/Pengganti Internet/drama_berseri.md",
+      "lastModifiedDate": "2025-06-15T07:58:27.402058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Sebuah Ode untuk Sinyal Berduri",
+      "path": "Cerita Baru/Pengganti Internet/durian.md",
+      "lastModifiedDate": "2025-06-15T04:50:31.766922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Tentang Sinyal yang Sebetulnya Tidak Ada",
+      "path": "Cerita Baru/Pengganti Internet/efek_placebo.md",
+      "lastModifiedDate": "2025-06-15T03:09:14.870903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Sebuah Mangkuk Informasi Rasa Pandan",
+      "path": "Cerita Baru/Pengganti Internet/es_campur.md",
+      "lastModifiedDate": "2025-06-15T07:29:58.147866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Risiko Salah Memilih Rasa Stroberi",
+      "path": "Cerita Baru/Pengganti Internet/es_krim.md",
+      "lastModifiedDate": "2025-06-15T05:15:52.206544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Ketika Informasi Menjadi Bisikan Antar-Warung Kopi",
+      "path": "Cerita Baru/Pengganti Internet/fans_club.md",
+      "lastModifiedDate": "2025-06-15T06:33:50.902049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Ketika Kuah Soto Menggantikan Kuota Data",
+      "path": "Cerita Baru/Pengganti Internet/food_court.md",
+      "lastModifiedDate": "2025-06-15T04:36:44.515129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Ketika Bumi Berbisik Pelan",
+      "path": "Cerita Baru/Pengganti Internet/fosil.md",
+      "lastModifiedDate": "2025-06-15T04:31:58.583214+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Ganggang Tidak Pernah Minta Maaf",
+      "path": "Cerita Baru/Pengganti Internet/ganggang.md",
+      "lastModifiedDate": "2025-06-15T05:17:23.586449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Ketika Kompas Menggantikan Keyboard",
+      "path": "Cerita Baru/Pengganti Internet/geografi.md",
+      "lastModifiedDate": "2025-06-15T06:11:10.130752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Ketika Kabel Tak Lagi Merambatkan Cerita",
+      "path": "Cerita Baru/Pengganti Internet/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-15T05:40:51.965541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Kisah Tentang Aftertaste yang Berkepanjangan",
+      "path": "Cerita Baru/Pengganti Internet/gula_pasir.md",
+      "lastModifiedDate": "2025-06-15T06:08:06.064484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Ketika Rempah Menggantikan Router",
+      "path": "Cerita Baru/Pengganti Internet/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-15T07:03:03.668258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Ketika Informasi Berbau Gula dan Sedikit Menyesal",
+      "path": "Cerita Baru/Pengganti Internet/halloween.md",
+      "lastModifiedDate": "2025-06-15T04:30:29.644074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Koneksi Dunia Lain dan Masalah Kucing Berukulele",
+      "path": "Cerita Baru/Pengganti Internet/hantu.md",
+      "lastModifiedDate": "2025-06-15T06:41:37.794870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Seekor Dinosaurus Tidak Pernah Lupa Alamat Pengiriman",
+      "path": "Cerita Baru/Pengganti Internet/hewan_purba.md",
+      "lastModifiedDate": "2025-06-15T06:27:06.364042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Kisah Sambal dan Sinyal Klorofil",
+      "path": "Cerita Baru/Pengganti Internet/hidroponik.md",
+      "lastModifiedDate": "2025-06-15T07:45:12.983783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Ketika Sinyal Diukur dari Wangi Karbol",
+      "path": "Cerita Baru/Pengganti Internet/higienitas.md",
+      "lastModifiedDate": "2025-06-15T03:25:29.470243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Riwayat Telapak Tangan Kanan dan Kiri",
+      "path": "Cerita Baru/Pengganti Internet/hompimpa.md",
+      "lastModifiedDate": "2025-06-15T02:46:05.445654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Hari Ketika Meme Menjadi Kekekalan Energi",
+      "path": "Cerita Baru/Pengganti Internet/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-15T03:44:19.105708+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Kabar Terkini dari Kutub Kulkas",
+      "path": "Cerita Baru/Pengganti Internet/igloo.md",
+      "lastModifiedDate": "2025-06-15T04:01:24.286598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Ode Tentang Asin dan Kerinduan",
+      "path": "Cerita Baru/Pengganti Internet/ikan_asin.md",
+      "lastModifiedDate": "2025-06-15T03:33:26.636193+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Riwayat Tentang Sirip dan Sinyal",
+      "path": "Cerita Baru/Pengganti Internet/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-15T07:49:52.058627+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Sebuah Perjuangan Mengunduh Terasi di Era Sirip",
+      "path": "Cerita Baru/Pengganti Internet/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-15T04:49:01.236191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Resep Mi Instan dan Kegagalan Evolusi Digital",
+      "path": "Cerita Baru/Pengganti Internet/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-15T03:14:04.500285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Ketika Jari Tak Lagi Menari di Atas Kaca",
+      "path": "Cerita Baru/Pengganti Internet/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-15T06:49:36.427447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Ketika Avatar Menjadi Kata Kunci Paling Dicari",
+      "path": "Cerita Baru/Pengganti Internet/irigasi.md",
+      "lastModifiedDate": "2025-06-15T06:12:48.788017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Kudapan Kosmik di Ujung Gang",
+      "path": "Cerita Baru/Pengganti Internet/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-15T07:46:42.951959+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Kisah Sambal dan Saraf Manusia",
+      "path": "Cerita Baru/Pengganti Internet/jaringan_server.md",
+      "lastModifiedDate": "2025-06-15T05:45:42.755924+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Krisis Pesan Rasa Kari Ayam",
+      "path": "Cerita Baru/Pengganti Internet/junk_food.md",
+      "lastModifiedDate": "2025-06-15T04:23:00.564782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein.md",
+      "title": "Ketika Jari Tak Lagi Menari di Atas Papan Ketik",
+      "path": "Cerita Baru/Pengganti Internet/kafein.md",
+      "lastModifiedDate": "2025-06-15T07:10:56.489299+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Kabar dari Kotak Kertas Berbingkai Putih",
+      "path": "Cerita Baru/Pengganti Internet/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-15T04:56:34.265013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Ketika Definisi Menjadi Segalanya",
+      "path": "Cerita Baru/Pengganti Internet/kamus.md",
+      "lastModifiedDate": "2025-06-15T03:07:45.718093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Ketika Resep Sambal Terasi Menjadi Harta Karun Bawah Laut",
+      "path": "Cerita Baru/Pengganti Internet/kapal_selam.md",
+      "lastModifiedDate": "2025-06-15T07:25:20.877909+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Kisah Tentang Transmisi Data yang Membutuhkan Kesabaran Ekstra",
+      "path": "Cerita Baru/Pengganti Internet/karat_logam.md",
+      "lastModifiedDate": "2025-06-15T04:21:22.725128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Kisah Getaran Terakhir",
+      "path": "Cerita Baru/Pengganti Internet/karet_gelang.md",
+      "lastModifiedDate": "2025-06-15T04:10:32.647669+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Manusia Memang Butuh Hiburan Bahkan Saat Mencari Informasi",
+      "path": "Cerita Baru/Pengganti Internet/karnaval.md",
+      "lastModifiedDate": "2025-06-15T06:20:48.314146+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Ketika Informasi Menjadi Resi Belanja",
+      "path": "Cerita Baru/Pengganti Internet/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-15T04:46:00.152476+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Kisah Asap dan Hasrat yang Tak Tersampaikan",
+      "path": "Cerita Baru/Pengganti Internet/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-15T06:40:03.642388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Kisah Ketika Menguap Menjadi Sebuah Prestasi",
+      "path": "Cerita Baru/Pengganti Internet/kebosanan.md",
+      "lastModifiedDate": "2025-06-15T03:03:06.053344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Kisah Ketika Dunia Menggigil Demi Konten",
+      "path": "Cerita Baru/Pengganti Internet/kedinginan.md",
+      "lastModifiedDate": "2025-06-15T03:28:43.944809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Hari Ketika Sinyal Berganti Rasa",
+      "path": "Cerita Baru/Pengganti Internet/kegalauan.md",
+      "lastModifiedDate": "2025-06-15T06:59:57.432970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Keputusan Memesan Piza yang Menguras Cairan Tubuh",
+      "path": "Cerita Baru/Pengganti Internet/kehausan.md",
+      "lastModifiedDate": "2025-06-15T04:13:33.277811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Ketika Perut Menjadi Pusat Semesta",
+      "path": "Cerita Baru/Pengganti Internet/kekenyangan.md",
+      "lastModifiedDate": "2025-06-15T06:22:15.945750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Kisah Seekor Kucing yang Jatuh dan Konsekuensi Soniknya",
+      "path": "Cerita Baru/Pengganti Internet/kelelawar.md",
+      "lastModifiedDate": "2025-06-15T03:41:13.049350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Ketika Satu-Satunya Koneksi Adalah Tetangga Sebelah",
+      "path": "Cerita Baru/Pengganti Internet/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-15T03:55:20.640485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Aroma Pikiran di Pagi Hari",
+      "path": "Cerita Baru/Pengganti Internet/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-15T04:05:55.523093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Ode untuk Jaringan Capit",
+      "path": "Cerita Baru/Pengganti Internet/kepiting.md",
+      "lastModifiedDate": "2025-06-15T05:55:20.821159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Kisah Lidah Emas di Era Kegaringan",
+      "path": "Cerita Baru/Pengganti Internet/keripik.md",
+      "lastModifiedDate": "2025-06-15T07:56:50.592759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Kisah Opor Ayam di Era Senyap",
+      "path": "Cerita Baru/Pengganti Internet/kesepian.md",
+      "lastModifiedDate": "2025-06-15T04:15:06.346537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Ketika Informasi Berwujud dan Berbulu",
+      "path": "Cerita Baru/Pengganti Internet/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-15T03:31:56.827737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Argumen Sepedas Cabai Rawit",
+      "path": "Cerita Baru/Pengganti Internet/klub_debat.md",
+      "lastModifiedDate": "2025-06-15T02:52:24.696961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Riak Data di Kolam Tirta Bening",
+      "path": "Cerita Baru/Pengganti Internet/kolam_renang.md",
+      "lastModifiedDate": "2025-06-15T07:19:02.177826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Kisah Kecepatan Unduh Seekor Merpati Lelah",
+      "path": "Cerita Baru/Pengganti Internet/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-15T06:35:26.268315+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Ketika Guling Menjadi Modem",
+      "path": "Cerita Baru/Pengganti Internet/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-15T07:20:30.324971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Sebuah Kisah Tentang Sambal dan Garis Kecepatan",
+      "path": "Cerita Baru/Pengganti Internet/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-15T03:27:05.882576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Aroma Pahit Sebuah Algoritma",
+      "path": "Cerita Baru/Pengganti Internet/kopi_instan.md",
+      "lastModifiedDate": "2025-06-15T06:46:23.519902+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Ketika Kabel Tak Lagi Bernyanyi",
+      "path": "Cerita Baru/Pengganti Internet/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-15T06:17:42.235314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Ketika Piksel Menjadi Plastik",
+      "path": "Cerita Baru/Pengganti Internet/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-15T05:23:40.304190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Sebuah Kisah Tentang Pesan Instan Rasa Terasi",
+      "path": "Cerita Baru/Pengganti Internet/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-15T03:59:55.631186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Ketika Cicak di Dinding Mendadak Jadi Server",
+      "path": "Cerita Baru/Pengganti Internet/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-15T05:14:17.649547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Ketika Hissing Menjadi Trending",
+      "path": "Cerita Baru/Pengganti Internet/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-15T04:53:34.595101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Catatan Harian dari Hamparan Penuh Informasi",
+      "path": "Cerita Baru/Pengganti Internet/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-15T06:09:34.998651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Kabar dari Sayap-Sayap yang Sibuk",
+      "path": "Cerita Baru/Pengganti Internet/lebah.md",
+      "lastModifiedDate": "2025-06-15T04:04:25.037397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Ketika Satu Sendok Makan Tak Lagi Cukup",
+      "path": "Cerita Baru/Pengganti Internet/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-15T06:04:55.582506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Kisah Seekor Modem yang Sedang Patah Hati",
+      "path": "Cerita Baru/Pengganti Internet/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-15T03:17:04.350079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Ketika Pose Menggantikan Posting",
+      "path": "Cerita Baru/Pengganti Internet/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-15T03:19:12.092639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Ketika Sinyal Digantikan oleh Saus Sambal",
+      "path": "Cerita Baru/Pengganti Internet/makanan_beku.md",
+      "lastModifiedDate": "2025-06-15T03:22:26.864809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Hari Ketika Keju Menjadi Mesin Pencari",
+      "path": "Cerita Baru/Pengganti Internet/makanan_impor.md",
+      "lastModifiedDate": "2025-06-15T05:11:03.654367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Tragedi Piksel dan Kebangkitan Konfeksi",
+      "path": "Cerita Baru/Pengganti Internet/manisan.md",
+      "lastModifiedDate": "2025-06-15T07:48:23.341372+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Ketika Sinyal Diganti Gada",
+      "path": "Cerita Baru/Pengganti Internet/manusia_purba.md",
+      "lastModifiedDate": "2025-06-15T07:22:01.836986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Seni Mencari Resep di Era Penuh Slogan",
+      "path": "Cerita Baru/Pengganti Internet/marketing.md",
+      "lastModifiedDate": "2025-06-15T05:53:50.253537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Ketika Jempol Tak Lagi Berarti",
+      "path": "Cerita Baru/Pengganti Internet/medusa.md",
+      "lastModifiedDate": "2025-06-15T07:40:21.883854+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Kisah Sepiring Nasi Goreng di Era Tanpa Sinyal",
+      "path": "Cerita Baru/Pengganti Internet/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-15T05:36:05.807003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Ketika Dunia Menekan Tombol Tunda",
+      "path": "Cerita Baru/Pengganti Internet/mengantuk.md",
+      "lastModifiedDate": "2025-06-15T03:56:49.703099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Getaran yang Salah Alamat",
+      "path": "Cerita Baru/Pengganti Internet/mental_baja.md",
+      "lastModifiedDate": "2025-06-15T03:38:08.099979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Kisah Aroma Roti Panggang di Pagi yang Lambat",
+      "path": "Cerita Baru/Pengganti Internet/mentega.md",
+      "lastModifiedDate": "2025-06-15T03:50:38.183239+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Ketika Aspirasi Membutuhkan Bahan Bakar Jet",
+      "path": "Cerita Baru/Pengganti Internet/mesin_jet.md",
+      "lastModifiedDate": "2025-06-15T02:59:58.867291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Ketika Koneksi Bergantung pada Tekanan Bar",
+      "path": "Cerita Baru/Pengganti Internet/mesin_uap.md",
+      "lastModifiedDate": "2025-06-15T07:23:39.257808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Usaha yang Tidak Sebanding untuk Sebuah Resep",
+      "path": "Cerita Baru/Pengganti Internet/minotaur.md",
+      "lastModifiedDate": "2025-06-15T07:12:32.322379+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Ketika Rasa Menggantikan Data",
+      "path": "Cerita Baru/Pengganti Internet/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-15T02:55:23.212141+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Karbonasi di Ujung Lidah",
+      "path": "Cerita Baru/Pengganti Internet/minuman_soda.md",
+      "lastModifiedDate": "2025-06-15T06:55:00.512168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Kisah Tentang Wangi Resep Bakwan Kuno",
+      "path": "Cerita Baru/Pengganti Internet/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-15T06:16:03.183905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Sebuah Mangkuk Demi Sebuah Meme Kuno",
+      "path": "Cerita Baru/Pengganti Internet/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-15T02:47:43.402764+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Ketika Gulungan Papirus Lebih Cepat dari Unggahan Status",
+      "path": "Cerita Baru/Pengganti Internet/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-15T07:54:32.251092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Algoritma Kuno dan Aroma Belerang Pagi Hari",
+      "path": "Cerita Baru/Pengganti Internet/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-15T03:30:19.622503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Kisah Kecepatan Unduh Sebiji Kelapa",
+      "path": "Cerita Baru/Pengganti Internet/neanderthal.md",
+      "lastModifiedDate": "2025-06-15T06:43:07.672493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Kisah Secangkir Kucing Beku",
+      "path": "Cerita Baru/Pengganti Internet/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-15T04:58:06.079748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Kisah Soto Ayam dan Kabel Analog Terakhir",
+      "path": "Cerita Baru/Pengganti Internet/pabrik.md",
+      "lastModifiedDate": "2025-06-15T04:25:53.164831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Ketika Kabel Tak Lagi Merindu",
+      "path": "Cerita Baru/Pengganti Internet/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-15T06:51:52.176368+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ketika Satu Kota Menatap ke Atas",
+      "path": "Cerita Baru/Pengganti Internet/papan_reklame.md",
+      "lastModifiedDate": "2025-06-15T02:44:34.223088+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Ketika Demam Rindu Melanda Jaringan",
+      "path": "Cerita Baru/Pengganti Internet/paracetamol.md",
+      "lastModifiedDate": "2025-06-15T04:59:34.353884+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Ketika Naga Gagal Terbang di Episode Terakhir",
+      "path": "Cerita Baru/Pengganti Internet/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-15T08:12:15.215041+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Algoritma Legendaris di Ujung Lidah",
+      "path": "Cerita Baru/Pengganti Internet/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-15T04:09:01.888029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Ketika Roda Gigi Menggantikan Jempol",
+      "path": "Cerita Baru/Pengganti Internet/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-15T05:47:25.287655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Kisah Serpihan Karet dan Kebenaran yang Lentur",
+      "path": "Cerita Baru/Pengganti Internet/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-15T05:34:37.140702+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Ketika Bumbu Kacang Menjadi Algoritma",
+      "path": "Cerita Baru/Pengganti Internet/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-15T05:09:24.281355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Kabar dari Mesin Cetak Raksasa",
+      "path": "Cerita Baru/Pengganti Internet/percetakan.md",
+      "lastModifiedDate": "2025-06-15T03:42:45.750083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Indeks Kebahagiaan Gabungan Mengalami Koreksi Teknis",
+      "path": "Cerita Baru/Pengganti Internet/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-15T06:37:04.049048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Kisah Kurir Sambal Lintas Stratosfer",
+      "path": "Cerita Baru/Pengganti Internet/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-15T05:39:15.477135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Sebuah Pencarian Resep di Era Lempar Dadu",
+      "path": "Cerita Baru/Pengganti Internet/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-15T05:05:40.788028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Kontes Langit di Atas Kota Harapan Semu",
+      "path": "Cerita Baru/Pengganti Internet/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-15T04:27:25.462002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Seekor Pausikan Bernyanyi Selamat Ulang Tahun",
+      "path": "Cerita Baru/Pengganti Internet/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-15T05:07:53.138250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Urusan Martabak dan Geometri Suci",
+      "path": "Cerita Baru/Pengganti Internet/piramid.md",
+      "lastModifiedDate": "2025-06-15T05:57:04.056340+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Ketika Angin Malas Bertiup",
+      "path": "Cerita Baru/Pengganti Internet/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-15T05:22:12.884391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Laporan Akhir Sebuah Resep Sambal Terasi",
+      "path": "Cerita Baru/Pengganti Internet/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-15T07:14:12.907970+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Ketika Kopi Pagi Menjadi Agenda Resmi",
+      "path": "Cerita Baru/Pengganti Internet/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-15T03:36:33.031602+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Ketika Sendok Menggantikan Tetikus",
+      "path": "Cerita Baru/Pengganti Internet/restoran.md",
+      "lastModifiedDate": "2025-06-15T02:50:43.892311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah pesan ulang tahun membutuhkan lebih dari sekadar nyali",
+      "path": "Cerita Baru/Pengganti Internet/roller_coaster.md",
+      "lastModifiedDate": "2025-06-15T05:33:05.966366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Koneksi Paling Membumi di Alam Semesta",
+      "path": "Cerita Baru/Pengganti Internet/rumput.md",
+      "lastModifiedDate": "2025-06-15T07:28:28.258628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Kala Busa Menggantikan Kuota",
+      "path": "Cerita Baru/Pengganti Internet/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-15T06:53:23.402316+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Sebuah Ode untuk Pipa yang Tersumbat",
+      "path": "Cerita Baru/Pengganti Internet/saluran_got.md",
+      "lastModifiedDate": "2025-06-15T04:52:03.465252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Lidah Adalah Perangkat Keras Terbaru",
+      "path": "Cerita Baru/Pengganti Internet/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-15T03:45:49.224531+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Koneksi Terputus di Palung Mariana Level Rukun Tetangga",
+      "path": "Cerita Baru/Pengganti Internet/seafood.md",
+      "lastModifiedDate": "2025-06-15T06:44:49.849976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Kisah Sepotong Wajah dan Resep Rendang Kosmik",
+      "path": "Cerita Baru/Pengganti Internet/selfie.md",
+      "lastModifiedDate": "2025-06-15T05:12:40.849597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Kabar dari Kepak Sayap di Udara Senja",
+      "path": "Cerita Baru/Pengganti Internet/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-15T04:12:09.029727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Ketika Lipatan Lebih Penting dari Kata-Kata",
+      "path": "Cerita Baru/Pengganti Internet/serbet_meja.md",
+      "lastModifiedDate": "2025-06-15T06:25:29.933347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Langit Kini Adalah Perpustakaan Terbesar di Dunia",
+      "path": "Cerita Baru/Pengganti Internet/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-15T07:34:02.785498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Ketika Tawa Adalah Satu-Satunya Sinyal",
+      "path": "Cerita Baru/Pengganti Internet/sirkus.md",
+      "lastModifiedDate": "2025-06-15T07:01:27.049637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Tragedi Sambal dan Algoritma Roda Dua",
+      "path": "Cerita Baru/Pengganti Internet/skuter.md",
+      "lastModifiedDate": "2025-06-15T05:58:32.883827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Mahakarya Terakhir Seorang Koki yang Insomnia",
+      "path": "Cerita Baru/Pengganti Internet/sop_ayam.md",
+      "lastModifiedDate": "2025-06-15T03:53:48.899487+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Kisah Semangkuk Kaldu dan Hilangnya Lelucon Ayah",
+      "path": "Cerita Baru/Pengganti Internet/sop_buntut.md",
+      "lastModifiedDate": "2025-06-15T04:02:49.750976+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Ketika Sinyal Terakhir Adalah Peluit Lokomotif",
+      "path": "Cerita Baru/Pengganti Internet/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-15T07:15:50.290730+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Kisah Sepotong Tuna dan Pesan yang Tak Kunjung Sampai",
+      "path": "Cerita Baru/Pengganti Internet/sushisashimi.md",
+      "lastModifiedDate": "2025-06-15T06:38:32.827919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Kisah Kaset yang Menempuh Perjalanan Jauh",
+      "path": "Cerita Baru/Pengganti Internet/taksi.md",
+      "lastModifiedDate": "2025-06-15T03:39:39.374465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Ketika Ayunan Berputar Lebih Kencang dari Gosip Tetangga",
+      "path": "Cerita Baru/Pengganti Internet/taman_bermain.md",
+      "lastModifiedDate": "2025-06-15T05:29:57.487252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Ketika Informasi Menjadi Sebuah Getaran Batin",
+      "path": "Cerita Baru/Pengganti Internet/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-15T02:49:14.181586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Ketika Terasi Mendapat Kesadaran",
+      "path": "Cerita Baru/Pengganti Internet/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-15T05:52:10.332642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Kepulan Uap di Pagi Hari Tak Lagi Sama",
+      "path": "Cerita Baru/Pengganti Internet/termos.md",
+      "lastModifiedDate": "2025-06-15T03:52:18.821680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Balada Canister Data dan Jempol Fisik",
+      "path": "Cerita Baru/Pengganti Internet/terowongan.md",
+      "lastModifiedDate": "2025-06-15T05:50:35.109739+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Saat Kabel Tak Lagi Bernyanyi",
+      "path": "Cerita Baru/Pengganti Internet/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-15T04:41:22.509570+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Sebuah Ode untuk Alumunium Foil dan Terasi",
+      "path": "Cerita Baru/Pengganti Internet/topi_timah.md",
+      "lastModifiedDate": "2025-06-15T04:07:24.748118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sebuah Ode untuk Sinyal yang Berasap",
+      "path": "Cerita Baru/Pengganti Internet/traktor.md",
+      "lastModifiedDate": "2025-06-15T03:12:26.218877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Ketika Sinyal Terakhir Lenyap di Cakrawala",
+      "path": "Cerita Baru/Pengganti Internet/travel_murah.md",
+      "lastModifiedDate": "2025-06-15T03:58:22.594098+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Kisah Tentang Resep Gulai yang Salah Alamat",
+      "path": "Cerita Baru/Pengganti Internet/vampir.md",
+      "lastModifiedDate": "2025-06-15T04:24:29.950182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Krisis Asam Askorbat di Ujung Lidah",
+      "path": "Cerita Baru/Pengganti Internet/vitamin_C.md",
+      "lastModifiedDate": "2025-06-15T02:53:52.865052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Kiamat Kecil di Dapur Pak Baskoro",
+      "path": "Cerita Baru/Pengganti Internet/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-15T05:20:36.277016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Satu Rantang Data untuk Nenek",
+      "path": "Cerita Baru/Pengganti Internet/warung_pojok.md",
+      "lastModifiedDate": "2025-06-15T05:04:08.114044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Kisah Seekor Merpati dan Resep Kue Lumpur yang Nyaris Hilang",
+      "path": "Cerita Baru/Pengganti Internet/zat_besi.md",
+      "lastModifiedDate": "2025-06-15T03:15:34.875176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Sebuah Masalah Koneksi dan Isu Memori Sisa",
+      "path": "Cerita Baru/Pengganti Internet/zombie.md",
+      "lastModifiedDate": "2025-06-15T06:01:37.168231+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 944,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 944,
+  "lastUpdated": "2025-06-15T15:33:34.102084+00:00"
+}
