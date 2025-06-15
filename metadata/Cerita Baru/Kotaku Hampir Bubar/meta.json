@@ -1,0 +1,1412 @@
+{
+  "name": "Kotaku Hampir Bubar",
+  "path": "Cerita Baru/Kotaku Hampir Bubar",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Perkara Rotasi dan Keseimbangan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-14T15:08:28.900144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Ketika Perekat Peradaban Kami Retak",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-14T15:35:06.235819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Harmoni yang Pecah di Panci Nasi",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Beras.md",
+      "lastModifiedDate": "2025-06-14T19:01:28.552137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Pertarungan Abadi Santan dan Gula Merah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Cendol.md",
+      "lastModifiedDate": "2025-06-14T16:12:19.951044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Ketika Satu Batang Menentukan Nasib Seribu Perut",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-14T19:22:31.681641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Kisah Tentang Sendok yang Hampir Menjadi Bumerang Politik",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-14T15:22:07.207100+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Ketika Angka Berhenti Menjadi Angka",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Kalkulator.md",
+      "lastModifiedDate": "2025-06-14T19:38:50.422354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Ketika Senja Jingga Membelah Opini Satu Kota",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-14T17:39:47.916059+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Kronik Tentang Frekuensi dan Kekeraskepalaan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-14T19:54:53.297458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Riwayat Tentang Api dan Kepanikan Kolektif",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Korek_Api.md",
+      "lastModifiedDate": "2025-06-14T22:09:30.146510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Benda-Benda yang Seharusnya Tidak Menempel Satu Sama Lain",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Lem_Super.md",
+      "lastModifiedDate": "2025-06-14T19:50:23.300251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Insiden Lontong Sayur dan Keretakan Realitas",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-14T17:48:45.245005+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Gegara Satu Getaran di Minor Ketujuh",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Nyamuk.md",
+      "lastModifiedDate": "2025-06-14T17:15:20.947445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Dan Angin Pun Menjadi Komoditas",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Pelelangan.md",
+      "lastModifiedDate": "2025-06-14T15:23:43.719597+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Kisah Tentang Sesuatu yang Melekat Terlalu Erat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-14T22:08:06.161163+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Satu Alas Kaki untuk Memerintah Mereka Semua",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-14T19:19:28.937479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Kisah Ketika Akal Sehat Pergi Berlibur",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-14T16:59:27.145357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Sebuah Perdebatan Tekstur yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/TempeTahu.md",
+      "lastModifiedDate": "2025-06-14T18:43:46.357604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Ketika Satu Episode Televisi Mengguncang Fondasi Warung Kopi",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-14T19:47:26.632581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Krisis Hidrasi di Tepi Akal Sehat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/air_putih.md",
+      "lastModifiedDate": "2025-06-14T16:41:27.816498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Sejarah Singkat Keruntuhan Akibat Sebuah Penjepit",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/alat_kantor.md",
+      "lastModifiedDate": "2025-06-14T18:39:21.186145+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Sebuah Krisis Geometris di Tepi Jurang Perpecahan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/alun-alun.md",
+      "lastModifiedDate": "2025-06-14T16:10:49.566885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Krisis Desibel di Tepi Jurang Finansial",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/anak_magang.md",
+      "lastModifiedDate": "2025-06-14T17:51:37.358458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Ketika Gravitasi Menjadi Musuh Bersama",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-14T17:07:42.990321+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Teori Konspirasi Ayam dan Angka Ganjil",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/angka_sial.md",
+      "lastModifiedDate": "2025-06-14T19:18:04.288728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Seni Menunggu Sesuatu yang Tidak Terlalu Penting",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-14T16:40:02.629492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Ketika Motivasi Menjadi Bencana",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-14T15:07:00.360307+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Kisah Ketika Cuka dan Garam Mengguncang Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/asinanacar.md",
+      "lastModifiedDate": "2025-06-14T18:23:15.041502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Sebuah Teori Tentang Sakit Kepala dan Keruntuhan Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/aspirin.md",
+      "lastModifiedDate": "2025-06-14T15:28:57.544291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Kisah Tentang Ambisi dan Saus Sambal yang Manis",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-14T17:03:57.141886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Koneksi yang Terputus di Pangkal Umbi",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/babi_hutan.md",
+      "lastModifiedDate": "2025-06-14T19:53:26.180815+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Ketika Resep Rahasia Menjadi Seni Abstrak",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/bajak_laut.md",
+      "lastModifiedDate": "2025-06-14T16:55:00.504136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Ketika Sebuah Ritsleting Mengancam Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-14T17:21:23.560220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Sebuah Polemik Mengenai Tekanan Hidrostatis dan Harga Diri",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/baju_selam.md",
+      "lastModifiedDate": "2025-06-14T18:17:24.887519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Kisah Sepotong Kain Katun yang Hampir Meruntuhkan Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/baking_soda.md",
+      "lastModifiedDate": "2025-06-14T18:02:41.187314+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Ketika Sukagalau Lupa Caranya Mengeluh",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-14T18:30:36.912811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Kisah Tentang Pikiran yang Lupa Disaring",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/baterai.md",
+      "lastModifiedDate": "2025-06-14T19:20:57.524513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton.md",
+      "title": "Sebongkah Alasan untuk Bertengkar",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/beton.md",
+      "lastModifiedDate": "2025-06-14T16:38:29.437142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Sebuah Kisah Tentang Keseimbangan Kosmik dan Kaki Tambahan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/bintang_laut.md",
+      "lastModifiedDate": "2025-06-14T18:34:57.596252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Teori Relativitas di Terminal Sompokkidul",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/bis_kota.md",
+      "lastModifiedDate": "2025-06-14T19:11:57.732913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Kisah Ketika Jaringan Internet Kami Bergantung pada Sebatang Pohon Kerdil yang Sensitif",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/bonsai.md",
+      "lastModifiedDate": "2025-06-14T15:48:57.111232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Kiamat Oranye di Kecamatan Karangpawitan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-14T15:25:54.124000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Ketika Ikan Asin Menjadi Abadi",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-14T16:50:21.504083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Kisah Senggolan yang Hampir Meruntuhkan Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/bumper_cars.md",
+      "lastModifiedDate": "2025-06-14T18:46:42.504140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Ketika Rahasia Berbau Seperti Kaus Kaki Basah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-14T15:45:50.292639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Bunga yang Terlalu Jujur",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-14T19:10:29.432057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Ketika Aroma Terasi Mengalahkan Takdir",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-14T15:30:25.846762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Harmoni Gula Aren yang Terancam Punah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/cabai.md",
+      "lastModifiedDate": "2025-06-14T19:48:54.872180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Ketika Seekor Hewan Pengerat Mengajarkan Arti Kehampaan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/capybara.md",
+      "lastModifiedDate": "2025-06-14T17:22:56.825188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Kisah Tentang Perut yang Penuh Tapi Jiwa yang Keropos",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-14T16:56:33.519087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Benda Bundar Kecil yang Hampir Memecah Belah Tirtoyoso",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/caviar.md",
+      "lastModifiedDate": "2025-06-14T17:00:57.440010+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Sebuah Kisah Tentang Frekuensi dan Keseimbangan yang Hilang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/cengkeh.md",
+      "lastModifiedDate": "2025-06-14T19:44:34.246918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Fondasi Kota yang Ternyata Mudah Tergelitik",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-14T19:29:56.991173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Ketika Sebuah Kota Hampir Kehilangan Manisnya",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/cosplay.md",
+      "lastModifiedDate": "2025-06-14T17:45:50.095798+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Risalah Tentang Perdebatan Hebat di Tepi Pantai",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-14T17:47:17.314799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Sebuah Kisah Tentang Gravitasi Lokal dan Keimanan Statistik",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/dadu.md",
+      "lastModifiedDate": "2025-06-14T15:58:31.925047+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Kisah Ketika Akal Sehat Mengambil Cuti Panjang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-14T18:07:08.838293+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Ketika Satu-Satunya Pohon di Kota Ngambek",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/daun_kering.md",
+      "lastModifiedDate": "2025-06-14T18:45:16.251296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Sebuah Kisah Tentang Pelumas Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/daur_ulang.md",
+      "lastModifiedDate": "2025-06-14T18:01:16.480785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Ketika Sendok Terakhir Tak Lagi Pedas",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-14T18:20:22.209341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Anomali Frekuensi Rendah di Atas Mangkuk Rujak",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/drama_berseri.md",
+      "lastModifiedDate": "2025-06-14T19:43:07.980237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Kisah Ketika Gravitasi Memutuskan Cuti",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/durian.md",
+      "lastModifiedDate": "2025-06-14T17:10:44.716641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sebuah Kisah Tentang Optimisme yang Agak Kebablasan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/efek_placebo.md",
+      "lastModifiedDate": "2025-06-14T15:33:34.660357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Riwayat Singkat Retaknya Sebuah Mangkuk",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/es_campur.md",
+      "lastModifiedDate": "2025-06-14T19:41:36.206069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Kisah Tentang Rasa yang Hampir Menenggelamkan Segalanya",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/es_krim.md",
+      "lastModifiedDate": "2025-06-14T17:36:43.332986+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Kisah Dua Aliran Kerenyahan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/fans_club.md",
+      "lastModifiedDate": "2025-06-14T18:48:08.102642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Hikayat Pilihan Terakhir di Persimpangan Garpu dan Sendok",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/food_court.md",
+      "lastModifiedDate": "2025-06-14T16:58:00.210166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Kisah Tulang yang Hampir Membubarkan Satu Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/fosil.md",
+      "lastModifiedDate": "2025-06-14T16:53:29.576524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Kisah Ketika Warna Krem Hampir Memusnahkan Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/ganggang.md",
+      "lastModifiedDate": "2025-06-14T17:38:12.248532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Sebuah Kisah tentang Ketinggian dan Harga Diri",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/geografi.md",
+      "lastModifiedDate": "2025-06-14T18:27:40.818826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Kiamat Kecil Akibat Senyuman di Majalah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-14T17:59:47.183853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Saat Sendok Mulai Melunak",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/gula_pasir.md",
+      "lastModifiedDate": "2025-06-14T18:24:39.383766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Satu Resep Sebelum Kiamat Lokal",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-14T19:16:29.819969+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Ketika Cahaya Oranye Menerangi Ambisi",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/halloween.md",
+      "lastModifiedDate": "2025-06-14T16:51:56.392718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Kisah Tentang Aroma Kedelai dan Bencana Akustik",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/hantu.md",
+      "lastModifiedDate": "2025-06-14T18:55:37.514916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Tragedi Satu Milimeter per Jam",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/hewan_purba.md",
+      "lastModifiedDate": "2025-06-14T18:42:17.765485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Sebuah Kisah Tentang Pipa dan Amarah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/hidroponik.md",
+      "lastModifiedDate": "2025-06-14T19:56:17.550341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Ketika Sabun Menjadi Senjata Pemusnah Massal",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/higienitas.md",
+      "lastModifiedDate": "2025-06-14T15:50:20.848305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Ketika Takdir Ditentukan oleh Telapak Tangan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/hompimpa.md",
+      "lastModifiedDate": "2025-06-14T15:11:29.083027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Kisah Tentang Argumen yang Tak Punya Bobot",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-14T16:07:46.822276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Kisah Tentang Api Unggun dan Pendingin Ruangan Raksasa",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/igloo.md",
+      "lastModifiedDate": "2025-06-14T16:24:23.015211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Hikayat Kristal Garam yang Menolak Bekerja Sama",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/ikan_asin.md",
+      "lastModifiedDate": "2025-06-14T15:56:53.702685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Kisah Tentang Harmoni yang Direbus dan Dipanggang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-14T20:00:42.859414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Kisah Tentang Terasi dan Kehancuran Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-14T17:09:11.237599+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Ketika Takdir Dijual Seharga Semangkuk Bakso",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-14T15:38:05.509213+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Gerakan Janggal di Persimpangan Nasib",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-14T19:03:01.472678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Di Balik Sebuah Gagang Pacul yang Patah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/irigasi.md",
+      "lastModifiedDate": "2025-06-14T18:29:07.405442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Sebuah Krisis Berbahan Dasar Tepung dan Gula Merah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-14T19:57:42.080172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Kisah Manis yang Menyelamatkan Kewarasan Kolektif",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/jaringan_server.md",
+      "lastModifiedDate": "2025-06-14T18:04:06.794213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Saus Tujuh Puluh Tujuh Lapis dan Keruntuhan Logika",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/junk_food.md",
+      "lastModifiedDate": "2025-06-14T16:44:33.841473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein.md",
+      "title": "Sebuah Desa di Ambang Kehampaan Fisika",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kafein.md",
+      "lastModifiedDate": "2025-06-14T19:24:01.494425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Sebuah Teori Tentang Garis Lurus",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-14T17:16:52.129179+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Kisah Tentang Definisi yang Hampir Mengakhiri Segalanya",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kamus.md",
+      "lastModifiedDate": "2025-06-14T15:32:05.767206+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Kisah Benda Panjang yang Hampir Menenggelamkan Sebuah Desa",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kapal_selam.md",
+      "lastModifiedDate": "2025-06-14T19:37:15.438149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Simfoni Keropos Kota Kami",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/karat_logam.md",
+      "lastModifiedDate": "2025-06-14T16:43:00.887523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Ketika Sebuah Kota Hampir Kehilangan Pegangannya",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/karet_gelang.md",
+      "lastModifiedDate": "2025-06-14T16:33:21.021667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Sebuah Polemik Tentang Kardus dan Benang Emas",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/karnaval.md",
+      "lastModifiedDate": "2025-06-14T18:36:29.355420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Riwayat Singkat Kejatuhan Peradaban Gantungan Kunci",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-14T17:06:12.685217+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Kisah Tentang Asap dan Kenangan yang Hampir Bangkrut",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-14T18:54:03.307184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Ketika Atap Rumah Menjadi Kanvas Seni",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kebosanan.md",
+      "lastModifiedDate": "2025-06-14T15:27:23.530305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Ketika Senyum Menjadi Barang Langka",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kedinginan.md",
+      "lastModifiedDate": "2025-06-14T22:05:10.182850+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Konspirasi Sendok Garpu dan Nasib Sebuah Peradaban Semangka",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kegalauan.md",
+      "lastModifiedDate": "2025-06-14T19:13:27.110939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Krisis Air Mineral Bukan Lagi Tentang Mineralnya",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kehausan.md",
+      "lastModifiedDate": "2025-06-14T16:35:23.982238+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Satu Piring Saja Cukup Untuk Kiamat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kekenyangan.md",
+      "lastModifiedDate": "2025-06-14T18:37:55.667059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Kisah Tentang Notifikasi yang Punya Sayap",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kelelawar.md",
+      "lastModifiedDate": "2025-06-14T16:04:38.129876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Tragedi Dua Meter dan Sebungkus Mi Instan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-14T16:18:24.160306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Kisah Ketika Tulang Belulang Menjadi Taruhan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-14T16:28:55.299350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Tatanan Universal Runtuh Akibat Geometri Krustasea",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kepiting.md",
+      "lastModifiedDate": "2025-06-14T18:13:03.139288+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Ode untuk Garam yang Hilang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/keripik.md",
+      "lastModifiedDate": "2025-06-14T19:04:29.483754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Kisah Tentang Sahabat Terbaik yang Tidak Pernah Ada",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kesepian.md",
+      "lastModifiedDate": "2025-06-14T16:36:56.819746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Ketika Ketenangan Menjadi Masalah Terbesar Kami",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-14T15:55:27.182894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Sebuah Risalah Tentang Citarasa dan Kewarasan yang Hampir Lenyap",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/klub_debat.md",
+      "lastModifiedDate": "2025-06-14T15:17:37.019189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Riwayat Genangan Air yang Nyaris Menenggelamkan Akal Sehat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kolam_renang.md",
+      "lastModifiedDate": "2025-06-14T19:31:28.598859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Ketika Tahu Menolak Gravitasi",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-14T18:49:37.310160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Kisah Genting Sebuah Dipan Jati",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-14T19:32:50.398294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Ketika Benda Dapur Menjadi Alasan Perpecahan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-14T15:51:49.071347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Ketika Patung Taman Berhenti Memberi Nasihat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kopi_instan.md",
+      "lastModifiedDate": "2025-06-14T19:00:04.773436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Kisah Tentang Garis dan Niat Baik yang Tersesat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-14T18:33:31.831545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Ketika Fondasi Peradaban Bergeser Tiga Derajat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-14T17:44:20.320185+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Sebuah Ode untuk Getaran dan Retakan di Dinding",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-14T16:22:54.214262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Seekor Nyamuk Bisa Mengubah Segalanya",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-14T17:35:14.212561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sejarah Singkat Suara Desis yang Mengguncang Dunia",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-14T17:13:50.550426+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Teori Konspirasi Angin dan Runtuhnya Ekonomi Lokal",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-14T18:26:09.150513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Kronik Manis di Ambang Kehancuran",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/lebah.md",
+      "lastModifiedDate": "2025-06-14T16:27:26.005083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Krisis Gravitasi Lokal Akibat Salah Pilih Minyak Goreng",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-14T18:21:49.314979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Seekor Mamalia dan Keruntuhan Logika Kolektif",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-14T15:41:08.790493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Gravitasi Ternyata Cuma Opini",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-14T15:44:13.906641+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Kiamat Kecil di Pintu Kulkas",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/makanan_beku.md",
+      "lastModifiedDate": "2025-06-14T15:47:21.298855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Kisah Tentang Garam yang Tak Lagi Menyatukan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/makanan_impor.md",
+      "lastModifiedDate": "2025-06-14T17:32:10.407002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Sejarah Singkat Keruntuhan Sebuah Peradaban yang Manis",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/manisan.md",
+      "lastModifiedDate": "2025-06-14T19:59:10.984809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Kisah Tentang Tusuk Sate yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/manusia_purba.md",
+      "lastModifiedDate": "2025-06-14T19:34:18.624635+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Kisah Tentang Angin yang Ingin Pensiun Dini",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/marketing.md",
+      "lastModifiedDate": "2025-06-14T18:11:33.923375+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Manual Bertahan Hidup di Kota Paling Canggung Sedunia",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/medusa.md",
+      "lastModifiedDate": "2025-06-14T19:51:58.718889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Ketika Angin Berhenti Berhembus di Kota Kami",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-14T17:56:00.927952+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Kisah Ketika Gravitasi Terasa Sedikit Lebih Kuat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/mengantuk.md",
+      "lastModifiedDate": "2025-06-14T16:19:54.596342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Riwayat Singkat Sebuah Kota yang Hampir Lenyap Karena Alis yang Tak Bergerak",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/mental_baja.md",
+      "lastModifiedDate": "2025-06-14T16:01:33.569069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mentega.md",
+      "title": "Ketika Fondasi Moral dan Geologis Sama-Sama Goyah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/mentega.md",
+      "lastModifiedDate": "2025-06-14T16:13:55.541754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Kisah Angin Kencang dan Rambut yang Terlalu Sempurna",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/mesin_jet.md",
+      "lastModifiedDate": "2025-06-14T22:03:39.470674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Seni Membuat Roti dan Deru Piston yang Tidak Diharapkan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/mesin_uap.md",
+      "lastModifiedDate": "2025-06-14T19:35:48.367510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Seekor Sapi Jantan dan Fondasi Ekonomi yang Goyah",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/minotaur.md",
+      "lastModifiedDate": "2025-06-14T19:25:27.807012+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Kisah Ketika Akal Sehat Menguap Bersama Soda Terakhir",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-14T15:20:37.920128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kepastian Mengenai Nasib Kaus Kaki yang Hilang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/minuman_soda.md",
+      "lastModifiedDate": "2025-06-14T19:08:59.245585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Kisah Tentang Ketenangan yang Hampir Gosong",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-14T18:32:00.653721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Ketika Sendok Terasa Hampa",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-14T15:13:01.310413+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Kisah Aroma yang Hampir Meruntuhkan Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-14T15:42:39.643728+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Seekor Reptil dan Krisis Moneter Lokal",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-14T15:53:57.672846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Kisah Tentang Tulang yang Salah Paham",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/neanderthal.md",
+      "lastModifiedDate": "2025-06-14T18:57:03.662479+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Sebuah Kisah Tentang Aspal yang Rapuh dan Kopi yang Terlalu Cepat Dingin",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-14T17:18:22.841341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Ketika Waras Menjadi Barang Langka",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/pabrik.md",
+      "lastModifiedDate": "2025-06-14T16:47:27.236554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Ketika Spatula Lebih Penting dari Segalanya",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-14T19:05:59.259610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Manifesto Geometris di Persimpangan Jalan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/papan_reklame.md",
+      "lastModifiedDate": "2025-06-14T15:10:00.836353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Hari Ketika Semua Orang Merasa Terlalu Baik-Baik Saja",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/paracetamol.md",
+      "lastModifiedDate": "2025-06-14T17:19:50.958257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Kisah Tentang Kerenyahan yang Hampir Hilang Selamanya",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-14T17:27:33.542434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Sendok Garpu Menjadi Misteri Terbesar",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-14T16:31:55.003584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Kiamat Kecil Beraroma Bumbu Kacang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-14T18:05:38.603881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Ketika Garis Lurus Mulai Bengkok",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-14T17:54:37.059869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Satu-Satunya Gerobak yang Mengalahkan Waktu",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-14T17:30:35.582540+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Selembar Kertas yang Mengguncang Peradaban Rengginang Garing",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/percetakan.md",
+      "lastModifiedDate": "2025-06-14T16:06:10.342618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Ketika Ragi Menentukan Arah Pasar",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-14T18:51:09.583514+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Epos tentang Ambisi dan Kuah Kaldu",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-14T17:58:13.943687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Sebuah Teori Tentang Dadu dan Kedaulatan Warga",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-14T17:26:00.621804+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Saat Roti Sobek Menjadi Urusan Negara",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-14T16:48:52.943444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Kiamat Skala Kecamatan Dimulai dari Halaman Belakang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-14T17:29:12.223334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Kisah Tentang Sudut Siku-Siku dan Teh yang Patah Hati",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/piramid.md",
+      "lastModifiedDate": "2025-06-14T18:14:28.087002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Manifesto Rasa di Ujung Kelopak",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-14T17:42:50.903645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Risalah Mengenai Arah Hadap dan Kewarasan Kolektif",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-14T19:26:58.283853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Polemik Huruf di Gerbang Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-14T16:00:06.906079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Sebuah Kisah Tentang Sendok dan Garpu yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/restoran.md",
+      "lastModifiedDate": "2025-06-14T15:16:01.370230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Teori Tentang Ayam dan Konsekuensi Tak Terduga",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/roller_coaster.md",
+      "lastModifiedDate": "2025-06-14T17:53:07.016009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Ketika Hijau Bukan Lagi Sekadar Warna",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/rumput.md",
+      "lastModifiedDate": "2025-06-14T19:40:13.353212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Sebuah Kota di Ambang Kiamat Karena Alasan Higienis",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-14T19:07:26.606429+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Manifesto Sebuah Sumbatan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/saluran_got.md",
+      "lastModifiedDate": "2025-06-14T17:12:20.308228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Anomali Seismik di Jam Makan Siang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-14T16:09:17.445694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Sebuah Kisah Tentang Pertanyaan Fundamental dan Saus Mentega",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/seafood.md",
+      "lastModifiedDate": "2025-06-14T18:58:34.096069+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Sebuah Swafoto dan Retaknya Fondasi Realita",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/selfie.md",
+      "lastModifiedDate": "2025-06-14T17:33:42.754872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Ketika Sendok Kopi Menjadi Misteri Kosmik",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-14T22:06:40.704333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Kisah Ketika Fondasi Peradaban Terlipat Empat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/serbet_meja.md",
+      "lastModifiedDate": "2025-06-14T18:40:50.299925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Kisah Tentang Bagaimana Sebuah Warna Hampir Melenyapkan Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-14T19:46:00.237671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Satu-satunya Benda yang Mampu Membelah Desa Kami",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/sirkus.md",
+      "lastModifiedDate": "2025-06-14T19:15:00.250443+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Ketika Seluruh Ide Cemerlang Menguap Begitu Saja",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/skuter.md",
+      "lastModifiedDate": "2025-06-14T18:15:55.833156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Kepanikan Kolektif Akibat Kaldu yang Kurang Nendang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/sop_ayam.md",
+      "lastModifiedDate": "2025-06-14T16:16:54.089598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Kisah Getaran Sendok dan Garpu",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/sop_buntut.md",
+      "lastModifiedDate": "2025-06-14T16:25:56.163267+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Kisah Tentang Frekuensi yang Hampir Membelah Sebuah Kelurahan",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-14T19:28:29.056618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Kisah Ikan Mentah dan Prinsip yang Matang",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/sushisashimi.md",
+      "lastModifiedDate": "2025-06-14T18:52:38.290367+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Catatan Tentang Keruntuhan yang Hampir Terjadi",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/taksi.md",
+      "lastModifiedDate": "2025-06-14T16:03:05.929821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Benda Bundar Penyebab Perpecahan Fatal",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/taman_bermain.md",
+      "lastModifiedDate": "2025-06-14T17:50:10.578769+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Babad Resmi Kelurahan Paling Bingung Sedunia",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-14T15:14:26.236912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Kisah Ketika Nasi Menjadi Terlalu Sempurna",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-14T18:10:02.860584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Sebuah Polemik Mengenai Suhu Ideal",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/termos.md",
+      "lastModifiedDate": "2025-06-14T16:15:25.700996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Kegemilangan yang Terjebak di Tengah Pipa",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/terowongan.md",
+      "lastModifiedDate": "2025-06-14T18:08:36.572628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Krisis yang Lahir dari Sebuah Bangku Kosong",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-14T17:02:26.283136+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Ketika Aluminium Lebih Berharga dari Akal Sehat",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/topi_timah.md",
+      "lastModifiedDate": "2025-06-14T16:30:26.077965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Perihal Goyahnya Fondasi Peradaban",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/traktor.md",
+      "lastModifiedDate": "2025-06-14T15:36:38.993886+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Tragedi Efisiensi di Tepi Sungai",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/travel_murah.md",
+      "lastModifiedDate": "2025-06-14T16:21:26.781363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Kisah Kejatuhan Sebuah Kota Akibat Alergi Bawang Putih",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/vampir.md",
+      "lastModifiedDate": "2025-06-14T16:46:01.578469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Kisah Tentang Ambisi yang Terlalu Larut",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/vitamin_C.md",
+      "lastModifiedDate": "2025-06-14T15:19:08.637099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Sebuah Ode untuk Sabun dan Keruntuhan Peradaban Lokal",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-14T17:41:20.742626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Satu-Satunya Alasan Kita Ada Telah Tiada",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/warung_pojok.md",
+      "lastModifiedDate": "2025-06-14T17:24:24.825626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Kisah Ketika Energi Satu Kota Mendadak Lenyap",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/zat_besi.md",
+      "lastModifiedDate": "2025-06-14T15:39:32.596946+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Kisah Ketika Garam Himalaya Hampir Menjadi Mata Uang Tunggal",
+      "path": "Cerita Baru/Kotaku Hampir Bubar/zombie.md",
+      "lastModifiedDate": "2025-06-14T18:18:54.007186+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 933,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 933,
+  "lastUpdated": "2025-06-15T01:33:24.056658+00:00"
+}

@@ -39,6 +39,13 @@
       "totalReadingTimeMinutes": 913
     },
     {
+      "name": "Bahan Makanan Pokok",
+      "path": "Cerita Baru/Bahan Makanan Pokok",
+      "metadataPath": "Cerita Baru/Bahan Makanan Pokok/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 922
+    },
+    {
       "name": "Cara Menghasilkan Uang",
       "path": "Cerita Baru/Cara Menghasilkan Uang",
       "metadataPath": "Cerita Baru/Cara Menghasilkan Uang/meta.json",
@@ -109,6 +116,20 @@
       "totalReadingTimeMinutes": 943
     },
     {
+      "name": "Kotaku Hampir Bubar",
+      "path": "Cerita Baru/Kotaku Hampir Bubar",
+      "metadataPath": "Cerita Baru/Kotaku Hampir Bubar/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 933
+    },
+    {
+      "name": "Krisis Nasional",
+      "path": "Cerita Baru/Krisis Nasional",
+      "metadataPath": "Cerita Baru/Krisis Nasional/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 926
+    },
+    {
       "name": "Mie Instan Rasa Baru",
       "path": "Cerita Baru/Mie Instan Rasa Baru",
       "metadataPath": "Cerita Baru/Mie Instan Rasa Baru/meta.json",
@@ -167,7 +188,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 6705,
-  "totalReadingTimeMinutes": 30305,
-  "lastUpdated": "2025-06-13T22:13:50.010350+00:00"
+  "totalFileCount": 7305,
+  "totalReadingTimeMinutes": 33086,
+  "lastUpdated": "2025-06-15T01:33:24.286863+00:00"
 }
