@@ -1,0 +1,1412 @@
+{
+  "name": "Kehidupan Prasejarah",
+  "path": "Cerita Baru/Kehidupan Prasejarah",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Obsesi Karet Bundar di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-16T14:06:48.794719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Kisah Tentang Umbi Paling Berpengaruh dalam Sejarah Seni Lukis Gua",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-16T14:33:46.710480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Sebuah Batu dan Kesalahpahaman Paling Produktif dalam Sejarah",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Beras.md",
+      "lastModifiedDate": "2025-06-16T18:10:31.568448+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Ketika Otak Mulai Mengencer",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Cendol.md",
+      "lastModifiedDate": "2025-06-16T15:10:49.852684+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Artefak Legendaris dari Lembah Batu Runcing",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-16T18:31:22.952409+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Sebuah Obsesi Mengenai Sirip dan Martabat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-16T14:21:11.339224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Benda Aneh yang Mengguncang Lembah Dengkur",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Kalkulator.md",
+      "lastModifiedDate": "2025-06-16T18:48:25.331515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Ketika Gilingan Batu Mulai Berderak",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-16T16:42:58.923162+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Inovasi yang Terlalu Cepat Datangnya",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-16T19:05:46.888083+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Ketika Api Menjadi Terlalu Mudah",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Korek_Api.md",
+      "lastModifiedDate": "2025-06-16T17:01:44.300592+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Ketika Batu Saja Tidak Cukup",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Lem_Super.md",
+      "lastModifiedDate": "2025-06-16T19:01:08.772095+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Hari Ketika Pagi Menjadi Rumit",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-16T16:51:45.095670+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Ramalan yang Gatal di Punggung",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Nyamuk.md",
+      "lastModifiedDate": "2025-06-16T16:18:34.479785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Ketika Batu Saja Tidak Cukup Lagi",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Pelelangan.md",
+      "lastModifiedDate": "2025-06-16T14:22:52.408333+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Bongkahan Kenyal Pemicu Evolusi Pemikiran",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-16T16:07:29.470432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Kisah Tentang Langkah Kaki yang Tidak Lagi Sama",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-16T18:29:04.627854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Ketika Kilau Mengalahkan Ukuran Otot",
+      "path": "Cerita Baru/Kehidupan Prasejarah/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-16T16:01:05.350618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Revolusi Protein Nabati Pertama di Dunia",
+      "path": "Cerita Baru/Kehidupan Prasejarah/TempeTahu.md",
+      "lastModifiedDate": "2025-06-16T17:52:12.358783+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Pencerahan di Dinding Batu Lembah Sunyi",
+      "path": "Cerita Baru/Kehidupan Prasejarah/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-16T18:58:00.267076+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Tentang Kejernihan yang Mengguncang Lembah",
+      "path": "Cerita Baru/Kehidupan Prasejarah/air_putih.md",
+      "lastModifiedDate": "2025-06-16T15:43:20.928240+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Ketika Efisiensi Mengetuk Pintu Gua",
+      "path": "Cerita Baru/Kehidupan Prasejarah/alat_kantor.md",
+      "lastModifiedDate": "2025-06-16T17:47:33.051389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Ketika Dataran Menjadi Masalah Filosofis",
+      "path": "Cerita Baru/Kehidupan Prasejarah/alun-alun.md",
+      "lastModifiedDate": "2025-06-16T15:09:13.661233+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Riwayat Karier di Zaman Batu Kapur",
+      "path": "Cerita Baru/Kehidupan Prasejarah/anak_magang.md",
+      "lastModifiedDate": "2025-06-16T16:55:04.145816+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Ketika Argumen Hanya Sebatas Geraman",
+      "path": "Cerita Baru/Kehidupan Prasejarah/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-16T16:10:38.708329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Kesalahan Perhitungan yang Sangat Purba",
+      "path": "Cerita Baru/Kehidupan Prasejarah/angka_sial.md",
+      "lastModifiedDate": "2025-06-16T18:27:28.375638+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Ketika Menunggu Adalah Seni Bertahan Hidup Tertinggi",
+      "path": "Cerita Baru/Kehidupan Prasejarah/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-16T15:41:46.228172+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Masalah Perjamuan Agung yang Sedikit... Gatal",
+      "path": "Cerita Baru/Kehidupan Prasejarah/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-16T21:40:42.799929+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Sebuah Cerita Tentang Rasa Asin yang Menggugah Zaman",
+      "path": "Cerita Baru/Kehidupan Prasejarah/asinanacar.md",
+      "lastModifiedDate": "2025-06-16T17:30:49.197951+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Revolusi Sakit Kepala di Lembah Dengung",
+      "path": "Cerita Baru/Kehidupan Prasejarah/aspirin.md",
+      "lastModifiedDate": "2025-06-16T14:28:22.378244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Roda Bukan Jawaban Atas Segalanya",
+      "path": "Cerita Baru/Kehidupan Prasejarah/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-16T16:05:56.838922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Sebuah Inovasi yang Mendengkur Keras",
+      "path": "Cerita Baru/Kehidupan Prasejarah/babi_hutan.md",
+      "lastModifiedDate": "2025-06-16T19:04:18.706194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Gegap Gempita di Atas Sungai Purba",
+      "path": "Cerita Baru/Kehidupan Prasejarah/bajak_laut.md",
+      "lastModifiedDate": "2025-06-16T15:57:21.487536+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Ketika Ambisi Berbau Lebih Tajam dari Kenyataan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-16T16:25:02.721420+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Sebuah Ambisi Basah di Tepian Sungai Purba",
+      "path": "Cerita Baru/Kehidupan Prasejarah/baju_selam.md",
+      "lastModifiedDate": "2025-06-16T17:24:14.094552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Sebuah Kisah Tentang Bubuk Putih dan Peradaban yang Mengembang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/baking_soda.md",
+      "lastModifiedDate": "2025-06-16T17:08:08.766493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Misteri Kehangatan yang Bikin Pusing Tujuh Bukit",
+      "path": "Cerita Baru/Kehidupan Prasejarah/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-16T17:37:52.795356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Ketika Semangat Bisa Disentuh dengan Jari",
+      "path": "Cerita Baru/Kehidupan Prasejarah/baterai.md",
+      "lastModifiedDate": "2025-06-16T21:58:17.083304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Tentang Seekor Ikan yang Menolak Pensiun",
+      "path": "Cerita Baru/Kehidupan Prasejarah/beton.md",
+      "lastModifiedDate": "2025-06-16T15:40:05.954784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Sebuah Teori Mengenai Benda Langit yang Lengket",
+      "path": "Cerita Baru/Kehidupan Prasejarah/bintang_laut.md",
+      "lastModifiedDate": "2025-06-16T17:42:50.316449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Halte Terakhir Sebelum Zaman Es",
+      "path": "Cerita Baru/Kehidupan Prasejarah/bis_kota.md",
+      "lastModifiedDate": "2025-06-16T18:20:48.340998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Kisah Ranting yang Mengubah Segalanya",
+      "path": "Cerita Baru/Kehidupan Prasejarah/bonsai.md",
+      "lastModifiedDate": "2025-06-16T14:45:58.058320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Kala Iga Mamut Tak Lagi Cukup",
+      "path": "Cerita Baru/Kehidupan Prasejarah/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-16T14:25:11.834752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Roti Panggang Penentu Peradaban",
+      "path": "Cerita Baru/Kehidupan Prasejarah/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-16T15:52:28.944044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Kisah Ketika Batu Bukan Lagi Benda Paling Keras",
+      "path": "Cerita Baru/Kehidupan Prasejarah/bumper_cars.md",
+      "lastModifiedDate": "2025-06-16T21:55:16.215925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Ketika Leluhur Kita Salah Mengartikan Wangi Kesuksesan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-16T22:09:05.523584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Tentang Benda Aneh yang Selalu Menatap ke Atas",
+      "path": "Cerita Baru/Kehidupan Prasejarah/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:19:03.943269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Kisah Tentang Mahakarya yang Selalu Gagal Terbang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-16T21:43:58.030817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Penemuan Agung yang Membuat Perut Melilit",
+      "path": "Cerita Baru/Kehidupan Prasejarah/cabai.md",
+      "lastModifiedDate": "2025-06-16T18:59:33.276564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Sebuah Inovasi Fundamental Tentang Kenyamanan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/capybara.md",
+      "lastModifiedDate": "2025-06-16T16:26:35.252903+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Ketika Daging Menolak Menjadi Basi",
+      "path": "Cerita Baru/Kehidupan Prasejarah/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-16T15:58:52.283162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Bintik Hitam dan Reputasi di Tepi Sungai Purba",
+      "path": "Cerita Baru/Kehidupan Prasejarah/caviar.md",
+      "lastModifiedDate": "2025-06-16T16:02:41.036558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Hikayat Bunga Para Pencerita",
+      "path": "Cerita Baru/Kehidupan Prasejarah/cengkeh.md",
+      "lastModifiedDate": "2025-06-16T18:54:42.678697+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Sebuah Kisah Tentang Gravitasi dan Tekanan Sosial",
+      "path": "Cerita Baru/Kehidupan Prasejarah/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-16T18:39:23.329509+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Ketika Mode Belum Ditemukan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/cosplay.md",
+      "lastModifiedDate": "2025-06-16T16:48:23.457235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Ketika Sebuah Daftar Belanja Melahirkan Aksara",
+      "path": "Cerita Baru/Kehidupan Prasejarah/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-16T16:50:10.080357+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dadu.md",
+      "title": "Benda Kotak Penentu Nasib Suku",
+      "path": "Cerita Baru/Kehidupan Prasejarah/dadu.md",
+      "lastModifiedDate": "2025-06-16T14:56:18.604967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Sebuah Dilema Tentang Api dan Ikan Beku",
+      "path": "Cerita Baru/Kehidupan Prasejarah/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-16T17:13:00.735618+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Kisah Tentang Rasa yang Jatuh dari Langit",
+      "path": "Cerita Baru/Kehidupan Prasejarah/daun_kering.md",
+      "lastModifiedDate": "2025-06-16T17:53:51.368137+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Kisah Gading yang Menemukan Takdirnya Kembali",
+      "path": "Cerita Baru/Kehidupan Prasejarah/daur_ulang.md",
+      "lastModifiedDate": "2025-06-16T17:06:37.557453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Sebuah Diskursus Mengenai Perut yang Keroncongan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-16T17:27:31.510200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Ketika Dinding Gua Lebih Menarik Daripada Mamut",
+      "path": "Cerita Baru/Kehidupan Prasejarah/drama_berseri.md",
+      "lastModifiedDate": "2025-06-16T18:53:07.505028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Sebuah Perkara Benda Keras Beraroma Rumit",
+      "path": "Cerita Baru/Kehidupan Prasejarah/durian.md",
+      "lastModifiedDate": "2025-06-16T16:13:55.119541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Tentang Sebuah Batu dan Keyakinan yang Terlalu Kuat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/efek_placebo.md",
+      "lastModifiedDate": "2025-06-16T14:32:13.983962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Sebuah Mangkuk Demi Kesejukan Semesta",
+      "path": "Cerita Baru/Kehidupan Prasejarah/es_campur.md",
+      "lastModifiedDate": "2025-06-16T18:51:29.638179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Sebuah Inovasi yang Terlalu Dingin untuk Masanya",
+      "path": "Cerita Baru/Kehidupan Prasejarah/es_krim.md",
+      "lastModifiedDate": "2025-06-16T16:39:54.310979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Kisah Tentang Batu yang Lebih Penting dari Teori Seni",
+      "path": "Cerita Baru/Kehidupan Prasejarah/fans_club.md",
+      "lastModifiedDate": "2025-06-16T17:56:11.715871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Seni Mengetuk Batu dan Resep Sup Purba",
+      "path": "Cerita Baru/Kehidupan Prasejarah/food_court.md",
+      "lastModifiedDate": "2025-06-16T21:49:24.916229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Benda Paling Modern dari Zaman Paling Kuno",
+      "path": "Cerita Baru/Kehidupan Prasejarah/fosil.md",
+      "lastModifiedDate": "2025-06-16T15:55:39.176470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Ketika Masa Depan Terasa Agak Licin",
+      "path": "Cerita Baru/Kehidupan Prasejarah/ganggang.md",
+      "lastModifiedDate": "2025-06-16T16:41:26.560220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Kisah Tentang Ambisi Memisahkan Daratan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/geografi.md",
+      "lastModifiedDate": "2025-06-16T17:34:44.703175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Skandal Besar Pertama dalam Sejarah Peradaban",
+      "path": "Cerita Baru/Kehidupan Prasejarah/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-16T17:05:00.700350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Anomali Kristal di Lembah Dengkur",
+      "path": "Cerita Baru/Kehidupan Prasejarah/gula_pasir.md",
+      "lastModifiedDate": "2025-06-16T21:53:43.647325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Ketika Glug Menemukan Rasa yang Lebih Baik dari Daging Gosong",
+      "path": "Cerita Baru/Kehidupan Prasejarah/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-16T18:25:50.058356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Ketika Arwah Butuh Cemilan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/halloween.md",
+      "lastModifiedDate": "2025-06-16T15:54:00.016021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Sebuah Kisah Tentang Aroma yang Lebih Tua Dari Roti Panggang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/hantu.md",
+      "lastModifiedDate": "2025-06-16T18:04:07.397004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Sebuah Traktat Tentang Kesabaran dan Leher yang Terlalu Panjang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/hewan_purba.md",
+      "lastModifiedDate": "2025-06-16T17:50:41.265077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Ketika Ubi Belajar Berenang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/hidroponik.md",
+      "lastModifiedDate": "2025-06-16T19:07:20.300545+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Revolusi Seorang Pria Licin",
+      "path": "Cerita Baru/Kehidupan Prasejarah/higienitas.md",
+      "lastModifiedDate": "2025-06-16T14:47:36.995822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Ritual Penentu Nasib di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/hompimpa.md",
+      "lastModifiedDate": "2025-06-16T14:09:55.281244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Ketika Kelapa Jatuh Menjadi Urusan Serius",
+      "path": "Cerita Baru/Kehidupan Prasejarah/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-16T15:05:51.583254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Kisah Revolusi Properti di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/igloo.md",
+      "lastModifiedDate": "2025-06-16T15:23:55.966811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Epik tentang Kekeringan dan Kelezatan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/ikan_asin.md",
+      "lastModifiedDate": "2025-06-16T14:54:40.568019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Masalah Bersisik di Fajar Peradaban",
+      "path": "Cerita Baru/Kehidupan Prasejarah/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-16T19:11:47.531276+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Gengsi Setajam Gigi Gergaji",
+      "path": "Cerita Baru/Kehidupan Prasejarah/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-16T16:12:20.190819+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Sebuah Kesalahpahaman Spiral Tentang Asal-Usul",
+      "path": "Cerita Baru/Kehidupan Prasejarah/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-16T14:36:53.138262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Tarian yang Menentukan Nasib Perut",
+      "path": "Cerita Baru/Kehidupan Prasejarah/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-16T18:12:07.015958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Ketika Nenek Moyang Mengalahkan Musim Kering dengan Ambisi yang Berlebihan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/irigasi.md",
+      "lastModifiedDate": "2025-06-16T17:36:16.683951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Sebuah Revolusi Bulat dan Kenyal",
+      "path": "Cerita Baru/Kehidupan Prasejarah/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-16T19:08:56.081105+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Epik tentang Gema yang Tersendat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/jaringan_server.md",
+      "lastModifiedDate": "2025-06-16T17:09:53.940460+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebuah Revolusi Rasa di Zaman Batu Gosong",
+      "path": "Cerita Baru/Kehidupan Prasejarah/junk_food.md",
+      "lastModifiedDate": "2025-06-16T15:46:19.412968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Kisah Tentang Pagi yang Datang Terlambat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kafein.md",
+      "lastModifiedDate": "2025-06-16T18:32:55.564722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Sebuah Kotak yang Mengubah Definisi Berburu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-16T16:20:07.008432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Masalah Besar Akibat Satu Goresan di Dinding",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kamus.md",
+      "lastModifiedDate": "2025-06-16T14:30:39.167611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Ambisi Basah Seorang Pemikir Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kapal_selam.md",
+      "lastModifiedDate": "2025-06-16T21:59:50.339244+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Batu Terbaik di Dunia Mulai Bersin",
+      "path": "Cerita Baru/Kehidupan Prasejarah/karat_logam.md",
+      "lastModifiedDate": "2025-06-16T15:44:49.344670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Ketika Cacing Mengubah Segalanya",
+      "path": "Cerita Baru/Kehidupan Prasejarah/karet_gelang.md",
+      "lastModifiedDate": "2025-06-16T15:33:46.635732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Sebuah Inovasi yang Sedikit Berisik dan Agak Lengket",
+      "path": "Cerita Baru/Kehidupan Prasejarah/karnaval.md",
+      "lastModifiedDate": "2025-06-16T17:44:33.630652+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Kisah Tentang Beban Batu yang Berkilau",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-16T16:09:09.607161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Kisah Tentang Asap yang Lebih Bergengsi dari Daging Panggang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-16T18:02:33.648761+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Inovasi yang Tidak Direncanakan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kebosanan.md",
+      "lastModifiedDate": "2025-06-16T14:26:47.525053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Ketika Menggigil Menjadi Gaya Hidup",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kedinginan.md",
+      "lastModifiedDate": "2025-06-16T21:47:52.099028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Ketika Pikiran Lebih Berat dari Gada",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kegalauan.md",
+      "lastModifiedDate": "2025-06-16T18:22:29.399349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Babad Kerikil Bulat Sempurna",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kehausan.md",
+      "lastModifiedDate": "2025-06-16T15:36:49.454628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Sebuah Dilema Daging Pasca Perburuan Akbar",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kekenyangan.md",
+      "lastModifiedDate": "2025-06-16T17:46:00.968437+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Ketika Kepak Sayap Mengalahkan Kekuatan Otot",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kelelawar.md",
+      "lastModifiedDate": "2025-06-16T15:02:39.772242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Sebuah Risalah tentang Dinamika Properti di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-16T15:17:11.598958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Sengketa Tulang Rawan di Lembah Senja",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-16T15:28:47.828301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Ketika Arah Menjadi Masalah Pribadi",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kepiting.md",
+      "lastModifiedDate": "2025-06-16T17:19:27.418600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Kisah Tentang Batu yang Mengubah Segalanya",
+      "path": "Cerita Baru/Kehidupan Prasejarah/keripik.md",
+      "lastModifiedDate": "2025-06-16T18:13:42.357959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Proyek Ambisius Penghuni Gua Nomor Tujuh",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kesepian.md",
+      "lastModifiedDate": "2025-06-16T15:38:28.650405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Sebuah Kesalahan Duplikasi di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-16T14:53:02.402220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Argumen yang Menghangatkan Jiwa dan Raga",
+      "path": "Cerita Baru/Kehidupan Prasejarah/klub_debat.md",
+      "lastModifiedDate": "2025-06-16T14:16:23.583058+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Sebuah Gagasan yang Agak Basah",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kolam_renang.md",
+      "lastModifiedDate": "2025-06-16T18:40:57.148285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Ketika Jejak Lebih Berharga dari Daging",
+      "path": "Cerita Baru/Kehidupan Prasejarah/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-16T17:57:52.203625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Tentang Elevasi dan Ruang Hampa yang Dihasratkan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-16T18:42:39.325762+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Sebuah Revolusi Artistik di Atas Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-16T14:49:12.469005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Ritual Pagi yang Mengguncang Lempeng Tektonik",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kopi_instan.md",
+      "lastModifiedDate": "2025-06-16T18:08:54.126129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Revolusi yang Tak Tercatat dalam Sejarah",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-16T17:41:12.057662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Dan Takdir Pun Berbentuk Kotak",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-16T21:52:13.178803+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Ketika Rasa Menjadi Masalah Utama",
+      "path": "Cerita Baru/Kehidupan Prasejarah/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-16T15:22:15.728847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Simfoni Zaman Batu yang Kurang Merdu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-16T21:50:52.817385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Kisah Tentang Cahaya yang Terlalu Ambisius",
+      "path": "Cerita Baru/Kehidupan Prasejarah/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-16T16:17:00.381610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Sebuah Polemik Geometris di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-16T17:33:10.192446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Ketika Berpikir Menjadi Masalah Utama",
+      "path": "Cerita Baru/Kehidupan Prasejarah/lebah.md",
+      "lastModifiedDate": "2025-06-16T15:27:15.257881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Revolusi Lembap dari Gua Dengkur",
+      "path": "Cerita Baru/Kehidupan Prasejarah/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-16T17:29:14.050956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Konsultasi Strategis di Tepi Samudera Purba",
+      "path": "Cerita Baru/Kehidupan Prasejarah/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-16T14:39:03.215174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Kisah Tentang Api, Gaya, dan Sedikit Kesalahpahaman Geologis",
+      "path": "Cerita Baru/Kehidupan Prasejarah/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-16T14:42:09.234881+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Gairah Gastronomi Uggo yang Membeku",
+      "path": "Cerita Baru/Kehidupan Prasejarah/makanan_beku.md",
+      "lastModifiedDate": "2025-06-16T14:44:22.793168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Momen Ketika Globalisasi Datang Terlalu Cepat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/makanan_impor.md",
+      "lastModifiedDate": "2025-06-16T16:36:04.312562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Ketika Gigi Manis Mengguncang Lempeng Tektonik",
+      "path": "Cerita Baru/Kehidupan Prasejarah/manisan.md",
+      "lastModifiedDate": "2025-06-16T19:10:23.305168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Sebuah Batu dan Kerumitan yang Tidak Perlu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/manusia_purba.md",
+      "lastModifiedDate": "2025-06-16T18:44:26.706844+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Revolusi dalam Seni Memukul Kepala",
+      "path": "Cerita Baru/Kehidupan Prasejarah/marketing.md",
+      "lastModifiedDate": "2025-06-16T17:17:55.698394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Patung Adalah Masalah Serius",
+      "path": "Cerita Baru/Kehidupan Prasejarah/medusa.md",
+      "lastModifiedDate": "2025-06-16T19:02:43.214647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Sebuah Teori Tentang Punahnya Dinosaurus yang Lebih Masuk Akal",
+      "path": "Cerita Baru/Kehidupan Prasejarah/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-16T16:59:57.018653+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Sebuah Risalah Mengenai Gravitasi dan Bantal Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/mengantuk.md",
+      "lastModifiedDate": "2025-06-16T15:18:53.107731+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Mamut yang Merenungi Nasib Alam Semesta",
+      "path": "Cerita Baru/Kehidupan Prasejarah/mental_baja.md",
+      "lastModifiedDate": "2025-06-16T14:59:24.739980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mentega.md",
+      "title": "Penemuan Gumpalan Kuning yang Mengguncang Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/mentega.md",
+      "lastModifiedDate": "2025-06-16T15:12:31.936941+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Kisah Tentang Batu yang Ingin Terbang Cepat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/mesin_jet.md",
+      "lastModifiedDate": "2025-06-16T21:42:25.225118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Kisah Tentang Kekuatan Gebukan dan Hembusan Suci",
+      "path": "Cerita Baru/Kehidupan Prasejarah/mesin_uap.md",
+      "lastModifiedDate": "2025-06-16T18:46:05.085000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Kisah Sakit Kepala Pertama di Dunia",
+      "path": "Cerita Baru/Kehidupan Prasejarah/minotaur.md",
+      "lastModifiedDate": "2025-06-16T18:34:28.433575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Revolusi Desis di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-16T14:19:33.260682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Sebuah Revolusi Rasa di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/minuman_soda.md",
+      "lastModifiedDate": "2025-06-16T21:56:48.346458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Ketika Daging Tak Lagi Gosong",
+      "path": "Cerita Baru/Kehidupan Prasejarah/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-16T17:39:34.104158+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Ketika Langit-langit Mulut Mulai Punya Tujuan Hidup",
+      "path": "Cerita Baru/Kehidupan Prasejarah/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-16T14:11:29.745246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Kisah Tentang Resep Dendeng yang Sedikit Terlalu Berhasil",
+      "path": "Cerita Baru/Kehidupan Prasejarah/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-16T14:40:37.394012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Perihal Sendawa Berbau Belerang dan Keluhan Pagi Hari",
+      "path": "Cerita Baru/Kehidupan Prasejarah/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-16T14:51:25.541809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Sebuah Benda Persegi dan Konsekuensi Kosmiknya",
+      "path": "Cerita Baru/Kehidupan Prasejarah/neanderthal.md",
+      "lastModifiedDate": "2025-06-16T18:05:39.642911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Kisah Tentang Daging yang Tak Pernah Basi",
+      "path": "Cerita Baru/Kehidupan Prasejarah/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-16T16:21:43.668271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Sebuah Revolusi Berbentuk Sempurna",
+      "path": "Cerita Baru/Kehidupan Prasejarah/pabrik.md",
+      "lastModifiedDate": "2025-06-16T15:49:20.650480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Ketika Batu Saja Tidak Cukup",
+      "path": "Cerita Baru/Kehidupan Prasejarah/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-16T18:15:12.220472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Pesan Pertama di Atas Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/papan_reklame.md",
+      "lastModifiedDate": "2025-06-16T14:08:19.243679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sakit Kepala yang Melahirkan Filsafat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/paracetamol.md",
+      "lastModifiedDate": "2025-06-16T16:23:23.258405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Ketika Bumbu Masakan Menjadi Terlalu Rumit",
+      "path": "Cerita Baru/Kehidupan Prasejarah/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-16T16:31:20.335498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Langit Bersin dan Mamut Pindah Kontrakan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-16T15:32:01.130280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Kisah Tentang Lelaki yang Mengubah Dunia dengan Duduk Diam",
+      "path": "Cerita Baru/Kehidupan Prasejarah/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-16T17:11:29.808957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sebuah Kesalahan yang Direstui Takdir",
+      "path": "Cerita Baru/Kehidupan Prasejarah/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-16T16:58:19.184894+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Saus yang Mengguncang Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-16T16:34:33.356822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Batu yang Beranak Pinak",
+      "path": "Cerita Baru/Kehidupan Prasejarah/percetakan.md",
+      "lastModifiedDate": "2025-06-16T15:04:13.633646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Sebuah Teori Tentang Garis di Dinding Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-16T17:59:27.346062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Lompatan Kecil Bagi Seorang Manusia Purba",
+      "path": "Cerita Baru/Kehidupan Prasejarah/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-16T17:03:22.199513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Kisah Tentang Kepemilikan dan Batu-Batu yang Bikin Pusing",
+      "path": "Cerita Baru/Kehidupan Prasejarah/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-16T16:29:44.472159+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Sebuah Insiden Kecil Mengenai Api dan Politik Purba",
+      "path": "Cerita Baru/Kehidupan Prasejarah/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-16T15:50:50.390024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Dan Semuanya Dimulai Dari Buah yang Terlalu Tinggi",
+      "path": "Cerita Baru/Kehidupan Prasejarah/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-16T16:32:54.875558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Kisah Tentang Tumpukan Batu yang Sedikit Keterlaluan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/piramid.md",
+      "lastModifiedDate": "2025-06-16T17:20:58.407552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Proyek Estetika Pertama di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-16T16:46:07.538112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Ketika Batu Menjadi Lebih Berharga dari Daging",
+      "path": "Cerita Baru/Kehidupan Prasejarah/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-16T18:36:05.094887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Agenda Besar Tulang Paha",
+      "path": "Cerita Baru/Kehidupan Prasejarah/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-16T14:57:53.951256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Revolusi Kuliner Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/restoran.md",
+      "lastModifiedDate": "2025-06-16T14:14:45.857091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Solusi Vertikal untuk Masalah Horizontal",
+      "path": "Cerita Baru/Kehidupan Prasejarah/roller_coaster.md",
+      "lastModifiedDate": "2025-06-16T16:56:45.168002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Ketika Evolusi Mengambil Jalan yang Aneh",
+      "path": "Cerita Baru/Kehidupan Prasejarah/rumput.md",
+      "lastModifiedDate": "2025-06-16T18:50:03.354926+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Ketika Aroma Mengalahkan Ukuran Lembing",
+      "path": "Cerita Baru/Kehidupan Prasejarah/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-16T18:16:47.216863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Ketika Hujan Beraroma Tajam",
+      "path": "Cerita Baru/Kehidupan Prasejarah/saluran_got.md",
+      "lastModifiedDate": "2025-06-16T16:15:30.130876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Ketika Manusia Purba Menemukan Alasan untuk Berkeringat di Dalam Gua",
+      "path": "Cerita Baru/Kehidupan Prasejarah/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-16T15:07:33.653703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Ketika Daging Panggang Dianggap Kuno",
+      "path": "Cerita Baru/Kehidupan Prasejarah/seafood.md",
+      "lastModifiedDate": "2025-06-16T18:07:18.815387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Inovasi Terpenting Setelah Roda dan Api",
+      "path": "Cerita Baru/Kehidupan Prasejarah/selfie.md",
+      "lastModifiedDate": "2025-06-16T16:37:42.244063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Ketika Nyamuk Seukuran Pterodactyl Menginvasi Waktu Tidur Siang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-16T15:35:18.858334+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Revolusi Selembar Daun",
+      "path": "Cerita Baru/Kehidupan Prasejarah/serbet_meja.md",
+      "lastModifiedDate": "2025-06-16T17:49:10.824506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Kisah Serpihan Panas dan Batu yang Pandai Melompat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:56:22.007091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Ketika Hiburan Adalah Ujian Bertahan Hidup",
+      "path": "Cerita Baru/Kehidupan Prasejarah/sirkus.md",
+      "lastModifiedDate": "2025-06-16T18:24:10.594400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Ketika Batu Belajar Menggelinding",
+      "path": "Cerita Baru/Kehidupan Prasejarah/skuter.md",
+      "lastModifiedDate": "2025-06-16T17:22:34.663763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Kisah Tentang Kehangatan di Dalam Cekungan Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/sop_ayam.md",
+      "lastModifiedDate": "2025-06-16T15:15:32.415961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Sebuah Revolusi yang Direbus Perlahan",
+      "path": "Cerita Baru/Kehidupan Prasejarah/sop_buntut.md",
+      "lastModifiedDate": "2025-06-16T15:25:37.704580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Ketika Batu Belajar Berangkat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-16T18:37:45.785224+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Pencerahan Dingin di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/sushisashimi.md",
+      "lastModifiedDate": "2025-06-16T18:01:00.441657+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Ketika Seekor Dinosaurus Belajar Konsep Argotarif",
+      "path": "Cerita Baru/Kehidupan Prasejarah/taksi.md",
+      "lastModifiedDate": "2025-06-16T15:01:03.014431+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Ketika Tulang Mammoth Lebih Penting Dari Perut",
+      "path": "Cerita Baru/Kehidupan Prasejarah/taman_bermain.md",
+      "lastModifiedDate": "2025-06-16T16:53:25.030457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Inovasi Pertama yang Hampir Gagal Total",
+      "path": "Cerita Baru/Kehidupan Prasejarah/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-16T14:13:08.786719+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Ketika Kehangatan Menjadi Sedikit Terlalu Hangat",
+      "path": "Cerita Baru/Kehidupan Prasejarah/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-16T17:16:14.125861+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Kisah Tentang Sup yang Tidak Pernah Lagi Dingin",
+      "path": "Cerita Baru/Kehidupan Prasejarah/termos.md",
+      "lastModifiedDate": "2025-06-16T15:14:00.644932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Ketika Gema Belum Punya Nama",
+      "path": "Cerita Baru/Kehidupan Prasejarah/terowongan.md",
+      "lastModifiedDate": "2025-06-16T17:14:36.922843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Sebuah Revolusi yang Sangat Mulus",
+      "path": "Cerita Baru/Kehidupan Prasejarah/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-16T16:04:22.559631+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Ketika Langit Punya Opini Buruk",
+      "path": "Cerita Baru/Kehidupan Prasejarah/topi_timah.md",
+      "lastModifiedDate": "2025-06-16T15:30:25.630049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sebuah Masalah Geometris di Zaman Batu",
+      "path": "Cerita Baru/Kehidupan Prasejarah/traktor.md",
+      "lastModifiedDate": "2025-06-16T14:35:20.543119+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Ketika Agensi Perjalanan Pertama di Dunia Menawarkan Promo",
+      "path": "Cerita Baru/Kehidupan Prasejarah/travel_murah.md",
+      "lastModifiedDate": "2025-06-16T15:20:34.858564+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "vampir.md",
+      "title": "Misteri Tetangga Sebelah Gua",
+      "path": "Cerita Baru/Kehidupan Prasejarah/vampir.md",
+      "lastModifiedDate": "2025-06-16T15:47:50.989966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Senyuman Paling Tajam di Lembah Ngorok",
+      "path": "Cerita Baru/Kehidupan Prasejarah/vitamin_C.md",
+      "lastModifiedDate": "2025-06-16T14:18:00.023797+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Kisah Tentang Prioritas yang Terkalibrasi Ulang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-16T16:44:36.046821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Ketika Perut Lebih Dulu Berevolusi Dari Otak",
+      "path": "Cerita Baru/Kehidupan Prasejarah/warung_pojok.md",
+      "lastModifiedDate": "2025-06-16T16:28:02.942245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Sebuah Batu Merah dan Kekeliruan Fisiologis yang Cemerlang",
+      "path": "Cerita Baru/Kehidupan Prasejarah/zat_besi.md",
+      "lastModifiedDate": "2025-06-16T21:45:34.509444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Manual Bertahan Hidup dari Tetangga yang Aneh",
+      "path": "Cerita Baru/Kehidupan Prasejarah/zombie.md",
+      "lastModifiedDate": "2025-06-16T17:25:56.988769+00:00",
+      "readingTimeMinutes": 6
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 959,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 959,
+  "lastUpdated": "2025-06-16T22:20:17.176609+00:00"
+}

@@ -1,0 +1,1412 @@
+{
+  "name": "Bila Boss Anda Ternyata",
+  "path": "Cerita Baru/Bila Boss Anda Ternyata",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Rotasi Jabatan yang Sebenarnya",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-16T14:07:18.749403+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Ketika Kebaikan Memiliki Standar Operasional Prosedur",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-16T14:34:43.469345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Manajemen Krisis Butir Demi Butir",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Beras.md",
+      "lastModifiedDate": "2025-06-16T18:07:23.311444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Krisis Gula Aren di Lantai Tujuh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Cendol.md",
+      "lastModifiedDate": "2025-06-16T15:13:13.708006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Sebuah Kisah Tentang Titik Leleh Manajemen",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-16T18:28:48.140897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Kisah Sirip dan Ambisi di Lantai 27",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-16T14:21:26.986397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Laporan Kinerja yang Dihitung dengan Akurasi Sembilan Digit",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Kalkulator.md",
+      "lastModifiedDate": "2025-06-16T18:45:03.434889+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Rapat Pagi di Jalur Tiga",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-16T16:41:52.431710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Strategi Pendinginan Karir di Era Disrupsi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-16T19:02:07.113676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Ode untuk Kepala Fosfor",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Korek_Api.md",
+      "lastModifiedDate": "2025-06-16T17:00:22.994989+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Kisah Tentang Perekat yang Terlalu Erat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Lem_Super.md",
+      "lastModifiedDate": "2025-06-16T18:57:33.869705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Seni Menafsir Aroma Pagi di Kantor",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-16T16:51:09.036231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Kisah Seorang Pria yang Mengoleskan Minyak Sereh Sebelum Rapat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Nyamuk.md",
+      "lastModifiedDate": "2025-06-16T16:17:30.183171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Kisah Gavel Bambu dan Proyek yang Hampir Lenyap",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Pelelangan.md",
+      "lastModifiedDate": "2025-06-16T14:23:10.635318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Strategi Promosi di Bawah Tekanan Rasa Mint",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-16T16:06:39.902263+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sandal Ini Membayar Cicilan Rumahku",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-16T18:25:44.494828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Sebuah Risalah Tentang Busa dan Ambisi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-16T16:00:37.783831+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Manual Bertahan Hidup di Ekosistem Korporat Paling Gembur",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/TempeTahu.md",
+      "lastModifiedDate": "2025-06-16T17:49:01.721466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Satu-Satunya Kantor yang Memerlukan Hipotesis untuk Pesan Kopi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-16T18:54:34.090367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Ketika Transparansi Menjadi Terlalu Literal",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/air_putih.md",
+      "lastModifiedDate": "2025-06-16T15:43:52.554690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Sebuah Ode untuk Logam yang Terjepit",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/alat_kantor.md",
+      "lastModifiedDate": "2025-06-16T17:45:12.828002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Laporan Kinerja yang Dikirimkan Lewat Angin",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/alun-alun.md",
+      "lastModifiedDate": "2025-06-16T15:11:42.983356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Algoritma yang Kelewat Semangat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/anak_magang.md",
+      "lastModifiedDate": "2025-06-16T16:54:19.788553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Sebuah Analisis Komprehensif Mengenai Efisiensi Tidur Siang",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-16T16:09:39.806265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Laporan Insiden Ketigabelas di Divisi Keseimbangan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/angka_sial.md",
+      "lastModifiedDate": "2025-06-16T18:24:09.187091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Kiat Sukses Menapaki Jenjang Karier Secara Harfiah",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-16T15:42:24.050656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Kue Kering Penyelamat Peradaban Kantor",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-16T14:05:43.779916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Krisis Suhu Ruangan dan Dilema Presentasi Final",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/asinanacar.md",
+      "lastModifiedDate": "2025-06-16T17:28:21.759622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Ketika Solusi Berbentuk Bulat dan Putih",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/aspirin.md",
+      "lastModifiedDate": "2025-06-16T14:29:19.863423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Manual Bertahan di Lingkungan Kerja Paling Kompetitif di Galaksi Bima Sakti",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-16T16:05:08.334415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Sebuah Risalah Tentang Jamur dan Insting Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/babi_hutan.md",
+      "lastModifiedDate": "2025-06-16T19:00:37.852449+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Panduan Navigasi di Lautan Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/bajak_laut.md",
+      "lastModifiedDate": "2025-06-16T15:57:49.493064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Manual Operasional Standar Untuk Kopi Pagi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-16T16:24:04.478335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Presentasi Menuju Palung Mariana",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/baju_selam.md",
+      "lastModifiedDate": "2025-06-16T17:22:14.237734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Ketika Kebersihan Mencapai Puncak Karier",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/baking_soda.md",
+      "lastModifiedDate": "2025-06-16T17:06:46.851649+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Aroma Kepemimpinan yang Menusuk Hidung",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-16T17:36:06.238923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Sebuah Ode untuk Sumber Daya Manusia",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/baterai.md",
+      "lastModifiedDate": "2025-06-16T18:27:15.643060+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Sebuah Tinjauan Filosofis tentang Manajemen Modern",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/beton.md",
+      "lastModifiedDate": "2025-06-16T15:40:48.603811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Prinsip Lima Titik dan Seni Menghindari Regenerasi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/bintang_laut.md",
+      "lastModifiedDate": "2025-06-16T17:40:42.308983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Panduan Karier Jalur Cepat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/bis_kota.md",
+      "lastModifiedDate": "2025-06-16T18:17:55.566495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Strategi Pertumbuhan Karir yang Agak Rindang",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/bonsai.md",
+      "lastModifiedDate": "2025-06-16T14:48:55.631108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Sebuah Ode untuk Kopi Instan dan Ledakan Patriotik",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-16T14:26:16.619148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Seni Menafsirkan Memo Hieroglif di Tengah Kota",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-16T15:53:10.986402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Riwayat Singkat Tentang Momentum dan Bonus Akhir Tahun",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/bumper_cars.md",
+      "lastModifiedDate": "2025-06-16T17:52:07.072089+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Sebuah Panduan Bertahan di Bawah Tuan Tak Berdaun",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-16T14:45:49.191605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Manual Bertahan di Bawah Naungan Kelopak Kuning",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:16:21.197569+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Catatan Harian Seorang Spesialis Kebangkrutan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-16T14:30:59.006774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Ketika Presentasi Harus Disajikan Dingin",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/cabai.md",
+      "lastModifiedDate": "2025-06-16T18:56:01.280526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Seni Menafsirkan Keheningan Manajerial",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/capybara.md",
+      "lastModifiedDate": "2025-06-16T16:25:34.454384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Strategi Kue Lapis di Tengah Keheningan Abadi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-16T21:41:52.329133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar.md",
+      "title": "Seni Menjaga Suhu Empat Derajat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/caviar.md",
+      "lastModifiedDate": "2025-06-16T16:02:12.006821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma Kepemimpinan di Lantai Tujuh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/cengkeh.md",
+      "lastModifiedDate": "2025-06-16T18:51:18.560663+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Atasan Saya Adalah Algoritma yang Sedang Tidak Baik-Baik Saja",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-16T18:35:35.146963+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Seni Menyesuaikan Diri dengan Spektrum Fiksi Populer",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/cosplay.md",
+      "lastModifiedDate": "2025-06-16T16:48:00.847104+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Pedoman Menafsirkan Tinta di Jenjang Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-16T16:49:32.339838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Algoritma Takdir di Lantai Tujuh Belas",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/dadu.md",
+      "lastModifiedDate": "2025-06-16T14:59:44.853434+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Satu-satunya Pekerjaan yang Membutuhkan Jaket Musim Dingin di Khatulistiwa",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-16T17:11:25.065394+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Seni Menafsir Gemerisik",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/daun_kering.md",
+      "lastModifiedDate": "2025-06-16T17:50:30.945444+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Siklus Abadi Stapler Bekas dan Kopi Pahit",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/daur_ulang.md",
+      "lastModifiedDate": "2025-06-16T17:05:09.092954+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Kebenaran Adalah Bonus Karyawan Terbaik",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-16T17:25:18.618642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Manual Navigasi di Lautan Absurditas",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/drama_berseri.md",
+      "lastModifiedDate": "2025-06-16T18:49:45.328860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Aroma Kepemimpinan yang Tajam",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/durian.md",
+      "lastModifiedDate": "2025-06-16T16:12:48.146044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Kopi Pahit dan Otoritas Tak Kasat Mata",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/efek_placebo.md",
+      "lastModifiedDate": "2025-06-16T21:40:27.588839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Laporan Kinerja Berdasarkan Tingkat Kepekatan Sirup",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/es_campur.md",
+      "lastModifiedDate": "2025-06-16T18:48:09.621713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Manual Bertahan Hidup di Suhu Minus Derajat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/es_krim.md",
+      "lastModifiedDate": "2025-06-16T16:38:50.188839+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Seni Menavigasi Lembah Euforia Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/fans_club.md",
+      "lastModifiedDate": "2025-06-16T17:53:38.234533+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Catatan Harian Seorang Penjaga Keseimbangan Rasa",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/food_court.md",
+      "lastModifiedDate": "2025-06-16T21:43:24.951945+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Sebuah Ode untuk Kesabaran Geologis",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/fosil.md",
+      "lastModifiedDate": "2025-06-16T15:56:15.968709+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Laporan Kinerja Kuartal Tiga di Bawah Manajemen Fotosintesis",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/ganggang.md",
+      "lastModifiedDate": "2025-06-16T16:40:23.752446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Sebuah Ode untuk Termostat dan Kompas",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/geografi.md",
+      "lastModifiedDate": "2025-06-16T17:32:57.645748+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sebuah Kisah Tentang Keseimbangan Warna dan Donat Kentang",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-16T17:03:35.423112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Kisah Kristalisasi Karier",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/gula_pasir.md",
+      "lastModifiedDate": "2025-06-16T17:29:54.347142+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Petuah Karier yang Tidak Pernah Anda Minta",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-16T18:22:30.325169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Sebuah Memo Mengenai Produktivitas di Bulan Oktober Permanen",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/halloween.md",
+      "lastModifiedDate": "2025-06-16T15:54:41.261502+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Saat Lembur Tak Lagi Dibatasi Ruang dan Waktu",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/hantu.md",
+      "lastModifiedDate": "2025-06-16T18:01:22.298828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Seni Mengetuk Pintu Lapis Baja",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/hewan_purba.md",
+      "lastModifiedDate": "2025-06-16T21:46:18.671855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Kisah Klorofil dan Kertas Karbon",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/hidroponik.md",
+      "lastModifiedDate": "2025-06-16T19:03:41.519278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Misi Menaklukkan Debu Terakhir",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/higienitas.md",
+      "lastModifiedDate": "2025-06-16T14:50:28.608900+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Ketika Nasib Ditentukan oleh Warna Telapak Tangan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/hompimpa.md",
+      "lastModifiedDate": "2025-06-16T14:10:27.870719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Kisah Seorang Pria yang Mencoba Mengajukan Cuti pada Entropi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-16T15:08:40.945988+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo.md",
+      "title": "Seni Menginterpretasi Embun Beku di Jenjang Karir",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/igloo.md",
+      "lastModifiedDate": "2025-06-16T15:25:24.015785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Prinsip Kepemimpinan Garam Tinggi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/ikan_asin.md",
+      "lastModifiedDate": "2025-06-16T14:58:10.004849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Perkara Sirip dan Proyeksi Laba Kuartalan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-16T19:08:10.451911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Strategi Presentasi di Puncak Rantai Makanan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-16T16:11:11.583291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Ketika Atasan Anda Lebih Biologis Daripada Logis",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-16T14:37:50.912839+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Ritme Laporan Keuangan Kuartal Keempat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-16T18:08:56.179637+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Kisah Debit Air dan Jenjang Karir",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/irigasi.md",
+      "lastModifiedDate": "2025-06-16T17:34:31.419172+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Sebuah Risalah Tentang Keseimbangan Gula Darah Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-16T19:05:14.623610+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Prosedur Standar Operasional Kopi Pagi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/jaringan_server.md",
+      "lastModifiedDate": "2025-06-16T17:08:13.687057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Strategi Promosi di Menara Krispi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/junk_food.md",
+      "lastModifiedDate": "2025-06-16T15:46:59.485016+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein.md",
+      "title": "Ritme Kerja yang Sedikit Terlalu Cepat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kafein.md",
+      "lastModifiedDate": "2025-06-16T18:30:17.687465+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Kisah Lensa dan Lembar Gaji",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-16T16:19:06.975580+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Ketika Kata Menjadi Titah",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kamus.md",
+      "lastModifiedDate": "2025-06-16T14:32:34.922335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Seekor Ikan Paus Besi di Ruang Rapat Lantai Tujuh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kapal_selam.md",
+      "lastModifiedDate": "2025-06-16T18:43:30.624200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Manajemen Oksidasi Tingkat Lanjut",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/karat_logam.md",
+      "lastModifiedDate": "2025-06-16T15:45:21.029481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Anomali di Meja Mahoni",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/karet_gelang.md",
+      "lastModifiedDate": "2025-06-16T15:34:42.260425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Manual Operasional Standar Untuk Mesin Gulali Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/karnaval.md",
+      "lastModifiedDate": "2025-06-16T17:42:13.650551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Laporan Tahunan Seorang Debitur Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-16T16:08:08.972616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Promosi Jabatan Paling Ditunggu",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-16T17:59:49.609424+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Ode untuk Stapler Berwarna Jingga",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kebosanan.md",
+      "lastModifiedDate": "2025-06-16T14:27:48.643395+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Kisah Termodinamika Sebuah Jenjang Karier",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kedinginan.md",
+      "lastModifiedDate": "2025-06-16T14:53:35.086390+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Kisah Tentang Ruangan yang Selalu Mendung",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kegalauan.md",
+      "lastModifiedDate": "2025-06-16T18:19:31.376441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Kisah Kantor yang Hampir Menjadi Gurun Pasir",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kehausan.md",
+      "lastModifiedDate": "2025-06-16T15:37:50.874097+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Seni Menjinakkan Perut Semesta",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kekenyangan.md",
+      "lastModifiedDate": "2025-06-16T17:43:39.905985+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Sebuah Memo Internal Mengenai Produktivitas Nokturnal",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kelelawar.md",
+      "lastModifiedDate": "2025-06-16T15:05:44.077336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Ketika Ruang Pribadi Hanyalah Sebuah Mitos",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-16T15:19:18.391057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Manual Bertahan Hidup di Ekosistem Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-16T15:30:02.275281+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Kisah Tentang Manajemen Cangkang Keras",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kepiting.md",
+      "lastModifiedDate": "2025-06-16T17:17:36.637794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Kisah Tentang Kerenyahan dan Kesalahpahaman Struktural",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/keripik.md",
+      "lastModifiedDate": "2025-06-16T18:10:23.680784+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Seni Menemani Secangkir Kopi yang Beranak Pinak",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kesepian.md",
+      "lastModifiedDate": "2025-06-16T15:39:20.933680+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Teori Konspirasi Jamur di Lantai Tujuh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-16T14:56:37.739441+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Kisah Tiga Argumen dan Segelas Kopi Pahit",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/klub_debat.md",
+      "lastModifiedDate": "2025-06-16T14:16:42.352867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Laporan Kinerja yang Direndam Kaporit",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kolam_renang.md",
+      "lastModifiedDate": "2025-06-16T18:37:06.548750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Manual Interpretasi Filateli Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-16T17:55:08.717814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Teori Manajemen Modern dan Kaus Kaki yang Hilang",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-16T18:38:41.646284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Seni Bertahan di Bawah Langit yang Digambar Tinta",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-16T14:52:02.284780+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Algoritma Rasa Ambisi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kopi_instan.md",
+      "lastModifiedDate": "2025-06-16T18:05:54.306941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Ode untuk Ritsleting yang Terbuka Seperempat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-16T17:39:09.801311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Sebuah Ode untuk Geometri dan Keputusan Manajerial",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-16T16:46:33.844388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Ketika Makan Siang Menentukan Nasib Peradaban",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-16T15:23:56.215827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Melodi Absurd di Lantai Tujuh Belas",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-16T16:37:16.313522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Tentang Tekanan dan Pencerahan di Lantai Tujuh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-16T16:15:55.857602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Strategi Mengukur Arah Angin di Atas Rumput",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-16T17:31:27.264229+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Sebuah Risalah tentang Produktivitas Floral dan Dengungan Strategis",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/lebah.md",
+      "lastModifiedDate": "2025-06-16T15:28:24.150482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Proposal yang Disetujui dengan Cara Meleleh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-16T17:26:54.345743+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Kiat Sukses Menafsirkan Bunyi Klik dan Keinginan Mendadak Akan Ikan Segar",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-16T14:41:03.617030+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Selembar Otoritas di Atas Meja Mahoni",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-16T14:44:14.462682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Hierarki Dingin di Lantai Sembilan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/makanan_beku.md",
+      "lastModifiedDate": "2025-06-16T14:47:20.376969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Ode untuk Kelembapan yang Tepat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/makanan_impor.md",
+      "lastModifiedDate": "2025-06-16T16:34:12.347477+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Sebuah Memo Mengenai Ancaman Semut di Lantai Tujuh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/manisan.md",
+      "lastModifiedDate": "2025-06-16T19:06:38.457598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Ketika Evolusi Salah Belok di Pintu Kantor",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/manusia_purba.md",
+      "lastModifiedDate": "2025-06-16T18:40:17.487650+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Strategi Corong di Tengah Lautan Tinta",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/marketing.md",
+      "lastModifiedDate": "2025-06-16T17:16:03.177088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "medusa.md",
+      "title": "Kisah Divisi Pemasaran yang Selalu Menunduk",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/medusa.md",
+      "lastModifiedDate": "2025-06-16T18:59:09.965766+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Rapat Papan Tulis yang Terlalu Abstrak",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-16T16:58:48.809697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Seni Menavigasi Kesadaran Bos",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/mengantuk.md",
+      "lastModifiedDate": "2025-06-16T15:20:51.223134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Sendok Bengkok dan Laporan Kinerja Tahunan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/mental_baja.md",
+      "lastModifiedDate": "2025-06-16T15:02:46.056062+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebuah Kisah Tentang Suhu dan Jabatan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/mentega.md",
+      "lastModifiedDate": "2025-06-16T15:14:47.380727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Manual Bertahan Hidup di Bawah Deru Kepemimpinan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/mesin_jet.md",
+      "lastModifiedDate": "2025-06-16T14:24:39.929066+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Esai Tentang Termodinamika Karier",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/mesin_uap.md",
+      "lastModifiedDate": "2025-06-16T18:41:54.848817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Laporan Kinerja dan Aroma Jerami Kering",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/minotaur.md",
+      "lastModifiedDate": "2025-06-16T21:49:21.261703+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Strategi Pendinginan Karir",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-16T14:19:53.876775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Dingin Sebuah Promosi Jabatan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/minuman_soda.md",
+      "lastModifiedDate": "2025-06-16T18:14:53.458720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Manual Bertahan Hidup di Perusahaan Paling Licin di Dunia",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-16T17:37:38.130019+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Catatan Harian Seorang yang Alergi Keberhasilan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-16T14:12:07.756496+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Suhu Ideal untuk Produktivitas Abadi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-16T14:42:39.904231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Seni Menyeduh Kopi untuk Reptil Raksasa",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-16T14:55:06.701125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Manajemen Primal di Lantai Mezanin",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/neanderthal.md",
+      "lastModifiedDate": "2025-06-16T18:02:51.261572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Prosedur Operasi Standar di Suhu Minus Seratus",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-16T16:20:43.064376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Kisah Mesin yang Menginginkan Kenaikan Gaji",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/pabrik.md",
+      "lastModifiedDate": "2025-06-16T15:50:11.499060+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Sebuah Panduan Navigasi Ruang dan Waktu di Kantor",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-16T21:47:44.354180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Kisah Kenaikan Jabatan Paling Datar di Dunia",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/papan_reklame.md",
+      "lastModifiedDate": "2025-06-16T14:08:50.542301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Kisah Suhu Ruangan dan Aspirasi yang Mendidih",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/paracetamol.md",
+      "lastModifiedDate": "2025-06-16T16:22:27.117225+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Sebuah Esai Praktis Tentang Termodinamika Kantor",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-16T21:44:50.483883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Laporan Khusus Mengenai Dinamika Presisi Vokal di Tempat Kerja",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-16T15:33:10.508662+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Seni Mengelola Aset Prasejarah di Lantai 27",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-16T17:09:46.191216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Tentang Gravitasi, Ambisi, dan Benda Mati",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-16T16:57:20.235860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Aglomerasi Gurih di Persimpangan Takdir",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-16T16:32:35.466617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Krisis Tinta Ungu di Lantai Eksekutif",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/percetakan.md",
+      "lastModifiedDate": "2025-06-16T15:07:08.216063+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Laporan Kinerja Berbasis Grafik Lilin",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-16T17:56:41.441632+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Memo Internal Tentang Fisiologi Transportasi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-16T17:01:59.661025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Kisah Topi Tinggi dan Pajak Istimewa",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-16T16:28:52.443484+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Seni Melipat Diri di Tengah Perang Dingin Alas Kaki",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-16T15:51:43.204599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Catatan Harian Penjinak Profesional",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-16T16:31:02.686442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piramid.md",
+      "title": "Fondasi Karier yang Bergetar",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/piramid.md",
+      "lastModifiedDate": "2025-06-16T17:19:12.701421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Sebuah Panduan Karier di Bawah Rindangnya Dahan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-16T16:45:01.610339+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Agenda Rapat Pagi Ini Agak Lain",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-16T18:32:31.092159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Fenomena Jam Tiga Sore di Ruang Rapat Anggrek",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-16T15:01:12.764836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Laporan Kinerja yang Disajikan Hangat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/restoran.md",
+      "lastModifiedDate": "2025-06-16T14:15:08.227619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Lika-Liku Menuju Puncak Karir yang Sesungguhnya",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/roller_coaster.md",
+      "lastModifiedDate": "2025-06-16T16:55:47.775807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Perihal Pertumbuhan Kuartal Ini",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/rumput.md",
+      "lastModifiedDate": "2025-06-16T18:46:38.222394+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Kisah Puncak Karier yang Licin",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-16T18:13:22.218285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Strategi Promosi di Perusahaan Aliran Bawah",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/saluran_got.md",
+      "lastModifiedDate": "2025-06-16T16:14:20.869733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Percakapan Dengan Tingkat Kepedasan Tertinggi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-16T15:10:12.072521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Manual Bertahan Hidup di Perusahaan Paling Krispi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/seafood.md",
+      "lastModifiedDate": "2025-06-16T18:04:22.697885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Sebuah Kisah Tentang Sudut Pandang dan Persentase Baterai",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/selfie.md",
+      "lastModifiedDate": "2025-06-16T16:35:43.197279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Pedoman Keselamatan Kerja di Lantai Tujuh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-16T15:36:18.045014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Sebuah Kisah Tentang Noda Kopi dan Keputusan Strategis",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/serbet_meja.md",
+      "lastModifiedDate": "2025-06-16T17:46:46.898342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Rapat Tinjauan Kinerja Paling Panas di Tata Surya",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:52:57.416893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Seni Menyeimbangkan Angka dan Harimau",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/sirkus.md",
+      "lastModifiedDate": "2025-06-16T18:21:01.051841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Kilau Krom dan Keputusan Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/skuter.md",
+      "lastModifiedDate": "2025-06-16T17:20:44.768546+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Sebuah Mangkuk Ambisi dan Dilema Sayur Sop",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/sop_ayam.md",
+      "lastModifiedDate": "2025-06-16T15:17:51.379442+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Manifesto Daging dan Kaldu",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/sop_buntut.md",
+      "lastModifiedDate": "2025-06-16T15:26:57.764021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Laporan Kinerja yang Disampaikan Lewat Jadwal Keberangkatan Kereta",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-16T18:34:00.715134+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Saga Korporat Rasa Umami",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/sushisashimi.md",
+      "lastModifiedDate": "2025-06-16T17:58:15.208966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Kiat Sukses Korporat di Bawah Kap Mesin",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/taksi.md",
+      "lastModifiedDate": "2025-06-16T15:04:14.580607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Ketika Atasan Anda Membutuhkan Kalibrasi Emosional",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/taman_bermain.md",
+      "lastModifiedDate": "2025-06-16T16:52:42.406288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Seni Menafsir Hening di Lantai Tertinggi",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-16T14:13:32.282458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Seni Menjaga Kepala Tetap Dingin Secara Harfiah",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-16T17:14:31.986665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Seni Menafsirkan Suhu dan Kecondongan Benda Mati",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/termos.md",
+      "lastModifiedDate": "2025-06-16T15:16:13.671019+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Memo Internal Tentang Gema dan Getaran",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/terowongan.md",
+      "lastModifiedDate": "2025-06-16T17:12:53.364175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Algoritma Secangkir Kopi Setengah Penuh",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-16T16:03:39.497935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Sebuah Ode untuk Kertas Timah dan Pendingin Ruangan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/topi_timah.md",
+      "lastModifiedDate": "2025-06-16T15:31:34.771929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Algoritma Roda Empat dan Nasib Karyawan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/traktor.md",
+      "lastModifiedDate": "2025-06-16T14:36:18.170606+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Sebuah Perusahaan yang Sebenarnya Adalah Brosur Perjalanan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/travel_murah.md",
+      "lastModifiedDate": "2025-06-16T15:22:22.896258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Strategi Bertahan di Bawah Cahaya Lampu Neon",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/vampir.md",
+      "lastModifiedDate": "2025-06-16T15:48:39.602441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Kisah Satu Miligram Kharisma",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/vitamin_C.md",
+      "lastModifiedDate": "2025-06-16T14:18:23.884111+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Sebuah Panduan Bertahan di Bawah Kepemimpinan Serat Selulosa",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-16T16:43:28.064512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Ketika Tembok Meminta Laporan KPI",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/warung_pojok.md",
+      "lastModifiedDate": "2025-06-16T16:27:12.673140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Sebuah Panduan Karier di Era Metalurgi Korporat",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/zat_besi.md",
+      "lastModifiedDate": "2025-06-16T14:39:23.996373+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Agenda Rapat yang Tidak Akan Pernah Anda Lupakan",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata/zombie.md",
+      "lastModifiedDate": "2025-06-16T17:23:45.065610+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 897,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 897,
+  "lastUpdated": "2025-06-16T22:20:16.735271+00:00"
+}

@@ -1,0 +1,1412 @@
+{
+  "name": "Transportasi Umum",
+  "path": "Cerita Baru/Transportasi Umum",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Ketika Gravitasi Menjadi Sopir Utama",
+      "path": "Cerita Baru/Transportasi Umum/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-16T14:32:31.890737+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Aroma Perjalanan Pagi yang Menusuk Hidung",
+      "path": "Cerita Baru/Transportasi Umum/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-16T21:41:20.271655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Aroma Pagi dan Masalah Karbohidrat",
+      "path": "Cerita Baru/Transportasi Umum/Beras.md",
+      "lastModifiedDate": "2025-06-16T21:50:16.149538+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Perkara Sebungkus Rendang dan Arus Lalu Lintas yang Manis",
+      "path": "Cerita Baru/Transportasi Umum/Cendol.md",
+      "lastModifiedDate": "2025-06-16T15:35:07.375603+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Krisis Leleh di Jalur Tiga",
+      "path": "Cerita Baru/Transportasi Umum/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-16T18:46:14.177779+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Kisah Tergesa-gesa di Atas Punggung Bersirip",
+      "path": "Cerita Baru/Transportasi Umum/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-16T14:46:25.759360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Seni Menghitung Bantal di Persimpangan Jalan",
+      "path": "Cerita Baru/Transportasi Umum/Kalkulator.md",
+      "lastModifiedDate": "2025-06-16T19:01:02.301823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Ketika Perjalanan Pagi Menjadi Ujian Keseimbangan Semesta",
+      "path": "Cerita Baru/Transportasi Umum/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-16T17:04:53.965392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Kisah Sepotong Lontong di Tengah Badai Metropolitan",
+      "path": "Cerita Baru/Transportasi Umum/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-16T19:16:41.161182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Seni Meluncur di Atas Kepala Fosfor",
+      "path": "Cerita Baru/Transportasi Umum/Korek_Api.md",
+      "lastModifiedDate": "2025-06-16T17:22:48.981778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Perkara Viskositas di Pagi Hari",
+      "path": "Cerita Baru/Transportasi Umum/Lem_Super.md",
+      "lastModifiedDate": "2025-06-16T19:12:13.615731+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Perkara Santan dan Ambisi di Pagi Hari",
+      "path": "Cerita Baru/Transportasi Umum/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-16T17:13:51.793558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Perkara Urusan Perut dan Dengungan Sayap",
+      "path": "Cerita Baru/Transportasi Umum/Nyamuk.md",
+      "lastModifiedDate": "2025-06-16T16:40:17.815176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Ketika Harga Sebuah Kursi Melebihi Harga Diri",
+      "path": "Cerita Baru/Transportasi Umum/Pelelangan.md",
+      "lastModifiedDate": "2025-06-16T14:47:57.593242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Segalanya Menjadi Lengket Sejak Hari Selasa",
+      "path": "Cerita Baru/Transportasi Umum/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-16T16:29:15.495168+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Ode untuk Bunyi 'Plop' di Pagi Hari",
+      "path": "Cerita Baru/Transportasi Umum/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-16T18:43:19.481808+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Ritual Pagi yang Menggetarkan Realitas",
+      "path": "Cerita Baru/Transportasi Umum/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-16T16:24:08.915685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Hari Ketika Aspal Beraroma Ragi",
+      "path": "Cerita Baru/Transportasi Umum/TempeTahu.md",
+      "lastModifiedDate": "2025-06-16T18:09:42.383644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Logika Bumbu Rujak di Persimpangan Kuantum",
+      "path": "Cerita Baru/Transportasi Umum/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-16T19:09:14.759350+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Risalah Pagi Tentang Molekul dan Kopi Saset",
+      "path": "Cerita Baru/Transportasi Umum/air_putih.md",
+      "lastModifiedDate": "2025-06-16T16:05:28.480899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Ketika Roda Tak Lagi Bundar Sempurna",
+      "path": "Cerita Baru/Transportasi Umum/alat_kantor.md",
+      "lastModifiedDate": "2025-06-16T18:05:06.009015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Transisi Kuantum Beraroma Tahu Goreng",
+      "path": "Cerita Baru/Transportasi Umum/alun-alun.md",
+      "lastModifiedDate": "2025-06-16T15:33:24.785588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Sebuah Ode untuk Otot Betis dan Ambisi",
+      "path": "Cerita Baru/Transportasi Umum/anak_magang.md",
+      "lastModifiedDate": "2025-06-16T17:16:45.844987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Kisah Ayam di Atap dan Kendaraan Berjas",
+      "path": "Cerita Baru/Transportasi Umum/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-16T16:32:22.922449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Kisah Sepotong Bolu dan Frekuensi Getar Realitas",
+      "path": "Cerita Baru/Transportasi Umum/angka_sial.md",
+      "lastModifiedDate": "2025-06-16T18:41:47.001199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Sebuah Kisah Tentang Sendal Jepit dan Fisika Kuantum",
+      "path": "Cerita Baru/Transportasi Umum/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-16T16:03:52.398166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Kondisi Lalu Lintas Pagi Ini: Agak Mengunyah",
+      "path": "Cerita Baru/Transportasi Umum/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-16T14:30:59.294964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Kisah Perjalanan Cuka dan Ambisi",
+      "path": "Cerita Baru/Transportasi Umum/asinanacar.md",
+      "lastModifiedDate": "2025-06-16T17:49:20.268349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Ketika Dunia yang Bergeser, Bukan Kakimu",
+      "path": "Cerita Baru/Transportasi Umum/aspirin.md",
+      "lastModifiedDate": "2025-06-16T14:54:18.286004+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Kisah Rantang yang Hilang di Antara Awan Merpati",
+      "path": "Cerita Baru/Transportasi Umum/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-16T21:45:52.624251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Satu Pagi Ketika Aspal Berbau Umbi-umbian",
+      "path": "Cerita Baru/Transportasi Umum/babi_hutan.md",
+      "lastModifiedDate": "2025-06-16T19:15:12.488840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Perihal Pagi yang Sedikit Terlalu Asin",
+      "path": "Cerita Baru/Transportasi Umum/bajak_laut.md",
+      "lastModifiedDate": "2025-06-16T16:19:30.134194+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Aroma Fajar di Persimpangan Udara",
+      "path": "Cerita Baru/Transportasi Umum/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-16T16:46:36.856522+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Ketika Sirip Kiri Menjadi Masalah Fundamental",
+      "path": "Cerita Baru/Transportasi Umum/baju_selam.md",
+      "lastModifiedDate": "2025-06-16T17:43:00.539582+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Aroma Asam Cuka di Pagi Hari",
+      "path": "Cerita Baru/Transportasi Umum/baking_soda.md",
+      "lastModifiedDate": "2025-06-16T17:28:56.608053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Aroma Pagi yang Membakar Tengkuk",
+      "path": "Cerita Baru/Transportasi Umum/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-16T17:56:43.696950+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Kisah Sepetak Aspal yang Pindah Tiga Kali Sebelum Sarapan",
+      "path": "Cerita Baru/Transportasi Umum/baterai.md",
+      "lastModifiedDate": "2025-06-16T18:44:46.927000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Perjalanan Paling Solid di Muka Bumi",
+      "path": "Cerita Baru/Transportasi Umum/beton.md",
+      "lastModifiedDate": "2025-06-16T16:02:18.609985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Aroma Terasi di Persimpangan Takdir",
+      "path": "Cerita Baru/Transportasi Umum/bintang_laut.md",
+      "lastModifiedDate": "2025-06-16T18:01:24.501983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Masalah Kecil di Trayek Tiga",
+      "path": "Cerita Baru/Transportasi Umum/bis_kota.md",
+      "lastModifiedDate": "2025-06-16T18:36:39.249494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Tragedi Kecepatan Satu Sentimeter per Jam",
+      "path": "Cerita Baru/Transportasi Umum/bonsai.md",
+      "lastModifiedDate": "2025-06-16T15:11:49.222049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Perjalanan Menuju Impian (Lewat Jalur Tiga)",
+      "path": "Cerita Baru/Transportasi Umum/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-16T14:51:15.000086+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Sebuah Ode untuk Roti Gandum dan Kepatuhan Jadwal",
+      "path": "Cerita Baru/Transportasi Umum/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-16T16:14:45.819853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Sebuah Ode untuk Karet Bemper dan Kesabaran",
+      "path": "Cerita Baru/Transportasi Umum/bumper_cars.md",
+      "lastModifiedDate": "2025-06-16T18:12:47.743640+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Kisah Seorang Pria yang Terlambat karena Jadwal Mekar",
+      "path": "Cerita Baru/Transportasi Umum/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-16T15:08:44.139864+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Pria yang Pulang Kantor Beraroma Pupuk Kandang",
+      "path": "Cerita Baru/Transportasi Umum/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-16T21:53:06.110132+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Bau Perjalanan Jauh Tak Selalu Indah",
+      "path": "Cerita Baru/Transportasi Umum/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-16T21:39:57.354844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Aroma Pagi yang Agak Terbakar",
+      "path": "Cerita Baru/Transportasi Umum/cabai.md",
+      "lastModifiedDate": "2025-06-16T19:10:45.169201+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Sebuah Ode untuk Perjalanan yang Tidak Terburu-buru",
+      "path": "Cerita Baru/Transportasi Umum/capybara.md",
+      "lastModifiedDate": "2025-06-16T16:48:04.026118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Perjalanan Tiga Hari Mencari Satu Piring Rendang",
+      "path": "Cerita Baru/Transportasi Umum/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-16T16:21:03.237594+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Ode untuk Saus Tartar Darurat",
+      "path": "Cerita Baru/Transportasi Umum/caviar.md",
+      "lastModifiedDate": "2025-06-16T16:25:38.731034+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Kisah Sepucuk Rempah di Persimpangan Takdir",
+      "path": "Cerita Baru/Transportasi Umum/cengkeh.md",
+      "lastModifiedDate": "2025-06-16T19:06:16.422935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Ketika Pergi ke Kantor Butuh Tutorial dan Keberuntungan",
+      "path": "Cerita Baru/Transportasi Umum/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-16T21:57:29.642368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Kisah Ksatria Baja dan Bantal yang Terlambat",
+      "path": "Cerita Baru/Transportasi Umum/cosplay.md",
+      "lastModifiedDate": "2025-06-16T17:10:51.745847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Sebuah Ode untuk Kancing dan Sefalopoda",
+      "path": "Cerita Baru/Transportasi Umum/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-16T17:12:18.655308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Kegelisahan Pagi di Persimpangan Probabilitas",
+      "path": "Cerita Baru/Transportasi Umum/dadu.md",
+      "lastModifiedDate": "2025-06-16T15:21:29.193687+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Sebuah Perjalanan Pagi yang Sedikit Licin",
+      "path": "Cerita Baru/Transportasi Umum/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-16T17:33:20.242129+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Orkestra Gemerisik di Atas Aspal",
+      "path": "Cerita Baru/Transportasi Umum/daun_kering.md",
+      "lastModifiedDate": "2025-06-16T18:11:15.229285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Perkara Puding dan Poin yang Menipis",
+      "path": "Cerita Baru/Transportasi Umum/daur_ulang.md",
+      "lastModifiedDate": "2025-06-16T17:27:27.396865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Ketika Logika Menjadi Lokomotif",
+      "path": "Cerita Baru/Transportasi Umum/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-16T17:46:09.119535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Episode Pagi Ini Agak Lain",
+      "path": "Cerita Baru/Transportasi Umum/drama_berseri.md",
+      "lastModifiedDate": "2025-06-16T19:04:39.010252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Aroma Kemenangan di Jalur Tiga",
+      "path": "Cerita Baru/Transportasi Umum/durian.md",
+      "lastModifiedDate": "2025-06-16T16:35:38.319485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sebuah Perjalanan yang Sepenuhnya Ada di Kepala Kita",
+      "path": "Cerita Baru/Transportasi Umum/efek_placebo.md",
+      "lastModifiedDate": "2025-06-16T14:58:04.790710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Kisah Manis Perjalanan Pagi yang Agak Lengket",
+      "path": "Cerita Baru/Transportasi Umum/es_campur.md",
+      "lastModifiedDate": "2025-06-16T19:03:09.447196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Perkara Meleleh di Persimpangan Jalan",
+      "path": "Cerita Baru/Transportasi Umum/es_krim.md",
+      "lastModifiedDate": "2025-06-16T17:01:46.689284+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Ode untuk Kue Lapis Tujuh Dimensi",
+      "path": "Cerita Baru/Transportasi Umum/fans_club.md",
+      "lastModifiedDate": "2025-06-16T18:14:18.032947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Kisah Sepiring Gulai dan Rapat yang Hampir Gagal",
+      "path": "Cerita Baru/Transportasi Umum/food_court.md",
+      "lastModifiedDate": "2025-06-16T16:22:39.016155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Sebuah Ode untuk Keterlambatan Geologis",
+      "path": "Cerita Baru/Transportasi Umum/fosil.md",
+      "lastModifiedDate": "2025-06-16T16:17:57.430927+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Sebuah Ode untuk Kerenyahan yang Hilang",
+      "path": "Cerita Baru/Transportasi Umum/ganggang.md",
+      "lastModifiedDate": "2025-06-16T17:03:21.203362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Perjuangan Tektonik Seorang Wiraniaga",
+      "path": "Cerita Baru/Transportasi Umum/geografi.md",
+      "lastModifiedDate": "2025-06-16T17:53:41.377670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Kisah Perjalanan Pulang dan Tahu Isi yang Hampir Punah",
+      "path": "Cerita Baru/Transportasi Umum/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-16T17:25:53.361074+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Urusan Manis yang Hampir Kecut",
+      "path": "Cerita Baru/Transportasi Umum/gula_pasir.md",
+      "lastModifiedDate": "2025-06-16T17:50:50.224276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Aroma yang Membawa Anda Pulang",
+      "path": "Cerita Baru/Transportasi Umum/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-16T18:40:16.052340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Perihal Terlambat Kerja Akibat Hantu Imitasi",
+      "path": "Cerita Baru/Transportasi Umum/halloween.md",
+      "lastModifiedDate": "2025-06-16T16:16:23.362028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Manifestasi Keterlambatan Jam Pulang Kantor",
+      "path": "Cerita Baru/Transportasi Umum/hantu.md",
+      "lastModifiedDate": "2025-06-16T18:21:59.367903+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Kisah Tentang Kue Lapis dan Makhluk yang Seharusnya Sudah Punah",
+      "path": "Cerita Baru/Transportasi Umum/hewan_purba.md",
+      "lastModifiedDate": "2025-06-16T18:08:09.438246+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Kisah Seorang Pria dan Sertifikatnya di Tengah Arus Nutrisi",
+      "path": "Cerita Baru/Transportasi Umum/hidroponik.md",
+      "lastModifiedDate": "2025-06-16T19:18:10.250232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Aroma Kesempurnaan di Persimpangan Jalan",
+      "path": "Cerita Baru/Transportasi Umum/higienitas.md",
+      "lastModifiedDate": "2025-06-16T15:13:21.440631+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Nasib Seseorang Ditentukan oleh Warna Telapak Tangannya",
+      "path": "Cerita Baru/Transportasi Umum/hompimpa.md",
+      "lastModifiedDate": "2025-06-16T14:35:35.240011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Ketika Sarapan Pagi Menentukan Arah Hidup",
+      "path": "Cerita Baru/Transportasi Umum/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-16T15:30:20.411745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Perihal Pergeseran Lempeng Es dan Nasib Tanaman Hias",
+      "path": "Cerita Baru/Transportasi Umum/igloo.md",
+      "lastModifiedDate": "2025-06-16T15:47:14.752255+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Aroma Ibukota yang Tak Pernah Tidur",
+      "path": "Cerita Baru/Transportasi Umum/ikan_asin.md",
+      "lastModifiedDate": "2025-06-16T15:20:00.385761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Perkara Duri dan Sebuah Janji Wawancara",
+      "path": "Cerita Baru/Transportasi Umum/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-16T19:22:43.786538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Perkara Croissant dan Amarah Samudera",
+      "path": "Cerita Baru/Transportasi Umum/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-16T16:34:02.695327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Ketika Perjalanan Hanya Sejauh Sehelai Rambut",
+      "path": "Cerita Baru/Transportasi Umum/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-16T15:02:03.168855+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Kisah Perjalanan yang Jauh Lebih Dramatis dari Seharusnya",
+      "path": "Cerita Baru/Transportasi Umum/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-16T18:28:50.554996+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Sebuah Ode untuk Baling-Baling yang Lelah",
+      "path": "Cerita Baru/Transportasi Umum/irigasi.md",
+      "lastModifiedDate": "2025-06-16T17:55:10.268538+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Aroma Pagi yang Salah Belok",
+      "path": "Cerita Baru/Transportasi Umum/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-16T19:19:42.455993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Perjalanan Piksel Pak Tirtayasa yang Tidak Sempurna",
+      "path": "Cerita Baru/Transportasi Umum/jaringan_server.md",
+      "lastModifiedDate": "2025-06-16T17:30:30.731693+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Perut Ini Tidak Pernah Bisa Diajak Kompromi",
+      "path": "Cerita Baru/Transportasi Umum/junk_food.md",
+      "lastModifiedDate": "2025-06-16T16:08:38.422260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein.md",
+      "title": "Perjalanan Pagi yang Menentukan Nasib Kaus Kaki",
+      "path": "Cerita Baru/Transportasi Umum/kafein.md",
+      "lastModifiedDate": "2025-06-16T18:47:45.055525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Potret Pagi yang Sedikit Terlipat",
+      "path": "Cerita Baru/Transportasi Umum/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-16T16:41:46.972866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Perjalanan Ini Terasa Seperti Ujian Kosakata",
+      "path": "Cerita Baru/Transportasi Umum/kamus.md",
+      "lastModifiedDate": "2025-06-16T14:56:28.592217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Kisah Kue Ulang Tahun dan Kecerdasan Akustik Partikelir",
+      "path": "Cerita Baru/Transportasi Umum/kapal_selam.md",
+      "lastModifiedDate": "2025-06-16T18:59:33.125043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Perjalanan Menjadi Sedikit Berpasir",
+      "path": "Cerita Baru/Transportasi Umum/karat_logam.md",
+      "lastModifiedDate": "2025-06-16T16:06:58.709370+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Kisah Pagi yang Sedikit Melar",
+      "path": "Cerita Baru/Transportasi Umum/karet_gelang.md",
+      "lastModifiedDate": "2025-06-16T15:56:15.160440+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Sebuah Ode untuk Kemeja yang Tidak Pernah Kusut",
+      "path": "Cerita Baru/Transportasi Umum/karnaval.md",
+      "lastModifiedDate": "2025-06-16T21:48:49.332050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Perihal Gesekan, Limit, dan Rindu yang Tak Sampai",
+      "path": "Cerita Baru/Transportasi Umum/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-16T16:30:49.398418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Kisah Tentang Aroma Asap dan Keterlambatan Filosofis",
+      "path": "Cerita Baru/Transportasi Umum/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-16T18:20:18.438544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Kisah Perjalanan yang Sengaja Dibuat Tidak Menarik",
+      "path": "Cerita Baru/Transportasi Umum/kebosanan.md",
+      "lastModifiedDate": "2025-06-16T14:52:49.063937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Ketika Termometer Menjadi Peta Jalan",
+      "path": "Cerita Baru/Transportasi Umum/kedinginan.md",
+      "lastModifiedDate": "2025-06-16T21:44:25.138231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Catatan Perjalanan Seorang Pria yang Terlalu Stabil",
+      "path": "Cerita Baru/Transportasi Umum/kegalauan.md",
+      "lastModifiedDate": "2025-06-16T21:54:37.030040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Ketika Pergi Bekerja Membutuhkan Niat dan Tiga Kantong Keripik Asin",
+      "path": "Cerita Baru/Transportasi Umum/kehausan.md",
+      "lastModifiedDate": "2025-06-16T15:59:14.813200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Kisah Perut yang Berjuang Melawan Takdir Perkotaan",
+      "path": "Cerita Baru/Transportasi Umum/kekenyangan.md",
+      "lastModifiedDate": "2025-06-16T18:03:37.460775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Aroma Fajar yang Berbeda",
+      "path": "Cerita Baru/Transportasi Umum/kelelawar.md",
+      "lastModifiedDate": "2025-06-16T15:27:19.292615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Pergeseran Subuh dan Teori Kekerabatan Kuanta",
+      "path": "Cerita Baru/Transportasi Umum/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-16T15:41:19.154198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Seekor Tuna, Sejuta Harapan, dan Seni Mengupas Salak",
+      "path": "Cerita Baru/Transportasi Umum/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-16T15:51:42.082696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Perjalanan Horizontal Menuju Rapat Vertikal",
+      "path": "Cerita Baru/Transportasi Umum/kepiting.md",
+      "lastModifiedDate": "2025-06-16T17:38:25.999126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Krisis Rasa di Persimpangan Tak Terduga",
+      "path": "Cerita Baru/Transportasi Umum/keripik.md",
+      "lastModifiedDate": "2025-06-16T18:30:28.019022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Tragedi Pria yang Terlalu Bahagia",
+      "path": "Cerita Baru/Transportasi Umum/kesepian.md",
+      "lastModifiedDate": "2025-06-16T16:00:44.465213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Kisah Pagi Hari di Punggung Seekor Mamalia Kolosal",
+      "path": "Cerita Baru/Transportasi Umum/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-16T15:18:31.167845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Seni Mencapai Kantor Tepat Waktu",
+      "path": "Cerita Baru/Transportasi Umum/klub_debat.md",
+      "lastModifiedDate": "2025-06-16T14:41:35.984137+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Sebuah Ode untuk Kerupuk Udang Tahan Air",
+      "path": "Cerita Baru/Transportasi Umum/kolam_renang.md",
+      "lastModifiedDate": "2025-06-16T18:53:31.004647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Kisah Perjalanan Sepotong Kertas Bergigi",
+      "path": "Cerita Baru/Transportasi Umum/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-16T18:15:44.529812+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Ketika Guling Menentukan Nasib Bangsa",
+      "path": "Cerita Baru/Transportasi Umum/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-16T18:54:56.818082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Perjalanan Melintasi Tinta dan Harapan",
+      "path": "Cerita Baru/Transportasi Umum/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-16T15:14:55.857207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Perkara Secangkir Keterlambatan",
+      "path": "Cerita Baru/Transportasi Umum/kopi_instan.md",
+      "lastModifiedDate": "2025-06-16T18:26:39.389950+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Perjalanan Melalui Logika Plastik dan Grafit",
+      "path": "Cerita Baru/Transportasi Umum/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-16T17:59:47.356072+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Ketika Tujuan Akhir Bergantung pada Algoritma",
+      "path": "Cerita Baru/Transportasi Umum/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-16T17:09:19.975736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Perkara Sambal dan Sebuah Peta yang Rumit",
+      "path": "Cerita Baru/Transportasi Umum/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-16T15:45:49.639834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Ketika Nada Sumbang Menentukan Nasib",
+      "path": "Cerita Baru/Transportasi Umum/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-16T17:00:10.988472+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sebuah Masalah Gravitasi dan Aroma Tajam",
+      "path": "Cerita Baru/Transportasi Umum/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-16T16:38:43.729151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Kisah Sepasang Sandal dan Niat yang Kurang Murni",
+      "path": "Cerita Baru/Transportasi Umum/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-16T17:52:16.057052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Kepastian Nasib Ditentukan oleh Aroma Bunga Sepatu",
+      "path": "Cerita Baru/Transportasi Umum/lebah.md",
+      "lastModifiedDate": "2025-06-16T15:50:11.815692+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Masalah Viskositas di Jalur Tiga",
+      "path": "Cerita Baru/Transportasi Umum/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-16T17:47:48.389513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Kisah Sepagi yang Sedikit Terlalu Licin",
+      "path": "Cerita Baru/Transportasi Umum/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-16T15:04:08.635770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Ketika Kaus Kaki Menentukan Arah Pulang",
+      "path": "Cerita Baru/Transportasi Umum/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-16T15:07:10.752962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Perihal Sosis Sapi dan Takdir yang Dingin",
+      "path": "Cerita Baru/Transportasi Umum/makanan_beku.md",
+      "lastModifiedDate": "2025-06-16T15:10:19.997817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Tragedi Lezat di Persimpangan Jalan",
+      "path": "Cerita Baru/Transportasi Umum/makanan_impor.md",
+      "lastModifiedDate": "2025-06-16T16:57:06.473352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Kisah Perjalanan Rasa Asam dan Penyesalan",
+      "path": "Cerita Baru/Transportasi Umum/manisan.md",
+      "lastModifiedDate": "2025-06-16T19:21:11.948090+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Kisah Keterlambatan dan Aroma Durian di Abad Modern",
+      "path": "Cerita Baru/Transportasi Umum/manusia_purba.md",
+      "lastModifiedDate": "2025-06-16T18:56:28.270621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Perjalanan yang Sangat Bergantung pada Target Pasar",
+      "path": "Cerita Baru/Transportasi Umum/marketing.md",
+      "lastModifiedDate": "2025-06-16T17:36:55.955989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Tarif Normal Untuk Perjalanan yang Membatu",
+      "path": "Cerita Baru/Transportasi Umum/medusa.md",
+      "lastModifiedDate": "2025-06-16T19:13:41.237259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Sebuah Perjalanan Kuantum di Jam Sibuk",
+      "path": "Cerita Baru/Transportasi Umum/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-16T17:21:10.084220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Perihal Salah Mendarat dan Aroma Saus Tiram",
+      "path": "Cerita Baru/Transportasi Umum/mengantuk.md",
+      "lastModifiedDate": "2025-06-16T15:42:47.603814+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Perkara Konsentrasi dan Semangkuk Lontong Sayur",
+      "path": "Cerita Baru/Transportasi Umum/mental_baja.md",
+      "lastModifiedDate": "2025-06-16T15:24:19.484365+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebuah Pagi yang Agak Licin dan Beraroma Gurih",
+      "path": "Cerita Baru/Transportasi Umum/mentega.md",
+      "lastModifiedDate": "2025-06-16T15:36:45.074313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Sebuah Epos Miniatur di Langit Pagi",
+      "path": "Cerita Baru/Transportasi Umum/mesin_jet.md",
+      "lastModifiedDate": "2025-06-16T14:49:38.278563+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Ode untuk Jelaga dan Keterlambatan",
+      "path": "Cerita Baru/Transportasi Umum/mesin_uap.md",
+      "lastModifiedDate": "2025-06-16T18:57:55.679626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Tentang Pagi yang Menguji Kesabaran dan Kekuatan Genggaman Tangan",
+      "path": "Cerita Baru/Transportasi Umum/minotaur.md",
+      "lastModifiedDate": "2025-06-16T18:49:22.257987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Logika Karbonasi di Persimpangan Jalan",
+      "path": "Cerita Baru/Transportasi Umum/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-16T14:44:52.435220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Perihal Gelembung dan Sendawa Kuantum",
+      "path": "Cerita Baru/Transportasi Umum/minuman_soda.md",
+      "lastModifiedDate": "2025-06-16T18:34:25.773827+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Sebuah Ode untuk Viskositas dan Nasi Kuning",
+      "path": "Cerita Baru/Transportasi Umum/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-16T17:58:17.548280+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Perjalanan Sepeserbuk Bumbu",
+      "path": "Cerita Baru/Transportasi Umum/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-16T14:37:03.459227+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Perkara Puding dan Peradaban Kuno di Persimpangan Jalan",
+      "path": "Cerita Baru/Transportasi Umum/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-16T15:05:47.554866+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Ketika Kerupuk Udang Menentukan Nasib Peradaban",
+      "path": "Cerita Baru/Transportasi Umum/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-16T15:17:05.179860+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Aroma Ikan Pepes dan Takdir Peradaban",
+      "path": "Cerita Baru/Transportasi Umum/neanderthal.md",
+      "lastModifiedDate": "2025-06-16T18:23:35.965925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Ketika Rendang dan Nitrogen Cair Bertemu di Terowongan",
+      "path": "Cerita Baru/Transportasi Umum/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-16T16:43:20.473753+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Perkara Martabak di Jalur Perakitan",
+      "path": "Cerita Baru/Transportasi Umum/pabrik.md",
+      "lastModifiedDate": "2025-06-16T16:11:37.407669+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Seni Pergi Pagi dan Pulang Petang",
+      "path": "Cerita Baru/Transportasi Umum/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-16T18:32:08.334654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Perihal Keterlambatan dan Gaya Gravitasi Baru",
+      "path": "Cerita Baru/Transportasi Umum/papan_reklame.md",
+      "lastModifiedDate": "2025-06-16T14:34:02.718464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Perjalanan Ini Terasa Agak Pusing",
+      "path": "Cerita Baru/Transportasi Umum/paracetamol.md",
+      "lastModifiedDate": "2025-06-16T16:44:58.503972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Gulai Kepala Ikan dan Prinsip Ketidakpastian",
+      "path": "Cerita Baru/Transportasi Umum/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-16T16:52:47.824461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Frekuensi Menentukan Arah Pulang",
+      "path": "Cerita Baru/Transportasi Umum/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-16T15:54:43.164155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Perihal Kue Lapis dan Amarah Seorang Jenderal",
+      "path": "Cerita Baru/Transportasi Umum/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-16T17:31:54.173792+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Kisah Perjalanan yang Tidak Pernah Terjadi",
+      "path": "Cerita Baru/Transportasi Umum/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-16T17:19:44.803524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Keputusan Mengejar Gulai di Persimpangan Takdir",
+      "path": "Cerita Baru/Transportasi Umum/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-16T16:55:38.601450+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Sebuah Ode untuk Tinta yang Hampir Habis",
+      "path": "Cerita Baru/Transportasi Umum/percetakan.md",
+      "lastModifiedDate": "2025-06-16T15:28:56.173155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Perkara Maju Mundur di Persimpangan Finansial",
+      "path": "Cerita Baru/Transportasi Umum/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-16T18:17:21.068604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Perihal Rencana Semesta yang Tidak Selalu Sesuai Jadwal",
+      "path": "Cerita Baru/Transportasi Umum/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-16T17:24:22.519485+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Perihal Peruntungan di Persimpangan Jalan",
+      "path": "Cerita Baru/Transportasi Umum/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-16T16:51:13.633490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Pagi yang Sedikit Terlalu Bersemangat",
+      "path": "Cerita Baru/Transportasi Umum/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-16T16:13:08.386966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Hari Ketika Aspal Kehilangan Maknanya",
+      "path": "Cerita Baru/Transportasi Umum/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-16T16:54:13.913637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piramid.md",
+      "title": "Kisah Getaran Subuh dan Nasi Goreng yang Tertukar",
+      "path": "Cerita Baru/Transportasi Umum/piramid.md",
+      "lastModifiedDate": "2025-06-16T17:40:00.121017+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Kisah Sepucuk Benih dan Hidung yang Tersumbat",
+      "path": "Cerita Baru/Transportasi Umum/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-16T17:07:52.379016+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Proposal Pagi Ini Menentukan Arah Pulang",
+      "path": "Cerita Baru/Transportasi Umum/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-16T18:50:51.744937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Sebuah Perdebatan Sengit Tentang Arah Pulang",
+      "path": "Cerita Baru/Transportasi Umum/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-16T15:22:52.673489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Kisah Sepiring Nasi dan Getaran yang Terlambat",
+      "path": "Cerita Baru/Transportasi Umum/restoran.md",
+      "lastModifiedDate": "2025-06-16T14:40:08.283999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Tentang Dokumen Penting dan Gaya Sentrifugal",
+      "path": "Cerita Baru/Transportasi Umum/roller_coaster.md",
+      "lastModifiedDate": "2025-06-16T17:18:17.967120+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Ketika Aspal Menyerah pada Klorofil",
+      "path": "Cerita Baru/Transportasi Umum/rumput.md",
+      "lastModifiedDate": "2025-06-16T21:59:03.411064+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Perkara Aroma dan Lubang Cacing Lokal",
+      "path": "Cerita Baru/Transportasi Umum/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-16T21:51:39.466462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Kisah Arus Bawah yang Tak Terduga",
+      "path": "Cerita Baru/Transportasi Umum/saluran_got.md",
+      "lastModifiedDate": "2025-06-16T16:37:12.368173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Perkara Sepiring Lontong dan Urusan Kecepatan Cahaya",
+      "path": "Cerita Baru/Transportasi Umum/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-16T15:31:52.760670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Sebuah Ode untuk Jalur Cahaya dan Aroma Laut",
+      "path": "Cerita Baru/Transportasi Umum/seafood.md",
+      "lastModifiedDate": "2025-06-16T18:25:08.036965+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Pose Terbaik Penentu Nasib di Aspal",
+      "path": "Cerita Baru/Transportasi Umum/selfie.md",
+      "lastModifiedDate": "2025-06-16T16:58:38.945441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Kisah Aroma yang Membawa Anda ke Tujuan",
+      "path": "Cerita Baru/Transportasi Umum/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-16T15:57:44.793607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Seni Melipat Jarak dan Waktu",
+      "path": "Cerita Baru/Transportasi Umum/serbet_meja.md",
+      "lastModifiedDate": "2025-06-16T18:06:36.253754+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Kisah Oportunis Kuantum dan Sebuah Bonsai yang Tercerahkan",
+      "path": "Cerita Baru/Transportasi Umum/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-16T19:07:46.338081+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Perihal Pentingnya Keseimbangan dan Kemeja yang Disetrika",
+      "path": "Cerita Baru/Transportasi Umum/sirkus.md",
+      "lastModifiedDate": "2025-06-16T18:38:49.745722+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Revolusi Dua Roda dan Satu Kue Lapis",
+      "path": "Cerita Baru/Transportasi Umum/skuter.md",
+      "lastModifiedDate": "2025-06-16T17:41:27.180207+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Kisah Perjalanan Semangkuk Kesadaran",
+      "path": "Cerita Baru/Transportasi Umum/sop_ayam.md",
+      "lastModifiedDate": "2025-06-16T15:39:47.786494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Aroma Perjalanan Menuju Kado yang Terlambat",
+      "path": "Cerita Baru/Transportasi Umum/sop_buntut.md",
+      "lastModifiedDate": "2025-06-16T15:48:41.757935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Peron yang Bergeser Bukan Lagi Sekadar Metafora",
+      "path": "Cerita Baru/Transportasi Umum/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-16T21:56:04.399427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Perjalanan Pagi di Atas Nasi Cuka",
+      "path": "Cerita Baru/Transportasi Umum/sushisashimi.md",
+      "lastModifiedDate": "2025-06-16T18:18:48.090191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Kisah Pagi yang Sedikit Lebih Berangin Dari Biasanya",
+      "path": "Cerita Baru/Transportasi Umum/taksi.md",
+      "lastModifiedDate": "2025-06-16T15:25:49.702565+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Petualangan Sayur Lodeh di Jam Sibuk",
+      "path": "Cerita Baru/Transportasi Umum/taman_bermain.md",
+      "lastModifiedDate": "2025-06-16T17:15:17.071348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Manifestasi Niat di Persimpangan Jalan",
+      "path": "Cerita Baru/Transportasi Umum/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-16T14:38:37.400982+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Hari Ketika Angkot Berhenti Butuh Bensin",
+      "path": "Cerita Baru/Transportasi Umum/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-16T21:47:21.438589+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Sebuah Pagi yang Agak Terkompresi",
+      "path": "Cerita Baru/Transportasi Umum/termos.md",
+      "lastModifiedDate": "2025-06-16T15:38:13.317690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Kisah Seorang Pria dan Pipa Kebanggaannya",
+      "path": "Cerita Baru/Transportasi Umum/terowongan.md",
+      "lastModifiedDate": "2025-06-16T17:34:43.096462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Sebuah Punggung Bernama Dindin",
+      "path": "Cerita Baru/Transportasi Umum/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-16T16:27:03.588366+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Logika Aluminium yang Bengkok",
+      "path": "Cerita Baru/Transportasi Umum/topi_timah.md",
+      "lastModifiedDate": "2025-06-16T15:53:08.375245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Kemajuan yang Merayap di Atas Aspal",
+      "path": "Cerita Baru/Transportasi Umum/traktor.md",
+      "lastModifiedDate": "2025-06-16T15:00:17.884238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Tragedi Satu Kilometer dan Semangkuk Bakso",
+      "path": "Cerita Baru/Transportasi Umum/travel_murah.md",
+      "lastModifiedDate": "2025-06-16T15:44:15.118600+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Catatan Perjalanan Seorang Anemia Ringan",
+      "path": "Cerita Baru/Transportasi Umum/vampir.md",
+      "lastModifiedDate": "2025-06-16T16:10:07.974354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Kisah Perjalanan Asam Menuju Pencerahan",
+      "path": "Cerita Baru/Transportasi Umum/vitamin_C.md",
+      "lastModifiedDate": "2025-06-16T14:43:18.127450+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Adu Cepat Melawan Struk Belanja",
+      "path": "Cerita Baru/Transportasi Umum/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-16T17:06:19.816376+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Sebuah Argumen Sengit Mengenai Tingkat Kematangan Telur Setengah Matang",
+      "path": "Cerita Baru/Transportasi Umum/warung_pojok.md",
+      "lastModifiedDate": "2025-06-16T16:49:34.562404+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Ketika Aspal Kehilangan Maknanya",
+      "path": "Cerita Baru/Transportasi Umum/zat_besi.md",
+      "lastModifiedDate": "2025-06-16T21:42:49.549857+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Kisah Klip Kertas dan Aroma yang Menyesatkan",
+      "path": "Cerita Baru/Transportasi Umum/zombie.md",
+      "lastModifiedDate": "2025-06-16T17:44:33.571875+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 931,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 931,
+  "lastUpdated": "2025-06-16T22:20:18.697854+00:00"
+}

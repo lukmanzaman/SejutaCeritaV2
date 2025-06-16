@@ -53,6 +53,13 @@
       "totalReadingTimeMinutes": 899
     },
     {
+      "name": "Bila Boss Anda Ternyata",
+      "path": "Cerita Baru/Bila Boss Anda Ternyata",
+      "metadataPath": "Cerita Baru/Bila Boss Anda Ternyata/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 897
+    },
+    {
       "name": "Cara Berdamai",
       "path": "Cerita Baru/Cara Berdamai",
       "metadataPath": "Cerita Baru/Cara Berdamai/meta.json",
@@ -137,11 +144,32 @@
       "totalReadingTimeMinutes": 880
     },
     {
+      "name": "Karir Terbaik di Masa Depan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan",
+      "metadataPath": "Cerita Baru/Karir Terbaik di Masa Depan/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 892
+    },
+    {
+      "name": "Kehidupan Prasejarah",
+      "path": "Cerita Baru/Kehidupan Prasejarah",
+      "metadataPath": "Cerita Baru/Kehidupan Prasejarah/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 959
+    },
+    {
       "name": "Kementrian Baru",
       "path": "Cerita Baru/Kementrian Baru",
       "metadataPath": "Cerita Baru/Kementrian Baru/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 920
+    },
+    {
+      "name": "Kepunahan Dinosaurus",
+      "path": "Cerita Baru/Kepunahan Dinosaurus",
+      "metadataPath": "Cerita Baru/Kepunahan Dinosaurus/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 838
     },
     {
       "name": "Kisah 1001 Malam",
@@ -163,6 +191,27 @@
       "metadataPath": "Cerita Baru/Krisis Nasional/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 926
+    },
+    {
+      "name": "Membubarkan Rapat Kantor",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor",
+      "metadataPath": "Cerita Baru/Membubarkan Rapat Kantor/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 866
+    },
+    {
+      "name": "Memenangkan Argumen",
+      "path": "Cerita Baru/Memenangkan Argumen",
+      "metadataPath": "Cerita Baru/Memenangkan Argumen/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 864
+    },
+    {
+      "name": "Mesir Kuno",
+      "path": "Cerita Baru/Mesir Kuno",
+      "metadataPath": "Cerita Baru/Mesir Kuno/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 924
     },
     {
       "name": "Mie Instan Rasa Baru",
@@ -207,6 +256,13 @@
       "totalReadingTimeMinutes": 857
     },
     {
+      "name": "Sesuatu yang Lebih Buruk",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk",
+      "metadataPath": "Cerita Baru/Sesuatu yang Lebih Buruk/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 914
+    },
+    {
       "name": "Si Kancil",
       "path": "Cerita Baru/Si Kancil",
       "metadataPath": "Cerita Baru/Si Kancil/meta.json",
@@ -219,6 +275,13 @@
       "metadataPath": "Cerita Baru/Sidang PBB/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 888
+    },
+    {
+      "name": "Simbol Status",
+      "path": "Cerita Baru/Simbol Status",
+      "metadataPath": "Cerita Baru/Simbol Status/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 962
     },
     {
       "name": "Sinetron Azab",
@@ -249,6 +312,13 @@
       "totalReadingTimeMinutes": 922
     },
     {
+      "name": "Transportasi Umum",
+      "path": "Cerita Baru/Transportasi Umum",
+      "metadataPath": "Cerita Baru/Transportasi Umum/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 931
+    },
+    {
       "name": "Tugas Murid",
       "path": "Cerita Baru/Tugas Murid",
       "metadataPath": "Cerita Baru/Tugas Murid/meta.json",
@@ -258,7 +328,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 9305,
-  "totalReadingTimeMinutes": 42230,
-  "lastUpdated": "2025-06-15T15:33:35.057959+00:00"
+  "totalFileCount": 11305,
+  "totalReadingTimeMinutes": 51277,
+  "lastUpdated": "2025-06-16T22:20:18.699855+00:00"
 }

@@ -1,0 +1,1412 @@
+{
+  "name": "Karir Terbaik di Masa Depan",
+  "path": "Cerita Baru/Karir Terbaik di Masa Depan",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Riwayat yang Terukir di Jalanan Sunyi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-16T14:06:21.740650+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Aroma Sebuah Memori Digital",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-16T14:34:40.976143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Ketika Butiran Menentukan Nasib Perusahaan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Beras.md",
+      "lastModifiedDate": "2025-06-16T18:01:47.177872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Ketika Sendok Menentukan Nasib Peradaban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Cendol.md",
+      "lastModifiedDate": "2025-06-16T15:11:58.631992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Sebuah Studi Tentang Keheningan yang Manis",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-16T18:22:24.013120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Sebuah Riwayat Emosi di Ruang Pendingin",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-16T14:20:40.685407+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Seni Menghitung Butiran Debu di Ujung Semesta",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Kalkulator.md",
+      "lastModifiedDate": "2025-06-16T18:39:24.542660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sentuhan Terakhir Sebelum Logika Mengambil Alih",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-16T16:40:05.897572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Masalah Rotasi di Tingkat Aura",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-16T18:56:30.574147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Ketika Menjadi Sebatang Kayu Adalah Puncak Prestasi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Korek_Api.md",
+      "lastModifiedDate": "2025-06-16T16:58:26.453834+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Sebuah Insiden Mengenai Teh Manis dan Kohesi Realitas",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Lem_Super.md",
+      "lastModifiedDate": "2025-06-16T18:51:52.789452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Kisah Rempeyek yang Mengguncang Dunia Korporat",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-16T16:49:11.907671+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Seni Mengantar Cairan Merah Melalui Udara",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Nyamuk.md",
+      "lastModifiedDate": "2025-06-16T16:16:51.648951+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Satu Palu untuk Masa Depan yang Agak Aneh",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Pelelangan.md",
+      "lastModifiedDate": "2025-06-16T14:22:15.338603+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Kisah Gigitan Terakhir Seorang Maestro",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-16T16:06:55.752789+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Gema yang Mengubah Takdir",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-16T18:19:28.435937+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Gema G-Minor dari Sela-sela Gigi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-16T16:00:43.105717+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Ketika Kecerdasan Buatan Memilih Rasa Gurih",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/TempeTahu.md",
+      "lastModifiedDate": "2025-06-16T17:45:40.110254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Sebuah Spekulasi Tentang Karir Paling Cemerlang",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-16T18:48:46.085882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Sebuah Profesi Jernih di Era Keruh",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/air_putih.md",
+      "lastModifiedDate": "2025-06-16T15:43:21.069970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Bunyi 'Cekrek' yang Mengubah Segalanya",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/alat_kantor.md",
+      "lastModifiedDate": "2025-06-16T17:41:47.841390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Seni Duduk dan Masa Depan Umat Manusia",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/alun-alun.md",
+      "lastModifiedDate": "2025-06-16T15:10:23.055451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Sebuah Ode untuk Mesin Fotokopi dan Secangkir Kopi yang Tulus",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/anak_magang.md",
+      "lastModifiedDate": "2025-06-16T16:52:09.000911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Perihal Pentingnya Debat Harga Cabai",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-16T16:09:59.414448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Profesi yang Terlalu Aneh Bahkan Untuk Internet",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/angka_sial.md",
+      "lastModifiedDate": "2025-06-16T18:17:59.024427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Seni Bertahan di Garis Tunggu",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-16T15:41:47.057983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Solusi Canggih untuk Masalah Halaman Belakang",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-16T21:40:22.126674+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Ketika Cuka Menjadi Mata Uang",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/asinanacar.md",
+      "lastModifiedDate": "2025-06-16T17:25:32.783374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Panggilan Tugas untuk Sakit Kepala Skala Perkotaan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/aspirin.md",
+      "lastModifiedDate": "2025-06-16T14:28:25.871770+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Kontrak Emas dan Masalah Jamur di Dinding",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-16T16:05:21.146520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Kearifan Lokal di Era Serangan Digital",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/babi_hutan.md",
+      "lastModifiedDate": "2025-06-16T18:54:56.772705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Profesi Paling Mulia di Era Tanpa Rasa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/bajak_laut.md",
+      "lastModifiedDate": "2025-06-16T15:56:16.739584+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Profesi Paling Wangi Abad Kedua Puluh Satu",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-16T21:49:29.074932+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Sebuah Kisah Tentang Tekanan dan Keseimbangan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/baju_selam.md",
+      "lastModifiedDate": "2025-06-16T17:19:19.623311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Profesi Paling Menjanjikan di Era Post-Ketersinggungan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/baking_soda.md",
+      "lastModifiedDate": "2025-06-16T17:04:43.155832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Ketika Jempol Kaki Lupa Arah Pulang",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-16T17:33:26.025823+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Kucing yang Terancam Kelaparan Akibat Krisis Energi Personal",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/baterai.md",
+      "lastModifiedDate": "2025-06-16T18:20:54.476023+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Tentang Sesuatu yang Tak Pernah Berubah",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/beton.md",
+      "lastModifiedDate": "2025-06-16T15:40:17.220935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Sebuah Risalah Tentang Produktivitas Lima Lengan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/bintang_laut.md",
+      "lastModifiedDate": "2025-06-16T17:38:00.478136+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Ode untuk Rem dan Jadwal yang Tepat Waktu",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/bis_kota.md",
+      "lastModifiedDate": "2025-06-16T18:11:39.230329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Sebuah Kisah Tentang Ranting dan Koneksi Terputus",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/bonsai.md",
+      "lastModifiedDate": "2025-06-16T14:47:48.061785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Prospek Cerah di Bidang Kenormalan yang Disengaja",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-16T14:25:18.486181+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Sebuah Investasi untuk Kehidupan Setelah Padam",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-16T15:51:30.457157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Riuh Rendah di Jalur Karet",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/bumper_cars.md",
+      "lastModifiedDate": "2025-06-16T21:55:17.671894+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Aroma Kesuksesan yang Agak Lain",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-16T14:45:32.721251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Tentang Arah dan Kuaci yang Gagal Diproduksi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:10:12.270854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Seni Mengelola Kehampaan Organik",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-16T14:29:55.284529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Polemik Termodinamika di Atas Sambal Terasi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/cabai.md",
+      "lastModifiedDate": "2025-06-16T18:50:19.859277+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Ketika Diam Menjadi Sumber Penghasilan Utama",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/capybara.md",
+      "lastModifiedDate": "2025-06-16T16:22:53.048648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Sebongkah Nasi Goreng untuk Selamanya",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-16T15:57:43.162379+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Ode untuk Punggung Kura-Kura Raksasa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/caviar.md",
+      "lastModifiedDate": "2025-06-16T16:02:09.749289+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Sebuah Proposal Tentang Rempah dan Kerumitan Kuantum",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/cengkeh.md",
+      "lastModifiedDate": "2025-06-16T18:45:42.863814+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Profesi Paling Serius di Era Paling Tidak Serius",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-16T18:30:04.055354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Saat Kostum Menjadi Kunci Peradaban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/cosplay.md",
+      "lastModifiedDate": "2025-06-16T16:46:11.422679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Ketika Panggilan Karir Menjadi Agak Licin",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-16T16:47:45.611414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Sebuah Profesi yang Mengandalkan Lemparan Takdir",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/dadu.md",
+      "lastModifiedDate": "2025-06-16T14:57:56.711047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Ketika Es Batu Menjadi Emas Cair yang Beku",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-16T17:09:17.452315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Ketika Informasi Kembali ke Akar-akarnya",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/daun_kering.md",
+      "lastModifiedDate": "2025-06-16T17:47:14.280944+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Seni Tertinggi Memilah Kenangan Bekas Pakai",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/daur_ulang.md",
+      "lastModifiedDate": "2025-06-16T17:03:06.275872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Ketika Mesin Bertanya 'Untuk Apa?'",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-16T17:22:26.794715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Kisah Kemacetan yang Membutuhkan Plot Twist",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/drama_berseri.md",
+      "lastModifiedDate": "2025-06-16T18:44:03.218842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Sebuah Profesi yang Lebih Menjanjikan Daripada Menjadi Astronot",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/durian.md",
+      "lastModifiedDate": "2025-06-16T16:12:13.448220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Profesi Paling Dicari di Era Pasca-Informasi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/efek_placebo.md",
+      "lastModifiedDate": "2025-06-16T14:33:03.535421+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Harmoni Kristal Es dan Sirup Merah Delima",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/es_campur.md",
+      "lastModifiedDate": "2025-06-16T18:42:29.175519+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Satu Sendok Demi Keseimbangan Peradaban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/es_krim.md",
+      "lastModifiedDate": "2025-06-16T16:36:54.434072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Investasi Emosional yang Sangat Logis",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/fans_club.md",
+      "lastModifiedDate": "2025-06-16T17:49:24.176313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Seni Perang di Atas Wajan Panas",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/food_court.md",
+      "lastModifiedDate": "2025-06-16T15:59:14.223288+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Ketika Palu Geologi Lebih Bergengsi dari Tetikus Nirkabel",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/fosil.md",
+      "lastModifiedDate": "2025-06-16T15:54:35.187254+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Ketika Sinyal Internet Berbau Amis",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/ganggang.md",
+      "lastModifiedDate": "2025-06-16T16:38:35.910713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Sebuah Ekspedisi yang Sangat Tidak Direkomendasikan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/geografi.md",
+      "lastModifiedDate": "2025-06-16T17:30:10.372044+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Ketika Melon Menentukan Takdir Semesta",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-16T17:01:28.903077+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Profesi Paling Legit di Era Digital",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/gula_pasir.md",
+      "lastModifiedDate": "2025-06-16T17:27:07.891301+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Harmoni dari Sebuah Panci Seng",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-16T18:16:17.252547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Ketika Labu Menjadi Laporan Kinerja",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/halloween.md",
+      "lastModifiedDate": "2025-06-16T15:53:03.980877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Panduan Profesional untuk Menjadi Tiada",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/hantu.md",
+      "lastModifiedDate": "2025-06-16T17:55:35.348079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Tentang Manfaat Menjadi Fosil yang Hidup Kembali",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/hewan_purba.md",
+      "lastModifiedDate": "2025-06-16T17:44:06.541847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Ketika Tanah Tak Lagi Berwibawa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/hidroponik.md",
+      "lastModifiedDate": "2025-06-16T18:58:02.479162+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Sebuah Kisah Tentang Serat Mikro dan Takdir Peradaban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/higienitas.md",
+      "lastModifiedDate": "2025-06-16T14:49:21.546928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Satu Gerakan Tangan Mengubah Segalanya",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/hompimpa.md",
+      "lastModifiedDate": "2025-06-16T14:09:31.145294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Ketika Kopi Pagi Anda Menggugat Realitas",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-16T15:07:08.501470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Solusi Dingin Untuk Kepala yang Terlalu Panas",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/igloo.md",
+      "lastModifiedDate": "2025-06-16T15:24:35.448617+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Presentasi Tentang Partikel Bau dan Kesadaran Manusia",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/ikan_asin.md",
+      "lastModifiedDate": "2025-06-16T14:56:27.425096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Argumen Mengapa Sisik Lebih Baik dari Jas Kantor",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-16T19:02:44.548609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Tekanan di Bawah Permukaan Tidak Pernah Main-main",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-16T21:46:31.541903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Satu Tusuk Sate Penyelamat Peradaban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-16T14:37:46.740853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Sebuah Pirouette untuk Server yang Merajuk",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-16T18:03:15.679333+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Ketika Air Lebih Berharga Dari Data",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/irigasi.md",
+      "lastModifiedDate": "2025-06-16T17:31:44.583821+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Ujian Terakhir Sebelum Ledakan Gula Merah",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-16T18:59:31.803361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Ganjalan di Gigi Semesta",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/jaringan_server.md",
+      "lastModifiedDate": "2025-06-16T17:06:15.478475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebuah Panggilan Jiwa yang Asin dan Gurih",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/junk_food.md",
+      "lastModifiedDate": "2025-06-16T15:46:17.390196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Seni Modulasi Kesadaran Melalui Biji Sangrai",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kafein.md",
+      "lastModifiedDate": "2025-06-16T18:24:01.308296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Ketika Kenangan Membutuhkan Stempel Notaris",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-16T16:18:25.636602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamus.md",
+      "title": "Sebuah Argumen Tentang Bobot Kata",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kamus.md",
+      "lastModifiedDate": "2025-06-16T14:31:30.215989+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Kisah Senyap di Bawah Riuh",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kapal_selam.md",
+      "lastModifiedDate": "2025-06-16T18:37:46.300167+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Tetanus Menjadi Prestasi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/karat_logam.md",
+      "lastModifiedDate": "2025-06-16T15:44:50.415224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Ketika Getaran Menemukan Takdirnya",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/karet_gelang.md",
+      "lastModifiedDate": "2025-06-16T15:33:58.281252+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Ketika Gulali Lebih Penting dari Algoritma",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/karnaval.md",
+      "lastModifiedDate": "2025-06-16T17:39:31.606230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Balada Tunggakan Paling Puitis di Alam Semesta",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-16T16:08:23.466537+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Ketika Hidung Mengalahkan Algoritma",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-16T21:58:16.355467+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Ode untuk Dinding Berwarna Krem",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kebosanan.md",
+      "lastModifiedDate": "2025-06-16T14:26:54.654672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Kisah Tentang Secangkir Kopi yang Tak Kunjung Hangat",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kedinginan.md",
+      "lastModifiedDate": "2025-06-16T14:52:41.000008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Seni Menatap Hujan dari Jendela Kantor",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kegalauan.md",
+      "lastModifiedDate": "2025-06-16T18:13:14.117325+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Ketika Dahaga Menjadi Sebuah Panggilan Jiwa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kehausan.md",
+      "lastModifiedDate": "2025-06-16T15:37:09.819679+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Profesi Paling Memuaskan di Abad ke-22",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kekenyangan.md",
+      "lastModifiedDate": "2025-06-16T21:52:16.755643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Kisah Retakan Tulang di Bawah Pohon Beringin",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kelelawar.md",
+      "lastModifiedDate": "2025-06-16T15:04:04.278202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Ketika Diam Adalah Gerakan Paling Cepat",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-16T15:18:24.441611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Harmoni Sisik dan Silikon",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-16T15:29:19.031553+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Krisis Serat Optik dan Seni Tari Bawah Laut",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kepiting.md",
+      "lastModifiedDate": "2025-06-16T17:15:34.240009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Gema Renyah di Ujung Zaman",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/keripik.md",
+      "lastModifiedDate": "2025-06-16T18:04:42.941392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Seni Agung Menjadi Tidak Relevan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kesepian.md",
+      "lastModifiedDate": "2025-06-16T15:38:44.897988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Sebuah Solusi Pendingin Ruangan Berbulu Wol",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-16T21:43:26.112540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Sebuah Argumen Melawan Ketinggian",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/klub_debat.md",
+      "lastModifiedDate": "2025-06-16T14:15:56.723863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Panggilan Darurat untuk Ahli Resonansi Air",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kolam_renang.md",
+      "lastModifiedDate": "2025-06-16T18:31:35.394629+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Benda Paling Berharga Ternyata Bukan Emas, Melainkan Kertas Bergambar Burung",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-16T21:56:42.118781+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Prospek Cerah di Bawah Permukaan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-16T18:33:07.870971+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Ketika Goresan Tangan Mengalahkan Kalkulasi Semesta",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-16T14:50:57.590207+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Secangkir Data Penuh Keajaiban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kopi_instan.md",
+      "lastModifiedDate": "2025-06-16T18:00:15.187328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Profesi Paling Tajam di Era Informasi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-16T17:36:30.025728+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Ketika Warna-Warni Menjadi Sumber Gaji",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-16T16:44:37.670171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Ketika Guntur Terasa Hambar di Lidah",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-16T15:23:00.719501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Masa Depan Ternyata Bergantung pada Irama yang Sangat Sederhana",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-16T16:35:23.213017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Ketika Cahaya Lebih Terang dari Piksel",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-16T16:15:17.185596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Polemik Sepetak Ketiadaan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-16T17:28:34.440077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Ketika Bunga Tak Lagi Butuh Lebah",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/lebah.md",
+      "lastModifiedDate": "2025-06-16T15:27:45.574114+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Masa Depan yang Licin dan Menjanjikan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-16T17:24:00.476247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Gema dari Kedalaman Potensi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-16T14:40:52.926688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Ketika Kain Kafan Tak Lagi Monoton",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-16T14:43:58.112258+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Ketika Termostat Menentukan Nasib Alam Semesta",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/makanan_beku.md",
+      "lastModifiedDate": "2025-06-16T21:41:51.428327+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Satu Bungkus Mi Instan dan Penyelamatan Peradaban Manusia",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/makanan_impor.md",
+      "lastModifiedDate": "2025-06-16T16:32:12.199261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Pentingnya Gula dalam Era Digital",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/manisan.md",
+      "lastModifiedDate": "2025-06-16T19:01:06.752543+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Karier Paling Murni di Era Notifikasi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/manusia_purba.md",
+      "lastModifiedDate": "2025-06-16T18:34:38.732667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Argumen Penjualan untuk Tetap Ada",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/marketing.md",
+      "lastModifiedDate": "2025-06-16T17:14:01.292511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "medusa.md",
+      "title": "Seni Mematung Dengan Kedipan Mata",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/medusa.md",
+      "lastModifiedDate": "2025-06-16T18:53:21.092381+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Ketika Seekor Kucing Menyelamatkan Realitas dari Kehambaran",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-16T16:56:48.301780+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Ketika Bantal Lebih Berharga dari Prosesor",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/mengantuk.md",
+      "lastModifiedDate": "2025-06-16T15:19:58.175490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Profesional yang Tak Pernah Retak",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/mental_baja.md",
+      "lastModifiedDate": "2025-06-16T15:01:02.544422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mentega.md",
+      "title": "Masa Depan Ternyata Licin dan Gurih",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/mentega.md",
+      "lastModifiedDate": "2025-06-16T15:13:40.533241+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Kisah Tentang Renyah yang Mencapai Kecepatan Suara",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/mesin_jet.md",
+      "lastModifiedDate": "2025-06-16T14:23:47.703964+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Kisah Tentang Tekanan dan Kesempatan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/mesin_uap.md",
+      "lastModifiedDate": "2025-06-16T18:36:13.937754+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Seni Mengilapkan Tanduk dan Reputasi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/minotaur.md",
+      "lastModifiedDate": "2025-06-16T18:25:27.916711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Sebuah Simfoni dalam Aluminium dan Fruktosa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-16T14:19:02.165283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Gelembung yang Menyimpan Rahasia Semesta",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/minuman_soda.md",
+      "lastModifiedDate": "2025-06-16T21:59:47.664828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Sebuah Ode untuk Viskositas",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-16T17:35:00.247200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Sebuah Profesi yang Menggetarkan Lidah",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-16T14:11:13.459306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Sebuah Rapat Mengenai Keabadian",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-16T14:42:24.628664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Seratus Cara Mengasapi Diri Sendiri",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-16T14:54:14.800900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Kisah Lipatan Sederhana di Era Kompleks",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/neanderthal.md",
+      "lastModifiedDate": "2025-06-16T17:57:10.336225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Seni Menguapkan Masalah Seketika",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-16T16:19:56.276721+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Seni Mengemas Kekosongan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/pabrik.md",
+      "lastModifiedDate": "2025-06-16T15:49:18.769045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Seni Menjadi Pajangan Berbayar",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-16T18:06:24.125372+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Duduk Diam Adalah Bentuk Perlawanan Tertinggi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/papan_reklame.md",
+      "lastModifiedDate": "2025-06-16T14:07:58.764998+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sebuah Profesi untuk Meredakan Sakit Kepala Peradaban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/paracetamol.md",
+      "lastModifiedDate": "2025-06-16T21:47:58.372647+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Kisah Si Tukang Pijit Terkecil di Alam Semesta",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-16T16:27:41.491082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Dan Esok Pagi Ayam Berubah Warna",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-16T15:32:22.741518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Kisah Sendok Terakhir dan Resep yang Menolak Lupa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-16T17:07:44.919293+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Ketika Kesalahan Lebih Mahal dari Kaviar",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-16T16:55:14.167154+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Gerobak yang Mengalahkan Algoritma",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-16T16:30:38.509099+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Kala Tinta Lebih Berharga dari Teraflop",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/percetakan.md",
+      "lastModifiedDate": "2025-06-16T15:05:31.171335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Keajaiban Semangkuk Kaldu di Pagi Hari",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-16T17:51:37.026634+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Seni Menggoreng Tempe di Lubang Cacing",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-16T16:59:57.868255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Seni Melempar Dadu di Era Korporasi Raksasa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-16T16:26:08.872043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Seni Mengganti Bohlam di Tengah Badai Metafora",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-16T21:44:54.720161+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Investasi Paling Menggemaskan di Era Disrupsi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-16T16:29:11.290625+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piramid.md",
+      "title": "Ketika Segitiga Menjadi Puncak Segalanya",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/piramid.md",
+      "lastModifiedDate": "2025-06-16T17:17:02.052303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Sebuah Kisah Tentang Serbuk Sari dan Kepanikan Pasar Saham",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-16T16:43:04.667853+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Seekor Hewan Pengerat Bisa Mengubah Segalanya",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-16T18:26:58.342831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Seni Mengangguk di Ruang Berpendingin Udara",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-16T14:59:29.763048+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Tentang Validasi Algoritmik dan Kenangan yang Keliru",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/restoran.md",
+      "lastModifiedDate": "2025-06-16T14:14:21.763249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Cara Terbaik Menikmati Kremes Adalah di Puncak Turunan 90 Derajat",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/roller_coaster.md",
+      "lastModifiedDate": "2025-06-16T16:53:40.175082+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Sebuah Panggilan Tugas dari Halaman Belakang",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/rumput.md",
+      "lastModifiedDate": "2025-06-16T18:40:55.325747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Jalan Kesucian Beraroma Melati",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-16T18:07:56.419224+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Ketika Arus Bawah Menjadi Arus Atas",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/saluran_got.md",
+      "lastModifiedDate": "2025-06-16T16:13:44.735126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Keringat Dingin di Atas Cobek Kuantum",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-16T15:08:41.655873+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Kisah Tentang Tangan yang Lebih Cepat dari Keraguan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/seafood.md",
+      "lastModifiedDate": "2025-06-16T17:58:41.742131+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Ekspresi Wajah yang Menopang Peradaban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/selfie.md",
+      "lastModifiedDate": "2025-06-16T16:33:52.526865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Ketika Gramofon Belajar Berkotek",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-16T15:35:34.359674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Seni Melipat Takdir di Atas Meja Makan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/serbet_meja.md",
+      "lastModifiedDate": "2025-06-16T21:53:48.938197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Sebuah Profesi yang Menengadah ke Langit",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:47:13.477910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Sebuah Argumen Rasional untuk Sepatu Ukuran Raksasa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/sirkus.md",
+      "lastModifiedDate": "2025-06-16T18:14:40.240037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Sebuah Ode untuk Roda Dua yang Gelisah",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/skuter.md",
+      "lastModifiedDate": "2025-06-16T21:50:54.995993+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Perihal Kaldu dan Keseimbangan Kosmik",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/sop_ayam.md",
+      "lastModifiedDate": "2025-06-16T15:16:48.691272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Ketika Kaldu Mengatur Takdir",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/sop_buntut.md",
+      "lastModifiedDate": "2025-06-16T15:26:10.842278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Sebuah Kisah Tentang Teh Hangat dan Ironi yang Hilang",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-16T18:28:29.465972+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Pisau, Secuil Ikan, dan Keseimbangan Peradaban",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/sushisashimi.md",
+      "lastModifiedDate": "2025-06-16T17:53:15.503949+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Tentang Kemudi yang Tidak Pernah Berputar",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/taksi.md",
+      "lastModifiedDate": "2025-06-16T15:02:35.264828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Investasi dalam Perasaan yang Terkelola dengan Baik",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/taman_bermain.md",
+      "lastModifiedDate": "2025-06-16T16:50:43.687939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Seni Halus Menanyakan Arah Sendok",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-16T14:12:42.625354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Sebuah Pencerahan Berenergi Tinggi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-16T17:12:30.446222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Satu Tegukan Inspirasi dari Masa Lalu",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/termos.md",
+      "lastModifiedDate": "2025-06-16T15:15:13.863925+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Gema yang Lupa Caranya Tertawa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/terowongan.md",
+      "lastModifiedDate": "2025-06-16T17:10:56.310312+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Seni Menjadi Tak Terlihat",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-16T16:03:42.388199+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Seni Melipat Kesunyian di Kepala",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/topi_timah.md",
+      "lastModifiedDate": "2025-06-16T15:30:52.160140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sebuah Simfoni di Atas Empat Roda Karet",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/traktor.md",
+      "lastModifiedDate": "2025-06-16T14:36:16.161355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Sebuah Perjalanan Dinas ke Jati Diri",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/travel_murah.md",
+      "lastModifiedDate": "2025-06-16T15:21:33.065230+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Kisah Jenjang Karir di Bawah Sinar Rembulan",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/vampir.md",
+      "lastModifiedDate": "2025-06-16T15:47:47.228058+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Saga Efervesen Melawan Sinar Pagi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/vitamin_C.md",
+      "lastModifiedDate": "2025-06-16T14:17:27.256525+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Ketika Diskon Menjadi Panggilan Jiwa",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-16T16:41:35.452191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Sebuah Teori Revolusioner Tentang Tempe Orek",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/warung_pojok.md",
+      "lastModifiedDate": "2025-06-16T16:24:29.566677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Gema Rasa dari Piring Makan Malam",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/zat_besi.md",
+      "lastModifiedDate": "2025-06-16T14:39:17.329818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Kala Karier Melampaui Denyut Nadi",
+      "path": "Cerita Baru/Karir Terbaik di Masa Depan/zombie.md",
+      "lastModifiedDate": "2025-06-16T17:20:47.064526+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 892,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 892,
+  "lastUpdated": "2025-06-16T22:20:16.968218+00:00"
+}

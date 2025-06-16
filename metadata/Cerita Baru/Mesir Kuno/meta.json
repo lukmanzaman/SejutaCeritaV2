@@ -1,0 +1,1412 @@
+{
+  "name": "Mesir Kuno",
+  "path": "Cerita Baru/Mesir Kuno",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Revolusi yang Tergelincir",
+      "path": "Cerita Baru/Mesir Kuno/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-16T14:06:46.538380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Kisah Tentang Aroma yang Menggeser Bintang",
+      "path": "Cerita Baru/Mesir Kuno/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-16T14:32:28.807228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Kisah Butiran yang Hampir Mengubah Dunia",
+      "path": "Cerita Baru/Mesir Kuno/Beras.md",
+      "lastModifiedDate": "2025-06-16T18:03:08.579140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Sebuah Catatan Kaki yang Basah dari Lembah Para Raja",
+      "path": "Cerita Baru/Mesir Kuno/Cendol.md",
+      "lastModifiedDate": "2025-06-16T15:10:35.037166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Ketika Para Dewa Mulai Bersin",
+      "path": "Cerita Baru/Mesir Kuno/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-16T18:24:49.278764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Kisah Ambisi Basah Sang Penguasa Matahari",
+      "path": "Cerita Baru/Mesir Kuno/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-16T14:20:01.258912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Aritmatika Kumbang dan Martabat yang Tenggelam di Pasir",
+      "path": "Cerita Baru/Mesir Kuno/Kalkulator.md",
+      "lastModifiedDate": "2025-06-16T18:42:09.414101+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Insiden Kecil Melibatkan Kurma dan Firaun",
+      "path": "Cerita Baru/Mesir Kuno/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-16T21:57:23.938628+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Ketika Angin Berhembus dari Arah yang Salah",
+      "path": "Cerita Baru/Mesir Kuno/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-16T18:58:55.023783+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Kesalahan Desain Dalam Sejarah Api",
+      "path": "Cerita Baru/Mesir Kuno/Korek_Api.md",
+      "lastModifiedDate": "2025-06-16T16:56:07.097776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Monumen Paling Lengket di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/Lem_Super.md",
+      "lastModifiedDate": "2025-06-16T18:53:56.861463+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Sebuah Pagi yang Sengaja Dilupakan",
+      "path": "Cerita Baru/Mesir Kuno/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-16T16:46:32.199527+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Kisah Tentang Kepakan Sayap yang Mengguncang Kerajaan",
+      "path": "Cerita Baru/Mesir Kuno/Nyamuk.md",
+      "lastModifiedDate": "2025-06-16T16:13:30.422384+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Ketika Para Dewa Lupa Mencatat Satu Hari",
+      "path": "Cerita Baru/Mesir Kuno/Pelelangan.md",
+      "lastModifiedDate": "2025-06-16T21:43:23.665854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Riwayat Getah yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Mesir Kuno/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-16T16:03:21.398308+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Insiden Alas Kaki yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Mesir Kuno/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-16T22:04:54.056759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Ketika Para Dewa Membutuhkan Obat Kumur",
+      "path": "Cerita Baru/Mesir Kuno/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-16T15:57:00.723697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Kisah Tentang Ragi yang Membuat Seorang Imam Besar Bersin",
+      "path": "Cerita Baru/Mesir Kuno/TempeTahu.md",
+      "lastModifiedDate": "2025-06-16T17:44:42.493334+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Sebuah Anomali di Lembah Para Raja",
+      "path": "Cerita Baru/Mesir Kuno/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-16T18:50:51.799380+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Sebuah Revolusi yang Terlalu Jernih",
+      "path": "Cerita Baru/Mesir Kuno/air_putih.md",
+      "lastModifiedDate": "2025-06-16T15:39:34.227428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Insiden Getah Akasia dan Piramida yang Miring",
+      "path": "Cerita Baru/Mesir Kuno/alat_kantor.md",
+      "lastModifiedDate": "2025-06-16T17:40:00.588459+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Kisah Firaun yang Terobsesi dengan Geometri Datar",
+      "path": "Cerita Baru/Mesir Kuno/alun-alun.md",
+      "lastModifiedDate": "2025-06-16T15:09:00.018704+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Riwayat Wajah yang Seharusnya Tidak Begitu",
+      "path": "Cerita Baru/Mesir Kuno/anak_magang.md",
+      "lastModifiedDate": "2025-06-16T16:49:40.922507+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Sebuah Kesalahan Pengetikan Papirus dan Konsekuensi Geometrisnya",
+      "path": "Cerita Baru/Mesir Kuno/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-16T16:06:27.425446+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Ketika Para Firaun Belajar Matematika Dengan Cara yang Sulit",
+      "path": "Cerita Baru/Mesir Kuno/angka_sial.md",
+      "lastModifiedDate": "2025-06-16T18:20:56.972203+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Sebuah Janji Keabadian yang Agak Tergesa-gesa",
+      "path": "Cerita Baru/Mesir Kuno/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-16T15:38:07.333015+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Kisah Tentang Firaun yang Sangat Menyesali Pilihan Karpetnya",
+      "path": "Cerita Baru/Mesir Kuno/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-16T21:40:18.929494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Ketika Mentimun Mengguncang Dua Kerajaan",
+      "path": "Cerita Baru/Mesir Kuno/asinanacar.md",
+      "lastModifiedDate": "2025-06-16T17:24:26.928256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Ketika Firaun Sakit Perut dan Sejarah Menjadi Korban",
+      "path": "Cerita Baru/Mesir Kuno/aspirin.md",
+      "lastModifiedDate": "2025-06-16T14:26:08.906420+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Proyek Agung yang Sedikit Melenceng",
+      "path": "Cerita Baru/Mesir Kuno/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-16T16:01:51.543659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Sebuah Catatan Kaki yang Sengaja Dilupakan",
+      "path": "Cerita Baru/Mesir Kuno/babi_hutan.md",
+      "lastModifiedDate": "2025-06-16T18:57:17.264386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Kisah Tentang Kaki yang Tak Pernah Bahagia",
+      "path": "Cerita Baru/Mesir Kuno/bajak_laut.md",
+      "lastModifiedDate": "2025-06-16T15:53:13.410062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Catatan Kaki yang Sengaja Dibakar",
+      "path": "Cerita Baru/Mesir Kuno/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-16T16:19:42.586826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Rahasia Basah Monarki Tepian Nil",
+      "path": "Cerita Baru/Mesir Kuno/baju_selam.md",
+      "lastModifiedDate": "2025-06-16T17:18:11.452575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Ketika Para Dewa Menginginkan Roti yang Empuk",
+      "path": "Cerita Baru/Mesir Kuno/baking_soda.md",
+      "lastModifiedDate": "2025-06-16T17:02:27.717973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Ketika Para Dewa Masuk Angin",
+      "path": "Cerita Baru/Mesir Kuno/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-16T22:00:26.366226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Sebuah Insiden Mengenai Lalat dan Kilat",
+      "path": "Cerita Baru/Mesir Kuno/baterai.md",
+      "lastModifiedDate": "2025-06-16T18:23:15.850854+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Tentang Fondasi yang Terlalu Kokoh",
+      "path": "Cerita Baru/Mesir Kuno/beton.md",
+      "lastModifiedDate": "2025-06-16T15:36:31.921508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Ketika Geometri Mengguncang Peradaban",
+      "path": "Cerita Baru/Mesir Kuno/bintang_laut.md",
+      "lastModifiedDate": "2025-06-16T17:36:07.812632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Teori Tentang Kemacetan di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/bis_kota.md",
+      "lastModifiedDate": "2025-06-16T18:14:22.369801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Sebuah Pohon Mungil yang Hampir Mengganti Piramida",
+      "path": "Cerita Baru/Mesir Kuno/bonsai.md",
+      "lastModifiedDate": "2025-06-16T21:46:35.201582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Kisah Firaun yang Terlalu Praktis",
+      "path": "Cerita Baru/Mesir Kuno/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-16T14:22:55.236257+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Catatan Rahasia Tentang Adonan Ilahi",
+      "path": "Cerita Baru/Mesir Kuno/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-16T15:49:31.757907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Sebuah Kisah Tentang Guncangan dan Sandal Emas",
+      "path": "Cerita Baru/Mesir Kuno/bumper_cars.md",
+      "lastModifiedDate": "2025-06-16T17:47:51.508092+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Ketika Firaun Terobsesi dengan Parfum Alam",
+      "path": "Cerita Baru/Mesir Kuno/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-16T14:43:18.167007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Roti Gosong dan Konspirasi Tingkat Papirus",
+      "path": "Cerita Baru/Mesir Kuno/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:12:41.177012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Sebuah Insiden Tentang Perut dan Keabadian",
+      "path": "Cerita Baru/Mesir Kuno/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-16T14:27:49.001044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Insiden Pedas di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/cabai.md",
+      "lastModifiedDate": "2025-06-16T18:52:26.312830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Sebuah Insiden yang Sengaja Dilupakan dari Dinasti Keduabelas",
+      "path": "Cerita Baru/Mesir Kuno/capybara.md",
+      "lastModifiedDate": "2025-06-16T16:21:17.906983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Catatan yang Sengaja Dilupakan Tentang Aroma Jintan",
+      "path": "Cerita Baru/Mesir Kuno/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-16T21:52:40.568611+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Masalah yang Sangat Kecil dan Sangat Besar",
+      "path": "Cerita Baru/Mesir Kuno/caviar.md",
+      "lastModifiedDate": "2025-06-16T15:58:44.352667+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma yang Seharusnya Tetap Menjadi Rahasia",
+      "path": "Cerita Baru/Mesir Kuno/cengkeh.md",
+      "lastModifiedDate": "2025-06-16T18:47:28.487351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Ketika Patung Kehilangan Hidungnya",
+      "path": "Cerita Baru/Mesir Kuno/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-16T18:32:47.220197+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Sebuah Dekrit yang Terlalu Artistik",
+      "path": "Cerita Baru/Mesir Kuno/cosplay.md",
+      "lastModifiedDate": "2025-06-16T16:43:25.357025+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Ketika Hieroglif Memutuskan untuk Pensiun Dini",
+      "path": "Cerita Baru/Mesir Kuno/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-16T16:45:01.195355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Sebuah Riwayat yang Sengaja Dikocok Ulang",
+      "path": "Cerita Baru/Mesir Kuno/dadu.md",
+      "lastModifiedDate": "2025-06-16T14:56:27.250931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Proyek Pendinginan Agung",
+      "path": "Cerita Baru/Mesir Kuno/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-16T17:07:15.871316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Monumen Kegagalan Ekonomi yang Paling Rapuh",
+      "path": "Cerita Baru/Mesir Kuno/daun_kering.md",
+      "lastModifiedDate": "2025-06-16T17:46:18.314180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Kisah Tentang Visi Cemerlang yang Terlalu Maju Satu Milenium",
+      "path": "Cerita Baru/Mesir Kuno/daur_ulang.md",
+      "lastModifiedDate": "2025-06-16T17:00:54.308283+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Sebuah Insiden Kecil di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-16T17:21:19.485548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Kisah Angsa yang Menentukan Arah Peradaban",
+      "path": "Cerita Baru/Mesir Kuno/drama_berseri.md",
+      "lastModifiedDate": "2025-06-16T18:45:59.031888+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "durian.md",
+      "title": "Sejarah Bau Tak Terungkap dari Lembah Para Raja",
+      "path": "Cerita Baru/Mesir Kuno/durian.md",
+      "lastModifiedDate": "2025-06-16T21:54:13.611174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Ketika Para Dewa Hanya Ingin Sedikit Hiburan",
+      "path": "Cerita Baru/Mesir Kuno/efek_placebo.md",
+      "lastModifiedDate": "2025-06-16T14:30:59.658818+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Ketika Para Dewa Iri dengan Manisan",
+      "path": "Cerita Baru/Mesir Kuno/es_campur.md",
+      "lastModifiedDate": "2025-06-16T22:06:17.403390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Ketika Matahari Menjadi Dingin di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/es_krim.md",
+      "lastModifiedDate": "2025-06-16T16:35:53.680830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Konspirasi Mendengkur di Lembah Para Raja",
+      "path": "Cerita Baru/Mesir Kuno/fans_club.md",
+      "lastModifiedDate": "2025-06-16T17:49:18.632390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Kisah Tentang Spatula dan Saus Terlarang",
+      "path": "Cerita Baru/Mesir Kuno/food_court.md",
+      "lastModifiedDate": "2025-06-16T15:55:24.761482+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Ketika Dewa-Dewa Salah Kirim Paket",
+      "path": "Cerita Baru/Mesir Kuno/fosil.md",
+      "lastModifiedDate": "2025-06-16T21:51:09.367904+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Kisah Gagal Paham Geometri Skala Besar",
+      "path": "Cerita Baru/Mesir Kuno/ganggang.md",
+      "lastModifiedDate": "2025-06-16T21:55:51.067009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Sebuah Masalah Simetri yang Sangat Cair",
+      "path": "Cerita Baru/Mesir Kuno/geografi.md",
+      "lastModifiedDate": "2025-06-16T17:29:06.848303+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Seni Melupakan Sebuah Sandal Jepit",
+      "path": "Cerita Baru/Mesir Kuno/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-16T16:59:15.136541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Kisah Butiran Kristal yang Mengguncang Tahta",
+      "path": "Cerita Baru/Mesir Kuno/gula_pasir.md",
+      "lastModifiedDate": "2025-06-16T17:26:01.190567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Insiden Rempah di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-16T18:19:14.205488+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Insiden Papirus Rasa Labu",
+      "path": "Cerita Baru/Mesir Kuno/halloween.md",
+      "lastModifiedDate": "2025-06-16T15:50:57.931001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Ketika Alam Baka Membutuhkan Manajer Proyek",
+      "path": "Cerita Baru/Mesir Kuno/hantu.md",
+      "lastModifiedDate": "2025-06-16T17:57:38.382959+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Ketika Firaun Punya Ide Cemerlang",
+      "path": "Cerita Baru/Mesir Kuno/hewan_purba.md",
+      "lastModifiedDate": "2025-06-16T17:43:11.238822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Seekor Kucing, Sebuah Obsesi, dan Malapetaka Hidrolik",
+      "path": "Cerita Baru/Mesir Kuno/hidroponik.md",
+      "lastModifiedDate": "2025-06-16T19:00:21.896621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Hikayat Firaun yang Terpeleset oleh Ambisinya Sendiri",
+      "path": "Cerita Baru/Mesir Kuno/higienitas.md",
+      "lastModifiedDate": "2025-06-16T14:47:02.287859+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Keputusan Agung di Tepi Sungai Nil Palsu",
+      "path": "Cerita Baru/Mesir Kuno/hompimpa.md",
+      "lastModifiedDate": "2025-06-16T14:10:01.183218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Insiden Kecil Mengenai Dorongan dan Tarikan",
+      "path": "Cerita Baru/Mesir Kuno/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-16T15:05:52.957525+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Episode Terakhir Dinasti Kipas Angin",
+      "path": "Cerita Baru/Mesir Kuno/igloo.md",
+      "lastModifiedDate": "2025-06-16T15:21:53.789063+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sejarah Tersembunyi di Balik Aroma Amis Sebuah Monumen",
+      "path": "Cerita Baru/Mesir Kuno/ikan_asin.md",
+      "lastModifiedDate": "2025-06-16T14:54:55.806177+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Ketika Seekor Ikan Mengguncang Fondasi Piramida",
+      "path": "Cerita Baru/Mesir Kuno/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-16T19:04:53.125576+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Seekor Ikan Besar dan Ego yang Lebih Besar Lagi",
+      "path": "Cerita Baru/Mesir Kuno/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-16T16:08:03.417002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Kisah Tentang Gulungan yang Terlalu Subur",
+      "path": "Cerita Baru/Mesir Kuno/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-16T14:35:31.884665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Tarian yang Membuat Sungai Nil Cemberut",
+      "path": "Cerita Baru/Mesir Kuno/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-16T18:04:45.982540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Kisah Ambisi Basah dan Pasir yang Tetap Kering",
+      "path": "Cerita Baru/Mesir Kuno/irigasi.md",
+      "lastModifiedDate": "2025-06-16T17:30:49.113819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Sebuah Teori Konspirasi Tentang Gravitasi dan Adonan Tepung",
+      "path": "Cerita Baru/Mesir Kuno/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-16T19:01:50.528275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Ketika Sungai Nil Berhenti Mengirim Pesan",
+      "path": "Cerita Baru/Mesir Kuno/jaringan_server.md",
+      "lastModifiedDate": "2025-06-16T17:04:03.713748+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebuah Catatan Kaki yang Sengaja Dihilangkan dari Sejarah",
+      "path": "Cerita Baru/Mesir Kuno/junk_food.md",
+      "lastModifiedDate": "2025-06-16T15:42:37.201447+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Kisah Megah yang Terlalu Bersemangat",
+      "path": "Cerita Baru/Mesir Kuno/kafein.md",
+      "lastModifiedDate": "2025-06-16T18:26:19.928642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Sebuah Kotak yang Seharusnya Tetap Terkubur",
+      "path": "Cerita Baru/Mesir Kuno/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-16T16:15:03.655691+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamus.md",
+      "title": "Babad Lempengan Batu yang Terlalu Jujur",
+      "path": "Cerita Baru/Mesir Kuno/kamus.md",
+      "lastModifiedDate": "2025-06-16T14:29:21.705428+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Sebuah Kisah Tentang Ikan Lele dan Ambisi yang Tenggelam",
+      "path": "Cerita Baru/Mesir Kuno/kapal_selam.md",
+      "lastModifiedDate": "2025-06-16T18:40:31.898840+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Para Dewa Memberi Hadiah yang Agak Mengecewakan",
+      "path": "Cerita Baru/Mesir Kuno/karat_logam.md",
+      "lastModifiedDate": "2025-06-16T15:41:07.692374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Riwayat Papirus yang Terlalu Fleksibel",
+      "path": "Cerita Baru/Mesir Kuno/karet_gelang.md",
+      "lastModifiedDate": "2025-06-16T15:30:24.660911+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Sebuah Insiden Papirus Basah di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/karnaval.md",
+      "lastModifiedDate": "2025-06-16T17:37:40.056690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Sebuah Catatan Kaki yang Sengaja Dihilangkan",
+      "path": "Cerita Baru/Mesir Kuno/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-16T16:04:54.715347+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Titah Tentang Api Unggun dan Keseimbangan Alam Semesta",
+      "path": "Cerita Baru/Mesir Kuno/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-16T17:56:00.792046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Proyek Agung untuk Mengusir Rasa Hambar",
+      "path": "Cerita Baru/Mesir Kuno/kebosanan.md",
+      "lastModifiedDate": "2025-06-16T14:24:33.000942+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Kisah Firaun yang Merindukan Jaket",
+      "path": "Cerita Baru/Mesir Kuno/kedinginan.md",
+      "lastModifiedDate": "2025-06-16T14:50:13.439591+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Ketika Sphinx Salah Pasang Ekspresi",
+      "path": "Cerita Baru/Mesir Kuno/kegalauan.md",
+      "lastModifiedDate": "2025-06-16T18:15:58.231464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Ketika Para Dewa Menginginkan Es Teh Manis",
+      "path": "Cerita Baru/Mesir Kuno/kehausan.md",
+      "lastModifiedDate": "2025-06-16T15:33:29.763930+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Misteri Papirus yang Terlalu Kenyang Untuk Dibaca",
+      "path": "Cerita Baru/Mesir Kuno/kekenyangan.md",
+      "lastModifiedDate": "2025-06-16T22:01:58.697887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Sebuah Insiden Akustik di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/kelelawar.md",
+      "lastModifiedDate": "2025-06-16T15:02:39.865398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Kisah Tiga Sisi Sebuah Masalah",
+      "path": "Cerita Baru/Mesir Kuno/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-16T15:15:44.669805+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Kisah Tentang Proyek Kolosal yang Terlalu Amis",
+      "path": "Cerita Baru/Mesir Kuno/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-16T21:49:36.283146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Riwayat yang Berjalan Miring",
+      "path": "Cerita Baru/Mesir Kuno/kepiting.md",
+      "lastModifiedDate": "2025-06-16T17:13:32.626311+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Riwayat Renyah yang Sengaja Dilupakan",
+      "path": "Cerita Baru/Mesir Kuno/keripik.md",
+      "lastModifiedDate": "2025-06-16T18:06:18.535879+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Riwayat Agung Sang Firaun yang Terlalu Agung",
+      "path": "Cerita Baru/Mesir Kuno/kesepian.md",
+      "lastModifiedDate": "2025-06-16T15:34:59.772357+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Kisah Ketika Kucing Firaun Menjadi Urusan Negara",
+      "path": "Cerita Baru/Mesir Kuno/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-16T14:53:24.481877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Ketika Argumen Menjadi Lebih Kering dari Pasir Gurun",
+      "path": "Cerita Baru/Mesir Kuno/klub_debat.md",
+      "lastModifiedDate": "2025-06-16T14:15:28.355772+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Sebuah Insiden Basah di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/kolam_renang.md",
+      "lastModifiedDate": "2025-06-16T18:34:19.637824+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Kisah Ketika Para Dewa Salah Mengirim Tren Global",
+      "path": "Cerita Baru/Mesir Kuno/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-16T17:50:57.796992+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Kisah Kejatuhan Ruang Hampa di Bawah Ranjang",
+      "path": "Cerita Baru/Mesir Kuno/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-16T18:35:48.371324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Ketika Dewa-Dewa Mengernyitkan Dahi",
+      "path": "Cerita Baru/Mesir Kuno/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-16T14:48:37.155330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Ketika Piramida Selesai Terlalu Cepat",
+      "path": "Cerita Baru/Mesir Kuno/kopi_instan.md",
+      "lastModifiedDate": "2025-06-16T22:03:29.341157+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Kisah Benda Terlarang di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-16T17:34:34.092385+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Kisah Kotak Warna-Warni dan Amarah Seorang Penguasa",
+      "path": "Cerita Baru/Mesir Kuno/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-16T16:41:49.663393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Kontes yang Membuat Dewa Mules",
+      "path": "Cerita Baru/Mesir Kuno/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-16T15:20:17.267816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Sebuah Melodi yang Sebaiknya Dilupakan",
+      "path": "Cerita Baru/Mesir Kuno/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-16T16:34:13.340896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Kisah Tentang Cahaya yang Terlalu Terang",
+      "path": "Cerita Baru/Mesir Kuno/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-16T16:11:55.430049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Sebuah Argumen Melawan Arsitektur",
+      "path": "Cerita Baru/Mesir Kuno/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-16T17:27:34.454007+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Sebuah Simfoni Sengatan di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/lebah.md",
+      "lastModifiedDate": "2025-06-16T15:25:07.418609+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Kisah Tentang Permukaan yang Terlalu Sempurna",
+      "path": "Cerita Baru/Mesir Kuno/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-16T17:22:57.196006+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Ketika Piramida Dianggap Kurang Aerodinamis",
+      "path": "Cerita Baru/Mesir Kuno/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-16T14:38:39.124202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Ketika Eyeliner Lebih Penting dari Dekrit Kerajaan",
+      "path": "Cerita Baru/Mesir Kuno/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-16T14:41:44.114729+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Monumen yang Meleleh di Bawah Matahari Thebes",
+      "path": "Cerita Baru/Mesir Kuno/makanan_beku.md",
+      "lastModifiedDate": "2025-06-16T14:44:53.341788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Kisah Semangkuk Kekacauan di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/makanan_impor.md",
+      "lastModifiedDate": "2025-06-16T16:31:08.549699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Konspirasi Karamel di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/manisan.md",
+      "lastModifiedDate": "2025-06-16T19:03:20.436726+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Ketika Batu Lebih Pintar dari Papirus",
+      "path": "Cerita Baru/Mesir Kuno/manusia_purba.md",
+      "lastModifiedDate": "2025-06-16T18:37:22.092898+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Kisah Ketika Keabadian Dijual dengan Diskon 30 Persen",
+      "path": "Cerita Baru/Mesir Kuno/marketing.md",
+      "lastModifiedDate": "2025-06-16T17:11:53.367947+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Ketika Firaun Mencoba Gaya Rambut Baru",
+      "path": "Cerita Baru/Mesir Kuno/medusa.md",
+      "lastModifiedDate": "2025-06-16T18:55:39.427068+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Sebuah Papirus yang Hampir Meruntuhkan Peradaban",
+      "path": "Cerita Baru/Mesir Kuno/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-16T16:54:32.315320+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Kisah Piramida yang Agak Miring ke Kiri",
+      "path": "Cerita Baru/Mesir Kuno/mengantuk.md",
+      "lastModifiedDate": "2025-06-16T15:17:18.617551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Ketika Firaun Menuntut Sudut Siku-Siku yang Sempurna",
+      "path": "Cerita Baru/Mesir Kuno/mental_baja.md",
+      "lastModifiedDate": "2025-06-16T14:59:31.381909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebuah Kisah Licin yang Coba Dilupakan",
+      "path": "Cerita Baru/Mesir Kuno/mentega.md",
+      "lastModifiedDate": "2025-06-16T15:12:05.928415+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Catatan Kaki Tentang Bencana Binatu Terbesar di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/mesin_jet.md",
+      "lastModifiedDate": "2025-06-16T21:44:59.297901+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Riwayat Celak Mata Firaun yang Berakhir Tragis",
+      "path": "Cerita Baru/Mesir Kuno/mesin_uap.md",
+      "lastModifiedDate": "2025-06-16T18:38:58.868788+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Kisah Firaun, Roti Lapis, dan Seekor Sapi yang Sedang Sial",
+      "path": "Cerita Baru/Mesir Kuno/minotaur.md",
+      "lastModifiedDate": "2025-06-16T18:28:01.515617+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Kisah Tentang Ledakan Paling Lengket di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-16T14:18:26.346068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Para Dewa yang Salah Minum",
+      "path": "Cerita Baru/Mesir Kuno/minuman_soda.md",
+      "lastModifiedDate": "2025-06-16T18:11:02.600613+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Kisah Licin di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-16T17:32:59.676313+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Kisah Ketika Piramida Hampir Menjadi Gimmick Restoran",
+      "path": "Cerita Baru/Mesir Kuno/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-16T14:11:34.726120+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Sebuah Kisah Tentang Kenyamanan yang Terkutuk",
+      "path": "Cerita Baru/Mesir Kuno/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-16T14:40:15.652829+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Sebuah Masalah Klasifikasi Bersisik",
+      "path": "Cerita Baru/Mesir Kuno/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-16T14:51:45.526469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Kisah Tentang Proyek Bangunan yang Sedikit Keluar Jalur",
+      "path": "Cerita Baru/Mesir Kuno/neanderthal.md",
+      "lastModifiedDate": "2025-06-16T17:59:11.814559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Riwayat Singkat Es Serut Surgawi",
+      "path": "Cerita Baru/Mesir Kuno/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-16T16:16:36.776528+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Kisah Gelembung yang Terlalu Ambisius",
+      "path": "Cerita Baru/Mesir Kuno/pabrik.md",
+      "lastModifiedDate": "2025-06-16T15:46:22.327714+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Sebuah Kesalahan Desain Interior Firaun yang Fatal",
+      "path": "Cerita Baru/Mesir Kuno/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-16T18:07:52.395093+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ketika Para Dewa Mulai Membandingkan Harga",
+      "path": "Cerita Baru/Mesir Kuno/papan_reklame.md",
+      "lastModifiedDate": "2025-06-16T14:08:19.861135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sebuah Tablet yang Mengguncang Peradaban Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/paracetamol.md",
+      "lastModifiedDate": "2025-06-16T16:18:08.988435+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Firaun dan Jenggotnya yang Terlalu Bersemangat",
+      "path": "Cerita Baru/Mesir Kuno/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-16T16:26:12.560506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Seekor Kumbang Hampir Mendapat Piramidanya Sendiri",
+      "path": "Cerita Baru/Mesir Kuno/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-16T15:28:53.648261+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Misteri Benda Langit yang Seharusnya Tetap Terkubur",
+      "path": "Cerita Baru/Mesir Kuno/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-16T17:05:38.619468+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Dekrit yang Lenyap di Bawah Gumpalan Kenyal",
+      "path": "Cerita Baru/Mesir Kuno/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-16T16:52:58.099307+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Sebuah Catatan Kaki yang Sengaja Dihilangkan",
+      "path": "Cerita Baru/Mesir Kuno/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-16T16:29:41.948216+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Kisah Mesin yang Terlalu Efisien",
+      "path": "Cerita Baru/Mesir Kuno/percetakan.md",
+      "lastModifiedDate": "2025-06-16T15:04:13.035816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Kisah Para Firaun yang Lupa Caranya Menjadi Kaya Raya",
+      "path": "Cerita Baru/Mesir Kuno/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-16T17:52:37.548398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Catatan Kaki yang Terlupakan dari Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-16T16:57:41.190581+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Bencana Geometris di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-16T16:24:31.669425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Sebuah Kisah Tentang Ambisi dan Kotoran Burung",
+      "path": "Cerita Baru/Mesir Kuno/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-16T15:47:57.953451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Sebuah Proyeksi Agung yang Terlalu Melompat-lompat",
+      "path": "Cerita Baru/Mesir Kuno/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-16T16:28:05.776699+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Kisah Tentang Bumbu yang Terlupakan",
+      "path": "Cerita Baru/Mesir Kuno/piramid.md",
+      "lastModifiedDate": "2025-06-16T17:15:06.616266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Kisah tentang Pasir yang Pernah Berwarna Merah Jambu",
+      "path": "Cerita Baru/Mesir Kuno/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-16T16:40:19.615361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Proposal yang Lebih Lancip dari Obelisk",
+      "path": "Cerita Baru/Mesir Kuno/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-16T18:29:38.023108+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Ketika Para Dewa Butuh Pengarahan Gaya",
+      "path": "Cerita Baru/Mesir Kuno/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-16T14:57:58.510844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Sebuah Kisah Tentang Papirus dan Perut Lapar",
+      "path": "Cerita Baru/Mesir Kuno/restoran.md",
+      "lastModifiedDate": "2025-06-16T21:41:50.262010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Perkara Kecepatan di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/roller_coaster.md",
+      "lastModifiedDate": "2025-06-16T16:51:17.231988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Ketika Ambisi Berwarna Hijau",
+      "path": "Cerita Baru/Mesir Kuno/rumput.md",
+      "lastModifiedDate": "2025-06-16T18:43:46.882461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Kisah Busa yang Tak Seharusnya Ada",
+      "path": "Cerita Baru/Mesir Kuno/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-16T18:09:26.331527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Mahakarya yang Tenggelam dalam Wangi Melati",
+      "path": "Cerita Baru/Mesir Kuno/saluran_got.md",
+      "lastModifiedDate": "2025-06-16T16:10:17.424547+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Sebuah Catatan Kaki yang Sengaja Dihilangkan dari Hieroglif",
+      "path": "Cerita Baru/Mesir Kuno/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-16T15:07:28.492480+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Sebuah Lobi Udang Karang Tingkat Ilahi",
+      "path": "Cerita Baru/Mesir Kuno/seafood.md",
+      "lastModifiedDate": "2025-06-16T18:00:54.743544+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Insiden Prisma dan Wajah Firaun yang Terlalu Jujur",
+      "path": "Cerita Baru/Mesir Kuno/selfie.md",
+      "lastModifiedDate": "2025-06-16T16:32:43.784458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Kisah Tentang Nada B-mol Minor dan Ketenangan Firaun",
+      "path": "Cerita Baru/Mesir Kuno/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-16T15:31:57.188909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Babad Lipatan yang Terlupakan",
+      "path": "Cerita Baru/Mesir Kuno/serbet_meja.md",
+      "lastModifiedDate": "2025-06-16T17:41:31.325744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Krisis Kedipan Kosmik di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:49:12.205473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Ketika Piramida Hampir Menjadi Panggung Akrobat",
+      "path": "Cerita Baru/Mesir Kuno/sirkus.md",
+      "lastModifiedDate": "2025-06-16T18:17:32.386794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Roda Dua yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Mesir Kuno/skuter.md",
+      "lastModifiedDate": "2025-06-16T17:16:38.037518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Sebuah Mangkuk yang Mengubah Aliran Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/sop_ayam.md",
+      "lastModifiedDate": "2025-06-16T21:48:05.427568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Ketika Kuah Lebih Agung dari Piramida",
+      "path": "Cerita Baru/Mesir Kuno/sop_buntut.md",
+      "lastModifiedDate": "2025-06-16T15:23:34.636511+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Ketika Pasir Menelan Peluit",
+      "path": "Cerita Baru/Mesir Kuno/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-16T18:31:13.970129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Kisah Firaun yang Bosan dengan Ikan Bakar",
+      "path": "Cerita Baru/Mesir Kuno/sushisashimi.md",
+      "lastModifiedDate": "2025-06-16T17:54:20.255619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Seni Mengeluh Kepada Kumbang Raksasa",
+      "path": "Cerita Baru/Mesir Kuno/taksi.md",
+      "lastModifiedDate": "2025-06-16T15:01:03.901955+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Proyek Ambisius yang Tenggelam di Pasir Waktu",
+      "path": "Cerita Baru/Mesir Kuno/taman_bermain.md",
+      "lastModifiedDate": "2025-06-16T16:48:08.318254+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Monumen Keraguan Terbesar di Tepi Sungai Nil",
+      "path": "Cerita Baru/Mesir Kuno/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-16T14:13:05.187551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Ketika Kucing Firaun Mulai Bercahaya di Kegelapan",
+      "path": "Cerita Baru/Mesir Kuno/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-16T17:10:18.839009+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Kisah Benda yang Membuat Firaun Malu",
+      "path": "Cerita Baru/Mesir Kuno/termos.md",
+      "lastModifiedDate": "2025-06-16T15:13:34.825596+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Catatan Kaki yang Sengaja Dihilangkan",
+      "path": "Cerita Baru/Mesir Kuno/terowongan.md",
+      "lastModifiedDate": "2025-06-16T17:08:47.361677+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Riwayat Gulungan yang Tak Seharusnya Digulung",
+      "path": "Cerita Baru/Mesir Kuno/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-16T16:00:18.367320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Sebuah Insiden Kucing dan Konspirasi Logam Mulia",
+      "path": "Cerita Baru/Mesir Kuno/topi_timah.md",
+      "lastModifiedDate": "2025-06-16T15:27:23.912085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Ketika Dewa Ra Salah Kirim Cetak Biru",
+      "path": "Cerita Baru/Mesir Kuno/traktor.md",
+      "lastModifiedDate": "2025-06-16T14:33:59.528198+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Kisah Tentang Pasir yang Seharusnya Tetap Diam",
+      "path": "Cerita Baru/Mesir Kuno/travel_murah.md",
+      "lastModifiedDate": "2025-06-16T15:18:49.214980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Ketika Keabadian Salah Alamat",
+      "path": "Cerita Baru/Mesir Kuno/vampir.md",
+      "lastModifiedDate": "2025-06-16T15:44:44.752453+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Ketika Para Dewa Ternyata Hanya Kurang Jeruk",
+      "path": "Cerita Baru/Mesir Kuno/vitamin_C.md",
+      "lastModifiedDate": "2025-06-16T14:16:59.972470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Sebuah Catatan Kaki yang Terlupakan dari Zaman Para Dewa",
+      "path": "Cerita Baru/Mesir Kuno/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-16T21:58:55.837458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Sebuah Teori Konspirasi Tentang Kacang dan Batu",
+      "path": "Cerita Baru/Mesir Kuno/warung_pojok.md",
+      "lastModifiedDate": "2025-06-16T16:22:52.635402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Ketika Sudip Mengguncang Peradaban",
+      "path": "Cerita Baru/Mesir Kuno/zat_besi.md",
+      "lastModifiedDate": "2025-06-16T14:37:04.023072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Insiden Salah Oles Balsem",
+      "path": "Cerita Baru/Mesir Kuno/zombie.md",
+      "lastModifiedDate": "2025-06-16T17:19:42.248206+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 924,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 924,
+  "lastUpdated": "2025-06-16T22:20:18.030157+00:00"
+}

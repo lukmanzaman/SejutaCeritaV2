@@ -1,0 +1,1412 @@
+{
+  "name": "Sesuatu yang Lebih Buruk",
+  "path": "Cerita Baru/Sesuatu yang Lebih Buruk",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Paket Pembelian yang Tidak Terduga",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-16T14:32:58.817356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Keheningan yang Memekakkan Telinga",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-16T14:56:34.862245+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Satu Kepalan Penuh Penyesalan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Beras.md",
+      "lastModifiedDate": "2025-06-16T18:21:14.032247+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Perihal Mentimun Antardimensi dan Kesedihan yang Sia-sia",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Cendol.md",
+      "lastModifiedDate": "2025-06-16T15:33:18.285109+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Upacara Tahunan yang Lebih Dihindari Daripada Tagihan Listrik",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-16T18:42:10.965848+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Kisah Satu Ikan dan Krisis Estetika Kompleks Perumahan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-16T14:45:31.480387+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Risalah Mengenai Baterai Lemah dan Akhir Dunia",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Kalkulator.md",
+      "lastModifiedDate": "2025-06-16T18:57:05.429061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Keputusan Buruk Beraroma Manis",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-16T17:00:18.511107+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Tarian Tak Kasat Mata di Ruang Tiga Kali Empat",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-16T19:12:43.516516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Masalah Termodinamika di Teras Depan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Korek_Api.md",
+      "lastModifiedDate": "2025-06-16T17:17:13.729196+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Kisah Gema yang Menolak Pergi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Lem_Super.md",
+      "lastModifiedDate": "2025-06-16T21:57:02.229436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Anomali Pagi di Sektor Tujuh",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-16T17:08:59.686295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Insiden Mengenai Presisi dan Deringan di Telinga",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Nyamuk.md",
+      "lastModifiedDate": "2025-06-16T16:35:57.007381+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Kisah Saringan Teh dan Beban Kemanusiaan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Pelelangan.md",
+      "lastModifiedDate": "2025-06-16T21:41:12.921052+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Pria yang Lupa Caranya Mengeluh",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-16T16:25:29.324069+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Masalah Keseimbangan Kaki Kanan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-16T18:39:14.885516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Ritual Malam yang Sedikit Menggeser Realitas",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-16T16:19:20.077956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Ketika Bintang-Bintang Menyerupai Butiran Kedelai",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/TempeTahu.md",
+      "lastModifiedDate": "2025-06-16T18:03:07.191633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Sebuah Masalah Gravitasi di Gang Sebelah",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-16T19:06:02.797645+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Segelas Pencerahan yang Terlalu Hambar",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/air_putih.md",
+      "lastModifiedDate": "2025-06-16T16:02:14.472076+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Sebuah Ode untuk Kertas yang Terlipat Sempurna",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/alat_kantor.md",
+      "lastModifiedDate": "2025-06-16T21:53:36.157468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Tragedi Ruang Tamu yang Terlalu Ramai",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/alun-alun.md",
+      "lastModifiedDate": "2025-06-16T15:31:54.652521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Sebuah Insiden Fotokopi dan Konsekuensi Spasialnya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/anak_magang.md",
+      "lastModifiedDate": "2025-06-16T17:11:57.696823+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Ketika Kucing Lebih Penting Daripada Kosmos",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-16T16:28:37.264842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Kisah Angka yang Lenyap dan Kaus Kaki yang Berkicau",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/angka_sial.md",
+      "lastModifiedDate": "2025-06-16T18:37:48.326541+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Perjalanan Itu Sendiri Adalah Tujuannya, Rupanya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-16T16:00:41.071996+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Ketika Prioritas Menjadi Sangat Jelas",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-16T14:31:31.694980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Obsesi Renyah Seorang Pensiunan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/asinanacar.md",
+      "lastModifiedDate": "2025-06-16T17:44:13.221724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Epifani Sebuah Gayung Plastik Biru",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/aspirin.md",
+      "lastModifiedDate": "2025-06-16T14:51:20.319499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Agenda Rapat yang Lebih Sulit dari Menggeser Lempeng Tektonik",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-16T16:24:00.963782+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Masalah yang Datang Setelah Ketukan Keempat",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/babi_hutan.md",
+      "lastModifiedDate": "2025-06-16T19:11:08.366043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Kisah Tentang Resep Rendang dan Ketakutan Kosmik",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/bajak_laut.md",
+      "lastModifiedDate": "2025-06-16T16:14:56.151469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Ketika Perlindungan Terbaik Bukanlah Perlindungan Fisik",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-16T16:42:15.113205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Laporan Lengkap Insiden Karet Hitam",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/baju_selam.md",
+      "lastModifiedDate": "2025-06-16T17:38:18.655098+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Kisah Tentang Partikel yang Terlalu Bersemangat",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/baking_soda.md",
+      "lastModifiedDate": "2025-06-16T17:23:15.945695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Sebuah Polemik Hangat di Malam yang Dingin",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-16T17:50:35.040179+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Ketika Ketidaksabaran Melampaui Tata Surya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/baterai.md",
+      "lastModifiedDate": "2025-06-16T18:40:42.107793+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton.md",
+      "title": "Kisah Garasi Mobil yang Sedikit Terlalu Introspektif",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/beton.md",
+      "lastModifiedDate": "2025-06-16T15:59:15.481828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Masalahnya Bukan Ukuran Lengannya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/bintang_laut.md",
+      "lastModifiedDate": "2025-06-16T17:55:04.243400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Ode untuk Perjalanan yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/bis_kota.md",
+      "lastModifiedDate": "2025-06-16T18:31:46.346509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Seni Memangkas Nasib Keponakan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/bonsai.md",
+      "lastModifiedDate": "2025-06-16T21:45:39.791215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Hari Ketika Kopi Menjadi Rumit",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-16T14:49:14.410713+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Perjuangan Seorang Pria Melawan Struktur Segitiga",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-16T22:09:20.230271+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Sebuah Inovasi Keliru Dalam Industri Kedukaan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/bumper_cars.md",
+      "lastModifiedDate": "2025-06-16T18:06:02.592655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Aroma Kemenangan yang Sedikit Meleset",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-16T15:07:22.687620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Perihal Gunjing-Gunjing Florikultura di Malam Hari",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:30:13.512335+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Sebuah Masalah Prioritas di Atap Rumah",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-16T21:44:10.652534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Rahasia di Ujung Gigitan Terakhir",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/cabai.md",
+      "lastModifiedDate": "2025-06-16T19:07:26.767752+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Batu Zen dan Malapetaka Berbulu Jingga",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/capybara.md",
+      "lastModifiedDate": "2025-06-16T16:43:42.492473+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Durian Itu Tidak Pernah Basi, Tapi Hari Selasamu Iya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-16T16:16:29.787176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Harga Sebuah Gengsi di Atas Piring Perak",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/caviar.md",
+      "lastModifiedDate": "2025-06-16T16:21:01.184228+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Satu Sendok Menuju Kehancuran Reputasi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/cengkeh.md",
+      "lastModifiedDate": "2025-06-16T19:03:01.343552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Masalahnya Bukan pada Dindingnya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-16T18:48:08.806847+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Kegagalan Diplomasi Antar-Dimensi di Atas Atap Garasi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/cosplay.md",
+      "lastModifiedDate": "2025-06-16T17:06:03.529094+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Kepanikan yang Jauh Lebih Kenyal dari Dugaan Semula",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-16T17:07:31.477956+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Manifestasi Nasi Goreng dan Enam Kemungkinan Lainnya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/dadu.md",
+      "lastModifiedDate": "2025-06-16T15:20:04.556575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Fenomena Kaki Asimetris di Kelurahan Sukamundur",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-16T17:27:41.449332+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Ketika Halaman Menjadi Kanvas",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/daun_kering.md",
+      "lastModifiedDate": "2025-06-16T18:04:38.173182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Prosedur Standar Penghapusan Noda di Jiwa",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/daur_ulang.md",
+      "lastModifiedDate": "2025-06-16T17:21:47.353289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Risalah Tentang Cobek yang Berpikir",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-16T17:41:16.373893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Ketika Spatula Menjadi Gerbang Antardimensi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/drama_berseri.md",
+      "lastModifiedDate": "2025-06-16T19:01:33.624208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Aroma yang Menolak Pergi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/durian.md",
+      "lastModifiedDate": "2025-06-16T16:31:20.063672+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Ketika Label Lebih Kuat dari Kenyataan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/efek_placebo.md",
+      "lastModifiedDate": "2025-06-16T14:55:03.318720+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Tragedi Sendok di Ambang Ketidakpastian",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/es_campur.md",
+      "lastModifiedDate": "2025-06-16T19:00:00.653158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Kisah Sendok yang Terlambat Mengaduk Takdir",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/es_krim.md",
+      "lastModifiedDate": "2025-06-16T16:57:21.975905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Upaya Penyelamatan yang Justru Perlu Diselamatkan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/fans_club.md",
+      "lastModifiedDate": "2025-06-16T18:07:35.824497+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Keputusan Final yang Melibatkan Kupon Makan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/food_court.md",
+      "lastModifiedDate": "2025-06-16T16:17:53.233087+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Masalah Zaman Batu yang Belum Selesai",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/fosil.md",
+      "lastModifiedDate": "2025-06-16T16:13:27.368331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Kisah Selai yang Memiliki Standar Terlalu Tinggi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/ganggang.md",
+      "lastModifiedDate": "2025-06-16T16:58:46.561340+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Kisah Dua Kompas yang Menunjuk Arah Berlawanan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/geografi.md",
+      "lastModifiedDate": "2025-06-16T17:47:39.634275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Kisah Tentang Bebek yang Menatap dan Wi-Fi yang Sekarat",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-16T17:20:16.101710+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Inovasi Kopi Pagi yang Sedikit Terlalu Manis",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/gula_pasir.md",
+      "lastModifiedDate": "2025-06-16T21:52:09.011405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Dilema Bumbu dan Ketiadaan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-16T18:36:15.763387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Agenda Rapat yang Lebih Mengerikan dari Drakula Haus Kuota Internet",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/halloween.md",
+      "lastModifiedDate": "2025-06-16T16:11:53.896916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Masalah Kerumahtanggaan Lintas Dimensi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/hantu.md",
+      "lastModifiedDate": "2025-06-16T18:15:04.272174+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Kejayaan Spatula di Pagi yang Genting",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/hewan_purba.md",
+      "lastModifiedDate": "2025-06-16T18:01:39.109071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Tragedi Genangan Air yang Terlalu Sempurna",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/hidroponik.md",
+      "lastModifiedDate": "2025-06-16T19:14:13.859160+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Sebuah Insiden Sabun Kosmik dan Kopi Pahit",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/higienitas.md",
+      "lastModifiedDate": "2025-06-16T15:11:00.051148+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Keputusan Rasa Soto yang Menghasilkan Bencana Lengket",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/hompimpa.md",
+      "lastModifiedDate": "2025-06-16T14:36:02.683696+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Kisah Tentang Daging yang Menolak Patuh pada Semesta",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-16T15:28:55.596562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo.md",
+      "title": "Sebuah Penyesalan Beraroma Tajam",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/igloo.md",
+      "lastModifiedDate": "2025-06-16T15:44:28.248602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Aroma yang Mengguncang Tatanan Kaus Kaki",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/ikan_asin.md",
+      "lastModifiedDate": "2025-06-16T15:18:36.333897+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Ode untuk Ketidaknyamanan yang Menyelamatkan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-16T19:18:54.291684+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Anomali Sarapan Pagi di Sektor Melati",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-16T16:29:53.960385+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Sebuah Ode untuk Balsem Gosok dan Martabat yang Hilang",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-16T14:59:43.447785+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Sebuah Kajian Tentang Deru Napas yang Lebih Melankolis dari Gerakan Tubuh",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-16T18:22:43.396489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Ketika Semangka Merenungi Nasib",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/irigasi.md",
+      "lastModifiedDate": "2025-06-16T17:49:04.985035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Ketika Risoles Membawa Kabar Buruk",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-16T19:15:49.053397+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Masalah yang Jauh Lebih Lengket dari Selai Kacang",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/jaringan_server.md",
+      "lastModifiedDate": "2025-06-16T17:24:42.838128+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Seni Kuliner Tingkat Lanjut yang Sebaiknya Tidak Dicoba",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/junk_food.md",
+      "lastModifiedDate": "2025-06-16T21:48:37.694811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kafein.md",
+      "title": "Kisah Sendok yang Kehilangan Tujuannya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kafein.md",
+      "lastModifiedDate": "2025-06-16T21:55:00.449431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Seni Merusak Rencana Dengan Sekali Jepret",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-16T16:37:39.918279+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kamus.md",
+      "title": "Sebuah Buku yang Sebaiknya Tetap Menjadi Mitos",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kamus.md",
+      "lastModifiedDate": "2025-06-16T14:53:28.474238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Masalah Lipatan di Kanal Utama",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kapal_selam.md",
+      "lastModifiedDate": "2025-06-16T18:55:43.054361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Seni Memoles Pagar dan Memindahkan Akal Sehat",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/karat_logam.md",
+      "lastModifiedDate": "2025-06-16T16:03:51.258550+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Insiden Mengenai Kekosongan dan Nasi Goreng",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/karet_gelang.md",
+      "lastModifiedDate": "2025-06-16T15:53:14.198877+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Pria Paruh Baya dan Perang Dingin Hortikultura",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/karnaval.md",
+      "lastModifiedDate": "2025-06-16T17:56:33.911361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Sebuah Laporan Bulanan yang Lebih Ditunggu daripada Tagihan Listrik",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-16T16:27:03.605614+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Obsesi Pagi Hari dan Sedikit Masalah Struktural",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-16T18:13:31.866043+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Jamur Kosmik dan Seni Menikmati Ketiadaan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kebosanan.md",
+      "lastModifiedDate": "2025-06-16T21:42:45.664259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Ketika Entropi Mengambil Cuti",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kedinginan.md",
+      "lastModifiedDate": "2025-06-16T15:14:10.134992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Ketika Siaran Radio Lebih Menyedihkan Daripada Putus Cinta",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kegalauan.md",
+      "lastModifiedDate": "2025-06-16T18:33:15.056849+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Ketika Air Saja Tidak Cukup",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kehausan.md",
+      "lastModifiedDate": "2025-06-16T15:56:13.861982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Sebuah Masalah Gravitasi Pribadi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kekenyangan.md",
+      "lastModifiedDate": "2025-06-16T17:58:05.668576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Ketika Solusi Lebih Meresahkan Daripada Masalah",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kelelawar.md",
+      "lastModifiedDate": "2025-06-16T15:26:03.235399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Ketika Iklan Biskuit Menjadi Masalah Kemanusiaan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-16T15:39:26.297271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Kisah Tentang Upaya Menjaga Ketenangan Bertetangga",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-16T15:48:55.672537+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Konsekuensi Tak Terduga dari Seekor Tamu Bercapit",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kepiting.md",
+      "lastModifiedDate": "2025-06-16T17:33:43.815482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Dilema Terakhir di Dasar Stoples",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/keripik.md",
+      "lastModifiedDate": "2025-06-16T18:24:13.429863+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Ketika Hening Menjadi Komoditas Langka",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kesepian.md",
+      "lastModifiedDate": "2025-06-16T15:57:45.716682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Riwayat Cangkir yang Belajar Berkokok",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-16T15:17:06.270999+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Sebuah Argumen Mengenai Sudut Pandang dan Pot Bunga",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/klub_debat.md",
+      "lastModifiedDate": "2025-06-16T21:39:51.269231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Sebuah Masalah Likuid di Hari Selasa",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kolam_renang.md",
+      "lastModifiedDate": "2025-06-16T18:49:42.021798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Memoar Curian di Atas Kertas Bergigi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-16T18:09:04.953360+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Koin yang Jatuh Tak Pernah Benar-Benar Hilang",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-16T18:51:08.837187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Babad Pak Taryo dan Kutukan Partikel Akhir Kalimat",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-16T15:12:38.716936+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Sebuah Pagi yang Jauh Lebih Pahit dari Ampasnya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kopi_instan.md",
+      "lastModifiedDate": "2025-06-16T18:19:44.971585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Polemik Tutup Ritsleting Berujung Petaka",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-16T17:53:29.061475+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Obsesi Bola Warna yang Merenggut Kewarasan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-16T17:04:39.636658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Harga Seporsi Soto dan Takdir Seekor Kupu-Kupu",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-16T15:43:04.064878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Anomali Akustik di Sektor Perlengkapan Makan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-16T16:55:52.079761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Ketika Ambisi Lebih Terang dari Akal Sehat",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-16T16:34:25.735619+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Bukan Sekadar Masalah Lapangan Gundul",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-16T17:46:18.325516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Perihal Bengkak Misterius dan Logika Semprotan Nyamuk",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/lebah.md",
+      "lastModifiedDate": "2025-06-16T15:47:22.438266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Diskusi Metafisika di Atas Talenan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-16T17:42:45.155246+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Kegaduhan Hening di Kota Pesisir Permai",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-16T15:02:41.006310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Katalog yang Datang Saat Hujan Gerimis",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-16T15:05:53.621560+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Manifesto Pencairan Unggas Keras Kepala",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/makanan_beku.md",
+      "lastModifiedDate": "2025-06-16T15:08:46.042055+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Hal yang Lebih Genting dari Sekadar Keju Asing",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/makanan_impor.md",
+      "lastModifiedDate": "2025-06-16T16:52:56.833221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Krisis Agung Koleksi Tutup Botol Limun",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/manisan.md",
+      "lastModifiedDate": "2025-06-16T19:17:19.893604+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Tetangga Baru yang Datang Sedikit Terlalu Jauh",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/manusia_purba.md",
+      "lastModifiedDate": "2025-06-16T18:52:43.171462+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Blender Rusak dan Dilema Frekuensi Jiwa",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/marketing.md",
+      "lastModifiedDate": "2025-06-16T17:32:15.811008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Dilema Basah di Ujung Semesta",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/medusa.md",
+      "lastModifiedDate": "2025-06-16T19:09:37.619742+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Kala Seekor Kucing Menaklukkan Logika",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-16T17:15:39.601294+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Saat Satu Kuapan Mengancam Peradaban Warung Kopi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/mengantuk.md",
+      "lastModifiedDate": "2025-06-16T15:41:02.654129+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Tentang Sesuatu yang Jauh Lebih Keras dari Baja",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/mental_baja.md",
+      "lastModifiedDate": "2025-06-16T15:23:05.260588+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Ketika Sendok Menjadi Musuh Utama",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/mentega.md",
+      "lastModifiedDate": "2025-06-16T15:34:49.199233+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Seni Menggoreng di Tepi Kewarasan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/mesin_jet.md",
+      "lastModifiedDate": "2025-06-16T14:47:40.540558+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Manifesto Melawan Kemajuan Teknologi Pagi Hari",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/mesin_uap.md",
+      "lastModifiedDate": "2025-06-16T18:54:11.050509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Seekor Banteng Bukanlah Masalah Terbesarnya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/minotaur.md",
+      "lastModifiedDate": "2025-06-16T18:44:30.574561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Tragedi Suhu Ruang di Kecamatan Rengat Fajar",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-16T14:43:59.297872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Tragedi Kerupuk dan Kenikmatan Sesaat",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/minuman_soda.md",
+      "lastModifiedDate": "2025-06-16T18:28:43.990285+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Sebuah Masalah yang Jauh Lebih Licin dari Minyak",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-16T17:52:04.375386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Kisah Tentang Bumbu yang Lebih Esensial Dari Seharusnya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-16T14:37:35.029644+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Keputusan Finansial Terburuk Semenjak Era Dinasti Kedua Belas",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-16T15:04:19.156418+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Tantangan Terbesar di Hari Selasa",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-16T15:15:40.228843+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Insiden Kecil di Petak Cabai Belakang Rumah",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/neanderthal.md",
+      "lastModifiedDate": "2025-06-16T18:16:42.295096+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Kisah Sandal Jepit dan Ambisi Dingin yang Kebablasan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-16T16:39:07.127305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Ketika Aroma Stroberi Berpadu dengan Penyesalan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/pabrik.md",
+      "lastModifiedDate": "2025-06-16T16:08:16.196929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Kisah Kain Lap dan Debu Antar Bintang",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-16T18:25:49.794535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ketika Pikiran Menjadi Tontonan Umum",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/papan_reklame.md",
+      "lastModifiedDate": "2025-06-16T14:34:26.772952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Polemik Batu Ulek dan Ambisi yang Melampaui Batas Demam",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/paracetamol.md",
+      "lastModifiedDate": "2025-06-16T16:40:39.431610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Tirani Geometri di Tepian Langit",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-16T16:48:25.783297+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Bencana Tipografi Prime Time",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-16T15:51:45.091014+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Kisah Septic Tank yang Mengubah Peradaban Menjadi Lebih Rapi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-16T17:26:09.513561+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Ketika Kesempurnaan Menjadi Masalah yang Agak Merepotkan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-16T17:14:07.019062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Kisah Tentang Cuaca yang Terlalu Personal",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-16T16:51:23.377518+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Kisah Satu Komodo yang Kelebihan Kafein dan Tagihan Lainnya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/percetakan.md",
+      "lastModifiedDate": "2025-06-16T15:27:32.864151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Sebuah Grafik Tentang Kelembapan Emosional",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-16T18:10:30.379262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Kisah Setelah Pendaratan yang Sebenarnya",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-16T17:18:45.945425+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Permainan Papan yang Mengatur Ulang Tata Ruang Kompleks",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-16T16:46:48.093059+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Ketika Istirahat Siang Menjadi Urusan Negara",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-16T16:09:44.276126+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Kisah Seekor Unggas dan Kesalahan Penalaran Ekonomi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-16T16:49:55.041366+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Masalah Geometris dan Secangkir Kopi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/piramid.md",
+      "lastModifiedDate": "2025-06-16T17:35:21.309271+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Sebuah Inovasi Botani yang Terlalu Harum",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-16T17:03:13.018720+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Ketika Koefisien Gesek Mengajukan Cuti",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-16T22:10:52.791228+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Ketika Blender Adalah Gerbang Menuju Pencerahan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-16T15:21:34.980552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Seni Merakit Sebuah Kekecewaan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/restoran.md",
+      "lastModifiedDate": "2025-06-16T14:40:22.885438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Argumen Melingkar di Pasar Malam",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/roller_coaster.md",
+      "lastModifiedDate": "2025-06-16T21:50:44.999088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Ancaman Hijau di Bawah Sandal Jepit",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/rumput.md",
+      "lastModifiedDate": "2025-06-16T18:58:32.872816+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Sebuah Ode untuk Kunci yang Hilang dan Kucing Tetangga yang Berisik",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-16T18:27:14.778365+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Sesuatu yang Berbau Lebih Menyengat dari Sekadar Kenangan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/saluran_got.md",
+      "lastModifiedDate": "2025-06-16T16:32:51.631419+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Kisah Tentang Penyesalan yang Lebih Pedas dari Cabai",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-16T15:30:25.379979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Kisah Tentang Pria yang Tidak Bisa Mengedip Lagi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/seafood.md",
+      "lastModifiedDate": "2025-06-16T18:18:10.365024+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Ketika Satu Klik Saja Tidak Cukup",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/selfie.md",
+      "lastModifiedDate": "2025-06-16T16:54:23.451191+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Kisah Sebuah Kaleng dan Bencana Sastra",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-16T15:54:50.392100+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Hari Ketika Kesabaran Pak Tejo Diuji oleh Fisika",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/serbet_meja.md",
+      "lastModifiedDate": "2025-06-16T18:00:04.963377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Anomali Fotonik di Teras Rumah",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-16T19:04:33.987142+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Ketika Logika Mengambil Cuti Panjang",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/sirkus.md",
+      "lastModifiedDate": "2025-06-16T18:34:47.311872+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Perihal Benda Paling Lambat di Gang Kenari",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/skuter.md",
+      "lastModifiedDate": "2025-06-16T17:36:48.936397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Satu Mangkok yang Mengubah Segalanya, Terutama Jadwal Evolusi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/sop_ayam.md",
+      "lastModifiedDate": "2025-06-16T15:37:53.996085+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Sebuah Mangkuk yang Menggugat Fondasi Realitas",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/sop_buntut.md",
+      "lastModifiedDate": "2025-06-16T15:45:53.104302+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Keluhan Terbaik Adalah Keluhan yang Belum Terucap",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-16T18:46:40.887648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Meditasi di Atas Piring Kosong",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/sushisashimi.md",
+      "lastModifiedDate": "2025-06-16T18:11:56.607311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Kisah Sendal Jepit yang Menjelma Menjadi Ambisi",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/taksi.md",
+      "lastModifiedDate": "2025-06-16T15:24:36.388680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Perosotan Menuju Jurang Kepasrahan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/taman_bermain.md",
+      "lastModifiedDate": "2025-06-16T17:10:28.504982+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Hari Ketika Gravitasi Memutuskan untuk Cuti",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-16T14:39:02.483417+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Ketika Ambisi Melebihi Massa Jenis",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-16T17:30:46.108338+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Benda Itu Bukanlah Kawanmu",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/termos.md",
+      "lastModifiedDate": "2025-06-16T15:36:22.877858+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Perjalanan Melintasi Batas Kewarasan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/terowongan.md",
+      "lastModifiedDate": "2025-06-16T17:29:17.165106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Ketika Drama Pergi Liburan",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-16T16:22:29.979700+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Investasi Mental yang Agak Bising",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/topi_timah.md",
+      "lastModifiedDate": "2025-06-16T15:50:23.251975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Hierarki Ganjil di Ujung Ladang",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/traktor.md",
+      "lastModifiedDate": "2025-06-16T14:58:08.297793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Sebuah Teori Tentang Kebahagiaan dan Diskon 70 Persen",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/travel_murah.md",
+      "lastModifiedDate": "2025-06-16T21:47:10.297777+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Ancaman Iuran Keamanan dan Krisis Bawang Putih",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/vampir.md",
+      "lastModifiedDate": "2025-06-16T16:06:42.727968+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Tragedi Kejujuran Rasa Jeruk",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/vitamin_C.md",
+      "lastModifiedDate": "2025-06-16T14:42:29.927393+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Hadiah yang Sebaiknya Dikembalikan Saja",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-16T17:01:45.615388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Kisah Tentang Filosofi Gorengan dan Keruntuhan Sebuah Waralaba",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/warung_pojok.md",
+      "lastModifiedDate": "2025-06-16T16:45:18.879513+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Hari Ketika Besok Tidak Pernah Datang",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/zat_besi.md",
+      "lastModifiedDate": "2025-06-16T15:01:04.686716+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Kiamat Finansial di Blok C Nomor 7",
+      "path": "Cerita Baru/Sesuatu yang Lebih Buruk/zombie.md",
+      "lastModifiedDate": "2025-06-16T17:39:47.559196+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 914,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 914,
+  "lastUpdated": "2025-06-16T22:20:18.254626+00:00"
+}

@@ -1,0 +1,1412 @@
+{
+  "name": "Memenangkan Argumen",
+  "path": "Cerita Baru/Memenangkan Argumen",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kisah Tentang Tekanan Angin dan Kerasnya Kepala",
+      "path": "Cerita Baru/Memenangkan Argumen/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-16T14:32:17.785409+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Aroma Kemenangan yang Menusuk Hidung",
+      "path": "Cerita Baru/Memenangkan Argumen/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-16T14:56:48.522662+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Perkara Butir-Butir Penentu Kebenaran",
+      "path": "Cerita Baru/Memenangkan Argumen/Beras.md",
+      "lastModifiedDate": "2025-06-16T18:14:37.454508+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Sebuah Traktat tentang Sudut Kemiringan yang Tepat",
+      "path": "Cerita Baru/Memenangkan Argumen/Cendol.md",
+      "lastModifiedDate": "2025-06-16T15:31:05.408876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Satu Batang Pemicu Perang Dingin Metafisik",
+      "path": "Cerita Baru/Memenangkan Argumen/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-16T18:34:42.384175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Tentang Martabat dan Mayones",
+      "path": "Cerita Baru/Memenangkan Argumen/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-16T14:45:18.270719+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Seni Membangkang Terhadap Angka",
+      "path": "Cerita Baru/Memenangkan Argumen/Kalkulator.md",
+      "lastModifiedDate": "2025-06-16T18:50:44.326267+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Traktat Filosofis Tentang Benda Bergerak",
+      "path": "Cerita Baru/Memenangkan Argumen/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-16T16:54:06.790889+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Ketika Logika Berputar Tiga Ratus Enam Puluh Derajat",
+      "path": "Cerita Baru/Memenangkan Argumen/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-16T19:07:07.362363+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Satu Batang Korek Penentu Arah Semesta",
+      "path": "Cerita Baru/Memenangkan Argumen/Korek_Api.md",
+      "lastModifiedDate": "2025-06-16T21:54:49.888402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Sebuah Risalah Tentang Patung Kurcaci dan Keabadian",
+      "path": "Cerita Baru/Memenangkan Argumen/Lem_Super.md",
+      "lastModifiedDate": "2025-06-16T19:02:46.393200+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Sebuah Risalah Pagi Tentang Nasi dan Fisika Terapan",
+      "path": "Cerita Baru/Memenangkan Argumen/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-16T17:02:38.173171+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Seni Diplomasi Antar-Spesies di Atas Bantal",
+      "path": "Cerita Baru/Memenangkan Argumen/Nyamuk.md",
+      "lastModifiedDate": "2025-06-16T16:31:24.089205+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Lukisan yang Tahu Cara Menjatuhkan Selai",
+      "path": "Cerita Baru/Memenangkan Argumen/Pelelangan.md",
+      "lastModifiedDate": "2025-06-16T14:46:51.819660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Strategi Kemenangan Paling Kenyal",
+      "path": "Cerita Baru/Memenangkan Argumen/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-16T16:21:51.651517+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Bukti Tak Terbantahkan yang Kebetulan Terbuat dari Karet",
+      "path": "Cerita Baru/Memenangkan Argumen/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-16T18:31:52.301779+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Ketika Logika dan Kebersihan Mulut Bertabrakan",
+      "path": "Cerita Baru/Memenangkan Argumen/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-16T16:15:45.460977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Perdebatan Sengit di Atas Talenan",
+      "path": "Cerita Baru/Memenangkan Argumen/TempeTahu.md",
+      "lastModifiedDate": "2025-06-16T17:56:53.086821+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Ketika Logika Membela Semangkuk Mi",
+      "path": "Cerita Baru/Memenangkan Argumen/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-16T18:59:44.590622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Perdebatan Paling Jernih Abad Ini",
+      "path": "Cerita Baru/Memenangkan Argumen/air_putih.md",
+      "lastModifiedDate": "2025-06-16T15:59:38.676759+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Sebuah Benda yang Mengikat Takdir",
+      "path": "Cerita Baru/Memenangkan Argumen/alat_kantor.md",
+      "lastModifiedDate": "2025-06-16T17:53:11.832513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Sebuah Risalah Tentang Kemenangan Logis Atas Geometri Publik",
+      "path": "Cerita Baru/Memenangkan Argumen/alun-alun.md",
+      "lastModifiedDate": "2025-06-16T15:29:36.759193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Filsafat Secangkir Kopi dan Logika yang Terlupakan",
+      "path": "Cerita Baru/Memenangkan Argumen/anak_magang.md",
+      "lastModifiedDate": "2025-06-16T17:05:34.292265+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Pertarungan Dialektika di Atas Batas Kewajaran",
+      "path": "Cerita Baru/Memenangkan Argumen/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-16T16:24:52.587290+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Risalah Tentang Kuantum Cat dan Takdir Gerbang",
+      "path": "Cerita Baru/Memenangkan Argumen/angka_sial.md",
+      "lastModifiedDate": "2025-06-16T18:30:23.939115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Seni Mengalahkan Konsep yang Sedang Berbaris",
+      "path": "Cerita Baru/Memenangkan Argumen/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-16T15:58:08.863938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Perdebatan Sengit di Ujung Peradaban",
+      "path": "Cerita Baru/Memenangkan Argumen/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-16T14:30:47.672125+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Harmoni Rasa di Persimpangan Cuka",
+      "path": "Cerita Baru/Memenangkan Argumen/asinanacar.md",
+      "lastModifiedDate": "2025-06-16T17:36:45.341776+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Diskursus Agung di Atas Meja Dapur",
+      "path": "Cerita Baru/Memenangkan Argumen/aspirin.md",
+      "lastModifiedDate": "2025-06-16T21:41:33.642442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Kisah Tujuh Sentimeter yang Mengguncang Semesta",
+      "path": "Cerita Baru/Memenangkan Argumen/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-16T16:20:26.117706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Logika Murni dan Dengusan Keras",
+      "path": "Cerita Baru/Memenangkan Argumen/babi_hutan.md",
+      "lastModifiedDate": "2025-06-16T19:05:42.531390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Tentang Dodecahedron dan Logika Pasang Surut",
+      "path": "Cerita Baru/Memenangkan Argumen/bajak_laut.md",
+      "lastModifiedDate": "2025-06-16T16:11:17.328186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Prosedur Standar Operasional Keselamatan Komplek",
+      "path": "Cerita Baru/Memenangkan Argumen/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-16T16:36:34.012417+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Manifesto Mangkuk Terakhir",
+      "path": "Cerita Baru/Memenangkan Argumen/baju_selam.md",
+      "lastModifiedDate": "2025-06-16T17:31:02.286378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Kisah Tentang Debat Kosmik dan Sebungkus Soda Kue",
+      "path": "Cerita Baru/Memenangkan Argumen/baking_soda.md",
+      "lastModifiedDate": "2025-06-16T17:17:00.943670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Manifesto Hangat dari Seorang Pemikir Lokal",
+      "path": "Cerita Baru/Memenangkan Argumen/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-16T17:44:30.276975+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Risalah Agung Melawan Entropi Anorganik",
+      "path": "Cerita Baru/Memenangkan Argumen/baterai.md",
+      "lastModifiedDate": "2025-06-16T18:33:13.827240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton.md",
+      "title": "Manual Melunakkan Kepala Batu",
+      "path": "Cerita Baru/Memenangkan Argumen/beton.md",
+      "lastModifiedDate": "2025-06-16T15:56:33.645455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Sebuah Diskursus Mengenai Supremasi Daratan",
+      "path": "Cerita Baru/Memenangkan Argumen/bintang_laut.md",
+      "lastModifiedDate": "2025-06-16T17:48:52.353166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Risalah Tentang Prinsip dan Roda Karet",
+      "path": "Cerita Baru/Memenangkan Argumen/bis_kota.md",
+      "lastModifiedDate": "2025-06-16T18:24:35.968899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Pertarungan Hening di Atas Meja Jati",
+      "path": "Cerita Baru/Memenangkan Argumen/bonsai.md",
+      "lastModifiedDate": "2025-06-16T15:09:58.362713+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Seekor Elang Botak dan Prinsip Keseimbangan Miniatur",
+      "path": "Cerita Baru/Memenangkan Argumen/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-16T14:49:49.084946+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Manual Perakitan yang Lebih Tua dari Waktu",
+      "path": "Cerita Baru/Memenangkan Argumen/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-16T16:07:46.722845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Logika di Tengah Riuh Penuh Senggolan",
+      "path": "Cerita Baru/Memenangkan Argumen/bumper_cars.md",
+      "lastModifiedDate": "2025-06-16T17:59:56.275460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Debat Akbar di Rumah Kaca Nomor Tujuh",
+      "path": "Cerita Baru/Memenangkan Argumen/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-16T15:07:07.405470+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Sebuah Traktat Mengenai Kerasnya Kepala Flora",
+      "path": "Cerita Baru/Memenangkan Argumen/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:23:09.722067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Sengketa Atap di Atas Awan",
+      "path": "Cerita Baru/Memenangkan Argumen/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-16T14:52:27.266282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Seni Mengalahkan Proposisi Pedas",
+      "path": "Cerita Baru/Memenangkan Argumen/cabai.md",
+      "lastModifiedDate": "2025-06-16T19:01:18.056797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Ketika Logika Membentur Dinding Zen",
+      "path": "Cerita Baru/Memenangkan Argumen/capybara.md",
+      "lastModifiedDate": "2025-06-16T16:38:00.275573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Nasib Sebuah Lampu Lava dan Kompleksitas Molekuler Rumah Tangga",
+      "path": "Cerita Baru/Memenangkan Argumen/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-16T16:12:51.126709+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Kemenangan Seukuran Biji Sawi",
+      "path": "Cerita Baru/Memenangkan Argumen/caviar.md",
+      "lastModifiedDate": "2025-06-16T16:17:16.451243+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Seni Hening Kemenangan di Ujung Jari",
+      "path": "Cerita Baru/Memenangkan Argumen/cengkeh.md",
+      "lastModifiedDate": "2025-06-16T18:56:39.717732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Teori Unifikasi Rasa dan Pedasnya Konsekuensi Logis",
+      "path": "Cerita Baru/Memenangkan Argumen/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-16T18:41:48.729623+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Seni Membungkam Lawan Bicara dengan Logika Sintetis",
+      "path": "Cerita Baru/Memenangkan Argumen/cosplay.md",
+      "lastModifiedDate": "2025-06-16T16:59:52.785091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Tinta, Logika, dan Secangkir Kopi Pahit",
+      "path": "Cerita Baru/Memenangkan Argumen/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-16T17:01:15.141724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Riwayat Sang Ahli Probabilitas Bubur Ayam",
+      "path": "Cerita Baru/Memenangkan Argumen/dadu.md",
+      "lastModifiedDate": "2025-06-16T15:19:30.729524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Manifesto Es Serut Melawan Geologi",
+      "path": "Cerita Baru/Memenangkan Argumen/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-16T21:56:13.198204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Seni Berdebat Melawan Keheningan",
+      "path": "Cerita Baru/Memenangkan Argumen/daun_kering.md",
+      "lastModifiedDate": "2025-06-16T17:58:25.661152+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Ketika Ayam dan Telur Memutuskan untuk Berdamai",
+      "path": "Cerita Baru/Memenangkan Argumen/daur_ulang.md",
+      "lastModifiedDate": "2025-06-16T17:15:32.665092+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Kisah Kemenangan yang Tidak Pernah Tercatat di Jurnal Akademis",
+      "path": "Cerita Baru/Memenangkan Argumen/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-16T17:33:50.750490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Seni Eskalasi Dramaturgi di Atas Pot Cabai",
+      "path": "Cerita Baru/Memenangkan Argumen/drama_berseri.md",
+      "lastModifiedDate": "2025-06-16T18:55:06.551727+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Ketika Logika Bertemu Aroma Tak Terbantahkan",
+      "path": "Cerita Baru/Memenangkan Argumen/durian.md",
+      "lastModifiedDate": "2025-06-16T21:51:49.760760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sendok Ini Mengubah Segalanya",
+      "path": "Cerita Baru/Memenangkan Argumen/efek_placebo.md",
+      "lastModifiedDate": "2025-06-16T14:55:22.449597+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Sebuah Mangkuk yang Menentukan Segalanya",
+      "path": "Cerita Baru/Memenangkan Argumen/es_campur.md",
+      "lastModifiedDate": "2025-06-16T18:53:38.444158+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Argumen Itu Paling Enak Disajikan Dingin",
+      "path": "Cerita Baru/Memenangkan Argumen/es_krim.md",
+      "lastModifiedDate": "2025-06-16T16:51:13.755948+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Insiden Kecil di Gerai Kopi Sepet",
+      "path": "Cerita Baru/Memenangkan Argumen/fans_club.md",
+      "lastModifiedDate": "2025-06-16T18:01:22.108294+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Perkara Ubin Goyang dan Martabat Arsitektural",
+      "path": "Cerita Baru/Memenangkan Argumen/food_court.md",
+      "lastModifiedDate": "2025-06-16T16:14:18.993424+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Sebuah Perselisihan Tentang Alas Kaki Lintas Zaman",
+      "path": "Cerita Baru/Memenangkan Argumen/fosil.md",
+      "lastModifiedDate": "2025-06-16T21:50:21.872775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Pertarungan Intelektual Paling Lembab di Muka Bumi",
+      "path": "Cerita Baru/Memenangkan Argumen/ganggang.md",
+      "lastModifiedDate": "2025-06-16T16:52:38.946786+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Seni Menggeser Benda Berdasarkan Arah Angin Muson",
+      "path": "Cerita Baru/Memenangkan Argumen/geografi.md",
+      "lastModifiedDate": "2025-06-16T17:41:17.686319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sandal Kiri, Logika Kanan, dan Nasib Semesta",
+      "path": "Cerita Baru/Memenangkan Argumen/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-16T17:14:06.505290+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Risalah Kopi Pahit dan Manisnya Kesalahpahaman",
+      "path": "Cerita Baru/Memenangkan Argumen/gula_pasir.md",
+      "lastModifiedDate": "2025-06-16T17:38:19.779644+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Risalah Melawan Rempah",
+      "path": "Cerita Baru/Memenangkan Argumen/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-16T18:28:55.380621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Kisah Tentang Satu Labu dan Prinsip yang Tak Tergoyahkan",
+      "path": "Cerita Baru/Memenangkan Argumen/halloween.md",
+      "lastModifiedDate": "2025-06-16T16:09:14.548436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Perihal Kodok Keramik dan Prinsip Utama Kausalitas",
+      "path": "Cerita Baru/Memenangkan Argumen/hantu.md",
+      "lastModifiedDate": "2025-06-16T18:08:50.683028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Tentang Prinsip dan Jidat yang Terlalu Keras",
+      "path": "Cerita Baru/Memenangkan Argumen/hewan_purba.md",
+      "lastModifiedDate": "2025-06-16T21:57:45.915835+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Argumen Terakhir Melawan Pipa Air dan Kesunyian",
+      "path": "Cerita Baru/Memenangkan Argumen/hidroponik.md",
+      "lastModifiedDate": "2025-06-16T19:08:39.836062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Manifesto Kebersihan Orbital",
+      "path": "Cerita Baru/Memenangkan Argumen/higienitas.md",
+      "lastModifiedDate": "2025-06-16T15:11:22.706801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Seni Tertinggi Penyelesaian Sengketa",
+      "path": "Cerita Baru/Memenangkan Argumen/hompimpa.md",
+      "lastModifiedDate": "2025-06-16T14:35:16.061863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Debat Sengit di Atas Piring Sarapan",
+      "path": "Cerita Baru/Memenangkan Argumen/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-16T15:26:43.151813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo.md",
+      "title": "Perdebatan Paling Dingin di Khatulistiwa",
+      "path": "Cerita Baru/Memenangkan Argumen/igloo.md",
+      "lastModifiedDate": "2025-06-16T15:42:48.305998+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Diskursus Mengenai Tingkat Keasinan Jiwa",
+      "path": "Cerita Baru/Memenangkan Argumen/ikan_asin.md",
+      "lastModifiedDate": "2025-06-16T15:18:00.486362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Traktat Kemenangan Logika Atas Keheningan Samudera",
+      "path": "Cerita Baru/Memenangkan Argumen/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-16T21:59:18.694795+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Kisah Tentang Prinsip dan Sirip yang Keras Kepala",
+      "path": "Cerita Baru/Memenangkan Argumen/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-16T16:26:15.969796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Debat Tingkat Seluler di Atas Meja Makan",
+      "path": "Cerita Baru/Memenangkan Argumen/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-16T14:59:39.068244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Drama Lapisan Terakhir di Teras Senja",
+      "path": "Cerita Baru/Memenangkan Argumen/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-16T18:16:11.303500+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Ketika Air Lebih Fasih dari Kata-kata",
+      "path": "Cerita Baru/Memenangkan Argumen/irigasi.md",
+      "lastModifiedDate": "2025-06-16T17:42:56.639336+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Seni Argumentasi Gula Jawa",
+      "path": "Cerita Baru/Memenangkan Argumen/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-16T19:10:05.147858+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Argumen Mengenai Protokol dan Kipas Angin",
+      "path": "Cerita Baru/Memenangkan Argumen/jaringan_server.md",
+      "lastModifiedDate": "2025-06-16T17:18:37.550678+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Argumen Terakhir di Ruang Tamu",
+      "path": "Cerita Baru/Memenangkan Argumen/junk_food.md",
+      "lastModifiedDate": "2025-06-16T16:02:38.712073+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Sebuah Dialog Pagi Tentang Ampas dan Prinsip",
+      "path": "Cerita Baru/Memenangkan Argumen/kafein.md",
+      "lastModifiedDate": "2025-06-16T18:36:04.603160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Satu Jepretan yang Mengguncang Fondasi Dapur",
+      "path": "Cerita Baru/Memenangkan Argumen/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-16T16:32:56.309362+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Satu Kata Dapat Mengguncang Tatanan Realita",
+      "path": "Cerita Baru/Memenangkan Argumen/kamus.md",
+      "lastModifiedDate": "2025-06-16T14:53:54.584422+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Sengketa Cakrawala dan Etika Bawah Air",
+      "path": "Cerita Baru/Memenangkan Argumen/kapal_selam.md",
+      "lastModifiedDate": "2025-06-16T18:49:12.695869+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Sebuah Risalah Filosofis tentang Keras Kepala",
+      "path": "Cerita Baru/Memenangkan Argumen/karat_logam.md",
+      "lastModifiedDate": "2025-06-16T16:01:10.057629+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Risalah Tentang Ketegangan dan Potensi",
+      "path": "Cerita Baru/Memenangkan Argumen/karet_gelang.md",
+      "lastModifiedDate": "2025-06-16T15:50:42.299075+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Logika Presisi Melawan Kincir Ria yang Melankolis",
+      "path": "Cerita Baru/Memenangkan Argumen/karnaval.md",
+      "lastModifiedDate": "2025-06-16T17:50:20.620624+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Sebuah Pernyataan Bank yang Mengubah Segalanya",
+      "path": "Cerita Baru/Memenangkan Argumen/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-16T16:23:25.777361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Seni Diplomasi Termal",
+      "path": "Cerita Baru/Memenangkan Argumen/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-16T18:07:15.555512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Seni Menyeduh Lawan Bicara Hingga Mendidih",
+      "path": "Cerita Baru/Memenangkan Argumen/kebosanan.md",
+      "lastModifiedDate": "2025-06-16T21:40:05.232536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Ketika Logika Membutuhkan Jaket Tebal",
+      "path": "Cerita Baru/Memenangkan Argumen/kedinginan.md",
+      "lastModifiedDate": "2025-06-16T21:43:00.462501+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Sebuah Risalah Tentang Termodinamika Kuah Mi Instan",
+      "path": "Cerita Baru/Memenangkan Argumen/kegalauan.md",
+      "lastModifiedDate": "2025-06-16T18:26:01.104250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Teori Kehampaan Seekor Cicak di Atas Meja Plastik",
+      "path": "Cerita Baru/Memenangkan Argumen/kehausan.md",
+      "lastModifiedDate": "2025-06-16T15:53:36.941383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Strategi Perut dan Polemik Sendok",
+      "path": "Cerita Baru/Memenangkan Argumen/kekenyangan.md",
+      "lastModifiedDate": "2025-06-16T17:51:46.279472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Seni Negosiasi Tingkat Tinggi di Atas Plafon",
+      "path": "Cerita Baru/Memenangkan Argumen/kelelawar.md",
+      "lastModifiedDate": "2025-06-16T15:24:35.060115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Ketika Logika Memilih Jalannya Sendiri",
+      "path": "Cerita Baru/Memenangkan Argumen/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-16T15:36:50.313049+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Tesis Tentang Keheningan dan Kemenangan yang Basah",
+      "path": "Cerita Baru/Memenangkan Argumen/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-16T21:47:23.715329+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Ketika Logika Bergerak Menyamping",
+      "path": "Cerita Baru/Memenangkan Argumen/kepiting.md",
+      "lastModifiedDate": "2025-06-16T17:26:35.596937+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Risalah Tentang Frekuensi Dominan dan Liburan Keluarga",
+      "path": "Cerita Baru/Memenangkan Argumen/keripik.md",
+      "lastModifiedDate": "2025-06-16T18:17:40.318079+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Manual Negosiasi dengan Entitas Tak Kasat Mata",
+      "path": "Cerita Baru/Memenangkan Argumen/kesepian.md",
+      "lastModifiedDate": "2025-06-16T15:55:05.852936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Strategi Jitu di Persimpangan Dapur",
+      "path": "Cerita Baru/Memenangkan Argumen/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-16T15:16:36.212374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Strategi Paling Sunyi di Medan Pertempuran Kata-kata",
+      "path": "Cerita Baru/Memenangkan Argumen/klub_debat.md",
+      "lastModifiedDate": "2025-06-16T14:41:09.765308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Tentang Air yang Memiliki Pendirian Teguh",
+      "path": "Cerita Baru/Memenangkan Argumen/kolam_renang.md",
+      "lastModifiedDate": "2025-06-16T18:43:17.231505+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Sebuah Risalah Tentang Kemenangan Logis",
+      "path": "Cerita Baru/Memenangkan Argumen/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-16T18:02:51.153826+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Risalah Tentang Kemenangan Partikular",
+      "path": "Cerita Baru/Memenangkan Argumen/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-16T18:44:51.012061+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Sebuah Analisis Mendalam Mengenai Keheningan Tinta di Atas Kertas",
+      "path": "Cerita Baru/Memenangkan Argumen/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-16T15:12:55.709481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Sebuah Risalah Tentang Logika Granular",
+      "path": "Cerita Baru/Memenangkan Argumen/kopi_instan.md",
+      "lastModifiedDate": "2025-06-16T18:13:13.367020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Manual Pengoperasian Benda Mati yang Keras Kepala",
+      "path": "Cerita Baru/Memenangkan Argumen/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-16T17:47:25.255573+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Seni Menyelesaikan Perselisihan Antartetangga",
+      "path": "Cerita Baru/Memenangkan Argumen/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-16T16:58:22.212357+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Kisah Runtuhnya Tembok Akal Sehat di Gang Mawar",
+      "path": "Cerita Baru/Memenangkan Argumen/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-16T15:41:17.442173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Harmoni Tak Terduga di Podium Ke-42",
+      "path": "Cerita Baru/Memenangkan Argumen/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-16T16:49:47.612442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Dialog Hening Sebuah Filamen dan Tuan Rumahnya",
+      "path": "Cerita Baru/Memenangkan Argumen/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-16T16:29:54.659002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Manuver Termos di Padang Ilalang",
+      "path": "Cerita Baru/Memenangkan Argumen/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-16T17:39:45.389054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Seni Diplomasi Tingkat Tinggi di Atas Bunga Kembang Sepatu",
+      "path": "Cerita Baru/Memenangkan Argumen/lebah.md",
+      "lastModifiedDate": "2025-06-16T15:45:43.701681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Saga Seorang Pria Melawan Gelembung Udara",
+      "path": "Cerita Baru/Memenangkan Argumen/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-16T17:35:19.157133+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Debat Akustik di Bawah Garis Pasang Surut",
+      "path": "Cerita Baru/Memenangkan Argumen/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-16T15:02:38.964513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Sebuah Diskusi Serius Mengenai Lumut dan Kilau Paillettes",
+      "path": "Cerita Baru/Memenangkan Argumen/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-16T15:05:43.340232+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Sebuah Risalah Tentang Hak Milik Benda Dingin",
+      "path": "Cerita Baru/Memenangkan Argumen/makanan_beku.md",
+      "lastModifiedDate": "2025-06-16T15:08:34.007017+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Argumen yang Meleleh di Nada yang Tepat",
+      "path": "Cerita Baru/Memenangkan Argumen/makanan_impor.md",
+      "lastModifiedDate": "2025-06-16T16:46:52.643436+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Tesis Gula-Gula Tentang Warna Petunia",
+      "path": "Cerita Baru/Memenangkan Argumen/manisan.md",
+      "lastModifiedDate": "2025-06-16T19:11:34.267116+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Perdebatan Sengit di Tepi Zaman",
+      "path": "Cerita Baru/Memenangkan Argumen/manusia_purba.md",
+      "lastModifiedDate": "2025-06-16T18:46:18.294515+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Diskusi Tentang Kelembapan Ideal",
+      "path": "Cerita Baru/Memenangkan Argumen/marketing.md",
+      "lastModifiedDate": "2025-06-16T17:25:09.480910+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "medusa.md",
+      "title": "Strategi Periskop dan Pasal Terlupakan",
+      "path": "Cerita Baru/Memenangkan Argumen/medusa.md",
+      "lastModifiedDate": "2025-06-16T19:04:15.842685+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Argumen Paling Absurd Sedunia Dimenangkan dengan Satu Gambar Saja",
+      "path": "Cerita Baru/Memenangkan Argumen/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-16T17:09:58.964820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Perdebatan Paling Krusial Tepat Sebelum Terlelap",
+      "path": "Cerita Baru/Memenangkan Argumen/mengantuk.md",
+      "lastModifiedDate": "2025-06-16T15:38:14.016592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Sebuah Teori Mengenai Kejatuhan Nangka dan Kerasnya Kepala",
+      "path": "Cerita Baru/Memenangkan Argumen/mental_baja.md",
+      "lastModifiedDate": "2025-06-16T15:22:31.052882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebuah Teori Tentang Benda Kuning Padat",
+      "path": "Cerita Baru/Memenangkan Argumen/mentega.md",
+      "lastModifiedDate": "2025-06-16T15:32:28.397653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Seni Berdebat Melawan Kebisingan Murni",
+      "path": "Cerita Baru/Memenangkan Argumen/mesin_jet.md",
+      "lastModifiedDate": "2025-06-16T14:48:17.036799+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Sebuah Risalah Tentang Keras Kepala Termal",
+      "path": "Cerita Baru/Memenangkan Argumen/mesin_uap.md",
+      "lastModifiedDate": "2025-06-16T18:47:45.744516+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Sebuah Masalah Piringan di Griya Labirin Asri",
+      "path": "Cerita Baru/Memenangkan Argumen/minotaur.md",
+      "lastModifiedDate": "2025-06-16T18:37:34.035503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Sebuah Pernyataan Dingin dari Logam dan Gula",
+      "path": "Cerita Baru/Memenangkan Argumen/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-16T14:43:54.299206+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Sebuah Traktat Mengenai Karbonasi dan Kehendak Bebas",
+      "path": "Cerita Baru/Memenangkan Argumen/minuman_soda.md",
+      "lastModifiedDate": "2025-06-16T18:21:46.713890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Argumen Paling Licin di Tingkat Kelurahan",
+      "path": "Cerita Baru/Memenangkan Argumen/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-16T17:46:02.770461+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Pertarungan Dialektika di Atas Panci Penggorengan",
+      "path": "Cerita Baru/Memenangkan Argumen/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-16T14:36:43.797460+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Perselisihan Firaun Mengenai Tata Letak Sofa",
+      "path": "Cerita Baru/Memenangkan Argumen/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-16T15:04:15.802209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Seni Negosiasi Lahan Parkir Tingkat Lanjut",
+      "path": "Cerita Baru/Memenangkan Argumen/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-16T15:15:03.759269+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Sebuah Risalah Tentang Logika dan Pentungan",
+      "path": "Cerita Baru/Memenangkan Argumen/neanderthal.md",
+      "lastModifiedDate": "2025-06-16T18:10:22.935691+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Sebuah Diskusi Tentang Ketiadaan Suara",
+      "path": "Cerita Baru/Memenangkan Argumen/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-16T16:34:22.193787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Seni Negosiasi Tingkat Lanjut dengan Beton dan Baja",
+      "path": "Cerita Baru/Memenangkan Argumen/pabrik.md",
+      "lastModifiedDate": "2025-06-16T21:48:53.255967+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Duel Intelektual di Antara Paviliun Gamelan",
+      "path": "Cerita Baru/Memenangkan Argumen/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-16T18:19:04.945499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ketika Akal Sehat Mengambil Cuti Panjang",
+      "path": "Cerita Baru/Memenangkan Argumen/papan_reklame.md",
+      "lastModifiedDate": "2025-06-16T14:33:45.779377+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sebuah Dialog Sepenting Sakit Kepala",
+      "path": "Cerita Baru/Memenangkan Argumen/paracetamol.md",
+      "lastModifiedDate": "2025-06-16T21:53:19.415170+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Seni Persuasi Rasa Buah-Buahan",
+      "path": "Cerita Baru/Memenangkan Argumen/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-16T16:42:29.828935+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Logika Kertas dan Lensa Kamera",
+      "path": "Cerita Baru/Memenangkan Argumen/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-16T15:49:17.415952+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Sebuah Krisis Sarapan Pagi yang Tercatat Sejarah",
+      "path": "Cerita Baru/Memenangkan Argumen/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-16T17:20:06.140046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Riwayat Singkat Penghapusan Sebuah Argumen",
+      "path": "Cerita Baru/Memenangkan Argumen/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-16T17:08:32.124247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Sebuah Risalah Tentang Integritas Struktural Adonan",
+      "path": "Cerita Baru/Memenangkan Argumen/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-16T16:45:24.747997+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Tentang Kertas yang Memahami Beban Jiwa",
+      "path": "Cerita Baru/Memenangkan Argumen/percetakan.md",
+      "lastModifiedDate": "2025-06-16T21:45:55.288939+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Sebuah Dalil Tentang Sambal dan Saham",
+      "path": "Cerita Baru/Memenangkan Argumen/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-16T18:04:27.245234+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Perkara Gulungan Kertas dan Prinsip Kosmik",
+      "path": "Cerita Baru/Memenangkan Argumen/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-16T17:12:37.000654+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Sebuah Risalah Tentang Kerah Kucing dan Kejatuhan Imperium Karton",
+      "path": "Cerita Baru/Memenangkan Argumen/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-16T16:41:00.926809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Perdebatan Sengit Tentang Kuah dan Kenangan",
+      "path": "Cerita Baru/Memenangkan Argumen/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-16T16:06:18.201804+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Logika Lembek Seekor Pemenang",
+      "path": "Cerita Baru/Memenangkan Argumen/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-16T16:43:58.332765+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Risalah Tentang Kemenangan Prosedural",
+      "path": "Cerita Baru/Memenangkan Argumen/piramid.md",
+      "lastModifiedDate": "2025-06-16T17:28:06.206511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Catatan Persidangan tentang Waktu dan Kelopak Bunga",
+      "path": "Cerita Baru/Memenangkan Argumen/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-16T16:56:54.689732+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Rencana Agung Untuk Satu Ranting Durian",
+      "path": "Cerita Baru/Memenangkan Argumen/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-16T18:38:59.605666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Kisah Kemenangan Melalui Tirani Notulensi",
+      "path": "Cerita Baru/Memenangkan Argumen/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-16T15:21:00.395665+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Sebuah Argumen Mengenai Integritas Terasi",
+      "path": "Cerita Baru/Memenangkan Argumen/restoran.md",
+      "lastModifiedDate": "2025-06-16T14:39:40.360604+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Teori Relativitas Rasa Mual",
+      "path": "Cerita Baru/Memenangkan Argumen/roller_coaster.md",
+      "lastModifiedDate": "2025-06-16T17:07:00.905556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Sebuah Risalah Tentang Kemenangan Logika Atas Vegetasi Liar",
+      "path": "Cerita Baru/Memenangkan Argumen/rumput.md",
+      "lastModifiedDate": "2025-06-16T18:52:11.597144+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Argumen yang Tidak Akan Pernah Kering",
+      "path": "Cerita Baru/Memenangkan Argumen/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-16T18:20:26.233455+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Manifesto Kamar Mandi dan Seni Bernegosiasi",
+      "path": "Cerita Baru/Memenangkan Argumen/saluran_got.md",
+      "lastModifiedDate": "2025-06-16T16:28:26.358531+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Seni Tertinggi Mencapai Kesepakatan",
+      "path": "Cerita Baru/Memenangkan Argumen/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-16T15:28:09.038405+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Seekor Udang Tidak Pernah Salah, Hanya Kurang Dipahami",
+      "path": "Cerita Baru/Memenangkan Argumen/seafood.md",
+      "lastModifiedDate": "2025-06-16T18:11:46.805845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Seni Mengabadikan Momen Kebenaran",
+      "path": "Cerita Baru/Memenangkan Argumen/selfie.md",
+      "lastModifiedDate": "2025-06-16T16:48:19.967625+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Sebuah Traktat tentang Hak Properti dan Cairan Aerosol",
+      "path": "Cerita Baru/Memenangkan Argumen/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-16T15:52:07.101882+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Argumen Terakhir di Meja Nomor Tujuh",
+      "path": "Cerita Baru/Memenangkan Argumen/serbet_meja.md",
+      "lastModifiedDate": "2025-06-16T17:54:42.180087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Seni Mengeringkan Dendam Kesumat",
+      "path": "Cerita Baru/Memenangkan Argumen/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:58:16.589740+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Tentang Bagaimana Sebuah Topi Miring Mengalahkan Logika Murni",
+      "path": "Cerita Baru/Memenangkan Argumen/sirkus.md",
+      "lastModifiedDate": "2025-06-16T18:27:29.817983+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Sebuah Risalah Kemenangan Mekanis dan Puding Lumut",
+      "path": "Cerita Baru/Memenangkan Argumen/skuter.md",
+      "lastModifiedDate": "2025-06-16T17:29:31.602871+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Sengketa Semangkuk Kehangatan",
+      "path": "Cerita Baru/Memenangkan Argumen/sop_ayam.md",
+      "lastModifiedDate": "2025-06-16T15:35:17.045490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Sebuah Risalah Tentang Kaldu dan Keras Kepala",
+      "path": "Cerita Baru/Memenangkan Argumen/sop_buntut.md",
+      "lastModifiedDate": "2025-06-16T15:44:13.824133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Pria yang Menuntut Akuntabilitas dari Beton dan Besi",
+      "path": "Cerita Baru/Memenangkan Argumen/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-16T18:40:24.237851+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Debat Sengit di Atas Sepiring Nasi Cuka",
+      "path": "Cerita Baru/Memenangkan Argumen/sushisashimi.md",
+      "lastModifiedDate": "2025-06-16T18:05:46.363358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Argumen Fana Mengenai Trajektori dan Aritmetika",
+      "path": "Cerita Baru/Memenangkan Argumen/taksi.md",
+      "lastModifiedDate": "2025-06-16T21:44:29.410841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Diskursus Final Melawan Gravitasi dan Akal Sehat",
+      "path": "Cerita Baru/Memenangkan Argumen/taman_bermain.md",
+      "lastModifiedDate": "2025-06-16T17:04:09.387068+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Sebuah Polemik Interogatif di Tepi Jurang Logika",
+      "path": "Cerita Baru/Memenangkan Argumen/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-16T14:38:13.331355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Ketika Sebuah Pembangkit Listrik Diajak Berdebat Soal Etika",
+      "path": "Cerita Baru/Memenangkan Argumen/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-16T17:23:45.047402+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Ketika Benda Gagal Menepati Janji",
+      "path": "Cerita Baru/Memenangkan Argumen/termos.md",
+      "lastModifiedDate": "2025-06-16T15:33:54.838660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Prinsip Lebih Penting dari Fondasi Rumah Tetangga",
+      "path": "Cerita Baru/Memenangkan Argumen/terowongan.md",
+      "lastModifiedDate": "2025-06-16T17:22:12.755933+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Sebuah Risalah Tentang Kopi dan Kehampaan Bermakna",
+      "path": "Cerita Baru/Memenangkan Argumen/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-16T16:18:50.549995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Harmoni yang Terancam oleh Sentimeter",
+      "path": "Cerita Baru/Memenangkan Argumen/topi_timah.md",
+      "lastModifiedDate": "2025-06-16T15:47:49.134046+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Perihal Logika dan Deru Mesin Diesel",
+      "path": "Cerita Baru/Memenangkan Argumen/traktor.md",
+      "lastModifiedDate": "2025-06-16T14:58:17.470660+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Kemenangan Dialektis di Atas Semangkuk Benda Hangat",
+      "path": "Cerita Baru/Memenangkan Argumen/travel_murah.md",
+      "lastModifiedDate": "2025-06-16T15:39:41.039602+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Kisah Gorden Beludru dan Sukulen Keras Kepala",
+      "path": "Cerita Baru/Memenangkan Argumen/vampir.md",
+      "lastModifiedDate": "2025-06-16T16:04:13.348128+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Argumen Ini Dipersembahkan oleh Susu Kental Manis",
+      "path": "Cerita Baru/Memenangkan Argumen/vitamin_C.md",
+      "lastModifiedDate": "2025-06-16T14:42:36.484212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Kebenaran Mutlak Terletak pada Syarat dan Ketentuan",
+      "path": "Cerita Baru/Memenangkan Argumen/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-16T16:55:31.867432+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Pertanyaan Mendasar Tentang Sebuah Papan Nama dan Sambal Terasi",
+      "path": "Cerita Baru/Memenangkan Argumen/warung_pojok.md",
+      "lastModifiedDate": "2025-06-16T16:39:25.837275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Sebuah Risalah Tentang Kemenangan Intelektual",
+      "path": "Cerita Baru/Memenangkan Argumen/zat_besi.md",
+      "lastModifiedDate": "2025-06-16T15:01:10.349235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Sebuah Risalah Tentang Kemenangan Dialektis",
+      "path": "Cerita Baru/Memenangkan Argumen/zombie.md",
+      "lastModifiedDate": "2025-06-16T17:32:28.800273+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 864,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 864,
+  "lastUpdated": "2025-06-16T22:20:17.808620+00:00"
+}

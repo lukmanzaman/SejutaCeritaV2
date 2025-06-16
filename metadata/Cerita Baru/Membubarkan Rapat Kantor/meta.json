@@ -1,0 +1,1412 @@
+{
+  "name": "Membubarkan Rapat Kantor",
+  "path": "Cerita Baru/Membubarkan Rapat Kantor",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Filsafat Lingkaran Karet di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-16T14:32:18.294261+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Sebuah Ode untuk Produktivitas yang Hilang",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-16T14:58:54.443510+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Sebuah Epifani di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Beras.md",
+      "lastModifiedDate": "2025-06-16T18:19:09.346222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Diskursus Hijau Kenyal di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Cendol.md",
+      "lastModifiedDate": "2025-06-16T15:35:04.688150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Sebuah Batang Manis Untuk Mengakhiri Penderitaan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-16T21:55:39.256630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Sebuah Catatan Mengenai Keseimbangan Termodinamika Korporat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-16T14:45:40.819194+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Momen Hening Setelah Angka Tujuh Belas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Kalkulator.md",
+      "lastModifiedDate": "2025-06-16T18:51:24.051123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Seni Mengakhiri Diskusi dengan Peluit Lokomotif",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-16T16:57:46.245840+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Ode untuk Baling-Baling Pembebas Jiwa",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-16T19:05:47.113151+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Kisah Heroik Satu Batang Fosfor",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Korek_Api.md",
+      "lastModifiedDate": "2025-06-16T17:15:07.024301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Kisah Kelelawar Malam dan Pohon Kerdil",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Lem_Super.md",
+      "lastModifiedDate": "2025-06-16T22:01:27.276715+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Seni Mengakhiri Penderitaan dengan Semangkuk Bubur",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-16T17:06:35.571445+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Seekor Serangga dan Runtuhnya Produktivitas Kwartal Ini",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Nyamuk.md",
+      "lastModifiedDate": "2025-06-16T16:34:29.523539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Ode untuk Sebuah Palu dan Tombol Kirim",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Pelelangan.md",
+      "lastModifiedDate": "2025-06-16T14:47:13.139388+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Sebuah Hipotesis Tentang Partikel Subatomik dan Produktivitas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-16T16:23:52.074438+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Insiden Keseimbangan Kosmis di Lantai Tujuh",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-16T21:54:16.049280+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Kisah Sikat Gigi Pembebas Raga dan Jiwa",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-16T16:17:57.572498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Manifesto Miselium di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/TempeTahu.md",
+      "lastModifiedDate": "2025-06-16T18:02:15.295794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Seni Subversif Menggunakan Frekuensi Televisi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-16T18:59:09.899002+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Satu Tegukan Menuju Anarki Hidrasi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/air_putih.md",
+      "lastModifiedDate": "2025-06-16T16:01:47.687655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Sebuah Insiden Hekter dan Runtuhnya Paradigma",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/alat_kantor.md",
+      "lastModifiedDate": "2025-06-16T17:58:01.615519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Ketika Sinergi Membutuhkan Rumput dan Dua Pohon Beringin",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/alun-alun.md",
+      "lastModifiedDate": "2025-06-16T21:39:51.053586+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Anomali di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/anak_magang.md",
+      "lastModifiedDate": "2025-06-16T17:09:23.229664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Kedaulatan Paruh dan Ceker di Atas Segalanya",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-16T16:26:54.954566+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Ketika Produktivitas Bertabrakan dengan Numerologi Ganjil",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/angka_sial.md",
+      "lastModifiedDate": "2025-06-16T18:33:59.831879+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Sebuah Teori Kuantum tentang Produktivitas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-16T16:00:23.724633+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Sebuah Rencana Agung dan Gandam Edisi Terbatas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-16T14:30:40.862118+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Ketika Produktivitas Bertemu Cuka Aren",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/asinanacar.md",
+      "lastModifiedDate": "2025-06-16T17:41:58.310282+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Seni Efisiensi Rasa Mint",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/aspirin.md",
+      "lastModifiedDate": "2025-06-16T14:53:00.980583+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Sebuah Rapat yang Tiba-Tiba Menjadi Legendaris",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-16T16:22:21.549890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Seekor Babi Hutan Tidak Pernah Terlambat, Ia Tiba Tepat Saat Dibutuhkan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/babi_hutan.md",
+      "lastModifiedDate": "2025-06-16T19:04:15.966222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Diskusi Strategis Mengenai Alokasi Harta Karun Perusahaan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/bajak_laut.md",
+      "lastModifiedDate": "2025-06-16T16:14:26.948248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Ketika Kopi Hitam Menjadi Pahlawan Tanpa Tanda Jasa",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-16T16:40:12.167456+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Manuver Akuatik di Lantai Dua Belas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/baju_selam.md",
+      "lastModifiedDate": "2025-06-16T17:35:59.883903+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Frekuensi Resonansi Bubuk Putih di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/baking_soda.md",
+      "lastModifiedDate": "2025-06-16T17:21:08.317430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Aroma Bencana di Ruang Rapat Andromeda",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-16T17:49:23.300593+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Kisah Benda Kecil yang Mengguncang Paradigma",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/baterai.md",
+      "lastModifiedDate": "2025-06-16T18:36:04.977369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Satu Argumen yang Tak Terbantahkan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/beton.md",
+      "lastModifiedDate": "2025-06-16T15:58:55.160699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Sebuah Perkara tentang Garis dan Lima Titik",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/bintang_laut.md",
+      "lastModifiedDate": "2025-06-16T17:53:43.220612+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Efisiensi Ruang Rapat Tercapai Secara Harfiah",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/bis_kota.md",
+      "lastModifiedDate": "2025-06-16T18:28:48.547392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Sebuah Daun yang Jatuh di Ruang Rapat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/bonsai.md",
+      "lastModifiedDate": "2025-06-16T15:12:11.416478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Ketika Efisiensi Menuntut Pengorbanan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-16T14:50:12.598025+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Ketika Rapat Mingguan Butuh Timbangan Jantung",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-16T21:45:38.487947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Sebuah Studi Kasus Tentang Efisiensi Gerak dan Ikan Tuna",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/bumper_cars.md",
+      "lastModifiedDate": "2025-06-16T18:05:15.950308+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Sebuah Laporan Aromatik Tentang Produktivitas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-16T15:09:13.298819+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Strategi Fotosintesis di Lantai Tujuh",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:27:19.859757+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Sebuah Presentasi Mengenai Efisiensi Alam Liar",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-16T14:54:25.332317+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Ketika Produktivitas Mencapai Titik Didih",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/cabai.md",
+      "lastModifiedDate": "2025-06-16T19:00:43.245104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Ketika Produktivitas Bertemu Filosofi Zen Berkaki Empat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/capybara.md",
+      "lastModifiedDate": "2025-06-16T16:41:38.797769+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Sebuah Ode untuk Semangkuk Soto yang Kekal",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-16T21:47:07.323807+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Studi Kasus Tentang Telur Ikan dan Produktivitas yang Hilang",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/caviar.md",
+      "lastModifiedDate": "2025-06-16T16:19:25.236777+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Kisah Aroma yang Mengguncang Laporan Kinerja",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/cengkeh.md",
+      "lastModifiedDate": "2025-06-16T18:56:17.931936+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Konsekuensi Tak Terduga dari Sebuah Keripik",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-16T21:58:34.178764+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Satu-satunya Cara Menghentikan Paparan PowerPoint",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/cosplay.md",
+      "lastModifiedDate": "2025-06-16T17:03:39.970418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Satu Hari yang Sedikit Terlalu Kenyal",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-16T17:05:04.745870+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Sebuah Teori Probabilitas untuk Mengakhiri Penderitaan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/dadu.md",
+      "lastModifiedDate": "2025-06-16T15:22:38.828506+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Seekor Burung Laut dan Tragedi Presentasi PowerPoint",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-16T17:25:36.617038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Ketika Alam Semesta Mengetuk Jendela Ruang Rapat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/daun_kering.md",
+      "lastModifiedDate": "2025-06-16T18:03:44.555133+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Seni Mengakhiri Penderitaan dengan Tutup Botol",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/daur_ulang.md",
+      "lastModifiedDate": "2025-06-16T17:19:40.883543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Hari Ketika Kopi Menjadi Dingin dan Makna Dipertanyakan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-16T17:39:00.047441+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Kisah Kemenangan Manis Atas Rapat Tak Berkesudahan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/drama_berseri.md",
+      "lastModifiedDate": "2025-06-16T22:00:00.806995+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Sebuah Argumen Tentang Senyawa Organik Kompleks",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/durian.md",
+      "lastModifiedDate": "2025-06-16T16:29:51.633559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Sebuah Ode untuk Efisiensi yang Diragukan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/efek_placebo.md",
+      "lastModifiedDate": "2025-06-16T14:57:27.469190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Kiamat Manis di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/es_campur.md",
+      "lastModifiedDate": "2025-06-16T18:54:15.336723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Kisah Manis Runtuhnya Sebuah Rapat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/es_krim.md",
+      "lastModifiedDate": "2025-06-16T16:54:51.138631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Ode untuk Keringat di Dahi Manajer Pemasaran",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/fans_club.md",
+      "lastModifiedDate": "2025-06-16T18:06:47.918135+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Tanaman yang Memahami Arti Keputusasaan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/food_court.md",
+      "lastModifiedDate": "2025-06-16T16:16:38.180519+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Kisah Tentang Rapat yang Terlalu Purba Untuk Dilanjutkan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/fosil.md",
+      "lastModifiedDate": "2025-06-16T16:12:57.792077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Sebuah Studi Kasus tentang Pertumbuhan Eksponensial",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/ganggang.md",
+      "lastModifiedDate": "2025-06-16T16:56:20.503919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Sebuah Rapat yang Digeser Secara Harfiah",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/geografi.md",
+      "lastModifiedDate": "2025-06-16T17:46:24.923115+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sebuah Diskusi Tentang Sinergi dan Prahara Rumah Tangga Selebritas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-16T17:18:14.595135+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Argumen Mengenai Kedaulatan Semut",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/gula_pasir.md",
+      "lastModifiedDate": "2025-06-16T17:43:25.232423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Aroma Revolusi di Ruang Konferensi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-16T18:32:30.775991+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Prosedur Standar Evakuasi Gagasan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/halloween.md",
+      "lastModifiedDate": "2025-06-16T16:11:23.774408+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Sebuah Ode untuk Penderitaan Setelah Pukul Lima Sore",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/hantu.md",
+      "lastModifiedDate": "2025-06-16T18:13:09.233548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Rapat Tinjauan Kinerja Kwartal Ketiga dan Seekor Kadal Berbulu",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/hewan_purba.md",
+      "lastModifiedDate": "2025-06-16T18:00:53.477499+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Satu Kisah Tentang Paradigma yang Layu",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/hidroponik.md",
+      "lastModifiedDate": "2025-06-16T22:02:50.851983+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Anomali Termal pada Donat Keju",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/higienitas.md",
+      "lastModifiedDate": "2025-06-16T15:13:39.640572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Algoritma Telapak Tangan dan Takdir Perusahaan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/hompimpa.md",
+      "lastModifiedDate": "2025-06-16T14:35:16.441007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Ketika Entropi Mengambil Alih Proyektor",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-16T15:31:32.731035+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo.md",
+      "title": "Kiat Mengakhiri Penderitaan Dengan Pendingin Ruangan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/igloo.md",
+      "lastModifiedDate": "2025-06-16T21:42:43.331923+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Argumen Tentang Ikan dan Angin",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/ikan_asin.md",
+      "lastModifiedDate": "2025-06-16T15:21:09.793697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Analogi Aerodinamis yang Gagal Total",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-16T19:10:35.484339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Sebuah Presentasi yang Terlalu Hidup",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-16T16:28:30.540576+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Sebuah Ode untuk Sinergi Primitif",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-16T15:01:55.152642+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Tarian Terakhir di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-16T18:20:40.263049+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Sebuah Ode untuk Hidro-Dinamika Korporat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/irigasi.md",
+      "lastModifiedDate": "2025-06-16T17:47:55.085268+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Manifestasi Gula Aren di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-16T19:07:44.736091+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Ode untuk Kopi dan Pendingin Ruangan yang Sekarat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/jaringan_server.md",
+      "lastModifiedDate": "2025-06-16T17:22:37.762564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Aroma Kemenangan di Lantai Tujuh",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/junk_food.md",
+      "lastModifiedDate": "2025-06-16T16:04:46.902639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Ketika Jarum Jam Terasa Seperti Siput Mabuk",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kafein.md",
+      "lastModifiedDate": "2025-06-16T18:38:11.137529+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Seni Mengakhiri Penderitaan dengan Sekali Klik",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-16T16:35:52.072881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamus.md",
+      "title": "Kiamat Kata-Kata di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kamus.md",
+      "lastModifiedDate": "2025-06-16T14:55:57.207736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Insiden di Lantai Basement yang Sedikit Basah",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kapal_selam.md",
+      "lastModifiedDate": "2025-06-16T18:49:54.107953+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Drama Tiga Suku Kata di Plafon Ruang Rapat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/karat_logam.md",
+      "lastModifiedDate": "2025-06-16T16:03:19.793126+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Teori Tentang Elastisitas Waktu dan Ruang Rapat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/karet_gelang.md",
+      "lastModifiedDate": "2025-06-16T15:53:07.324231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Ketika Efisiensi Memutuskan untuk Menari",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/karnaval.md",
+      "lastModifiedDate": "2025-06-16T17:55:11.494949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Sebuah Gesekan Plastik di Tengah Distopia Korporat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-16T16:25:21.325212+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Diskusi Tentang Aroma dan Dedikasi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-16T21:49:59.875494+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Ode untuk Logam yang Terlipat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kebosanan.md",
+      "lastModifiedDate": "2025-06-16T14:51:34.429883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Ketika Termostat Menjadi Senjata Pemungkas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kedinginan.md",
+      "lastModifiedDate": "2025-06-16T15:16:43.209568+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Masalah Fundamental di Balik Kuartal Ketiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kegalauan.md",
+      "lastModifiedDate": "2025-06-16T21:52:56.046204+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Satu Teori untuk Mengakhiri Segalanya",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kehausan.md",
+      "lastModifiedDate": "2025-06-16T15:56:07.549906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Prinsip Termodinamika dan Kegagalan Presentasi Triwulanan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kekenyangan.md",
+      "lastModifiedDate": "2025-06-16T17:56:32.519532+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Sebuah Argumen Aerodinamis untuk Efisiensi Rapat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kelelawar.md",
+      "lastModifiedDate": "2025-06-16T15:28:30.439526+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Argumen Final Melawan Paving Blok",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-16T15:40:14.295803+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Manifesto Fokus Primal di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-16T15:48:48.240349+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Seni Subversif Penjepit Merah",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kepiting.md",
+      "lastModifiedDate": "2025-06-16T17:31:27.564291+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Solusi Renyah untuk Rapat Tak Berkesudahan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/keripik.md",
+      "lastModifiedDate": "2025-06-16T21:51:27.666138+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Balada Proyektor Empati dan Rapat Senin Sore",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kesepian.md",
+      "lastModifiedDate": "2025-06-16T15:57:30.748869+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Rapat yang Tidak Pernah Benar-Benar Selesai",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-16T15:19:39.919411+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Rapat yang Seharusnya Selesai Tiga Jam Lalu",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/klub_debat.md",
+      "lastModifiedDate": "2025-06-16T14:41:13.869289+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Solusi Hidrodinamis Untuk Rapat yang Stagnan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kolam_renang.md",
+      "lastModifiedDate": "2025-06-16T18:44:03.929498+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Perihal Tanda Perekatan dan Keruntuhan Agenda",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-16T18:08:14.992386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Argumen Melawan Produktivitas yang Berlebihan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-16T18:45:33.132283+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Seni Mengakhiri Diskusi dengan Panel Cerita",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-16T15:15:17.364140+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Seni Subversi Menggunakan Seduhan Instan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kopi_instan.md",
+      "lastModifiedDate": "2025-06-16T18:17:38.700430+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Instrumen Pembebas Jiwa dari Rapat Abadi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-16T17:52:17.973833+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Ketika Takdir Berputar di Enam Sisi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-16T17:02:11.843338+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Ketika Sinergi Mencapai Titik Puncaknya",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-16T15:44:37.446572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Ketika Optimalitas Bertemu Nada Minor",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-16T16:53:22.925686+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sebuah Teori Tentang Cahaya dan Rapat yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-16T16:32:56.701528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Seni Mengamati Ketiadaan secara Produktif",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-16T17:44:56.127974+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Simfoni Minor dari Ruang Rapat Lantai Tujuh",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/lebah.md",
+      "lastModifiedDate": "2025-06-16T15:47:23.028734+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Sebuah Studi tentang Entropi dan Gorengan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-16T17:40:29.597351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Sebuah Ode untuk Efisiensi Akuatik",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-16T15:04:47.700725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Kisah Tentang Strategi Korporat dan Kentang yang Dihaluskan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-16T15:07:48.326476+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Senjata Biologis di Ruang Rapat Andromeda",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/makanan_beku.md",
+      "lastModifiedDate": "2025-06-16T15:10:41.329343+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Aroma Kemenangan yang Menusuk Hidung",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/makanan_impor.md",
+      "lastModifiedDate": "2025-06-16T16:50:28.765000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Seni Melarikan Diri dari Diagram Venn",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/manisan.md",
+      "lastModifiedDate": "2025-06-16T19:09:08.920747+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Sebuah Presentasi yang Takkan Pernah Selesai",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/manusia_purba.md",
+      "lastModifiedDate": "2025-06-16T18:47:00.572969+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Rapat yang Mengembang di Luar Kendali",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/marketing.md",
+      "lastModifiedDate": "2025-06-16T17:30:01.392931+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "medusa.md",
+      "title": "Seni Instalasi dan Seni Mengakhiri Diskusi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/medusa.md",
+      "lastModifiedDate": "2025-06-16T19:02:50.520323+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Seni Membubarkan Rapat dengan Felinologi Kuantum",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-16T17:13:38.543688+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Kisah Manifestasi Auditorial dan Es Doger Penyelamat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/mengantuk.md",
+      "lastModifiedDate": "2025-06-16T15:41:39.836493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Diskusi Mengenai Kekuatan Struktural Sebuah Presentasi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/mental_baja.md",
+      "lastModifiedDate": "2025-06-16T15:25:41.303922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Ramalan Licin di Lantai Sembilan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/mentega.md",
+      "lastModifiedDate": "2025-06-16T21:41:16.011088+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Sebuah Diskusi Mengenai Percepatan Kinerja Karyawan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/mesin_jet.md",
+      "lastModifiedDate": "2025-06-16T14:48:44.721428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Kisah Efisiensi, Batubara, dan Secangkir Kopi Pahit",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/mesin_uap.md",
+      "lastModifiedDate": "2025-06-16T18:48:24.893871+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Aroma Kopi dan Amukan Profesional",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/minotaur.md",
+      "lastModifiedDate": "2025-06-16T18:39:45.683039+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Sebuah Kaleng dan Teori Kekacauan Terapan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-16T14:44:11.077347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Minuman Itu Menyelamatkan Produktivitas Dengan Menghancurkannya",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/minuman_soda.md",
+      "lastModifiedDate": "2025-06-16T18:25:51.166296+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Ketika Sinergi Kalah Pamor dari Kolesterol",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-16T17:50:52.453212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Teori Kiamat Skala Mikro di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-16T14:36:46.096742+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Rapat yang Sedikit Terlalu Kering",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-16T15:06:19.529176+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Seekor Konsultan dengan Napas yang Agak Hangat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-16T15:18:10.526574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Solusi Korporat Paling Primitif",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/neanderthal.md",
+      "lastModifiedDate": "2025-06-16T18:14:38.061121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Satu-Satunya Cara Mengakhiri Penderitaan Metrik Kuartalan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-16T16:37:16.617258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Sebuah Solusi Industrial untuk Masalah Komunal",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/pabrik.md",
+      "lastModifiedDate": "2025-06-16T16:07:54.542772+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Kisah Paling Heroik Adalah Mengakhiri Rapat Tepat Waktu",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-16T18:22:52.002774+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Sebuah Ode untuk Efisiensi Digital",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/papan_reklame.md",
+      "lastModifiedDate": "2025-06-16T14:33:45.221949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sinergi yang Membutuhkan Pereda Nyeri",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/paracetamol.md",
+      "lastModifiedDate": "2025-06-16T16:38:45.377071+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Kisah Satu Tombol Merah dan Runtuhnya Sinergi Progresif",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-16T16:46:07.733649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Sebuah Intervensi Jurnalistik Pukul Tiga Sore",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-16T15:51:41.769108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Sebuah Artefak Mengubah Segalanya",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-16T17:24:03.987977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sebuah Agenda yang Kehilangan Tujuannya",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-16T17:12:09.534364+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Satu Mangkok Solusi Untuk Rapat Hari Senin",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-16T16:49:06.595707+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Sebuah Simfoni untuk Kertas yang Tersangkut",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/percetakan.md",
+      "lastModifiedDate": "2025-06-16T15:30:03.197131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Manifesto Seorang Pahlawan Korporat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-16T18:09:41.570795+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Agenda Rapat yang Tidak Tercantum di Undangan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-16T17:16:40.374038+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Strategi Keluar dari Lingkaran Setan Presentasi Kwartalan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-16T16:44:42.838661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Sebuah Ode untuk Daun yang Menguning",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-16T16:09:17.434711+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Ketika Produktivitas Bertemu Evolusi yang Dipercepat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-16T16:47:35.677762+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Artefak Kuno di Tengah Rapat Progresif",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/piramid.md",
+      "lastModifiedDate": "2025-06-16T17:33:00.383900+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Manifesto Kelopak Bunga di Lantai 17",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-16T17:00:43.071886+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Argumen Melawan Produktivitas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-16T21:57:06.165865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Manuver Metafisik di Ruang Rapat Nomor Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-16T15:24:15.264882+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Krisis Croissant di Lantai Tujuh Belas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/restoran.md",
+      "lastModifiedDate": "2025-06-16T14:39:45.154568+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Kiamat Kecil di Lantai Tujuh Belas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/roller_coaster.md",
+      "lastModifiedDate": "2025-06-16T17:10:49.233001+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Anomali Setinggi Tiga Milimeter",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/rumput.md",
+      "lastModifiedDate": "2025-06-16T18:52:48.507042+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Agenda Tersembunyi di Balik Busa Lembut",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-16T18:24:21.135336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Rencana Agung di Balik Lantai Keramik",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/saluran_got.md",
+      "lastModifiedDate": "2025-06-16T16:31:19.252414+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Ketika Sinyal Menyerah pada Cengek",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-16T15:32:56.935649+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Kisah Tentang Frekuensi Audio Rendah dan Seekor Kerang",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/seafood.md",
+      "lastModifiedDate": "2025-06-16T18:16:04.938403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Manual Evakuasi dari Ruang Rapat Nomor Tujuh",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/selfie.md",
+      "lastModifiedDate": "2025-06-16T16:51:53.612043+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Sebuah Ode untuk Ketenangan Pukul Empat Sore",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-16T15:54:36.552556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Sebuah Risalah tentang Keseimbangan Kosmik dan Noda Kopi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/serbet_meja.md",
+      "lastModifiedDate": "2025-06-16T17:59:29.340051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Sebuah Ode untuk Fotosintesis dan Perut yang Keroncongan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-16T18:57:45.524773+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Proposal yang Terlalu Harfiah",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/sirkus.md",
+      "lastModifiedDate": "2025-06-16T18:30:57.813812+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Sebuah Ode untuk Efisiensi Roda Dua",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/skuter.md",
+      "lastModifiedDate": "2025-06-16T17:34:26.118541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Aroma yang Mengguncang Paradigma",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/sop_ayam.md",
+      "lastModifiedDate": "2025-06-16T15:38:40.433584+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Kisah Termos Ajaib dan Rapat yang Terlalu Panjang",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/sop_buntut.md",
+      "lastModifiedDate": "2025-06-16T21:44:09.042382+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Manifesto Efisiensi Peron Tiga",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-16T18:41:58.428406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Seni Mengakhiri Diskusi dengan Ikan Buntal",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/sushisashimi.md",
+      "lastModifiedDate": "2025-06-16T18:11:04.688380+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Sebuah Argumen Tentang Efisiensi Waktu dan Pintu Lobi",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/taksi.md",
+      "lastModifiedDate": "2025-06-16T15:27:07.739248+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Manual Singkat Menggeser Paradigma Korporat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/taman_bermain.md",
+      "lastModifiedDate": "2025-06-16T21:48:37.772620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Sebuah Benda yang Menggoyahkan Fondasi Produktivitas",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-16T14:38:18.238430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Sebuah Ode untuk Kopi dan Ketepatan Waktu",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-16T17:28:32.395454+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Ketika Harmoni Termal Mengalahkan Sinergi Korporat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/termos.md",
+      "lastModifiedDate": "2025-06-16T15:37:12.677351+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Solusi Soto di Ujung Lorong",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/terowongan.md",
+      "lastModifiedDate": "2025-06-16T17:27:03.504775+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Ketika KPI Bertemu Realitas Paralel",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-16T16:20:55.849237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Sebuah Teori Konspirasi Aluminium dan Rapat Hari Senin",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/topi_timah.md",
+      "lastModifiedDate": "2025-06-16T15:50:16.369466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Ketika Lantai Lobi Menyerah pada Agrikultur",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/traktor.md",
+      "lastModifiedDate": "2025-06-16T15:00:22.895973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Sebuah Proposal Efisiensi yang Jauh dari Meja Rapat",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/travel_murah.md",
+      "lastModifiedDate": "2025-06-16T15:43:10.618735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Sebuah Solusi Drastis untuk Rapat Tak Berkesudahan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/vampir.md",
+      "lastModifiedDate": "2025-06-16T16:06:26.643983+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Rapat yang Terlarut dalam Keheningan yang Berdesis",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/vitamin_C.md",
+      "lastModifiedDate": "2025-06-16T14:42:41.816564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Seni Mengoptimalkan Ketidakefisienan",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-16T16:59:13.955653+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Ode untuk Semangkuk Soto di Tengah Gempuran KPI",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/warung_pojok.md",
+      "lastModifiedDate": "2025-06-16T16:43:10.821784+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Rapat yang Tiba-Tiba Sangat Menarik",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/zat_besi.md",
+      "lastModifiedDate": "2025-06-16T15:03:21.477861+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Rapat yang Digagalkan oleh Optimisasi Sumber Daya Manusia",
+      "path": "Cerita Baru/Membubarkan Rapat Kantor/zombie.md",
+      "lastModifiedDate": "2025-06-16T17:37:25.912494+00:00",
+      "readingTimeMinutes": 4
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 866,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 866,
+  "lastUpdated": "2025-06-16T22:20:17.603535+00:00"
+}
