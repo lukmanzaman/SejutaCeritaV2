@@ -1,0 +1,1412 @@
+{
+  "name": "Hadiah Kuis TV",
+  "path": "Cerita Baru/Hadiah Kuis TV",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Ode untuk Karet yang Telah Menempuh Jarak Jauh",
+      "path": "Cerita Baru/Hadiah Kuis TV/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-19T13:46:39.767571+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Kisah Satu Siung yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Hadiah Kuis TV/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-19T14:12:53.182618+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Satu Butir Nasi Sejuta Dilema",
+      "path": "Cerita Baru/Hadiah Kuis TV/Beras.md",
+      "lastModifiedDate": "2025-06-19T17:34:18.409502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Legenda Satu Mangkok Kebahagiaan",
+      "path": "Cerita Baru/Hadiah Kuis TV/Cendol.md",
+      "lastModifiedDate": "2025-06-19T14:51:21.504830+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Sebatang Kakao Demi Keseimbangan Semesta",
+      "path": "Cerita Baru/Hadiah Kuis TV/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-19T22:04:37.612992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Pertarungan Intelektual Demi Sirip Sebelah Kiri",
+      "path": "Cerita Baru/Hadiah Kuis TV/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-19T14:00:14.230171+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Ode untuk Angka dan Kerupuk",
+      "path": "Cerita Baru/Hadiah Kuis TV/Kalkulator.md",
+      "lastModifiedDate": "2025-06-19T18:08:40.378221+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Argumen Tentang Roti Isi dan Konsekuensi Logistiknya",
+      "path": "Cerita Baru/Hadiah Kuis TV/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-19T16:14:36.124564+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Ode untuk Hembusan Angin Paling Produktif di Dunia",
+      "path": "Cerita Baru/Hadiah Kuis TV/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-19T18:23:35.731521+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Satu Batang Demi Segala Masakan Semesta",
+      "path": "Cerita Baru/Hadiah Kuis TV/Korek_Api.md",
+      "lastModifiedDate": "2025-06-19T16:31:00.275301+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Di Mana Kohesi Menjadi Komoditi",
+      "path": "Cerita Baru/Hadiah Kuis TV/Lem_Super.md",
+      "lastModifiedDate": "2025-06-19T18:20:16.046724+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Perkara Sendok dan Konstelasi Rasi Bintang Sosis",
+      "path": "Cerita Baru/Hadiah Kuis TV/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-19T16:22:53.231552+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Dengungan di Puncak Intelektualitas",
+      "path": "Cerita Baru/Hadiah Kuis TV/Nyamuk.md",
+      "lastModifiedDate": "2025-06-19T15:52:13.905358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Kisah Karet Gelang dan Hak Kosmis Penyelenggaraan",
+      "path": "Cerita Baru/Hadiah Kuis TV/Pelelangan.md",
+      "lastModifiedDate": "2025-06-19T14:01:42.529306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Sebuah Perjuangan Demi Rasa Manis yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Hadiah Kuis TV/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-19T15:41:59.377938+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Langkah Menuju Keseimbangan Absolut",
+      "path": "Cerita Baru/Hadiah Kuis TV/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-19T17:52:16.272037+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Sebuah Alat Sederhana untuk Masalah yang Rumit",
+      "path": "Cerita Baru/Hadiah Kuis TV/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-19T15:35:59.901483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Dan Hadiah Utamanya Adalah Sebuah Pencerahan",
+      "path": "Cerita Baru/Hadiah Kuis TV/TempeTahu.md",
+      "lastModifiedDate": "2025-06-19T17:18:04.688317+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Kisah Sendok yang Menemukan Takdirnya",
+      "path": "Cerita Baru/Hadiah Kuis TV/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-19T18:17:16.913314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Keputusan Terhidrasi Terbaik Dalam Sejarah Manusia",
+      "path": "Cerita Baru/Hadiah Kuis TV/air_putih.md",
+      "lastModifiedDate": "2025-06-19T18:35:30.545187+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Bunyi 'Klik' yang Mengguncang Semesta Persuratan",
+      "path": "Cerita Baru/Hadiah Kuis TV/alat_kantor.md",
+      "lastModifiedDate": "2025-06-19T17:14:27.894220+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Manifesto Secangkir Kopi di Pusat Kota",
+      "path": "Cerita Baru/Hadiah Kuis TV/alun-alun.md",
+      "lastModifiedDate": "2025-06-19T14:49:51.372106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Satu-Satunya Solusi untuk Sendok Melankolis",
+      "path": "Cerita Baru/Hadiah Kuis TV/anak_magang.md",
+      "lastModifiedDate": "2025-06-19T16:25:51.577455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Sebuah Kursi Kosong dan Lem Super Kuat",
+      "path": "Cerita Baru/Hadiah Kuis TV/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-19T15:44:45.311491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Teori Tentang Keseimbangan Roti Panggang",
+      "path": "Cerita Baru/Hadiah Kuis TV/angka_sial.md",
+      "lastModifiedDate": "2025-06-19T17:50:52.806700+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Ketika Blender Bukan Lagi Jawaban",
+      "path": "Cerita Baru/Hadiah Kuis TV/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-19T15:18:18.318896+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Satu Set Ensiklopedia dan Sedikit Kekacauan",
+      "path": "Cerita Baru/Hadiah Kuis TV/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-19T13:45:07.801138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Gengsi Sebotol Sayur Fermentasi",
+      "path": "Cerita Baru/Hadiah Kuis TV/asinanacar.md",
+      "lastModifiedDate": "2025-06-19T16:58:17.868548+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Ketika Sakit Kepala Menjadi Prestasi Tertinggi",
+      "path": "Cerita Baru/Hadiah Kuis TV/aspirin.md",
+      "lastModifiedDate": "2025-06-19T18:31:17.939527+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Ketika Logika Memakai Jubah dan Celana Ketat",
+      "path": "Cerita Baru/Hadiah Kuis TV/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-19T15:40:30.402595+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Sebuah Diskursus Filosofis Mengenai Umbi dan Taring",
+      "path": "Cerita Baru/Hadiah Kuis TV/babi_hutan.md",
+      "lastModifiedDate": "2025-06-19T18:51:57.699862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Solusi Maritim untuk Masalah Terestrial",
+      "path": "Cerita Baru/Hadiah Kuis TV/bajak_laut.md",
+      "lastModifiedDate": "2025-06-19T15:31:32.826176+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Kisah Tentang Serat Sintetis dan Ambisi",
+      "path": "Cerita Baru/Hadiah Kuis TV/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-19T15:57:25.767524+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Teka-teki Oksigen yang Semakin Menipis",
+      "path": "Cerita Baru/Hadiah Kuis TV/baju_selam.md",
+      "lastModifiedDate": "2025-06-19T16:52:18.477388+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Satu Gram Demi Kehormatan",
+      "path": "Cerita Baru/Hadiah Kuis TV/baking_soda.md",
+      "lastModifiedDate": "2025-06-19T16:37:02.124266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Sebuah Salep untuk Kegelisahan Semesta",
+      "path": "Cerita Baru/Hadiah Kuis TV/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-19T17:05:45.463572+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Benda Paling Didambakan di Seluruh Kelurahan Semesta",
+      "path": "Cerita Baru/Hadiah Kuis TV/baterai.md",
+      "lastModifiedDate": "2025-06-19T17:53:50.302672+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Hadiah Terberat Sepanjang Sejarah Kuis Televisi",
+      "path": "Cerita Baru/Hadiah Kuis TV/beton.md",
+      "lastModifiedDate": "2025-06-19T15:16:46.373275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Episode Terakhir yang Tak Pernah Usai",
+      "path": "Cerita Baru/Hadiah Kuis TV/bintang_laut.md",
+      "lastModifiedDate": "2025-06-19T17:10:08.038352+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Obsesi Berbahan Bakar Solar",
+      "path": "Cerita Baru/Hadiah Kuis TV/bis_kota.md",
+      "lastModifiedDate": "2025-06-19T17:44:54.220011+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Sebuah Pertarungan Demi Ranting yang Bijaksana",
+      "path": "Cerita Baru/Hadiah Kuis TV/bonsai.md",
+      "lastModifiedDate": "2025-06-19T14:26:36.758053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Ketika Elang Mendarat di Studio 5",
+      "path": "Cerita Baru/Hadiah Kuis TV/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-19T14:04:48.956532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Ketika Hadiah Utama Bukanlah Kulkas",
+      "path": "Cerita Baru/Hadiah Kuis TV/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-19T15:27:53.262102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Teori Benturan Elegan di Persimpangan Takdir",
+      "path": "Cerita Baru/Hadiah Kuis TV/bumper_cars.md",
+      "lastModifiedDate": "2025-06-19T17:20:59.918787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Sebuah Kompetisi Demi Aroma Tak Terlupakan",
+      "path": "Cerita Baru/Hadiah Kuis TV/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-19T14:23:37.392513+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Ketika Ambisi Berpucuk di Pot Tanah Liat",
+      "path": "Cerita Baru/Hadiah Kuis TV/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-19T17:43:21.172184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Keagungan yang Melayang di Puncak Piramida",
+      "path": "Cerita Baru/Hadiah Kuis TV/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-19T14:08:26.824330+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Pertaruhan Rasa di Frekuensi 7",
+      "path": "Cerita Baru/Hadiah Kuis TV/cabai.md",
+      "lastModifiedDate": "2025-06-19T18:18:47.014330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "capybara.md",
+      "title": "Sebuah Ode untuk Ketenangan Maksimal",
+      "path": "Cerita Baru/Hadiah Kuis TV/capybara.md",
+      "lastModifiedDate": "2025-06-19T18:39:42.224867+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Sebuah Alpukat dan Masalah Ruang-Waktu",
+      "path": "Cerita Baru/Hadiah Kuis TV/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-19T15:33:04.533942+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar.md",
+      "title": "Pertarungan Intelektual Terlezat di Abad Ini",
+      "path": "Cerita Baru/Hadiah Kuis TV/caviar.md",
+      "lastModifiedDate": "2025-06-19T15:37:31.626352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma Ambisi di Layar Kaca",
+      "path": "Cerita Baru/Hadiah Kuis TV/cengkeh.md",
+      "lastModifiedDate": "2025-06-19T18:14:26.980275+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Ketika Akal Sehat Menjadi Komoditas Utama",
+      "path": "Cerita Baru/Hadiah Kuis TV/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-19T17:59:58.619351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Sebuah Obsesi Dengan Serat Sintetis dan Pengetahuan Tak Berguna",
+      "path": "Cerita Baru/Hadiah Kuis TV/cosplay.md",
+      "lastModifiedDate": "2025-06-19T18:41:06.510300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Seekor Cephalopoda Bernilai Reputasi Satu Kota",
+      "path": "Cerita Baru/Hadiah Kuis TV/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-19T16:21:19.687164+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Hadiah yang Lebih Baik Tidak Dimenangkan",
+      "path": "Cerita Baru/Hadiah Kuis TV/dadu.md",
+      "lastModifiedDate": "2025-06-19T14:37:30.483809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Sebuah Obsesi Dingin di Iklim Tropis",
+      "path": "Cerita Baru/Hadiah Kuis TV/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-19T16:41:38.818906+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Drama Sehelai Daun Kering di Jam Tayang Utama",
+      "path": "Cerita Baru/Hadiah Kuis TV/daun_kering.md",
+      "lastModifiedDate": "2025-06-19T17:19:34.521596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Sebuah Kesempatan Kedua, Dengan Syarat dan Ketentuan Berlaku",
+      "path": "Cerita Baru/Hadiah Kuis TV/daur_ulang.md",
+      "lastModifiedDate": "2025-06-19T16:35:33.204205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Ketika Akal Budi Menjadi Trofi",
+      "path": "Cerita Baru/Hadiah Kuis TV/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-19T16:55:15.779891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Tak Ada Naskah yang Abadi di Atas Meja Produser",
+      "path": "Cerita Baru/Hadiah Kuis TV/drama_berseri.md",
+      "lastModifiedDate": "2025-06-19T18:13:00.044787+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Pertarungan Pamungkas di Panggung Aroma",
+      "path": "Cerita Baru/Hadiah Kuis TV/durian.md",
+      "lastModifiedDate": "2025-06-19T15:47:40.390336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Ketika Roti Panggang Menjadi Saksi Bisu",
+      "path": "Cerita Baru/Hadiah Kuis TV/efek_placebo.md",
+      "lastModifiedDate": "2025-06-19T14:11:24.054182+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Satu Mangkok Legenda di Ujung Pertanyaan Terakhir",
+      "path": "Cerita Baru/Hadiah Kuis TV/es_campur.md",
+      "lastModifiedDate": "2025-06-19T18:11:35.720698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Satu Sendok Menuju Pencerahan",
+      "path": "Cerita Baru/Hadiah Kuis TV/es_krim.md",
+      "lastModifiedDate": "2025-06-19T16:11:30.529958+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Pemenang Hanya Ingin Pemanggang Roti",
+      "path": "Cerita Baru/Hadiah Kuis TV/fans_club.md",
+      "lastModifiedDate": "2025-06-19T17:22:28.816495+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Frekuensi Rasa di Lantai Tiga",
+      "path": "Cerita Baru/Hadiah Kuis TV/food_court.md",
+      "lastModifiedDate": "2025-06-19T15:34:30.997497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Ganjalan Pintu Paling Bersejarah di Dunia",
+      "path": "Cerita Baru/Hadiah Kuis TV/fosil.md",
+      "lastModifiedDate": "2025-06-19T18:36:52.116354+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Ketika Pengetahuan Seharga Semangkuk Bubur Hijau",
+      "path": "Cerita Baru/Hadiah Kuis TV/ganggang.md",
+      "lastModifiedDate": "2025-06-19T16:13:00.903785+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Nasib Sebuah Pulau di Tangan Seorang Pensiunan",
+      "path": "Cerita Baru/Hadiah Kuis TV/geografi.md",
+      "lastModifiedDate": "2025-06-19T17:02:44.579504+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sebuah Ode untuk Lapis Legit dan Rahasia Bintang Film",
+      "path": "Cerita Baru/Hadiah Kuis TV/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-19T16:34:03.189966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sejumput Manis di Ujung Semesta",
+      "path": "Cerita Baru/Hadiah Kuis TV/gula_pasir.md",
+      "lastModifiedDate": "2025-06-19T16:59:41.570220+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Satu Mangkok Demi Jawaban Agung",
+      "path": "Cerita Baru/Hadiah Kuis TV/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-19T17:49:22.353682+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Ketika Satu Blender Lebih Berharga dari Seluruh Arwah Penasaran",
+      "path": "Cerita Baru/Hadiah Kuis TV/halloween.md",
+      "lastModifiedDate": "2025-06-19T15:29:21.565156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Sebuah Lemari Es dan Isinya yang Banyak Mau",
+      "path": "Cerita Baru/Hadiah Kuis TV/hantu.md",
+      "lastModifiedDate": "2025-06-19T17:29:58.876611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Sebuah Masalah Skala Cangkang",
+      "path": "Cerita Baru/Hadiah Kuis TV/hewan_purba.md",
+      "lastModifiedDate": "2025-06-19T18:44:03.762876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Kisah Sehelai Daun dan Ambisi Setinggi Langit",
+      "path": "Cerita Baru/Hadiah Kuis TV/hidroponik.md",
+      "lastModifiedDate": "2025-06-19T18:24:59.849009+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Sebuah Epos tentang Noda dan Pencerahan",
+      "path": "Cerita Baru/Hadiah Kuis TV/higienitas.md",
+      "lastModifiedDate": "2025-06-19T14:28:12.564032+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Kontes Penentuan Nasib Sebuah Umbi",
+      "path": "Cerita Baru/Hadiah Kuis TV/hompimpa.md",
+      "lastModifiedDate": "2025-06-19T13:49:35.680540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Nasib Alam Semesta Ditentukan oleh Satu Buah Mangga",
+      "path": "Cerita Baru/Hadiah Kuis TV/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-19T14:46:51.422493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo.md",
+      "title": "Ketika Ambisi Membeku di Garis Khatulistiwa",
+      "path": "Cerita Baru/Hadiah Kuis TV/igloo.md",
+      "lastModifiedDate": "2025-06-19T15:02:43.593474+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Seekor Ikan Kering dan Konsekuensi Filosofisnya",
+      "path": "Cerita Baru/Hadiah Kuis TV/ikan_asin.md",
+      "lastModifiedDate": "2025-06-19T14:36:00.540190+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Balada Tulang Duri Terakhir",
+      "path": "Cerita Baru/Hadiah Kuis TV/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-19T18:29:15.376666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Saat Logika Mengambil Cuti Panjang",
+      "path": "Cerita Baru/Hadiah Kuis TV/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-19T15:46:14.207960+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Riwayat Agung Manusia yang Tercetak di Sebuah Stoples Selai",
+      "path": "Cerita Baru/Hadiah Kuis TV/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-19T14:15:58.247053+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Kisah Pria yang Memahami Kaki Meja",
+      "path": "Cerita Baru/Hadiah Kuis TV/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-19T17:35:48.822051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Polemik Kepemilikan Sistem Pengairan Canggih di Lantai 17",
+      "path": "Cerita Baru/Hadiah Kuis TV/irigasi.md",
+      "lastModifiedDate": "2025-06-19T17:04:14.924257+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Hadiah Paling Manis Bukanlah Pengetahuan Semata",
+      "path": "Cerita Baru/Hadiah Kuis TV/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-19T18:26:24.776681+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Mesin Legendaris dan Tiga Ambisi Ganjil",
+      "path": "Cerita Baru/Hadiah Kuis TV/jaringan_server.md",
+      "lastModifiedDate": "2025-06-19T16:38:36.010862+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebungkus Keripik Demi Kehormatan Keluarga",
+      "path": "Cerita Baru/Hadiah Kuis TV/junk_food.md",
+      "lastModifiedDate": "2025-06-19T15:21:55.414706+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Kisah Satu Tegukan yang Mengubah Segalanya",
+      "path": "Cerita Baru/Hadiah Kuis TV/kafein.md",
+      "lastModifiedDate": "2025-06-19T18:49:01.075787+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Hadiah Untuk Sesuatu yang Tidak Terlihat",
+      "path": "Cerita Baru/Hadiah Kuis TV/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-19T18:38:16.698469+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Sebuah Perkara Definisi dan Sambal Terasi",
+      "path": "Cerita Baru/Hadiah Kuis TV/kamus.md",
+      "lastModifiedDate": "2025-06-19T14:09:54.001137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Solusi Parkir yang Sedikit Rumit",
+      "path": "Cerita Baru/Hadiah Kuis TV/kapal_selam.md",
+      "lastModifiedDate": "2025-06-19T18:07:11.958826+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ode untuk Oksidasi yang Tak Terelakkan",
+      "path": "Cerita Baru/Hadiah Kuis TV/karat_logam.md",
+      "lastModifiedDate": "2025-06-19T15:20:24.444155+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Teori Tentang Elastisitas Takdir",
+      "path": "Cerita Baru/Hadiah Kuis TV/karet_gelang.md",
+      "lastModifiedDate": "2025-06-19T15:10:39.562564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Cara Pensiun Paling Rumit di Muka Bumi",
+      "path": "Cerita Baru/Hadiah Kuis TV/karnaval.md",
+      "lastModifiedDate": "2025-06-19T17:11:31.835003+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Satu Langkah Menuju Utang Kemuliaan",
+      "path": "Cerita Baru/Hadiah Kuis TV/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-19T15:43:26.389874+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Hadiah Utama yang Menghangatkan Jiwa dan Raga",
+      "path": "Cerita Baru/Hadiah Kuis TV/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-19T17:28:32.296174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Sebuah Ode untuk Warna Cat Beige",
+      "path": "Cerita Baru/Hadiah Kuis TV/kebosanan.md",
+      "lastModifiedDate": "2025-06-19T14:06:14.634272+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Ketika Freon Menjadi Tujuan Hidup",
+      "path": "Cerita Baru/Hadiah Kuis TV/kedinginan.md",
+      "lastModifiedDate": "2025-06-19T14:31:22.443817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Hadiah Utama Adalah Pertanyaan Berikutnya",
+      "path": "Cerita Baru/Hadiah Kuis TV/kegalauan.md",
+      "lastModifiedDate": "2025-06-19T17:46:20.952490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Sebuah Sensasi yang Hampir Punah",
+      "path": "Cerita Baru/Hadiah Kuis TV/kehausan.md",
+      "lastModifiedDate": "2025-06-19T15:13:52.495171+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Sebuah Teori Tentang Bunyi Kerupuk",
+      "path": "Cerita Baru/Hadiah Kuis TV/kekenyangan.md",
+      "lastModifiedDate": "2025-06-19T17:13:01.401033+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Seekor Jawaban yang Mengepakkan Sayap di Malam Hari",
+      "path": "Cerita Baru/Hadiah Kuis TV/kelelawar.md",
+      "lastModifiedDate": "2025-06-19T14:43:50.750699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Hadiah Paling Aneh di Jagat Pertelevisian",
+      "path": "Cerita Baru/Hadiah Kuis TV/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-19T14:57:22.341508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Pertaruhan Terakhir Seorang Ahli Bungkus Nasi",
+      "path": "Cerita Baru/Hadiah Kuis TV/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-19T15:07:04.274203+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Satu Capit Menuju Kemakmuran",
+      "path": "Cerita Baru/Hadiah Kuis TV/kepiting.md",
+      "lastModifiedDate": "2025-06-19T16:47:49.213807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Perjalanan Menuju Kerenyahan Tertinggi",
+      "path": "Cerita Baru/Hadiah Kuis TV/keripik.md",
+      "lastModifiedDate": "2025-06-19T17:37:22.680512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Seni Tertinggi Mengabaikan Panggilan Telepon",
+      "path": "Cerita Baru/Hadiah Kuis TV/kesepian.md",
+      "lastModifiedDate": "2025-06-19T15:15:21.377993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Episode Terakhir Seekor Ikan Mas",
+      "path": "Cerita Baru/Hadiah Kuis TV/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-19T14:34:27.837961+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Ketika Logika Menjadi Hadiah Utama",
+      "path": "Cerita Baru/Hadiah Kuis TV/klub_debat.md",
+      "lastModifiedDate": "2025-06-19T13:55:36.442475+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Sebuah Masalah Berukuran Empat Kali Delapan Meter",
+      "path": "Cerita Baru/Hadiah Kuis TV/kolam_renang.md",
+      "lastModifiedDate": "2025-06-19T18:01:28.731204+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Sebuah Obsesi Setipis Kertas dan Seberat Awan",
+      "path": "Cerita Baru/Hadiah Kuis TV/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-19T17:23:57.345729+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Seni Memenangkan Ruang Hampa",
+      "path": "Cerita Baru/Hadiah Kuis TV/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-19T18:03:00.527072+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Pertaruhan Terakhir Mi Instan Rasa Soto",
+      "path": "Cerita Baru/Hadiah Kuis TV/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-19T14:29:45.522008+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Kisah Satu Sachet dan Pertaruhan Semesta",
+      "path": "Cerita Baru/Hadiah Kuis TV/kopi_instan.md",
+      "lastModifiedDate": "2025-06-19T18:46:56.117914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Benda Persegi Panjang dan Konsekuensi Logisnya",
+      "path": "Cerita Baru/Hadiah Kuis TV/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-19T17:08:42.911631+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Kisah Sebuah Ambisi Polikromatik",
+      "path": "Cerita Baru/Hadiah Kuis TV/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-19T16:19:09.360070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Logika Pedas di Ambang Batas Kesadaran",
+      "path": "Cerita Baru/Hadiah Kuis TV/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-19T15:01:10.192615+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Hadiah Terakhir di Ujung Akal Sehat",
+      "path": "Cerita Baru/Hadiah Kuis TV/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-19T16:10:00.588968+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Satu-Satunya Benda yang Lebih Terang dari Ambisi",
+      "path": "Cerita Baru/Hadiah Kuis TV/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-19T15:50:45.029313+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Sebuah Ode untuk Kekosongan Sempurna",
+      "path": "Cerita Baru/Hadiah Kuis TV/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-19T17:01:15.767215+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Sengatan Terakhir Menuju Kemuliaan",
+      "path": "Cerita Baru/Hadiah Kuis TV/lebah.md",
+      "lastModifiedDate": "2025-06-19T15:05:34.069763+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Ketika Gesekan Bukan Lagi Pilihan",
+      "path": "Cerita Baru/Hadiah Kuis TV/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-19T16:56:45.869262+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Seekor Mamalia Laut dan Ketidakpastian Blender",
+      "path": "Cerita Baru/Hadiah Kuis TV/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-19T14:18:57.421621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Inilah Puncak Intelektualitas Manusia",
+      "path": "Cerita Baru/Hadiah Kuis TV/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-19T14:22:09.340044+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Satu Kotak Peninggalan Zaman Es",
+      "path": "Cerita Baru/Hadiah Kuis TV/makanan_beku.md",
+      "lastModifiedDate": "2025-06-19T14:25:11.337813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Ode untuk Ikan dalam Kaleng",
+      "path": "Cerita Baru/Hadiah Kuis TV/makanan_impor.md",
+      "lastModifiedDate": "2025-06-19T16:06:56.990674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Pertarungan Manis di Ujung Logika",
+      "path": "Cerita Baru/Hadiah Kuis TV/manisan.md",
+      "lastModifiedDate": "2025-06-19T18:27:48.566392+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Masalah Kepemilikan dan Mammoth Panggang",
+      "path": "Cerita Baru/Hadiah Kuis TV/manusia_purba.md",
+      "lastModifiedDate": "2025-06-19T18:04:22.499639+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Strategi Jitu Menjual Lumut ke Semesta",
+      "path": "Cerita Baru/Hadiah Kuis TV/marketing.md",
+      "lastModifiedDate": "2025-06-19T16:46:19.523493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Hadiah Utama yang Sebaiknya Tidak Perlu Diasuransikan",
+      "path": "Cerita Baru/Hadiah Kuis TV/medusa.md",
+      "lastModifiedDate": "2025-06-19T18:21:37.104423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Pertarungan Demi Takhta Digital Paling Absurd",
+      "path": "Cerita Baru/Hadiah Kuis TV/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-19T16:29:34.103138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Sebuah Ode Untuk Kelopak Mata yang Berat",
+      "path": "Cerita Baru/Hadiah Kuis TV/mengantuk.md",
+      "lastModifiedDate": "2025-06-19T18:32:42.310234+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Ketika Hadiahnya Adalah Dirimu Sendiri",
+      "path": "Cerita Baru/Hadiah Kuis TV/mental_baja.md",
+      "lastModifiedDate": "2025-06-19T14:40:40.372575+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebuah Puncak Prestasi Beraroma Susu",
+      "path": "Cerita Baru/Hadiah Kuis TV/mentega.md",
+      "lastModifiedDate": "2025-06-19T14:52:53.941890+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Sebuah Masalah Aerodinamika di Tingkat Rukun Tetangga",
+      "path": "Cerita Baru/Hadiah Kuis TV/mesin_jet.md",
+      "lastModifiedDate": "2025-06-19T14:03:10.309256+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Ketika Garasi Rumah Tidak Lagi Cukup",
+      "path": "Cerita Baru/Hadiah Kuis TV/mesin_uap.md",
+      "lastModifiedDate": "2025-06-19T18:05:50.496408+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Sebuah Masalah Klasifikasi Aset yang Cukup Rumit",
+      "path": "Cerita Baru/Hadiah Kuis TV/minotaur.md",
+      "lastModifiedDate": "2025-06-19T18:50:27.224908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Ketika Angka Tujuh Memutuskan Warnanya",
+      "path": "Cerita Baru/Hadiah Kuis TV/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-19T13:58:37.866217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Tentang Desis Terakhir di Muka Bumi",
+      "path": "Cerita Baru/Hadiah Kuis TV/minuman_soda.md",
+      "lastModifiedDate": "2025-06-19T17:41:51.290159+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Revolusi Wajan Panas",
+      "path": "Cerita Baru/Hadiah Kuis TV/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-19T17:07:12.530356+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Kristal Paling Dirindukan Semesta",
+      "path": "Cerita Baru/Hadiah Kuis TV/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-19T13:51:08.059034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Ketika Rezeki Berbentuk Peti Mati Antik",
+      "path": "Cerita Baru/Hadiah Kuis TV/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-19T14:20:33.901911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Masalah Skala Reptilia di Babak Final",
+      "path": "Cerita Baru/Hadiah Kuis TV/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-19T14:32:59.100541+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Sebuah Masalah Klasifikasi Binatu",
+      "path": "Cerita Baru/Hadiah Kuis TV/neanderthal.md",
+      "lastModifiedDate": "2025-06-19T17:31:31.856830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Hadiah Terdingin di Muka Bumi",
+      "path": "Cerita Baru/Hadiah Kuis TV/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-19T15:54:21.430061+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Gema Harapan yang Salah Alamat",
+      "path": "Cerita Baru/Hadiah Kuis TV/pabrik.md",
+      "lastModifiedDate": "2025-06-19T15:24:54.085310+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Cara Membungkus Semesta dengan Kertas Kado",
+      "path": "Cerita Baru/Hadiah Kuis TV/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-19T17:38:49.505680+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Senyuman Terbaik di Persimpangan Tersibuk",
+      "path": "Cerita Baru/Hadiah Kuis TV/papan_reklame.md",
+      "lastModifiedDate": "2025-06-19T13:48:03.573607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Satu Tablet untuk Menguasai Segalanya",
+      "path": "Cerita Baru/Hadiah Kuis TV/paracetamol.md",
+      "lastModifiedDate": "2025-06-19T15:55:53.028774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Partikel Itu Ternyata Pemalu",
+      "path": "Cerita Baru/Hadiah Kuis TV/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-19T16:02:27.865036+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Wibawa Menjadi Hadiah Undian",
+      "path": "Cerita Baru/Hadiah Kuis TV/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-19T15:09:14.206592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Sebuah Jawaban yang Tidak Terduga di Puncak Piramida",
+      "path": "Cerita Baru/Hadiah Kuis TV/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-19T16:40:11.739028+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sejarah Ditulis Ulang dengan Sebutir Karet",
+      "path": "Cerita Baru/Hadiah Kuis TV/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-19T18:42:37.423154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Warisan Bumbu Kacang di Ujung Jari",
+      "path": "Cerita Baru/Hadiah Kuis TV/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-19T16:05:29.339482+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Mesin Cetak yang Mencari Jodohnya",
+      "path": "Cerita Baru/Hadiah Kuis TV/percetakan.md",
+      "lastModifiedDate": "2025-06-19T14:45:21.770507+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Tentang Pentingnya Menekan Tombol yang Benar",
+      "path": "Cerita Baru/Hadiah Kuis TV/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-19T17:25:29.050442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Masalah Pembuka Kaleng di Ketinggian Orbit",
+      "path": "Cerita Baru/Hadiah Kuis TV/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-19T16:32:34.075226+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Kutukan Dadu dan Panci Presto",
+      "path": "Cerita Baru/Hadiah Kuis TV/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-19T16:01:00.910082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Kontes Perebutan Kopi dan Martabat",
+      "path": "Cerita Baru/Hadiah Kuis TV/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-19T15:26:23.918057+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Sebuah Ode untuk Bebek Berkaki Delapan",
+      "path": "Cerita Baru/Hadiah Kuis TV/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-19T16:04:01.713428+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Ketika Blender Terlalu Sederhana",
+      "path": "Cerita Baru/Hadiah Kuis TV/piramid.md",
+      "lastModifiedDate": "2025-06-19T16:49:20.457741+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Ketika Akar Bertemu Ambisi",
+      "path": "Cerita Baru/Hadiah Kuis TV/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-19T16:17:45.377437+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Dedikasi untuk Peterseli yang Diremehkan",
+      "path": "Cerita Baru/Hadiah Kuis TV/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-19T17:57:06.820562+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Pertaruhan Terakhir Demi Sebuah Notulensi",
+      "path": "Cerita Baru/Hadiah Kuis TV/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-19T14:39:03.193944+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Hidangan yang Menjawab Dirinya Sendiri",
+      "path": "Cerita Baru/Hadiah Kuis TV/restoran.md",
+      "lastModifiedDate": "2025-06-19T13:54:09.589813+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Logika Besi Tua dan Ambisi Setinggi Langit",
+      "path": "Cerita Baru/Hadiah Kuis TV/roller_coaster.md",
+      "lastModifiedDate": "2025-06-19T16:27:21.474458+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rumput.md",
+      "title": "Ketika Ambisi Berwarna Hijau Daun",
+      "path": "Cerita Baru/Hadiah Kuis TV/rumput.md",
+      "lastModifiedDate": "2025-06-19T18:10:11.694015+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Ketika Telapak Tangan Menentukan Takdir",
+      "path": "Cerita Baru/Hadiah Kuis TV/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-19T17:40:23.211455+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Sebuah Pertaruhan di Bawah Permukaan Aspal",
+      "path": "Cerita Baru/Hadiah Kuis TV/saluran_got.md",
+      "lastModifiedDate": "2025-06-19T15:49:09.097699+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Kisah Sepotong Cabai dan Pencarian Makna di Atas Piring",
+      "path": "Cerita Baru/Hadiah Kuis TV/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-19T14:48:24.447471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Sebuah Ode untuk Krustasea Berakal Budi",
+      "path": "Cerita Baru/Hadiah Kuis TV/seafood.md",
+      "lastModifiedDate": "2025-06-19T18:45:30.303668+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Satu Jepretan Menuju Pencerahan",
+      "path": "Cerita Baru/Hadiah Kuis TV/selfie.md",
+      "lastModifiedDate": "2025-06-19T16:08:33.329512+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Satu Semprotan untuk Ketenangan Universal",
+      "path": "Cerita Baru/Hadiah Kuis TV/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-19T15:12:18.066562+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Manifesto Sebuah Serbet di Puncak Piramida Ketenaran",
+      "path": "Cerita Baru/Hadiah Kuis TV/serbet_meja.md",
+      "lastModifiedDate": "2025-06-19T17:15:59.508929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Sebuah Masalah Fotosintesis di Lantai Tujuh Belas",
+      "path": "Cerita Baru/Hadiah Kuis TV/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-19T18:15:47.006836+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Sebuah Argumen Tentang Gazebo dan Selai Jeruk",
+      "path": "Cerita Baru/Hadiah Kuis TV/sirkus.md",
+      "lastModifiedDate": "2025-06-19T17:47:53.432508+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Puncak Kejayaan Seorang Penyeimbang Piring",
+      "path": "Cerita Baru/Hadiah Kuis TV/skuter.md",
+      "lastModifiedDate": "2025-06-19T16:50:51.652458+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Sebuah Ode untuk Kaldu dan Pertaruhan Harga Diri",
+      "path": "Cerita Baru/Hadiah Kuis TV/sop_ayam.md",
+      "lastModifiedDate": "2025-06-19T14:55:50.413668+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Sepanci Kebijaksanaan di Ujung Pertanyaan",
+      "path": "Cerita Baru/Hadiah Kuis TV/sop_buntut.md",
+      "lastModifiedDate": "2025-06-19T15:04:04.108190+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Obsesi Porselen dan Masalah Peron Tiga",
+      "path": "Cerita Baru/Hadiah Kuis TV/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-19T17:58:33.956551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Keputusan Besar di Hadapan Sepotong Tuna Biru Fin",
+      "path": "Cerita Baru/Hadiah Kuis TV/sushisashimi.md",
+      "lastModifiedDate": "2025-06-19T17:27:01.240607+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Kisah Kuning di Layar Kaca",
+      "path": "Cerita Baru/Hadiah Kuis TV/taksi.md",
+      "lastModifiedDate": "2025-06-19T14:42:12.287891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Ketika Ambisi Bertemu Wahana Berkarat",
+      "path": "Cerita Baru/Hadiah Kuis TV/taman_bermain.md",
+      "lastModifiedDate": "2025-06-19T16:24:23.867258+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Misteri Terbesar di Alam Semesta Ternyata Bukan Soal Lubang Hitam",
+      "path": "Cerita Baru/Hadiah Kuis TV/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-19T13:52:37.361259+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Pertarungan Sengit Demi Toaster Abadi",
+      "path": "Cerita Baru/Hadiah Kuis TV/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-19T16:44:38.837698+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Sebuah Perjuangan Menuju Puncak Isolasi Termal",
+      "path": "Cerita Baru/Hadiah Kuis TV/termos.md",
+      "lastModifiedDate": "2025-06-19T14:54:20.943359+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Jalan Pintas Menuju Kemuliaan Kerupuk",
+      "path": "Cerita Baru/Hadiah Kuis TV/terowongan.md",
+      "lastModifiedDate": "2025-06-19T16:43:03.703262+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Ketika Tepuk Tangan Bukan Untukmu",
+      "path": "Cerita Baru/Hadiah Kuis TV/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-19T15:38:57.064863+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Sebuah Mahkota Untuk Pikiran yang Terjaga",
+      "path": "Cerita Baru/Hadiah Kuis TV/topi_timah.md",
+      "lastModifiedDate": "2025-06-19T18:34:09.899091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sebuah Traktor untuk Segala Beban Pikiran",
+      "path": "Cerita Baru/Hadiah Kuis TV/traktor.md",
+      "lastModifiedDate": "2025-06-19T14:14:23.864510+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Sebuah Perjalanan Intelektual ke Tepi Nalar Manusia",
+      "path": "Cerita Baru/Hadiah Kuis TV/travel_murah.md",
+      "lastModifiedDate": "2025-06-19T14:59:35.767403+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Solusi Atap Bocor Ternyata Datang dari Abad Pertengahan",
+      "path": "Cerita Baru/Hadiah Kuis TV/vampir.md",
+      "lastModifiedDate": "2025-06-19T15:23:21.634853+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Ketika Jeruk Bukan Sekadar Buah",
+      "path": "Cerita Baru/Hadiah Kuis TV/vitamin_C.md",
+      "lastModifiedDate": "2025-06-19T13:57:06.786000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Pertarungan Dialektika di Atas Meja Setrika Lipat",
+      "path": "Cerita Baru/Hadiah Kuis TV/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-19T16:16:09.038138+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Satu Spatula Menuju Kebahagiaan Sejati",
+      "path": "Cerita Baru/Hadiah Kuis TV/warung_pojok.md",
+      "lastModifiedDate": "2025-06-19T15:59:28.867572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Ketika Ambisi Diukur dalam Satuan Mikrogram",
+      "path": "Cerita Baru/Hadiah Kuis TV/zat_besi.md",
+      "lastModifiedDate": "2025-06-19T14:17:26.085238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Investasi Jangka Panjang Beraroma Singkong Rebus",
+      "path": "Cerita Baru/Hadiah Kuis TV/zombie.md",
+      "lastModifiedDate": "2025-06-19T16:53:44.183202+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 912,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 912,
+  "lastUpdated": "2025-06-19T22:35:00.946382+00:00"
+}

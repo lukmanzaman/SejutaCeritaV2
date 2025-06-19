@@ -1,0 +1,1412 @@
+{
+  "name": "Cerita Membosankan",
+  "path": "Cerita Baru/Cerita Membosankan",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kisah Seputar Lingkaran Karet yang Sebenarnya Biasa Saja",
+      "path": "Cerita Baru/Cerita Membosankan/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-19T13:46:59.756174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Ketenangan Agung di Ujung Pisau",
+      "path": "Cerita Baru/Cerita Membosankan/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-19T18:31:01.178305+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Polemik Besar Panci dan Kukusan",
+      "path": "Cerita Baru/Cerita Membosankan/Beras.md",
+      "lastModifiedDate": "2025-06-19T17:24:10.387651+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Kronik Sebuah Kenikmatan yang Tidak Luar Biasa Sama Sekali",
+      "path": "Cerita Baru/Cerita Membosankan/Cendol.md",
+      "lastModifiedDate": "2025-06-19T14:48:38.226906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Sebuah Epik tentang Gravitasi dan Kakao",
+      "path": "Cerita Baru/Cerita Membosankan/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-19T17:42:27.940335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Kisah Tentang Upaya Menatap Ketiadaan",
+      "path": "Cerita Baru/Cerita Membosankan/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-19T14:00:10.875708+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Ode untuk Ketepatan yang Hampir Pudar",
+      "path": "Cerita Baru/Cerita Membosankan/Kalkulator.md",
+      "lastModifiedDate": "2025-06-19T18:56:21.861474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Perjalanan Menuju Ketiadaan yang Direncanakan",
+      "path": "Cerita Baru/Cerita Membosankan/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-19T16:07:15.659052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Traktat Mengenai Pergerakan Benda Langit di Plafon Ruang Tamu",
+      "path": "Cerita Baru/Cerita Membosankan/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-19T18:11:29.826581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Risalah Tentang Benda-Benda yang Menunggu",
+      "path": "Cerita Baru/Cerita Membosankan/Korek_Api.md",
+      "lastModifiedDate": "2025-06-19T16:24:37.661626+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Sehari Ketika Tidak Terjadi Apa-Apa, Secara Permanen",
+      "path": "Cerita Baru/Cerita Membosankan/Lem_Super.md",
+      "lastModifiedDate": "2025-06-19T18:07:09.316111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Sarapan Paling Sempurna Adalah yang Terlupakan",
+      "path": "Cerita Baru/Cerita Membosankan/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-19T16:16:01.265962+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Seni Mendengar Sebuah Dengungan di Nada C Kres",
+      "path": "Cerita Baru/Cerita Membosankan/Nyamuk.md",
+      "lastModifiedDate": "2025-06-19T15:46:38.441457+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Sebuah Ode untuk Ketiadaan Berwarna",
+      "path": "Cerita Baru/Cerita Membosankan/Pelelangan.md",
+      "lastModifiedDate": "2025-06-19T14:01:44.454021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Seni Mengunyah di Ambang Batas Kesabaran",
+      "path": "Cerita Baru/Cerita Membosankan/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-19T15:37:27.055472+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Traktat Mengenai Dualitas yang Tak Lengkap",
+      "path": "Cerita Baru/Cerita Membosankan/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-19T17:40:22.510609+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Sebutir Debu di Atas Semesta yang Berkilau",
+      "path": "Cerita Baru/Cerita Membosankan/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-19T15:31:28.024925+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Sebuah Diskursus Mengenai Tekstur dan Ketiadaan",
+      "path": "Cerita Baru/Cerita Membosankan/TempeTahu.md",
+      "lastModifiedDate": "2025-06-19T17:06:52.354062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Di Mana Bahkan Debu Pun Enggan Menetap",
+      "path": "Cerita Baru/Cerita Membosankan/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-19T18:05:07.549478+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Sebuah Risalah Mengenai Transparansi Sempurna",
+      "path": "Cerita Baru/Cerita Membosankan/air_putih.md",
+      "lastModifiedDate": "2025-06-19T22:05:53.743374+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Sebuah Riwayat Tentang Benda-Benda yang Diam",
+      "path": "Cerita Baru/Cerita Membosankan/alat_kantor.md",
+      "lastModifiedDate": "2025-06-19T17:02:34.344240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Sebuah Risalah Tentang Ketiadaan Aksi",
+      "path": "Cerita Baru/Cerita Membosankan/alun-alun.md",
+      "lastModifiedDate": "2025-06-19T14:47:06.372494+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Sebuah Ode untuk Benda yang Tidak Bergerak",
+      "path": "Cerita Baru/Cerita Membosankan/anak_magang.md",
+      "lastModifiedDate": "2025-06-19T16:18:48.079655+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Sebuah Ode untuk Benda yang Menulis",
+      "path": "Cerita Baru/Cerita Membosankan/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-19T15:40:17.299706+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Ode untuk Angka Tiga Puluh Enam",
+      "path": "Cerita Baru/Cerita Membosankan/angka_sial.md",
+      "lastModifiedDate": "2025-06-19T17:38:55.861330+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Sebuah Epik tentang Gerak Maju yang Sangat Perlahan",
+      "path": "Cerita Baru/Cerita Membosankan/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-19T15:13:47.594460+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Laporan Harian dan Keluhan Mengenai Sapu Lidi",
+      "path": "Cerita Baru/Cerita Membosankan/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-19T13:45:28.916690+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Seni Menunggu Sesuatu yang Asam",
+      "path": "Cerita Baru/Cerita Membosankan/asinanacar.md",
+      "lastModifiedDate": "2025-06-19T16:47:37.098045+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Kisah Tentang Sebuah Gembor dan Dampak Falsafahnya",
+      "path": "Cerita Baru/Cerita Membosankan/aspirin.md",
+      "lastModifiedDate": "2025-06-19T14:07:34.321557+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Sebuah Pagi yang Sangat Tidak Penting",
+      "path": "Cerita Baru/Cerita Membosankan/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-19T15:35:57.561154+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Insiden Mangga dan Ketidakpastian yang Terukur",
+      "path": "Cerita Baru/Cerita Membosankan/babi_hutan.md",
+      "lastModifiedDate": "2025-06-19T18:09:59.029097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Hari yang Akan Dikenang Selamanya",
+      "path": "Cerita Baru/Cerita Membosankan/bajak_laut.md",
+      "lastModifiedDate": "2025-06-19T15:27:10.804917+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Protokol Penjagaan Aroma di Sektor Dapur",
+      "path": "Cerita Baru/Cerita Membosankan/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-19T15:51:40.323339+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Ekspedisi Agung di Genangan Setinggi Mata Kaki",
+      "path": "Cerita Baru/Cerita Membosankan/baju_selam.md",
+      "lastModifiedDate": "2025-06-19T18:46:37.452521+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Seberkas Cahaya di Nat Keramik Kamar Mandi",
+      "path": "Cerita Baru/Cerita Membosankan/baking_soda.md",
+      "lastModifiedDate": "2025-06-19T18:45:14.458202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Sebuah Epopea Skala Mikroskopik",
+      "path": "Cerita Baru/Cerita Membosankan/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-19T16:54:46.556295+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Sebuah Kisah Tentang Antisipasi yang Tak Terhingga",
+      "path": "Cerita Baru/Cerita Membosankan/baterai.md",
+      "lastModifiedDate": "2025-06-19T18:53:32.934843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Sebuah Epik Tentang Keheningan Abu-abu",
+      "path": "Cerita Baru/Cerita Membosankan/beton.md",
+      "lastModifiedDate": "2025-06-19T15:12:17.003202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Sebuah Epik tentang Ketiadaan Gerak",
+      "path": "Cerita Baru/Cerita Membosankan/bintang_laut.md",
+      "lastModifiedDate": "2025-06-19T16:58:18.998376+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Kisah Sebuah Perhentian yang Tidak Direncanakan",
+      "path": "Cerita Baru/Cerita Membosankan/bis_kota.md",
+      "lastModifiedDate": "2025-06-19T18:52:08.940335+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Ketika Daun Terakhir Menolak Jatuh",
+      "path": "Cerita Baru/Cerita Membosankan/bonsai.md",
+      "lastModifiedDate": "2025-06-19T14:25:58.453737+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Seni Agung Ketidakjadian",
+      "path": "Cerita Baru/Cerita Membosankan/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-19T14:04:43.575490+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Catatan Harian Mengenai Keheningan Sebutir Pasir",
+      "path": "Cerita Baru/Cerita Membosankan/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-19T15:22:53.963449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Konvensi Tahunan Gerak Lurus Beraturan di Lantai Logam",
+      "path": "Cerita Baru/Cerita Membosankan/bumper_cars.md",
+      "lastModifiedDate": "2025-06-19T17:09:41.700619+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Sebuah Penantian yang Aromanya Tak Kunjung Tiba",
+      "path": "Cerita Baru/Cerita Membosankan/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-19T14:23:02.126103+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Drama Satu Sentimeter Per Hari",
+      "path": "Cerita Baru/Cerita Membosankan/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-19T17:32:33.368554+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Sebuah Laporan Lengkap Mengenai Ketiadaan Peristiwa",
+      "path": "Cerita Baru/Cerita Membosankan/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-19T14:09:03.383621+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Sebuah Penantian yang Seharusnya Tidak Spektakuler",
+      "path": "Cerita Baru/Cerita Membosankan/cabai.md",
+      "lastModifiedDate": "2025-06-19T18:57:44.766756+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Ketika Dunia Hampir Tidak Terjadi Apa-Apa",
+      "path": "Cerita Baru/Cerita Membosankan/capybara.md",
+      "lastModifiedDate": "2025-06-19T18:42:26.798899+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Sebuah Polemik Mengenai Kekekalan Sebiji Mangga",
+      "path": "Cerita Baru/Cerita Membosankan/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-19T15:28:39.856336+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebuah Diskursus Mengenai Titik-Titik Hitam Mungil",
+      "path": "Cerita Baru/Cerita Membosankan/caviar.md",
+      "lastModifiedDate": "2025-06-19T15:32:56.400579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Misteri Aroma yang Terlupakan",
+      "path": "Cerita Baru/Cerita Membosankan/cengkeh.md",
+      "lastModifiedDate": "2025-06-19T18:02:20.295534+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Seni Sublim dari Ketidak-Bergerakan",
+      "path": "Cerita Baru/Cerita Membosankan/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-19T17:49:59.676572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Kisah Sebuah Saklar dan Ambisinya yang Datar",
+      "path": "Cerita Baru/Cerita Membosankan/cosplay.md",
+      "lastModifiedDate": "2025-06-19T16:13:11.704750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Sebuah Studi Tentang Gerak yang Hampir Tidak Ada",
+      "path": "Cerita Baru/Cerita Membosankan/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-19T16:14:33.845876+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Babad Keheningan Enam Sisi",
+      "path": "Cerita Baru/Cerita Membosankan/dadu.md",
+      "lastModifiedDate": "2025-06-19T14:36:05.095173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Kisah Tentang Ketiadaan Warna dan Suara",
+      "path": "Cerita Baru/Cerita Membosankan/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-19T16:34:00.670268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Riwayat Agung Sehelai Benda Cokelat di Aspal",
+      "path": "Cerita Baru/Cerita Membosankan/daun_kering.md",
+      "lastModifiedDate": "2025-06-19T17:08:20.680820+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Prosedur Standar Penanganan Anomali Hari Selasa",
+      "path": "Cerita Baru/Cerita Membosankan/daur_ulang.md",
+      "lastModifiedDate": "2025-06-19T16:29:02.484949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Sebuah Hari yang Tidak Akan Tercatat dalam Sejarah",
+      "path": "Cerita Baru/Cerita Membosankan/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-19T18:48:01.100031+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Sebuah Studi Mendalam Tentang Keheningan Kayu",
+      "path": "Cerita Baru/Cerita Membosankan/drama_berseri.md",
+      "lastModifiedDate": "2025-06-19T18:00:51.574106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "durian.md",
+      "title": "Ketika Aroma Menjadi Sebuah Masalah Filosofis",
+      "path": "Cerita Baru/Cerita Membosankan/durian.md",
+      "lastModifiedDate": "2025-06-19T15:42:27.613022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Tentang Bagaimana Tidak Terjadi Apa-Apa",
+      "path": "Cerita Baru/Cerita Membosankan/efek_placebo.md",
+      "lastModifiedDate": "2025-06-19T14:12:02.010145+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Sebuah Ode untuk Ketiadaan Rasa",
+      "path": "Cerita Baru/Cerita Membosankan/es_campur.md",
+      "lastModifiedDate": "2025-06-19T17:59:24.958326+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Kisah Tentang Keseimbangan Termal yang Sempurna",
+      "path": "Cerita Baru/Cerita Membosankan/es_krim.md",
+      "lastModifiedDate": "2025-06-19T16:04:18.647627+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Riwayat Tentang Ketenangan yang Hampir Sempurna",
+      "path": "Cerita Baru/Cerita Membosankan/fans_club.md",
+      "lastModifiedDate": "2025-06-19T17:11:03.436611+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Sebuah Ode untuk Air Putih Suhu Ruangan",
+      "path": "Cerita Baru/Cerita Membosankan/food_court.md",
+      "lastModifiedDate": "2025-06-19T15:30:06.092675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Sebuah Riwayat Geologis yang Seharusnya Tetap Terkubur",
+      "path": "Cerita Baru/Cerita Membosankan/fosil.md",
+      "lastModifiedDate": "2025-06-19T15:25:45.698026+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Titik Hijau yang Mengguncang Ketiadaan",
+      "path": "Cerita Baru/Cerita Membosankan/ganggang.md",
+      "lastModifiedDate": "2025-06-19T16:05:45.247250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "geografi.md",
+      "title": "Drama di Atas Kemiringan Tujuh Derajat",
+      "path": "Cerita Baru/Cerita Membosankan/geografi.md",
+      "lastModifiedDate": "2025-06-19T16:51:53.287050+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sebuah Insiden Tali Sepatu dan Konsekuensi Kosmologisnya",
+      "path": "Cerita Baru/Cerita Membosankan/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-19T16:27:37.226062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebutir Kristal di Tepi Jurang Keheningan",
+      "path": "Cerita Baru/Cerita Membosankan/gula_pasir.md",
+      "lastModifiedDate": "2025-06-19T16:49:00.808567+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Risalah Tentang Ketiadaan Rasa",
+      "path": "Cerita Baru/Cerita Membosankan/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-19T17:37:26.613146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "halloween.md",
+      "title": "Sebuah Ode untuk Sofa yang Tak Tergoyahkan",
+      "path": "Cerita Baru/Cerita Membosankan/halloween.md",
+      "lastModifiedDate": "2025-06-19T15:24:13.308346+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Ketika Semuanya Terjadi Sesuai Jadwal",
+      "path": "Cerita Baru/Cerita Membosankan/hantu.md",
+      "lastModifiedDate": "2025-06-19T17:18:24.539954+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Kisah Mahluk yang Hanya Ingin Tidur Siang",
+      "path": "Cerita Baru/Cerita Membosankan/hewan_purba.md",
+      "lastModifiedDate": "2025-06-19T17:05:23.644196+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Kronik Sehelai Daun Selada Sempurna",
+      "path": "Cerita Baru/Cerita Membosankan/hidroponik.md",
+      "lastModifiedDate": "2025-06-19T18:12:57.602632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Sebuah Kronik Tentang Partikel yang Menolak Takdir",
+      "path": "Cerita Baru/Cerita Membosankan/higienitas.md",
+      "lastModifiedDate": "2025-06-19T14:27:26.265000+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Seni Keseimbangan Telapak Tangan",
+      "path": "Cerita Baru/Cerita Membosankan/hompimpa.md",
+      "lastModifiedDate": "2025-06-19T13:50:00.292080+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Satu Sore di Medan Gravitasi Sofa",
+      "path": "Cerita Baru/Cerita Membosankan/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-19T18:32:19.200404+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "igloo.md",
+      "title": "Sebuah Studi Mendalam Tentang Ketiadaan Peristiwa",
+      "path": "Cerita Baru/Cerita Membosankan/igloo.md",
+      "lastModifiedDate": "2025-06-19T14:59:27.609751+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Kronik Tentang Stabilitas Absolut",
+      "path": "Cerita Baru/Cerita Membosankan/ikan_asin.md",
+      "lastModifiedDate": "2025-06-19T14:34:38.146883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Konspirasi Duri Halus di Persimpangan Takdir",
+      "path": "Cerita Baru/Cerita Membosankan/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-19T18:17:10.623976+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Sebuah Studi Tentang Presisi di Atas Permukaan Air",
+      "path": "Cerita Baru/Cerita Membosankan/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-19T18:39:26.859658+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Riwayat Agung Sehelai Bulu Kucing",
+      "path": "Cerita Baru/Cerita Membosankan/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-19T14:15:43.722715+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Sebuah Ode untuk Bilah Kemajuan",
+      "path": "Cerita Baru/Cerita Membosankan/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-19T17:25:33.467084+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Sebuah Epik Tentang Aliran yang Benar-Benar Lancar",
+      "path": "Cerita Baru/Cerita Membosankan/irigasi.md",
+      "lastModifiedDate": "2025-06-19T16:53:19.371493+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Pria yang Mencari Ketiadaan Rasa dalam Sebutir Klepon",
+      "path": "Cerita Baru/Cerita Membosankan/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-19T18:14:20.998240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Insiden di Lorong Kesejukan Tak Terhingga",
+      "path": "Cerita Baru/Cerita Membosankan/jaringan_server.md",
+      "lastModifiedDate": "2025-06-19T16:31:12.350302+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebutir Micin di Lautan Hambar",
+      "path": "Cerita Baru/Cerita Membosankan/junk_food.md",
+      "lastModifiedDate": "2025-06-19T15:17:47.935164+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Sebuah Ode untuk Dinding yang Dicat Beige",
+      "path": "Cerita Baru/Cerita Membosankan/kafein.md",
+      "lastModifiedDate": "2025-06-19T17:43:54.992637+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Seni Merayakan Ketiadaan",
+      "path": "Cerita Baru/Cerita Membosankan/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-19T15:48:10.026344+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Sebuah Insiden di Halaman 1.204",
+      "path": "Cerita Baru/Cerita Membosankan/kamus.md",
+      "lastModifiedDate": "2025-06-19T14:10:30.972997+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Sebuah Ode untuk Dinding Abu-abu Baja",
+      "path": "Cerita Baru/Cerita Membosankan/kapal_selam.md",
+      "lastModifiedDate": "2025-06-19T17:56:03.975693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Waktu Bergerak Lebih Lambat dari Karat",
+      "path": "Cerita Baru/Cerita Membosankan/karat_logam.md",
+      "lastModifiedDate": "2025-06-19T15:16:23.256471+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Tentang Potensi dan Kepasrahan Benda Kenyal",
+      "path": "Cerita Baru/Cerita Membosankan/karet_gelang.md",
+      "lastModifiedDate": "2025-06-19T15:08:10.302202+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Sebuah Ode untuk Warna Beige",
+      "path": "Cerita Baru/Cerita Membosankan/karnaval.md",
+      "lastModifiedDate": "2025-06-19T16:59:44.759189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Harmoni Sebuah Ketukan Logam di Atas Meja Jati",
+      "path": "Cerita Baru/Cerita Membosankan/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-19T15:38:52.163118+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Drama Besar di Tumpukan Belakang Rumah",
+      "path": "Cerita Baru/Cerita Membosankan/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-19T17:16:56.677358+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Ketika Jari Kelingking Menentukan Takdir Semesta",
+      "path": "Cerita Baru/Cerita Membosankan/kebosanan.md",
+      "lastModifiedDate": "2025-06-19T14:06:05.800643+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Juara Dunia dalam Seni Tidak Melakukan Apa-Apa",
+      "path": "Cerita Baru/Cerita Membosankan/kedinginan.md",
+      "lastModifiedDate": "2025-06-19T14:30:15.686481+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Saga Mengenai Keseimbangan Universal yang Terganggu",
+      "path": "Cerita Baru/Cerita Membosankan/kegalauan.md",
+      "lastModifiedDate": "2025-06-19T17:34:35.982442+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Sebuah Epik tentang Tegukan yang Tertunda",
+      "path": "Cerita Baru/Cerita Membosankan/kehausan.md",
+      "lastModifiedDate": "2025-06-19T15:10:19.678908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Gravitasi, Pencernaan, dan Martabat yang Hilang di Sofa",
+      "path": "Cerita Baru/Cerita Membosankan/kekenyangan.md",
+      "lastModifiedDate": "2025-06-19T17:01:12.847040+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Sebuah Elegi untuk Gerakan yang Tertunda",
+      "path": "Cerita Baru/Cerita Membosankan/kelelawar.md",
+      "lastModifiedDate": "2025-06-19T14:41:56.332607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Kisah Pergeseran Dua Milimeter ke Arah Kebahagiaan",
+      "path": "Cerita Baru/Cerita Membosankan/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-19T14:54:31.679215+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Sebuah Diskursus Mengenai Objek Tak Diundang",
+      "path": "Cerita Baru/Cerita Membosankan/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-19T15:03:50.364064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Risalah Tentang Gerak yang Hampir Tiada",
+      "path": "Cerita Baru/Cerita Membosankan/kepiting.md",
+      "lastModifiedDate": "2025-06-19T16:39:50.578217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Diskursus Mengenai Integritas Struktural Sesuatu yang Renyah",
+      "path": "Cerita Baru/Cerita Membosankan/keripik.md",
+      "lastModifiedDate": "2025-06-19T17:26:59.788013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Sebuah Risalah Tentang Gema Sepeda Motor yang Tak Kunjung Tiba",
+      "path": "Cerita Baru/Cerita Membosankan/kesepian.md",
+      "lastModifiedDate": "2025-06-19T18:36:36.487695+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Sebuah Usaha Mengusir Sepi di Penghujung Zaman",
+      "path": "Cerita Baru/Cerita Membosankan/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-19T14:33:13.101807+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Sebuah Kisah Tentang Ketenangan yang Hampir Tergoyahkan",
+      "path": "Cerita Baru/Cerita Membosankan/klub_debat.md",
+      "lastModifiedDate": "2025-06-19T13:55:59.388705+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Manifesto Air yang Tak Pernah Beriak",
+      "path": "Cerita Baru/Cerita Membosankan/kolam_renang.md",
+      "lastModifiedDate": "2025-06-19T17:51:23.558909+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Sebuah Kisah Tentang Ketiadaan Perekat",
+      "path": "Cerita Baru/Cerita Membosankan/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-19T17:12:35.409352+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Riwayat Agung Sebuah Keheningan",
+      "path": "Cerita Baru/Cerita Membosankan/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-19T17:52:41.098182+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Sebuah Krisis di Atas Sehelai Daun",
+      "path": "Cerita Baru/Cerita Membosankan/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-19T14:28:50.738231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Sebuah Risalah Mengenai Ketiadaan Peristiwa",
+      "path": "Cerita Baru/Cerita Membosankan/kopi_instan.md",
+      "lastModifiedDate": "2025-06-19T17:22:41.915827+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Riwayat Tentang Benda Persegi Panjang",
+      "path": "Cerita Baru/Cerita Membosankan/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-19T16:56:53.339817+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Seni Agung Untuk Tidak Melakukan Apa-Apa",
+      "path": "Cerita Baru/Cerita Membosankan/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-19T16:11:44.989450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Sebuah Ode untuk Ketiadaan Rasa",
+      "path": "Cerita Baru/Cerita Membosankan/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-19T14:58:02.320286+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Nada yang Tak Pernah Naik",
+      "path": "Cerita Baru/Cerita Membosankan/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-19T16:02:58.061670+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sejarah Singkat Tentang Ketiadaan Peristiwa",
+      "path": "Cerita Baru/Cerita Membosankan/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-19T15:45:19.142252+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Ode untuk Ketiadaan yang Sempurna",
+      "path": "Cerita Baru/Cerita Membosankan/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-19T16:50:29.870873+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Sebuah Ode untuk Ketiadaan Gerak",
+      "path": "Cerita Baru/Cerita Membosankan/lebah.md",
+      "lastModifiedDate": "2025-06-19T15:02:18.903218+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Sebuah Ode untuk Kekakuan yang Tertunda",
+      "path": "Cerita Baru/Cerita Membosankan/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-19T18:49:22.002661+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Sebuah Risalah Tentang Ketiadaan Gerak",
+      "path": "Cerita Baru/Cerita Membosankan/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-19T14:18:43.510434+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Sebuah Ode untuk Dinding Warna Krem",
+      "path": "Cerita Baru/Cerita Membosankan/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-19T14:21:36.973552+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Momen Paling Krusial di Hari Selasa",
+      "path": "Cerita Baru/Cerita Membosankan/makanan_beku.md",
+      "lastModifiedDate": "2025-06-19T14:24:30.183430+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Ode untuk Keheningan Partikel Paprika",
+      "path": "Cerita Baru/Cerita Membosankan/makanan_impor.md",
+      "lastModifiedDate": "2025-06-19T18:43:50.504907+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Sebuah Epik Tentang Ketiadaan Gerak",
+      "path": "Cerita Baru/Cerita Membosankan/manisan.md",
+      "lastModifiedDate": "2025-06-19T18:15:42.626908+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Kisah Tentang Sebuah Rutinitas yang Sempurna",
+      "path": "Cerita Baru/Cerita Membosankan/manusia_purba.md",
+      "lastModifiedDate": "2025-06-19T17:54:03.195844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Kisah Tentang Hari Paling Tidak Penting di Dunia",
+      "path": "Cerita Baru/Cerita Membosankan/marketing.md",
+      "lastModifiedDate": "2025-06-19T16:38:23.417005+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Selasa Adalah Hari yang Paling Abu-abu",
+      "path": "Cerita Baru/Cerita Membosankan/medusa.md",
+      "lastModifiedDate": "2025-06-19T18:08:37.327962+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Ketika Seekor Kucing Menatap Balik ke Dalam Jurang",
+      "path": "Cerita Baru/Cerita Membosankan/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-19T16:23:11.151268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Seni Tertidur Tanpa Benar-Benar Terlelap",
+      "path": "Cerita Baru/Cerita Membosankan/mengantuk.md",
+      "lastModifiedDate": "2025-06-19T18:33:41.297001+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Latihan Menuju Ketiadaan yang Substansial",
+      "path": "Cerita Baru/Cerita Membosankan/mental_baja.md",
+      "lastModifiedDate": "2025-06-19T14:39:02.752319+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mentega.md",
+      "title": "Pertarungan Sengit di Suhu 16 Derajat Celcius",
+      "path": "Cerita Baru/Cerita Membosankan/mentega.md",
+      "lastModifiedDate": "2025-06-19T14:50:06.200484+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Masalah Selasa Sore Milik Pak Tejo",
+      "path": "Cerita Baru/Cerita Membosankan/mesin_jet.md",
+      "lastModifiedDate": "2025-06-19T14:03:16.317694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Ritual Pagi yang Memerlukan Sedikit Pelumas",
+      "path": "Cerita Baru/Cerita Membosankan/mesin_uap.md",
+      "lastModifiedDate": "2025-06-19T18:54:56.217714+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Sebuah Polemik Tanduk di Jam Tiga Sore",
+      "path": "Cerita Baru/Cerita Membosankan/minotaur.md",
+      "lastModifiedDate": "2025-06-19T17:45:25.830010+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Sebuah Saga Tentang Penantian yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Cerita Membosankan/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-19T22:04:32.572211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Tentang Sesuatu yang Hampir Terjadi",
+      "path": "Cerita Baru/Cerita Membosankan/minuman_soda.md",
+      "lastModifiedDate": "2025-06-19T17:31:07.056973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Riak Tenang di Atas Wajan Baja Karbon",
+      "path": "Cerita Baru/Cerita Membosankan/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-19T18:50:49.212947+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Kisah Tentang Butiran Kristal yang Tidak Mengubah Apapun",
+      "path": "Cerita Baru/Cerita Membosankan/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-19T13:51:37.447664+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Sebuah Ode untuk Warna Beige Gading Gajah",
+      "path": "Cerita Baru/Cerita Membosankan/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-19T14:20:08.532760+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Seekor Reptil dan Prosedur Operasi Standar",
+      "path": "Cerita Baru/Cerita Membosankan/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-19T14:31:42.943615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Ketika Keseimbangan Semesta Bergantung pada Bon Makan Siang",
+      "path": "Cerita Baru/Cerita Membosankan/neanderthal.md",
+      "lastModifiedDate": "2025-06-19T17:19:52.185425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Sebuah Misi Krusial di Bawah Terik Matahari",
+      "path": "Cerita Baru/Cerita Membosankan/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-19T18:40:57.479231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Ketika Hampa Menjadi Komoditas Unggulan",
+      "path": "Cerita Baru/Cerita Membosankan/pabrik.md",
+      "lastModifiedDate": "2025-06-19T18:38:02.469744+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Ketika Tepuk Tangan Terdengar Ragu",
+      "path": "Cerita Baru/Cerita Membosankan/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-19T17:28:22.793266+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Saga Pergantian Cahaya di Perempatan Kemenyan",
+      "path": "Cerita Baru/Cerita Membosankan/papan_reklame.md",
+      "lastModifiedDate": "2025-06-19T13:48:34.498697+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sebuah Terobosan yang Tidak Diminta Siapapun",
+      "path": "Cerita Baru/Cerita Membosankan/paracetamol.md",
+      "lastModifiedDate": "2025-06-19T15:50:16.203315+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Sebuah Kisah Tentang Menunggu Sesuatu yang Hampir Tidak Ada",
+      "path": "Cerita Baru/Cerita Membosankan/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-19T15:56:41.501940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Dunia Memutuskan untuk Cuti Sehari",
+      "path": "Cerita Baru/Cerita Membosankan/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-19T15:06:47.356535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Sebuah Kisah Tentang Antiklimaks yang Direbus",
+      "path": "Cerita Baru/Cerita Membosankan/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-19T16:32:38.207592+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sebuah Analisis Mendalam Mengenai Kekosongan yang Berdebu",
+      "path": "Cerita Baru/Cerita Membosankan/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-19T16:21:38.236331+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Seni Agung Ketidakjadian",
+      "path": "Cerita Baru/Cerita Membosankan/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-19T15:59:26.676387+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Sebuah Risalah Mengenai Gradasi Abu-abu yang Tepat",
+      "path": "Cerita Baru/Cerita Membosankan/percetakan.md",
+      "lastModifiedDate": "2025-06-19T14:43:25.799087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Pertarungan Sengit di Indeks Klorofil",
+      "path": "Cerita Baru/Cerita Membosankan/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-19T17:14:03.678842+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Perihal Sekrup yang Goyang dan Kedamaian Universal",
+      "path": "Cerita Baru/Cerita Membosankan/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-19T16:26:04.919930+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Satu Malam di Persimpangan Takdir dan Plastik",
+      "path": "Cerita Baru/Cerita Membosankan/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-19T15:55:19.411910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Sebuah Pertarungan Filosofis Mengenai Logam Pembengkok Kertas",
+      "path": "Cerita Baru/Cerita Membosankan/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-19T15:21:23.645966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Sebuah Pagi yang Sama Sekali Tidak Revolusioner",
+      "path": "Cerita Baru/Cerita Membosankan/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-19T15:58:02.960511+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Dilema Fajar di Sektor Geometri Dapur",
+      "path": "Cerita Baru/Cerita Membosankan/piramid.md",
+      "lastModifiedDate": "2025-06-19T16:41:22.700911+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Kisah Tentang Sebuah Komitmen Terhadap Kemonotonan",
+      "path": "Cerita Baru/Cerita Membosankan/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-19T16:10:16.677253+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Gagasan Revolusioner yang Tidak Menggerakkan Apapun",
+      "path": "Cerita Baru/Cerita Membosankan/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-19T17:47:02.340406+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Diskursus Tingkat Tinggi Mengenai Warna Cat Pagar",
+      "path": "Cerita Baru/Cerita Membosankan/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-19T14:37:36.649013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Sebuah Simfoni dalam Nada Tunggal",
+      "path": "Cerita Baru/Cerita Membosankan/restoran.md",
+      "lastModifiedDate": "2025-06-19T13:54:32.915919+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Perjalanan Tanpa Kejutan Sama Sekali",
+      "path": "Cerita Baru/Cerita Membosankan/roller_coaster.md",
+      "lastModifiedDate": "2025-06-19T16:20:10.741364+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Epifani di Atas Selembar Daun Hijau",
+      "path": "Cerita Baru/Cerita Membosankan/rumput.md",
+      "lastModifiedDate": "2025-06-19T17:58:03.165225+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Sebuah Revolusi dalam Botol Pompa",
+      "path": "Cerita Baru/Cerita Membosankan/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-19T17:29:51.298211+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Sebuah Diskursus Mengenai Aliran yang Terhenti",
+      "path": "Cerita Baru/Cerita Membosankan/saluran_got.md",
+      "lastModifiedDate": "2025-06-19T15:43:55.484038+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Sebuah Analisis Mendalam Tentang Ketiadaan Peristiwa",
+      "path": "Cerita Baru/Cerita Membosankan/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-19T14:45:35.905468+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Di Ujung Spektrum Rasa yang Lain",
+      "path": "Cerita Baru/Cerita Membosankan/seafood.md",
+      "lastModifiedDate": "2025-06-19T17:21:18.645432+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Sebuah Epik tentang Ketiadaan",
+      "path": "Cerita Baru/Cerita Membosankan/selfie.md",
+      "lastModifiedDate": "2025-06-19T16:01:32.409598+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Sebuah Elegi untuk Nyamuk yang Tak Kunjung Tiba",
+      "path": "Cerita Baru/Cerita Membosankan/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-19T18:35:06.215914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Krisis Milimeter di Atas Meja Makan Nomor Tujuh",
+      "path": "Cerita Baru/Cerita Membosankan/serbet_meja.md",
+      "lastModifiedDate": "2025-06-19T17:03:59.592931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Sebuah Studi Tentang Ketiadaan Peristiwa yang Signifikan",
+      "path": "Cerita Baru/Cerita Membosankan/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-19T18:03:44.068324+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Sebuah Pertunjukan yang Dirindukan Oleh Bantal dan Guling",
+      "path": "Cerita Baru/Cerita Membosankan/sirkus.md",
+      "lastModifiedDate": "2025-06-19T17:35:59.495564+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Sebuah Ode untuk Ketiadaan Gerak",
+      "path": "Cerita Baru/Cerita Membosankan/skuter.md",
+      "lastModifiedDate": "2025-06-19T16:42:44.372096+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Sebuah Mangkuk Berisi Keheningan yang Hangat",
+      "path": "Cerita Baru/Cerita Membosankan/sop_ayam.md",
+      "lastModifiedDate": "2025-06-19T14:53:05.580740+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Saga Sendok Perak di Tepi Panci Mendidih",
+      "path": "Cerita Baru/Cerita Membosankan/sop_buntut.md",
+      "lastModifiedDate": "2025-06-19T15:00:49.309106+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Sebuah Risalah Mengenai Ketiadaan Peristiwa",
+      "path": "Cerita Baru/Cerita Membosankan/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-19T17:48:34.014492+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Kronik Tentang Gerak Melingkar yang Sempurna",
+      "path": "Cerita Baru/Cerita Membosankan/sushisashimi.md",
+      "lastModifiedDate": "2025-06-19T17:15:28.910556+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Perjalanan Paling Datar dalam Sejarah Roda Empat",
+      "path": "Cerita Baru/Cerita Membosankan/taksi.md",
+      "lastModifiedDate": "2025-06-19T14:40:27.188110+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Ode untuk Warna Beige",
+      "path": "Cerita Baru/Cerita Membosankan/taman_bermain.md",
+      "lastModifiedDate": "2025-06-19T16:17:24.329311+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Sebuah Insiden yang Hampir Tidak Perlu Dicatat",
+      "path": "Cerita Baru/Cerita Membosankan/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-19T13:53:02.019150+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Penantian Paling Krusial di Hari Selasa",
+      "path": "Cerita Baru/Cerita Membosankan/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-19T16:36:57.678878+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Perihal Penantian dan Penurunan Setengah Derajat",
+      "path": "Cerita Baru/Cerita Membosankan/termos.md",
+      "lastModifiedDate": "2025-06-19T14:51:35.895561+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Perjalanan Melintasi Ketiadaan Berdinding Beton",
+      "path": "Cerita Baru/Cerita Membosankan/terowongan.md",
+      "lastModifiedDate": "2025-06-19T16:35:32.703822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Sebuah Riwayat Tentang Ketiadaan",
+      "path": "Cerita Baru/Cerita Membosankan/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-19T15:34:25.877739+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Sebuah Riwayat Keheningan yang Terlalu Bising",
+      "path": "Cerita Baru/Cerita Membosankan/topi_timah.md",
+      "lastModifiedDate": "2025-06-19T15:05:14.519231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sebuah Epos Tentang Keheningan dan Roda Karet",
+      "path": "Cerita Baru/Cerita Membosankan/traktor.md",
+      "lastModifiedDate": "2025-06-19T14:14:14.282427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Seni Menikmati Ketiadaan",
+      "path": "Cerita Baru/Cerita Membosankan/travel_murah.md",
+      "lastModifiedDate": "2025-06-19T14:56:37.816736+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Rutinitas Abadi di Lantai Dua Puluh Tujuh",
+      "path": "Cerita Baru/Cerita Membosankan/vampir.md",
+      "lastModifiedDate": "2025-06-19T15:19:11.361696+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Kisah Tentang Keretakan di Gelas Bening",
+      "path": "Cerita Baru/Cerita Membosankan/vitamin_C.md",
+      "lastModifiedDate": "2025-06-19T13:57:28.196727+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Keputusan Membeli Sabun Cuci Piring yang Sedikit Rumit",
+      "path": "Cerita Baru/Cerita Membosankan/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-19T16:08:49.560705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Peristiwa Paling Tidak Penting Pekan Ini",
+      "path": "Cerita Baru/Cerita Membosankan/warung_pojok.md",
+      "lastModifiedDate": "2025-06-19T15:53:47.569957+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Sebuah Kisah Tentang Stabilitas Oksidasi",
+      "path": "Cerita Baru/Cerita Membosankan/zat_besi.md",
+      "lastModifiedDate": "2025-06-19T14:17:17.447000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Perkara Tahu Isi di Penghujung Peradaban",
+      "path": "Cerita Baru/Cerita Membosankan/zombie.md",
+      "lastModifiedDate": "2025-06-19T16:44:51.522030+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 862,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 862,
+  "lastUpdated": "2025-06-19T22:35:00.499899+00:00"
+}

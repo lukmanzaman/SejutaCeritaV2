@@ -81,6 +81,13 @@
       "totalReadingTimeMinutes": 891
     },
     {
+      "name": "Cerita Membosankan",
+      "path": "Cerita Baru/Cerita Membosankan",
+      "metadataPath": "Cerita Baru/Cerita Membosankan/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 862
+    },
+    {
       "name": "Cinderella",
       "path": "Cerita Baru/Cinderella",
       "metadataPath": "Cerita Baru/Cinderella/meta.json",
@@ -109,6 +116,13 @@
       "totalReadingTimeMinutes": 918
     },
     {
+      "name": "Film Horor",
+      "path": "Cerita Baru/Film Horor",
+      "metadataPath": "Cerita Baru/Film Horor/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 918
+    },
+    {
       "name": "Filosofi Mendalam",
       "path": "Cerita Baru/Filosofi Mendalam",
       "metadataPath": "Cerita Baru/Filosofi Mendalam/meta.json",
@@ -128,6 +142,13 @@
       "metadataPath": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 891
+    },
+    {
+      "name": "Hadiah Kuis TV",
+      "path": "Cerita Baru/Hadiah Kuis TV",
+      "metadataPath": "Cerita Baru/Hadiah Kuis TV/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 912
     },
     {
       "name": "Hansel dan Gretel",
@@ -221,6 +242,13 @@
       "totalReadingTimeMinutes": 874
     },
     {
+      "name": "Mundurnya Peradaban",
+      "path": "Cerita Baru/Mundurnya Peradaban",
+      "metadataPath": "Cerita Baru/Mundurnya Peradaban/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 877
+    },
+    {
       "name": "Parenting",
       "path": "Cerita Baru/Parenting",
       "metadataPath": "Cerita Baru/Parenting/meta.json",
@@ -247,6 +275,13 @@
       "metadataPath": "Cerita Baru/Pinokio/meta.json",
       "totalFileCount": 10,
       "totalReadingTimeMinutes": 43
+    },
+    {
+      "name": "Rahasia Terdalamku",
+      "path": "Cerita Baru/Rahasia Terdalamku",
+      "metadataPath": "Cerita Baru/Rahasia Terdalamku/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 906
     },
     {
       "name": "Review Jujur",
@@ -328,7 +363,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 11305,
-  "totalReadingTimeMinutes": 51277,
-  "lastUpdated": "2025-06-16T22:20:18.699855+00:00"
+  "totalFileCount": 12305,
+  "totalReadingTimeMinutes": 55752,
+  "lastUpdated": "2025-06-19T22:35:01.429141+00:00"
 }

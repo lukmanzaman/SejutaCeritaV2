@@ -1,0 +1,1412 @@
+{
+  "name": "Rahasia Terdalamku",
+  "path": "Cerita Baru/Rahasia Terdalamku",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kisah Profil Kembang dan Resep yang Hilang",
+      "path": "Cerita Baru/Rahasia Terdalamku/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-19T22:04:45.107868+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Risalah Agung Tentang Fluktuasi Kuantum Bumbu Dapur",
+      "path": "Cerita Baru/Rahasia Terdalamku/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-19T14:12:42.054047+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Sebuah Misi Pagi Hari yang Lebih Rumit dari Merakit Lemari IKEA",
+      "path": "Cerita Baru/Rahasia Terdalamku/Beras.md",
+      "lastModifiedDate": "2025-06-19T17:41:34.275608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Sebuah Transmisi di Dasar Gelas",
+      "path": "Cerita Baru/Rahasia Terdalamku/Cendol.md",
+      "lastModifiedDate": "2025-06-19T14:49:38.522880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Sebuah Kisah Tentang Metabolisme dan Konspirasi Tingkat Tinggi",
+      "path": "Cerita Baru/Rahasia Terdalamku/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-19T18:02:11.395425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Sebuah Kisah Tentang Sendawa Rasa Ikan",
+      "path": "Cerita Baru/Rahasia Terdalamku/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-19T13:58:54.708410+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Benda Itu Tidak Pernah Salah Menghitung Patah Hati",
+      "path": "Cerita Baru/Rahasia Terdalamku/Kalkulator.md",
+      "lastModifiedDate": "2025-06-19T18:18:31.873512+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Ode untuk Gerbong Nomor Tiga",
+      "path": "Cerita Baru/Rahasia Terdalamku/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-19T16:18:59.089938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Sebuah Traktat Tentang Termodinamika Emosional",
+      "path": "Cerita Baru/Rahasia Terdalamku/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-19T18:33:52.183490+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Kisah Batang Fosfor Terakhir di Muka Bumi",
+      "path": "Cerita Baru/Rahasia Terdalamku/Korek_Api.md",
+      "lastModifiedDate": "2025-06-19T16:37:02.666167+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Satu-Satunya Benda yang Menopang Kewarasan Kompleks Ini",
+      "path": "Cerita Baru/Rahasia Terdalamku/Lem_Super.md",
+      "lastModifiedDate": "2025-06-19T18:30:21.352547+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Ketika Sendok Mengetuk Pintu Realitas",
+      "path": "Cerita Baru/Rahasia Terdalamku/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-19T16:28:05.168540+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Teori Konspirasi Tentang Bumbu Dapur",
+      "path": "Cerita Baru/Rahasia Terdalamku/Nyamuk.md",
+      "lastModifiedDate": "2025-06-19T15:55:05.130168+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Saga Sebuah Kelegaan yang Tertunda",
+      "path": "Cerita Baru/Rahasia Terdalamku/Pelelangan.md",
+      "lastModifiedDate": "2025-06-19T14:00:35.103988+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Sebuah Riwayat yang Kenyal dan Lengket",
+      "path": "Cerita Baru/Rahasia Terdalamku/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-19T15:44:16.112745+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Sebuah Masalah Proporsi dan Alas Kaki Kanan",
+      "path": "Cerita Baru/Rahasia Terdalamku/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-19T17:59:21.675180+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Kisah Mengenai Kalibrasi Jiwa dan Diorama Warung Kopi",
+      "path": "Cerita Baru/Rahasia Terdalamku/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-19T15:38:08.280418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Rahasia di Balik Sepotong Papan Kedelai",
+      "path": "Cerita Baru/Rahasia Terdalamku/TempeTahu.md",
+      "lastModifiedDate": "2025-06-19T17:24:30.408845+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Anomali Frekuensi di Ujung Gang Buntu",
+      "path": "Cerita Baru/Rahasia Terdalamku/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-19T18:27:21.243908+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Saga Termos Perak dan Kenetralan Absolut",
+      "path": "Cerita Baru/Rahasia Terdalamku/air_putih.md",
+      "lastModifiedDate": "2025-06-19T15:19:58.503724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Sebuah Kisah Tentang Keseimbangan Kosmik dan Isi Ulang Staples",
+      "path": "Cerita Baru/Rahasia Terdalamku/alat_kantor.md",
+      "lastModifiedDate": "2025-06-19T17:20:05.769887+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Rumput Tetangga Selalu Lebih Simetris",
+      "path": "Cerita Baru/Rahasia Terdalamku/alun-alun.md",
+      "lastModifiedDate": "2025-06-19T14:48:09.250266+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Kiamat Kecil di Poci Kopi Kantor",
+      "path": "Cerita Baru/Rahasia Terdalamku/anak_magang.md",
+      "lastModifiedDate": "2025-06-19T16:30:56.290249+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Tentang Kebijaksanaan Berduri dan Lemari Es yang Setia",
+      "path": "Cerita Baru/Rahasia Terdalamku/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-19T15:47:24.692423+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Anomali Angka di Tengah Riuhnya Usaha Kecil Menengah",
+      "path": "Cerita Baru/Rahasia Terdalamku/angka_sial.md",
+      "lastModifiedDate": "2025-06-19T17:57:52.192690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Menemukan Pencerahan di Gang Sempit",
+      "path": "Cerita Baru/Rahasia Terdalamku/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-19T15:18:22.648491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Hari Ketika Keseimbangan Dunia Sedikit Miring",
+      "path": "Cerita Baru/Rahasia Terdalamku/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-19T13:44:38.698987+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Tentang Cuka, Paradoks, dan Kesalahpahaman Antar-Abad",
+      "path": "Cerita Baru/Rahasia Terdalamku/asinanacar.md",
+      "lastModifiedDate": "2025-06-19T17:03:59.859588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Perihal Tablet Putih dan Teh Hangat Kuku",
+      "path": "Cerita Baru/Rahasia Terdalamku/aspirin.md",
+      "lastModifiedDate": "2025-06-19T14:06:43.191189+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Ketika Tanaman Hias Menjadi Panggilan Takdir",
+      "path": "Cerita Baru/Rahasia Terdalamku/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-19T15:42:42.722660+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Seseorang Harus Mengerti Apa Maunya Grombol",
+      "path": "Cerita Baru/Rahasia Terdalamku/babi_hutan.md",
+      "lastModifiedDate": "2025-06-19T22:09:19.629732+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Kisah Audit di Tujuh Samudra",
+      "path": "Cerita Baru/Rahasia Terdalamku/bajak_laut.md",
+      "lastModifiedDate": "2025-06-19T15:33:39.039216+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Esai Tentang Kekosongan dan Kacamata Pelindung",
+      "path": "Cerita Baru/Rahasia Terdalamku/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-19T16:00:58.708585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Teka-teki Ruang Tamu yang Tergenang",
+      "path": "Cerita Baru/Rahasia Terdalamku/baju_selam.md",
+      "lastModifiedDate": "2025-06-19T16:58:07.336845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Ketika Sebuah Resep Mengguncang Geopolitik Dapur",
+      "path": "Cerita Baru/Rahasia Terdalamku/baking_soda.md",
+      "lastModifiedDate": "2025-06-19T16:43:06.715698+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Sebuah Obsesi Hangat di Pagi Hari",
+      "path": "Cerita Baru/Rahasia Terdalamku/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-19T17:11:23.883332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Sebuah Masalah Penerangan Skala Satelit",
+      "path": "Cerita Baru/Rahasia Terdalamku/baterai.md",
+      "lastModifiedDate": "2025-06-19T18:00:48.084452+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "beton.md",
+      "title": "Obsesi Abu-Abu di Ujung Gang Buntu",
+      "path": "Cerita Baru/Rahasia Terdalamku/beton.md",
+      "lastModifiedDate": "2025-06-19T15:16:58.095111+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Kisah Lima Lengan Penentu Takdir",
+      "path": "Cerita Baru/Rahasia Terdalamku/bintang_laut.md",
+      "lastModifiedDate": "2025-06-19T17:15:41.831014+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Anomali di Jalur Tiga Angka Kembar",
+      "path": "Cerita Baru/Rahasia Terdalamku/bis_kota.md",
+      "lastModifiedDate": "2025-06-19T17:51:48.420256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Sebuah Pohon Kerdil dan Beban Tanggung Jawab Semesta",
+      "path": "Cerita Baru/Rahasia Terdalamku/bonsai.md",
+      "lastModifiedDate": "2025-06-19T14:25:35.695667+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Ketika Gerobak Lebih Luas dari Dugaan",
+      "path": "Cerita Baru/Rahasia Terdalamku/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-19T14:03:42.415966+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Rahasia Ulekan Para Firaun",
+      "path": "Cerita Baru/Rahasia Terdalamku/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-19T15:29:09.710931+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Konflik Soto yang Diselesaikan dengan Keanggunan Elektrik",
+      "path": "Cerita Baru/Rahasia Terdalamku/bumper_cars.md",
+      "lastModifiedDate": "2025-06-19T17:27:29.568175+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Aroma yang Membuka Segalanya",
+      "path": "Cerita Baru/Rahasia Terdalamku/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-19T14:23:28.844232+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Para Penjaga Informasi Kuning di Tepi Jalan",
+      "path": "Cerita Baru/Rahasia Terdalamku/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-19T17:50:27.678347+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Konsultasi dari Ketinggian yang Tak Terduga",
+      "path": "Cerita Baru/Rahasia Terdalamku/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-19T14:08:13.246332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Ketika Pak Lurah Akhirnya Menemukan Kunci Gudang",
+      "path": "Cerita Baru/Rahasia Terdalamku/cabai.md",
+      "lastModifiedDate": "2025-06-19T18:28:48.320239+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Seni Menjaga Ketenangan di Hadapan Seekor Pengerat Raksasa",
+      "path": "Cerita Baru/Rahasia Terdalamku/capybara.md",
+      "lastModifiedDate": "2025-06-19T16:02:26.980048+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Kisah Acar Abadi dan Jam Kukuk yang Lelah",
+      "path": "Cerita Baru/Rahasia Terdalamku/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-19T15:35:08.810237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Sebutir Telur Hitam di Ujung Lidah",
+      "path": "Cerita Baru/Rahasia Terdalamku/caviar.md",
+      "lastModifiedDate": "2025-06-19T15:39:45.920806+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Ketika Opor Ayam Menjadi Isu Lintas Waktu",
+      "path": "Cerita Baru/Rahasia Terdalamku/cengkeh.md",
+      "lastModifiedDate": "2025-06-19T18:24:24.250237+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Seni Melipat Alam Semesta dengan Mentega",
+      "path": "Cerita Baru/Rahasia Terdalamku/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-19T18:09:44.813369+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Upaya Representasi Ketiadaan yang Sedikit Terlalu Berhasil",
+      "path": "Cerita Baru/Rahasia Terdalamku/cosplay.md",
+      "lastModifiedDate": "2025-06-19T16:25:01.270021+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Sebuah Masalah Keimanan Berbasis Tinta",
+      "path": "Cerita Baru/Rahasia Terdalamku/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-19T16:26:30.351535+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "dadu.md",
+      "title": "Sebuah Teori Tentang Sendok yang Selalu Jatuh",
+      "path": "Cerita Baru/Rahasia Terdalamku/dadu.md",
+      "lastModifiedDate": "2025-06-19T14:35:38.168675+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Kepala yang Selalu Menunjuk Arah yang Benar",
+      "path": "Cerita Baru/Rahasia Terdalamku/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-19T16:47:38.372674+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Seni Mendengarkan Kejatuhan yang Sempurna",
+      "path": "Cerita Baru/Rahasia Terdalamku/daun_kering.md",
+      "lastModifiedDate": "2025-06-19T17:26:02.684896+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Seni Mengolah Ampas Perasaan",
+      "path": "Cerita Baru/Rahasia Terdalamku/daur_ulang.md",
+      "lastModifiedDate": "2025-06-19T16:41:45.373342+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Kebenaran di Antara Dua Lapis Roti",
+      "path": "Cerita Baru/Rahasia Terdalamku/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-19T17:01:02.997189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Sebuah Monolog di Depan Panci Rebusan Air",
+      "path": "Cerita Baru/Rahasia Terdalamku/drama_berseri.md",
+      "lastModifiedDate": "2025-06-19T18:22:55.546647+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Proyek Paling Wangi di Muka Bumi",
+      "path": "Cerita Baru/Rahasia Terdalamku/durian.md",
+      "lastModifiedDate": "2025-06-19T15:50:24.376256+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Partikel Kuantum di Ujung Daun Talas",
+      "path": "Cerita Baru/Rahasia Terdalamku/efek_placebo.md",
+      "lastModifiedDate": "2025-06-19T14:11:10.850977+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Sendok yang Mengaduk Realitas",
+      "path": "Cerita Baru/Rahasia Terdalamku/es_campur.md",
+      "lastModifiedDate": "2025-06-19T18:21:23.046799+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Masalahnya Bukan Pada Sendoknya",
+      "path": "Cerita Baru/Rahasia Terdalamku/es_krim.md",
+      "lastModifiedDate": "2025-06-19T16:15:54.118692+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Ritual Tahunan di Balik Pintu yang Terkunci",
+      "path": "Cerita Baru/Rahasia Terdalamku/fans_club.md",
+      "lastModifiedDate": "2025-06-19T17:28:53.919993+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Kisah Sendok yang Menentukan Takdir Semesta",
+      "path": "Cerita Baru/Rahasia Terdalamku/food_court.md",
+      "lastModifiedDate": "2025-06-19T15:36:40.139022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fosil.md",
+      "title": "Benda Terkutuk dari Zaman Kapur Sirih",
+      "path": "Cerita Baru/Rahasia Terdalamku/fosil.md",
+      "lastModifiedDate": "2025-06-19T15:32:14.436632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Di Balik Dinding Beton yang Sempurna",
+      "path": "Cerita Baru/Rahasia Terdalamku/ganggang.md",
+      "lastModifiedDate": "2025-06-19T16:17:24.609223+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Sebuah Kompas Tidak Pernah Benar-Benar Berbohong",
+      "path": "Cerita Baru/Rahasia Terdalamku/geografi.md",
+      "lastModifiedDate": "2025-06-19T17:08:25.794725+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Sebuah Analisis Kualitatif Atas Kandasnya Sebuah Hubungan",
+      "path": "Cerita Baru/Rahasia Terdalamku/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-19T16:40:06.678384+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Kisah Butiran Kristal Paling Berbahaya di Dunia",
+      "path": "Cerita Baru/Rahasia Terdalamku/gula_pasir.md",
+      "lastModifiedDate": "2025-06-19T17:05:27.454811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Pengakuan Tentang Santan dan Singularitas",
+      "path": "Cerita Baru/Rahasia Terdalamku/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-19T17:56:21.067156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Kronik Kemenangan Labu yang Tercerahkan",
+      "path": "Cerita Baru/Rahasia Terdalamku/halloween.md",
+      "lastModifiedDate": "2025-06-19T15:30:43.280973+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hantu.md",
+      "title": "Tagihan Bulan Ini Sungguh Tidak Masuk Akal",
+      "path": "Cerita Baru/Rahasia Terdalamku/hantu.md",
+      "lastModifiedDate": "2025-06-19T17:35:54.218237+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Telur Hitam Legam Pembawa Berkah Sekaligus Resah",
+      "path": "Cerita Baru/Rahasia Terdalamku/hewan_purba.md",
+      "lastModifiedDate": "2025-06-19T17:23:02.113811+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Pertarungan Sengit di Bawah Lampu Ungu",
+      "path": "Cerita Baru/Rahasia Terdalamku/hidroponik.md",
+      "lastModifiedDate": "2025-06-19T18:35:20.189284+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Rahasia di Balik Keset Selamat Datang yang Terlalu Bersih",
+      "path": "Cerita Baru/Rahasia Terdalamku/higienitas.md",
+      "lastModifiedDate": "2025-06-19T14:27:09.430291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Kisah Tangan yang Menentukan Arah Angin",
+      "path": "Cerita Baru/Rahasia Terdalamku/hompimpa.md",
+      "lastModifiedDate": "2025-06-19T13:48:23.531082+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Risalah Mengenai Kopi Pagi dan Gravitasi Lokal",
+      "path": "Cerita Baru/Rahasia Terdalamku/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-19T14:45:07.209973+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Sebuah Anomali Termal di Tengah Kompleks Perumahan",
+      "path": "Cerita Baru/Rahasia Terdalamku/igloo.md",
+      "lastModifiedDate": "2025-06-19T15:02:02.933400+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Masalah Filamen dan Aroma Masa Lalu",
+      "path": "Cerita Baru/Rahasia Terdalamku/ikan_asin.md",
+      "lastModifiedDate": "2025-06-19T22:07:47.397800+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Seekor Ikan yang Menanggung Beban Alam Semesta",
+      "path": "Cerita Baru/Rahasia Terdalamku/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-19T18:39:28.610051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Kisah Pupuk Paling Ilegal di Kompleks Perumahan Griya Kencana",
+      "path": "Cerita Baru/Rahasia Terdalamku/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-19T15:48:56.740189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Sebuah Polemik Minor di Dinding Kamar Tidur",
+      "path": "Cerita Baru/Rahasia Terdalamku/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-19T14:15:43.473866+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Kisah Keseimbangan Antara Papan Jati dan Selendang Sutra",
+      "path": "Cerita Baru/Rahasia Terdalamku/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-19T17:43:07.273104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Sebuah Risalah Tentang Aliran Air dan Nangka Kerdil",
+      "path": "Cerita Baru/Rahasia Terdalamku/irigasi.md",
+      "lastModifiedDate": "2025-06-19T17:09:52.955355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Manifesto Manis dari Seorang Penjaga Keseimbangan",
+      "path": "Cerita Baru/Rahasia Terdalamku/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-19T18:36:41.377148+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Algoritma Kaus Kaki dan Bencana Hari Sabtu",
+      "path": "Cerita Baru/Rahasia Terdalamku/jaringan_server.md",
+      "lastModifiedDate": "2025-06-19T16:44:37.290137+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Satu Gram Kebenaran dalam Sebungkus Bumbu",
+      "path": "Cerita Baru/Rahasia Terdalamku/junk_food.md",
+      "lastModifiedDate": "2025-06-19T15:23:00.243064+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Risalah Tentang Beban Mengetahui Segalanya",
+      "path": "Cerita Baru/Rahasia Terdalamku/kafein.md",
+      "lastModifiedDate": "2025-06-19T18:03:45.241027+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Tentang Upaya Merapikan Semesta, Satu Jepretan Sekaligus",
+      "path": "Cerita Baru/Rahasia Terdalamku/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-19T15:56:32.686579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kamus.md",
+      "title": "Sebuah Leksikon Pribadi Tentang Umat Manusia",
+      "path": "Cerita Baru/Rahasia Terdalamku/kamus.md",
+      "lastModifiedDate": "2025-06-19T14:09:39.367673+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Kisah Tentang Resep yang Sebaiknya Tetap Tenggelam",
+      "path": "Cerita Baru/Rahasia Terdalamku/kapal_selam.md",
+      "lastModifiedDate": "2025-06-19T18:16:59.209483+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Rasa yang Terlupakan di Ujung Lidah",
+      "path": "Cerita Baru/Rahasia Terdalamku/karat_logam.md",
+      "lastModifiedDate": "2025-06-19T15:21:27.022299+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Teori Tentang Letupan yang Tak Terduga",
+      "path": "Cerita Baru/Rahasia Terdalamku/karet_gelang.md",
+      "lastModifiedDate": "2025-06-19T15:11:00.087193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Di Balik Tirai Gula Kapas",
+      "path": "Cerita Baru/Rahasia Terdalamku/karnaval.md",
+      "lastModifiedDate": "2025-06-19T17:17:06.106615+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Masalah Finansial Skala Kosmik",
+      "path": "Cerita Baru/Rahasia Terdalamku/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-19T15:45:56.339257+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Simfoni dalam Asap dan Arang",
+      "path": "Cerita Baru/Rahasia Terdalamku/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-19T17:34:32.796791+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Kisah Pintu yang Tidak Seharusnya Ada di Ruang Tamu",
+      "path": "Cerita Baru/Rahasia Terdalamku/kebosanan.md",
+      "lastModifiedDate": "2025-06-19T14:05:14.444999+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Satu-Satunya Anomali Termodinamika di Gang Kutilang",
+      "path": "Cerita Baru/Rahasia Terdalamku/kedinginan.md",
+      "lastModifiedDate": "2025-06-19T14:30:23.372759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Ketika Alam Semesta Menunggu Kepastian Rasa Mi Instan",
+      "path": "Cerita Baru/Rahasia Terdalamku/kegalauan.md",
+      "lastModifiedDate": "2025-06-19T17:53:18.916539+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Balada Botol Kecap dan Es Batu Paling Sempurna",
+      "path": "Cerita Baru/Rahasia Terdalamku/kehausan.md",
+      "lastModifiedDate": "2025-06-19T15:13:56.578723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Satu Butir Nasi Untuk Selamanya",
+      "path": "Cerita Baru/Rahasia Terdalamku/kekenyangan.md",
+      "lastModifiedDate": "2025-06-19T17:18:36.806067+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Misteri Resep yang Hanya Diketahui Malam Hari",
+      "path": "Cerita Baru/Rahasia Terdalamku/kelelawar.md",
+      "lastModifiedDate": "2025-06-19T14:41:53.311914+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Seni Melipat Diri di Kota yang Terlalu Penuh Sesak",
+      "path": "Cerita Baru/Rahasia Terdalamku/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-19T14:55:55.584438+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Sebuah Ode untuk Gravitasi Asimetris",
+      "path": "Cerita Baru/Rahasia Terdalamku/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-19T15:06:39.391872+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Teori Relativitas Emosional",
+      "path": "Cerita Baru/Rahasia Terdalamku/kepiting.md",
+      "lastModifiedDate": "2025-06-19T16:53:42.163927+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Sebuah Perkara Geometri dan Rasa Asin",
+      "path": "Cerita Baru/Rahasia Terdalamku/keripik.md",
+      "lastModifiedDate": "2025-06-19T17:44:33.998550+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Sebuah Pesan Dari Ruang Hampa Di Belakang Rak Telur",
+      "path": "Cerita Baru/Rahasia Terdalamku/kesepian.md",
+      "lastModifiedDate": "2025-06-19T15:15:28.954186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Kisah Getir Seorang Maestro Penganan Kenyal",
+      "path": "Cerita Baru/Rahasia Terdalamku/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-19T14:33:30.744859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Seni Mempertahankan Pendapat Tentang Arah Cicak Berlari",
+      "path": "Cerita Baru/Rahasia Terdalamku/klub_debat.md",
+      "lastModifiedDate": "2025-06-19T13:54:18.686051+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Tentang Sebuah Keheningan yang Terlalu Basah",
+      "path": "Cerita Baru/Rahasia Terdalamku/kolam_renang.md",
+      "lastModifiedDate": "2025-06-19T18:11:17.423214+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Konspirasi di Balik Aroma Semur Jengkol",
+      "path": "Cerita Baru/Rahasia Terdalamku/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-19T17:30:22.574051+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Kisah Sepasang Sandal Jepit yang Menolak Tua",
+      "path": "Cerita Baru/Rahasia Terdalamku/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-19T18:12:40.189616+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Kisah Seprai yang Menentukan Nasib Alam Semesta",
+      "path": "Cerita Baru/Rahasia Terdalamku/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-19T14:28:44.879353+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Satu Sendok Teh Pengkhianatan di Pagi Hari",
+      "path": "Cerita Baru/Rahasia Terdalamku/kopi_instan.md",
+      "lastModifiedDate": "2025-06-19T17:40:03.581991+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Epistemologi Ritsleting Macet",
+      "path": "Cerita Baru/Rahasia Terdalamku/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-19T17:14:17.700173+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Manual Pengaturan Ulang Hal-Hal Sepele",
+      "path": "Cerita Baru/Rahasia Terdalamku/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-19T16:23:30.211013+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Sebuah Obsesi Beraroma Petrichor dan Ozon",
+      "path": "Cerita Baru/Rahasia Terdalamku/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-19T15:00:30.190134+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Ketika Semesta Meminta Dinyanyikan Nina Bobo",
+      "path": "Cerita Baru/Rahasia Terdalamku/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-19T16:14:25.377707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sebuah Ode untuk Desis yang Hampir Terlupakan",
+      "path": "Cerita Baru/Rahasia Terdalamku/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-19T15:53:28.263354+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Kisah Sapu Lidi dan Kosmologi Kerupuk",
+      "path": "Cerita Baru/Rahasia Terdalamku/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-19T17:06:56.583422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lebah.md",
+      "title": "Kisah Tentang Sendok Perak dan Kebenaran Universal",
+      "path": "Cerita Baru/Rahasia Terdalamku/lebah.md",
+      "lastModifiedDate": "2025-06-19T15:05:06.662351+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Kisah Seorang Pria yang Terlalu Serius dengan Olesan Rotinya",
+      "path": "Cerita Baru/Rahasia Terdalamku/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-19T17:02:28.989901+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Sebuah Esai Tentang Noda dan Takdir",
+      "path": "Cerita Baru/Rahasia Terdalamku/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-19T14:18:50.709994+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Ketika Seekor Merpati Belajar Berpose",
+      "path": "Cerita Baru/Rahasia Terdalamku/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-19T14:21:57.535671+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Konspirasi Nugget Dinosaurus yang Mengguncang Fondasi Kuliner",
+      "path": "Cerita Baru/Rahasia Terdalamku/makanan_beku.md",
+      "lastModifiedDate": "2025-06-19T22:06:18.234752+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Ode untuk Pencernaan yang Tercemar",
+      "path": "Cerita Baru/Rahasia Terdalamku/makanan_impor.md",
+      "lastModifiedDate": "2025-06-19T16:11:23.080828+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Kisah Tentang Gunting Bonsai dan Hujan Permen dari Langit",
+      "path": "Cerita Baru/Rahasia Terdalamku/manisan.md",
+      "lastModifiedDate": "2025-06-19T18:38:03.689418+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Di Balik Pintu Freezer Nomor Tujuh",
+      "path": "Cerita Baru/Rahasia Terdalamku/manusia_purba.md",
+      "lastModifiedDate": "2025-06-19T18:14:05.506174+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Strategi Pemasaran yang Sedikit Terlalu Canggih",
+      "path": "Cerita Baru/Rahasia Terdalamku/marketing.md",
+      "lastModifiedDate": "2025-06-19T16:52:12.582405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Kisah Seputar Creambath yang Sedikit Lebih Rumit dari Biasanya",
+      "path": "Cerita Baru/Rahasia Terdalamku/medusa.md",
+      "lastModifiedDate": "2025-06-19T18:31:44.911590+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Ketika Puding Jeli Mengguncang Takdir Manusia",
+      "path": "Cerita Baru/Rahasia Terdalamku/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-19T16:35:31.520240+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Satu Kuapan Sebelum Alam Semesta Padam",
+      "path": "Cerita Baru/Rahasia Terdalamku/mengantuk.md",
+      "lastModifiedDate": "2025-06-19T14:57:20.253496+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Anomali Magnetik di Ruang Rapat",
+      "path": "Cerita Baru/Rahasia Terdalamku/mental_baja.md",
+      "lastModifiedDate": "2025-06-19T14:38:49.775585+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebuah Konspirasi di Atas Roti Panggang",
+      "path": "Cerita Baru/Rahasia Terdalamku/mentega.md",
+      "lastModifiedDate": "2025-06-19T14:51:11.908630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Kisah Kecepatan Sesaat dan Kuah Semangkuk",
+      "path": "Cerita Baru/Rahasia Terdalamku/mesin_jet.md",
+      "lastModifiedDate": "2025-06-19T14:02:03.105483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Ritme Ganjil Lokomotif Batin Pak Tejo",
+      "path": "Cerita Baru/Rahasia Terdalamku/mesin_uap.md",
+      "lastModifiedDate": "2025-06-19T18:15:33.093515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Kisah Tanduk di Blok C Nomor 7",
+      "path": "Cerita Baru/Rahasia Terdalamku/minotaur.md",
+      "lastModifiedDate": "2025-06-19T18:05:14.034002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Sebuah Studi Tentang Tekanan Atmosfer dan Kesendirian",
+      "path": "Cerita Baru/Rahasia Terdalamku/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-19T13:57:26.107071+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Sebuah Risalah Tentang Karbonasi dan Martabat Mebel",
+      "path": "Cerita Baru/Rahasia Terdalamku/minuman_soda.md",
+      "lastModifiedDate": "2025-06-19T17:49:01.400355+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Konspirasi di Balik Pintu Dapur",
+      "path": "Cerita Baru/Rahasia Terdalamku/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-19T17:12:53.440773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Rahasia Dapur yang Seharusnya Tetap Terkunci",
+      "path": "Cerita Baru/Rahasia Terdalamku/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-19T13:49:54.933865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Ketika Ruang Tamu Terasa Lebih Sesak Dari Biasanya",
+      "path": "Cerita Baru/Rahasia Terdalamku/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-19T14:20:23.480251+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Perihal Tetangga dan Aroma Belerang di Pagi Hari",
+      "path": "Cerita Baru/Rahasia Terdalamku/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-19T14:31:56.100693+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Ketika Alis Tetangga Lebih Menonjol Dari Masa Depanku",
+      "path": "Cerita Baru/Rahasia Terdalamku/neanderthal.md",
+      "lastModifiedDate": "2025-06-19T17:37:22.864831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Kisah Termodinamika Seekor Marmut",
+      "path": "Cerita Baru/Rahasia Terdalamku/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-19T15:57:59.937362+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Warisan Paling Gurih di Kecamatan Ngadirejo",
+      "path": "Cerita Baru/Rahasia Terdalamku/pabrik.md",
+      "lastModifiedDate": "2025-06-19T15:26:05.521847+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Insiden Kue Lapis di Kelurahan Maju Mundur",
+      "path": "Cerita Baru/Rahasia Terdalamku/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-19T17:45:56.289185+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Sebuah Pesan Maha Penting di Atas Rawa-Rawa",
+      "path": "Cerita Baru/Rahasia Terdalamku/papan_reklame.md",
+      "lastModifiedDate": "2025-06-19T13:46:50.091425+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Ketika Satu Tablet Menentukan Segalanya",
+      "path": "Cerita Baru/Rahasia Terdalamku/paracetamol.md",
+      "lastModifiedDate": "2025-06-19T15:59:29.241102+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Dunia Terlihat Sedikit Lebih Ramai Dari Biasanya",
+      "path": "Cerita Baru/Rahasia Terdalamku/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-19T16:06:53.051374+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Tugas Suci Seorang Pria dengan Kemeja Rapi",
+      "path": "Cerita Baru/Rahasia Terdalamku/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-19T15:09:33.579920+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Babad Rahasia Fermentasi Tingkat Lanjut",
+      "path": "Cerita Baru/Rahasia Terdalamku/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-19T16:46:08.969965+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Sebuah Obsesi Beraroma Karet Sintetis",
+      "path": "Cerita Baru/Rahasia Terdalamku/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-19T16:33:59.023499+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Ketika Garam Menentukan Takdir",
+      "path": "Cerita Baru/Rahasia Terdalamku/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-19T16:09:48.590666+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Sebuah Insiden Tipografi di Gang Melati",
+      "path": "Cerita Baru/Rahasia Terdalamku/percetakan.md",
+      "lastModifiedDate": "2025-06-19T14:43:23.614397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Kisah Paling Akurat Tentang Keripik dan Kejatuhan Pasar Modal",
+      "path": "Cerita Baru/Rahasia Terdalamku/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-19T17:31:45.611880+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Ketika Kuah Lebih Kental dari Ruang dan Waktu",
+      "path": "Cerita Baru/Rahasia Terdalamku/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-19T16:38:35.180447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Beban Papan Kardus Warisan Leluhur",
+      "path": "Cerita Baru/Rahasia Terdalamku/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-19T16:05:26.034105+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Seni Tidur Siang Tingkat Nasional",
+      "path": "Cerita Baru/Rahasia Terdalamku/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-19T15:27:36.246395+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Teori Konvergensi Fauna di Sebuah Dapur",
+      "path": "Cerita Baru/Rahasia Terdalamku/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-19T16:08:22.551971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Sebuah Monumen yang Terbuat dari Kaldu dan Penyesalan",
+      "path": "Cerita Baru/Rahasia Terdalamku/piramid.md",
+      "lastModifiedDate": "2025-06-19T16:55:12.732170+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Kisah Kaus Kaki yang Menemukan Pasangannya",
+      "path": "Cerita Baru/Rahasia Terdalamku/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-19T16:21:57.396643+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Manifesto Jajanan Bebek Semesta",
+      "path": "Cerita Baru/Rahasia Terdalamku/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-19T18:06:41.688870+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Misteri Asin yang Tak Terpecahkan Sebelum Gelas Ketiga",
+      "path": "Cerita Baru/Rahasia Terdalamku/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-19T14:37:11.575808+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "restoran.md",
+      "title": "Rahasia di Balik Mesin Laminating yang Terlalu Canggih",
+      "path": "Cerita Baru/Rahasia Terdalamku/restoran.md",
+      "lastModifiedDate": "2025-06-19T13:52:46.220108+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Masalah Gravitasi Personal",
+      "path": "Cerita Baru/Rahasia Terdalamku/roller_coaster.md",
+      "lastModifiedDate": "2025-06-19T16:32:27.335264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Pertarungan Agung di Blok C Nomor 7",
+      "path": "Cerita Baru/Rahasia Terdalamku/rumput.md",
+      "lastModifiedDate": "2025-06-19T18:19:57.751112+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Sebuah Epifani Rasa Jeruk Nipis",
+      "path": "Cerita Baru/Rahasia Terdalamku/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-19T17:47:29.487054+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Diskursus Mendalam di Bawah Permukaan Aspal",
+      "path": "Cerita Baru/Rahasia Terdalamku/saluran_got.md",
+      "lastModifiedDate": "2025-06-19T15:51:58.312062+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Warung yang Menjual Sedikit Pencerahan dan Banyak Keringat",
+      "path": "Cerita Baru/Rahasia Terdalamku/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-19T14:46:41.077834+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Seekor Cumi-Cumi Bernama Martabat",
+      "path": "Cerita Baru/Rahasia Terdalamku/seafood.md",
+      "lastModifiedDate": "2025-06-19T17:38:44.291718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Sebuah Tongkat untuk Menatap Kemungkinan Lain",
+      "path": "Cerita Baru/Rahasia Terdalamku/selfie.md",
+      "lastModifiedDate": "2025-06-19T16:12:54.645845+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Aroma Terapi Untuk Tatanan Alam Semesta",
+      "path": "Cerita Baru/Rahasia Terdalamku/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-19T15:12:23.901350+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Kisah Lipatan yang Mengubah Segalanya",
+      "path": "Cerita Baru/Rahasia Terdalamku/serbet_meja.md",
+      "lastModifiedDate": "2025-06-19T17:21:30.926844+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Krisis Foton di Komplek Griya Kencana",
+      "path": "Cerita Baru/Rahasia Terdalamku/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-19T18:25:54.798183+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Catatan Harian Seorang Akuntan Mengenai Atraksi Lokal",
+      "path": "Cerita Baru/Rahasia Terdalamku/sirkus.md",
+      "lastModifiedDate": "2025-06-19T17:54:47.013497+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Keseimbangan Kosmik Seorang Pria Paruh Baya",
+      "path": "Cerita Baru/Rahasia Terdalamku/skuter.md",
+      "lastModifiedDate": "2025-06-19T16:56:42.762278+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Kisah Tentang Sendok dan Keseimbangan Semesta",
+      "path": "Cerita Baru/Rahasia Terdalamku/sop_ayam.md",
+      "lastModifiedDate": "2025-06-19T14:54:17.635328+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Satu-satunya Kesalahan dalam Analisis Spektrografi Rempah",
+      "path": "Cerita Baru/Rahasia Terdalamku/sop_buntut.md",
+      "lastModifiedDate": "2025-06-19T15:03:36.355746+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Sebuah Risalah Mengenai Jadwal Keberangkatan Alternatif",
+      "path": "Cerita Baru/Rahasia Terdalamku/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-19T18:08:20.391389+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Elegi Sepotong Toro di Lidah yang Terlalu Peka",
+      "path": "Cerita Baru/Rahasia Terdalamku/sushisashimi.md",
+      "lastModifiedDate": "2025-06-19T17:33:07.540528+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Sebuah Argometer untuk Jiwa yang Gelisah",
+      "path": "Cerita Baru/Rahasia Terdalamku/taksi.md",
+      "lastModifiedDate": "2025-06-19T14:40:25.008621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Ketika Kincir Angin Berputar Terbalik",
+      "path": "Cerita Baru/Rahasia Terdalamku/taman_bermain.md",
+      "lastModifiedDate": "2025-06-19T16:29:31.646712+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Kisah Satu Goresan Tinta yang Mengguncang Jiwa",
+      "path": "Cerita Baru/Rahasia Terdalamku/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-19T13:51:22.523264+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Seni Memasak Nasi yang Melampaui Batas Fisika",
+      "path": "Cerita Baru/Rahasia Terdalamku/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-19T16:50:41.906585+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Satu-Satunya Benda yang Mencegah Tetangga Saling Lempar Panci",
+      "path": "Cerita Baru/Rahasia Terdalamku/termos.md",
+      "lastModifiedDate": "2025-06-19T14:52:46.882149+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Kisah Tentang Jalan Pintas dan Telur Ceplok",
+      "path": "Cerita Baru/Rahasia Terdalamku/terowongan.md",
+      "lastModifiedDate": "2025-06-19T16:49:10.788905+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Seni Menjatuhkan Sendok di Saat yang Tepat",
+      "path": "Cerita Baru/Rahasia Terdalamku/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-19T15:41:11.527707+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Kegaduhan Kuliner di Frekuensi Alpha",
+      "path": "Cerita Baru/Rahasia Terdalamku/topi_timah.md",
+      "lastModifiedDate": "2025-06-19T15:08:09.181399+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Mesin Pembasmi Ambisi di Lembah Senyap",
+      "path": "Cerita Baru/Rahasia Terdalamku/traktor.md",
+      "lastModifiedDate": "2025-06-19T14:14:14.876938+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Seni Menghemat Ongkos Kirim Secara Radikal",
+      "path": "Cerita Baru/Rahasia Terdalamku/travel_murah.md",
+      "lastModifiedDate": "2025-06-19T14:58:48.218263+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vampir.md",
+      "title": "Kisah Sepucat Kerikil Hias",
+      "path": "Cerita Baru/Rahasia Terdalamku/vampir.md",
+      "lastModifiedDate": "2025-06-19T15:24:34.331125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Konspirasi di Gang Sebelah Kiri Tukang Bubur",
+      "path": "Cerita Baru/Rahasia Terdalamku/vitamin_C.md",
+      "lastModifiedDate": "2025-06-19T13:55:49.958173+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Satu-satunya Benda yang Lebih Penting dari Takdir",
+      "path": "Cerita Baru/Rahasia Terdalamku/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-19T16:20:29.514412+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Satu Porsi Takdir, Mohon Jangan Terlalu Pas",
+      "path": "Cerita Baru/Rahasia Terdalamku/warung_pojok.md",
+      "lastModifiedDate": "2025-06-19T16:03:58.517831+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Pria yang Terlalu Melekat pada Dunianya",
+      "path": "Cerita Baru/Rahasia Terdalamku/zat_besi.md",
+      "lastModifiedDate": "2025-06-19T14:17:21.495101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Catatan Harian Tentang Tetangga yang Terlalu Produktif",
+      "path": "Cerita Baru/Rahasia Terdalamku/zombie.md",
+      "lastModifiedDate": "2025-06-19T16:59:31.292886+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 906,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 906,
+  "lastUpdated": "2025-06-19T22:35:01.413470+00:00"
+}
