@@ -2,7 +2,7 @@
 
 Sutresno Adilihung adalah seorang sutradara film dengan tingkat kepercayaan diri yang bisa digunakan untuk menjangkar kapal tanker. Ia meyakini visinya adalah satu-satunya visi yang benar, dan naskah film horor terbarunya, "Gema Tanpa Suara," akan merevolusi genre tersebut. Proyek ini membawanya ke Desa Ragu-Ragu, sebuah lokasi terpencil yang namanya, ironisnya, sama sekali tidak ia hiraukan. Baginya, nama itu hanyalah detail minor dalam kanvas mahakaryanya yang agung.
 
-### \## Ambisi, Konsep, dan Gantungan Baju yang Aneh
+## Ambisi, Konsep, dan Gantungan Baju yang Aneh
 
 "Saya mau ketakutan yang murni!" seru Tresno pada kru filmnya yang tampak lelah. "Bukan jump scare murahan. Saya mau penonton mempertanyakan realitas mereka sendiri setelah keluar dari bioskop! Mereka harus ragu, apakah bayangan di sudut kamar mereka itu nyata atau hanya ilusi optik akibat kelelahan mata!"
 
@@ -14,7 +14,7 @@ Benda itu terbuat dari logam kusam yang tidak diketahui jenisnya, berbentuk sepe
 
 Tresno memicingkan matanya. "Hmm, tidak buruk. Letakkan saja di sudut sana. Mungkin bisa jadi simbolisme... tentang pertanyaan tak terjawab dalam hidup. Ya, ya, aku jenius." Ia mengangguk pada dirinya sendiri, sementara Budi dengan polos menggantungkan benda itu di dinding set utama. Mereka tidak tahu bahwa mereka baru saja menjadikan sebuah anomali semiotika sebagai bagian dari dekorasi interior.
 
-### \## Gejala Pertama: Apakah Garpu Benar-Benar Sebuah Garpu?
+## Gejala Pertama: Apakah Garpu Benar-Benar Sebuah Garpu?
 
 Syuting dimulai keesokan harinya. Adegan pertama: sang tokoh utama sarapan dengan tatapan kosong. Sederhana. Namun, masalah pertama muncul dari departemen properti.
 
@@ -32,7 +32,7 @@ Dewi Anggun, aktris utama, tiba-tiba berhenti di tengah dialog. "Tunggu," katany
 
 Tresno mulai memijat pelipisnya. Rumah produksinya membayar sewa lokasi per hari, bukan per sesi debat filosofis.
 
-### \## Eskalasi Keraguan Universal
+## Eskalasi Keraguan Universal
 
 Hari ketiga, situasi menjadi tak terkendali. Kameramen menolak merekam karena ia tidak yakin konsep 'gambar bergerak' itu nyata atau hanya tipuan optik yang mempermainkan kesadaran kita. Penata rias menangis di pojok karena ia tiba-tiba mempertanyakan, "Apa hak saya untuk mengubah wajah seseorang yang sudah merupakan karya seni alamiah?"
 
@@ -46,7 +46,7 @@ Desa Ragu-Ragu kini benar-benar sesuai dengan namanya. Seluruh kru film lumpuh o
 
 Dalam keputusasaannya, Tresno teringat benda aneh yang mereka temukan. Gantungan baju berbentuk tanda tanya. Ia menatap benda itu, yang kini seolah bersinar remang-remang di sudut ruangan, menyerap semua kepastian seperti spons menyerap air.
 
-### \## Klimaks di Warung Kopi (Mungkin)
+## Klimaks di Warung Kopi (Mungkin)
 
 Dengan sisa-sisa tekad terakhirnya, Tresno mencabut benda itu dari dinding dan membawanya ke satu-satunya tempat di desa yang mungkin punya jawaban: warung kopi Mbah Kliwon, seorang sesepuh yang terkenal karena memberikan nasihat yang sangat ambigu.
 
@@ -74,7 +74,7 @@ Seketika, kabut keraguan di ruangan itu terangkat.
 
 Produksi film kembali berjalan.
 
-### \## Epilog: Sebuah Mahakarya yang Dipertanyakan
+## Epilog: Sebuah Mahakarya yang Dipertanyakan
 
 Film "Gema Tanpa Suara" akhirnya selesai. Anehnya, film itu menjadi sebuah sukses besar di festival-festival film alternatif. Para kritikus memujinya sebagai "sebuah dekonstruksi sinematik yang berani tentang ketidakpastian" dan "karya jenius yang mempertanyakan medium film itu sendiri." Gerakan kamera yang ragu-ragu, dialog yang terputus-putus, dan akting yang penuh kebingungan dipuji sebagai pilihan artistik yang brilian.
 
