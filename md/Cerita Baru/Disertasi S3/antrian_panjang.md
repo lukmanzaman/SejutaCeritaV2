@@ -2,7 +2,7 @@
 
 Purnomo Adi Waskita, seorang kandidat doktor yang jiwanya telah terkikis oleh ambisi akademisnya sendiri, sering merenung. Jika saja mesin waktu itu nyata, ia akan kembali ke masa lalu, menampar versi mudanya, dan membisikkan satu kalimat penuh hikmat: "Ambil saja topik tentang dampak media sosial pada pola makan bekantan, Pur. Apa saja, asal jangan ini." Tapi nasi sudah menjadi bubur, dan bubur itu sekarang menatapnya balik dengan tatapan ribuan mata yang bosan, berbaris rapi dalam sebuah formasi yang menjadi subjek sekaligus kutukan hidupnya.
 
-### \## Dosa Intelektual Bernama Disertasi
+## Dosa Intelektual Bernama Disertasi
 
 Judul disertasi Purnomo, yang ia tulis dengan penuh kebanggaan naif tiga tahun lalu, adalah "Analisis Fenomenologis Resonansi Antropomorfik dalam Formasi Antrian Spontan Skala Masif." Dalam bahasa manusia normal, artinya: ia percaya bahwa jika antrian sudah terlalu panjang dan membosankan, kumpulan orang di dalamnya akan berhenti menjadi individu dan secara tidak sadar membentuk satu organisme tunggal dengan kesadaran level rendah—semacam amuba sosial raksasa yang ditenagai oleh keluh kesah dan penyesalan karena tidak datang lebih pagi.
 
@@ -10,7 +10,7 @@ Profesor Budiardjo, pembimbingnya yang eksentrik dan memiliki koleksi batu akik 
 
 Saat itu Purnomo merasa seperti Galileo. Kini, ia merasa seperti orang yang dengan sengaja mengunci diri di dalam toilet umum yang sedang rusak. Teorinya, yang ia sebut "Hipotesis Kejemuan Transendental," menyatakan bahwa pada titik puncak kebosanan, sebuah antrian akan mulai menunjukkan perilaku cerdas yang tidak dapat dijelaskan oleh tindakan individu mana pun. Ini adalah teori yang indah di atas kertas. Dalam praktiknya, ini adalah tiket satu arah menuju kegilaan.
 
-### \## Laboratorium Lapangan Bernama Boba Semesta Raya
+## Laboratorium Lapangan Bernama Boba Semesta Raya
 
 Kesempatan emas untuk pengujian akhir hipotesisnya datang dalam bentuk sebuah gerai minuman baru: "Boba Semesta Raya." Untuk merayakan pembukaan, mereka mengumumkan promo yang secara matematis dan ekonomis tidak masuk akal: "Beli 1 GRATIS 100!"
 
@@ -18,7 +18,7 @@ Tentu saja, seluruh Kota Tepian Angin tumpah ruah. Antriannya mengular seperti n
 
 Dengan rompi lapangan multi-saku yang membuatnya tampak seperti pemancing yang tersesat, Purnomo mempersenjatai diri. Di tangannya ada stopwatch, buku catatan, dan sebuah alat ciptaannya sendiri yang ia sebut "Psiko-higrometer," sebuah termometer daging yang dimodifikasi dengan antena radio bekas, yang ia klaim dapat mengukur "kelembapan psikis" di udara. Ia berdiri di seberang jalan, matanya berbinar, siap mengumpulkan data primer terakhirnya: bukti "Kebosanan Terminal."
 
-### \## Tanda-Tanda Kehidupan (Yang Tidak Diinginkan)
+## Tanda-Tanda Kehidupan (Yang Tidak Diinginkan)
 
 Satu jam pertama berjalan normal. Orang-orang mengeluh, bermain ponsel, menatap kosong ke punggung orang di depannya. Purnomo mencatat dengan antusias. "13:42, subjek pria, kemeja batik, menghela napas dengan desibel setara kekecewaan seorang ayah."
 
@@ -28,7 +28,7 @@ Keanehan berlanjut. Seorang selebgram lokal mencoba memotong antrian dengan seny
 
 Purnomo tidak lagi mencatat. Ia hanya bisa menatap dengan campuran antara horor dan validasi akademis yang memabukkan. "Benar... teoriku benar..."
 
-### \## Negosiasi yang Gagal dengan Amuba Sosial
+## Negosiasi yang Gagal dengan Amuba Sosial
 
 Rasa gembira Purnomo segera berubah menjadi kepanikan ketika ia menyadari bahwa antrian itu tidak hanya bereaksi terhadap ancaman eksternal. Ia mulai mengatur dirinya sendiri. Barisan yang tadinya lurus mulai melengkung, perlahan-lahan membentuk spiral raksasa yang berpusat tepat di gerai Boba Semesta Raya.
 
@@ -40,7 +40,7 @@ Purnomo mencoba mendorong, tapi barisan itu seolah memiliki tegangan permukaanny
 
 Ia berteriak, "Saya ini peneliti! Saya cuma mau mengamati!" Tapi suaranya tenggelam dalam gumaman kolektif ribuan orang yang memimpikan teh susu manis. Organisme itu telah memilihnya, bukan sebagai pengamat, tetapi sebagai bagian dari anatominya.
 
-### \## Penyesalan Terbesar Seorang Doktor (Kandidat)
+## Penyesalan Terbesar Seorang Doktor (Kandidat)
 
 Setelah empat jam yang terasa seperti keabadian, spiral itu akhirnya mencapai kepalanya: konter kasir. Para barista yang pucat pasi menatap barisan yang kini diam membisu, tidak ada satu pun yang memesan. Seolah-olah tujuan antrian bukanlah untuk mendapatkan boba, tetapi untuk menjadi antrian yang sempurna. Organisme itu telah mencapai tujuannya, sebuah nirwana kebosanan.
 
