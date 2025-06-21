@@ -91,8 +91,8 @@
       "name": "Cinderella",
       "path": "Cerita Baru/Cinderella",
       "metadataPath": "Cerita Baru/Cinderella/meta.json",
-      "totalFileCount": 96,
-      "totalReadingTimeMinutes": 472
+      "totalFileCount": 206,
+      "totalReadingTimeMinutes": 1002
     },
     {
       "name": "Dasar Negara",
@@ -363,7 +363,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 12305,
-  "totalReadingTimeMinutes": 55752,
-  "lastUpdated": "2025-06-19T22:35:01.429141+00:00"
+  "totalFileCount": 12415,
+  "totalReadingTimeMinutes": 56282,
+  "lastUpdated": "2025-06-21T02:49:46.950226+00:00"
 }
