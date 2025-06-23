@@ -1,0 +1,1412 @@
+{
+  "name": "Gagalnya Pendidikan",
+  "path": "Cerita Baru/Gagalnya Pendidikan",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Kisah Tentang Partikel Karet dan Kemunduran Intelektual",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-23T06:01:05.850003+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Sebuah Ode untuk Umbi yang Disalahpahami",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-23T06:28:29.754399+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Beras.md",
+      "title": "Kenapa Sendok Lebih Penting Dari Rumus",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Beras.md",
+      "lastModifiedDate": "2025-06-23T14:15:53.938184+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Konspirasi Manis di Dasar Gelas",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Cendol.md",
+      "lastModifiedDate": "2025-06-23T07:07:55.713235+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Ketika Logika Membutuhkan Pemanis Buatan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-23T14:35:08.513473+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Ketika Nalar Tenggelam di Laut Dalam",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-23T06:14:39.340630+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Kisah Mesin Hitung yang Terlalu Jujur",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Kalkulator.md",
+      "lastModifiedDate": "2025-06-23T10:08:10.562160+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Sebuah Argumen Melawan Gerbong Kelas Tiga",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-23T08:37:33.654532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Teori Konspirasi Putaran Ketiga",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-23T15:03:21.585582+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Sebuah Risalah Tentang Nyala dan Nalar yang Padam",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Korek_Api.md",
+      "lastModifiedDate": "2025-06-23T08:56:10.645106+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Ketika Logika Menjadi Sangat Lengket",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Lem_Super.md",
+      "lastModifiedDate": "2025-06-23T15:39:54.358778+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Sebuah Teori Tentang Telur Mata Sapi dan Keruntuhan Peradaban",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-23T08:46:51.817452+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Risalah Tentang Kenapa Menggaruk Adalah Kunci Peradaban",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Nyamuk.md",
+      "lastModifiedDate": "2025-06-23T08:13:53.160796+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Ketika Logika Menjadi Barang Mewah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Pelelangan.md",
+      "lastModifiedDate": "2025-06-23T06:16:13.540279+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Sebuah Teori Konspirasi Rasa Mint",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-23T08:03:04.910457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Ketika Plok-Plok Mengguncang Nalar",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-23T15:38:24.007723+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Anomali di Ujung Gagang Nilon",
+      "path": "Cerita Baru/Gagalnya Pendidikan/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-23T07:56:33.837689+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Laporan Resmi Mengenai Kegaduhan Dua Kubu Protein Nabati",
+      "path": "Cerita Baru/Gagalnya Pendidikan/TempeTahu.md",
+      "lastModifiedDate": "2025-06-23T13:59:07.947250+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Tragedi Ilmiah di Kota Kembang Sepatu",
+      "path": "Cerita Baru/Gagalnya Pendidikan/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-23T14:56:22.057247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Ketika Kejernihan Mengalahkan Kecerdasan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/air_putih.md",
+      "lastModifiedDate": "2025-06-23T07:38:36.088402+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Riwayat Singkat Keruntuhan Akademis Akibat Sebuah Sudut Sempurna",
+      "path": "Cerita Baru/Gagalnya Pendidikan/alat_kantor.md",
+      "lastModifiedDate": "2025-06-23T13:56:05.975390+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Sebuah Teori Tentang Gravitasi dan Helaian Hijau",
+      "path": "Cerita Baru/Gagalnya Pendidikan/alun-alun.md",
+      "lastModifiedDate": "2025-06-23T07:06:19.260794+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Ketika Spektrum Warna Mengalahkan Nalar",
+      "path": "Cerita Baru/Gagalnya Pendidikan/anak_magang.md",
+      "lastModifiedDate": "2025-06-23T08:50:00.475656+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Teori Sendok Terbalik dan Nasib Semangkuk Sup",
+      "path": "Cerita Baru/Gagalnya Pendidikan/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-23T08:06:08.134990+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Ketika Angka Menolak Bekerja Sama",
+      "path": "Cerita Baru/Gagalnya Pendidikan/angka_sial.md",
+      "lastModifiedDate": "2025-06-23T14:31:22.643363+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Tentang Manfaat Filosofis Berdiri Tegak dan Tidak Melakukan Apa-Apa",
+      "path": "Cerita Baru/Gagalnya Pendidikan/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-23T07:36:59.372559+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Ketika Kurikulum Lebih Menakutkan dari Mayat Hidup",
+      "path": "Cerita Baru/Gagalnya Pendidikan/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-23T05:59:40.373935+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Sebuah Tesis Mengenai Cuka dan Konsekuensi Geometrisnya",
+      "path": "Cerita Baru/Gagalnya Pendidikan/asinanacar.md",
+      "lastModifiedDate": "2025-06-23T09:24:04.309958+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Ketika Sakit Kepala Menjadi Kurikulum",
+      "path": "Cerita Baru/Gagalnya Pendidikan/aspirin.md",
+      "lastModifiedDate": "2025-06-23T06:22:29.218563+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Seni Mengabaikan Rumus Fisika Demi Bisa Terbang",
+      "path": "Cerita Baru/Gagalnya Pendidikan/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-23T08:01:16.811579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Kisah Tentang Kecepatan Sudut Moncong Babi Hutan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/babi_hutan.md",
+      "lastModifiedDate": "2025-06-23T15:01:49.899121+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Kisah Tentang Arah Mata Angin yang Keliru",
+      "path": "Cerita Baru/Gagalnya Pendidikan/bajak_laut.md",
+      "lastModifiedDate": "2025-06-23T07:51:47.567626+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Sebuah Ode untuk Lateks dan Visi yang Terhalang",
+      "path": "Cerita Baru/Gagalnya Pendidikan/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-23T08:19:17.321304+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Ketika Konsentrasi Menjadi Terlalu Dalam",
+      "path": "Cerita Baru/Gagalnya Pendidikan/baju_selam.md",
+      "lastModifiedDate": "2025-06-23T09:17:54.441813+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Kisah Tragis Roti Bantat dan Nalar yang Terdegradasi",
+      "path": "Cerita Baru/Gagalnya Pendidikan/baking_soda.md",
+      "lastModifiedDate": "2025-06-23T09:02:30.957905+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Aroma Pengetahuan yang Hilang di Persimpangan Jalan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-23T09:30:42.844566+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "baterai.md",
+      "title": "Baterai Adalah Kunci Tapi Mungkin Salah Pintu",
+      "path": "Cerita Baru/Gagalnya Pendidikan/baterai.md",
+      "lastModifiedDate": "2025-06-23T14:33:40.299322+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "beton.md",
+      "title": "Ketika Cor-coran Menjadi Musuh Akal Budi",
+      "path": "Cerita Baru/Gagalnya Pendidikan/beton.md",
+      "lastModifiedDate": "2025-06-23T07:35:26.285633+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Ketika Logika Pergi Berlibur ke Pantai",
+      "path": "Cerita Baru/Gagalnya Pendidikan/bintang_laut.md",
+      "lastModifiedDate": "2025-06-23T09:35:04.732811+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Manifesto di Atas Roda Karet",
+      "path": "Cerita Baru/Gagalnya Pendidikan/bis_kota.md",
+      "lastModifiedDate": "2025-06-23T14:25:10.805574+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Kisah Tentang Labu Raksasa dan Pikiran yang Mungil",
+      "path": "Cerita Baru/Gagalnya Pendidikan/bonsai.md",
+      "lastModifiedDate": "2025-06-23T06:42:28.239042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Sebuah Ode untuk Burger dan Visi Pribadi",
+      "path": "Cerita Baru/Gagalnya Pendidikan/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-23T06:19:17.154250+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Ketika Kurikulum Menengok ke Masa Lalu Terlalu Jauh",
+      "path": "Cerita Baru/Gagalnya Pendidikan/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-23T07:46:55.628489+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Kronik Benturan di Menara Gading",
+      "path": "Cerita Baru/Gagalnya Pendidikan/bumper_cars.md",
+      "lastModifiedDate": "2025-06-23T14:02:10.197101+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Aroma yang Mengguncang Kurikulum",
+      "path": "Cerita Baru/Gagalnya Pendidikan/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-23T06:39:20.254251+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Pria yang Menyapu Kelopak Bunga di Tepi Jurang Kebodohan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-23T14:23:41.375941+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Ketika Kesabaran Menjadi Masalah Utama",
+      "path": "Cerita Baru/Gagalnya Pendidikan/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-23T06:23:57.027575+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cabai.md",
+      "title": "Saga Sendok Garpu dan Rumus yang Terlupakan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/cabai.md",
+      "lastModifiedDate": "2025-06-23T14:57:53.806912+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "capybara.md",
+      "title": "Ketika Ambisi Tenggelam di Pemandian Air Panas",
+      "path": "Cerita Baru/Gagalnya Pendidikan/capybara.md",
+      "lastModifiedDate": "2025-06-23T08:20:49.544491+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Ketika Nasi Goreng Menjadi Abadi",
+      "path": "Cerita Baru/Gagalnya Pendidikan/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-23T07:53:23.010184+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Ikan-Ikan Kecil Itu Kini Menertawakan Tabel Perkalian",
+      "path": "Cerita Baru/Gagalnya Pendidikan/caviar.md",
+      "lastModifiedDate": "2025-06-23T07:58:12.885401+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Aroma yang Mencuri Alfabet",
+      "path": "Cerita Baru/Gagalnya Pendidikan/cengkeh.md",
+      "lastModifiedDate": "2025-06-23T14:53:19.969515+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Ketika Kelapa Lebih Berharga dari Kalkulus",
+      "path": "Cerita Baru/Gagalnya Pendidikan/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-23T10:02:05.250153+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Ketika Dasi Mengalahkan Pedang Plasma",
+      "path": "Cerita Baru/Gagalnya Pendidikan/cosplay.md",
+      "lastModifiedDate": "2025-06-23T08:43:35.273300+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Sebuah Ode untuk Tinta dan Tentakel",
+      "path": "Cerita Baru/Gagalnya Pendidikan/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-23T08:45:07.836260+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Angka Enam di Sisi yang Salah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/dadu.md",
+      "lastModifiedDate": "2025-06-23T06:53:34.555796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Seekor Pingwin Tidak Bisa Mengerjakan Soal Aljabar",
+      "path": "Cerita Baru/Gagalnya Pendidikan/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-23T09:07:09.599457+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Ketika Kresak-Kresek Mengalahkan Kalkulus",
+      "path": "Cerita Baru/Gagalnya Pendidikan/daun_kering.md",
+      "lastModifiedDate": "2025-06-23T14:00:40.307183+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Ketika Pengetahuan Menjadi Barang Bekas",
+      "path": "Cerita Baru/Gagalnya Pendidikan/daur_ulang.md",
+      "lastModifiedDate": "2025-06-23T09:00:56.124899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Kisah Tentang Sendawa yang Mengubah Segalanya",
+      "path": "Cerita Baru/Gagalnya Pendidikan/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-23T09:21:01.905464+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Sebuah Dekrit Melawan Dramaturgi Sendok",
+      "path": "Cerita Baru/Gagalnya Pendidikan/drama_berseri.md",
+      "lastModifiedDate": "2025-06-23T14:51:44.051581+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Misteri Turunnya Angka Partisipasi Murni di Kelas Kalkulus",
+      "path": "Cerita Baru/Gagalnya Pendidikan/durian.md",
+      "lastModifiedDate": "2025-06-23T08:09:21.530759+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Kisah Pil Ajaib dan Ikan yang Mendengarkan Mozart",
+      "path": "Cerita Baru/Gagalnya Pendidikan/efek_placebo.md",
+      "lastModifiedDate": "2025-06-23T06:27:00.035682+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Ketika Sendok Mengalahkan Kalkulus",
+      "path": "Cerita Baru/Gagalnya Pendidikan/es_campur.md",
+      "lastModifiedDate": "2025-06-23T14:50:07.086205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Sebuah Ode untuk Pendingin Ruangan dan Harapan yang Beku",
+      "path": "Cerita Baru/Gagalnya Pendidikan/es_krim.md",
+      "lastModifiedDate": "2025-06-23T08:34:30.465773+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Kisah Termodinamika Kue Lapis dan Harapan yang Tipis",
+      "path": "Cerita Baru/Gagalnya Pendidikan/fans_club.md",
+      "lastModifiedDate": "2025-06-23T14:03:43.637012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "food_court.md",
+      "title": "Tragedi Es Teh yang Terlalu Manis",
+      "path": "Cerita Baru/Gagalnya Pendidikan/food_court.md",
+      "lastModifiedDate": "2025-06-23T07:54:58.588222+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Kisah Batu Tulis yang Lebih Keras Kepala dari Murid Paling Malas",
+      "path": "Cerita Baru/Gagalnya Pendidikan/fosil.md",
+      "lastModifiedDate": "2025-06-23T07:50:13.338844+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Ketika Sendok Lebih Menarik Daripada Saling Silang Genetik",
+      "path": "Cerita Baru/Gagalnya Pendidikan/ganggang.md",
+      "lastModifiedDate": "2025-06-23T08:35:57.518763+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Ketika Arah Mata Angin Menjadi Musuh Logika",
+      "path": "Cerita Baru/Gagalnya Pendidikan/geografi.md",
+      "lastModifiedDate": "2025-06-23T09:27:50.813189+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Gravitasi Pagi Ini Terasa Agak Aneh",
+      "path": "Cerita Baru/Gagalnya Pendidikan/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-23T08:59:18.218621+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Sebuah Teori Tentang Manisnya Kebodohan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/gula_pasir.md",
+      "lastModifiedDate": "2025-06-23T09:25:34.911483+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Teori Konspirasi Beraroma Rempah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-23T14:29:50.511596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Teori Kuantum Sebongkah Labu Kuning",
+      "path": "Cerita Baru/Gagalnya Pendidikan/halloween.md",
+      "lastModifiedDate": "2025-06-23T07:48:38.745542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Ketika Standar Akreditasi Melampaui Batas Alam Baka",
+      "path": "Cerita Baru/Gagalnya Pendidikan/hantu.md",
+      "lastModifiedDate": "2025-06-23T14:09:48.225332+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Satu Ditambah Satu Sama Dengan Dinosaurus",
+      "path": "Cerita Baru/Gagalnya Pendidikan/hewan_purba.md",
+      "lastModifiedDate": "2025-06-23T13:57:30.356166+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Kisah Tentang Bagaimana Selada Air Meruntuhkan Peradaban Akademis",
+      "path": "Cerita Baru/Gagalnya Pendidikan/hidroponik.md",
+      "lastModifiedDate": "2025-06-23T15:04:49.292422+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Kisah Tragis Noda Tinta di Atas Rumus Sempurna",
+      "path": "Cerita Baru/Gagalnya Pendidikan/higienitas.md",
+      "lastModifiedDate": "2025-06-23T06:44:01.969856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Tentang Tangan yang Menentukan Takdir dan Jadwal Piket",
+      "path": "Cerita Baru/Gagalnya Pendidikan/hompimpa.md",
+      "lastModifiedDate": "2025-06-23T06:04:01.431231+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Risalah Tentang Gaya Tolak Intelektual",
+      "path": "Cerita Baru/Gagalnya Pendidikan/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-23T07:03:16.667313+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "igloo.md",
+      "title": "Polemik Kubah Putih di Atas Nalar",
+      "path": "Cerita Baru/Gagalnya Pendidikan/igloo.md",
+      "lastModifiedDate": "2025-06-23T07:20:21.656588+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Sebuah Risalah Ilmiah Tentang Kenikmatan dan Kebodohan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/ikan_asin.md",
+      "lastModifiedDate": "2025-06-23T06:51:56.925000+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Ketika Ikan Memutuskan Berpikir Untuk Kita",
+      "path": "Cerita Baru/Gagalnya Pendidikan/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-23T15:07:49.887386+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Ketika Gigi Lebih Penting dari Angka",
+      "path": "Cerita Baru/Gagalnya Pendidikan/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-23T08:07:46.015724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Ketika Centong Nasi Menentukan Takdir Pendidikan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-23T06:31:25.547446+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Kisah Teorema Kupu-Kupu dan Sendok yang Hilang",
+      "path": "Cerita Baru/Gagalnya Pendidikan/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-23T14:17:24.817070+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Ketika Pengetahuan Mengalir Terlalu Lurus",
+      "path": "Cerita Baru/Gagalnya Pendidikan/irigasi.md",
+      "lastModifiedDate": "2025-06-23T09:29:15.943495+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Sebuah Tragedi Bermula dari Tepung Ketan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-23T10:17:14.858881+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Sebuah Masalah Tentang Ambisi dan Kopi Saset",
+      "path": "Cerita Baru/Gagalnya Pendidikan/jaringan_server.md",
+      "lastModifiedDate": "2025-06-23T09:04:08.485583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Sebuah Revolusi Rasa di Koridor Sekolah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/junk_food.md",
+      "lastModifiedDate": "2025-06-23T07:40:45.842934+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Manifesto Secangkir Kopi Pahit",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kafein.md",
+      "lastModifiedDate": "2025-06-23T14:36:32.948057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Benda yang Menguras Kecerdasan Satu Republik",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-23T13:53:00.263268+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamus.md",
+      "title": "Kisah Tentang Makna yang Kehilangan Arah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kamus.md",
+      "lastModifiedDate": "2025-06-23T06:25:29.477929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Kisah Tentang Keutamaan Air Rebusan Kedua",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kapal_selam.md",
+      "lastModifiedDate": "2025-06-23T14:47:09.033718+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Sendok Garpu Menjadi Musuh Negara",
+      "path": "Cerita Baru/Gagalnya Pendidikan/karat_logam.md",
+      "lastModifiedDate": "2025-06-23T13:13:15.695386+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Risalah tentang Ketegangan dan Kejeniusan yang Tertunda",
+      "path": "Cerita Baru/Gagalnya Pendidikan/karet_gelang.md",
+      "lastModifiedDate": "2025-06-23T07:29:22.757775+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Ketika Rasa Mengalahkan Rasio",
+      "path": "Cerita Baru/Gagalnya Pendidikan/karnaval.md",
+      "lastModifiedDate": "2025-06-23T09:36:36.508862+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Krisis Utang Intelektual di SMA Harapan Semu",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-23T08:04:40.222605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Risalah Tentang Api yang Tak Kunjung Menyala",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-23T14:08:18.660665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Mesin yang Seharusnya Tetap Menjadi Sketsa di Serbet Makan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kebosanan.md",
+      "lastModifiedDate": "2025-06-23T06:20:54.853943+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Kisah Tentang Termodinamika Pengetahuan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kedinginan.md",
+      "lastModifiedDate": "2025-06-23T06:47:16.993551+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Tragedi Sendok Garpu yang Kehilangan Pasangannya",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kegalauan.md",
+      "lastModifiedDate": "2025-06-23T14:26:44.554953+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Kisah Termos Air Putih dan Revolusi Karbonasi",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kehausan.md",
+      "lastModifiedDate": "2025-06-23T07:32:25.409247+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Ketika Perut Lebih Berat dari Pikiran",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kekenyangan.md",
+      "lastModifiedDate": "2025-06-23T09:38:08.740462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Ketika Langit-Langit Adalah Papan Tulis",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kelelawar.md",
+      "lastModifiedDate": "2025-06-23T06:59:55.130464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Masa Depan Cerah di Baris Paling Belakang",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-23T07:14:14.411832+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Kisah Tentang Konsekuensi Menggoreng Sebuah Teori",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-23T07:24:56.414273+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Kisah Tentang Gerakan Lateral dan Ambisi Vertikal",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kepiting.md",
+      "lastModifiedDate": "2025-06-23T09:13:17.861150+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "keripik.md",
+      "title": "Kisah Tentang Gema yang Salah Arah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/keripik.md",
+      "lastModifiedDate": "2025-06-23T14:18:57.717535+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Sebuah Ode untuk Gema yang Tak Pernah Kembali",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kesepian.md",
+      "lastModifiedDate": "2025-06-23T07:33:52.670883+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Krisis Manis di Sektor Intelektual",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-23T06:50:21.183579+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Sebotol Sambal dan Runtuhnya Nalar Kritis",
+      "path": "Cerita Baru/Gagalnya Pendidikan/klub_debat.md",
+      "lastModifiedDate": "2025-06-23T06:10:11.609361+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Kisah Sebuah Genangan yang Menumpulkan Pikiran",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kolam_renang.md",
+      "lastModifiedDate": "2025-06-23T10:03:38.475929+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Ketika Lem Menjadi Lebih Penting dari Logika",
+      "path": "Cerita Baru/Gagalnya Pendidikan/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-23T13:19:49.221605+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Dan Semesta Debu Runtuh Begitu Saja",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-23T14:42:44.836444+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Sebuah Teori Tentang Kertas dan Kognisi yang Kusut",
+      "path": "Cerita Baru/Gagalnya Pendidikan/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-23T06:45:41.298276+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Tragedi Sendok Teh dan Ambisi yang Terlalu Cepat Mendidih",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kopi_instan.md",
+      "lastModifiedDate": "2025-06-23T14:14:22.537474+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Kisah Runtuhnya Peradaban Akibat Satu Kompartemen Kosong",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-23T09:33:35.063077+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Saat Semua Kotak Harus Berantakan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-23T08:42:07.297478+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Satu Ditambah Satu Sama Dengan Bahagia",
+      "path": "Cerita Baru/Gagalnya Pendidikan/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-23T07:18:54.493201+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Balada Satu Nada yang Merusak Bangsa",
+      "path": "Cerita Baru/Gagalnya Pendidikan/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-23T08:32:58.815292+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Sebuah Teori Tentang Cahaya dan Kebisingan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-23T08:12:22.498353+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Diagnosa Tanah Kosong",
+      "path": "Cerita Baru/Gagalnya Pendidikan/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-23T13:54:38.062891+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Harmoni yang Hilang di Frekuensi Minor",
+      "path": "Cerita Baru/Gagalnya Pendidikan/lebah.md",
+      "lastModifiedDate": "2025-06-23T07:23:26.395520+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Krisis Sastra di Atas Roti Tawar",
+      "path": "Cerita Baru/Gagalnya Pendidikan/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-23T09:22:35.150022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Sebuah Kisah Tentang Gravitasi dan Ikan Sarden",
+      "path": "Cerita Baru/Gagalnya Pendidikan/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-23T06:34:39.078421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Ketika Angka Menolak Bekerja Sama",
+      "path": "Cerita Baru/Gagalnya Pendidikan/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-23T06:37:46.787520+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Satu Bangsa, Satu Resep, Nol Logika",
+      "path": "Cerita Baru/Gagalnya Pendidikan/makanan_beku.md",
+      "lastModifiedDate": "2025-06-23T06:40:55.485414+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Sebuah Risalah Tentang Sereal dan Keruntuhan Peradaban",
+      "path": "Cerita Baru/Gagalnya Pendidikan/makanan_impor.md",
+      "lastModifiedDate": "2025-06-23T08:30:00.334524+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manisan.md",
+      "title": "Ketika Biskuit Tawar Menjadi Pahlawan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/manisan.md",
+      "lastModifiedDate": "2025-06-23T15:06:19.839029+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Gema Tawa dari Zaman Batu",
+      "path": "Cerita Baru/Gagalnya Pendidikan/manusia_purba.md",
+      "lastModifiedDate": "2025-06-23T14:44:11.604559+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Ode untuk Kegagalan yang Terukur",
+      "path": "Cerita Baru/Gagalnya Pendidikan/marketing.md",
+      "lastModifiedDate": "2025-06-23T09:11:46.039809+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Ketika Murid Menjadi Terlalu Keras Kepala",
+      "path": "Cerita Baru/Gagalnya Pendidikan/medusa.md",
+      "lastModifiedDate": "2025-06-23T15:00:21.953749+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Kisah Ketika Logika Mengundurkan Diri",
+      "path": "Cerita Baru/Gagalnya Pendidikan/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-23T08:54:35.216593+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Misteri Capung di Persamaan Kuadrat",
+      "path": "Cerita Baru/Gagalnya Pendidikan/mengantuk.md",
+      "lastModifiedDate": "2025-06-23T07:15:44.215345+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Kisah Seorang Pria yang Terlalu Bahagia untuk Lulus",
+      "path": "Cerita Baru/Gagalnya Pendidikan/mental_baja.md",
+      "lastModifiedDate": "2025-06-23T06:56:48.908175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Sebuah Risalah Mengenai Kilau dan Kebodohan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/mentega.md",
+      "lastModifiedDate": "2025-06-23T07:09:31.590526+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Sebuah Terobosan yang Terlalu Tajam",
+      "path": "Cerita Baru/Gagalnya Pendidikan/mesin_jet.md",
+      "lastModifiedDate": "2025-06-23T06:17:50.273094+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Ketika Peluit Lokomotif Menggantikan Bel Sekolah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/mesin_uap.md",
+      "lastModifiedDate": "2025-06-23T14:45:39.272919+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Sebuah Risalah Tentang Biskuit dan Sesat Pikir",
+      "path": "Cerita Baru/Gagalnya Pendidikan/minotaur.md",
+      "lastModifiedDate": "2025-06-23T14:38:06.696801+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Manifesto Cair Para Jenius Instan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-23T06:13:08.526405+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Sebuah Teori Konspirasi Rasa Semangka Asin",
+      "path": "Cerita Baru/Gagalnya Pendidikan/minuman_soda.md",
+      "lastModifiedDate": "2025-06-23T14:22:03.070449+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Sebuah Ode untuk Ayam Goreng yang Terlalu Jujur",
+      "path": "Cerita Baru/Gagalnya Pendidikan/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-23T09:32:06.692855+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Saat Logika Terasa Hambar",
+      "path": "Cerita Baru/Gagalnya Pendidikan/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-23T06:05:33.734140+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Aroma Seribu Tahun dari Ruang Pameran",
+      "path": "Cerita Baru/Gagalnya Pendidikan/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-23T06:36:12.565318+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Ketika Logika Menguap Bersama Asap Belerang",
+      "path": "Cerita Baru/Gagalnya Pendidikan/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-23T06:48:43.726235+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Sebuah Teori Mengenai Kegemaran Anak-Anak Mengunyah Penggaris",
+      "path": "Cerita Baru/Gagalnya Pendidikan/neanderthal.md",
+      "lastModifiedDate": "2025-06-23T14:11:21.569012+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Ketika Otak Menjadi Es Krim Vanila",
+      "path": "Cerita Baru/Gagalnya Pendidikan/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-23T08:16:08.568733+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Satu Sendok Teh Kebenaran Absolut",
+      "path": "Cerita Baru/Gagalnya Pendidikan/pabrik.md",
+      "lastModifiedDate": "2025-06-23T07:43:46.454360+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Ketika Logika Pergi Piknik",
+      "path": "Cerita Baru/Gagalnya Pendidikan/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-23T13:27:37.799466+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ketika Logika Pergi Liburan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/papan_reklame.md",
+      "lastModifiedDate": "2025-06-23T06:02:31.101462+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Kisah Sakit Kepala yang Tak Kunjung Usai",
+      "path": "Cerita Baru/Gagalnya Pendidikan/paracetamol.md",
+      "lastModifiedDate": "2025-06-23T08:17:45.352320+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Sebuah Hipotesis Mengenai Kopi dan Kegagalan Transfer Ilmu Pengetahuan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-23T08:25:22.681029+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Kisah Frekuensi yang Meruntuhkan Peradaban",
+      "path": "Cerita Baru/Gagalnya Pendidikan/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-23T07:27:54.844818+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Ketika Ayam Menjadi Filsuf",
+      "path": "Cerita Baru/Gagalnya Pendidikan/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-23T09:05:37.690488+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Kisah Tentang Kesalahan yang Menjadi Monumen",
+      "path": "Cerita Baru/Gagalnya Pendidikan/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-23T08:52:57.565361+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Saat Asap Mengalahkan Aksara",
+      "path": "Cerita Baru/Gagalnya Pendidikan/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-23T08:28:25.579509+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Ketika Angka Menjadi Lauk Pauk",
+      "path": "Cerita Baru/Gagalnya Pendidikan/percetakan.md",
+      "lastModifiedDate": "2025-06-23T07:01:36.208328+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Ketika Kalkulus Digantikan oleh Resep Gulai",
+      "path": "Cerita Baru/Gagalnya Pendidikan/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-23T14:05:17.441217+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Traktat Mengenai Aerodinamika Bakwan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-23T08:57:42.175663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Sebuah Argumen Akademis Mengenai Properti Fiktif",
+      "path": "Cerita Baru/Gagalnya Pendidikan/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-23T08:23:42.498774+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Sebuah Laporan Mengenai Arah Mata Angin Kuantum",
+      "path": "Cerita Baru/Gagalnya Pendidikan/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-23T07:45:22.237451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Kisah Proyektor Kuno dan Invasi Akustik",
+      "path": "Cerita Baru/Gagalnya Pendidikan/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-23T08:26:54.132291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Kisah Puncak Segitiga yang Terlalu Ambisius",
+      "path": "Cerita Baru/Gagalnya Pendidikan/piramid.md",
+      "lastModifiedDate": "2025-06-23T09:14:53.915020+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Balada Kelopak Layu dan Logaritma yang Lesu",
+      "path": "Cerita Baru/Gagalnya Pendidikan/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-23T08:40:35.251980+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Kisah Tentang Bola-Bola Bercahaya dan Harapan yang Tertunda",
+      "path": "Cerita Baru/Gagalnya Pendidikan/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-23T14:39:40.816200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Kisah Serbet yang Menggugurkan Kecerdasan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-23T06:55:07.374238+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Satu-Satunya Solusi Adalah Tanpa Solusi",
+      "path": "Cerita Baru/Gagalnya Pendidikan/restoran.md",
+      "lastModifiedDate": "2025-06-23T06:08:41.290022+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Tesis Tentang Percepatan dan Kebodohan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/roller_coaster.md",
+      "lastModifiedDate": "2025-06-23T08:51:27.478057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Manifesto Seorang Pensiunan Mengenai Lanskap",
+      "path": "Cerita Baru/Gagalnya Pendidikan/rumput.md",
+      "lastModifiedDate": "2025-06-23T14:48:38.390792+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Kisah Tentang Higienitas dan Amnesia Selektif",
+      "path": "Cerita Baru/Gagalnya Pendidikan/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-23T14:20:31.218852+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Ketika Kebijaksanaan Tersumbat di Tikungan Pipa Paralon",
+      "path": "Cerita Baru/Gagalnya Pendidikan/saluran_got.md",
+      "lastModifiedDate": "2025-06-23T08:10:59.049536+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Ketika Logika Terbakar di Ujung Lidah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-23T07:04:46.791594+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "seafood.md",
+      "title": "Kisah Tentang Prioritas yang Digoreng Tepung",
+      "path": "Cerita Baru/Gagalnya Pendidikan/seafood.md",
+      "lastModifiedDate": "2025-06-23T14:12:51.338134+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "selfie.md",
+      "title": "Kisah Tentang Bibir yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Gagalnya Pendidikan/selfie.md",
+      "lastModifiedDate": "2025-06-23T08:31:29.367028+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Ketika Solusi Datang dalam Kaleng Bertekanan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-23T07:30:57.008914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Krisis Nasional Akibat Sepotong Kain Persegi",
+      "path": "Cerita Baru/Gagalnya Pendidikan/serbet_meja.md",
+      "lastModifiedDate": "2025-06-23T09:40:20.022655+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Pencerahan yang Datang dari Arah yang Salah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-23T14:54:54.303868+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Ketika Logika Memutuskan untuk Berlibur",
+      "path": "Cerita Baru/Gagalnya Pendidikan/sirkus.md",
+      "lastModifiedDate": "2025-06-23T14:28:16.082941+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "skuter.md",
+      "title": "Sebuah Risalah Tentang Kecepatan dan Kebodohan yang Disengaja",
+      "path": "Cerita Baru/Gagalnya Pendidikan/skuter.md",
+      "lastModifiedDate": "2025-06-23T09:16:26.546436+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Manifesto Mangkuk Ayam Demi Nalar Bangsa",
+      "path": "Cerita Baru/Gagalnya Pendidikan/sop_ayam.md",
+      "lastModifiedDate": "2025-06-23T07:12:38.542843+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Sebuah Tragedi Rasa yang Tak Terbantahkan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/sop_buntut.md",
+      "lastModifiedDate": "2025-06-23T07:21:55.024355+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Misteri Jawaban yang Selalu Mengawang",
+      "path": "Cerita Baru/Gagalnya Pendidikan/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-23T14:41:15.942511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Sebuah Investigasi Tentang Presisi yang Berlebihan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/sushisashimi.md",
+      "lastModifiedDate": "2025-06-23T14:06:46.120970+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taksi.md",
+      "title": "Resep Sambal yang Mengguncang Peradaban",
+      "path": "Cerita Baru/Gagalnya Pendidikan/taksi.md",
+      "lastModifiedDate": "2025-06-23T06:58:22.833646+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Ketika Gravitasi Mengajarkan Hal yang Salah",
+      "path": "Cerita Baru/Gagalnya Pendidikan/taman_bermain.md",
+      "lastModifiedDate": "2025-06-23T08:48:26.018906+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Kisah Tragis Keseimbangan Titik dan Lengkungan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-23T06:07:05.564378+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Seni Mengkalibrasi Reaktor dengan Segelas Minuman Saset",
+      "path": "Cerita Baru/Gagalnya Pendidikan/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-23T09:10:12.412913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "termos.md",
+      "title": "Kisah Suhu Emas dan Akal yang Mendingin",
+      "path": "Cerita Baru/Gagalnya Pendidikan/termos.md",
+      "lastModifiedDate": "2025-06-23T07:11:05.073979+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Sebuah Traktat tentang Roti Panggang dan Ambisi yang Terkubur",
+      "path": "Cerita Baru/Gagalnya Pendidikan/terowongan.md",
+      "lastModifiedDate": "2025-06-23T09:08:39.784928+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Krisis Nasional Akibat Sebuah Lirikan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-23T07:59:39.019622+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Di Bawah Kilau yang Membingungkan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/topi_timah.md",
+      "lastModifiedDate": "2025-06-23T07:26:28.240677+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Sebuah Ode untuk Roda dan Logika Miring",
+      "path": "Cerita Baru/Gagalnya Pendidikan/traktor.md",
+      "lastModifiedDate": "2025-06-23T06:29:56.842620+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Dan Sejarah Pun Menjadi Relatif",
+      "path": "Cerita Baru/Gagalnya Pendidikan/travel_murah.md",
+      "lastModifiedDate": "2025-06-23T07:17:20.641796+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Sebuah Laporan Rapat Orang Tua Murid yang Agak Ganjil",
+      "path": "Cerita Baru/Gagalnya Pendidikan/vampir.md",
+      "lastModifiedDate": "2025-06-23T07:42:14.510543+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Kisah Jeruk yang Meremukkan Logika",
+      "path": "Cerita Baru/Gagalnya Pendidikan/vitamin_C.md",
+      "lastModifiedDate": "2025-06-23T06:11:37.300146+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Kisah Tentang Inflasi Kebijaksanaan",
+      "path": "Cerita Baru/Gagalnya Pendidikan/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-23T08:39:03.050610+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Sebuah Hipotesis Mie Instan dan Keruntuhan Peradaban",
+      "path": "Cerita Baru/Gagalnya Pendidikan/warung_pojok.md",
+      "lastModifiedDate": "2025-06-23T08:22:16.698165+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Misteri Runtuhnya Prestasi di Atas Fondasi yang Kokoh",
+      "path": "Cerita Baru/Gagalnya Pendidikan/zat_besi.md",
+      "lastModifiedDate": "2025-06-23T06:33:01.780605+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "zombie.md",
+      "title": "Sertifikat yang Lebih Penting dari Denyut Nadi",
+      "path": "Cerita Baru/Gagalnya Pendidikan/zombie.md",
+      "lastModifiedDate": "2025-06-23T09:19:25.341104+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 909,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 909,
+  "lastUpdated": "2025-06-23T15:47:45.245837+00:00"
+}

@@ -137,6 +137,13 @@
       "totalReadingTimeMinutes": 916
     },
     {
+      "name": "Gagalnya Pendidikan",
+      "path": "Cerita Baru/Gagalnya Pendidikan",
+      "metadataPath": "Cerita Baru/Gagalnya Pendidikan/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 909
+    },
+    {
       "name": "Gratis Tapi Tak Ada yang Mau",
       "path": "Cerita Baru/Gratis Tapi Tak Ada yang Mau",
       "metadataPath": "Cerita Baru/Gratis Tapi Tak Ada yang Mau/meta.json",
@@ -156,6 +163,13 @@
       "metadataPath": "Cerita Baru/Hansel dan Gretel/meta.json",
       "totalFileCount": 200,
       "totalReadingTimeMinutes": 983
+    },
+    {
+      "name": "Invasi Alien",
+      "path": "Cerita Baru/Invasi Alien",
+      "metadataPath": "Cerita Baru/Invasi Alien/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 971
     },
     {
       "name": "Investasi Menguntungkan",
@@ -363,7 +377,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 12415,
-  "totalReadingTimeMinutes": 56282,
-  "lastUpdated": "2025-06-21T02:49:46.950226+00:00"
+  "totalFileCount": 12815,
+  "totalReadingTimeMinutes": 58162,
+  "lastUpdated": "2025-06-23T15:47:45.581130+00:00"
 }

@@ -1,0 +1,1412 @@
+{
+  "name": "Invasi Alien",
+  "path": "Cerita Baru/Invasi Alien",
+  "files": [
+    {
+      "name": "Ban_Bekas.md",
+      "title": "Sebuah Monumen Karet dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/Ban_Bekas.md",
+      "lastModifiedDate": "2025-06-23T01:36:07.154572+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Bawang_Putih.md",
+      "title": "Ketika Aroma Martabak Mengguncang Kosmos",
+      "path": "Cerita Baru/Invasi Alien/Bawang_Putih.md",
+      "lastModifiedDate": "2025-06-23T05:35:39.349291+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Beras.md",
+      "title": "Sebuah Insiden di Atas Piring Makan",
+      "path": "Cerita Baru/Invasi Alien/Beras.md",
+      "lastModifiedDate": "2025-06-23T07:10:46.023916+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Cendol.md",
+      "title": "Krisis Manis di Atas Gerobak Pak Sobirin",
+      "path": "Cerita Baru/Invasi Alien/Cendol.md",
+      "lastModifiedDate": "2025-06-23T02:38:40.335801+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Cokelat_Batangan.md",
+      "title": "Kisah Tentang Prioritas yang Agak Miring",
+      "path": "Cerita Baru/Invasi Alien/Cokelat_Batangan.md",
+      "lastModifiedDate": "2025-06-23T07:33:11.352300+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Ikan_tuna.md",
+      "title": "Aroma yang Mengguncang Semesta",
+      "path": "Cerita Baru/Invasi Alien/Ikan_tuna.md",
+      "lastModifiedDate": "2025-06-23T01:49:50.385532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kalkulator.md",
+      "title": "Sebuah Kesalahan Pembulatan yang Nyaris Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/Kalkulator.md",
+      "lastModifiedDate": "2025-06-23T07:51:00.022600+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Kereta_Api.md",
+      "title": "Melodi yang Mengguncang Tata Surya",
+      "path": "Cerita Baru/Invasi Alien/Kereta_Api.md",
+      "lastModifiedDate": "2025-06-23T04:06:11.684454+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Kipas_Angin.md",
+      "title": "Satu Geplakan yang Mengguncang Konstelasi Bintang",
+      "path": "Cerita Baru/Invasi Alien/Kipas_Angin.md",
+      "lastModifiedDate": "2025-06-23T08:09:05.066856+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Korek_Api.md",
+      "title": "Kisah Seputar Benda yang Seharusnya Hanya untuk Menyalakan Kompor",
+      "path": "Cerita Baru/Invasi Alien/Korek_Api.md",
+      "lastModifiedDate": "2025-06-23T05:59:06.312149+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Lem_Super.md",
+      "title": "Ketika Kumis Mempertaruhkan Nasib Semesta",
+      "path": "Cerita Baru/Invasi Alien/Lem_Super.md",
+      "lastModifiedDate": "2025-06-23T08:04:22.700231+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Menu_sarapan.md",
+      "title": "Kisah Tentang Sendok dan Negosiasi Antar Bintang",
+      "path": "Cerita Baru/Invasi Alien/Menu_sarapan.md",
+      "lastModifiedDate": "2025-06-23T05:49:46.015034+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Nyamuk.md",
+      "title": "Sebuah Tepukan yang Hampir Mengubah Segalanya",
+      "path": "Cerita Baru/Invasi Alien/Nyamuk.md",
+      "lastModifiedDate": "2025-06-23T05:44:59.812104+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Pelelangan.md",
+      "title": "Kisah Batu Gilingan yang Hampir Mengubah Peta Semesta",
+      "path": "Cerita Baru/Invasi Alien/Pelelangan.md",
+      "lastModifiedDate": "2025-06-23T01:51:21.189659+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Permen_Karet.md",
+      "title": "Sebuah Masalah Lekat di Bawah Meja",
+      "path": "Cerita Baru/Invasi Alien/Permen_Karet.md",
+      "lastModifiedDate": "2025-06-23T03:31:57.653735+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "Sandal_Jepit.md",
+      "title": "Ketika Alam Semesta Tersinggung oleh Karet",
+      "path": "Cerita Baru/Invasi Alien/Sandal_Jepit.md",
+      "lastModifiedDate": "2025-06-23T07:29:58.045648+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "Sikat_Gigi.md",
+      "title": "Benda Paling Berbahaya di Tata Surya Ternyata Ada di Kamar Mandi",
+      "path": "Cerita Baru/Invasi Alien/Sikat_Gigi.md",
+      "lastModifiedDate": "2025-06-23T03:25:45.176169+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "TempeTahu.md",
+      "title": "Saat Kedelai Mengguncang Langit",
+      "path": "Cerita Baru/Invasi Alien/TempeTahu.md",
+      "lastModifiedDate": "2025-06-23T06:51:04.190099+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "acara_sains_populer_di_tv.md",
+      "title": "Traktat Kosmis Tentang Bumbu Penyedap",
+      "path": "Cerita Baru/Invasi Alien/acara_sains_populer_di_tv.md",
+      "lastModifiedDate": "2025-06-23T08:00:57.892918+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "air_putih.md",
+      "title": "Gelas yang Meluapkan Amarah Galaksi",
+      "path": "Cerita Baru/Invasi Alien/air_putih.md",
+      "lastModifiedDate": "2025-06-23T03:08:13.001897+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "alat_kantor.md",
+      "title": "Sebuah Kisah Tentang Geometri dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/alat_kantor.md",
+      "lastModifiedDate": "2025-06-23T06:45:57.597855+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "alun-alun.md",
+      "title": "Ketika Pola Paving Blok Menyinggung Peradaban Lain",
+      "path": "Cerita Baru/Invasi Alien/alun-alun.md",
+      "lastModifiedDate": "2025-06-23T02:37:10.899040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anak_magang.md",
+      "title": "Aroma Ikan Bakar yang Melintasi Galaksi",
+      "path": "Cerita Baru/Invasi Alien/anak_magang.md",
+      "lastModifiedDate": "2025-06-23T05:52:51.728316+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "anggota_DPR.md",
+      "title": "Benda Kenang-Kenangan yang Hampir Mengakhiri Dunia",
+      "path": "Cerita Baru/Invasi Alien/anggota_DPR.md",
+      "lastModifiedDate": "2025-06-23T03:35:04.912710+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "angka_sial.md",
+      "title": "Sebuah Kisah Tentang Mi Instan dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/angka_sial.md",
+      "lastModifiedDate": "2025-06-23T07:28:13.909666+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "antrian_panjang.md",
+      "title": "Satu Mangkuk Sebelum Kiamat",
+      "path": "Cerita Baru/Invasi Alien/antrian_panjang.md",
+      "lastModifiedDate": "2025-06-23T03:06:29.206768+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "apokalips_zombie.md",
+      "title": "Kisah Parkir Paralel dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/apokalips_zombie.md",
+      "lastModifiedDate": "2025-06-23T01:34:35.631143+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "asinanacar.md",
+      "title": "Kiamat yang Dibatalkan oleh Cuka",
+      "path": "Cerita Baru/Invasi Alien/asinanacar.md",
+      "lastModifiedDate": "2025-06-23T06:28:16.936356+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "aspirin.md",
+      "title": "Kisah Tentang Sakit Kepala dan Diplomasi Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/aspirin.md",
+      "lastModifiedDate": "2025-06-23T01:55:52.899980+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "audisi_superhero.md",
+      "title": "Ketika Sertifikat Kelayakan Ternyata Adalah Deklarasi Perang",
+      "path": "Cerita Baru/Invasi Alien/audisi_superhero.md",
+      "lastModifiedDate": "2025-06-23T03:30:30.049109+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "babi_hutan.md",
+      "title": "Kisah Tentang Frekuensi yang Salah dan Diplomasi Buah Nangka Busuk",
+      "path": "Cerita Baru/Invasi Alien/babi_hutan.md",
+      "lastModifiedDate": "2025-06-23T08:07:33.372642+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bajak_laut.md",
+      "title": "Sebuah Kisah Tentang Sambal dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/bajak_laut.md",
+      "lastModifiedDate": "2025-06-23T03:21:15.554608+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_hazmat.md",
+      "title": "Insiden Semur Jengkol Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/baju_hazmat.md",
+      "lastModifiedDate": "2025-06-23T03:48:02.385493+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baju_selam.md",
+      "title": "Ketika Diplomasi Semesta Tergantung pada Pola Jahitan",
+      "path": "Cerita Baru/Invasi Alien/baju_selam.md",
+      "lastModifiedDate": "2025-06-23T06:21:51.673466+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baking_soda.md",
+      "title": "Ketika Gunung Berapi Kardus Mengguncang Kosmos",
+      "path": "Cerita Baru/Invasi Alien/baking_soda.md",
+      "lastModifiedDate": "2025-06-23T06:05:33.970052+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "balsem_gosok.md",
+      "title": "Peringatan Terakhir Sebelum Gosokan Berikutnya",
+      "path": "Cerita Baru/Invasi Alien/balsem_gosok.md",
+      "lastModifiedDate": "2025-06-23T06:36:11.818899+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "baterai.md",
+      "title": "Benda Kecil yang Membuat Alam Semesta Menahan Napas",
+      "path": "Cerita Baru/Invasi Alien/baterai.md",
+      "lastModifiedDate": "2025-06-23T07:31:28.402349+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "beton.md",
+      "title": "Seni Adukan yang Hampir Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/beton.md",
+      "lastModifiedDate": "2025-06-23T03:04:57.347255+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bintang_laut.md",
+      "title": "Seni yang Hampir Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/bintang_laut.md",
+      "lastModifiedDate": "2025-06-23T06:41:01.173431+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bis_kota.md",
+      "title": "Sebuah Polemik Keterlambatan Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/bis_kota.md",
+      "lastModifiedDate": "2025-06-23T07:21:52.120859+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bonsai.md",
+      "title": "Sebuah Insiden Estetika di Jalan Ketenangan Abadi",
+      "path": "Cerita Baru/Invasi Alien/bonsai.md",
+      "lastModifiedDate": "2025-06-23T02:14:45.087213+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_amerika_(americana).md",
+      "title": "Sebuah Insiden Sederhana Mengenai Mesin Pemotong Rumput dan Kesalahpahaman Kosmik",
+      "path": "Cerita Baru/Invasi Alien/budaya_amerika_(americana).md",
+      "lastModifiedDate": "2025-06-23T01:53:39.554985+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "budaya_mesir_kuno.md",
+      "title": "Masalah Serius Akibat Seni Dekorasi Kuno",
+      "path": "Cerita Baru/Invasi Alien/budaya_mesir_kuno.md",
+      "lastModifiedDate": "2025-06-23T03:16:30.724809+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "bumper_cars.md",
+      "title": "Kisah Senggolan yang Hampir Mengubah Takdir Semesta",
+      "path": "Cerita Baru/Invasi Alien/bumper_cars.md",
+      "lastModifiedDate": "2025-06-23T06:54:34.546244+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "bunga_bangkai.md",
+      "title": "Aroma yang Mengguncang Konstelasi",
+      "path": "Cerita Baru/Invasi Alien/bunga_bangkai.md",
+      "lastModifiedDate": "2025-06-23T02:11:43.895549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "bunga_matahari.md",
+      "title": "Kisah Kemiringan Sumbu yang Hampir Fatal",
+      "path": "Cerita Baru/Invasi Alien/bunga_matahari.md",
+      "lastModifiedDate": "2025-06-23T07:20:14.635887+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "burung_pemakan_bangkai.md",
+      "title": "Ketika Kesabaran Bukan Lagi Sebuah Opsi",
+      "path": "Cerita Baru/Invasi Alien/burung_pemakan_bangkai.md",
+      "lastModifiedDate": "2025-06-23T01:57:23.968024+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cabai.md",
+      "title": "Ketika Sambal Mengguncang Semesta",
+      "path": "Cerita Baru/Invasi Alien/cabai.md",
+      "lastModifiedDate": "2025-06-23T08:02:44.332550+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "capybara.md",
+      "title": "Kisah Ketenangan yang Hampir Merusak Segalanya",
+      "path": "Cerita Baru/Invasi Alien/capybara.md",
+      "lastModifiedDate": "2025-06-23T03:49:29.445523+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cara_baru_pengawetan_makanan.md",
+      "title": "Kisah Sepotong Dendeng yang Mengguncang Konfederasi Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/cara_baru_pengawetan_makanan.md",
+      "lastModifiedDate": "2025-06-23T03:22:50.964421+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "caviar.md",
+      "title": "Kisah Sendok yang Hampir Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/caviar.md",
+      "lastModifiedDate": "2025-06-23T03:27:18.215960+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cengkeh.md",
+      "title": "Kisah Sebuah Mahakarya Aromatik yang Nyaris Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/cengkeh.md",
+      "lastModifiedDate": "2025-06-23T07:57:46.840046+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "challenge_yg_viral.md",
+      "title": "Ketika Jidat Menjadi Urusan Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/challenge_yg_viral.md",
+      "lastModifiedDate": "2025-06-23T07:41:28.280022+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "cosplay.md",
+      "title": "Kostum yang Hampir Mengubah Peta Tata Surya",
+      "path": "Cerita Baru/Invasi Alien/cosplay.md",
+      "lastModifiedDate": "2025-06-23T04:12:35.970592+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "cumi-cumi.md",
+      "title": "Krisis Renyah di Gerobak Nomor Tujuh",
+      "path": "Cerita Baru/Invasi Alien/cumi-cumi.md",
+      "lastModifiedDate": "2025-06-23T05:48:09.007367+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "dadu.md",
+      "title": "Kisah Satu Keputusan Kritis dan Mi Instan Rasa Soto Koya",
+      "path": "Cerita Baru/Invasi Alien/dadu.md",
+      "lastModifiedDate": "2025-06-23T02:25:33.340398+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daerah_kutub.md",
+      "title": "Sebuah Miskomunikasi Skala Galaktik",
+      "path": "Cerita Baru/Invasi Alien/daerah_kutub.md",
+      "lastModifiedDate": "2025-06-23T06:10:23.018663+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daun_kering.md",
+      "title": "Sebuah Kesalahpahaman Warna Cokelat Kusam",
+      "path": "Cerita Baru/Invasi Alien/daun_kering.md",
+      "lastModifiedDate": "2025-06-23T06:52:48.822992+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "daur_ulang.md",
+      "title": "Tragedi Salah Masuk Sampah di Hari Selasa",
+      "path": "Cerita Baru/Invasi Alien/daur_ulang.md",
+      "lastModifiedDate": "2025-06-23T06:03:58.312299+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "dosen_filsafat.md",
+      "title": "Teori Kudapan dan Konsekuensi Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/dosen_filsafat.md",
+      "lastModifiedDate": "2025-06-23T06:25:06.123489+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "drama_berseri.md",
+      "title": "Sebuah Resep Ikan Pindang dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/drama_berseri.md",
+      "lastModifiedDate": "2025-06-23T07:56:04.901542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "durian.md",
+      "title": "Sebuah Kesalahpahaman Antarspesies yang Nyaris Menghancurkan Segalanya",
+      "path": "Cerita Baru/Invasi Alien/durian.md",
+      "lastModifiedDate": "2025-06-23T03:38:17.080205+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "efek_placebo.md",
+      "title": "Permen Semangka dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/efek_placebo.md",
+      "lastModifiedDate": "2025-06-23T02:00:26.050097+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "es_campur.md",
+      "title": "Satu Mangkok Sebelum Hari Kiamat",
+      "path": "Cerita Baru/Invasi Alien/es_campur.md",
+      "lastModifiedDate": "2025-06-23T07:54:24.051193+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "es_krim.md",
+      "title": "Sebuah Miskomunikasi Rasa Manis yang Membeku",
+      "path": "Cerita Baru/Invasi Alien/es_krim.md",
+      "lastModifiedDate": "2025-06-23T04:03:05.306470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "fans_club.md",
+      "title": "Sebuah Polemik Aromatik Lintas Galaksi",
+      "path": "Cerita Baru/Invasi Alien/fans_club.md",
+      "lastModifiedDate": "2025-06-23T06:56:07.714244+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "food_court.md",
+      "title": "Kisah Saus Sambal dan Negosiasi Antargalaksi yang Canggung",
+      "path": "Cerita Baru/Invasi Alien/food_court.md",
+      "lastModifiedDate": "2025-06-23T03:24:18.135589+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "fosil.md",
+      "title": "Kisah Ganjalan Pintu yang Mengguncang Kosmos",
+      "path": "Cerita Baru/Invasi Alien/fosil.md",
+      "lastModifiedDate": "2025-06-23T03:19:36.659331+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ganggang.md",
+      "title": "Kisah Tentang Kue Lapis Antar Bintang",
+      "path": "Cerita Baru/Invasi Alien/ganggang.md",
+      "lastModifiedDate": "2025-06-23T04:04:41.452208+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "geografi.md",
+      "title": "Perihal Cara Melipat Peta dengan Benar",
+      "path": "Cerita Baru/Invasi Alien/geografi.md",
+      "lastModifiedDate": "2025-06-23T06:32:59.745341+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gosip_selebriti.md",
+      "title": "Ketika Semesta Salah Paham",
+      "path": "Cerita Baru/Invasi Alien/gosip_selebriti.md",
+      "lastModifiedDate": "2025-06-23T06:02:16.709701+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gula_pasir.md",
+      "title": "Anomali Pagi di Kelurahan Rindang Asri",
+      "path": "Cerita Baru/Invasi Alien/gula_pasir.md",
+      "lastModifiedDate": "2025-06-23T06:29:49.407596+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "gulai_kambing.md",
+      "title": "Sebuah Mangkuk yang Nyaris Mengubah Takdir Kosmos",
+      "path": "Cerita Baru/Invasi Alien/gulai_kambing.md",
+      "lastModifiedDate": "2025-06-23T07:26:36.596188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "halloween.md",
+      "title": "Malam Ketika Ukiran Labu Disalahartikan Sebagai Aksi Genosida",
+      "path": "Cerita Baru/Invasi Alien/halloween.md",
+      "lastModifiedDate": "2025-06-23T03:18:00.298822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hantu.md",
+      "title": "Kisah Tentang Sinyal Internet dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/hantu.md",
+      "lastModifiedDate": "2025-06-23T07:04:17.743209+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hewan_purba.md",
+      "title": "Krisis Manis Antargalaksi di Tepian Citarum",
+      "path": "Cerita Baru/Invasi Alien/hewan_purba.md",
+      "lastModifiedDate": "2025-06-23T06:49:19.232373+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hidroponik.md",
+      "title": "Krisis Kedaulatan Selada Komplek Asri",
+      "path": "Cerita Baru/Invasi Alien/hidroponik.md",
+      "lastModifiedDate": "2025-06-23T08:10:36.401503+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "higienitas.md",
+      "title": "Benda Paling Krusial di Kompleks Perumahan Puspita Asri",
+      "path": "Cerita Baru/Invasi Alien/higienitas.md",
+      "lastModifiedDate": "2025-06-23T02:16:17.287286+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hompimpa.md",
+      "title": "Dekrit Telapak Tangan Semesta",
+      "path": "Cerita Baru/Invasi Alien/hompimpa.md",
+      "lastModifiedDate": "2025-06-23T01:39:10.601923+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "hukum_fisika.md",
+      "title": "Sebuah Anomali Termodinamika di Gang Sempit",
+      "path": "Cerita Baru/Invasi Alien/hukum_fisika.md",
+      "lastModifiedDate": "2025-06-23T02:34:07.504121+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "igloo.md",
+      "title": "Kisah Keju dan Diplomasi Frekuensi Rendah",
+      "path": "Cerita Baru/Invasi Alien/igloo.md",
+      "lastModifiedDate": "2025-06-23T02:51:07.116305+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_asin.md",
+      "title": "Armada Bintang Tujuh di Atas Jemuran",
+      "path": "Cerita Baru/Invasi Alien/ikan_asin.md",
+      "lastModifiedDate": "2025-06-23T02:24:01.572413+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_bandeng.md",
+      "title": "Sebuah Perkara Bumbu Kuning dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/ikan_bandeng.md",
+      "lastModifiedDate": "2025-06-23T08:15:26.500486+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "ikan_hiu.md",
+      "title": "Resep Rahasia yang Mengguncang Tata Surya",
+      "path": "Cerita Baru/Invasi Alien/ikan_hiu.md",
+      "lastModifiedDate": "2025-06-23T03:36:46.644736+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "info_genetikDNA.md",
+      "title": "Sebuah Masalah Pelik tentang Properti Intelektual",
+      "path": "Cerita Baru/Invasi Alien/info_genetikDNA.md",
+      "lastModifiedDate": "2025-06-23T02:04:51.027865+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "interpretive_dance.md",
+      "title": "Sebuah Perkara Sandal Jepit dan Diplomasi Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/interpretive_dance.md",
+      "lastModifiedDate": "2025-06-23T07:12:24.343549+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "irigasi.md",
+      "title": "Kepedasan Cabai dan Diplomasi Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/irigasi.md",
+      "lastModifiedDate": "2025-06-23T06:34:36.980391+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jajanan_pasar.md",
+      "title": "Perihal Bola Hijau Kenyal dan Diplomasi Tingkat Tinggi",
+      "path": "Cerita Baru/Invasi Alien/jajanan_pasar.md",
+      "lastModifiedDate": "2025-06-23T08:12:13.200934+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "jaringan_server.md",
+      "title": "Anomali Termal di Dapur Pak Parto",
+      "path": "Cerita Baru/Invasi Alien/jaringan_server.md",
+      "lastModifiedDate": "2025-06-23T06:07:16.476971+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "junk_food.md",
+      "title": "Kisah Krispi yang Hampir Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/junk_food.md",
+      "lastModifiedDate": "2025-06-23T03:11:09.666665+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kafein.md",
+      "title": "Ketika Pikiran Terlalu Berisik",
+      "path": "Cerita Baru/Invasi Alien/kafein.md",
+      "lastModifiedDate": "2025-06-23T07:34:49.608607+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kamera_polaroid.md",
+      "title": "Sebuah Kisah Tentang Petunia dan Diplomasi Antardimensi",
+      "path": "Cerita Baru/Invasi Alien/kamera_polaroid.md",
+      "lastModifiedDate": "2025-06-23T03:43:27.779696+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "kamus.md",
+      "title": "Sebuah Insiden Leksikografis di Tepi Galaksi",
+      "path": "Cerita Baru/Invasi Alien/kamus.md",
+      "lastModifiedDate": "2025-06-23T01:58:55.710147+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kapal_selam.md",
+      "title": "Ketika Cumi-Cumi Bernyanyi Terlalu Keras",
+      "path": "Cerita Baru/Invasi Alien/kapal_selam.md",
+      "lastModifiedDate": "2025-06-23T07:49:30.842551+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karat_logam.md",
+      "title": "Ketika Alam Semesta Salah Paham Soal Tetanus",
+      "path": "Cerita Baru/Invasi Alien/karat_logam.md",
+      "lastModifiedDate": "2025-06-23T03:09:39.167368+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "karet_gelang.md",
+      "title": "Sebuah Simfoni Karet dan Kesalahpahaman Kosmik",
+      "path": "Cerita Baru/Invasi Alien/karet_gelang.md",
+      "lastModifiedDate": "2025-06-23T02:59:34.781849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "karnaval.md",
+      "title": "Ketika Bakwan Menyelamatkan Dunia",
+      "path": "Cerita Baru/Invasi Alien/karnaval.md",
+      "lastModifiedDate": "2025-06-23T06:42:42.487865+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kartu_kredit.md",
+      "title": "Ketika Teflon Menjadi Urusan Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/kartu_kredit.md",
+      "lastModifiedDate": "2025-06-23T03:33:28.582383+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kayu_bakar.md",
+      "title": "Sebuah Kisah Tentang Tumpukan dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/kayu_bakar.md",
+      "lastModifiedDate": "2025-06-23T07:02:40.572341+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kebosanan.md",
+      "title": "Satu Sore Ketika Bulan Berkedip",
+      "path": "Cerita Baru/Invasi Alien/kebosanan.md",
+      "lastModifiedDate": "2025-06-23T05:34:03.636123+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kedinginan.md",
+      "title": "Insiden Dahak Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/kedinginan.md",
+      "lastModifiedDate": "2025-06-23T02:19:25.373502+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kegalauan.md",
+      "title": "Kisah Semangkuk Mi dan Kesalahpahaman Kosmik",
+      "path": "Cerita Baru/Invasi Alien/kegalauan.md",
+      "lastModifiedDate": "2025-06-23T07:23:27.806091+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kehausan.md",
+      "title": "Insiden Gelas Berkeringat di Tepi Tata Surya",
+      "path": "Cerita Baru/Invasi Alien/kehausan.md",
+      "lastModifiedDate": "2025-06-23T03:02:40.610893+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kekenyangan.md",
+      "title": "Sebuah Miskalkulasi Antargalaksi di Garasi",
+      "path": "Cerita Baru/Invasi Alien/kekenyangan.md",
+      "lastModifiedDate": "2025-06-23T06:44:18.866841+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kelelawar.md",
+      "title": "Kisah Baling-Baling Ayam yang Terlalu Banyak Bicara",
+      "path": "Cerita Baru/Invasi Alien/kelelawar.md",
+      "lastModifiedDate": "2025-06-23T02:31:03.580450+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepadatan_penduduk.md",
+      "title": "Satu Loyang Martabak Penyelamat Peradaban",
+      "path": "Cerita Baru/Invasi Alien/kepadatan_penduduk.md",
+      "lastModifiedDate": "2025-06-23T02:44:46.943166+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepala_ikan.md",
+      "title": "Ketika Bumbu Gulai Menjadi Urusan Antarplanet",
+      "path": "Cerita Baru/Invasi Alien/kepala_ikan.md",
+      "lastModifiedDate": "2025-06-23T05:40:23.326705+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kepiting.md",
+      "title": "Sebuah Miskalkulasi Antargalaksi di Atas Panci",
+      "path": "Cerita Baru/Invasi Alien/kepiting.md",
+      "lastModifiedDate": "2025-06-23T06:16:58.092397+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "keripik.md",
+      "title": "Seni Mengunyah dan Konsekuensi Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/keripik.md",
+      "lastModifiedDate": "2025-06-23T07:13:57.529517+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kesepian.md",
+      "title": "Alat Perekam Sunyi yang Hampir Mengubah Sejarah Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/kesepian.md",
+      "lastModifiedDate": "2025-06-23T05:41:53.140690+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kloning_makhluk.md",
+      "title": "Sebuah Masalah Komunikasi Tingkat Kosmik",
+      "path": "Cerita Baru/Invasi Alien/kloning_makhluk.md",
+      "lastModifiedDate": "2025-06-23T02:22:31.496212+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "klub_debat.md",
+      "title": "Argumen yang Mengguncang Tata Surya",
+      "path": "Cerita Baru/Invasi Alien/klub_debat.md",
+      "lastModifiedDate": "2025-06-23T01:45:14.754913+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "kolam_renang.md",
+      "title": "Sebuah Insiden Warna Biru dan Konsekuensi Geometrisnya",
+      "path": "Cerita Baru/Invasi Alien/kolam_renang.md",
+      "lastModifiedDate": "2025-06-23T07:42:59.780798+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "koleksi_perangko.md",
+      "title": "Sebuah Kisah Tentang Gradasi Warna dan Diplomasi Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/koleksi_perangko.md",
+      "lastModifiedDate": "2025-06-23T06:57:48.133448+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kolong_tempat_tidur.md",
+      "title": "Sebuah Deklarasi Perang Rasa Terasi",
+      "path": "Cerita Baru/Invasi Alien/kolong_tempat_tidur.md",
+      "lastModifiedDate": "2025-06-23T07:44:39.170661+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "komik_jepang_(manga).md",
+      "title": "Ketika Diplomasi Bergantung pada Kopi dan Dengkuran",
+      "path": "Cerita Baru/Invasi Alien/komik_jepang_(manga).md",
+      "lastModifiedDate": "2025-06-23T02:17:50.255498+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kopi_instan.md",
+      "title": "Satu Saset Sebelum Kiamat",
+      "path": "Cerita Baru/Invasi Alien/kopi_instan.md",
+      "lastModifiedDate": "2025-06-23T07:09:11.330314+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kotak_pensil.md",
+      "title": "Sebuah Deklarasi Perang Berbahan Dasar Plastik",
+      "path": "Cerita Baru/Invasi Alien/kotak_pensil.md",
+      "lastModifiedDate": "2025-06-23T06:39:29.629188+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kubus_rubik.md",
+      "title": "Sebuah Kotak Warna-Warni dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/kubus_rubik.md",
+      "lastModifiedDate": "2025-06-23T04:11:00.601348+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "kuliner_ekstrem.md",
+      "title": "Ketika Diplomasi Antargalaksi Tersandung di Lapak Buah",
+      "path": "Cerita Baru/Invasi Alien/kuliner_ekstrem.md",
+      "lastModifiedDate": "2025-06-23T02:49:27.375358+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lagu_anak-anak.md",
+      "title": "Nada Sumbang yang Hampir Mengubah Segalanya",
+      "path": "Cerita Baru/Invasi Alien/lagu_anak-anak.md",
+      "lastModifiedDate": "2025-06-23T04:01:32.688523+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lampu_petromax.md",
+      "title": "Gesekan Kecil di Tepi Alam Semesta",
+      "path": "Cerita Baru/Invasi Alien/lampu_petromax.md",
+      "lastModifiedDate": "2025-06-23T03:41:17.186125+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lapangan_kosong.md",
+      "title": "Seni Kesunyian dan Bencana Sayur Kangkung",
+      "path": "Cerita Baru/Invasi Alien/lapangan_kosong.md",
+      "lastModifiedDate": "2025-06-23T06:31:23.158542+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lebah.md",
+      "title": "Dengungan yang Nyaris Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/lebah.md",
+      "lastModifiedDate": "2025-06-23T02:54:26.428639+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "lemak_nabati.md",
+      "title": "Sebuah Ode untuk Tempe yang Menyelamatkan Dunia",
+      "path": "Cerita Baru/Invasi Alien/lemak_nabati.md",
+      "lastModifiedDate": "2025-06-23T06:26:36.712766+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "lumba-lumba.md",
+      "title": "Kesalahpahaman Akustik Antar Bintang",
+      "path": "Cerita Baru/Invasi Alien/lumba-lumba.md",
+      "lastModifiedDate": "2025-06-23T02:07:10.227200+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "majalah_fesyen.md",
+      "title": "Sebuah Insiden Kancing dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/majalah_fesyen.md",
+      "lastModifiedDate": "2025-06-23T02:10:13.239050+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "makanan_beku.md",
+      "title": "Kisah Tentang Garansi yang Terlalu Jujur",
+      "path": "Cerita Baru/Invasi Alien/makanan_beku.md",
+      "lastModifiedDate": "2025-06-23T02:13:11.239464+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "makanan_impor.md",
+      "title": "Harmoni Bumbu yang Hampir Memusnahkan Segalanya",
+      "path": "Cerita Baru/Invasi Alien/makanan_impor.md",
+      "lastModifiedDate": "2025-06-23T03:58:48.822694+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manisan.md",
+      "title": "Insiden Toples di Teras Belakang",
+      "path": "Cerita Baru/Invasi Alien/manisan.md",
+      "lastModifiedDate": "2025-06-23T08:13:52.174573+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "manusia_purba.md",
+      "title": "Kisah Tentang Kentang Berbulu dan Deklarasi Perang Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/manusia_purba.md",
+      "lastModifiedDate": "2025-06-23T07:46:15.064797+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "marketing.md",
+      "title": "Sebuah Kesalahpahaman Antargalaksi Rasa Bawang Bakar",
+      "path": "Cerita Baru/Invasi Alien/marketing.md",
+      "lastModifiedDate": "2025-06-23T06:15:19.972659+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "medusa.md",
+      "title": "Kronik Satu Kilo Gel Rambut",
+      "path": "Cerita Baru/Invasi Alien/medusa.md",
+      "lastModifiedDate": "2025-06-23T08:06:00.946470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "meme_di_internet.md",
+      "title": "Seekor Kucing Hampir Membatalkan Alam Semesta",
+      "path": "Cerita Baru/Invasi Alien/meme_di_internet.md",
+      "lastModifiedDate": "2025-06-23T05:57:31.590503+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mengantuk.md",
+      "title": "Kisah Stempel yang Hampar Mengubah Peta Galaksi",
+      "path": "Cerita Baru/Invasi Alien/mengantuk.md",
+      "lastModifiedDate": "2025-06-23T02:46:13.780922+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mental_baja.md",
+      "title": "Pagi yang Sedikit Lebih Berkilau dari Biasanya",
+      "path": "Cerita Baru/Invasi Alien/mental_baja.md",
+      "lastModifiedDate": "2025-06-23T05:38:49.501822+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mentega.md",
+      "title": "Seni Mengoles Roti di Tepi Jurang Kehancuran",
+      "path": "Cerita Baru/Invasi Alien/mentega.md",
+      "lastModifiedDate": "2025-06-23T02:40:10.234878+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_jet.md",
+      "title": "Ambisi Gerobak Dorong dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/mesin_jet.md",
+      "lastModifiedDate": "2025-06-23T05:32:30.536221+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mesin_uap.md",
+      "title": "Simfoni Piston dan Kesalahpahaman Kosmik",
+      "path": "Cerita Baru/Invasi Alien/mesin_uap.md",
+      "lastModifiedDate": "2025-06-23T07:47:51.164949+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minotaur.md",
+      "title": "Sengketa Patung Taman yang Nyaris Mengakhiri Dunia",
+      "path": "Cerita Baru/Invasi Alien/minotaur.md",
+      "lastModifiedDate": "2025-06-23T07:36:32.681755+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minuman_kaleng.md",
+      "title": "Satu Kaleng Minuman Dingin dan Sedikit Kesalahpahaman Kosmik",
+      "path": "Cerita Baru/Invasi Alien/minuman_kaleng.md",
+      "lastModifiedDate": "2025-06-23T01:48:19.430940+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "minuman_soda.md",
+      "title": "Kisah Desisan yang Mengguncang Semesta",
+      "path": "Cerita Baru/Invasi Alien/minuman_soda.md",
+      "lastModifiedDate": "2025-06-23T07:18:39.126632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "minyak_goreng.md",
+      "title": "Misi Pelumasan Antargalaksi yang Hampir Gagal",
+      "path": "Cerita Baru/Invasi Alien/minyak_goreng.md",
+      "lastModifiedDate": "2025-06-23T06:37:54.083447+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "msg_(monosodium_glutamat).md",
+      "title": "Ketika Sendok Raksasa Menagih Janji Rasa",
+      "path": "Cerita Baru/Invasi Alien/msg_(monosodium_glutamat).md",
+      "lastModifiedDate": "2025-06-23T01:40:42.027040+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "mumi_mesir.md",
+      "title": "Masalah Pelik Roti Panggang Lintas Galaksi",
+      "path": "Cerita Baru/Invasi Alien/mumi_mesir.md",
+      "lastModifiedDate": "2025-06-23T02:08:40.096724+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "naga_(sungguhan).md",
+      "title": "Insiden Rokok Kretek dan Hak Cipta Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/naga_(sungguhan).md",
+      "lastModifiedDate": "2025-06-23T02:20:57.991676+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "neanderthal.md",
+      "title": "Ketika Kesopanan Menjadi Urusan Antar Bintang",
+      "path": "Cerita Baru/Invasi Alien/neanderthal.md",
+      "lastModifiedDate": "2025-06-23T07:05:57.812761+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "nitrogen_cair.md",
+      "title": "Asap Sore Hari yang Nyaris Mengubah Segalanya",
+      "path": "Cerita Baru/Invasi Alien/nitrogen_cair.md",
+      "lastModifiedDate": "2025-06-23T03:44:58.470990+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pabrik.md",
+      "title": "Kisah Manis yang Hampir Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/pabrik.md",
+      "lastModifiedDate": "2025-06-23T03:14:18.922598+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "pameran_budaya.md",
+      "title": "Kisah Tentang Batu dan Ambisi Pedas Tak Terduga",
+      "path": "Cerita Baru/Invasi Alien/pameran_budaya.md",
+      "lastModifiedDate": "2025-06-23T07:15:32.117830+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "papan_reklame.md",
+      "title": "Ketika Badak Beradu dengan Bintang Jatuh",
+      "path": "Cerita Baru/Invasi Alien/papan_reklame.md",
+      "lastModifiedDate": "2025-06-23T01:37:36.763230+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "paracetamol.md",
+      "title": "Sakit Kepala yang Nyaris Mengakhiri Dunia",
+      "path": "Cerita Baru/Invasi Alien/paracetamol.md",
+      "lastModifiedDate": "2025-06-23T03:46:29.918112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "partikel_subatomik.md",
+      "title": "Sebuah Masalah Warna Cokelat yang Sangat Spesifik",
+      "path": "Cerita Baru/Invasi Alien/partikel_subatomik.md",
+      "lastModifiedDate": "2025-06-23T03:54:07.556793+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pembaca_berita.md",
+      "title": "Ketika Senyum Jurnalis Lebih Tajam dari Rudal Balistik",
+      "path": "Cerita Baru/Invasi Alien/pembaca_berita.md",
+      "lastModifiedDate": "2025-06-23T02:57:59.807002+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penemuan_bersejarah.md",
+      "title": "Kisah Cincin Batu dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/penemuan_bersejarah.md",
+      "lastModifiedDate": "2025-06-23T06:08:49.489599+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penghapus_karet.md",
+      "title": "Kisah Tentang Konsekuensi Kosmik dari Karet Sekolah",
+      "path": "Cerita Baru/Invasi Alien/penghapus_karet.md",
+      "lastModifiedDate": "2025-06-23T05:55:56.728511+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "penjual_kaki_lima.md",
+      "title": "Ritme Maut Seperangkat Ulekan",
+      "path": "Cerita Baru/Invasi Alien/penjual_kaki_lima.md",
+      "lastModifiedDate": "2025-06-23T03:57:17.432175+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "percetakan.md",
+      "title": "Masalah Tinta dan Ancaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/percetakan.md",
+      "lastModifiedDate": "2025-06-23T02:32:35.514007+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pergerakan_saham.md",
+      "title": "Grafik yang Sedikit Terlalu Agresif",
+      "path": "Cerita Baru/Invasi Alien/pergerakan_saham.md",
+      "lastModifiedDate": "2025-06-23T06:59:31.712087+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "perjalanan_antariksa.md",
+      "title": "Sebuah Masalah Aromatik di Sektor 7G",
+      "path": "Cerita Baru/Invasi Alien/perjalanan_antariksa.md",
+      "lastModifiedDate": "2025-06-23T06:00:44.511006+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "permainan_monopoli.md",
+      "title": "Sebuah Deklarasi Perang di Atas Meja Makan",
+      "path": "Cerita Baru/Invasi Alien/permainan_monopoli.md",
+      "lastModifiedDate": "2025-06-23T03:52:39.186470+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persaingan_antar_kementrian.md",
+      "title": "Ketika Ambisi Bercahaya di Langit Malam",
+      "path": "Cerita Baru/Invasi Alien/persaingan_antar_kementrian.md",
+      "lastModifiedDate": "2025-06-23T05:43:25.880112+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "persilangan_hewan_antar-spesies.md",
+      "title": "Sebuah Kesalahan Estetika di Tingkat Galaksi",
+      "path": "Cerita Baru/Invasi Alien/persilangan_hewan_antar-spesies.md",
+      "lastModifiedDate": "2025-06-23T03:55:39.052516+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "piramid.md",
+      "title": "Kisah Renyah yang Hampir Melenyapkan Tata Surya",
+      "path": "Cerita Baru/Invasi Alien/piramid.md",
+      "lastModifiedDate": "2025-06-23T06:18:33.308273+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "pohon_sakura.md",
+      "title": "Kisah Ketika Sebuah Pohon Hampir Membatalkan Eksistensi Planet Ini",
+      "path": "Cerita Baru/Invasi Alien/pohon_sakura.md",
+      "lastModifiedDate": "2025-06-23T04:09:23.612294+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "proposal_bisnis.md",
+      "title": "Sebuah Risalah Kuliner Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/proposal_bisnis.md",
+      "lastModifiedDate": "2025-06-23T07:38:13.670427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "rapat_rutin.md",
+      "title": "Sebuah Kesalahpahaman Warna Mocca dan Anjing yang Terlalu Bersemangat",
+      "path": "Cerita Baru/Invasi Alien/rapat_rutin.md",
+      "lastModifiedDate": "2025-06-23T02:27:13.104131+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "restoran.md",
+      "title": "Rasa yang Mengguncang Tata Surya",
+      "path": "Cerita Baru/Invasi Alien/restoran.md",
+      "lastModifiedDate": "2025-06-23T01:43:43.682849+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "roller_coaster.md",
+      "title": "Sebuah Pernyataan Artistik dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/roller_coaster.md",
+      "lastModifiedDate": "2025-06-23T05:54:20.280219+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "rumput.md",
+      "title": "Obsesi Hijau di Atas Rata-Rata",
+      "path": "Cerita Baru/Invasi Alien/rumput.md",
+      "lastModifiedDate": "2025-06-23T07:52:45.859079+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sabun_cuci_tangan.md",
+      "title": "Sebuah Insiden Higienis di Sektor 7G",
+      "path": "Cerita Baru/Invasi Alien/sabun_cuci_tangan.md",
+      "lastModifiedDate": "2025-06-23T07:17:01.816656+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "saluran_got.md",
+      "title": "Sebuah Masalah Pipa dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/saluran_got.md",
+      "lastModifiedDate": "2025-06-23T03:39:47.534195+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "sambal_pedas.md",
+      "title": "Resep yang Hampir Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/sambal_pedas.md",
+      "lastModifiedDate": "2025-06-23T02:35:38.003242+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "seafood.md",
+      "title": "Kisah Saus Sambal yang Menyelamatkan Dunia dari Kesalahpahaman Gastronomi",
+      "path": "Cerita Baru/Invasi Alien/seafood.md",
+      "lastModifiedDate": "2025-06-23T07:07:36.376306+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "selfie.md",
+      "title": "Sebuah Kisah Tentang Bagaimana Satu Foto Hampir Mengubah Saus Sambal Menjadi Saus Tomat",
+      "path": "Cerita Baru/Invasi Alien/selfie.md",
+      "lastModifiedDate": "2025-06-23T05:46:36.002838+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "semprotan_serangga.md",
+      "title": "Saat Nyamuk di Jendela Menjadi Urusan Bintang-Bintang",
+      "path": "Cerita Baru/Invasi Alien/semprotan_serangga.md",
+      "lastModifiedDate": "2025-06-23T03:01:08.048885+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "serbet_meja.md",
+      "title": "Seni Melipat Ganda Sebuah Malapetaka",
+      "path": "Cerita Baru/Invasi Alien/serbet_meja.md",
+      "lastModifiedDate": "2025-06-23T06:47:41.471632+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sinar_matahari.md",
+      "title": "Kisah Jemuran Paling Berbahaya di Tata Surya",
+      "path": "Cerita Baru/Invasi Alien/sinar_matahari.md",
+      "lastModifiedDate": "2025-06-23T07:59:18.738583+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sirkus.md",
+      "title": "Anomali Bakso dan Proyektil Manusia",
+      "path": "Cerita Baru/Invasi Alien/sirkus.md",
+      "lastModifiedDate": "2025-06-23T07:25:01.704296+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "skuter.md",
+      "title": "Frekuensi Fatal dari Gang Mawar",
+      "path": "Cerita Baru/Invasi Alien/skuter.md",
+      "lastModifiedDate": "2025-06-23T06:20:11.666042+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_ayam.md",
+      "title": "Kisah Tentang Kuah Kaldu dan Kesalahpahaman Kosmik",
+      "path": "Cerita Baru/Invasi Alien/sop_ayam.md",
+      "lastModifiedDate": "2025-06-23T02:43:12.999914+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sop_buntut.md",
+      "title": "Sebuah Mangkuk dan Masalah Skala Galaksi",
+      "path": "Cerita Baru/Invasi Alien/sop_buntut.md",
+      "lastModifiedDate": "2025-06-23T02:52:50.711457+00:00",
+      "readingTimeMinutes": 6
+    },
+    {
+      "name": "stasiun_kereta_api.md",
+      "title": "Simfoni Empat Nada dan Diplomasi yang Hampir Gagal",
+      "path": "Cerita Baru/Invasi Alien/stasiun_kereta_api.md",
+      "lastModifiedDate": "2025-06-23T07:39:48.930846+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "sushisashimi.md",
+      "title": "Obsesi Seorang Maestro dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/sushisashimi.md",
+      "lastModifiedDate": "2025-06-23T07:01:07.072810+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taksi.md",
+      "title": "Satu Perjalanan yang Hampar Mengubah Segalanya",
+      "path": "Cerita Baru/Invasi Alien/taksi.md",
+      "lastModifiedDate": "2025-06-23T02:29:26.679532+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "taman_bermain.md",
+      "title": "Sebuah Kesalahpahaman Akustik di Orbit Rendah Bumi",
+      "path": "Cerita Baru/Invasi Alien/taman_bermain.md",
+      "lastModifiedDate": "2025-06-23T05:51:12.555469+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "tanda_tanya.md",
+      "title": "Sebuah Titik Hampir Mengakhiri Segalanya",
+      "path": "Cerita Baru/Invasi Alien/tanda_tanya.md",
+      "lastModifiedDate": "2025-06-23T01:42:11.193186+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tenaga_nuklir.md",
+      "title": "Obsesi Seorang Pensiunan dan Kesalahpahaman Skala Galaksi",
+      "path": "Cerita Baru/Invasi Alien/tenaga_nuklir.md",
+      "lastModifiedDate": "2025-06-23T06:13:41.827053+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "termos.md",
+      "title": "Sebuah Masalah Suhu di Tingkat Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/termos.md",
+      "lastModifiedDate": "2025-06-23T02:41:42.488039+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "terowongan.md",
+      "title": "Kisah Tikungan yang Menyinggung Semesta",
+      "path": "Cerita Baru/Invasi Alien/terowongan.md",
+      "lastModifiedDate": "2025-06-23T06:12:03.307103+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "tokoh_figuran.md",
+      "title": "Insiden Peluit Dua Ribu Perak",
+      "path": "Cerita Baru/Invasi Alien/tokoh_figuran.md",
+      "lastModifiedDate": "2025-06-23T03:28:49.550346+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "topi_timah.md",
+      "title": "Sebuah Simfoni Seng yang Hampir Merusak Segalanya",
+      "path": "Cerita Baru/Invasi Alien/topi_timah.md",
+      "lastModifiedDate": "2025-06-23T02:56:31.874156+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "traktor.md",
+      "title": "Kisah Klakson Paling Berwibawa di Galaksi Bimasakti",
+      "path": "Cerita Baru/Invasi Alien/traktor.md",
+      "lastModifiedDate": "2025-06-23T02:03:18.958037+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "travel_murah.md",
+      "title": "Seni Selfie di Ambang Batas Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/travel_murah.md",
+      "lastModifiedDate": "2025-06-23T02:47:47.333910+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vampir.md",
+      "title": "Kisah Buah Berduri yang Hampir Merusak Hubungan Diplomatis Satu Sektor Galaksi",
+      "path": "Cerita Baru/Invasi Alien/vampir.md",
+      "lastModifiedDate": "2025-06-23T03:12:43.810021+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "vitamin_C.md",
+      "title": "Hal Paling Menakutkan di Alam Semesta Ternyata Adalah Sariawan",
+      "path": "Cerita Baru/Invasi Alien/vitamin_C.md",
+      "lastModifiedDate": "2025-06-23T01:46:48.724451+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "voucher_belanja.md",
+      "title": "Sebuah Kisah Tentang Aroma dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/voucher_belanja.md",
+      "lastModifiedDate": "2025-06-23T04:07:44.804427+00:00",
+      "readingTimeMinutes": 5
+    },
+    {
+      "name": "warung_pojok.md",
+      "title": "Resep Sambal yang Mengguncang Konstelasi",
+      "path": "Cerita Baru/Invasi Alien/warung_pojok.md",
+      "lastModifiedDate": "2025-06-23T03:51:00.635057+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zat_besi.md",
+      "title": "Ketika Kerupuk Menjadi Isu Diplomatik",
+      "path": "Cerita Baru/Invasi Alien/zat_besi.md",
+      "lastModifiedDate": "2025-06-23T05:37:15.856750+00:00",
+      "readingTimeMinutes": 4
+    },
+    {
+      "name": "zombie.md",
+      "title": "Kisah Secangkir Kopi dan Kesalahpahaman Antargalaksi",
+      "path": "Cerita Baru/Invasi Alien/zombie.md",
+      "lastModifiedDate": "2025-06-23T06:23:27.991306+00:00",
+      "readingTimeMinutes": 5
+    }
+  ],
+  "folders": [],
+  "fileCount": 200,
+  "readingTimeMinutes": 971,
+  "totalFileCount": 200,
+  "totalReadingTimeMinutes": 971,
+  "lastUpdated": "2025-06-23T15:47:45.536585+00:00"
+}
