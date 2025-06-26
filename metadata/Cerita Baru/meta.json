@@ -368,6 +368,13 @@
       "totalReadingTimeMinutes": 931
     },
     {
+      "name": "Tren Nama Anak",
+      "path": "Cerita Baru/Tren Nama Anak",
+      "metadataPath": "Cerita Baru/Tren Nama Anak/meta.json",
+      "totalFileCount": 200,
+      "totalReadingTimeMinutes": 929
+    },
+    {
       "name": "Tugas Murid",
       "path": "Cerita Baru/Tugas Murid",
       "metadataPath": "Cerita Baru/Tugas Murid/meta.json",
@@ -377,7 +384,7 @@
   ],
   "fileCount": 0,
   "readingTimeMinutes": 0,
-  "totalFileCount": 12815,
-  "totalReadingTimeMinutes": 58162,
-  "lastUpdated": "2025-06-23T15:47:45.581130+00:00"
+  "totalFileCount": 13015,
+  "totalReadingTimeMinutes": 59091,
+  "lastUpdated": "2025-06-26T13:25:34.410472+00:00"
 }
